@@ -1,0 +1,273 @@
+{
+  "version": "2026.09",
+  "specVersion": "Applicable for assessments from 1 September 2026",
+  "source": "SRA SQE1 Assessment Specification (sqe.sra.org.uk). Subject areas and assessment objectives mapped into practice topics; topic boundaries are editorial and not an official SRA list.",
+  "reviewedAt": "2026-12-03",
+  "flks": [
+    {
+      "id": "FLK1",
+      "name": "FLK 1",
+      "blurb": "Business, dispute resolution, contract, tort, legal system and legal services.",
+      "subjects": [
+        {
+          "id": "business-law-and-practice",
+          "name": "Business Law and Practice",
+          "short": "Business",
+          "topics": [
+            { "id": "business-vehicles", "name": "Choosing a business vehicle: sole trader, partnership, LLP, company" },
+            { "id": "partnership-law", "name": "Partnership law: formation, authority, liability and dissolution" },
+            { "id": "llp-law", "name": "Limited liability partnerships" },
+            { "id": "company-formation-and-constitution", "name": "Company formation, constitution and model articles" },
+            { "id": "company-names-and-disclosure", "name": "Company names, trading disclosures and registers" },
+            { "id": "directors-duties-and-powers", "name": "Directors' duties, powers and conflicts of interest" },
+            { "id": "board-and-shareholder-decisions", "name": "Board and shareholder decision-making, meetings and written resolutions" },
+            { "id": "shares-and-shareholders", "name": "Shares, share transfers, class rights and dividends" },
+            { "id": "company-finance-and-charges", "name": "Company finance: share capital, loan capital and registration of charges" },
+            { "id": "insolvency-and-restructuring", "name": "Insolvency, administration, winding up and directors' liability" },
+            { "id": "business-taxation-income-and-corporation-tax", "name": "Business taxation: income tax, corporation tax, losses and dividends" },
+            { "id": "business-taxation-cgt-vat-and-paye", "name": "Business taxation: capital gains tax, VAT, PAYE and stamp taxes" },
+            { "id": "business-ethics-and-aml", "name": "Ethics, client care and anti-money laundering in business practice" }
+          ]
+        },
+        {
+          "id": "dispute-resolution",
+          "name": "Dispute Resolution",
+          "short": "Disputes",
+          "topics": [
+            { "id": "pre-action-protocols-and-limitation", "name": "Pre-action protocols, letters of claim and limitation" },
+            { "id": "commencing-proceedings", "name": "Commencing proceedings: claim forms and particulars of claim" },
+            { "id": "service-and-jurisdiction", "name": "Service of process and jurisdiction" },
+            { "id": "defending-and-default-judgment", "name": "Defending claims, acknowledgments of service and default judgment" },
+            { "id": "case-management-and-tracks", "name": "Case management, allocation and track directions" },
+            { "id": "disclosure-and-evidence", "name": "Disclosure, witness evidence and expert evidence" },
+            { "id": "interim-applications", "name": "Interim applications, injunctions and security for costs" },
+            { "id": "summary-judgment-and-strike-out", "name": "Summary judgment, strike out and discontinuance" },
+            { "id": "settlement-and-part-36", "name": "Settlement, Part 36 offers and consent orders" },
+            { "id": "costs-and-enforcement", "name": "Costs, funding and enforcement of judgments" },
+            { "id": "appeals", "name": "Appeals and review" },
+            { "id": "adr-and-mediation", "name": "Alternative dispute resolution and mediation" },
+            { "id": "arbitration", "name": "Arbitration" },
+            { "id": "litigation-ethics", "name": "Ethics and professional conduct in litigation" }
+          ]
+        },
+        {
+          "id": "contract",
+          "name": "Contract",
+          "short": "Contract",
+          "topics": [
+            { "id": "formation-offer-and-acceptance", "name": "Formation: offer, acceptance and communication" },
+            { "id": "consideration-and-estoppel", "name": "Consideration and promissory estoppel" },
+            { "id": "intention-and-certainty", "name": "Intention to create legal relations and certainty of terms" },
+            { "id": "terms-express-and-implied", "name": "Express and implied terms, incorporation and construction" },
+            { "id": "exemption-clauses-and-ucta", "name": "Exemption clauses, UCTA 1977 and the consumer test" },
+            { "id": "consumer-contracts", "name": "Consumer contracts and the Consumer Rights Act 2015" },
+            { "id": "misrepresentation", "name": "Misrepresentation and the Misrepresentation Act 1967" },
+            { "id": "mistake", "name": "Mistake at common law and in equity" },
+            { "id": "duress-undue-influence-and-illegality", "name": "Duress, undue influence and illegality" },
+            { "id": "discharge-and-frustration", "name": "Performance, breach, agreement and frustration" },
+            { "id": "remedies-damages", "name": "Damages: causation, remoteness, mitigation and measure" },
+            { "id": "remedies-equitable-and-restituion", "name": "Specific performance, injunctions, penalties and restitution" },
+            { "id": "privity-and-third-party-rights", "name": "Privity and the Contracts (Rights of Third Parties) Act 1999" },
+            { "id": "agency", "name": "Agency: creation, authority and termination" }
+          ]
+        },
+        {
+          "id": "tort",
+          "name": "Tort",
+          "short": "Tort",
+          "topics": [
+            { "id": "negligence-duty-of-care", "name": "Negligence: duty of care and the Caparo test" },
+            { "id": "negligence-breach-and-causation", "name": "Negligence: breach, causation and the but-for test" },
+            { "id": "negligence-remoteness-and-defences", "name": "Negligence: remoteness, contributory negligence and volenti" },
+            { "id": "economic-loss-and-psychiatric-injury", "name": "Pure economic loss and psychiatric injury" },
+            { "id": "occupiers-liability", "name": "Occupiers' liability: OLA 1957 and OLA 1984" },
+            { "id": "employers-and-vicarious-liability", "name": "Employers' liability and vicarious liability" },
+            { "id": "nuisance", "name": "Private and public nuisance" },
+            { "id": "rylands-v-fletcher", "name": "Rylands v Fletcher and strict liability" },
+            { "id": "trespass", "name": "Trespass to land and to the person" },
+            { "id": "tort-defences-and-limitation", "name": "Defences and limitation in tort" },
+            { "id": "tort-remedies", "name": "Damages and other remedies in tort" }
+          ]
+        },
+        {
+          "id": "legal-system",
+          "name": "Legal System of England and Wales",
+          "short": "Legal system",
+          "topics": [
+            { "id": "sources-of-law", "name": "Sources of law: statute, common law, equity and retained EU law" },
+            { "id": "precedent-and-courts", "name": "Court structure, hierarchy and the doctrine of precedent" },
+            { "id": "civil-justice-system", "name": "The civil justice system" },
+            { "id": "criminal-justice-system", "name": "The criminal justice system" },
+            { "id": "judiciary-and-legal-profession", "name": "The judiciary and the legal professions" },
+            { "id": "juries-magistrates-and-tribunals", "name": "Juries, magistrates and tribunals" },
+            { "id": "funding-legal-services", "name": "Funding legal services: legal aid, CFAs and DBAs" },
+            { "id": "human-rights", "name": "Human rights and the Human Rights Act 1998" },
+            { "id": "access-to-justice", "name": "Access to justice and legal advice" }
+          ]
+        },
+        {
+          "id": "constitutional-and-administrative-law-and-eu-law",
+          "name": "Constitutional and Administrative Law and EU Law",
+          "short": "Public law",
+          "topics": [
+            { "id": "constitution-and-sovereignty", "name": "The constitution and parliamentary sovereignty" },
+            { "id": "rule-of-law-and-separation-of-powers", "name": "The rule of law and separation of powers" },
+            { "id": "parliament-and-legislation", "name": "Parliament, legislation and delegated legislation" },
+            { "id": "devolution", "name": "Devolution" },
+            { "id": "prerogative-and-conventions", "name": "The royal prerogative and constitutional conventions" },
+            { "id": "human-rights-act-and-echr", "name": "The Human Rights Act 1998 and the ECHR" },
+            { "id": "judicial-review-grounds", "name": "Judicial review: illegality, irrationality, procedural impropriety and proportionality" },
+            { "id": "judicial-review-procedure-and-remedies", "name": "Judicial review: procedure, standing, remedies and ouster clauses" },
+            { "id": "retained-eu-law", "name": "Retained EU law and assimilated law after Brexit" },
+            { "id": "eu-law-principles", "name": "EU law principles: supremacy, direct effect and state liability" }
+          ]
+        },
+        {
+          "id": "legal-services",
+          "name": "Legal Services",
+          "short": "Legal services",
+          "topics": [
+            { "id": "sra-standards-and-regulations", "name": "SRA Standards and Regulations framework" },
+            { "id": "code-of-conduct-solicitors", "name": "SRA Code of Conduct for Solicitors, RELs and RFLs" },
+            { "id": "code-of-conduct-firms", "name": "SRA Code of Conduct for Firms" },
+            { "id": "conflicts-of-interest", "name": "Conflicts of interest" },
+            { "id": "confidentiality-and-disclosure", "name": "Confidentiality and disclosure" },
+            { "id": "client-care-and-costs", "name": "Client care, costs information and retainers" },
+            { "id": "complaints-and-remedies", "name": "Complaints and redress" },
+            { "id": "money-laundering-and-sanctions", "name": "Money laundering, terrorist financing and sanctions" },
+            { "id": "financial-services", "name": "Financial services regulation for solicitors" },
+            { "id": "undertakings-and-third-parties", "name": "Undertakings and dealing with third parties" },
+            { "id": "equality-diversity-and-discrimination", "name": "Equality, diversity and discrimination" },
+            { "id": "regulation-and-ombudsman", "name": "Legal services regulation and the Legal Ombudsman" },
+            { "id": "professional-indemnity", "name": "Professional indemnity insurance" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FLK2",
+      "name": "FLK 2",
+      "blurb": "Property, wills and estates, accounts, land, trusts and criminal practice.",
+      "subjects": [
+        {
+          "id": "property-practice",
+          "name": "Property Law and Practice",
+          "short": "Property",
+          "topics": [
+            { "id": "instructions-and-client-care", "name": "Instructions, client care and conflicts in conveyancing" },
+            { "id": "title-investigation-registered", "name": "Investigating registered title" },
+            { "id": "title-investigation-unregistered", "name": "Investigating unregistered title and root of title" },
+            { "id": "pre-contract-searches-and-enquiries", "name": "Pre-contract searches and enquiries" },
+            { "id": "planning-and-environmental", "name": "Planning, environmental and building regulation issues" },
+            { "id": "contract-and-exchange", "name": "The contract, conditions and exchange of contracts" },
+            { "id": "pre-completion", "name": "Pre-completion steps and requisitions" },
+            { "id": "completion-and-post-completion", "name": "Completion, post-completion and delayed completion remedies" },
+            { "id": "leasehold-transactions", "name": "Leasehold transactions: assignment, underletting and licences" },
+            { "id": "commercial-leases", "name": "Grant and assignment of commercial leases" },
+            { "id": "lease-covenants-and-breach", "name": "Lease covenants, breach and forfeiture" },
+            { "id": "security-of-tenure-lta-1954", "name": "Security of tenure under the Landlord and Tenant Act 1954 Part II" },
+            { "id": "stamp-duty-land-tax", "name": "Stamp duty land tax" },
+            { "id": "mortgages-and-lenders", "name": "Mortgages, lender requirements and protected tenancies" },
+            { "id": "property-ethics-and-aml", "name": "Ethics, undertakings and anti-money laundering in property practice" }
+          ]
+        },
+        {
+          "id": "wills-and-administration-of-estates",
+          "name": "Wills and the Administration of Estates",
+          "short": "Wills & estates",
+          "topics": [
+            { "id": "will-validity-and-formalities", "name": "Validity and formalities of wills" },
+            { "id": "testamentary-capacity-and-undue-influence", "name": "Testamentary capacity, knowledge and approval, undue influence and fraud" },
+            { "id": "revocation-and-alteration", "name": "Revocation, alteration and codicils" },
+            { "id": "intestacy", "name": "Intestacy and the statutory legacy" },
+            { "id": "probate-and-letters-of-administration", "name": "Probate, letters of administration and personal representatives" },
+            { "id": "administration-of-estates", "name": "Administration: collecting assets, paying debts and distribution" },
+            { "id": "inheritance-tax-lifetime-and-death", "name": "Inheritance tax on lifetime transfers and death" },
+            { "id": "inheritance-tax-reliefs", "name": "Inheritance tax reliefs, exemptions and instalments" },
+            { "id": "post-death-variations", "name": "Post-death variations and disclaimers" },
+            { "id": "claims-under-1975-act", "name": "Claims under the Inheritance (Provision for Family and Dependants) Act 1975" },
+            { "id": "estate-accounts-and-distribution", "name": "Estate accounts and protecting personal representatives" }
+          ]
+        },
+        {
+          "id": "solicitors-accounts",
+          "name": "Solicitors Accounts",
+          "short": "Accounts",
+          "topics": [
+            { "id": "client-and-business-accounts", "name": "Client account and business account" },
+            { "id": "client-money-and-third-party-money", "name": "Client money and third-party money" },
+            { "id": "receipts-and-payments", "name": "Receipts and payments" },
+            { "id": "transfers-and-withdrawals", "name": "Transfers, withdrawals and the use of client money" },
+            { "id": "interest", "name": "Interest on client money" },
+            { "id": "ledgers-and-bookkeeping", "name": "Ledgers, cash books and double-entry bookkeeping" },
+            { "id": "billing-vat-and-disbursements", "name": "Billing, VAT and disbursements" },
+            { "id": "breaches-and-remedies", "name": "Breaches of the Accounts Rules and remedies" },
+            { "id": "accountant-reports-and-compliance", "name": "Accountant's reports and compliance" }
+          ]
+        },
+        {
+          "id": "land-law",
+          "name": "Land Law",
+          "short": "Land",
+          "topics": [
+            { "id": "estates-and-interests", "name": "Estates and interests in land" },
+            { "id": "registered-land-priority-and-protection", "name": "Registered land: registration, priority and protection" },
+            { "id": "unregistered-land-and-land-charges", "name": "Unregistered land and land charges" },
+            { "id": "co-ownership-and-severance", "name": "Co-ownership, joint tenancy and severance" },
+            { "id": "trusts-of-land-tolata", "name": "Trusts of land and TOLATA 1996" },
+            { "id": "easements-and-profits", "name": "Easements and profits à prendre" },
+            { "id": "freehold-covenants", "name": "Freehold covenants and enforceability" },
+            { "id": "leases-and-leasehold-covenants", "name": "Leases, leasehold covenants and assignment" },
+            { "id": "mortgages", "name": "Mortgages and the mortgagee's remedies" },
+            { "id": "adverse-possession", "name": "Adverse possession" },
+            { "id": "proprietary-estoppel", "name": "Proprietary estoppel" },
+            { "id": "registration-formalities-and-overriding-interests", "name": "Formalities, overriding interests and rectification" }
+          ]
+        },
+        {
+          "id": "trusts",
+          "name": "Trusts",
+          "short": "Trusts",
+          "topics": [
+            { "id": "creation-and-three-certainties", "name": "Creation of trusts and the three certainties" },
+            { "id": "constitution-and-formalities", "name": "Constitution of trusts and formalities" },
+            { "id": "resulting-trusts", "name": "Resulting trusts" },
+            { "id": "constructive-trusts", "name": "Constructive trusts and fiduciary dealing" },
+            { "id": "charitable-trusts", "name": "Charitable trusts and cy-près" },
+            { "id": "trustees-appointment-and-removal", "name": "Appointment and removal of trustees" },
+            { "id": "trustee-duties-and-powers", "name": "Trustee duties and powers" },
+            { "id": "investment-and-delegation", "name": "Investment and delegation" },
+            { "id": "breach-of-trust-and-remedies", "name": "Breach of trust and remedies" },
+            { "id": "tracing-and-following", "name": "Tracing and following" },
+            { "id": "variation-of-trusts", "name": "Variation of trusts" },
+            { "id": "purpose-trusts-and-unincorporated-associations", "name": "Purpose trusts and unincorporated associations" }
+          ]
+        },
+        {
+          "id": "criminal-law-and-practice",
+          "name": "Criminal Liability and Criminal Law and Practice",
+          "short": "Crime",
+          "topics": [
+            { "id": "actus-reus-and-mens-rea", "name": "Actus reus and mens rea" },
+            { "id": "causation", "name": "Causation in criminal law" },
+            { "id": "homicide-murder", "name": "Murder" },
+            { "id": "voluntary-manslaughter", "name": "Voluntary manslaughter: loss of control and diminished responsibility" },
+            { "id": "involuntary-manslaughter", "name": "Involuntary manslaughter" },
+            { "id": "non-fatal-offences", "name": "Non-fatal offences against the person" },
+            { "id": "sexual-offences", "name": "Sexual offences" },
+            { "id": "theft-and-related-offences", "name": "Theft, robbery, burglary and handling" },
+            { "id": "fraud", "name": "Fraud and related offences" },
+            { "id": "criminal-damage", "name": "Criminal damage" },
+            { "id": "defences", "name": "General defences: insanity, automatism, intoxication, self-defence, duress" },
+            { "id": "inchoate-offences", "name": "Inchoate offences: attempt, conspiracy and encouraging" },
+            { "id": "parties-to-offences", "name": "Parties to offences and joint enterprise" },
+            { "id": "police-investigation-and-pace", "name": "Police investigation, arrest, detention and PACE 1984" },
+            { "id": "bail-charging-and-disclosure", "name": "Bail, charging and disclosure" },
+            { "id": "trial-procedure-and-sentencing", "name": "Trial procedure, magistrates and sentencing" },
+            { "id": "appeals-and-youth-justice", "name": "Criminal appeals and youth justice" }
+          ]
+        }
+      ]
+    }
+  ]
+}

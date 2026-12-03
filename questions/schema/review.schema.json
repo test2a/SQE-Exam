@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/test2a/SQE-Exam/questions/schema/review.schema.json",
+  "title": "SQE Exam question review",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "questionId",
+    "revision",
+    "reviewer",
+    "verdict",
+    "gates",
+    "notes",
+    "checkedAt"
+  ],
+  "properties": {
+    "questionId": { "type": "string", "minLength": 1 },
+    "revision": { "type": "integer", "minimum": 1 },
+    "reviewer": {
+      "type": "string",
+      "minLength": 3,
+      "description": "Stable identity, for example agent:bharatcode/deepseek-v4.1-flash"
+    },
+    "model": { "type": "string" },
+    "role": { "type": "string" },
+    "verdict": { "enum": ["approve", "changes-requested", "reject"] },
+    "gates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "answerCorrect",
+        "distractorsWrong",
+        "reasoningSound",
+        "lawCurrent",
+        "specInScope",
+        "singleBestAnswer"
+      ],
+      "properties": {
+        "answerCorrect": { "enum": ["pass", "fail"] },
+        "distractorsWrong": { "enum": ["pass", "fail"] },
+        "reasoningSound": { "enum": ["pass", "fail"] },
+        "lawCurrent": { "enum": ["pass", "fail"] },
+        "specInScope": { "enum": ["pass", "fail"] },
+        "singleBestAnswer": { "enum": ["pass", "fail"] }
+      }
+    },
+    "notes": { "type": "string", "minLength": 20 },
+    "citations": { "type": "array", "items": { "type": "string" } },
+    "checkedAt": { "type": "string", "format": "date-time" }
+  }
+}

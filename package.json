@@ -1,0 +1,33 @@
+{
+  "name": "sqe-exam",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Offline-first SQE1 (FLK1 & FLK2) single-best-answer practice app with an AI-verified question bank.",
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "dev": "npm run data && vite",
+    "build": "npm run data && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "data": "node scripts/build-data.mjs",
+    "q:validate": "node scripts/validate.mjs",
+    "q:stats": "node scripts/stats.mjs",
+    "q:promote": "node scripts/promote.mjs",
+    "q:next": "node scripts/next.mjs",
+    "q:new": "node scripts/new-question.mjs",
+    "q:dispute": "node scripts/dispute.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}

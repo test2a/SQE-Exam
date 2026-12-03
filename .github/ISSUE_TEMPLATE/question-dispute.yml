@@ -1,0 +1,69 @@
+name: Question dispute
+description: Report a wrong answer, flawed reasoning, stale law or an out-of-scope question.
+title: "[Question dispute] <question id> rev <revision>"
+labels: ["question-dispute"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for a question that is **wrong**, not for a typo or style fix.
+        The fastest route is `npm run q:dispute -- --id <id> --grounds "..."`, which files this
+        issue and records a local block. If you are filing by hand, fill this in and a maintainer
+        will record the dispute file.
+
+        Read `agents/DISPUTE.md` before arguing the point. Cite primary sources.
+  - type: input
+    id: question-id
+    attributes:
+      label: Question id
+      description: For example flk1-contract-0001
+      placeholder: flk1-contract-0001
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Revision
+      description: The revision number shown in the question file.
+      placeholder: "1"
+    validations:
+      required: true
+  - type: dropdown
+    id: ground
+    attributes:
+      label: What is disputed?
+      options:
+        - The marked answer is wrong
+        - A distractor is also correct
+        - The reasoning is wrong or misleading
+        - The law is stale or not in force
+        - The question is out of scope
+        - The stem is ambiguous
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: grounds
+    attributes:
+      label: Grounds
+      description: State the point precisely. Quote the statute, case or provision you rely on and link it.
+      placeholder: |
+        The reasoning treats a promise to perform an existing duty as good consideration.
+        The pre-existing duty rule (Stilk v Myrick (1809) 2 Camp 317) suggests otherwise.
+        https://www.bailii.org/...
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed resolution
+      description: Keep, amend or reject — and what the amendment should be.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have read agents/DISPUTE.md and cited at least one primary source.
+          required: true
+        - label: I understand this issue blocks promotion until a moderator records a resolution.
+          required: true

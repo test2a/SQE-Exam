@@ -1,0 +1,34 @@
+name: Validate question bank
+
+on:
+  pull_request:
+    paths:
+      - 'questions/**'
+      - 'data/taxonomy.json'
+      - 'scripts/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Validate pending, verified, reviews and disputes
+        run: npm run q:validate
+
+      - name: Rebuild the app data from the verified bank
+        run: npm run data
+
+      - name: Typecheck and build
+        run: npm run build
