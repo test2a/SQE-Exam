@@ -40,7 +40,10 @@ for (const entry of entries.filter((item) => item.location === 'pending')) {
     subjectIndex: index.subjects,
     topicIndex: index.topics,
     allQuestions,
-    location: 'verified',
+    // Validate in the state it is in now (pending). The entry itself is in
+    // `allQuestions`, so validating as "verified" would flag the pending copy
+    // as a duplicate and the pending status as wrong.
+    location: 'pending',
   })
   if (errors.length > 0) {
     blocked += 1

@@ -20,7 +20,12 @@ const disputes = loadDisputes()
 const candidates = entries
   .filter((entry) => entry.location === 'pending')
   .map((entry) => ({ entry, result: assessQuestion(entry.question, reviews, disputes) }))
-  .filter(({ result }) => result.reviews.length < 2 && result.openDisputes.length === 0)
+  .filter(
+    ({ entry, result }) =>
+      result.reviews.length < 2 &&
+      result.openDisputes.length === 0 &&
+      String(entry.question.createdBy ?? '').toLowerCase() !== reviewer.toLowerCase(),
+  )
 
 if (candidates.length === 0) {
   console.log('No pending question needs review.')

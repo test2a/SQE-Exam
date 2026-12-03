@@ -37,7 +37,9 @@ export default function App() {
   const screen = route.parts[0] ?? 'home'
 
   useEffect(() => {
-    saveSettings(settings)
+    // The theme is owned by the header toggle (useTheme). Preserve whatever it
+    // last stored so saving a timer change cannot roll the theme back.
+    saveSettings({ ...settings, theme: loadSettings().theme })
   }, [settings])
 
   useEffect(() => {
@@ -127,6 +129,7 @@ export default function App() {
   const clearHistory = useCallback(() => {
     clearAttempts()
     setAttempts([])
+    setStats(loadQuestionStats())
   }, [])
 
   let content: ReactNode

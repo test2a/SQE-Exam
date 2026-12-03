@@ -6,6 +6,16 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <meta name="theme-color" content="#14392f" />
+    <script>
+      try {
+        var saved = JSON.parse(localStorage.getItem('sqe.v1.settings') || '{}')
+        var pref = saved.theme || 'system'
+        var dark =
+          pref === 'dark' ||
+          (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      } catch (error) {}
+    </script>
     <meta name="description" content="Offline-first SQE1 practice for FLK1 and FLK2. Timed single-best-answer questions with verified reasoning." />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />

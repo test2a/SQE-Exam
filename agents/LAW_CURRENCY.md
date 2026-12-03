@@ -71,6 +71,23 @@ Check these explicitly. They are where stale questions come from.
 The validator warns when `lawAsOf` is more than 180 days old, and errors when it is in the future.
 A warning is a prompt to re-check, not a pass.
 
+## When a primary source blocks automated access
+
+legislation.gov.uk sits behind an AWS WAF challenge that may return `HTTP 202` with an empty body
+to a plain HTTP client. If that happens, read the same page through a text-rendering proxy and
+check that the returned title and URL match the page you asked for:
+
+```bash
+curl -sSL "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1979/54/section/14"
+```
+
+BAILII may present a bot check. Try the National Archives Find Case Law
+(`https://caselaw.nationalarchives.gov.uk`) for judgments from 2003 onwards, or the court's own
+site. For older cases, if no primary source will open, cite the case only if you can confirm it in
+at least two independent reports (for example a court or Law Commission summary and a reputable
+academic source), and say in your review notes exactly which sources you could and could not open.
+Never paste a URL you did not load.
+
 ## Recording the check
 
 In your review `notes`, say:
