@@ -27,6 +27,18 @@ export const GATES = [
 export const VERDICTS = ['approve', 'changes-requested', 'reject']
 export const AUTHORITY_TYPES = ['statute', 'case', 'regulation', 'guidance']
 
+/**
+ * Five options (A–E) is the standard, matching the SQE1 format. Questions verified before that
+ * became mandatory carry `optionsStandard: 4` and are grandfathered at four. Anything new has to
+ * reach five before it can be promoted.
+ */
+export const OPTIONS_STANDARD = 5
+export const LEGACY_OPTIONS = 4
+
+export function optionsFloor(q) {
+  return q?.optionsStandard === LEGACY_OPTIONS ? LEGACY_OPTIONS : OPTIONS_STANDARD
+}
+
 export function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'))
 }
@@ -185,8 +197,13 @@ export function validateQuestion(q, context) {
   }
   if (typeof q.stem === 'string' && /<[a-z][\s\S]*>/i.test(q.stem)) add('stem must be plain text, not HTML')
 
-  if (!Array.isArray(q.options) || (q.options.length !== 4 && q.options.length !== 5)) {
-    add('options must be an array of four or five answers')
+  const floor = optionsFloor(q)
+  if (!Array.isArray(q.options) || q.options.length < floor || q.options.length > OPTIONS_STANDARD) {
+    add(
+      floor === OPTIONS_STANDARD
+        ? 'options must be an array of exactly five answers (A–E), as the real SQE1 uses five'
+        : 'a grandfathered four-option question may not have more than four options; raise it to five instead',
+    )
   } else {
     const keys = new Set()
     const texts = new Set()

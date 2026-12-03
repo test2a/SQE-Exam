@@ -75,8 +75,8 @@ export function About({ taxonomy, bank }: { taxonomy: Taxonomy; bank: QuestionBa
             <div>
               <h3>Author</h3>
               <p>
-                An author agent writes one JSON question mapped to a taxonomy topic, with four
-                options, one best answer, reasoning, why the distractors fail, and primary
+                An author agent writes one JSON question mapped to a taxonomy topic, with five
+                options (A–E), one best answer, reasoning, why the distractors fail, and primary
                 authorities. It lands in <code>questions/pending/</code>.
               </p>
             </div>
@@ -216,9 +216,9 @@ npm run build`}</code>
             and authorities so you can check it yourself. If something looks wrong, open an issue.
           </li>
           <li>
-            The SQE1 format is five options and roughly 1.8 minutes per question. This app defaults to
-            four options and 84 seconds by design; you can change the timer in session setup. Questions
-            support four or five options.
+            The SQE1 format is five options and roughly 1.8 minutes per question. Questions use five
+            options throughout; the timer defaults to 84 seconds by design and you can change it in
+            session setup.
           </li>
           <li>
             Your answers, history and settings stay in this browser's local storage. There is no

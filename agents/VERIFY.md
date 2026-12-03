@@ -32,7 +32,8 @@ Decide the question yourself, from the stem, before reading the marked answer. T
 
 ### 2. `distractorsWrong`
 
-For each wrong option, state the precise reason it is wrong.
+For each wrong option, state the precise reason it is wrong. Every question has five options (A–E),
+so there are four wrong options to dispose of.
 
 - A distractor that is actually correct is a fail.
 - A distractor that is wrong only because of a fact not in the stem is a fail.

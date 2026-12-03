@@ -78,7 +78,8 @@ negative stems ("which is NOT"), missing `whyWrong`, stems that do not end in a 
 
 ## Writing the options
 
-Four options by project default; five is supported. Exactly one is the best answer.
+Five options (A–E) are required, matching the SQE1 format. Exactly one is the best answer and the
+other four must each be demonstrably wrong.
 
 - Every distractor must be **plausibly attractive to someone who half-knows the rule**, and
   **demonstrably wrong** to someone who knows it.

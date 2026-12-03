@@ -22,8 +22,8 @@ read this file, `agents/AUTHOR.md`, `agents/VERIFY.md`, `agents/LAW_CURRENCY.md`
    independent and must name the reviewer identity.
 6. **No invented authority.** Every citation must be opened and checked. If you cannot verify it,
    say so and do not approve. A plausible-sounding case name is worse than no citation.
-7. **One best answer, three demonstrably wrong distractors.** Four options by project default
-   (five is supported). No "all of the above", no trick wording, no second defensible answer.
+7. **One best answer, four demonstrably wrong distractors.** Five options (A–E) are required, matching
+   the real SQE1. No "all of the above", no trick wording, no second defensible answer.
 8. **Plain text only.** No HTML or Markdown inside `stem`, options, reasoning or `whyWrong`.
 
 ## Repository map

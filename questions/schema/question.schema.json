@@ -70,6 +70,10 @@
       }
     },
     "lawAsOf": { "type": "string", "format": "date" },
+    "optionsStandard": {
+      "const": 4,
+      "description": "Only for questions verified before five options became mandatory; never set on a new question."
+    },
     "specRef": { "type": "string" },
     "difficulty": { "enum": ["foundation", "standard", "advanced"] },
     "status": { "enum": ["pending", "verified"] },

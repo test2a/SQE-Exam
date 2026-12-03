@@ -13,8 +13,9 @@ bank that only ships after independent review.
 - Free software under AGPL-3.0.
 
 > **Not affiliated with the SRA or Kaplan.** This is an independent study aid, not legal advice.
-> The SQE1 format is five options and roughly 1.8 minutes per question; this app defaults to four
-> options and 84 seconds by design (both are configurable). See [Honest limits](#honest-limits).
+> The SQE1 format is five options and roughly 1.8 minutes per question. Questions here use five
+> options (A–E); the timer defaults to 84 seconds by design and is configurable. See
+> [Honest limits](#honest-limits).
 
 ---
 
@@ -134,9 +135,9 @@ This is why the app does not silently reload under you mid-session.
 
 - **Not affiliated with the SRA or Kaplan.** "SQE" and "SQE1" are used descriptively. No official
   questions are reproduced.
-- **Format.** Real SQE1 questions have five options and about 1.8 minutes each. This app defaults
-  to four options and 84 seconds, per the project brief. The engine renders four or five options,
-  and the timer is configurable in session setup.
+- **Format.** Real SQE1 questions have five options and about 1.8 minutes each. Questions here use
+  five options (A–E), as the SQE1 does. The timer defaults to 84 seconds by design and is
+  configurable in session setup.
 - **AI review reduces error; it does not eliminate it.** Every question shows its `lawAsOf` date
   and authorities so you can check it. If something is wrong, open a `question-dispute` issue.
 - **English and Welsh law only**, as at each question's `lawAsOf`. Not legal advice.

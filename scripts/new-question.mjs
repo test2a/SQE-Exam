@@ -62,17 +62,19 @@ const template = {
   stem: 'TODO: a realistic client scenario of 60–220 words ending in a single question mark. Ask for the single best answer.',
   options: [
     { key: 'A', text: 'TODO: plausible but wrong' },
-    { key: 'B', text: 'TODO: the best answer' },
-    { key: 'C', text: 'TODO: plausible but wrong' },
+    { key: 'B', text: 'TODO: plausible but wrong' },
+    { key: 'C', text: 'TODO: the best answer' },
     { key: 'D', text: 'TODO: plausible but wrong' },
+    { key: 'E', text: 'TODO: plausible but wrong' },
   ],
-  answer: 'B',
+  answer: 'C',
   reasoning:
     'TODO: at least 180 characters. State the rule, apply it to the facts, and reach the answer. Cite the authority in the text as well as in the authorities array.',
   whyWrong: {
     A: 'TODO: why A is wrong',
-    C: 'TODO: why C is wrong',
+    B: 'TODO: why B is wrong',
     D: 'TODO: why D is wrong',
+    E: 'TODO: why E is wrong',
   },
   authorities: [
     {
