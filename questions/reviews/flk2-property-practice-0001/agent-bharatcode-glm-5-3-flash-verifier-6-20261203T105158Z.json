@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-property-practice-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-6",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent review; decided D from the stem before reading the key, then checked against the Law Society specimen SCS (5th edition, 2018 revision) PDF downloaded and read via pdftotext. Verified in the specimen body text: cond 6.1.1 'Completion date is twenty working days after the date of the contract but time is not the essence of the contract unless a notice to complete has been served'; cond 6.8.1 notice available 'At any time after the time applicable under condition 6.1.2 on completion date' by a party 'ready, able and willing to complete'; cond 6.8.2 'The parties are to complete the contract within ten working days of giving a notice to complete, excluding the day on which the notice is given. For this purpose, time is of the essence of the contract.' D reproduces both limbs (ten working days, excluding the day of the notice, time of the essence on service) exactly, so D is correct. A fails twice: calendar days instead of working days (the definition at the head of the conditions is any Monday-Friday not Christmas Day, Good Friday or a statutory Bank Holiday), and it denies the time-of-the-essence effect that 6.8.2 states expressly, inventing a court application requirement. B confuses the 6.1.1 default completion period (twenty working days from the date of the contract) with the length of a notice, and invents a second-notice rule; 6.8.2 makes time of the essence on the first notice. On C I tested the buyer's-rescission reading and it does not hold: confirmed by column layout that cond 7.4 is 'Buyer's failure to comply' (7.4.2 seller may rescind and may forfeit and keep the deposit) and cond 7.5 is 'Seller's failure to comply' (7.5.2 buyer may rescind with the deposit repaid with accrued interest). C inverts these: it lets either party rescind 'at once' on service, whereas 7.4.1/7.4.2 and 7.5.1/7.5.2 operate only 'If the buyer/seller fails to complete in accordance with a notice to complete', i.e. after non-compliance at expiry of the notice, not on receipt. C's 'with the deposit returned in full to the buyer' is the 7.5.2 seller-default consequence the facts exclude (buyer in default), and 7.4.2(a)(i) is the opposite. So C is wrong, not merely less good, and no defensible reading survives. Stem is one question on a residential freehold sale on the unamended 2018-revision SCS, so no contractual variation arises. Law currency: the 5th edition took effect 1 April 2011 and the 2018 revision is the current standard form (Law Society page); the 6.1.1, 6.8.1, 6.8.2, 7.4.2, 7.5.2 and 'working day' text read is current and nothing since lawAsOf 2026-12-03 changes it. Spec: subject property-practice and topic contract-and-exchange both exist in data/taxonomy.json and the notice-to-complete point falls within FLK2 Property Law and Practice; English and Welsh law. Difficulty appropriate. Reached without reading the existing review files, so genuinely distinct from the deepseek/glm pair.",
+  "citations": [
+    "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale",
+    "https://tls-sc104-prd-glo-fde-01-duatf0eka4hpcxe6.a03.azurefd.net/-/media/files/topics/property/specimen-standard-conditions-of-sale-residential-property-2018.pdf?rev=36b3e84aea024ecbbfedefc01ec9d129"
+  ],
+  "checkedAt": "2026-12-03T10:51:58.224Z"
+}

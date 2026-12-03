@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-6",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D from the stem before reading the marked answer. Opened R v Woollin (HL, 22 July 1998) at publications.parliament.uk via r.jina.ai and found Lord Steyn's two-premise analysis: 'a defendant may be convicted of murder if it is established (1) that he had an intent to kill or (2) that he had an intent to cause really serious bodily injury', with the Nedrick direction quoted in full and the word 'infer' to be replaced by 'find'. So malice aforethought includes intent to cause really serious bodily harm and no desire is needed; D tracks that. Also opened R v Powell/R v English (HL, 30 October 1997) at the same host, which states 'it is sufficient if it is established that the defendant had an intent to cause really serious bodily injury' - the reasoning's citation of Powell/English in the same terms is accurate. Opened Criminal Justice Act 1967 s 8 on legislation.gov.uk and read the words: s 8(a) says a court or jury 'shall not be bound in law to infer that he intended or foresaw a result ... by reason only of its being a natural and probable consequence', and s 8(b) requires the decision 'by reference to all the evidence'. The reasoning's phrase that s 8 'displaced' an objective test is loose but its operative point is right and cannot mislead a candidate in the way the gate guards against: s 8 removes the former binding inference, it does not make natural-and-probable consequences irrelevant (s 8(b) still admits all the evidence), and Woollin itself lets the jury find intention from appreciation of virtual certainty. The suggested tightening would be to say s 8 removed the mandatory inference rather than abolished the objective test, but the distractor C is wrong on either formulation because it makes the test purely objective 'whatever he foresaw'. The stem's 'not thinking about the consequences' admission is cleanly resolved because the stem then states as accepted evidence, not speculation, that death was a virtual certainty at that range and that he must have appreciated this: Woollin's second limb (appreciation) is met on the facts, and the jury are entitled to find intention notwithstanding the denial of desire. The stem asks for the position at common law on the mental element, so an answer turning only on desire or motive cannot answer it. Distractors: A is wrong because desire is not an element - Woollin premises (1) and (2) and Powell/English both make intent to cause really serious harm sufficient; B is wrong because motive is not part of mens rea and does not negate the inference from his appreciation of virtual certainty; C is wrong because it posits an objective natural-and-probable-consequence test 'whatever he foresaw', contrary to s 8(a) and (b) and to Woollin's requirement of the defendant's own appreciation. Law is current: Woollin and Powell/English remain the governing authorities on malice aforethought and I found no post-1998 reversal of either; s 8 CJA 1967 stands unamended in the text I read. The partial defences named in the stem (loss of control, diminished responsibility) are correctly excluded. Scope: criminal-law-and-practice / homicide-murder exist in data/taxonomy.json (line 254) and murder mens rea is core SQE1 FLK2 content; English and Welsh law only. Single best answer: D is the only option that states a live route to intention; A, B and C each assert a positive rule that the authorities or s 8 contradict. Difficulty standard. No caveat carried on any gate.",
+  "citations": [
+    "https://r.jina.ai/https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd980722/wool.htm",
+    "https://r.jina.ai/https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd971030/powell02.htm",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1967/80/section/8"
+  ],
+  "checkedAt": "2026-12-03T12:05:00.000Z"
+}

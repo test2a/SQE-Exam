@@ -1,0 +1,22 @@
+{
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-9",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "checkedAt": "2026-12-03T12:20:00.000Z",
+  "questionId": "flk1-tort-0002",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I reached B before reading the key. Opened OLA 1984 s 1 on legislation.gov.uk via r.jina.ai (page title 'Occupiers' Liability Act 1984', revised version) and read s 1(1)(a), 1(2), 1(3)(a)-(c), 1(4), 1(5) and 1(6) verbatim; the question's use of the section is exact. s 1(2) ties the visitor reference to the s 2 OLA 1957 common duty of care, and a man using a footpath across the site with no permission from the company is not a visitor, so the 1957 Act is displaced by s 1(1) OLA 1984. I probed the third limb as asked: s 1(3)(c) asks whether the risk is one against which, in all the circumstances, the occupier may reasonably be expected to offer some protection, and a container shifted by storms, propped by nothing, overhanging a footpath used at night, where the cost of a strut or fence is trivial and the need obvious, satisfies it. The claim is then a s 1(4) reasonableness claim, which is what B says; s 1(5) makes warning or discouragement a mode of discharge only 'in an appropriate case' and only where the steps are reasonable, and a bare keep-out sign neither identifies the container as the danger nor makes him reasonably safe from an unstable structure. Option A fails: the common duty of care is owed only to visitors (OLA 1957 s 2(1)), not to anyone who in fact comes onto the land. Option C fails: s 1(4) is reasonable care, not absolute safety, and s 1(5) permits discharge. Option D fails: s 1(1)(a)/1(3) expressly cover injury by reason of any danger due to the state of the premises or to things done or omitted on them, which is the unstable container and the fence-post stub in the ground. On singleBestAnswer I tested the two possible rival answers: (i) the concealed fence-post stub was a danger the manager did not know of and s 1(3)(a) asks about awareness of 'the danger', but the container is the danger the client raises and the injury is the fall against it, so whether the stub is separately fatal is a merits question and no option turns on it; (ii) s 1(6) voluntary acceptance of risk is not engaged merely because the claimant had twice climbed on the container - falling against it while walking the path is not accepting the risk of its instability, and s 1(6) is decided on ordinary negligence principles. Neither yields a second correct option. Caveat for the author, not a gate failure: a future revision could tighten the fence-post-stub fact so candidates are not diverted into a s 1(3)(a) analysis of a second danger. Spec: FLK1 tort / occupiers-liability exists and matches; English and Welsh law; advanced difficulty appropriate to the three-limb test. Currency: the only amendments touching s 1 are the s 1(6A)-(6C) CRoW and coastal-margin carve-outs, and none applies - the path is a public footpath across private land, not s 2(1) CRoW access land on these facts, and a steel container is not a natural feature. Nothing after 2026-12-03 changes the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/3/section/1",
+    "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+  ]
+}

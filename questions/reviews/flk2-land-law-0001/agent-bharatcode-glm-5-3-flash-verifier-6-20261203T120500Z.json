@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-land-law-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-6",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the marked answer. Opened LPA 1925 s 36 in full on legislation.gov.uk (via r.jina.ai) and read the exact text of s 36(1), s 36(2) and the proviso. The proviso is worded disjunctively: where a legal estate is vested in joint tenants beneficially and any tenant desires to sever the joint tenancy in equity, 'he shall give to the other joint tenants a notice in writing of such desire OR do such other acts or things as would, in the case of personal estate, have been effectual to sever the tenancy in equity'. Written notice and 'or' mean notice in writing is a statutory route to severance that stands on its own, not a mere codification of the second and third Williams v Hensman limbs; the statute supplies the mode, while the Williams v Hensman classification (opened at beta.bailii.org [1861] EWHC Ch J51, per Sir W Page Wood V-C: act on own share / mutual agreement / course of dealing) explains the 'other acts'. So the sister's notice is a valid severance route independently of the Williams v Hensman methods, which is all option C asserts. No registration barrier: the stem discloses no restriction, and severance here costs nothing to check because C is right on either reading of the proviso. The equitable entitlement follows from the equal contributions: a resulting/constructive trust gives equal shares, so on severance the holding becomes a tenancy in common in equal shares. TOLATA 1996 s 1(1)(a) opened on legislation.gov.uk and defines 'trust of land' as any trust of property consisting of or including land, covering this co-owned registered title. Distractors: A is wrong because s 36(2) bars severance of the legal estate only and expressly preserves the right to sever an equitable joint tenancy whether or not the legal estate is vested in the joint tenants; B is wrong because sale is not the only route, and the proviso plus Williams v Hensman give several; D is wrong because a will is revocable, speaks only from death, is not notice in writing to the brother and does not operate on the share in the lifetime, so survivorship defeats it. Law is current: s 36(2) as I read it at lawAsOf 2026-12-03; the textual amendments shown on the page concern other subsections, and nothing since changes the answer. Scope: land-law / co-ownership-and-severance exist in data/taxonomy.json (line 217) and the rule is core SQE1 FLK2 land content; English and Welsh law only. Single best answer: C is the only option consistent with both the statute and the facts; A, B and D are each contradicted by express statutory words or by black-letter doctrine, so no second defensible choice. Difficulty is standard, not trick. No caveat carried: an approval is an unconditional pass on all six gates.",
+  "citations": [
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/36",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1996/47/section/1",
+    "https://r.jina.ai/https://beta.bailii.org/ew/cases/EWHC/Ch/1861/J51.html"
+  ],
+  "checkedAt": "2026-12-03T12:05:00.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-9",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "checkedAt": "2026-12-03T12:20:00.000Z",
+  "questionId": "flk1-contract-0002",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "I reached C before reading the key, and C is the right result: the breach relied on is the dealer's botched first service visit under the express servicing obligation, not the description of the machine; an express servicing promise carries no statutory condition status, and eight days of lost production inside a twelve-month contract on a mixer that then ran without difficulty is not a deprivation of substantially the whole benefit. I opened SOGA 1979 s 11 (view=plain), s 14 and s 15A on legislation.gov.uk via r.jina.ai (page title 'Sale of Goods Act 1979'), and Hong Kong Fir Shipping Co Ltd v Kawasaki Kisen Kaisha Ltd [1961] EWCA Civ 7 (20 December 1961) at beta.bailii.org, which states the deprivation-of-substantially-the-whole-benefit test in Diplock LJ's judgment and cross-cites [1962] 2 QB 26. THE PROBLEM IS OPTION A. A says the description in the written contract is a condition 'so any breach of it entitles the client to treat the contract as at an end'. That proposition is correct in the abstract: s 13 description and s 14(6) quality terms are conditions, and a contract can make a description term a condition under s 11(3). It becomes wrong only because of s 15A, and s 15A(1) bites only where 'the breach is so slight that it would be unreasonable for him to reject', while s 15A(2) disapplies it where a contrary intention appears in or is to be implied from the contract. The stem says the machine was described as in full working order and that the dealer promised servicing and parts for twelve months - a commercially substantial statement about a GBP18,000 industrial machine - which is at least arguable as a contrary intention, and the facts also record three cancelled orders and lost custom, so 'slight' is itself arguable. A distractor whose wrongness depends on that argument is not demonstrably wrong, so singleBestAnswer fails: C is better but A is defensible on the words of the stem and of s 15A. reasoningSound fails separately on a point of law: the reasoning states flatly that 'section 14(6) provides that the terms implied by sections 14(2) and (14(3) are conditions' with no mention that s 15A can cut a s 13, 14 or 15 condition down to a warranty, and its closing sentence concedes that A 'correctly labels the statutory description term a condition' - that concession is exactly what makes A a second defensible answer, and the whyWrong for A then treats the 'slight' limb as a plain conclusion. B fails correctly (no statutory cure requirement before rejection). D fails correctly (s 11(4) converts a condition into a warranty but leaves damages intact, and the servicing promise is not a condition in any event). Currency: s 15A as inserted by the Sale and Supply of Goods Act 1994 and in force since 1.1.1995, amended 1.10.2015, is the version in force at 2026-12-03 and today; the CRA 2015 carve-outs (s 11(4A), s 14(9), s 15A(5)) do not apply because the buyer is a bakery, not a consumer; Hong Kong Fir has not been overruled. Spec: FLK1 contract / terms-conditions-and-warranties exists and matches. What to fix: make A demonstrably wrong - e.g. tie A to the servicing obligation rather than the description, or add an express term showing no contrary intention, or facts showing the breach was not slight - and correct the reasoning's s 14(6) sentence and its concession about A.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/11",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/14",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/15A",
+    "https://beta.bailii.org/ew/cases/EWCA/Civ/1961/7.html"
+  ]
+}

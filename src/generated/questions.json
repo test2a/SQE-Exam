@@ -1,8 +1,264 @@
 {
-  "bankVersion": "2d71b547d020",
-  "generatedAt": "2026-12-03T10:22:55.248Z",
-  "lastVerifiedAt": "2026-12-03T10:22:55.249Z",
+  "bankVersion": "19738bb78415",
+  "generatedAt": "2026-12-03T11:32:07.529Z",
+  "lastVerifiedAt": "2026-12-03T11:32:07.529Z",
   "questions": [
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0001",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "pre-action-protocols-and-limitation"
+      ],
+      "stem": "Your firm is instructed by a warehouse operative who injured his back at work on 1 March 2024 when a forklift struck him. The employer's insurer admits that the forklift was driven carelessly but alleges that the client was partly to blame. The client consulted your firm only last week, and the parties have begun to exchange evidence under the Pre-Action Protocol for Personal Injury Claims. The client asks how long he has to bring his claim and whether following the protocol protects his position. What is the best advice to give him?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He has six years from 1 March 2024 because a claim for a workplace injury is founded on a breach of a statutory duty owed to him, and the protocol's timetable adds nothing to that period."
+        },
+        {
+          "key": "B",
+          "text": "He has twelve years from 1 March 2024 because his contract of employment is a specialty, and the protocol's recommended timetable runs on top of that period."
+        },
+        {
+          "key": "C",
+          "text": "He has three years from 1 March 2024, or from the later date of knowledge, and the protocol does not stop time, so proceedings must be issued before 1 March 2027."
+        },
+        {
+          "key": "D",
+          "text": "He has three years from 1 March 2024, but the insurer's admission of careless driving and the protocol timetable each suspend the running of time until they conclude."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 11(1) of the Limitation Act 1980 applies to any action for damages for negligence or breach of duty where the damages include personal injuries, and section 11(2) expressly displaces the general six-year period in section 2. Section 11(4) sets a period of three years from the date the cause of action accrued or, if later, the date of knowledge of the person injured, and section 14 explains that knowledge by reference to the significant facts about the injury and its attributability to the defendant. The accident was on 1 March 2024, so on these facts the period expires on 1 March 2027 and proceedings must be issued before then; section 33 gives the court a discretion to disapply the limit, but that discretion is exercised after issue and is not a substitute for issuing in time. Nothing in the Pre-Action Protocol for Personal Injury Claims stops or suspends time, and paragraph 1.6 accepts that a defendant may receive less than the recommended three months where the claimant instructs solicitors close to the end of the limitation period, with as much notice of the intention to issue as is practicable. Option D is the closest distractor, because the insurer's admission feels protective, but admissions and protocol steps affect evidence and costs, not the statutory clock.",
+      "whyWrong": {
+        "A": "Section 11(2) of the Limitation Act 1980 disapplies the six-year period in section 2 where the claim includes damages for personal injuries, so the period is three years and not six.",
+        "B": "The twelve-year period in section 8 applies to an action upon a specialty such as a deed; a personal injury claim against an employer falls within section 11 and is governed by its three-year period.",
+        "D": "Neither an admission of liability nor compliance with a pre-action protocol suspends the running of time, and paragraph 1.6 of the protocol itself acknowledges that limitation may expire while the protocol steps are still being taken."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Limitation Act 1980, ss 11(1)-(4), 14 and 33",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/11"
+        },
+        {
+          "type": "guidance",
+          "cite": "Pre-Action Protocol for Personal Injury Claims (CPR), paragraph 1.6",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/protocol/prot_pic"
+        },
+        {
+          "type": "regulation",
+          "cite": "CPR r 7.2 (proceedings are started when the court issues a claim form)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Dispute Resolution — pre-action protocols, letters of claim and limitation (Limitation Act 1980; Pre-Action Protocol for Personal Injury Claims)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+      "createdAt": "2026-12-03T08:05:00.000Z",
+      "verifiedAt": "2026-12-03T11:32:07.516Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-9",
+          "agent:bharatcode/glm-5.3-flash:verifier-4"
+        ],
+        "lawCheckedAt": "2026-12-03T12:20:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0002",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "settlement-and-part-36"
+      ],
+      "stem": "The chronology is agreed. 2 February: your client, a builder, is sued by a householder for £85,000 over a leaking extension roof. 14 April: after both sides have exchanged schedules of loss, the householder serves a Part 36 offer to accept £50,000 in full settlement, expressed to be inclusive of interest, and the relevant period expires on 5 May. 6 May: your client writes that the figure is too high and the offer is ignored in every other respect. 20 November: at trial the householder recovers damages assessed at £48,500 with interest to judgment of £1,200. The court has made no finding of dishonesty and accepts that the offer was a genuine attempt to settle. The householder now claims indemnity costs, enhanced interest and the additional amount from 5 May. Your client asks whether the court really has to make those orders. Which statement best describes the position under CPR r 36.17?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The orders cannot be made because the householder recovered less than the sum offered, and the rule rewards only a claimant who recovers more in damages than the offer."
+        },
+        {
+          "key": "B",
+          "text": "The orders cannot be made because a Part 36 offer inclusive of interest cannot found an award of enhanced interest on the damages, so the claim fails at the threshold."
+        },
+        {
+          "key": "C",
+          "text": "The orders must be made unless your client shows that the householder was at fault in making the offer, since it is the offeror who bears the burden of showing the offer was genuine."
+        },
+        {
+          "key": "D",
+          "text": "The orders must be made unless the court considers it unjust, because a judgment of £50,900 including interest is at least as advantageous as an offer of £50,000 inclusive of interest."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "CPR r 36.17(1)(b) applies where judgment against a defendant is at least as advantageous to the claimant as the proposals in the claimant's Part 36 offer. By r 36.17(2), for a money claim more advantageous means better in money terms by any amount however small, and at least as advantageous is construed accordingly, so the comparison is not between the damages and the offer but between the total value of the judgment and the offer. Judgment here is £48,500 plus £1,200 interest, £50,900 in all, which exceeds an offer expressed to be inclusive of interest at £50,000. Where r 36.17(1)(b) is met, r 36.17(4) requires the court, unless it considers it unjust to do so, to order interest on the damages at up to 10 per cent above base rate from 5 May, indemnity costs from that date with interest, and the additional amount capped by r 36.17(4)(d) at £75,000; r 36.17(5) lists the factors relevant to injustice, and none of them helps a defendant who simply ignored the offer. Option A is the closest distractor: it takes the right rule but counts only the damages and ignores the award of interest.",
+      "whyWrong": {
+        "A": "Rule 36.17(2) requires comparison of the whole money judgment with the offer, and the damages of £48,500 plus interest of £1,200 come to £50,900, so the judgment is better in money terms than an offer of £50,000 inclusive of interest.",
+        "B": "Rule 36.17(4)(a) expressly permits interest on the awarded sum at a rate not exceeding 10 per cent above base rate from the expiry of the relevant period, and nothing in Part 36 bars an offer framed as inclusive of interest.",
+        "C": "Rules 36.17(3) and 36.17(4) place no burden on the claimant to prove the offer genuine; rule 36.17(1) applies on the judgment figures, and genuineness is merely one of the circumstances the court weighs under rule 36.17(5) when deciding whether an order would be unjust."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "CPR Pt 36, r 36.17(1)(b), (2), (4) and (5)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Dispute Resolution — case management and settlement: Part 36 offers and the costs consequences under CPR r 36.17",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-3",
+      "createdAt": "2026-12-03T07:35:46.000Z",
+      "verifiedAt": "2026-12-03T11:32:07.525Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-9",
+          "agent:bharatcode/glm-5.3-flash:verifier-3"
+        ],
+        "lawCheckedAt": "2026-12-03T12:20:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0001",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "negligence-duty-of-care"
+      ],
+      "stem": "An electrician was engaged by the occupier of a warehouse to rewire its lighting circuits. He finished the work on a Friday, leaving one circuit live and unearthed, having been told that the area would not be used until the following week. On the Monday a self-employed delivery driver, delivering to the warehouse, switched on a light in that area and was electrocuted, injuring his hand. The driver sues the electrician in negligence. The electrician denies that he owed the driver any duty, arguing that the driver was not his client and that the court must weigh all three Caparo factors before imposing a duty. Which statement best describes the correct approach to duty of care?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A duty was owed, because careless work that may foreseeably injure those who come into contact with it falls within established principles, so the Caparo factors need not be weighed afresh."
+        },
+        {
+          "key": "B",
+          "text": "A duty was owed, but only because the court would conclude that it is fair, just and reasonable to impose one, having applied each of the three Caparo limbs to these facts."
+        },
+        {
+          "key": "C",
+          "text": "No duty was owed, because responsibility for the state of the premises rested solely with the occupier under the Occupiers' Liability Act 1957."
+        },
+        {
+          "key": "D",
+          "text": "No duty was owed, because the driver had no contract with the electrician and a duty of care cannot arise between parties who are not in a contractual relationship."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "In Robinson v Chief Constable of West Yorkshire Police the Supreme Court explained that there is no single Caparo test that applies to every claim in negligence, and that the idea of such a universal tripartite test mistakes the point of Caparo Industries plc v Dickman, which was to require the law to develop incrementally by analogy with established categories of liability. Where a case falls within an established category, the court applies the established principles and does not re-weigh foreseeability, proximity and fairness, just and reasonable as free-standing policy questions; those considerations only come into play in a novel type of case. Personal injury caused by carelessly leaving an electrical circuit live and unearthed is not a novel category. An electrician who carries out work on premises knows that other people, whether his client's staff, other contractors or visitors such as this delivery driver, may foreseeably come into contact with it and be injured. Applying the established principles, a duty of care was owed to the driver, and it does not matter that he was not the electrician's client.",
+      "whyWrong": {
+        "B": "Robinson makes clear that the three Caparo limbs are not a universal test for every negligence claim; where an established category of liability applies, foreseeability, proximity and fairness are not re-weighed as a fresh policy exercise.",
+        "C": "The occupier's own duty to visitors under section 2 of the Occupiers' Liability Act 1957 is owed in addition to, and not instead of, the independent duty of a contractor whose careless work causes injury.",
+        "D": "A duty of care in tort does not depend on a contract; the electrician owed a duty to those who might foreseeably be injured by his work, whether or not they were his clients."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4, [2018] AC 736",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2018/4"
+        },
+        {
+          "type": "statute",
+          "cite": "Occupiers' Liability Act 1957, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Tort — negligence: duty of care, established categories and the Caparo approach",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+      "createdAt": "2026-12-03T08:05:00.000Z",
+      "verifiedAt": "2026-12-03T11:32:07.527Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-9",
+          "agent:bharatcode/glm-5.3-flash:verifier-4"
+        ],
+        "lawCheckedAt": "2026-12-03T12:20:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0002",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "occupiers-liability"
+      ],
+      "stem": "A client runs an outdoor activity centre through a company. The company's manager knew that last winter's storms had shifted a heavy steel storage container at the far edge of the centre's land, so that it overhung a public footpath crossing the site, and that local people used the path as a short cut late at night. Nothing was done to prop up the container, fence it off or warn anyone. A local man, who used the short cut and had twice climbed on the container himself, was walking the path at night, caught his foot on a concealed stub of a fence post, fell against the container and broke his leg. He had no permission to be on the site. The client accepts that the manager knew the container was unstable and that people came along the path, but tells you that a hand-painted sign saying keep out would have discharged any responsibility. Which statement best describes the company's position under the Occupiers' Liability Acts 1957 and 1984?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The 1957 Act applies, and the company is liable because the common duty of care requires an occupier to make premises reasonably safe for anyone who in fact comes onto the land."
+        },
+        {
+          "key": "B",
+          "text": "The 1984 Act applies, and liability turns on whether a warning or other step would have been enough; a sign that said only keep out would not have made him reasonably safe from an unstable container, so a reasonable-duty case survives."
+        },
+        {
+          "key": "C",
+          "text": "The 1984 Act applies, and because the company knew of the danger and of his likely presence it owes an absolute duty to make the site safe, so the claim succeeds without further enquiry."
+        },
+        {
+          "key": "D",
+          "text": "Neither Act applies because the injury began with a concealed fence post stub, and dangers from the state of the land are outside the statutory occupiers' liability regime."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 1(3) of the Occupiers' Liability Act 1984 governs a person who is not a visitor for the purposes of section 2 of the 1957 Act, which is his position as a user of the footpath with no permission from the company; the 1957 Act's common duty of care and its section 2(2) standard do not apply to him. Section 1(3) creates a duty only where the occupier is aware of the danger or has reasonable grounds to believe it exists, knows or has reasonable grounds to believe that the other is in the vicinity or may come into it, and the risk is one against which in all the circumstances he may reasonably be expected to offer some protection. The first two limbs are satisfied on these facts: the manager knew the container was unstable and knew people used the path. Where the duty arises, section 1(4) requires such care as is reasonable, and section 1(5) allows it to be discharged in an appropriate case by a reasonable warning or by discouraging entry. That is why B is right and why the client's confidence about a sign is misplaced: a bare keep out sign neither identifies the container as the danger nor makes him reasonably safe from it, so the reasonableness question is live rather than answered. Option C is the closest distractor, since it selects the correct Act but misstates the standard of care.",
+      "whyWrong": {
+        "A": "Section 1(2) of the Occupiers' Liability Act 1957 confines the common duty of care to persons who are the occupier's visitors, and section 1(1) of the 1984 Act replaces the common law rules for those who are not; the claimant had no permission to be on the site.",
+        "C": "Section 1(4) of the 1984 Act requires only such care as is reasonable in all the circumstances, and section 1(5) allows that duty to be discharged by a reasonable warning or by discouraging entry, so there is no absolute duty to make the premises safe.",
+        "D": "Section 1(3) of the 1984 Act applies to risks of injury on premises by reason of any danger due to the state of the premises or to things done or omitted on them, and the unstable container placed on the land falls squarely within that description."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Occupiers' Liability Act 1984, s 1(3), s 1(4), s 1(5)",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/3/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Occupiers' Liability Act 1957, s 1(2), s 2(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Tort — occupiers' liability: OLA 1957 visitor duty and OLA 1984 non-visitor duty (knowledge, vicinity and reasonable protection)",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-3",
+      "createdAt": "2026-12-03T07:35:46.000Z",
+      "verifiedAt": "2026-12-03T11:32:07.529Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-9",
+          "agent:bharatcode/glm-5.3-flash:verifier-3"
+        ],
+        "lawCheckedAt": "2026-12-03T12:20:00.000Z",
+        "disputesResolved": 0
+      }
+    },
     {
       "schemaVersion": 1,
       "id": "flk2-criminal-law-and-practice-0001",
@@ -63,12 +319,13 @@
       "createdAt": "2026-12-03T06:01:15.482Z",
       "verifiedAt": "2026-12-03T09:22:45.803Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-6",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
           "agent:bharatcode/glm-5.3-flash:verifier-1"
         ],
-        "lawCheckedAt": "2026-12-03T09:14:28.000Z",
+        "lawCheckedAt": "2026-12-03T12:05:00.000Z",
         "disputesResolved": 0
       }
     },
@@ -132,12 +389,13 @@
       "createdAt": "2026-12-03T06:01:15.482Z",
       "verifiedAt": "2026-12-03T09:22:45.808Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-6",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
           "agent:bharatcode/glm-5.3-flash:verifier-1"
         ],
-        "lawCheckedAt": "2026-12-03T09:14:28.000Z",
+        "lawCheckedAt": "2026-12-03T12:05:00.000Z",
         "disputesResolved": 0
       }
     },
@@ -196,12 +454,13 @@
       "createdAt": "2026-12-03T06:00:34.000Z",
       "verifiedAt": "2026-12-03T10:22:55.240Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-6",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
           "agent:bharatcode/glm-5.3-flash:verifier-1"
         ],
-        "lawCheckedAt": "2026-12-03T09:14:28.000Z",
+        "lawCheckedAt": "2026-12-03T10:51:58.224Z",
         "disputesResolved": 0
       }
     },

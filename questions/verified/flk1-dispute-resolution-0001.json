@@ -4,7 +4,9 @@
   "revision": 1,
   "flk": "FLK1",
   "subject": "dispute-resolution",
-  "topics": ["pre-action-protocols-and-limitation"],
+  "topics": [
+    "pre-action-protocols-and-limitation"
+  ],
   "stem": "Your firm is instructed by a warehouse operative who injured his back at work on 1 March 2024 when a forklift struck him. The employer's insurer admits that the forklift was driven carelessly but alleges that the client was partly to blame. The client consulted your firm only last week, and the parties have begun to exchange evidence under the Pre-Action Protocol for Personal Injury Claims. The client asks how long he has to bring his claim and whether following the protocol protects his position. What is the best advice to give him?",
   "options": [
     {
@@ -51,7 +53,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 Dispute Resolution — pre-action protocols, letters of claim and limitation (Limitation Act 1980; Pre-Action Protocol for Personal Injury Claims)",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
-  "createdAt": "2026-12-03T08:05:00.000Z"
+  "createdAt": "2026-12-03T08:05:00.000Z",
+  "verifiedAt": "2026-12-03T11:32:07.516Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-4",
+      "agent:bharatcode/glm-5.3-flash:verifier-9"
+    ],
+    "lawCheckedAt": "2026-12-03T12:20:00.000Z",
+    "disputesResolved": 0
+  }
 }

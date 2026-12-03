@@ -1,31 +1,32 @@
 {
   "schemaVersion": 1,
   "id": "flk1-legal-services-0001",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "legal-services",
   "topics": ["confidentiality-and-disclosure"],
-  "stem": "A solicitor at a high street firm acts for a client who has moved out of the family home. The client is a director of a small construction company and, in the course of taking instructions on a separate employment matter, he told the firm that the client's separation from his former partner began in October 2025. The firm is now instructed by the former partner in ancillary relief proceedings. In her draft statement the former partner says the relationship broke down in March 2026, which would just fall short of the two-year separation the court would require for a divorce without fault. Nothing relevant has yet been sent to the other side. The client has never given consent to any use of the information. What is the best advice to the solicitor?",
+  "stem": "A regional firm acts for the owner of a small haulage business on a dispute with a customer over unpaid invoices. While acting for him on that matter the firm learned, from his own disclosure in a routine asset-and-liability review, that in April 2025 the business was advised by in-house counsel to settle a different claim brought against a rival haulier. The firm has now been asked to act for that rival in fresh proceedings on the same underlying events. The two matters are run by the same partners and the firm has no systems segregating the files. The haulage owner has refused to consent to the firm acting for the rival and refuses to allow any of his information to be used. What is the best advice on whether the firm may accept the new instructions?",
   "options": [
-    { "key": "A", "text": "The information may be used because the former partner is entitled to be told all information material to her case and the true date helps her." },
-    { "key": "B", "text": "The information must be kept confidential and the firm must not use it for the former partner, because disclosure is neither required nor permitted by law and the client has not consented." },
-    { "key": "C", "text": "The information may be disclosed once the firm has told the former partner and the client in writing what it is doing." },
-    { "key": "D", "text": "The information may be disclosed because the duty of confidentiality ends when the retainer on the employment matter ends." }
+    { "key": "A", "text": "The firm may accept, because paragraph 6.4 obliges it to make the rival aware of all material information in the firm's knowledge, which cures any problem with the previous retainer." },
+    { "key": "B", "text": "The firm may accept, because the duty of confidentiality is owed only to current clients of the firm in the matter in which the information was learned, not to the firm as a whole." },
+    { "key": "C", "text": "The firm may accept once it has written to both the owner and the rival setting out what it holds and how it will handle the new matter." },
+    { "key": "D", "text": "The firm must decline, because it holds the owner's confidential information that is material to a matter in which the rival's interest is adverse, there are no effective measures and he has not consented." }
   ],
-  "answer": "B",
-  "reasoning": "Paragraph 6.3 of the SRA Code of Conduct for Solicitors, RELs and RFLs requires a solicitor to keep the affairs of current and former clients confidential unless disclosure is required or permitted by law or the client consents. Paragraph 6.4 is not a permission to pass information to another client: it requires that a solicitor acting for a client makes that client aware of all information material to the matter of which the solicitor has knowledge, subject to four narrow exceptions of national security or the prevention of crime, informed written consent, risk of serious injury, and privileged material seen only by mistake, none of which applies. The separation date is information belonging to the former client, obtained for an unrelated employment matter, which he has not consented to disclose, and no legal obligation compels disclosure. So the firm must not reveal the October 2025 date or act in a way that uses it to defeat the former partner's case. Option A is the closest distractor because it inverts paragraph 6.4: the duty runs to the client the solicitor is acting for, and it cannot override confidentiality owed to another client.",
+  "answer": "D",
+  "reasoning": "Paragraph 6.5 of the SRA Code of Conduct for Solicitors, RELs and RFLs provides: 'You do not act for a client in a matter where that client has an interest adverse to the interest of another current or former client of you or your business or employer, for whom you or your business or employer holds confidential information which is material to that matter, unless: (a) effective measures have been taken which result in there being no real risk of disclosure of the confidential information; or (b) the current or former client ... has given informed consent, given or evidenced in writing, to you acting.' Every element is present. The owner is a current client of the firm. The rival is now seeking to instruct the same firm. The rival's interest in proceedings arising out of the same events is adverse to the owner's. The firm holds the owner's disclosure about the April 2025 settlement, which is material because it bears directly on how the underlying dispute was handled. Neither exception operates: the same partners would run both matters with no segregation, so there are no effective measures giving rise to no real risk of disclosure; and the owner has expressly refused consent, so paragraph 6.5(b) cannot be satisfied. The prohibition is therefore absolute and the firm must decline the new instructions. Paragraph 6.3 is the underlying duty, that you keep the affairs of current and former clients confidential unless disclosure is required or permitted by law or the client consents, but the operative rule here is 6.5, which stops the firm acting at all rather than merely forbidding it to use what it knows. Option A is the closest distractor because paragraph 6.4 does require a solicitor to make the client aware of all information material to the matter of which the solicitor has knowledge; but 6.4 governs what the firm tells its own client and is not a gateway for keeping instructions that 6.5 forbids it to accept.",
   "whyWrong": {
-    "A": "Paragraph 6.4 obliges the solicitor to make the client aware of material information, but this information belongs to another client and is protected by paragraph 6.3, so it cannot be passed on.",
-    "C": "Telling the clients what the firm intends to do does not create a power to disclose; paragraph 6.3 permits disclosure only where required or permitted by law or where the client consents.",
-    "D": "Paragraph 6.3 expressly protects the affairs of former as well as current clients, so confidentiality survives the ending of the retainer and its expiry after that date is irrelevant."
+    "A": "Paragraph 6.4's duty to make a client aware of material information runs to the client already being acted for; it does not licence the firm to accept instructions that paragraph 6.5 prohibits.",
+    "B": "Paragraph 6.3 explicitly covers the affairs of former as well as current clients, and paragraph 6.5 speaks of information held by you or your business or employer, so a duty confined to one fee earner or matter would be too narrow.",
+    "C": "Writing to both parties is not a substitute for the two exceptions in paragraph 6.5, which require either effective measures eliminating any real risk of disclosure or informed consent in writing from the owner."
   },
   "authorities": [
-    { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, paras 6.3 and 6.4 (SRA Standards and Regulations)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" }
+    { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, paras 6.3, 6.4 and 6.5 (SRA Standards and Regulations, current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+    { "type": "guidance", "cite": "SRA guidance, Confidentiality of client information (sections 'Adverse interests and confidential information' and 'Exceptions')", "url": "https://www.sra.org.uk/solicitors/guidance/confidentiality-client-information/" }
   ],
   "lawAsOf": "2026-12-03",
-  "specRef": "FLK1 Legal Services — confidentiality and disclosure (SRA Code of Conduct for Solicitors, RELs and RFLs, paras 6.3-6.4)",
+  "specRef": "FLK1 Legal Services — confidentiality and disclosure (SRA Code of Conduct for Solicitors, RELs and RFLs, paras 6.3-6.5)",
   "difficulty": "standard",
   "status": "pending",
-  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-2",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-6",
   "createdAt": "2026-12-03T08:06:40.000Z"
 }

@@ -1,0 +1,21 @@
+{
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-9",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "checkedAt": "2026-12-03T12:20:00.000Z",
+  "questionId": "flk1-dispute-resolution-0002",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I reached D before reading the key and did the arithmetic myself: damages 48,500 plus interest to judgment 1,200 = 50,900, which beats the 50,000 offer inclusive of interest by 900 (1.8 per cent). Opened the current CPR Part 36 at justice.gov.uk/courts/procedure-rules/civil/rules/part36 (HTTP 200) and read r 36.17(1)-(8) verbatim. r 36.17(1)(b) applies where judgment against the defendant is at least as advantageous to the claimant as the proposals in a claimant's Part 36 offer; r 36.17(2) defines more advantageous for a money claim as better in money terms by any amount however small, with at least as advantageous construed accordingly. Because the offer was expressly inclusive of interest, the comparator is the whole money judgment including interest, and 50,900 exceeds 50,000, so r 36.17(1)(b) is met. r 36.17(4) then requires the court, unless it considers it unjust, to order the four heads D summarises - (a) interest on the sum awarded excluding interest at up to 10 per cent above base rate from expiry of the relevant period, (b) indemnity costs from that date, (c) interest on those costs, and (d) the additional amount capped at 75,000 by r 36.17(4)(d) - and r 36.17(5) lists the injustice factors, with genuineness of the offer at (5)(e) among them and not as a threshold. D is accurate including its 'a judgment of 50,900 including interest'. Option A is wrong: it compares only the 48,500 damages with the offer and ignores the 1,200 judgment interest, contrary to r 36.17(2). Option B is wrong: nothing in Part 36 bars an offer inclusive of interest - r 36.5(4) treats a money offer as inclusive of all interest in any event - and r 36.17(4)(a) awards interest on the awarded sum precisely when the offeror has beaten its own inclusive offer. Option C is wrong: rr 36.17(3)-(4) place no burden on the claimant to prove the offer genuine; (5)(e) is only a circumstance weighed in the injustice assessment, and the stem has already removed genuineness as a live issue by stating the court accepts it was a genuine attempt to settle. Timing: the relevant period under r 36.3(g)(i) and r 36.5(1)(c) is not less than 21 days, and 14 April to 5 May is valid; trial on 20 November is well more than 21 days after the offer, so the r 36.17(7)(c) carve-out does not apply, and r 36.17(7)(a) (withdrawal) and (b) (changed to less advantageous terms) do not apply because the offer was refused. The additional amount is correctly computed on the damages rather than the interest (r 36.17(4)(d)(i) 'the sum awarded'): 10 per cent of 50,900 = 5,090, under the cap. Spec: FLK1 dispute-resolution / settlement-and-part-36 exists and matches; English and Welsh law; advanced difficulty appropriate to the arithmetic. Currency: this is the Part 36 text currently published and in force at 2026-12-03 and today, and no amendment read today changes rr 36.17(2) or (4).",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+  ]
+}

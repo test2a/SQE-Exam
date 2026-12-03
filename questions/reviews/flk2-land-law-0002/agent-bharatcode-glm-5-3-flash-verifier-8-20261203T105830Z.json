@@ -1,0 +1,26 @@
+{
+  "questionId": "flk2-land-law-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-8",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A before reading the marked answer. Opened LRA 2002 s 29 on legislation.gov.uk (via r.jina.ai; returned title 'Land Registration Act 2002') and read s 29(1) and (2)(a)(i)-(iii) verbatim: registration of a registrable disposition for valuable consideration postpones any prior interest whose priority is not protected; protection means registered charge or notice, or falling within a Schedule 3 paragraph, or appearing from the register as excepted. Opened LRA 2002 s 27: s 27(1) makes a transfer registrable; s 27(2)(a) lists 'a transfer'. Opened Sch 3 and read para 2 verbatim: an interest belongs to a person in actual occupation, so far as relating to land of which he is in actual occupation, subject to the exceptions in (a)-(d). She has never lived in the house and has not visited it, so para 2 cannot apply on any reading; the occupation-based exceptions in para 2(b) and (c) are irrelevant because she is not an occupier at all. Opened LPA 1925 s 2 (s 2(1)(ii)) and s 27(2) and confirm the overreaching rule: proceeds of sale or other capital money shall not be paid to or applied by the direction of fewer than two persons as trustees, except where the trustee is a trust corporation. Payment to the son alone therefore did not overreach, so the reasoning's statement of the overreaching point is accurate, and the conclusion correctly rests on s 29 rather than on overreaching. The reasoning also correctly notes s 29(2) protection requires notice or a Sch 3 paragraph, and that s 29(3) prevents a withdrawn notice aiding the interest; nothing in the facts gives her a notice that once existed. Distractors: B is a correct statement of the overreaching rule with a wrong conclusion, which the whyWrong identifies; C is wrong because a purchase-price contribution creates a beneficial interest but is not within any Sch 3 paragraph absent actual occupation, and a bare contribution does not override a registered transfer; D is wrong because s 28/29 priority does not depend on the purchaser's knowledge (knowledge is relevant only inside the Sch 3 para 2(c) exception for an un-obvious occupier, and she was not in occupation). No distractor is merely less good than A; each asserts a distinct legal proposition that is false. lawAsOf 2026-12-03 is today; I found no amendment to LRA 2002 ss 27-29 or Sch 3 para 2, nor to LPA 1925 s 2 or s 27, that bears on the answer, and legislation.gov.uk showed no outstanding effects banner of substance for s 29. Minor drafting point only, not a gate failure: the stem's 'buyer who knew nothing of the arrangement' invites a knowledge-based reading, but option D is wrong precisely because knowledge is not the test and the reasoning explains that; a careless candidate is drawn to D, which is the designed discrimination. Spec: subject land-law and topic registered-land-priority-and-protection both exist in data/taxonomy.json (lines 210, 215) and the rule is on the SQE1 FLK2 land law specification. Approve.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/28",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/27",
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/2",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/27"
+  ],
+  "checkedAt": "2026-12-03T10:58:30.000Z"
+}

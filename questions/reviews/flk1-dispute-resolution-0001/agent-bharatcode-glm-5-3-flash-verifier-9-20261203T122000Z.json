@@ -1,0 +1,23 @@
+{
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-9",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "checkedAt": "2026-12-03T12:20:00.000Z",
+  "questionId": "flk1-dispute-resolution-0001",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I reached C before reading the key. Opened Limitation Act 1980 ss 11 and 33 on legislation.gov.uk via r.jina.ai (page title 'Limitation Act 1980') and the Pre-Action Protocol for Personal Injury Claims at justice.gov.uk/courts/procedure-rules/civil/protocol/prot_pic (HTTP 200). s 11(1) applies to any action for damages for negligence, nuisance or breach of duty whether the duty arises by contract, statute or independently, where the damages include personal injuries; s 11(2) displaces the earlier time limits of the Act; s 11(3)-(4) give three years from accrual or, if later, the date of knowledge. On an accident on 1 March 2024 the s 11(4)(a) period expires at the end of 28 February 2027, so proceedings must be issued before 1 March 2027, which is what C says. The later limb in s 11(4)(b) does not arise because the injury and its cause were known at once, but C states the statutory rule correctly and offers no alternative answer. s 33 does give a discretion to disapply s 11, and the reasoning places it correctly: it is exercised by the court on a claim that has been brought, so it is not a substitute for issuing in time. Para 1.6 of the protocol, read verbatim, recommends three months for the defendant to investigate and respond, acknowledges this may not be possible where the claimant consults a legal representative close to the end of any relevant limitation period, and requires as much notice of intention to issue as is practicable and consideration of extending time for service or a stay - which supports the reasoning and the whyWrong for D. Option A is wrong: s 11(2) displaces the six-year s 2 period for personal injury claims whether the duty is statutory, contractual or common law. Option B is wrong: s 8's twelve years is the period for an action upon a specialty such as a deed; a contract of employment is not a specialty, and s 11 governs this claim in any event. Option D is wrong because neither an admission of liability nor a protocol step stops the statutory clock, and para 1.6 expressly contemplates limitation expiring during protocol steps. Single best answer: no other option states a defensible period or a defensible suspension rule. Spec: FLK1 dispute-resolution / pre-action-protocols-and-limitation exists and matches; English and Welsh law; standard difficulty. Caveat for the author, not a gate failure: an injury of this kind to an employee may in practice fall within the Pre-Action Protocol for Low Value Personal Injury (Employers' Liability and Public Liability) Claims rather than the general PIC Protocol, and the stem does not say which; the point tested (protocol steps do not stop time) is common to both, and para 1.6 of the general protocol is quoted accurately and does the work the question needs. Currency: ss 11 and 33 are in force as published at 2026-12-03; the s 33(1ZA)-(1ZC) overseas armed forces carve-out and the s 11(1A) harassment carve-out do not apply, and nothing since changes the three-year rule.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/11",
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/33",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/protocol/prot_pic"
+  ]
+}

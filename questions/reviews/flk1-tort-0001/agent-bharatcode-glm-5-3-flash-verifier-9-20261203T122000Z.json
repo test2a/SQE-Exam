@@ -1,0 +1,22 @@
+{
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-9",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "checkedAt": "2026-12-03T12:20:00.000Z",
+  "questionId": "flk1-tort-0001",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I reached A before reading the key. Opened Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4 on Find Case Law (caselaw.nationalarchives.gov.uk/uksc/2018/4, HTTP 200) and read the judgment text. Para 21, Lord Reed: the proposition that a Caparo test applies to all claims in negligence, so that a duty is imposed only where the court considers it fair, just and reasonable on the particular facts, is 'mistaken', and that understanding 'mistakes the whole point of Caparo, which was to repudiate the idea that there is a single test which can be applied in all cases', and instead to adopt an approach based on precedent and on development of the law incrementally and by analogy with established authorities. That is exactly the structure the reasoning states (no universal tripartite test; incremental development by analogy; Caparo considerations only in a novel case), and careless electrical work causing foreseeable personal injury to someone who comes into contact with it is an established category, so A is right and B states the approach Robinson rejected. Opened OLA 1957 s 2 on legislation.gov.uk via r.jina.ai (page title 'Occupiers' Liability Act 1957'): s 2(1) imposes the common duty of care on the occupier to all his visitors, and s 2(4)(b) expressly contemplates danger due to faulty execution of work by an independent contractor employed by the occupier, confirming that the statute regulates the occupier's duty and leaves the contractor's own negligence duty intact - so the whyWrong for C is right. Option C fails because the occupier's statutory duty is concurrent with, not a substitute for, the electrician's independent duty, and the claim is against the electrician. Option D fails because contract is neither necessary nor sufficient for a duty in tort. Option B fails because it asserts the universal Caparo weighing that Robinson para 21 denies; it is wrong, not merely less good, because the correct approach on these facts is not to re-weigh the three limbs afresh. Single best answer holds: A alone states the correct approach. Spec: FLK1 tort / negligence-duty-of-care exists and matches; English and Welsh law; standard difficulty appropriate. Currency: Robinson remains the leading Supreme Court authority on the point; I found nothing in the judgment as published on Find Case Law departing from para 21, and nothing after 2026-12-03 changes the answer. Caveat for the author, not a gate failure: the stem does not state whether the driver is a visitor or a trespasser and the whyWrong for C assumes a visitor, but the answer does not turn on it because the electrician's duty is independent of the occupier's either way.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2018/4",
+    "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+  ]
+}

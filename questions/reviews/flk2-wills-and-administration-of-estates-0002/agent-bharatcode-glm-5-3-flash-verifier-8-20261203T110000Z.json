@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-8",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the marked answer, and checked the arithmetic independently. Opened AEA 1925 s 46 on legislation.gov.uk (via r.jina.ai; returned title 'Administration of Estates Act 1925') and read s 46(1)(i) case (2) verbatim: (A) the surviving spouse takes the personal chattels absolutely; (B) the residuary estate other than personal chattels stands charged with a fixed net sum free of death duties and costs, with simple interest from death at the s 46(1A) rate; (C) subject to that charge, one half is held in trust for the spouse absolutely and the other half on the statutory trusts for the issue. That is the post-1 October 2014 form (ITPA 2014), so option B's life-interest scheme is indeed the pre-2014 law. Opened SI 2023/758 (title returned: 'The Administration of Estates Act 1925 (Fixed Net Sum) Order 2023', instrument number 2023 No. 758, 'Family Provision, England And Wales, Intestacy'): article 1 cites it and brings it into force on 26th July 2023; article 2 states the fixed net sum under paragraph (B) of case (2) of the Table in s 46(1)(i) 'is to be £322,000'. The £322,000 figure and the 26 July 2023 start date are therefore confirmed from the operative Order, not from memory, and the Order expressly supersedes the position under SI 2020/33 (£270,000). I found no later Fixed Net Sum Order on legislation.gov.uk (the page remains the only version and in force), so £322,000 is current at lawAsOf 2026-12-03 and today. Checked s 46(1A): the interest rate is 'the Bank of England rate that had effect at the end of the day on which the intestate died' (s 46(5) defines Bank of England rate). The reasoning's phrase 'the interest rate specified under s 46(1A)' is a fair description of that provision and is not misleading. Checked s 55(1)(x) verbatim: 'Personal chattels' means tangible movable property other than property consisting of money or securities for money, or used at death solely or mainly for business purposes, or held at death solely as an investment. The car, furniture, tools and model railway collection are tangible movable property; the tools are not stated to be used solely or mainly for business, and the collection is not stated to be held solely as an investment, so all four qualify, and the £592,000 of cash and investments is excluded. Arithmetic: residue other than chattels £622,000 - £30,000 = £592,000; less the £322,000 fixed net sum = £270,000; one half to the widow £135,000, the other half to the three children £135,000, i.e. £45,000 each. The widow's total is therefore chattels £30,000 + £322,000 + £135,000. Option C states exactly this. Checked s 46(2A): where the spouse survived but died before the end of 28 days beginning with the day of death, s 46 has effect as if the spouse had not survived. The widow survived by three months, so the 28-day rule is satisfied and she takes. Distractors: A is wrong because s 46(1)(i) case (1) gives the spouse the whole estate only where there is no issue, and there are three children; B is wrong because the life interest in half of the residue was the pre-ITPA 2014 scheme and the spouse now takes that half absolutely; D is wrong because the fixed net sum is charged first and only the excess is halved, so there is no equal four-way division. None is merely less good than C. Spec: subject wills-and-administration-of-estates and topic intestacy both exist in data/taxonomy.json (lines 176, 183), and the statutory legacy is on the SQE1 FLK2 wills specification. Approve.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/55",
+    "https://www.legislation.gov.uk/uksi/2023/758/made",
+    "https://www.legislation.gov.uk/uksi/2023/758"
+  ],
+  "checkedAt": "2026-12-03T11:00:00.000Z"
+}
