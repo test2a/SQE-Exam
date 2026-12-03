@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-land-law-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-1",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the marked answer: a beneficial joint tenant severing in equity gives the other joint tenants notice in writing of that desire under the proviso to s 36(2) LPA 1925, and the shares then fall equally because the price was contributed equally with no contrary agreement. Opened s 36 LPA 1925 on legislation.gov.uk (text current to all changes in force on or before 27 November 2026): s 36(2) bars severance of a joint tenancy of a LEGAL estate only, expressly preserves 'the right to sever a joint tenancy in an equitable interest whether or not the legal estate is vested in the joint tenants', and the proviso requires the tenant who desires to sever in equity to 'give to the other joint tenants a notice in writing of such desire or do such other acts or things as would, in the case of personal estate, have been effectual to sever', whereupon 'the land shall be held in trust on terms which would have been requisite for giving effect to the beneficial interests if there had been an actual severance'. Opened Williams v Hensman [1861] EWHC Ch J51 on BAILII (70 ER 862; (1861) 1 J&H 546) and read Page Wood V-C's dictum: 'A joint-tenancy may be severed in three ways' - an act of one tenant operating on his own share, mutual agreement, and 'any course of dealing sufficient to intimate that the interests of all were mutually treated as constituting a tenancy in common'. Opened TOLATA 1996 s 1 (trust of land, no outstanding effects) and s 4 (express trusts for sale become trusts of land with power to postpone sale) - the s 4 reference in the authorities is context rather than load-bearing for the answer, but it is accurately described. Distractors: A is wrong because s 36(2) restricts severance of the legal estate only and registration of joint proprietors cannot freeze a beneficial joint tenancy; B is wrong because sale or mortgage of a share is only the first Williams v Hensman route, mutual agreement and a course of dealing also sever (and in any event s 36(2) does not require market value); D is wrong because a will is ambulatory and revocable, takes effect only on death, and is neither notice to the co-owner nor an act operating on the share, so survivorship defeats it - which is the whole point of the question. The stem is deliberately narrowed (no sale, no notice, no transfer or mortgage, equal contributions, no agreement, no restriction on the proprietorship register) so that s 36(2) notice is unambiguously the route, and the marked answer is the only one that survives. Law current at 2026-12-03 and today: no amendment to s 36(2) or TOLATA ss 1 and 4 changes the answer, and Williams v Hensman remains the leading statement of the three methods of severance. In scope: FLK2 land-law, topic co-ownership-and-severance; severance is core SQE1 land law. Note for the author, not a gate failure: the s 4(1) TOLATA citation is marginally tangential (the trust here holds the flat following severance, s 1(1)(a) being the operative provision), and s 36(2) permits severance by notice 'or ... such other acts or things', so a candidate who read C as the only surviving mechanism could in theory think B describes a Williams v Hensman act - but B's 'only ... and there is no other route open to her at all' wording makes it wrong on its face.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/36",
+    "https://beta.bailii.org/ew/cases/EWHC/Ch/1861/J51.html",
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/1",
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/4"
+  ],
+  "checkedAt": "2026-12-03T06:12:02.468Z"
+}

@@ -1,0 +1,27 @@
+{
+  "questionId": "flk1-business-law-and-practice-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-3",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "Opened CA 2006 ss 170, 175, 177, 239, 180, 252 and 253 on legislation.gov.uk (current revised versions). The answer and reasoning rest on the proposition that s 175(3) excludes only 'a conflict arising in a transaction with the company itself' and that because the seller is the sister's company rather than the director himself, the conflict falls under s 175 and 's 177 does not'. That is the opposite of the statutory text. Section 175(3) reads: 'This duty does not apply to a conflict of interest arising in relation to a transaction or arrangement with the company.' The exclusion is keyed to whether the conflict arises in relation to a transaction or arrangement with the company, not to whether the director is personally the counterparty, and it is not confined to a sole-counterparty case; an undisclosed interest in a company from which the director's company buys timber is precisely a conflict arising in relation to a transaction with the company. So s 175 is excluded here and s 177 is the operative duty: Arun was 'in any way, directly or indirectly, interested in a proposed transaction' (s 177(1)), had to declare the nature and extent of that interest to the other directors before the company entered into it (s 177(4)), could do so at a board meeting or by notice under s 184/185 (s 177(2)), and did not. The breach is of s 177, and no option says so. Option B is also internally wrong on remedies: it says 'only the members' can authorise or ratify. Section 175(4)(b) and (5)(a) let a private company's directors authorise a s 175 conflict, and s 175(6) sets the quorum/voting conditions which Arun breached by chairing and voting; on the authorisation side members are not the only route. On ratification, s 239(4) requires the necessary majority disregarding votes in favour by the director and any member connected with him - the sister is connected by s 252(2)(a) with s 253(2)(e) (parents only; siblings are not family members), so the connected-member point cannot be made out on these facts either. A, C and D are each individually wrong for the right reasons (s 170(1); the s 175(2) immateriality and the failure to declare; the duty being owed to the company so that no remedy is diverted to members), but the marked answer is wrong, so answerCorrect, reasoningSound, distractorsWrong and singleBestAnswer all fail. Currency and scope pass: these sections are current and unamended in any way relevant, and directors-duties-and-powers is on the specification. Suggested fix: either change the facts so the conflict genuinely falls outside s 175(3) (a corporate opportunity exploited by the director personally, or the company contracting with a company in which the director has a personal shareholding and no declaration is made - noting s 175(3) still bites on the transaction if the director is 'interested in' it), or re-base the marked answer on s 177 (and s 182/183 if a post-transaction interest) and repair B's 'only the members' clause. Do not promote.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/170",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/175",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/177",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/180",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/239",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/252",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/253"
+  ],
+  "checkedAt": "2026-12-03T09:28:30.000Z"
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0001",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": ["pre-action-protocols-and-limitation"],
+  "stem": "Your firm is instructed by a warehouse operative who injured his back at work on 1 March 2024 when a forklift struck him. The employer's insurer admits that the forklift was driven carelessly but alleges that the client was partly to blame. The client consulted your firm only last week, and the parties have begun to exchange evidence under the Pre-Action Protocol for Personal Injury Claims. The client asks how long he has to bring his claim and whether following the protocol protects his position. What is the best advice to give him?",
+  "options": [
+    {
+      "key": "A",
+      "text": "He has six years from 1 March 2024 because a claim for a workplace injury is founded on a breach of a statutory duty owed to him, and the protocol's timetable adds nothing to that period."
+    },
+    {
+      "key": "B",
+      "text": "He has twelve years from 1 March 2024 because his contract of employment is a specialty, and the protocol's recommended timetable runs on top of that period."
+    },
+    {
+      "key": "C",
+      "text": "He has three years from 1 March 2024, or from the later date of knowledge, and the protocol does not stop time, so proceedings must be issued before 1 March 2027."
+    },
+    {
+      "key": "D",
+      "text": "He has three years from 1 March 2024, but the insurer's admission of careless driving and the protocol timetable each suspend the running of time until they conclude."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 11(1) of the Limitation Act 1980 applies to any action for damages for negligence or breach of duty where the damages include personal injuries, and section 11(2) expressly displaces the general six-year period in section 2. Section 11(4) sets a period of three years from the date the cause of action accrued or, if later, the date of knowledge of the person injured, and section 14 explains that knowledge by reference to the significant facts about the injury and its attributability to the defendant. The accident was on 1 March 2024, so on these facts the period expires on 1 March 2027 and proceedings must be issued before then; section 33 gives the court a discretion to disapply the limit, but that discretion is exercised after issue and is not a substitute for issuing in time. Nothing in the Pre-Action Protocol for Personal Injury Claims stops or suspends time, and paragraph 1.6 accepts that a defendant may receive less than the recommended three months where the claimant instructs solicitors close to the end of the limitation period, with as much notice of the intention to issue as is practicable. Option D is the closest distractor, because the insurer's admission feels protective, but admissions and protocol steps affect evidence and costs, not the statutory clock.",
+  "whyWrong": {
+    "A": "Section 11(2) of the Limitation Act 1980 disapplies the six-year period in section 2 where the claim includes damages for personal injuries, so the period is three years and not six.",
+    "B": "The twelve-year period in section 8 applies to an action upon a specialty such as a deed; a personal injury claim against an employer falls within section 11 and is governed by its three-year period.",
+    "D": "Neither an admission of liability nor compliance with a pre-action protocol suspends the running of time, and paragraph 1.6 of the protocol itself acknowledges that limitation may expire while the protocol steps are still being taken."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, ss 11(1)-(4), 14 and 33",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/11"
+    },
+    {
+      "type": "guidance",
+      "cite": "Pre-Action Protocol for Personal Injury Claims (CPR), paragraph 1.6",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/protocol/prot_pic"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 7.2 (proceedings are started when the court issues a claim form)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Dispute Resolution — pre-action protocols, letters of claim and limitation (Limitation Act 1980; Pre-Action Protocol for Personal Injury Claims)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+  "createdAt": "2026-12-03T08:05:00.000Z"
+}

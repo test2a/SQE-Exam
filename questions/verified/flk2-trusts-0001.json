@@ -4,13 +4,27 @@
   "revision": 2,
   "flk": "FLK2",
   "subject": "trusts",
-  "topics": ["creation-and-three-certainties"],
+  "topics": [
+    "creation-and-three-certainties"
+  ],
   "stem": "A testator's will left the whole of his residuary estate to his brother absolutely. A later clause said: 'I have full confidence that my brother will, when he has no children of his own, leave the bulk of what remains to my three nieces equally.' The testator died without ever having children of his own, and the brother also died without children. The residuary estate now stands at a known figure and the three nieces are all living and identified. The executors accept that the testator meant to impose a binding obligation on the brother rather than merely to express a wish, and the will contains no definition of what 'the bulk' means. The nieces argue that the trust over part of the residue is effective. The brother's estate argues that it is not. Which statement best describes the position in law?",
   "options": [
-    { "key": "A", "text": "The trust is void because the words of confidence are merely precatory and the testator did not intend to create a binding trust at all." },
-    { "key": "B", "text": "The trust is void because the subject matter is not described with sufficient certainty, so the brother took the whole residue." },
-    { "key": "C", "text": "The trust is void because the three nieces are a description of objects too uncertain to be enforced, since only named individuals can take." },
-    { "key": "D", "text": "The trust is valid because the residue is a known and certain figure, and the court will fix the amount by supplying a reasonable proportion." }
+    {
+      "key": "A",
+      "text": "The trust is void because the words of confidence are merely precatory and the testator did not intend to create a binding trust at all."
+    },
+    {
+      "key": "B",
+      "text": "The trust is void because the subject matter is not described with sufficient certainty, so the brother took the whole residue."
+    },
+    {
+      "key": "C",
+      "text": "The trust is void because the three nieces are a description of objects too uncertain to be enforced, since only named individuals can take."
+    },
+    {
+      "key": "D",
+      "text": "The trust is valid because the residue is a known and certain figure, and the court will fix the amount by supplying a reasonable proportion."
+    }
   ],
   "answer": "B",
   "reasoning": "A trust needs certainty of intention, of subject matter and of objects, and each must be satisfied if the trust is to bind the property. In Palmer v Simmonds Sir R T Kindersley V-C treated the words 'as I have full confidence in him' as sufficient to create a trust, so intention was not the problem. He then held the trust bad because the subject was described as 'the bulk of my said residuary estate', a term which in its popular sense means not the whole but the greater part, and which therefore did not designate a definite, clear, certain part of the estate. He concluded that no trust was created and the trustee took absolutely. That reasoning applies directly here: the executors have conceded the necessary intention, the three nieces are identified, and the only defect is that 'the bulk of what remains' does not fix how much of the known residue is charged. Because the disposition was to the brother absolutely, the failure of the trust on the one part does not send it to the nieces by intestacy; the brother's estate keeps the whole residue. Option D is the closest distractor, and it fails because knowing the size of the fund tells you nothing about which fraction 'the bulk' denotes; Palmer shows the court will not choose between the possible meanings of a phrase that fixes no definite part.",
@@ -20,12 +34,26 @@
     "D": "A known total does not supply an unknown fraction. The size of the residue is agreed, but 'the bulk' still does not tell the court which part of it was charged, so nothing can be quantified."
   },
   "authorities": [
-    { "type": "case", "cite": "Palmer v Simmonds (1854) 2 Drew 221; 61 ER 704", "url": "https://trusts.it/admincp/UploadedPDF/201012061140220.jEngPalmer.pdf" }
+    {
+      "type": "case",
+      "cite": "Palmer v Simmonds (1854) 2 Drew 221; 61 ER 704",
+      "url": "https://trusts.it/admincp/UploadedPDF/201012061140220.jEngPalmer.pdf"
+    }
   ],
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Trusts — creation of trusts and the three certainties",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/glm-5.3-flash:author-2",
-  "createdAt": "2026-12-03T06:01:15.482Z"
+  "createdAt": "2026-12-03T06:01:15.482Z",
+  "verifiedAt": "2026-12-03T10:22:55.248Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-2",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-2"
+    ],
+    "lawCheckedAt": "2026-12-03T09:23:09.000Z",
+    "disputesResolved": 0
+  }
 }

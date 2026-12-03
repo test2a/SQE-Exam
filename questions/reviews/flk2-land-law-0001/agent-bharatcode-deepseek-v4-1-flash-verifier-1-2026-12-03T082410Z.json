@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-land-law-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the marked answer. Opened LPA 1925 s 36 on legislation.gov.uk (update status shown: up to date with all changes in force on or before 27 November 2026). Section 36(2) bars severance of a joint tenancy of a legal estate but expressly preserves the right to sever a joint tenancy in an equitable interest, and the proviso lets a beneficial joint tenant who desires to sever give the other joint tenants notice in writing of that desire, or do other acts effectual to sever personal estate, after which the land is held in trust on the terms needed to give effect to the severed interests. Opened TOLATA 1996 s 1 (meaning of trust of land) and s 4. Williams v Hensman could not be opened: bailii.org and beta.bailii.org return a bot challenge (403 at beta, Anubis 500 via the text proxy) and Find Case Law, which starts in 2003, has no 1861 report. I therefore confirmed Williams v Hensman from an opened primary court source: Hodgson v Hodgson [2026] EWHC 922 (Ch) at [88](1) restates the three severance routes (act operating on own share, mutual agreement, course of dealing) and cites Williams v Hensman (1861) 1 J & Hem 546 at 557, and Heslop v Heslop [2023] EWHC 544 (Ch) at [438] cites the same page for severance by alienation. Hodgson at [88](2) also holds, citing Carr v Isard, that the operation of a will cannot effect a severance. On equal contributions with no contrary agreement the beneficial interests are equal, so notice severs into equal tenancies in common and destroys survivorship, which is option C. A is wrong because s 36(2) bars severance only of the legal estate; the beneficial joint tenancy remains severable whatever the register says. B is wrong because sale to a third party is only one of the Williams v Hensman routes, and notice under s 36(2) is an express statutory route. D is wrong because a will is revocable, takes effect on death, and is not notice to the co-owner nor an inter vivos act operating on the share, so survivorship defeats it. The stem's facts (no restriction, no prior notice, sale, transfer or mortgage) remove any question of a severance already having occurred, so only C is defensible. Caveat for the author, not a gate failure: the authorities list cites the beta.bailii.org URL for Williams v Hensman, which is behind a bot challenge, and the reasoning mentions mutual agreement and a course of dealing without naming a page of the report. Law current at lawAsOf 2026-12-03 and today; LPA s 36 and TOLATA are unamended in any way that affects the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/36",
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/1",
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/4",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2026/922",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2023/544"
+  ],
+  "checkedAt": "2026-12-03T08:24:10.000Z"
+}

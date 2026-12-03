@@ -356,10 +356,10 @@ export function latestReviewsFor(question, reviews) {
     const key = String(entry.review.reviewer).toLowerCase()
     const previous = byReviewer.get(key)
     if (!previous || Date.parse(entry.review.checkedAt) >= Date.parse(previous.review.checkedAt)) {
-      byReviewer.set(key, entry.review)
+      byReviewer.set(key, entry)
     }
   }
-  return [...byReviewer.values()]
+  return [...byReviewer.values()].map((entry) => entry.review)
 }
 
 export function assessQuestion(question, allReviews, allDisputes) {

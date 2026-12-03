@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-contract-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-3",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached C before reading the marked answer: the breach relied on is the botched first service visit under the express servicing obligation, not the description of the machine, and eight days of lost production inside a twelve-month contract on a mixer that then ran without difficulty is not a repudiation. Sources opened: SOGA 1979 s 11 (revised version on legislation.gov.uk, no outstanding effects), s 14 (s 14(6) expressly: on a UK-wide basis the s 14(2) and (3) implied terms are conditions), s 15A (inserted 3.1.1995 by the Sale and Supply of Goods Act 1994; text confirmed as 'so slight that it would be unreasonable for him to reject'; s 15A(2) subject to contrary intention; s 15A(3) burden on seller), and s 35A to check what s 11(4) is subject to (it is only the partial-rejection rule, so s 11(4) is correctly stated). Hong Kong Fir opened at beta.bailii.org ([1961] EWCA Civ 7, 20 December 1961; the report header itself cross-cites [1962] 2 QB 26, so the question's citation is sound). The judgment supports exactly what the reasoning attributes to it: Diplock LJ's passage says that of complex undertakings 'all that can be predicated is that some breaches will and others will not give rise to an event which will deprive the party not in default of substantially the whole benefit which it was intended that he should obtain from the contract', and that the consequences then 'depend upon the nature of the event to which the breach gives rise'. That is the innominate-term doctrine and the deprivation-of-substantial-benefit test as stated. Option A fails independently on the facts (the breach relied on is of the express servicing obligation, not the s 13 description) and, even if it were the description term, s 15A would convert it to a warranty because the eight-day disruption is slight against a year's trouble-free running; the whyWrong for A correctly cites s 15A and not s 11(4). Option D is doubly wrong: the servicing obligation is an express stipulation with no statutory condition status, and s 11(4)/s 35 acceptance converts a condition into a warranty but leaves damages intact. Option B invents a cure requirement, which neither SOGA nor Hong Kong Fir imposes. Topic check: re-filed under terms-conditions-and-warranties ('Conditions, warranties and innominate terms, and the right to terminate'), which is precisely what the question tests via s 11(3), s 14(6), s 15A and Hong Kong Fir. Currency: s 15A as amended 1.10.2015 is the version in force at 2026-12-03 and today; the Consumer Rights Act 2015 carve-outs (s 11(4A), s 14(9), s 15A(5)) do not apply because the buyer is a bakery, not a consumer. Hong Kong Fir remains the leading authority and has not been overruled. Caveat, not a gate failure: an examinee might reason from s 14(6) that the description/'full working order' term is a condition and therefore rejectable, but s 15A is exactly the provision that answers that route, so the distractor is wrong rather than defensible. No amendment after lawAsOf changes the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/11",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/14",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/15A",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/35A",
+    "https://beta.bailii.org/ew/cases/EWCA/Civ/1961/7.html"
+  ],
+  "checkedAt": "2026-12-03T09:25:04.000Z"
+}

@@ -64,7 +64,7 @@ for (const entry of reviews) {
     warnings.push('another review by this reviewer targets the same revision; the latest one counts')
   }
   reviewGroups.set(key, true)
-  report(`questions/reviews/${path.basename(entry.file)}`, errors, warnings)
+  report(entry.file, errors, warnings)
 }
 
 for (const entry of disputes) {

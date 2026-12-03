@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-2",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the key: every limb of s 9 is satisfied on the facts, so B. I opened Wills Act 1837 s 9 on legislation.gov.uk through the r.jina.ai text proxy (returned title 'Wills Act 1837', final URL ukpga/Will4and1Vict/7/26/section/9, so the page matches the citation) and read the operative text: (a) in writing and signed by the testator; (b) it appears the testator intended by the signature to give effect to the will; (c) the signature is made or acknowledged in the presence of two or more witnesses present at the same time; (d) each witness attests and signs, or acknowledges his signature, in the presence of the testator (but not necessarily in the presence of any other witness); and the closing words 'but no form of attestation shall be necessary'. I also opened Administration of Justice Act 1982 s 17, which is the substitution provision and reproduces the same four limbs, confirming the current text is the post-1982 version. The page carries s 9(2), the temporary video-conference deeming provision for wills made between 31 January 2020 and 31 January 2024; it has no application to a will signed in the office today and changes nothing at lawAsOf 2026-12-03. Applying the section: writing; full-name signature at the foot of the last page; capacity and knowledge and approval are conceded so s 9(1)(b) is met; she signed while both witnesses were in the room and remained there throughout, satisfying the 'present at the same time' requirement in s 9(1)(c); each then signed in her presence, satisfying s 9(1)(d). The absence of an attestation clause is expressly irrelevant. Distractors, each wrong for a precise reason: A asserts invalidity from the missing attestation clause, but the last sentence of s 9 abolishes any need for one, and the clause is only evidential support for the presumption of due execution; C asserts a need for the witnesses to acknowledge their signatures in each other's presence, but s 9(1)(d) requires presence before the testator only and expressly says 'not necessarily in the presence of any other witness', and in any event both actually signed rather than acknowledged; D reverses the statutory sequence, since s 9(1)(c) requires the testator to sign or acknowledge first in the presence of both witnesses, with attestation and signature by each witness following. None of the three is merely weaker than B: each asserts a distinct false ground of invalidity that is negated by a specific word of the section, so only B is defensible and singleBestAnswer passes. The reasoning quotes each limb accurately, applies it to these facts without a gap, and correctly identifies A as the nearest distractor. Spec: data/taxonomy.json has FLK2 subject wills-and-administration-of-estates with topic will-validity-and-formalities, and s 9 formalities are squarely within the SQE1 FLK2 wills syllabus; English and Welsh law. Difficulty 'foundation' fits. No caveat material.",
+  "citations": [
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1837/26/section/9",
+    "https://www.legislation.gov.uk/ukpga/1837/26/section/9",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1982/53/section/17"
+  ],
+  "checkedAt": "2026-12-03T09:23:09.000Z"
+}

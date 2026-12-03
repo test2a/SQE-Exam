@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "constitutional-and-administrative-law-and-eu-law",
+  "topics": ["human-rights-act-and-echr"],
+  "stem": "A local authority has refused a woman's application for a tenancy of a council flat. The decision was taken last month under regulations made by a government minister under powers contained in an Act of Parliament. The regulations require applicants to have lived in the borough for at least five years, and she has lived there for four years and eleven months. She alleges that the rule interferes with her right to respect for her private and family life under Article 8 of the Convention. She has asked a solicitor whether she can challenge the regulation itself, as well as the decision made under it, and what difference a Convention argument would make for her personally. Which course of action is best?",
+  "options": [
+    { "key": "A", "text": "Advise that, under section 3 of the Human Rights Act 1998, the High Court must read the five-year rule so far as possible compatibly with Article 8, and may quash the regulation; section 7 permits her to rely on Article 8 as its victim." },
+    { "key": "B", "text": "Advise that only a declaration of incompatibility is available, and that under section 4 the regulation would cease to have effect, allowing her application to be reconsidered under the earlier rules." },
+    { "key": "C", "text": "Advise that she has no case because Article 8 does not apply to the allocation of social housing, which is an economic entitlement rather than a private or family matter." },
+    { "key": "D", "text": "Advise that, because sections 3 and 4 of the Human Rights Act 1998 apply to primary legislation only, she must ask the council to change its own policy rather than challenge the regulations in court." }
+  ],
+  "answer": "A",
+  "reasoning": "Section 3 of the Human Rights Act 1998 requires that, so far as it is possible to do so, primary and subordinate legislation be read and given effect in a way compatible with Convention rights, and section 3(2)(a) confirms that it applies to legislation whenever enacted. The five-year residency rule is subordinate legislation made by a minister, so it falls squarely within section 3, and the court may read the rule down or otherwise construe it compatibly with Article 8; if it cannot, a declaration of incompatibility is available under section 4. Section 7(1) allows a person who is or would be a victim of a public authority's unlawful act to bring proceedings under the Act or rely on the right in any proceedings, and section 7(7) links victim status to Article 34 of the Convention, which she plainly satisfies as the disappointed applicant. Option B is the closest distractor: section 4(6)(a) provides that a declaration of incompatibility does not affect the validity, continuing operation or enforcement of the provision, so it would not strike the rule down.",
+  "whyWrong": {
+    "B": "Section 4 is a last resort where section 3 interpretation is impossible, and section 4(6)(a) expressly states that a declaration does not affect the validity, continuing operation or enforcement of the provision.",
+    "C": "Allocation of social housing engages Article 8, and in any event the eligibility rule under which the decision was taken cannot be immunised by calling the housing entitlement economic rather than private.",
+    "D": "Sections 3(2)(a) and 4(3) make clear that both apply to subordinate legislation made under primary legislation, so the regulations can be read compatibly or declared incompatible by a court."
+  },
+  "authorities": [
+    { "type": "statute", "cite": "Human Rights Act 1998, s 3 (interpretation of legislation)", "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/3" },
+    { "type": "statute", "cite": "Human Rights Act 1998, s 4 (declaration of incompatibility)", "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4" },
+    { "type": "statute", "cite": "Human Rights Act 1998, s 7 (proceedings)", "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/7" },
+    { "type": "statute", "cite": "European Convention on Human Rights, Article 8 and Article 34 (as scheduled to the Human Rights Act 1998)", "url": "https://www.echr.coe.int/documents/d/echr/Convention_ENG" }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Constitutional and Administrative Law and EU Law — the Human Rights Act 1998 and the ECHR",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-2",
+  "createdAt": "2026-12-03T08:06:40.000Z"
+}

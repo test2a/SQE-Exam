@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0002",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": ["terms-conditions-and-warranties"],
+  "stem": "A commercial client, a bakery, bought a second-hand industrial dough mixer from a catering equipment dealer for £18,000. The written contract described the machine as being in full working order, and the dealer agreed in the same contract to service it and to supply replacement parts for twelve months. The mixer broke down after six weeks because the dealer's own service engineer had failed to reconnect a valve during the first service visit. The repair took eight working days. The bakery had no spare machine, cancelled three orders and lost custom, but after the repair the mixer ran without difficulty for the rest of the year. Your client insists that the breakdown was so serious that it can cancel the contract, return the mixer and recover the price. Which statement best describes your client's position under the Sale of Goods Act 1979?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The client may reject the mixer because the description in the written contract is a condition, so any breach of it entitles the client to treat the contract as at an end."
+    },
+    {
+      "key": "B",
+      "text": "The client may reject the mixer only if it first allows the dealer a further reasonable time to supply a replacement under the service obligation."
+    },
+    {
+      "key": "C",
+      "text": "The client is entitled to damages for the cancelled orders and lost custom, but it cannot reject the mixer, because the consequences of this breach did not deprive it of substantially the whole benefit of the contract."
+    },
+    {
+      "key": "D",
+      "text": "The client may reject the mixer because the service obligation was a condition, and acceptance of the goods after delivery has already extinguished any right to damages for its breach."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 11(3) of the Sale of Goods Act 1979 makes the classification of a stipulation depend on the construction of the contract, and section 14(6) provides that the terms implied by sections 14(2) and 14(3) are conditions. Where a term is a condition, breach entitles the buyer to treat the contract as repudiated; where it is a warranty, breach sounds only in damages. Hong Kong Fir Shipping v Kawasaki Kisen Kaisha [1962] 2 QB 26 adds a third category: the innominate term, where the right to terminate depends on whether the breach deprives the innocent party of substantially the whole benefit of the contract. An express promise to service and supply parts is not declared a condition by statute. Here the consequences were eight days of lost production inside a twelve-month contract with a machine that then ran without difficulty, so the breach was serious enough to found a damages claim but not to justify rejection. Option A is the closest distractor: it correctly labels the statutory description term a condition, but section 15A then withholds rejection where the breach is so slight that rejection would be unreasonable.",
+  "whyWrong": {
+    "A": "Section 15A of the Sale of Goods Act 1979, inserted by the Sale and Supply of Goods Act 1994, provides that where the breach of a term implied by section 13, 14 or 15 is so slight that rejection would be unreasonable, the breach is not treated as a breach of condition but may be treated as a breach of warranty; eight days of disruption against a year of trouble-free use is that case.",
+    "B": "There is no rule requiring a buyer to allow the seller a further opportunity to cure before rejecting; the statutory question is whether the breach was repudiatory, and section 15A can also cut down the right to reject even where it would otherwise exist.",
+    "D": "Acceptance of the goods under section 11(4) converts a breach of condition into a breach of warranty but does not extinguish the right to damages, which is the only remedy open on these facts in any event."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Sale of Goods Act 1979, s 11(3), s 14(6)",
+      "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/11"
+    },
+    {
+      "type": "statute",
+      "cite": "Sale of Goods Act 1979, s 15A",
+      "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/15A"
+    },
+    {
+      "type": "case",
+      "cite": "Hong Kong Fir Shipping Co Ltd v Kawasaki Kisen Kaisha Ltd [1962] 2 QB 26",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1961/7.html"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract — terms: conditions, warranties and innominate terms; remedies for breach (SOGA 1979 ss 11, 14, 15A)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-3",
+  "createdAt": "2026-12-03T07:35:46.000Z"
+}

@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-dispute-resolution-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-3",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened the current CPR Part 36 text at justice.gov.uk/courts/procedure-rules/civil/rules/part36 and read rr 36.5, 36.13-36.17 verbatim. Did the arithmetic myself: judgment 48,500 plus interest to judgment 1,200 = 50,900, which is 900 (1.8 per cent) better than the 50,000 offer, and r 36.17(2) makes 'more advantageous' mean 'better in money terms by any amount, however small', with 'at least as advantageous' construed accordingly. So r 36.17(1)(b) is satisfied and the whole comparison does include the interest component; the offer being expressed as inclusive of interest makes that component part of the comparator, not a disqualification. Checked the prescribed percentages in r 36.17(4)(d) as they actually stand: 10 per cent of the amount awarded up to 500,000, and 10 per cent of the first 500,000 plus (subject to the 75,000 limit) 5 per cent of any excess above 500,000. A 50,900 award falls wholly in the first band, so the additional amount is 10 per cent of 50,900 = 5,090, well under the cap; the question only cites the cap, not the percentages, and the cap is correctly stated as 75,000. Confirmed the r 36.17(4) commands: (a) interest on the sum awarded excluding interest at not more than 10 per cent above base rate from the date the relevant period expired (5 May); (b) indemnity costs from that date; (c) interest on those costs at not more than 10 per cent above base rate; and (d) the additional amount, which the question correctly computes on the damages rather than on the interest. The relevant period is consistent with r 36.3(g)(i) and r 36.5(1)(c): an offer served 14 April with the period expiring 5 May is a valid not-less-than-21-day period, and trial on 20 November is plainly more than 21 days later, so the r 36.17(7)(c) carve-out is not engaged and r 36.17(7)(a) (withdrawal) does not apply because the offer was refused, not withdrawn. Option D is right: the orders must be made unless the court considers it unjust (r 36.17(4) opening words), and r 36.17(1)(b) is met on the figures. Option A is wrong because it compares only the 48,500 damages with the offer and ignores the 1,200 judgment interest, contrary to r 36.17(2). Option B is wrong because nothing in rr 36.5-36.17 bars an offer inclusive of interest (r 36.5(4) treats money offers as inclusive of interest in any event) and the threshold in r 36.17(1)(b) is a money-terms comparison. Option C is wrong because r 36.17(4) places no burden on the claimant to prove genuineness; genuineness is only one of the r 36.17(5) circumstances in deciding whether an order would be unjust, and the stem has removed it as a live point by stating the court accepts the offer was a genuine attempt to settle. Considered whether the 'genuine attempt to settle' fact could make the orders optional so that D overstates 'must be made': it cannot, because r 36.17(4) is mandatory subject only to injustice and r 36.17(5)(e) is a factor in that assessment, so D remains the single best answer; the reasoning reflects that precisely. Currency: Part 36 as published is the current version applying at 2026-12-03 and today; nothing since changes rr 36.17(2) or (4), including the additional-amount cap, which remains 75,000. Topic settlement-and-part-36 ('Settlement, Part 36 offers and consent orders') is on point.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+  ],
+  "checkedAt": "2026-12-03T09:25:04.000Z"
+}

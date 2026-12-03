@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-dispute-resolution-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-4",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I reached C myself before reading the key. Opened Limitation Act 1980 s 11 on legislation.gov.uk via r.jina.ai (page title 'Limitation Act 1980', URL .../ukpga/1980/58/section/11; the site states s 11 is up to date with changes in force on or before 27 November 2026). Text confirmed: s 11(1) applies to any action for damages for negligence, nuisance or breach of duty (whether by contract, statute or independently) where the damages include personal injuries; s 11(2) excludes the earlier time limits; s 11(3)-(4) set three years from the date of accrual or, if later, the date of knowledge. Opened s 14 (date of knowledge: significance, attributability, identity of defendant; s 14(2) significance test; s 14(3) constructive knowledge) and s 33 (equitable discretion to disapply, in force, with the s 33(1ZA)-(1ZC) overseas armed forces carve-outs which do not touch this claim). Arithmetic: accident 1 March 2024, so three years under s 11(4)(a) expires at the end of 28 February 2027, and proceedings must be issued on or before that date; that is the same as 'before 1 March 2027', which is what option C says. The later limb under s 11(4)(b) does not arise on these facts (injury and cause were known immediately; the client's delay in consulting solicitors is irrelevant to date of knowledge - knowledge is of facts, not of legal advice), but the option's 'or from the later date of knowledge' is a correct statement of the statutory rule and not a second answer. Opened the Pre-Action Protocol for Personal Injury Claims at justice.gov.uk (protocol/prot_pic, page 'Updated: Friday, 22 March 2024'): para 1.6 recommends a defendant be given three months to investigate and respond, says this may not be possible where the claimant only consults a legal representative close to the end of limitation, and requires as much notice of intention to issue as is practicable plus consideration of extending time for service or a stay. The reasoning places this correctly: the three-month recommendation is a protocol expectation, not a suspension. Opened CPR r 7.2 (part07, 'Updated: Monday, 11 March 2024'): proceedings are started when the court issues the claim form, which supports the reasoning's point that s 33 discretion is exercised on an issued claim, so a late claimant still needs to issue to engage it. Distractors: A fails because s 11(2) displaces the six-year s 2 period for personal injury claims, whether the duty is statutory or otherwise; B fails because s 8's twelve years applies to actions on a specialty (a deed), and a contract of employment is not a specialty, so s 8 is inapplicable in principle as well as displaced by s 11; D fails because neither an admission of liability nor a protocol step stops the clock (Limiitation Act 1980 has no such provision, and para 1.6 expressly contemplates limitation expiring during protocol steps). specInScope: taxonomy FLK1 / dispute-resolution / pre-action-protocols-and-limitation exists and matches; English and Welsh law; standard difficulty. One caveat for the author, not a gate failure: on the facts the claim looks likely to fall within the Pre-Action Protocol for Low Value Personal Injury (Employers' Liability and Public Liability) Claims rather than the general PIC Protocol, and the stem's reference to 'the Pre-Action Protocol for Personal Injury Claims' is loose; but the point tested (protocol steps do not stop time) is common to both, and the limitation answer is unaffected. Law current at 2026-12-03.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/11",
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/14",
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/33",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/protocol/prot_pic",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+  ],
+  "checkedAt": "2026-12-03T09:20:56.000Z"
+}

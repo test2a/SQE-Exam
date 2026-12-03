@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-property-practice-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D before reading the marked answer. Opened the Law Society page for the Standard Conditions of Sale (5th edition, 2018 revision) and downloaded the specimen PDF it links, then read the conditions in the PDF text. Condition 6.8.2 reads: the parties are to complete within ten working days of giving a notice to complete, excluding the day on which the notice is given, and for that purpose time is of the essence. Condition 6.8.1 permits a party who is ready, able and willing to complete to give the notice at any time after the time applicable under 6.1.2 on completion date; the stem accepts the seller is ready, able and willing and the buyer is in default, so the notice is available. Condition 6.1.1 confirms the twenty working day default and that time is not of the essence unless a notice has been served. Condition 7.4.2 confirms the seller may rescind only if the buyer fails to comply with the notice, and on rescission may forfeit and keep the deposit. Distractor A fails on both limbs: the measure is ten working days, not calendar days, and service itself makes time of the essence, not a later court application. B confuses the 6.1.1 default period with the notice period and invents a second notice. C fails because rescission does not follow on service, is the seller's remedy after non-compliance rather than either party's, and the deposit is forfeitable rather than returned in full. D reproduces 6.8.2. Reasoning is accurate and cites the correct conditions; 'working day' is defined in the conditions (Monday to Friday, not a bank holiday), so ten working days is unambiguous. The Law Society page, printed 03/12/2026, still identifies the 5th edition 2018 revision as the current edition, so no newer edition changes the answer. Law current at lawAsOf 2026-12-03 and today.",
+  "citations": [
+    "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale",
+    "https://tls-sc104-prd-glo-fde-01-duatf0eka4hpcxe6.a03.azurefd.net/-/media/files/topics/property/specimen-standard-conditions-of-sale-residential-property-2018.pdf?rev=36b3e84aea024ecbbfedefc01ec9d129"
+  ],
+  "checkedAt": "2026-12-03T08:22:20.000Z"
+}

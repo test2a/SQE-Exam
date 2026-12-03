@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0002",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": ["occupiers-liability"],
+  "stem": "A client runs an outdoor activity centre through a company. The company's manager knew that last winter's storms had shifted a heavy steel storage container at the far edge of the centre's land, so that it overhung a public footpath crossing the site, and that local people used the path as a short cut late at night. Nothing was done to prop up the container, fence it off or warn anyone. A local man, who used the short cut and had twice climbed on the container himself, was walking the path at night, caught his foot on a concealed stub of a fence post, fell against the container and broke his leg. He had no permission to be on the site. The client accepts that the manager knew the container was unstable and that people came along the path, but tells you that a hand-painted sign saying keep out would have discharged any responsibility. Which statement best describes the company's position under the Occupiers' Liability Acts 1957 and 1984?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The 1957 Act applies, and the company is liable because the common duty of care requires an occupier to make premises reasonably safe for anyone who in fact comes onto the land."
+    },
+    {
+      "key": "B",
+      "text": "The 1984 Act applies, and liability turns on whether a warning or other step would have been enough; a sign that said only keep out would not have made him reasonably safe from an unstable container, so a reasonable-duty case survives."
+    },
+    {
+      "key": "C",
+      "text": "The 1984 Act applies, and because the company knew of the danger and of his likely presence it owes an absolute duty to make the site safe, so the claim succeeds without further enquiry."
+    },
+    {
+      "key": "D",
+      "text": "Neither Act applies because the injury began with a concealed fence post stub, and dangers from the state of the land are outside the statutory occupiers' liability regime."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 1(3) of the Occupiers' Liability Act 1984 governs a person who is not a visitor for the purposes of section 2 of the 1957 Act, which is his position as a user of the footpath with no permission from the company; the 1957 Act's common duty of care and its section 2(2) standard do not apply to him. Section 1(3) creates a duty only where the occupier is aware of the danger or has reasonable grounds to believe it exists, knows or has reasonable grounds to believe that the other is in the vicinity or may come into it, and the risk is one against which in all the circumstances he may reasonably be expected to offer some protection. The first two limbs are satisfied on these facts: the manager knew the container was unstable and knew people used the path. Where the duty arises, section 1(4) requires such care as is reasonable, and section 1(5) allows it to be discharged in an appropriate case by a reasonable warning or by discouraging entry. That is why B is right and why the client's confidence about a sign is misplaced: a bare keep out sign neither identifies the container as the danger nor makes him reasonably safe from it, so the reasonableness question is live rather than answered. Option C is the closest distractor, since it selects the correct Act but misstates the standard of care.",
+  "whyWrong": {
+    "A": "Section 1(2) of the Occupiers' Liability Act 1957 confines the common duty of care to persons who are the occupier's visitors, and section 1(1) of the 1984 Act replaces the common law rules for those who are not; the claimant had no permission to be on the site.",
+    "C": "Section 1(4) of the 1984 Act requires only such care as is reasonable in all the circumstances, and section 1(5) allows that duty to be discharged by a reasonable warning or by discouraging entry, so there is no absolute duty to make the premises safe.",
+    "D": "Section 1(3) of the 1984 Act applies to risks of injury on premises by reason of any danger due to the state of the premises or to things done or omitted on them, and the unstable container placed on the land falls squarely within that description."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Occupiers' Liability Act 1984, s 1(3), s 1(4), s 1(5)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/3/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Occupiers' Liability Act 1957, s 1(2), s 2(2)",
+      "url": "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Tort — occupiers' liability: OLA 1957 visitor duty and OLA 1984 non-visitor duty (knowledge, vicinity and reasonable protection)",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-3",
+  "createdAt": "2026-12-03T07:35:46.000Z"
+}

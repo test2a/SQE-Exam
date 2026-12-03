@@ -4,13 +4,27 @@
   "revision": 1,
   "flk": "FLK2",
   "subject": "criminal-law-and-practice",
-  "topics": ["homicide-murder"],
+  "topics": [
+    "homicide-murder"
+  ],
   "stem": "A man who runs a small haulage business discovers that a rival has been undercutting him and has taken his largest customer. He takes a loaded shotgun from his office safe, drives to the rival's yard, walks up to the rival at close range, points the gun at his chest and fires. The rival dies at the scene. The man admits in interview that he was furious and wanted to put the rival out of business for good, but he insists he did not want anyone to die that day and was not thinking about the consequences. In evidence it is accepted that death was a virtual certainty once the gun was fired at that range and that the man must have appreciated this. He has no defence of loss of control, diminished responsibility or self-defence. On a charge of murder, what is the position at common law on the mental element?",
   "options": [
-    { "key": "A", "text": "He cannot be convicted of murder because he did not desire the death of the rival, and murder requires a desire to kill." },
-    { "key": "B", "text": "He cannot be convicted of murder because the only evidence of his state of mind relates to his commercial motive, which is a matter for sentence and not for the issue of intention." },
-    { "key": "C", "text": "He can be convicted of murder only if the prosecution prove that death was the natural and probable consequence of his act, whatever he foresaw." },
-    { "key": "D", "text": "He can be convicted of murder because an intention to kill or to cause really serious bodily harm may be found from his appreciation of virtual certainty." }
+    {
+      "key": "A",
+      "text": "He cannot be convicted of murder because he did not desire the death of the rival, and murder requires a desire to kill."
+    },
+    {
+      "key": "B",
+      "text": "He cannot be convicted of murder because the only evidence of his state of mind relates to his commercial motive, which is a matter for sentence and not for the issue of intention."
+    },
+    {
+      "key": "C",
+      "text": "He can be convicted of murder only if the prosecution prove that death was the natural and probable consequence of his act, whatever he foresaw."
+    },
+    {
+      "key": "D",
+      "text": "He can be convicted of murder because an intention to kill or to cause really serious bodily harm may be found from his appreciation of virtual certainty."
+    }
   ],
   "answer": "D",
   "reasoning": "The mens rea of murder is malice aforethought, meaning either an intention to kill or an intention to cause really serious bodily injury: R v Woollin, where Lord Steyn recorded that the defendant may be convicted if it is established that he intended to kill or intended to cause really serious bodily injury, and R v Powell and R v English in the same terms. A desire to kill is not required. Where the defendant did not desire the result, Woollin confirms the Nedrick direction, adjusted so that the jury are not entitled to find the necessary intention unless they feel sure that death or serious bodily harm was a virtual certainty (barring an unforeseen intervention) as a result of the defendant's act and that he appreciated that such was the case. Here the man fired a shotgun into the rival's chest at close range and the evidence is that death was virtually certain and that he appreciated it, so the jury could properly find intention even though he did not positively want the rival dead, and murder is open. Option A is the closest distractor because it seizes on the absence of desire, which is not an element of the offence; foresight of virtual certainty, not desire, can supply the necessary intention. Option C wrongly restores an objective test, which section 8 of the Criminal Justice Act 1967 displaced, and option B confuses motive, which is not part of the mental element, with intention.",
@@ -20,14 +34,36 @@
     "C": "Section 8 of the Criminal Justice Act 1967 abolished the objective natural-and-probable-consequence test, and Woollin requires the jury to be sure of the defendant's own appreciation, not of an external likelihood."
   },
   "authorities": [
-    { "type": "case", "cite": "R v Woollin [1999] 1 AC 82; [1998] 3 WLR 382 (HL)", "url": "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd980722/wool.htm" },
-    { "type": "case", "cite": "R v Powell; R v English [1999] 1 AC 1 (HL)", "url": "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd971030/powell02.htm" },
-    { "type": "statute", "cite": "Criminal Justice Act 1967, s 8", "url": "https://www.legislation.gov.uk/ukpga/1967/80/section/8" }
+    {
+      "type": "case",
+      "cite": "R v Woollin [1999] 1 AC 82; [1998] 3 WLR 382 (HL)",
+      "url": "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd980722/wool.htm"
+    },
+    {
+      "type": "case",
+      "cite": "R v Powell; R v English [1999] 1 AC 1 (HL)",
+      "url": "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd971030/powell02.htm"
+    },
+    {
+      "type": "statute",
+      "cite": "Criminal Justice Act 1967, s 8",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/80/section/8"
+    }
   ],
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Criminal Liability and Criminal Law and Practice — murder",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/glm-5.3-flash:author-2",
-  "createdAt": "2026-12-03T06:01:15.482Z"
+  "createdAt": "2026-12-03T06:01:15.482Z",
+  "verifiedAt": "2026-12-03T09:22:45.803Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-1",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-1"
+    ],
+    "lawCheckedAt": "2026-12-03T08:26:05.000Z",
+    "disputesResolved": 0
+  }
 }

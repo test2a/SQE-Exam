@@ -4,7 +4,9 @@
   "revision": 2,
   "flk": "FLK2",
   "subject": "solicitors-accounts",
-  "topics": ["client-money-and-third-party-money"],
+  "topics": [
+    "client-money-and-third-party-money"
+  ],
   "stem": "You act for a client in a divorce and financial settlement. On Monday the firm receives two payments. First, a cheque for 3,000 pounds from the client, described on the payment slip as an advance against the firm's future costs and against the court fee, which the firm will pay on her behalf and for which the firm will be liable to the court. Second, a cheque for 175 pounds from her brother, with written instructions asking the firm to hold it as a stakeholder until the financial settlement is concluded. The firm does not presently operate a client account and holds no other client money. A partner tells you the two payments are treated the same way because both are held for someone other than the firm. Which statement best describes the firm's obligations when dealing with these two payments?",
   "options": [
     {
@@ -51,7 +53,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Solicitors Accounts — client money and third-party money (SRA Accounts Rules 2019, rr 2, 3 and 4)",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/glm-5.3-flash:author-1",
-  "createdAt": "2026-12-03T06:00:34.000Z"
+  "createdAt": "2026-12-03T06:00:34.000Z",
+  "verifiedAt": "2026-12-03T10:22:55.246Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-2",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-2"
+    ],
+    "lawCheckedAt": "2026-12-03T09:23:09.000Z",
+    "disputesResolved": 0
+  }
 }

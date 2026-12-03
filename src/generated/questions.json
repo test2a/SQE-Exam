@@ -1,6 +1,401 @@
 {
-  "bankVersion": "e3b0c44298fc",
-  "generatedAt": "1970-01-01T00:00:00.000Z",
-  "lastVerifiedAt": null,
-  "questions": []
+  "bankVersion": "2d71b547d020",
+  "generatedAt": "2026-12-03T10:22:55.248Z",
+  "lastVerifiedAt": "2026-12-03T10:22:55.249Z",
+  "questions": [
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0001",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "homicide-murder"
+      ],
+      "stem": "A man who runs a small haulage business discovers that a rival has been undercutting him and has taken his largest customer. He takes a loaded shotgun from his office safe, drives to the rival's yard, walks up to the rival at close range, points the gun at his chest and fires. The rival dies at the scene. The man admits in interview that he was furious and wanted to put the rival out of business for good, but he insists he did not want anyone to die that day and was not thinking about the consequences. In evidence it is accepted that death was a virtual certainty once the gun was fired at that range and that the man must have appreciated this. He has no defence of loss of control, diminished responsibility or self-defence. On a charge of murder, what is the position at common law on the mental element?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He cannot be convicted of murder because he did not desire the death of the rival, and murder requires a desire to kill."
+        },
+        {
+          "key": "B",
+          "text": "He cannot be convicted of murder because the only evidence of his state of mind relates to his commercial motive, which is a matter for sentence and not for the issue of intention."
+        },
+        {
+          "key": "C",
+          "text": "He can be convicted of murder only if the prosecution prove that death was the natural and probable consequence of his act, whatever he foresaw."
+        },
+        {
+          "key": "D",
+          "text": "He can be convicted of murder because an intention to kill or to cause really serious bodily harm may be found from his appreciation of virtual certainty."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "The mens rea of murder is malice aforethought, meaning either an intention to kill or an intention to cause really serious bodily injury: R v Woollin, where Lord Steyn recorded that the defendant may be convicted if it is established that he intended to kill or intended to cause really serious bodily injury, and R v Powell and R v English in the same terms. A desire to kill is not required. Where the defendant did not desire the result, Woollin confirms the Nedrick direction, adjusted so that the jury are not entitled to find the necessary intention unless they feel sure that death or serious bodily harm was a virtual certainty (barring an unforeseen intervention) as a result of the defendant's act and that he appreciated that such was the case. Here the man fired a shotgun into the rival's chest at close range and the evidence is that death was virtually certain and that he appreciated it, so the jury could properly find intention even though he did not positively want the rival dead, and murder is open. Option A is the closest distractor because it seizes on the absence of desire, which is not an element of the offence; foresight of virtual certainty, not desire, can supply the necessary intention. Option C wrongly restores an objective test, which section 8 of the Criminal Justice Act 1967 displaced, and option B confuses motive, which is not part of the mental element, with intention.",
+      "whyWrong": {
+        "A": "Malice aforethought is satisfied by an intention to kill or to cause really serious bodily harm; a positive desire for the victim's death is not required, so absence of desire is not fatal.",
+        "B": "Motive and intention are distinct; the commercial grievance explains why he acted but does not displace the inference of intention from his admitted appreciation of the likely result.",
+        "C": "Section 8 of the Criminal Justice Act 1967 abolished the objective natural-and-probable-consequence test, and Woollin requires the jury to be sure of the defendant's own appreciation, not of an external likelihood."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "R v Woollin [1999] 1 AC 82; [1998] 3 WLR 382 (HL)",
+          "url": "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd980722/wool.htm"
+        },
+        {
+          "type": "case",
+          "cite": "R v Powell; R v English [1999] 1 AC 1 (HL)",
+          "url": "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd971030/powell02.htm"
+        },
+        {
+          "type": "statute",
+          "cite": "Criminal Justice Act 1967, s 8",
+          "url": "https://www.legislation.gov.uk/ukpga/1967/80/section/8"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Criminal Liability and Criminal Law and Practice — murder",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-2",
+      "createdAt": "2026-12-03T06:01:15.482Z",
+      "verifiedAt": "2026-12-03T09:22:45.803Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "agent:bharatcode/glm-5.3-flash:verifier-1"
+        ],
+        "lawCheckedAt": "2026-12-03T09:14:28.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-land-law-0001",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "co-ownership-and-severance"
+      ],
+      "stem": "A brother and sister bought a flat in 2019 as beneficial joint tenants. The registered title shows them as joint proprietors with no restriction in the proprietorship register. The sister has now asked the brother whether she can leave her interest to her daughter in her will. The brother is keen to preserve the right of survivorship, so that the flat passes to him automatically if he outlives her. The sister has taken no step towards sale, has not given any notice to the brother, and has not transferred or mortgaged her interest to anyone else. The siblings paid equal shares of the purchase price, and there is no evidence of any agreement between them about how the beneficial ownership is to pass on death. What is the best advice to give the sister about her ability to sever the beneficial joint tenancy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She cannot sever the joint tenancy, because a joint tenancy of a legal estate can never be severed once the registration has been completed."
+        },
+        {
+          "key": "B",
+          "text": "She can sever the joint tenancy only by selling her beneficial interest to a third party for market value, and there is no other route open to her at all."
+        },
+        {
+          "key": "C",
+          "text": "She can sever by giving notice in writing to the brother of her desire to sever, and the flat would then be held for them as tenants in common in equal shares."
+        },
+        {
+          "key": "D",
+          "text": "She can sever the joint tenancy by simply making a will leaving her interest to her daughter, because doing so takes her share out of the joint tenancy at once."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Severance of a joint tenancy is severance of an equitable interest only. Law of Property Act 1925, s 36(2) prohibits severance of a joint tenancy of a legal estate, but preserves the right to sever a joint tenancy in an equitable interest; where joint tenants hold beneficially, the proviso allows any tenant who wishes to sever in equity to give the other joint tenants notice in writing of that desire, or to do such other acts or things as would have been effectual to sever personal estate. On severance the land is held on trust on the terms needed to give effect to the severed interests. The sister holds a single equitable share because the parties provided the purchase price equally and there is no contrary agreement, so notice in writing to her sole co-owner produces a tenancy in common in equal shares and destroys the right of survivorship. Option D is the closest distractor: making a will is neither notice nor an act operating on the share, and the interest passes at death only if survivorship has not already applied. Option A confuses the legal estate with the equitable interest; option B wrongly treats a sale of the share as the only route when Williams v Hensman also recognises mutual agreement and a course of dealing.",
+      "whyWrong": {
+        "A": "Section 36(2) of the Law of Property Act 1925 bars severance of the legal estate only; the equitable joint tenancy behind the statutory trust of land can still be severed, so registration does not lock the parties in.",
+        "B": "An act of one joint tenant operating on his or her own share, such as a sale or mortgage, is only one of the routes recorded in Williams v Hensman; mutual agreement and a course of dealing can also sever.",
+        "D": "A will is revocable and takes effect only on death, so it is not notice to the other joint tenant nor an act operating on the share, and survivorship will defeat it."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 36(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/36"
+        },
+        {
+          "type": "statute",
+          "cite": "Trusts of Land and Appointment of Trustees Act 1996, s 1(1)(a) and s 4(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1996/47/section/1"
+        },
+        {
+          "type": "case",
+          "cite": "Williams v Hensman (1861) 1 John & H 546; 70 ER 862",
+          "url": "https://beta.bailii.org/ew/cases/EWHC/Ch/1861/J51.html"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Land Law — co-ownership, joint tenancy and severance",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-2",
+      "createdAt": "2026-12-03T06:01:15.482Z",
+      "verifiedAt": "2026-12-03T09:22:45.808Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "agent:bharatcode/glm-5.3-flash:verifier-1"
+        ],
+        "lawCheckedAt": "2026-12-03T09:14:28.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0001",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "contract-and-exchange"
+      ],
+      "stem": "Your firm acts for the buyer of a freehold house. Contracts were exchanged three weeks ago on the Standard Conditions of Sale (Fifth Edition, 2018 Revision) without amendment. Completion was fixed for a working day that has now passed. The buyer's mortgage funds have been delayed by the lender and the buyer did not pay the balance due on the completion date. The seller's solicitor telephones you and says she is sending a notice to complete today. You accept that the buyer is in default and that the seller is ready, able and willing to complete. The buyer asks you how long the notice will give them and what happens to the timetable once it is received. What is the best advice to give the buyer about their position under these conditions?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The notice gives the buyer ten calendar days, but the buyer's obligation to complete remains in the same position as before, and the time fixed for completion is not of the essence unless the seller later applies to the court."
+        },
+        {
+          "key": "B",
+          "text": "The notice gives the buyer twenty working days to complete, running from the date the changed completion date was first agreed, and time becomes of the essence only when a second notice is served."
+        },
+        {
+          "key": "C",
+          "text": "The notice gives the buyer ten working days to complete, and either party may rescind the contract at once if completion then does not take place, with the deposit returned in full to the buyer."
+        },
+        {
+          "key": "D",
+          "text": "The notice requires completion within ten working days, excluding the day the notice is given, and once it is served time is of the essence of the contract."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Under condition 6.1.1 of the Standard Conditions of Sale (Fifth Edition, 2018 Revision) completion is due twenty working days after the date of the contract, but time is not of the essence unless a notice to complete has been served. Condition 6.8.1 then allows a party who is ready, able and willing to complete to give such a notice at any time after the time applicable on the completion date, and condition 6.8.2 provides that the parties must complete within ten working days of giving the notice, excluding the day on which it is given, and that for this purpose time is of the essence. The seller's solicitor is ready and willing, the buyer accepts it is in default, so the notice is validly available to her and it shifts the timetable to that fixed period and makes time of the essence. Option A is the closest distractor: ten calendar days and no change to the position on time closely mirror the real figures, but the condition counts working days and expressly makes time of the essence on service, so A is wrong on both limbs. The notice does not, by itself, entitle the seller to rescind immediately: condition 7.4.2 lets the seller rescind only if the buyer then fails to comply with the notice, so C misstates the consequence for the buyer and its automatic return of the deposit.",
+      "whyWrong": {
+        "A": "Ten calendar days is the wrong measure because condition 6.8.2 counts ten working days, and the condition says expressly that time becomes of the essence once the notice is given rather than only on a later court application.",
+        "B": "Twenty working days is the default period from the date of the contract under condition 6.1.1, not the length of a notice to complete, and no second notice is required for time to become of the essence.",
+        "C": "Rescission does not follow automatically on service of the notice; condition 7.4.2 allows the seller to rescind only if the buyer then fails to complete in accordance with it, and if the seller rescinds he may forfeit and keep the deposit rather than return it."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "Standard Conditions of Sale (Fifth Edition, 2018 Revision), conditions 6.1.1, 6.8.1 and 6.8.2",
+          "url": "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale"
+        },
+        {
+          "type": "guidance",
+          "cite": "Specimen Standard Conditions of Sale contract (Fifth Edition, 2018 Revision), conditions 6.8.2 and 7.4.2",
+          "url": "https://tls-sc104-prd-glo-fde-01-duatf0eka4hpcxe6.a03.azurefd.net/-/media/files/topics/property/specimen-standard-conditions-of-sale-residential-property-2018.pdf?rev=36b3e84aea024ecbbfedefc01ec9d129"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice — contract and exchange of contracts (Standard Conditions of Sale; notice to complete)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-1",
+      "createdAt": "2026-12-03T06:00:34.000Z",
+      "verifiedAt": "2026-12-03T10:22:55.240Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "agent:bharatcode/glm-5.3-flash:verifier-1"
+        ],
+        "lawCheckedAt": "2026-12-03T09:14:28.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0001",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "client-money-and-third-party-money"
+      ],
+      "stem": "You act for a client in a divorce and financial settlement. On Monday the firm receives two payments. First, a cheque for 3,000 pounds from the client, described on the payment slip as an advance against the firm's future costs and against the court fee, which the firm will pay on her behalf and for which the firm will be liable to the court. Second, a cheque for 175 pounds from her brother, with written instructions asking the firm to hold it as a stakeholder until the financial settlement is concluded. The firm does not presently operate a client account and holds no other client money. A partner tells you the two payments are treated the same way because both are held for someone other than the firm. Which statement best describes the firm's obligations when dealing with these two payments?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The 3,000 pounds may be held outside a client account under the exemption for fees and disbursements received before a bill, provided the client was informed in advance where and how it would be held, and the brother's money may be dealt with on the same footing."
+        },
+        {
+          "key": "B",
+          "text": "Neither sum is client money, because the firm is entitled to retain the costs advance as its own money on receipt and the brother's payment is owed to a third party who is not the firm's client."
+        },
+        {
+          "key": "C",
+          "text": "Both sums must be paid promptly into a client account, unless the firm agrees an alternative arrangement in writing with the client or the third party for whom the money is held."
+        },
+        {
+          "key": "D",
+          "text": "Both sums may be paid into the firm's business account because the firm holds no other client money, so the requirement to keep client money separate from the firm's own money does not yet apply."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Rule 2.1 of the SRA Accounts Rules defines client money as money held or received relating to regulated services delivered to a client (rule 2.1(a)), on behalf of a third party in relation to regulated services, such as money held as agent, stakeholder or to the sender's order (rule 2.1(b)), or in respect of fees and unpaid disbursements received before delivery of a bill (rule 2.1(d)). Both payments are therefore client money: the 3,000 pounds under rule 2.1(a) and (d), and the brother's 175 pounds under rule 2.1(b) as money held as stakeholder. Rule 2.2 is not a general licence to bank fees outside a client account. It operates where the only client money you hold or receive falls within rule 2.1(d) and the further conditions in 2.2(a) and (b) are met. Because the 175 pounds is rule 2.1(b) client money, the only-client-money condition fails and the exemption is lost for the whole holding, including the 3,000 pounds. SRA guidance Q11, Do I need to operate a client account?, states that if you start to receive other types of client money the Accounts Rules apply in their entirety and you must place any client money held or received into a client account or consider alternative arrangements. Rule 2.3 accordingly requires both sums to be paid promptly into a client account unless rule 2.3(c) applies, that is unless an alternative arrangement is agreed in writing with the client or the third party for whom the money is held. As the firm has no client account, it must open one meeting rule 3.1 at a bank or building society branch in England and Wales. Option A is the closest distractor because it states the rule 2.2 exemption accurately, but that exemption would be available only if the 3,000 pounds were the only client money the firm held.",
+      "whyWrong": {
+        "A": "Rule 2.2 applies only where the only client money held or received falls within rule 2.1(d); once the firm also holds the brother's rule 2.1(b) stakeholder money the condition fails, so the exemption is unavailable and the advance must go into a client account.",
+        "B": "Rule 2.1(d) expressly treats fees and unpaid disbursements received before delivery of a bill as client money, and rule 2.1(b) treats money held as stakeholder for a third party in relation to regulated services as client money, so neither sum is the firm's own money.",
+        "D": "Rule 4.1 requires client money to be kept separate from money belonging to the firm; the fact that the firm holds no other client money does not license paying client money into a business account, and rule 2.3 requires prompt payment into a client account."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rules 2.1(a), 2.1(b), 2.1(d), 2.2, 2.3(c), 3.1 and 4.1",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA guidance, Do I need to operate a client account? (updated 16 February 2023), Q2 and Q11",
+          "url": "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA Standards and Regulations glossary, definition of client money (meaning given in rule 2.1 of the SRA Accounts Rules)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Solicitors Accounts — client money and third-party money (SRA Accounts Rules 2019, rr 2, 3 and 4)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-1",
+      "createdAt": "2026-12-03T06:00:34.000Z",
+      "verifiedAt": "2026-12-03T10:22:55.246Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-2",
+          "agent:bharatcode/glm-5.3-flash:verifier-2"
+        ],
+        "lawCheckedAt": "2026-12-03T09:23:09.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0001",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "creation-and-three-certainties"
+      ],
+      "stem": "A testator's will left the whole of his residuary estate to his brother absolutely. A later clause said: 'I have full confidence that my brother will, when he has no children of his own, leave the bulk of what remains to my three nieces equally.' The testator died without ever having children of his own, and the brother also died without children. The residuary estate now stands at a known figure and the three nieces are all living and identified. The executors accept that the testator meant to impose a binding obligation on the brother rather than merely to express a wish, and the will contains no definition of what 'the bulk' means. The nieces argue that the trust over part of the residue is effective. The brother's estate argues that it is not. Which statement best describes the position in law?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The trust is void because the words of confidence are merely precatory and the testator did not intend to create a binding trust at all."
+        },
+        {
+          "key": "B",
+          "text": "The trust is void because the subject matter is not described with sufficient certainty, so the brother took the whole residue."
+        },
+        {
+          "key": "C",
+          "text": "The trust is void because the three nieces are a description of objects too uncertain to be enforced, since only named individuals can take."
+        },
+        {
+          "key": "D",
+          "text": "The trust is valid because the residue is a known and certain figure, and the court will fix the amount by supplying a reasonable proportion."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "A trust needs certainty of intention, of subject matter and of objects, and each must be satisfied if the trust is to bind the property. In Palmer v Simmonds Sir R T Kindersley V-C treated the words 'as I have full confidence in him' as sufficient to create a trust, so intention was not the problem. He then held the trust bad because the subject was described as 'the bulk of my said residuary estate', a term which in its popular sense means not the whole but the greater part, and which therefore did not designate a definite, clear, certain part of the estate. He concluded that no trust was created and the trustee took absolutely. That reasoning applies directly here: the executors have conceded the necessary intention, the three nieces are identified, and the only defect is that 'the bulk of what remains' does not fix how much of the known residue is charged. Because the disposition was to the brother absolutely, the failure of the trust on the one part does not send it to the nieces by intestacy; the brother's estate keeps the whole residue. Option D is the closest distractor, and it fails because knowing the size of the fund tells you nothing about which fraction 'the bulk' denotes; Palmer shows the court will not choose between the possible meanings of a phrase that fixes no definite part.",
+      "whyWrong": {
+        "A": "This is the wrong certainty. The stem records that the executors and the court papers accept a binding obligation was intended, and Palmer v Simmonds itself treated words of 'full confidence' as capable of creating a trust; the failure is in the subject matter.",
+        "C": "The three nieces are individually identified and all living, so there is no difficulty over the objects; certainty of objects is a separate requirement and is satisfied on these facts.",
+        "D": "A known total does not supply an unknown fraction. The size of the residue is agreed, but 'the bulk' still does not tell the court which part of it was charged, so nothing can be quantified."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Palmer v Simmonds (1854) 2 Drew 221; 61 ER 704",
+          "url": "https://trusts.it/admincp/UploadedPDF/201012061140220.jEngPalmer.pdf"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Trusts — creation of trusts and the three certainties",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-2",
+      "createdAt": "2026-12-03T06:01:15.482Z",
+      "verifiedAt": "2026-12-03T10:22:55.248Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-2",
+          "agent:bharatcode/glm-5.3-flash:verifier-2"
+        ],
+        "lawCheckedAt": "2026-12-03T09:23:09.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0001",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "will-validity-and-formalities"
+      ],
+      "stem": "An elderly client attends your office to sign her will, which you have drafted. She has testamentary capacity and knows and approves its contents. In your presence she reads the will through, says she is content with it, and signs her full name at the foot of the last page. You and a trainee solicitor are both in the room and remain there throughout. Each of you watches her sign, and you then sign your own full names in the space provided at the foot of the same page. The will contains no attestation clause and neither of you writes anything other than your signature. The client later asks whether the document is a valid will, because a relative has told her that a will without a formal attestation wording is not effective. Which statement best describes the validity of this will?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The will is invalid because no form of attestation clause appears above the witnesses' signatures, so the document does not show that the signatures were made in the testator's presence."
+        },
+        {
+          "key": "B",
+          "text": "The will is valid because it is in writing and signed by the testator, and each witness has attested and signed it in her presence, no attestation clause being required."
+        },
+        {
+          "key": "C",
+          "text": "The will is invalid because the witnesses signed the will without first acknowledging their signatures in the presence of each other as well as the testator."
+        },
+        {
+          "key": "D",
+          "text": "The will is invalid because the witnesses must have signed before the testator, so that the testator's signature can be made in their presence and in attestation of a document they have already signed."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 9 of the Wills Act 1837 sets the formalities. No will is valid unless it is in writing and signed by the testator (s 9(1)(a)); it appears that the testator intended by the signature to give effect to the will (s 9(1)(b)); the signature is made or acknowledged by the testator in the presence of two or more witnesses present at the same time (s 9(1)(c)); and each witness either attests and signs the will or acknowledges their signature in the presence of the testator, not necessarily in the presence of any other witness (s 9(1)(d)). The section then states expressly that no form of attestation shall be necessary. Applying that here, the will is in writing and signed by the client, who intended to give effect to it; she signed in the presence of two witnesses present at the same time; and each witness watched her sign and then signed in her presence. Nothing more is required. Option A is the closest distractor because it captures the relative's mistaken belief: a missing attestation clause is evidential only and cannot make the will invalid, since the statute abolishes the need for one.",
+      "whyWrong": {
+        "A": "Section 9 of the Wills Act 1837 provides in terms that no form of attestation shall be necessary; the absence of an attestation clause affects the weight of the evidence that the formalities were observed, not the validity of the will.",
+        "C": "Section 9(1)(d) requires each witness to attest and sign, or acknowledge their signature, in the presence of the testator but expressly not necessarily in the presence of any other witness, so a mutual acknowledgement was not required here.",
+        "D": "Section 9(1) requires the testator to sign first, or to acknowledge that signature, in the presence of the two witnesses, and only then for each witness to attest and sign or acknowledge their signature; the sequence described in the facts is the one the statute requires."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Wills Act 1837, s 9",
+          "url": "https://www.legislation.gov.uk/ukpga/1837/26/section/9"
+        },
+        {
+          "type": "statute",
+          "cite": "Administration of Justice Act 1982, s 17 (substituting the present s 9 of the Wills Act 1837)",
+          "url": "https://www.legislation.gov.uk/ukpga/1982/53/section/17"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Wills and the Administration of Estates — validity and formalities of wills (Wills Act 1837 s 9)",
+      "difficulty": "foundation",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-1",
+      "createdAt": "2026-12-03T06:00:34.000Z",
+      "verifiedAt": "2026-12-03T10:22:55.249Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-2",
+          "agent:bharatcode/glm-5.3-flash:verifier-2"
+        ],
+        "lawCheckedAt": "2026-12-03T09:23:09.000Z",
+        "disputesResolved": 0
+      }
+    }
+  ]
 }

@@ -4,13 +4,27 @@
   "revision": 1,
   "flk": "FLK2",
   "subject": "land-law",
-  "topics": ["co-ownership-and-severance"],
+  "topics": [
+    "co-ownership-and-severance"
+  ],
   "stem": "A brother and sister bought a flat in 2019 as beneficial joint tenants. The registered title shows them as joint proprietors with no restriction in the proprietorship register. The sister has now asked the brother whether she can leave her interest to her daughter in her will. The brother is keen to preserve the right of survivorship, so that the flat passes to him automatically if he outlives her. The sister has taken no step towards sale, has not given any notice to the brother, and has not transferred or mortgaged her interest to anyone else. The siblings paid equal shares of the purchase price, and there is no evidence of any agreement between them about how the beneficial ownership is to pass on death. What is the best advice to give the sister about her ability to sever the beneficial joint tenancy?",
   "options": [
-    { "key": "A", "text": "She cannot sever the joint tenancy, because a joint tenancy of a legal estate can never be severed once the registration has been completed." },
-    { "key": "B", "text": "She can sever the joint tenancy only by selling her beneficial interest to a third party for market value, and there is no other route open to her at all." },
-    { "key": "C", "text": "She can sever by giving notice in writing to the brother of her desire to sever, and the flat would then be held for them as tenants in common in equal shares." },
-    { "key": "D", "text": "She can sever the joint tenancy by simply making a will leaving her interest to her daughter, because doing so takes her share out of the joint tenancy at once." }
+    {
+      "key": "A",
+      "text": "She cannot sever the joint tenancy, because a joint tenancy of a legal estate can never be severed once the registration has been completed."
+    },
+    {
+      "key": "B",
+      "text": "She can sever the joint tenancy only by selling her beneficial interest to a third party for market value, and there is no other route open to her at all."
+    },
+    {
+      "key": "C",
+      "text": "She can sever by giving notice in writing to the brother of her desire to sever, and the flat would then be held for them as tenants in common in equal shares."
+    },
+    {
+      "key": "D",
+      "text": "She can sever the joint tenancy by simply making a will leaving her interest to her daughter, because doing so takes her share out of the joint tenancy at once."
+    }
   ],
   "answer": "C",
   "reasoning": "Severance of a joint tenancy is severance of an equitable interest only. Law of Property Act 1925, s 36(2) prohibits severance of a joint tenancy of a legal estate, but preserves the right to sever a joint tenancy in an equitable interest; where joint tenants hold beneficially, the proviso allows any tenant who wishes to sever in equity to give the other joint tenants notice in writing of that desire, or to do such other acts or things as would have been effectual to sever personal estate. On severance the land is held on trust on the terms needed to give effect to the severed interests. The sister holds a single equitable share because the parties provided the purchase price equally and there is no contrary agreement, so notice in writing to her sole co-owner produces a tenancy in common in equal shares and destroys the right of survivorship. Option D is the closest distractor: making a will is neither notice nor an act operating on the share, and the interest passes at death only if survivorship has not already applied. Option A confuses the legal estate with the equitable interest; option B wrongly treats a sale of the share as the only route when Williams v Hensman also recognises mutual agreement and a course of dealing.",
@@ -20,14 +34,36 @@
     "D": "A will is revocable and takes effect only on death, so it is not notice to the other joint tenant nor an act operating on the share, and survivorship will defeat it."
   },
   "authorities": [
-    { "type": "statute", "cite": "Law of Property Act 1925, s 36(2)", "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/36" },
-    { "type": "statute", "cite": "Trusts of Land and Appointment of Trustees Act 1996, s 1(1)(a) and s 4(1)", "url": "https://www.legislation.gov.uk/ukpga/1996/47/section/1" },
-    { "type": "case", "cite": "Williams v Hensman (1861) 1 John & H 546; 70 ER 862", "url": "https://beta.bailii.org/ew/cases/EWHC/Ch/1861/J51.html" }
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 36(2)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/36"
+    },
+    {
+      "type": "statute",
+      "cite": "Trusts of Land and Appointment of Trustees Act 1996, s 1(1)(a) and s 4(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/47/section/1"
+    },
+    {
+      "type": "case",
+      "cite": "Williams v Hensman (1861) 1 John & H 546; 70 ER 862",
+      "url": "https://beta.bailii.org/ew/cases/EWHC/Ch/1861/J51.html"
+    }
   ],
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Land Law — co-ownership, joint tenancy and severance",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/glm-5.3-flash:author-2",
-  "createdAt": "2026-12-03T06:01:15.482Z"
+  "createdAt": "2026-12-03T06:01:15.482Z",
+  "verifiedAt": "2026-12-03T09:22:45.808Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-1",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-1"
+    ],
+    "lawCheckedAt": "2026-12-03T08:24:10.000Z",
+    "disputesResolved": 0
+  }
 }

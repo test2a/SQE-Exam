@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0001",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": ["confidentiality-and-disclosure"],
+  "stem": "A solicitor at a high street firm acts for a client who has moved out of the family home. The client is a director of a small construction company and, in the course of taking instructions on a separate employment matter, he told the firm that the client's separation from his former partner began in October 2025. The firm is now instructed by the former partner in ancillary relief proceedings. In her draft statement the former partner says the relationship broke down in March 2026, which would just fall short of the two-year separation the court would require for a divorce without fault. Nothing relevant has yet been sent to the other side. The client has never given consent to any use of the information. What is the best advice to the solicitor?",
+  "options": [
+    { "key": "A", "text": "The information may be used because the former partner is entitled to be told all information material to her case and the true date helps her." },
+    { "key": "B", "text": "The information must be kept confidential and the firm must not use it for the former partner, because disclosure is neither required nor permitted by law and the client has not consented." },
+    { "key": "C", "text": "The information may be disclosed once the firm has told the former partner and the client in writing what it is doing." },
+    { "key": "D", "text": "The information may be disclosed because the duty of confidentiality ends when the retainer on the employment matter ends." }
+  ],
+  "answer": "B",
+  "reasoning": "Paragraph 6.3 of the SRA Code of Conduct for Solicitors, RELs and RFLs requires a solicitor to keep the affairs of current and former clients confidential unless disclosure is required or permitted by law or the client consents. Paragraph 6.4 is not a permission to pass information to another client: it requires that a solicitor acting for a client makes that client aware of all information material to the matter of which the solicitor has knowledge, subject to four narrow exceptions of national security or the prevention of crime, informed written consent, risk of serious injury, and privileged material seen only by mistake, none of which applies. The separation date is information belonging to the former client, obtained for an unrelated employment matter, which he has not consented to disclose, and no legal obligation compels disclosure. So the firm must not reveal the October 2025 date or act in a way that uses it to defeat the former partner's case. Option A is the closest distractor because it inverts paragraph 6.4: the duty runs to the client the solicitor is acting for, and it cannot override confidentiality owed to another client.",
+  "whyWrong": {
+    "A": "Paragraph 6.4 obliges the solicitor to make the client aware of material information, but this information belongs to another client and is protected by paragraph 6.3, so it cannot be passed on.",
+    "C": "Telling the clients what the firm intends to do does not create a power to disclose; paragraph 6.3 permits disclosure only where required or permitted by law or where the client consents.",
+    "D": "Paragraph 6.3 expressly protects the affairs of former as well as current clients, so confidentiality survives the ending of the retainer and its expiry after that date is irrelevant."
+  },
+  "authorities": [
+    { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, paras 6.3 and 6.4 (SRA Standards and Regulations)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Legal Services — confidentiality and disclosure (SRA Code of Conduct for Solicitors, RELs and RFLs, paras 6.3-6.4)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-2",
+  "createdAt": "2026-12-03T08:06:40.000Z"
+}

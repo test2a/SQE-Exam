@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-property-practice-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-1",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer from the stem first (a notice to complete fixes ten working days from service and makes time of the essence), then checked every limb against the document itself. Opened the Law Society page for the Standard Conditions of Sale (5th edition - 2018 revision) and the specimen SCS contract PDF it links to, and read the conditions in the specimen: 6.1.1 ('Completion date is twenty working days after the date of the contract but time is not of the essence of the contract unless a notice to complete has been served'); 6.8.1 (notice may be given 'at any time after the time applicable under condition 6.1.2 on completion date' by a party 'ready, able and willing to complete'); 6.8.2 ('within ten working days of giving a notice to complete, excluding the day on which the notice is given. For this purpose, time is of the essence'); 7.4.1-7.4.2 (on the buyer's failure to comply with the notice the seller MAY rescind, and on rescission may forfeit and keep the deposit). Also read the definition of 'working day' (Monday to Friday, excluding Christmas Day, Good Friday and statutory bank holidays). The marked answer D reproduces 6.8.2 almost verbatim, and the stem supplies every precondition: completion date has passed, buyer in default, seller ready able and willing. Note that 6.8.1 technically cross-refers to 6.1.2 rather than 6.1.1; the reasoning paraphrases this as 'any time after the time applicable on the completion date', which is faithful and not misleading, so reasoningSound passes. Distractors: A is wrong twice over (calendar days vs working days, and 6.1.1/6.8.2 make time of the essence automatically on service, with no court application); B is wrong because twenty working days is the 6.1.1 default period, not the notice period, and no second notice is needed; C is wrong because rescission follows only on the buyer's subsequent failure (7.4.1), it is a power not an automatic consequence, and on rescission under 7.4.2(a)(i) the seller may forfeit and keep the deposit, so 'returned in full' is wrong. On C, the option says 'either party may rescind' - for a seller in default the parallel right sits in 7.5, but on these facts the buyer is the party in default, so C is wrong either way. Law is current: the 2018 revision is the edition the Law Society still publishes (its page, read today, is headed 'Standard Conditions of Sale (5th edition - 2018 revision)' and offers no later revision), and nothing after 2026-12-03 changes conditions 6.1, 6.8 or 7.4. In scope: FLK2 property-practice, topic contract-and-exchange; notice to complete under the SCS is core SQE1 conveyancing material. Single best answer: only D matches 6.8.2. Caveat: the SCS is a Law Society form, not statute, so the currency check is against the Law Society's current published edition rather than legislation.gov.uk.",
+  "citations": [
+    "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale",
+    "https://tls-sc104-prd-glo-fde-01-duatf0eka4hpcxe6.a03.azurefd.net/-/media/files/topics/property/specimen-standard-conditions-of-sale-residential-property-2018.pdf?rev=36b3e84aea024ecbbfedefc01ec9d129"
+  ],
+  "checkedAt": "2026-12-03T06:12:02.468Z"
+}

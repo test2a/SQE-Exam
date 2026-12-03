@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-legal-system-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-5",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "My answer before reading the key was C, agreeing with the marked answer. Opened the Practice Statement (Judicial Precedent) [1966] 1 WLR 1234 at the URL cited in the question (https://www.uniset.ca/other/cs2/19661WLR1234.html, HTTP 200, page title 'Practice Statement (Judicial Precedent)', House of Lords, 26 July 1966) and read the operative words: the House proposed 'while treating former decisions of this House as normally binding, to depart from a previous decision when it appears right to do so', closing with 'This announcement is not intended to affect the use of precedent elsewhere than in this House.' The question does not misstate the Practice Statement: nothing in the stem, the four options or the reasoning suggests that any court other than the Supreme Court/former House of Lords may depart from its own decisions, and whyWrong D states the position accurately ('only the Supreme Court may depart from its own decisions, and only under the Practice Statement'). Checked the Practice Statement remains apt after the Constitutional Reform Act 2005 by opening s 40 on legislation.gov.uk via r.jina.ai (title 'Constitutional Reform Act 2005'): s 40(1) makes the Supreme Court a superior court of record and s 40(2) gives an appeal from the Court of Appeal in civil proceedings; nothing in the section displaces the 1966 Statement, which the Supreme Court adopted on creation. Also opened Senior Courts Act 1981 s 1 (title 'Senior Courts Act 1981'): the Senior Courts consist of the Court of Appeal, the High Court and the Crown Court, which supports the hierarchy the question assumes. Obiter characterisation is correct on the facts described: the Court of Appeal had to decide duty of care on an unlocked side gate, so that is the ratio; the remark that 'the position would have been the same if the gate had been locked and the visitor had climbed over a wall' is reasoning on facts the court did not have to decide, which is the orthodox obiter dictum (a statement of law on a situation that did not arise, not a considered alternative ratio). Option A is wrong because only the ratio decidendi binds, not every sentence in a judgment. Option B is wrong because, although a court of first instance is indeed bound by Court of Appeal authority and the per incuriam exception is narrow, B's conclusion that the remark binds is false: the per incuriam point goes to the authority of the decision, not to converting obiter observations into binding ratio. Option D is wrong because a first instance judge has no general discretion to depart from binding higher authority; the power to depart from a court's own previous decisions belongs to the Supreme Court under the Practice Statement alone. C is the only option that correctly identifies the remark as obiter and states its persuasive-only effect; A, B and D each assert or imply binding force, so there is no second defensible answer. Topic legal-system/precedent-and-courts exists in data/taxonomy.json with the matching name 'Court structure, hierarchy and the doctrine of precedent'; English and Welsh law; difficulty appropriate. One non-blocking drafting point for a future revision only: option C says 'it is obiter dicta', where 'obiter dictum' is the singular and 'obiter dicta' the plural; this is loose grammar, not a legal error, and does not affect any gate. No post-lawAsOf change affects the answer. lawCurrent checked and passing.",
+  "citations": [
+    "https://www.uniset.ca/other/cs2/19661WLR1234.html",
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/40",
+    "https://www.legislation.gov.uk/ukpga/1981/54/section/1"
+  ],
+  "checkedAt": "2026-12-03T09:32:53.000Z"
+}

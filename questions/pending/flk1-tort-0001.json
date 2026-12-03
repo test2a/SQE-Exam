@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0001",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": ["negligence-duty-of-care"],
+  "stem": "An electrician was engaged by the occupier of a warehouse to rewire its lighting circuits. He finished the work on a Friday, leaving one circuit live and unearthed, having been told that the area would not be used until the following week. On the Monday a self-employed delivery driver, delivering to the warehouse, switched on a light in that area and was electrocuted, injuring his hand. The driver sues the electrician in negligence. The electrician denies that he owed the driver any duty, arguing that the driver was not his client and that the court must weigh all three Caparo factors before imposing a duty. Which statement best describes the correct approach to duty of care?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A duty was owed, because careless work that may foreseeably injure those who come into contact with it falls within established principles, so the Caparo factors need not be weighed afresh."
+    },
+    {
+      "key": "B",
+      "text": "A duty was owed, but only because the court would conclude that it is fair, just and reasonable to impose one, having applied each of the three Caparo limbs to these facts."
+    },
+    {
+      "key": "C",
+      "text": "No duty was owed, because responsibility for the state of the premises rested solely with the occupier under the Occupiers' Liability Act 1957."
+    },
+    {
+      "key": "D",
+      "text": "No duty was owed, because the driver had no contract with the electrician and a duty of care cannot arise between parties who are not in a contractual relationship."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "In Robinson v Chief Constable of West Yorkshire Police the Supreme Court explained that there is no single Caparo test that applies to every claim in negligence, and that the idea of such a universal tripartite test mistakes the point of Caparo Industries plc v Dickman, which was to require the law to develop incrementally by analogy with established categories of liability. Where a case falls within an established category, the court applies the established principles and does not re-weigh foreseeability, proximity and fairness, just and reasonable as free-standing policy questions; those considerations only come into play in a novel type of case. Personal injury caused by carelessly leaving an electrical circuit live and unearthed is not a novel category. An electrician who carries out work on premises knows that other people, whether his client's staff, other contractors or visitors such as this delivery driver, may foreseeably come into contact with it and be injured. Applying the established principles, a duty of care was owed to the driver, and it does not matter that he was not the electrician's client.",
+  "whyWrong": {
+    "B": "Robinson makes clear that the three Caparo limbs are not a universal test for every negligence claim; where an established category of liability applies, foreseeability, proximity and fairness are not re-weighed as a fresh policy exercise.",
+    "C": "The occupier's own duty to visitors under section 2 of the Occupiers' Liability Act 1957 is owed in addition to, and not instead of, the independent duty of a contractor whose careless work causes injury.",
+    "D": "A duty of care in tort does not depend on a contract; the electrician owed a duty to those who might foreseeably be injured by his work, whether or not they were his clients."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4, [2018] AC 736",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2018/4"
+    },
+    {
+      "type": "statute",
+      "cite": "Occupiers' Liability Act 1957, s 2",
+      "url": "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Tort — negligence: duty of care, established categories and the Caparo approach",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+  "createdAt": "2026-12-03T08:05:00.000Z"
+}

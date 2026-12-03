@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-tort-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-4",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I reached A before reading the key. Opened Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4 on Find Case Law (caselaw.nationalarchives.gov.uk/uksc/2018/4, HTML 200 and the linked PDF downloaded and read with pdftotext). The judgment is faithful to the question's use. At para 21 Lord Reed: the proposition that a Caparo test applies to all claims, and that the court will only impose a duty where it is fair, just and reasonable on the particular facts, 'is mistaken', and that understanding 'mistakes the whole point of Caparo, which was to repudiate the idea that there is a single test'. At para 29: 'In the ordinary run of cases, courts consider what has been decided previously and follow the precedents'; where the question has not previously been decided, courts consider 'the closest analogies in the existing law', and in the present case 'All that is required is the application to particular circumstances of established principles governing liability for personal injuries'. At para 30: 'the existence of a duty of care does not depend on the application of a \"Caparo test\" to the facts of the particular case'. The reasoning reproduces exactly that structure (no universal tripartite test; incremental development by analogy with established categories; Caparo considerations only in a novel case) and correctly characterises careless electrical work causing foreseeable personal injury as an established category, not a novel one. The stem's question is about the correct approach to duty, and A answers it; B states the opposite approach that Robinson rejected. Opened the Occupiers' Liability Act 1957 s 2 on legislation.gov.uk via r.jina.ai (title 'Occupiers' Liability Act 1957', no known outstanding effects): s 2(1) imposes the common duty of care on the occupier to all his visitors, and s 2(4)(b) expressly contemplates a danger due to faulty execution of work by an independent contractor employed by the occupier, which confirms that the statute regulates the occupier's duty and leaves the contractor's own negligence duty intact; the reasoning's whyWrong for C states this correctly. Distractors: B fails because it asserts the universal three-limb Caparo weighing that Robinson paras 21, 29 and 30 deny; C fails because the OLA 1957 duty of the occupier is concurrent with, not a substitute for, the electrician's own duty and the stem claims against the electrician, not the occupier; D fails because contractual relationship is neither necessary nor sufficient for a duty in tort, and this is settled negligence law. Single best answer: neither B nor C nor D has a legally defensible core, and the question asks which statement best describes the approach to duty, which A alone does. specInScope: taxonomy FLK1 / tort / negligence-duty-of-care exists and matches; English and Welsh law; standard difficulty. Law current at 2026-12-03; Robinson remains the leading authority on the point and I found no later Supreme Court decision reversing paras 21-30. Minor drafting caveat, not a gate failure: the stem does not make explicit whether the driver is a trespasser, but the whyWrong for C correctly confines the OLA 1957 duty to visitors and the question's answer does not turn on it.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2018/4",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2018/4/data.pdf",
+    "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+  ],
+  "checkedAt": "2026-12-03T09:20:56.000Z"
+}

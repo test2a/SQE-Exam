@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0001",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": ["directors-duties-and-powers"],
+  "stem": "Your firm advises Vale Joinery Ltd, a private company with unamended model articles. Two of its four directors, Arun and Beth, are also its only shareholders, holding 40 per cent and 35 per cent. Last year Arun persuaded the board, at a meeting he chaired and where his own vote was counted, to buy sheet timber at about 30 per cent above the market price from a narrow supplier owned by his sister. Arun did not tell the other directors about the link. The company made no loss, because the timber was used on a contract the company could equally have placed with another supplier. Chris, the remaining director, has only now learnt what happened and asks whether anything can be done. What is the best advice to give Chris?",
+  "options": [
+    {
+      "key": "A",
+      "text": "There is nothing to challenge, because the general duties are owed to the shareholders rather than to the company and no shareholder has complained about the purchase."
+    },
+    {
+      "key": "B",
+      "text": "Arun has breached the duty to avoid conflicts of interest under section 175, and because he is a shareholder only the members of the company can, by ordinary resolution, authorise or ratify what he did."
+    },
+    {
+      "key": "C",
+      "text": "Arun has done nothing that can be challenged unless the company can establish that the timber was defective or that the price it paid was unreasonable in amount."
+    },
+    {
+      "key": "D",
+      "text": "Chris can apply to the court to impose a penalty on Arun personally, which the court will pay to Chris and Beth as a proportionate share of their dividends."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 175(1) of the Companies Act 2006 requires a director to avoid a situation in which he has, or can have, a direct or indirect interest that conflicts, or may conflict, with the interests of the company. Section 175(2) applies this in particular where property, information or opportunity is exploited, and it is immaterial whether the company could itself have taken advantage of the property, information or opportunity. Section 175(3) excludes only a conflict arising in a transaction with the company itself; here the buyer is Vale Joinery and the seller is the sister's company, so section 175 applies, and section 177 does not. Section 175(4)(b) allows the directors to authorise the matter, but section 175(6) says that authorisation is effective only if the quorum requirement is met without counting the interested director and the matter is agreed without his vote. Arun chaired the meeting and his vote was counted, so no valid authorisation exists. The same point defeats ratification: section 239(2) requires a members' resolution, and section 239(4) requires the necessary majority disregarding the votes in favour by the director and any member connected with him.",
+  "whyWrong": {
+    "A": "Section 170(1) provides that the general duties in sections 171 to 177 are owed by a director to the company, not to the shareholders, so the absence of a shareholder complaint does not give the conduct any immunity.",
+    "C": "The section 175 duty is not concerned with whether the company suffered a loss; section 175(2) makes it immaterial whether the company could itself have taken advantage of the opportunity or property, so a defensible price and a sound product do not cure the undisclosed conflict.",
+    "D": "The duties are owed to the company and any remedy for breach is a matter for the company, so a remedy cannot be diverted to individual members in proportion to their shareholdings."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 170(1), 175(1)-(6) and 239(1)-(4)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/175"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 239(2) and (4) (ratification by members' resolution)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/239"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 177 (declaration of interest in proposed transaction or arrangement)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/177"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — directors' duties, powers and conflicts of interest (Companies Act 2006 ss 170, 175, 177, 239)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+  "createdAt": "2026-12-03T08:05:00.000Z"
+}

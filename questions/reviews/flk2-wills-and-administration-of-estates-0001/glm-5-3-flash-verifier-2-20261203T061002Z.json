@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0001",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-2",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the key: the will is valid, so B. Opened Wills Act 1837 s 9 on legislation.gov.uk through the r.jina.ai text proxy; the returned title was 'Wills Act 1837' and the URL resolved to ukpga/Will4and1Vict/7/26/section/9, so the page matches the citation. Text in force reads: (a) in writing and signed by the testator; (b) appears the testator intended by the signature to give effect to the will; (c) signature made or acknowledged in the presence of two or more witnesses present at the same time; (d) each witness attests and signs or acknowledges his signature in the presence of the testator (but not necessarily in the presence of any other witness); and 'but no form of attestation shall be necessary'. Also opened Administration of Justice Act 1982 s 17, which substitutes s 9 (confirmed by the textual-amendments note F1: 'S. 9 substituted by Administration of Justice Act 1982, ss. 17, 73(6)'). Facts satisfy each limb: writing, signed full name at foot, capacity and knowledge/approval conceded, both witnesses present together watching her sign, and each then signing in her presence. Timeline of changes shows the only later amendments are 1991-02-01, 2005-12-05, 2020-09-28 and 2022-02-01; the 2022 amendment inserted s 9(2) (video-conference presence for wills made 31 January 2020 to 31 January 2024), which expired for later wills and does not touch this case, and the page states 'There are currently no known outstanding effects' for s 9. So the answer is right at lawAsOf 2026-12-03 and today. A is wrong because s 9 says in terms that no form of attestation shall be necessary; the absence of an attestation clause is an evidential point under the presumption of due execution, not a condition of validity. C is wrong because the parenthetical in s 9(1)(d) expressly negatives the need for mutual acknowledgement between the witnesses; only presence before the testator is required. D is wrong because s 9(1)(c) requires the testator's signature to be made or acknowledged in the presence of the witnesses first, with each witness then attesting and signing in the testator's presence; it reverses the statutory order. None of the distractors is a merely weaker answer: each asserts a distinct false ground of invalidity, and each is disposed of by a specific word of s 9, so only B is defensible. The stem asks one question and has no hidden assumption (capacity and knowledge/approval are conceded, so the question is purely formalities). Spec: taxonomy FLK2 subject wills-and-administration-of-estates, topic will-validity-and-formalities both exist in data/taxonomy.json; s 9 formalities are squarely on the SQE1 FLK2 wills syllabus; English and Welsh law (s 9 extends to E+W+N.I., and the default E+W application is coherent here). Difficulty 'foundation' is appropriate. No caveat material.",
+  "citations": [
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1837/26/section/9",
+    "https://www.legislation.gov.uk/ukpga/1837/26/section/9",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1982/53/section/17",
+    "https://www.legislation.gov.uk/ukpga/1982/53/section/17"
+  ],
+  "checkedAt": "2026-12-03T06:10:02.000Z"
+}
