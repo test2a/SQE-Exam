@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0001",
+  "revision": 2,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": ["client-money-and-third-party-money"],
+  "stem": "You act for a client in a divorce and financial settlement. On Monday the firm receives two payments. First, a cheque for 3,000 pounds from the client, described on the payment slip as an advance against the firm's future costs and against the court fee, which the firm will pay on her behalf and for which the firm will be liable to the court. Second, a cheque for 175 pounds from her brother, with written instructions asking the firm to hold it as a stakeholder until the financial settlement is concluded. The firm does not presently operate a client account and holds no other client money. A partner tells you the two payments are treated the same way because both are held for someone other than the firm. Which statement best describes the firm's obligations when dealing with these two payments?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The 3,000 pounds may be held outside a client account under the exemption for fees and disbursements received before a bill, provided the client was informed in advance where and how it would be held, and the brother's money may be dealt with on the same footing."
+    },
+    {
+      "key": "B",
+      "text": "Neither sum is client money, because the firm is entitled to retain the costs advance as its own money on receipt and the brother's payment is owed to a third party who is not the firm's client."
+    },
+    {
+      "key": "C",
+      "text": "Both sums must be paid promptly into a client account, unless the firm agrees an alternative arrangement in writing with the client or the third party for whom the money is held."
+    },
+    {
+      "key": "D",
+      "text": "Both sums may be paid into the firm's business account because the firm holds no other client money, so the requirement to keep client money separate from the firm's own money does not yet apply."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Rule 2.1 of the SRA Accounts Rules defines client money as money held or received relating to regulated services delivered to a client (rule 2.1(a)), on behalf of a third party in relation to regulated services, such as money held as agent, stakeholder or to the sender's order (rule 2.1(b)), or in respect of fees and unpaid disbursements received before delivery of a bill (rule 2.1(d)). Both payments are therefore client money: the 3,000 pounds under rule 2.1(a) and (d), and the brother's 175 pounds under rule 2.1(b) as money held as stakeholder. Rule 2.2 is not a general licence to bank fees outside a client account. It operates where the only client money you hold or receive falls within rule 2.1(d) and the further conditions in 2.2(a) and (b) are met. Because the 175 pounds is rule 2.1(b) client money, the only-client-money condition fails and the exemption is lost for the whole holding, including the 3,000 pounds. SRA guidance Q11, Do I need to operate a client account?, states that if you start to receive other types of client money the Accounts Rules apply in their entirety and you must place any client money held or received into a client account or consider alternative arrangements. Rule 2.3 accordingly requires both sums to be paid promptly into a client account unless rule 2.3(c) applies, that is unless an alternative arrangement is agreed in writing with the client or the third party for whom the money is held. As the firm has no client account, it must open one meeting rule 3.1 at a bank or building society branch in England and Wales. Option A is the closest distractor because it states the rule 2.2 exemption accurately, but that exemption would be available only if the 3,000 pounds were the only client money the firm held.",
+  "whyWrong": {
+    "A": "Rule 2.2 applies only where the only client money held or received falls within rule 2.1(d); once the firm also holds the brother's rule 2.1(b) stakeholder money the condition fails, so the exemption is unavailable and the advance must go into a client account.",
+    "B": "Rule 2.1(d) expressly treats fees and unpaid disbursements received before delivery of a bill as client money, and rule 2.1(b) treats money held as stakeholder for a third party in relation to regulated services as client money, so neither sum is the firm's own money.",
+    "D": "Rule 4.1 requires client money to be kept separate from money belonging to the firm; the fact that the firm holds no other client money does not license paying client money into a business account, and rule 2.3 requires prompt payment into a client account."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rules 2.1(a), 2.1(b), 2.1(d), 2.2, 2.3(c), 3.1 and 4.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA guidance, Do I need to operate a client account? (updated 16 February 2023), Q2 and Q11",
+      "url": "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA Standards and Regulations glossary, definition of client money (meaning given in rule 2.1 of the SRA Accounts Rules)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts — client money and third-party money (SRA Accounts Rules 2019, rr 2, 3 and 4)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-1",
+  "createdAt": "2026-12-03T06:00:34.000Z"
+}

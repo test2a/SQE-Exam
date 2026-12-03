@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0001",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": ["will-validity-and-formalities"],
+  "stem": "An elderly client attends your office to sign her will, which you have drafted. She has testamentary capacity and knows and approves its contents. In your presence she reads the will through, says she is content with it, and signs her full name at the foot of the last page. You and a trainee solicitor are both in the room and remain there throughout. Each of you watches her sign, and you then sign your own full names in the space provided at the foot of the same page. The will contains no attestation clause and neither of you writes anything other than your signature. The client later asks whether the document is a valid will, because a relative has told her that a will without a formal attestation wording is not effective. Which statement best describes the validity of this will?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The will is invalid because no form of attestation clause appears above the witnesses' signatures, so the document does not show that the signatures were made in the testator's presence."
+    },
+    {
+      "key": "B",
+      "text": "The will is valid because it is in writing and signed by the testator, and each witness has attested and signed it in her presence, no attestation clause being required."
+    },
+    {
+      "key": "C",
+      "text": "The will is invalid because the witnesses signed the will without first acknowledging their signatures in the presence of each other as well as the testator."
+    },
+    {
+      "key": "D",
+      "text": "The will is invalid because the witnesses must have signed before the testator, so that the testator's signature can be made in their presence and in attestation of a document they have already signed."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 9 of the Wills Act 1837 sets the formalities. No will is valid unless it is in writing and signed by the testator (s 9(1)(a)); it appears that the testator intended by the signature to give effect to the will (s 9(1)(b)); the signature is made or acknowledged by the testator in the presence of two or more witnesses present at the same time (s 9(1)(c)); and each witness either attests and signs the will or acknowledges their signature in the presence of the testator, not necessarily in the presence of any other witness (s 9(1)(d)). The section then states expressly that no form of attestation shall be necessary. Applying that here, the will is in writing and signed by the client, who intended to give effect to it; she signed in the presence of two witnesses present at the same time; and each witness watched her sign and then signed in her presence. Nothing more is required. Option A is the closest distractor because it captures the relative's mistaken belief: a missing attestation clause is evidential only and cannot make the will invalid, since the statute abolishes the need for one.",
+  "whyWrong": {
+    "A": "Section 9 of the Wills Act 1837 provides in terms that no form of attestation shall be necessary; the absence of an attestation clause affects the weight of the evidence that the formalities were observed, not the validity of the will.",
+    "C": "Section 9(1)(d) requires each witness to attest and sign, or acknowledge their signature, in the presence of the testator but expressly not necessarily in the presence of any other witness, so a mutual acknowledgement was not required here.",
+    "D": "Section 9(1) requires the testator to sign first, or to acknowledge that signature, in the presence of the two witnesses, and only then for each witness to attest and sign or acknowledge their signature; the sequence described in the facts is the one the statute requires."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 9",
+      "url": "https://www.legislation.gov.uk/ukpga/1837/26/section/9"
+    },
+    {
+      "type": "statute",
+      "cite": "Administration of Justice Act 1982, s 17 (substituting the present s 9 of the Wills Act 1837)",
+      "url": "https://www.legislation.gov.uk/ukpga/1982/53/section/17"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Wills and the Administration of Estates — validity and formalities of wills (Wills Act 1837 s 9)",
+  "difficulty": "foundation",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-1",
+  "createdAt": "2026-12-03T06:00:34.000Z"
+}

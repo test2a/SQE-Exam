@@ -205,8 +205,8 @@ export function PracticeSetup({
               ))}
               <button
                 type="button"
-                className={countChoice === 'all' ? 'count-chip active' : 'count-chip'}
-                aria-pressed={countChoice === 'all'}
+                className={chosenCount === available.length && available.length > 0 ? 'count-chip active' : 'count-chip'}
+                aria-pressed={chosenCount === available.length && available.length > 0}
                 onClick={() => setCountChoice('all')}
               >
                 All {available.length}
