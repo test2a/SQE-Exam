@@ -72,6 +72,7 @@ export interface Question {
   verification?: {
     approvals: number
     reviewers: string[]
+    crossModelApprovals?: boolean | null
     lawCheckedAt?: string
     disputesResolved?: number
   }

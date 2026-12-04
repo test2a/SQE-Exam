@@ -3,6 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import {
   PATHS,
+  approvalIsIndependent,
   bankFingerprint,
   buildTaxonomyIndex,
   loadDisputes,
@@ -57,6 +58,11 @@ const questions = verified
       )
       .map((review) => review.review)
       .sort((a, b) => String(b.checkedAt).localeCompare(String(a.checkedAt)))
+    // Reviews written before the cross-model rule existed still count, but the app must not show
+    // them as independent. This flag tells the reader how strong the review really was.
+    const independent = approvals.filter((review) => approvalIsIndependent(question, review))
+    const crossModelApprovals =
+      question.optionsStandard === 4 ? null : independent.length >= 2
     const disputeCount = disputes.filter(
       (dispute) => dispute.dispute.questionId === question.id && dispute.dispute.status === 'resolved',
     ).length
@@ -67,6 +73,7 @@ const questions = verified
       verification: {
         approvals: Math.max(2, approvals.length),
         reviewers: [...new Set(approvals.map((review) => review.reviewer))],
+        crossModelApprovals,
         lawCheckedAt: approvals.map((review) => review.checkedAt).sort().at(-1) ?? null,
         disputesResolved: disputeCount,
       },

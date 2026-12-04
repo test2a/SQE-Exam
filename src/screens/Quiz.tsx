@@ -290,6 +290,9 @@ export function Quiz({
               {question.verification ? (
                 <span>
                   {question.verification.approvals} independent reviews
+                  {question.verification.crossModelApprovals === false
+                    ? ' (cross-model check pending)'
+                    : ''}
                   {question.verification.lawCheckedAt
                     ? ` · law checked ${question.verification.lawCheckedAt}`
                     : ''}
