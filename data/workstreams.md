@@ -2,6 +2,12 @@ _Updated 2026-12-04 07:10 UTC by the orchestrating session. Keep the newest roun
 
 ### Round: five-option conversion and the independence rule
 
+**Watch out: briefs have carried three bad inputs.** The orchestrator's own briefs contained
+wrong rule numbers for the SRA Accounts Rules, a case that does not exist ("R (Pantellerite)"),
+and two topic ids that are not in the taxonomy. Every author caught them, which is the protocol
+working — but it means an authority or topic id named in a brief is a lead, not a fact. Check it
+against the source or the taxonomy before relying on it.
+
 **Done and pushed**
 
 - Five options (A–E) is now required by the validator, schema and `q:new`; the ten questions
@@ -33,12 +39,12 @@ _Updated 2026-12-04 07:10 UTC by the orchestrating session. Keep the newest roun
 - `Second verify trusts-0002` (deepseek verifier-26).
 - `Second verify property-0002` (deepseek verifier-27).
 - `Verify FLK2 criminal + accounts trio` (deepseek verifier-28 and glm verifier-29).
-- `Author FLK1 tort + dispute topics` (deepseek author-13) — tort-0003, tort-0004, dispute-0003.
-- `Author FLK1 legal services + con law` (glm author-15) — legal-services-0002, con-0002, legal-services-0003.
-- `Author FLK2 wills + accounts` (deepseek author-16) — wills-0003, wills-0004, accounts-0003.
+- `Deepseek verify criminal + accounts` (verifier-30).
+- `Deepseek verify land + trusts + property` (verifier-31).
+- `Deepseek verify FLK1 new trio` (verifier-32) and `Glm verify FLK1 new trio` (verifier-33).
 
-Done this round: FLK2 criminal-0003, criminal-0004 and accounts-0002 authored with five options each
-and are in review.
+Authored but not yet reviewed: FLK1 tort-0003/0004 and dispute-0003 are still being written;
+FLK1 legal-services-0002/0003 and con-0002 are in; FLK2 criminal-0003/0004 and accounts-0002 are in.
 
 **Next, in order**
 

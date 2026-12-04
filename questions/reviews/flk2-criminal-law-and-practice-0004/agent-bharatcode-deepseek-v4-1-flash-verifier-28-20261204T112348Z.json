@@ -1,0 +1,26 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-28",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E before reading the key, and worked the arithmetic myself. Opened PACE 1984 ss 41, 42, 43, 44 and 58 on legislation.gov.uk through r.jina.ai; each returned 'Police and Criminal Evidence Act 1984' with the correct section text. Relevant time: the stem has the man arrested in the same police area and taken straight to a station, so s 41(2)(a) does not apply; s 41(2)(d) fixes the relevant time as arrival at the first police station, 5pm Tuesday (the 4pm arrest time is a red herring and 24 hours after arrest is not the earlier time under (d)). Arithmetic: 24 hours expires 5pm Wednesday; 36 hours expires 5am Thursday. The DI's request at 3pm Wednesday is 22 hours after the relevant time, so it is inside the s 42(4)(a) 24-hour window with three hours to spare. I also checked the second s 42(4)(b) limit: under s 40 the first review is due within six hours of detention being first authorised and the second within nine hours after the first, so the second review fell due by 8am Wednesday, before the 3pm request; the stem's three interviews are consistent with that and no option turns on the point, so a candidate spotting s 42(4) gains no rival answer. s 42(1) text confirmed: an officer of superintendent rank or above responsible for the station, on reasonable grounds as to necessity to secure/preserve or obtain evidence by questioning, indictable offence, and diligent and expeditious investigation, may authorise detention expiring at or before 36 hours after the relevant time - exactly E, and exactly the facts (superintendent, robbery indictable, investigation diligent and expeditious, further questioning planned). s 42(10) requires release no later than 36 hours unless charged or s 43 applies; s 41(8) disapplies the 24-hour release duty where detention is authorised under s 42 or 43. Distractors: A fails because s 41(1) is expressly 'subject to sections 42 and 43' and s 41(8) disapplies the release duty, so extension is possible; B fails on rank (a custody officer has no s 42 power) as well as on conditions; C fails on rank (inspector) and on limit - the 96-hour ceiling exists only through magistrates' court warrants of further detention extended under ss 43-44, never by police authorisation; D fails because s 58(1) gives the right to consult a solicitor privately 'at any time', it does not lapse after 24 hours, and s 42(9) requires the authorising officer to inform the detainee of an unexercised s 58 right. Minor, non-blocking observation only: E states the s 42(1)(a) necessity limb by reference to obtaining evidence by questioning and omits the alternative 'secure or preserve' limb, which is apt on these facts (he wants to question him again) and does not make any other option defensible. No amendment after lawAsOf 2026-12-03 changes the answer; the only relevant recent amendment noted on s 44 (PCSC Act 2022) does not touch ss 41, 42 or 58. Topic police-investigation-and-pace exists in data/taxonomy.json; English and Welsh law; standard difficulty.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/41",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/42",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/43",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/44",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/58",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/40"
+  ],
+  "checkedAt": "2026-12-04T11:23:48.000Z"
+}
