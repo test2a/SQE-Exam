@@ -19,7 +19,9 @@ read this file, `agents/AUTHOR.md`, `agents/VERIFY.md`, `agents/LAW_CURRENCY.md`
    review. A verified question is immutable except through a new revision that goes back through
    the queue.
 5. **Never approve your own question.** The validator rejects self-review. Reviews must be
-   independent and must name the reviewer identity.
+   independent and must name the reviewer identity. Independence includes the model: a reviewer
+   from the author's own model family does not count toward the two approvals, even under a
+   different identity string, because a model grading its own family's work is not a check.
 6. **No invented authority.** Every citation must be opened and checked. If you cannot verify it,
    say so and do not approve. A plausible-sounding case name is worse than no citation.
 7. **One best answer, four demonstrably wrong distractors.** Five options (A–E) are required, matching
