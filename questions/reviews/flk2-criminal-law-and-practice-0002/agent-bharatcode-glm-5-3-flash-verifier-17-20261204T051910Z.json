@@ -1,0 +1,29 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-17",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before opening the key, and reached B. Worked each element on these facts: appropriation under s 3(1) (opening the envelope and using the ticket is an assumption of an owner's rights; the s 3(2) good-faith-purchaser proviso is irrelevant); property under s 4(1) (the paper is personal property, and s 4(1) also includes things in action and intangible property); belonging to another under s 5(1) read verbatim from the data.xml rendering ('Property shall be regarded as belonging to any person having possession or control of it, or having in it any proprietary right or interest') - the neighbour had both possession/control and a proprietary interest in the right it evidences; dishonesty and intention are the two live issues. Dishonesty: applied the Ivey v Genting Casinos [2017] UKSC 67 para 74 two-stage test, which I read verbatim from the Supreme Court's own judgment PDF ('must first ascertain (subjectively) the actual state of the individual's knowledge or belief as to the facts ... the question whether his conduct was honest or dishonest is to be determined by the fact-finder by applying the (objective) standards of ordinary decent people'). His knowledge is established on the stem (he asked, was refused, knew it was hers), and using a concert ticket he had been expressly refused is dishonest by ordinary decent people. Checked that s 2(1)(b) is genuinely unavailable: the stem now pleads both the earlier refusal and his admission that he knew she would not agree, so no belief in consent was ever held - and s 2(1)(b) is a belief defence, not a proxy for what the owner would actually have thought. Section 2(1)(a) (belief in a legal right) and 2(1)(c) (belief the owner cannot be found) are equally unavailable. Intention: s 6 is used only to supply intention, not to complete the offence - and the earlier defect is cured because dishonesty is now independently established on the facts. Section 6(1) applies on its first limb (intention to treat the thing as his own to dispose of regardless of her rights), and additionally on the borrowing limb as glossed in R v Lloyd [1985] QB 829: the ticket is exhausted in use, so returning a torn stub returns the paper with 'all its goodness, virtue and practical value' gone, which is the very example Lloyd gives (stolen railway tickets used before return; a used-up torch battery). The Lloyd ratio was confirmed across several independent reports because BAILII returned an Anubis bot wall; the passage is consistent in every report I read. Distractors: A fails because it treats the physical return of the stub as dispositive and ignores the first limb of s 6(1) and the exhaustion of value; C asserts a belief in consent that the stem expressly excludes by the refusal and his admission, so it is not merely weak but contradicted by the facts; D misstates s 4(1), which expressly includes things in action and intangible property, so the right the ticket evidences is property quite apart from the paper; E fails because presenting a genuine, validly issued ticket is not a false representation under Fraud Act 2006 s 2(1) (s 2(2)-(4): the representation must be untrue or misleading, and implied representations do not help where the ticket was honestly obtained and genuinely admits one person), and he made no representation of fact or law that was false. Law currency: opened Theft Act 1968 ss 1, 2, 3, 4, 5 and 6 and Fraud Act 2006 s 2 on legislation.gov.uk - each page carried the status line 'up to date with all changes known to be in force on or before 30 November / 02 December 2026', i.e. current at lawAsOf (2026-12-03) and today (2026-12-04); no amendment affects the answer, and I am not aware of any post-1968 reform touching ss 1-6 in a way relevant here (s 4(1) text as amended for intangible property read in full). Ivey has not been overruled: its two-stage test was applied and endorsed in the criminal context in R v Barton and Booth [2020] EWCA Crim 575. Spec: 'criminal-law-and-practice' plus topic 'theft-and-related-offences' exist at data/taxonomy.json line 259 ('Theft, robbery, burglary and handling'), matching the SRA SQE1 FLK2 specification topic; English and Welsh law only; difficulty standard and squarely SQE1-level element application rather than a trick. Single best answer: the stem asks one question ('Which statement best describes his liability?'), the five elements are all pleaded on the face of the facts, and no competent candidate could defensibly prefer any of A, C, D or E. Approving.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/1",
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/2",
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/3",
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/4",
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/5",
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/6",
+    "https://www.legislation.gov.uk/ukpga/2006/35/section/2",
+    "https://supremecourt.uk/uploads/uksc_2016_0213_judgment_0e789d3e68.pdf",
+    "https://www.supremecourt.uk/cases/uksc-2016-0213.html"
+  ],
+  "checkedAt": "2026-12-04T05:19:10.182Z"
+}

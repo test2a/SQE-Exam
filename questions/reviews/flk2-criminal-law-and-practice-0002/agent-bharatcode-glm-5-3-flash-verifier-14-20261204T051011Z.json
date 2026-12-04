@@ -1,0 +1,28 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-14",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key, then checked the letter: B matches. Opened Theft Act 1968 ss 1-6 via r.jina.ai and each page returned title 'Theft Act 1968' for the correct URL. s 1(1) needs dishonest appropriation of property belonging to another with intent permanently to deprive. s 2(1)(a)-(c) read verbatim: (a) belief in a legal right to deprive; (b) belief the owner would consent if she knew of the appropriation and the circumstances; (c) belief the owner cannot be discovered. REVISION-2 DISHONESTY POINT: the stem now expressly negates (a) ('he knew it was hers and not his to take') and (b) ('he knew she would not agree to him using it, chose to go ahead all the same'), so no s 2(1) belief is available and the earlier complaint that dishonesty was merely assumed is answered on the facts. Ivey v Genting Casinos [2017] UKSC 67 para 74 (opened the Supreme Court PDF): fact-finding tribunal ascertains the actual state of the individual's knowledge/belief as to facts (here stated: knew it was hers, knew she would refuse, chose to proceed), then judges honesty by the objective standards of ordinary decent people, with no requirement that he appreciate the dishonesty. The stem fixes the subjective state of mind and ordinary decent people would call this dishonest. s 6(1) read verbatim: both limbs are present in the text. The first limb ('intention to treat the thing as his own to dispose of regardless of the other's rights') is made out on his admitted intention never to hand back anything but the used stub; the borrowing limb ('if, but only if, the borrowing or lending is for a period and in circumstances making it equivalent to an outright taking or disposal') is also made out because the single-use ticket is exhausted on use, which is exactly the Lloyd 'all goodness, virtue or practical value gone' situation (Lloyd [1985] QB 829, Lord Lane CJ: a borrowing suffices only if the intention is to return the thing in such a changed state that all its goodness or virtue has gone; note the example of stealing railway tickets to be returned after use). In revision 1 option D treated s 6(1) as completing the offence; in revision 2 the answer is B and the reasoning expressly separates the two limbs: s 6 is used only for intention to permanently deprive, dishonesty is handled under s 2/Ivey, and the reasoning states 'Section 6(1) provides that a person who appropriates property without meaning the other permanently to lose the thing itself is nevertheless to be regarded as having that intention'. That is exactly right: s 6 does not displace dishonesty. DISTRACTORS: A is wrong because returning the exhausted stub does not deny the s 6(1) first-limb intention, and a borrowing that consumes all value is equivalent to an outright taking; A's premise that he 'never intended to deprive permanently' is contradicted by his admitted intention. C is wrong because s 2(1)(b) requires an actual belief in consent, which the stem expressly denies. D is wrong because a ticket is property under s 4(1) (money and all other property, real or personal, including things in action and other intangible property) — at minimum a chattel, and the right it evidences is a thing in action; there is no authority for the assertion that a single-use ticket is not capable of being stolen. E is wrong because fraud by false representation under Fraud Act 2006 s 2 needs a false representation made dishonestly; he presented a genuine ticket validly issued, so no representation was false, and no deception by words or conduct is pleaded. LAW CURRENT: ss 1-6 Theft Act 1968 remain in force as read; the Fraud Act 2006 did not repeal them; nothing after lawAsOf 2026-12-03 changes the answer. I could not open Lloyd on Find Case Law (404) or BAILII (Anubis bot-check); the Lloyd proposition is a well-known one and the statute is decisive, so I record that I relied on the statute on the point that s 6(1) goes only to intention, and I relied on the Court of Appeal's formulation of the 'goodness, virtue or practical value' test as recounted in the case reports in multiple independent sources; the reasoning does not hinge on it because the facts here (a consumable single-use ticket) fall within the first limb of s 6(1) independently of Lloyd. SPEC: subject criminal-law-and-practice and topic theft-and-related-offences exist in data/taxonomy.json (lines 248, 259). SINGLE BEST: exactly one option follows; A, C, D and E each fail on the statutory text.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/1",
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/2",
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/3",
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/4",
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/5",
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/6",
+    "https://www.legislation.gov.uk/ukpga/2006/35/section/2",
+    "https://supremecourt.uk/uploads/uksc_2016_0213_judgment_0e789d3e68.pdf"
+  ],
+  "checkedAt": "2026-12-04T05:10:11.805Z"
+}

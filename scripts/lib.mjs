@@ -310,6 +310,27 @@ export function gatePasses(review) {
   return GATES.every((gate) => review?.gates?.[gate] === 'pass')
 }
 
+/**
+ * Which model family wrote this? "agent:bharatcode/deepseek-v4.1-flash:author-1" and the review's
+ * `model` field both reduce to "deepseek-v4.1-flash". A reviewer from the author's own family is
+ * not independent, even when the identity strings differ.
+ */
+export function familyOf(identity) {
+  const text = String(identity ?? '').trim()
+  if (!text) return null
+  const last = text.includes('/') ? text.slice(text.lastIndexOf('/') + 1) : text
+  const family = last.split(':')[0].trim().toLowerCase()
+  return family || null
+}
+
+/** An approval counts toward the two-review gate only if it comes from another model family. */
+export function approvalIsIndependent(question, review) {
+  const author = familyOf(question?.createdBy)
+  const reviewer = familyOf(review?.model) ?? familyOf(review?.reviewer)
+  if (!author || !reviewer) return false
+  return author !== reviewer
+}
+
 export function validateReview(review, context) {
   const errors = []
   const warnings = []
@@ -331,6 +352,11 @@ export function validateReview(review, context) {
   }
   if (question?.createdBy && review.reviewer?.toLowerCase() === String(question.createdBy).toLowerCase()) {
     add('an author cannot review their own question')
+  }
+  if (question && review.verdict === 'approve' && !approvalIsIndependent(question, review)) {
+    warn(
+      `approval comes from the author's own model family (${familyOf(question.createdBy)}); it does not count toward the two independent approvals`,
+    )
   }
   if (!VERDICTS.includes(review.verdict)) add(`verdict must be one of ${VERDICTS.join(', ')}`)
   if (typeof review.checkedAt !== 'string' || Number.isNaN(Date.parse(review.checkedAt))) {
@@ -381,7 +407,9 @@ export function latestReviewsFor(question, reviews) {
 
 export function assessQuestion(question, allReviews, allDisputes) {
   const reviews = latestReviewsFor(question, allReviews)
-  const approvals = reviews.filter((review) => review.verdict === 'approve' && gatePasses(review))
+  const approving = reviews.filter((review) => review.verdict === 'approve' && gatePasses(review))
+  const approvals = approving.filter((review) => approvalIsIndependent(question, review))
+  const selfFamily = approving.filter((review) => !approvalIsIndependent(question, review))
   const blocking = reviews.filter((review) => review.verdict !== 'approve' || !gatePasses(review))
   const disputes = allDisputes.filter((entry) => entry.dispute.questionId === question.id)
   const openDisputes = disputes.filter((entry) => entry.dispute.status === 'open')
@@ -395,7 +423,7 @@ export function assessQuestion(question, allReviews, allDisputes) {
   const eligible =
     approvals.length >= 2 && blocking.length === 0 && openDisputes.length === 0 && amendPending.length === 0
 
-  return { reviews, approvals, blocking, disputes, openDisputes, amendPending, eligible }
+  return { reviews, approvals, selfFamily, blocking, disputes, openDisputes, amendPending, eligible }
 }
 
 export function bankFingerprint(questions) {

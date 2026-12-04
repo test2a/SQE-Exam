@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-business-law-and-practice-0001",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-12",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Worked the facts before reading the key: Arun is interested in a proposed transaction with the company and said nothing, so s 177 is broken, the hire is voidable, and s 239(4) strips his 60 per cent, leaving Beth's 40 per cent to decide. I reached D. Sources opened via r.jina.ai, each returning the title 'Companies Act 2006' with URL Source matching the legislation URL. s 175 (amended 2008-10-01, 2016-03-01, 2017-12-08, 2026-07-16; no outstanding effects): s 175(3) verbatim 'This duty does not apply to a conflict of interest arising in relation to a transaction or arrangement with the company' — this conflict arises in relation to Vale's hire of the machine from Thornfield, so s 175 is indeed excluded and s 177 is the operative duty. The reasoning reads s 175(3) forwards, unlike revision 1. s 177 (no outstanding effects): s 177(1) 'in any way, directly or indirectly, interested', s 177(4) declaration 'must be made before the company enters into the transaction', and s 177(6)(b) exempts an interest where 'the other directors are already aware of it' — the stem says Arun said nothing, so nothing in s 177(6) saves him. s 178(1): consequences of breach of ss 171-177 'are the same as would apply if the corresponding common law rule or equitable principle applied'; the equitable consequence of an undeclared self-interest is voidability at the company's instance, which the reasoning states (it does not claim a statutory word 'voidable' — s 178 has none — and that is correct). s 180(1)(b) is applied accurately: the transaction escapes being set aside only where s 177 is complied with, and it was not. s 239 (wholly in force 1.10.2007, only version): s 239(3) excludes the director and connected members only from WRITTEN resolutions; s 239(4) for a meeting disregards 'votes in favour of the resolution by the director (if a member of the company) and any member connected with him' and expressly preserves attendance and quorum. The arithmetic is right: Arun holds 60 per cent and s 253(2) makes a director connected with his own spouse, relative, partner or a firm/company he controls, so his 60 per cent is disregarded and Beth's 40 per cent is unanimous among eligible voters, which passes. The reasoning's statement that Beth is not a connected member is correct because she is an ordinary member and nothing in ss 252-253 connects her to Arun. The 2026-07-16 change to ss 170-177 is The Modification of the Law (British Steel Limited Property Transfer) Regulations 2026 (S.I. 2026/833) Sch. para. 1 to a named company and does not touch Vale, so nothing after lawAsOf changes the answer. Distractors: A is wrong because s 170(1) puts the duties to the company, not shareholders. B is wrong on s 175(3) itself plus s 175(6) (Arun chaired, no vote excluding him); I considered whether the s 180(4)(b) articles carve-out could rescue B, and it cannot — it needs articles provisions for conflicts, which are not pleaded. C is wrong because s 177 breach and the equitable consequences do not depend on loss. E is wrong because the transaction is voidable, not void. Single best answer: D is the only option naming the correct route; the opening clause 'Arun breached section 177' is accurate enough to distinguish it from B and E, though a stricter stem would have added 'and no declaration was in fact made'. Minor non-blocking points, recorded only so the author can consider them: (i) the stem says 'Eight months ago' and 'The hire charges are about 30 per cent above the market rate', which invite a s 175(4)(a) 'not reasonably regarded as likely to give rise to a conflict' or failure-to-declare-'nature and extent' argument, but neither makes the marked answer less defensible than the alternatives; (ii) s 182 (interest in existing transactions) may also bite given eight months of payments, but no option tests it and the reasoning's silence is harmless.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/175",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/177",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/178",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/180",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/239"
+  ],
+  "checkedAt": "2026-12-04T05:10:40.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-legal-services-0001",
+  "revision": 3,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-15",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent answer before reading the key: the firm holds material confidential information belonging to a current client whose interest is adverse, there are no effective measures and no consent, so 6.5 prohibits acting and the firm must decline. That is D. Opened the SRA Code of Conduct for Solicitors, RELs and RFLs (current version in effect from 11 April 2025) and read 6.3, 6.4 and 6.5 verbatim: 6.3 binds current and former clients unless disclosure is required or permitted by law or the client consents; 6.4 is a duty to make the client already being acted for aware of material information; 6.5 prohibits acting where the client's interest is adverse to a current or former client for whom the firm holds confidential information material to the matter, unless (a) effective measures give no real risk of disclosure or (b) informed consent is given or evidenced in writing. All four 6.5 elements are engaged on the stem: material information (the April 2025 in-house advice to settle the rival claim bears directly on the same underlying events), adverse interest, no effective measures (same partners, no file segregation), no consent (expressly refused). Opened the SRA guidance 'Confidentiality of client information': its 'Adverse interests and confidential information' section repeats 6.5, its 'Exceptions' section confirms only those two routes, and it states the Bolkiah bar is high. Distractors: A fails because 6.4 governs what the firm tells its own client and is not a route to accepting instructions 6.5 forbids; B fails because 6.3 covers former as well as current clients and 6.5 speaks of information held by the business or employer, not one fee earner or one matter; C fails because writing to both parties is neither exception, and 6.5(b) requires consent given or evidenced in writing, which the owner has refused; E fails because the guidance states the duty of confidentiality applies 'irrespective of the source of the information', so a client volunteering information to his own solicitor is how it becomes confidential rather than how it loses that character. Reasoning quotes 6.5 accurately, applies each element to these facts, correctly places 6.3 and 6.4 in their proper secondary roles and reaches D without a gap. No family-law premise remains, so the revision 1 defect is cured. Law current at 2026-12-03 and today: the Code version in effect from 11 April 2025 is the page served now, and no amendment to 6.3-6.5 changes the answer. In scope: legal-services/confidentiality-and-disclosure exists in data/taxonomy.json; 6.5 sits in the Code's confidentiality section 6.3-6.5, English and Welsh law, standard difficulty. Single best answer: only D gives the correct advice; E is the only tempting alternative and is contradicted by the guidance.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/guidance/confidentiality-client-information/"
+  ],
+  "checkedAt": "2026-12-04T05:23:36.000Z"
+}

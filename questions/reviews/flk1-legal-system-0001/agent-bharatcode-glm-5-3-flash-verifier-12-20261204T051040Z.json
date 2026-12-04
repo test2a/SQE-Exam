@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-legal-system-0001",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-12",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached C before reading the key: the locked-gate remark was made about facts the court did not have to decide (the gate in the case was unlocked), so it is obiter and persuasive at most, not binding. Practice Statement (Judicial Precedent) [1966] 1 WLR 1234 opened at the author's URL (https://www.uniset.ca/other/cs2/19661WLR1234.html, HTTP 200, title 'Practice Statement (Judicial Precedent)', dated 1966 July 26). I checked the exact words: 'while treating former decisions of this House as normally binding, [we] depart from a previous decision when it appears right to do so' and, decisively, 'This announcement is not intended to affect the use of precedent elsewhere than in this House.' The question's two statements about it are therefore accurate: only the Supreme Court (as the House's successor, since the Constitutional Reform Act 2005) may depart from its own previous decisions, and the statement does not affect precedent elsewhere. Nothing in the stem, the reasoning or whyWrong E overstates or understates this; whyWrong D's 'only the Supreme Court may depart from its own decisions, and only under the Practice Statement' is consistent with that closing line. Option E fails cleanly: it claims the first-instance judge 'may depart from the remark only by following the Practice Statement procedure'. That is doubly wrong — a judge of first instance has no Practice Statement power at all (the statement binds only the apex court), and there is nothing for the judge to depart from because an obiter remark is not binding, so no 'departure' procedure is needed. Option A fails because only the ratio binds. Option B fails because the absence of full argument does not make obiter statements binding; I opened Young v Bristol Aeroplane Co Ltd [1944] EWCA Civ 1 (beta.bailii.org, HTTP 200, title 'Young v Bristol Aeroplane Co Ltd [1944] EWCA Civ 1 (28 July 1944)') to test the wording: it records Lord Greene M.R. saying 'so far as dicta are concerned, we are, of course, not bound to follow them', and the per incuriam and conflicting-decisions routes it discusses are powers of the Court of Appeal (and of the House of Lords over its own decisions), not of a court of first instance; so B's premise that only a court of first instance may disregard a Court of Appeal decision where it was decided without proper argument is wrong. Option D fails because a first-instance judge may not depart from binding higher authority merely because he considers it unjust. Supporting sources: Senior Courts Act 1981 s 1 (opened, title 'Senior Courts Act 1981'): the Senior Courts consist of the Court of Appeal, the High Court and the Crown Court. Constitutional Reform Act 2005 s 40 (opened, title 'Constitutional Reform Act 2005') provides the Supreme Court jurisdiction; this is the basis for calling the House of Lords' Practice Statement power the Supreme Court's today. Spec: FLK1 legal-system, precedent-and-courts, ratio and obiter — squarely in the SRA specification. Single best answer: C is the only option giving the correct reason; the distractor set is well-formed because each wrong option fails on a distinct, stated error rather than on vagueness. Nothing after lawAsOf changes the answer; the only 2026 change to a Companies Act section referenced elsewhere is irrelevant."
+  ,
+  "citations": [
+    "https://www.uniset.ca/other/cs2/19661WLR1234.html",
+    "https://beta.bailii.org/ew/cases/EWCA/Civ/1944/1.html",
+    "https://www.legislation.gov.uk/ukpga/1981/54/section/1",
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/40"
+  ],
+  "checkedAt": "2026-12-04T05:10:40.000Z"
+}
