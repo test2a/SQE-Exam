@@ -1,8 +1,102 @@
 {
-  "bankVersion": "e0e1bb36a6bb",
-  "generatedAt": "2026-12-04T08:04:00.830Z",
-  "lastVerifiedAt": "2026-12-04T08:04:00.831Z",
+  "bankVersion": "bfcb214f6105",
+  "generatedAt": "2026-12-04T09:30:26.384Z",
+  "lastVerifiedAt": "2026-12-04T09:30:26.384Z",
   "questions": [
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0001",
+      "revision": 2,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "directors-duties-and-powers"
+      ],
+      "stem": "Vale Joinery Ltd is a private company limited by shares. Its three directors are Arun, Beth and Chris, and its only shareholders are Arun, with 60 per cent of the shares, and Beth, with 40 per cent. Eight months ago Arun chaired a board meeting at which the directors agreed to hire a sanding machine for three years from Thornfield Equipment Ltd, a company in which Arun holds 55 per cent of the shares and of which he is also a director. The hire charges are about 30 per cent above the market rate. Arun said nothing to the other directors about his interest, and Vale has paid six instalments. Chris has just found out. What is the best advice to give Chris?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nothing can be challenged, because the general duties are owed to the shareholders rather than the company and no shareholder has objected to the hire."
+        },
+        {
+          "key": "B",
+          "text": "The board approved the hire at its meeting, and the directors could have authorised Arun's interest under section 175, so there is no breach of duty."
+        },
+        {
+          "key": "C",
+          "text": "Because the hire charges were affordable and the machine has performed well, the company has suffered no loss and therefore has no remedy against Arun."
+        },
+        {
+          "key": "D",
+          "text": "Arun breached section 177, so the hire is voidable at the company's instance and only Beth's vote counts on ratification."
+        },
+        {
+          "key": "E",
+          "text": "The hire contract is automatically void, so the company need take no step to end it and no resolution of the members is required."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 175(1) requires a director to avoid a conflict of interest, but section 175(3) provides that \"this duty does not apply to a conflict of interest arising in relation to a transaction or arrangement with the company\". Arun's interest in Thornfield arises in relation to Vale's hire of the machine, so section 175 is excluded and section 177 is the operative duty. Under section 177(1) a director who is \"in any way, directly or indirectly, interested in a proposed transaction or arrangement with the company\" must declare the nature and extent of that interest to the other directors, and section 177(4) requires this before the company enters into the transaction. Arun's 55 per cent shareholding made him indirectly interested and he declared nothing, so the breach was complete when the hire was agreed. By section 178(1) the consequences are those of the corresponding equitable principle, so the hire is voidable at the company's instance; section 180(1)(b) gives no protection because section 177 was not complied with. The members may ratify under section 239, but section 239(4) disregards votes in favour by the interested director, so Arun's 60 per cent cannot carry ratification and Beth's 40 per cent decides; Beth is not a connected member under sections 252 and 253. Option B is the closest distractor, but the section 175 authorisation machinery never engages here.",
+      "whyWrong": {
+        "A": "Section 170(1) provides that the general duties in sections 171 to 177 are owed by a director to the company, not to its shareholders, so the lack of any shareholder complaint is irrelevant and Chris can raise the matter as a director.",
+        "B": "Section 175 does not apply to this conflict, because section 175(3) excludes a conflict arising in relation to a transaction with the company; the duty broken is section 177, which requires a declaration to the other directors and is not satisfied by the board approving the transaction.",
+        "C": "The duty to declare under section 177 is broken by the non-declaration itself; neither loss nor the fairness of the price is an ingredient of the breach, and the equitable consequences preserved by section 178 are not confined to compensating loss.",
+        "E": "A breach of the general duties renders the transaction voidable at the company's instance rather than void; the company must elect to rescind, and the members may ratify the conduct by resolution under section 239, so doing nothing is not a safe course."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 175(3) (duty to avoid conflicts does not apply to a conflict arising in relation to a transaction or arrangement with the company)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/175"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 177(1) and (4) (declaration of interest in a proposed transaction before the company enters into it)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/177"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 178(1) and (2) (civil consequences of breach of the general duties)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/178"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 180(1)(b) (transaction not liable to be set aside where section 177 is complied with)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/180"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 239(1), (3) and (4) (ratification by members; interested director's votes disregarded)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/239"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 170(1) (general duties owed to the company)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/170"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, ss 252(2) and 253(2) (persons connected with a director; members of a director's family)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/252"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Business Law and Practice — directors' duties, powers and conflicts of interest (Companies Act 2006 ss 170, 175, 177, 178, 180, 239)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-7",
+      "createdAt": "2026-12-03T08:05:00.000Z",
+      "verifiedAt": "2026-12-04T09:30:26.374Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-23",
+          "agent:bharatcode/glm-5.3-flash:verifier-12"
+        ],
+        "lawCheckedAt": "2026-12-04T09:17:20.000Z",
+        "disputesResolved": 0
+      }
+    },
     {
       "schemaVersion": 1,
       "id": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
@@ -99,6 +193,75 @@
           "agent:bharatcode/glm-5.3-flash:verifier-14"
         ],
         "lawCheckedAt": "2026-12-04T07:51:22.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0001",
+      "revision": 3,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "formation-offer-and-acceptance"
+      ],
+      "stem": "Your client attended a public auction of antique furniture and bid 18,000 pounds for a set of six Victorian dining chairs. While the auctioneer was still inviting further bids, the client called out that he withdrew his bid. The auctioneer heard and acknowledged the withdrawal, but then brought the hammer down on the client's bid and asked him to pay. The client had changed his mind about the chairs and has not signed anything. The auctioneer says that the sale was complete when the hammer fell and that a bid cannot be withdrawn once it has been made. What is the best advice on whether the client is bound to buy the chairs?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is bound, because the fall of the hammer completes the sale and a bidder cannot withdraw a bid once it has been made in the room."
+        },
+        {
+          "key": "B",
+          "text": "He is bound, because his bid was an acceptance of the auctioneer's offer to sell the lot to the highest bidder at the auction."
+        },
+        {
+          "key": "C",
+          "text": "He is not bound, because a sale of goods at this price must be evidenced in writing and he has not signed the auctioneer's record of sale."
+        },
+        {
+          "key": "D",
+          "text": "He is not bound, because a bid at auction is an offer that may be retracted before the sale is completed and his withdrawal came first."
+        },
+        {
+          "key": "E",
+          "text": "He is not bound, because an auction sale is complete only when the auctioneer enters the buyer's name in the sale book, and that has not been done."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 57(2) of the Sale of Goods Act 1979 provides that a sale by auction is complete when the auctioneer announces its completion by the fall of the hammer, or in other customary manner, and that until that announcement is made any bidder may retract his bid. A bid at an auction is an offer to buy, not an acceptance: the auctioneer's announcement on the fall of the hammer is the acceptance, and it can only accept an offer that is still open. The client called out his withdrawal and the auctioneer heard and acknowledged it while bids were still being invited, so the offer had been retracted before any acceptance, and the auctioneer had nothing left to accept when he brought the hammer down. The auctioneer's acknowledgement also puts beyond argument that the withdrawal reached him before he brought the hammer down, so there is no question of a retraction that was never communicated. No contract was formed. Option A is the closest distractor because the fall of the hammer does normally conclude the sale, but section 57(2) preserves the right to retract up to that moment, so the announcement cannot revive an offer that has already gone.",
+      "whyWrong": {
+        "A": "Section 57(2) of the Sale of Goods Act 1979 expressly allows a bidder to retract a bid until the auctioneer announces completion, so the fall of the hammer cannot convert a withdrawn bid into a binding sale.",
+        "B": "A bid is an offer to buy, not an acceptance; it is the auctioneer's announcement on the fall of the hammer that accepts the highest subsisting offer, and here there was no subsisting offer to accept.",
+        "C": "Section 4(1) of the Sale of Goods Act 1979 permits a contract of sale to be made by word of mouth or implied from conduct, so no signed record is required and the price of the lot is irrelevant.",
+        "E": "Section 57(2) makes a sale by auction complete when the auctioneer announces completion by the fall of the hammer or in other customary manner. A sale book is an auctioneer's record, not a condition of completion, so its absence neither completes nor defeats a sale; the sale here failed for want of a subsisting bid."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sale of Goods Act 1979, s 57(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/57"
+        },
+        {
+          "type": "statute",
+          "cite": "Sale of Goods Act 1979, s 4(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/4"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Contract — formation: offer, acceptance and communication (auction sales)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "createdAt": "2026-12-03T08:05:00.000Z",
+      "verifiedAt": "2026-12-04T09:30:26.384Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-23",
+          "agent:bharatcode/glm-5.3-flash:verifier-12"
+        ],
+        "lawCheckedAt": "2026-12-04T09:19:40.000Z",
         "disputesResolved": 0
       }
     },

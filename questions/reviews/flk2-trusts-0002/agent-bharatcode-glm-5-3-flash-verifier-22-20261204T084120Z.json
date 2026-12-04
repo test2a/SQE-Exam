@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-trusts-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-22",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided E before reading the key, and E is the only defensible answer. Opened LPA 1925 s 53 on legislation.gov.uk (title 'Law of Property Act 1925') and read 53(1)(b) and 53(1)(c) verbatim: (b) a declaration of trust respecting land must be manifested and proved in writing; (c) a disposition of an equitable interest or trust subsisting at the time of the disposition must be in writing. Shares are pure personalty, so 53(1)(b) cannot apply, and there is no subsisting equitable interest being disposed of, so 53(1)(c) cannot apply either; the reasoning states both points correctly, which disposes of A. On the case law, BAILII returns a bot challenge to plain requests, so I opened Pennington & Anor v Waine & Ors [2002] EWCA Civ 227 (4 March 2002) through the text proxy and read paragraphs 19, 20, 26 and 27, which quote the primary sources. Para 20 sets out Turner LJ's classic dictum in Milroy v Lord (1862) 4 De GF & J 264; 45 ER 1185 in full: the settlor must have done everything which, according to the nature of the property, was necessary to transfer it and render the settlement binding, there is no equity to perfect an imperfect gift, and if the intended mode is transfer the court will not hold the intended transfer to operate as a declaration of trust, 'for then every imperfect instrument would be made effectual by being converted into a perfect trust'. The question's reasoning is faithful to that dictum and correctly applies it: the donor never executed a stock transfer form and never delivered the certificate, so the effective step stayed in his own hands, and the signed note records an intended transfer rather than a declaration that he himself holds on trust. Para 26 to 27 gives the Re Rose test as the author states it for option C: Jenkins J in Re Rose, Midland Bank v Rose [1949] Ch 78 held the donor had 'done everything in his power' only because he had executed a transfer in accordance with the articles and handed it with the certificates to the donee, and Jenkins LJ in Re Rose v IRC [1952] Ch 499, 517-518 described a transfer in the form appropriate under the company's regulations coupled with delivery of transfer and certificate. That is absent here, so C fails. D fails because a deed is not the mode of transferring shares, which pass on a stock transfer form and registration. B fails because equity will not assist a volunteer and a mere intention to give is not a declaration of trust. Distractors are each wrong for a stated reason, not merely less good. Law current: LPA s 53 is unamended in the relevant respects, and Milroy v Lord and Re Rose are still the governing authorities on constitution; Pennington v Waine shows the court may in exceptional circumstances find the transfer complete or a trust arisen on unconscionability, but the stem expressly negates reliance or detriment ('has not acted to her detriment in reliance on his promise'), which keeps the Pennington route closed and keeps E uniquely correct at lawAsOf 2026-12-03 and today. In scope: taxonomy trusts topic constitution-and-formalities exists and matches. Two citation-quality observations that are not gate failures: the Milroy v Lord URL the author gives (vlex.co.uk) returned only a citator page rather than the judgment, and the report citation '[1952] 1 All ER 1217' in the reasoning matches the authorities entry but the case is conventionally cited as [1952] Ch 499; the underlying propositions were verified through Pennington v Waine as described.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/53",
+    "https://www.bailii.org/ew/cases/EWCA/Civ/2002/227.html"
+  ],
+  "checkedAt": "2026-12-04T08:41:20.000Z"
+}

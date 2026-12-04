@@ -21,10 +21,10 @@ _Updated 2026-12-04 07:10 UTC by the orchestrating session. Keep the newest roun
 | theft (`flk2-criminal-law-and-practice-0002`) | 2 | 2 | 0 | promoted |
 | HRA (`flk1-constitutional-and-administrative-law-and-eu-law-0001`) | 3 | 2 | 0 | promoted (verifier-14, verifier-20) |
 | legal services | 3 | 2 | 1 | promoted (verifier-19, verifier-20) |
-| business law (`flk1-business-law-and-practice-0001`) | 2 | 1 | 0 | verifier-12 approve |
-| contract-0001 | 3 | 1 | 0 | verifier-12 approve |
+| business law (`flk1-business-law-and-practice-0001`) | 2 | 2 | 0 | promoted (verifier-12, verifier-23) |
+| contract-0001 | 3 | 2 | 0 | promoted (verifier-12, verifier-23) |
+| contract-0002 | 2 | 1 | 1 | verifier-18 approve (cross-family); one more needed |
 | legal system (`flk1-legal-system-0001`) | 2 | 1 | 0 | verifier-12 approve |
-| contract-0002 | 2 | 0 | 1 | verifier-12 is the author's own family; verifier-18 running |
 
 **Still running when this was written**
 

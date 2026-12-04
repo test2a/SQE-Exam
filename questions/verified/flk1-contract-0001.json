@@ -53,7 +53,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 Contract — formation: offer, acceptance and communication (auction sales)",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
-  "createdAt": "2026-12-03T08:05:00.000Z"
+  "createdAt": "2026-12-03T08:05:00.000Z",
+  "verifiedAt": "2026-12-04T09:30:26.384Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-12",
+      "agent:bharatcode/glm-5.3-flash:verifier-23"
+    ],
+    "lawCheckedAt": "2026-12-04T09:19:40.000Z",
+    "disputesResolved": 0
+  }
 }

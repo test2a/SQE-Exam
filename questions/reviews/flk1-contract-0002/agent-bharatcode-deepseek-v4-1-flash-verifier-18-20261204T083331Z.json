@@ -1,0 +1,29 @@
+{
+  "questionId": "flk1-contract-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-18",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C myself from the stem before reading the key: the botched first service visit is a breach of the express servicing undertaking, not of the description, an express servicing promise has no statutory condition status and falls to be classified under s 11(3) by construction, and eight days of lost production inside a twelve-month contract on a mixer that then ran without difficulty leaves the substantial benefit intact, so the remedy is damages and not rejection. Key matches. SOURCES OPENED: s 11 and s 15A read verbatim through r.jina.ai (titles confirmed as 'Sale of Goods Act 1979'); s 13 and s 14 read through r.jina.ai (r.jina.ai title 'Sale of Goods Act 1979'). Text confirms s 11(3) (classification depends on the construction of the contract), s 11(4) (acceptance converts breach of condition into breach of warranty but does not bar damages), s 13(1A) and s 14(6) (description and satisfactory quality/fitness terms are conditions), and s 15A(1)-(4): (1)(a) a right to reject for breach of a s 13, 14 or 15 term, (1)(b) 'the breach is so slight that it would be unreasonable for him to reject them' with the consequence 'the breach is not to be treated as a breach of condition but may be treated as a breach of warranty', (2) 'This section applies unless a contrary intention appears in, or is to be implied from, the contract', (3) burden on the seller to show the breach fell within (1)(b), (4) does not apply to Scotland. Version notes on the page show no outstanding effects, last amendment 1.10.2015 (CRA 2015 Sch 1 para 15), so the version is the same at lawAsOf 2026-12-03 and today; CRA 2015 Ch 2 Pt 1 carve-outs (s 13(5), s 14(9)) do not apply because the buyer is a bakery, not a consumer. Hong Kong Fir Shipping v Kawasaki Kisen Kaisha [1961] EWCA Civ 7 (20 December 1961) opened at beta.bailii.org through r.jina.ai after plain curl returned a bot check; the report contains the 'substantially the whole benefit which it was intended that he should obtain from the contract' test and the discussion of the unseaworthiness stipulation as neither plainly a condition nor a warranty; I found nothing indicating it has been overruled. FOUR DISTRACTORS: A (replacement) is genuinely and demonstrably false - it asserts a universal rule that a failure to perform an express promise is 'always a breach of condition', which contradicts s 11(3) directly (express contractual promises are not automatically conditions) and Hong Kong Fir; it contains its own false premise in the word 'always', so its wrongness does not depend on the arguable s 15A 'so slight' or contrary-intention limbs the earlier reviewer identified on old A, and it does not even answer the right question since the servicing promise is not a condition in any event. B is wrong because neither SOGA nor the Hong Kong Fir test requires the buyer to give the seller a reasonable time to cure before rejecting; rejection turns on whether the breach was repudiatory when it occurred. D is wrong twice over: it treats the service obligation as a condition (it is not, per s 11(3)) and it asserts that acceptance extinguishes damages, whereas s 11(4) only converts a condition breach into a warranty breach, leaving damages intact. E states the opposite of s 15A(1)(a): s 15A operates precisely where there would be a right to reject for breach of a s 13, 14 or 15 term, and a written description supporting a s 13 claim is the paradigm case, so describing the goods does not displace it; only a contrary intention in or implied from the contract does. REASONING: correctly cites s 11(3), s 13(1A), s 14(6), s 15A including both the 'so slight' limb and the contrary-intention exception, classifies the servicing promise as innominate and applies the Hong Kong Fir substantial-benefit test to these facts; the s 15A discussion is relevant surplusage that supports the no-rejection conclusion rather than contradicting it, and the reasoning no longer contains the erroneous concession about A that blocked old revision 1. Remaining options B, D, E contain no defensible reading. SPEC: FLK1 contract / terms-conditions-and-warranties ('Conditions, warranties and innominate terms, and the right to terminate') exists in data/taxonomy.json and matches the content; English and Welsh law; difficulty standard is appropriate. A typo-level nit only, not a gate failure: the 'Service' wording in option B is hypothetical cure language, and reasoning says 'sounds only in damages' which is correct usage.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/11",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/13",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/14",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/15A",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1979/54/section/11",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1979/54/section/13",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1979/54/section/14",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1979/54/section/15A",
+    "https://r.jina.ai/https://beta.bailii.org/ew/cases/EWCA/Civ/1961/7.html"
+  ],
+  "checkedAt": "2026-12-04T08:33:31.000Z"
+}

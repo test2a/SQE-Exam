@@ -1,0 +1,28 @@
+{
+  "questionId": "flk1-business-law-and-practice-0001",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-23",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached D from the stem before reading the key: Arun is indirectly interested in a proposed transaction with the company and made no declaration, so s 177 is broken; s 175 is out because of s 175(3); the hire is voidable via s 178(1); and on ratification s 239(4) disregards the interested director's votes in favour, so Arun's 60 per cent is discounted, Chris holds no shares, and Beth's 40 per cent is the only vote that counts. All eight cited CA 2006 provisions opened via the r.jina.ai text proxy, each returning title 'Companies Act 2006' with URL Source matching the legislation.gov.uk URL, and each showing 'no known outstanding effects'. Verbatim checks: s 175(3) 'This duty does not apply to a conflict of interest arising in relation to a transaction or arrangement with the company' — the Thornfield hire is exactly such a transaction, so s 177 is the operative duty and the reasoning reads s 175(3) correctly; s 175(6) shows the authorisation machinery would in any event have failed (Arun chaired and voted, and the stem shows no valid authorisation); s 177(1) 'in any way, directly or indirectly, interested', s 177(4) declaration 'before the company enters into the transaction', and s 177(6)(b) exemption only where the other directors are 'already aware of it' — the stem says Arun said nothing and Chris only just found out, so no exemption; s 178(1) makes the consequences those of the corresponding equitable principle, of which voidability at the company's instance is the standard consequence of an undisclosed interest; s 180(1)(b) verbatim ('not liable to be set aside' where s 177 IS complied with) supports the reasoning's converse use; s 239(4) verbatim for meetings: necessary majority 'disregarding votes in favour of the resolution by the director (if a member of the company) and any member connected with him', with attendance and quorum preserved — my own arithmetic on the stated holdings (Arun 60, Beth 40, Chris nil) gives Beth's 40 per cent as the whole eligible electorate, so only her vote counts; s 252(2)(a) routes connectedness through s 253 and s 252(3) expressly excludes 'a person who is himself a director of the company', so Beth (a Vale director, and unrelated to Arun on the facts) is not connected, confirming the reasoning; s 170(1) duties 'owed by a director ... to the company' disposes of A. Currency: ss 170, 175 and 177 carry a 16/07/2026 amendment entry, which the section pages show is the Modification of the Law (British Steel Limited Property Transfer) Regulations 2026 (S.I. 2026/833) Sch. para 1, a modification confined to the British Steel transfer and irrelevant to an ordinary private company; s 239 wholly in force 1.10.2007. Nothing after lawAsOf 2026-12-03 changes the answer. Distractors: A is wrong because the duties are owed to the company (s 170(1)) and Chris can raise the breach as a director; B is wrong twice over, because s 175(3) excludes the s 175 authorisation route and in any event board approval is not the s 177 declaration that was required; C is wrong because breach of s 177 is complete on non-declaration, with no need for loss, and s 178(1) preserves equitable remedies beyond damages; E is wrong because the equitable consequence is voidability at the company's election, not automatic nullity, and s 239 ratification remains possible. Single best answer: D is the only option that states both the correct duty and the correct consequence; the other four each assert a proposition the opened statutory text contradicts.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/170",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/175",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/177",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/178",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/180",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/239",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/252",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/253"
+  ],
+  "checkedAt": "2026-12-04T09:17:20.000Z"
+}
