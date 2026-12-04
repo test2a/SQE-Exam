@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-legal-system-0001",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "legal-system",
   "topics": ["precedent-and-courts"],
@@ -10,14 +10,16 @@
     { "key": "A", "text": "The remark binds the judge because any statement made in a judgment of the Court of Appeal is binding on courts of first instance." },
     { "key": "B", "text": "The remark binds the judge because a decision of the Court of Appeal cannot be departed from by a court of first instance unless it was decided without proper argument." },
     { "key": "C", "text": "The remark is not binding because it went beyond the facts the Court of Appeal had to decide, so it is obiter dicta and carries weight at most." },
-    { "key": "D", "text": "The remark is not binding because a court of first instance may depart from any previous decision of a higher court that it considers unjust." }
+    { "key": "D", "text": "The remark is not binding because a court of first instance may depart from any previous decision of a higher court that it considers unjust." },
+    { "key": "E", "text": "The judge in the new matter may depart from the remark only by following the Practice Statement procedure for departing from precedent." }
   ],
   "answer": "C",
-  "reasoning": "The doctrine of precedent binds lower courts only to the ratio decidendi of a higher court's decision, that is the legal principle necessary to the outcome of the case before it; statements of law that go beyond those facts, or are made in the course of reasoning on a situation that did not arise, are obiter dicta and are persuasive rather than binding. In this judgment the Court of Appeal had to decide whether a duty was owed on the facts of an unlocked side gate, so that is the ratio. The observation about what would have happened had the gate been locked and the visitor climbed the wall was made on facts the court did not have to decide and is therefore obiter. It may be considered and given weight because it comes from the Court of Appeal, but it does not bind the judge in the shop-matter, where the facts differ again. Option B is the closest distractor: it states the general rule that decisions of a superior court bind courts below, but that rule applies to the ratio decidendi alone, not to every sentence in the judgment.",
+  "reasoning": "The doctrine of precedent binds lower courts only to the ratio decidendi of a higher court's decision, that is the legal principle necessary to the outcome of the case before it; statements of law that go beyond those facts, or are made in the course of reasoning on a situation that did not arise, are obiter dicta and are persuasive rather than binding. In this judgment the Court of Appeal had to decide whether a duty was owed on the facts of an unlocked side gate, so that is the ratio. The observation about what would have happened had the gate been locked and the visitor climbed the wall was made on facts the court did not have to decide and is therefore obiter. It may be considered and given weight because it comes from the Court of Appeal, but it does not bind the judge in the shop-matter, where the facts differ again. Option B is the closest distractor: it states the general rule that decisions of a superior court bind courts below, but that rule applies to the ratio decidendi alone, not to every sentence in the judgment. Option E names the right mechanism but the wrong court: the Practice Statement [1966] 1 WLR 1234 allows only the Supreme Court to depart from its own previous decisions, and a judge of first instance has no power to depart from a Court of Appeal decision at all, whether obiter or ratio.",
   "whyWrong": {
     "A": "Not every statement in a judgment is binding; only the ratio decidendi, the reasoning necessary to the decision, binds a lower court, while other observations are merely persuasive.",
     "B": "The rule that a court of first instance follows Court of Appeal decisions applies to the ratio decidendi of those decisions; the absence of full argument may reduce weight but does not stop obiter observations binding.",
-    "D": "Judicial precedent means a first instance judge cannot invent a discretion to depart from binding higher authority; only the Supreme Court may depart from its own decisions, and only under the Practice Statement."
+    "D": "Judicial precedent means a first instance judge cannot invent a discretion to depart from binding higher authority; only the Supreme Court may depart from its own decisions, and only under the Practice Statement.",
+    "E": "The Practice Statement permits the Supreme Court alone to depart from its own previous decisions. A court of first instance cannot use it against a Court of Appeal judgment, and there is nothing to depart from here because an obiter remark binds no one."
   },
   "authorities": [
     { "type": "case", "cite": "Practice Statement (Judicial Precedent) [1966] 1 WLR 1234", "url": "https://www.uniset.ca/other/cs2/19661WLR1234.html" },
@@ -28,6 +30,6 @@
   "specRef": "FLK1 Legal System — court structure, hierarchy and the doctrine of precedent",
   "difficulty": "standard",
   "status": "pending",
-  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-2",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-9",
   "createdAt": "2026-12-03T08:06:40.000Z"
 }

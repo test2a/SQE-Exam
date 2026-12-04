@@ -1,57 +1,82 @@
 {
   "schemaVersion": 1,
   "id": "flk1-business-law-and-practice-0001",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "business-law-and-practice",
   "topics": ["directors-duties-and-powers"],
-  "stem": "Your firm advises Vale Joinery Ltd, a private company with unamended model articles. Two of its four directors, Arun and Beth, are also its only shareholders, holding 40 per cent and 35 per cent. Last year Arun persuaded the board, at a meeting he chaired and where his own vote was counted, to buy sheet timber at about 30 per cent above the market price from a narrow supplier owned by his sister. Arun did not tell the other directors about the link. The company made no loss, because the timber was used on a contract the company could equally have placed with another supplier. Chris, the remaining director, has only now learnt what happened and asks whether anything can be done. What is the best advice to give Chris?",
+  "stem": "Vale Joinery Ltd is a private company limited by shares. Its three directors are Arun, Beth and Chris, and its only shareholders are Arun, with 60 per cent of the shares, and Beth, with 40 per cent. Eight months ago Arun chaired a board meeting at which the directors agreed to hire a sanding machine for three years from Thornfield Equipment Ltd, a company in which Arun holds 55 per cent of the shares and of which he is also a director. The hire charges are about 30 per cent above the market rate. Arun said nothing to the other directors about his interest, and Vale has paid six instalments. Chris has just found out. What is the best advice to give Chris?",
   "options": [
     {
       "key": "A",
-      "text": "There is nothing to challenge, because the general duties are owed to the shareholders rather than to the company and no shareholder has complained about the purchase."
+      "text": "Nothing can be challenged, because the general duties are owed to the shareholders rather than the company and no shareholder has objected to the hire."
     },
     {
       "key": "B",
-      "text": "Arun has breached the duty to avoid conflicts of interest under section 175, and because he is a shareholder only the members of the company can, by ordinary resolution, authorise or ratify what he did."
+      "text": "The board approved the hire at its meeting, and the directors could have authorised Arun's interest under section 175, so there is no breach of duty."
     },
     {
       "key": "C",
-      "text": "Arun has done nothing that can be challenged unless the company can establish that the timber was defective or that the price it paid was unreasonable in amount."
+      "text": "Because the hire charges were affordable and the machine has performed well, the company has suffered no loss and therefore has no remedy against Arun."
     },
     {
       "key": "D",
-      "text": "Chris can apply to the court to impose a penalty on Arun personally, which the court will pay to Chris and Beth as a proportionate share of their dividends."
+      "text": "Arun breached section 177, so the hire is voidable at the company's instance and only Beth's vote counts on ratification."
+    },
+    {
+      "key": "E",
+      "text": "The hire contract is automatically void, so the company need take no step to end it and no resolution of the members is required."
     }
   ],
-  "answer": "B",
-  "reasoning": "Section 175(1) of the Companies Act 2006 requires a director to avoid a situation in which he has, or can have, a direct or indirect interest that conflicts, or may conflict, with the interests of the company. Section 175(2) applies this in particular where property, information or opportunity is exploited, and it is immaterial whether the company could itself have taken advantage of the property, information or opportunity. Section 175(3) excludes only a conflict arising in a transaction with the company itself; here the buyer is Vale Joinery and the seller is the sister's company, so section 175 applies, and section 177 does not. Section 175(4)(b) allows the directors to authorise the matter, but section 175(6) says that authorisation is effective only if the quorum requirement is met without counting the interested director and the matter is agreed without his vote. Arun chaired the meeting and his vote was counted, so no valid authorisation exists. The same point defeats ratification: section 239(2) requires a members' resolution, and section 239(4) requires the necessary majority disregarding the votes in favour by the director and any member connected with him.",
+  "answer": "D",
+  "reasoning": "Section 175(1) requires a director to avoid a conflict of interest, but section 175(3) provides that \"this duty does not apply to a conflict of interest arising in relation to a transaction or arrangement with the company\". Arun's interest in Thornfield arises in relation to Vale's hire of the machine, so section 175 is excluded and section 177 is the operative duty. Under section 177(1) a director who is \"in any way, directly or indirectly, interested in a proposed transaction or arrangement with the company\" must declare the nature and extent of that interest to the other directors, and section 177(4) requires this before the company enters into the transaction. Arun's 55 per cent shareholding made him indirectly interested and he declared nothing, so the breach was complete when the hire was agreed. By section 178(1) the consequences are those of the corresponding equitable principle, so the hire is voidable at the company's instance; section 180(1)(b) gives no protection because section 177 was not complied with. The members may ratify under section 239, but section 239(4) disregards votes in favour by the interested director, so Arun's 60 per cent cannot carry ratification and Beth's 40 per cent decides; Beth is not a connected member under sections 252 and 253. Option B is the closest distractor, but the section 175 authorisation machinery never engages here.",
   "whyWrong": {
-    "A": "Section 170(1) provides that the general duties in sections 171 to 177 are owed by a director to the company, not to the shareholders, so the absence of a shareholder complaint does not give the conduct any immunity.",
-    "C": "The section 175 duty is not concerned with whether the company suffered a loss; section 175(2) makes it immaterial whether the company could itself have taken advantage of the opportunity or property, so a defensible price and a sound product do not cure the undisclosed conflict.",
-    "D": "The duties are owed to the company and any remedy for breach is a matter for the company, so a remedy cannot be diverted to individual members in proportion to their shareholdings."
+    "A": "Section 170(1) provides that the general duties in sections 171 to 177 are owed by a director to the company, not to its shareholders, so the lack of any shareholder complaint is irrelevant and Chris can raise the matter as a director.",
+    "B": "Section 175 does not apply to this conflict, because section 175(3) excludes a conflict arising in relation to a transaction with the company; the duty broken is section 177, which requires a declaration to the other directors and is not satisfied by the board approving the transaction.",
+    "C": "The duty to declare under section 177 is broken by the non-declaration itself; neither loss nor the fairness of the price is an ingredient of the breach, and the equitable consequences preserved by section 178 are not confined to compensating loss.",
+    "E": "A breach of the general duties renders the transaction voidable at the company's instance rather than void; the company must elect to rescind, and the members may ratify the conduct by resolution under section 239, so doing nothing is not a safe course."
   },
   "authorities": [
     {
       "type": "statute",
-      "cite": "Companies Act 2006, ss 170(1), 175(1)-(6) and 239(1)-(4)",
+      "cite": "Companies Act 2006, s 175(3) (duty to avoid conflicts does not apply to a conflict arising in relation to a transaction or arrangement with the company)",
       "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/175"
     },
     {
       "type": "statute",
-      "cite": "Companies Act 2006, s 239(2) and (4) (ratification by members' resolution)",
+      "cite": "Companies Act 2006, s 177(1) and (4) (declaration of interest in a proposed transaction before the company enters into it)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/177"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 178(1) and (2) (civil consequences of breach of the general duties)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/178"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 180(1)(b) (transaction not liable to be set aside where section 177 is complied with)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/180"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 239(1), (3) and (4) (ratification by members; interested director's votes disregarded)",
       "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/239"
     },
     {
       "type": "statute",
-      "cite": "Companies Act 2006, s 177 (declaration of interest in proposed transaction or arrangement)",
-      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/177"
+      "cite": "Companies Act 2006, s 170(1) (general duties owed to the company)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/170"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 252(2) and 253(2) (persons connected with a director; members of a director's family)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/252"
     }
   ],
   "lawAsOf": "2026-12-03",
-  "specRef": "FLK1 Business Law and Practice — directors' duties, powers and conflicts of interest (Companies Act 2006 ss 170, 175, 177, 239)",
+  "specRef": "FLK1 Business Law and Practice — directors' duties, powers and conflicts of interest (Companies Act 2006 ss 170, 175, 177, 178, 180, 239)",
   "difficulty": "standard",
   "status": "pending",
-  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-7",
   "createdAt": "2026-12-03T08:05:00.000Z"
 }

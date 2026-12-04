@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-contract-0001",
-  "revision": 2,
+  "revision": 3,
   "flk": "FLK1",
   "subject": "contract",
   "topics": [
@@ -24,6 +24,10 @@
     {
       "key": "D",
       "text": "He is not bound, because a bid at auction is an offer that may be retracted before the sale is completed and his withdrawal came first."
+    },
+    {
+      "key": "E",
+      "text": "He is not bound, because an auction sale is complete only when the auctioneer enters the buyer's name in the sale book, and that has not been done."
     }
   ],
   "answer": "D",
@@ -31,7 +35,8 @@
   "whyWrong": {
     "A": "Section 57(2) of the Sale of Goods Act 1979 expressly allows a bidder to retract a bid until the auctioneer announces completion, so the fall of the hammer cannot convert a withdrawn bid into a binding sale.",
     "B": "A bid is an offer to buy, not an acceptance; it is the auctioneer's announcement on the fall of the hammer that accepts the highest subsisting offer, and here there was no subsisting offer to accept.",
-    "C": "Section 4(1) of the Sale of Goods Act 1979 permits a contract of sale to be made by word of mouth or implied from conduct, so no signed record is required and the price of the lot is irrelevant."
+    "C": "Section 4(1) of the Sale of Goods Act 1979 permits a contract of sale to be made by word of mouth or implied from conduct, so no signed record is required and the price of the lot is irrelevant.",
+    "E": "Section 57(2) makes a sale by auction complete when the auctioneer announces completion by the fall of the hammer or in other customary manner. A sale book is an auctioneer's record, not a condition of completion, so its absence neither completes nor defeats a sale; the sale here failed for want of a subsisting bid."
   },
   "authorities": [
     {
@@ -49,6 +54,6 @@
   "specRef": "FLK1 Contract — formation: offer, acceptance and communication (auction sales)",
   "difficulty": "standard",
   "status": "pending",
-  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
   "createdAt": "2026-12-03T08:05:00.000Z"
 }

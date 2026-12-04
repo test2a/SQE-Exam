@@ -1,34 +1,41 @@
 {
   "schemaVersion": 1,
   "id": "flk2-criminal-law-and-practice-0002",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "criminal-law-and-practice",
   "topics": ["theft-and-related-offences"],
-  "stem": "A man lives in a block of flats. His neighbour, who is away for the weekend, has left an envelope addressed to herself in the shared hallway. It contains a ticket for a concert at the local arena that admits one person on one evening. The man opens the envelope, takes the ticket and uses it that night. The ticket is checked at the door and the stub is torn off. He leaves the stub in a bin outside the arena. He accepts that he knew the ticket was his neighbour's, that she had not given him permission to take it, and that she would never get the ticket back. He says he never meant to keep it for himself and would have returned it if it had still been usable. He is charged with theft of the ticket. Which statement best describes his liability?",
+  "stem": "A man lives in a block of flats. His neighbour, who is away for the weekend, has left an envelope addressed to herself in the shared hallway. It contains a ticket for a concert at the local arena that admits one person on one evening. The man had asked the neighbour for the ticket earlier that week and she had refused to let him have it. He knew it was hers and not his to take. He opens the envelope, takes the ticket and uses it that night. The ticket is checked at the door and the stub is torn off, and he leaves the stub in a bin outside the arena. When questioned he says that he knew she would not agree to him using it, chose to go ahead all the same, and never intended to hand back anything but the used stub. He is charged with theft of the ticket. Which statement best describes his liability?",
   "options": [
-    { "key": "A", "text": "He is not guilty of theft, because he intended only to borrow the ticket for the evening and did not intend to keep it." },
-    { "key": "B", "text": "He is not guilty of theft, because a ticket is a right rather than physical property and so cannot be stolen." },
-    { "key": "C", "text": "He is not guilty of theft, because his neighbour was away and could not have used the ticket herself, so she has lost nothing." },
-    { "key": "D", "text": "He is guilty of theft, because his use exhausted the single-use ticket, making the borrowing equivalent to an outright taking." }
+    { "key": "A", "text": "He is not guilty of theft, because he handed back everything that remained of the ticket and so never intended to deprive his neighbour of it permanently." },
+    { "key": "B", "text": "He is guilty of theft, because he intended to treat the ticket as his own to dispose of regardless of his neighbour's rights." },
+    { "key": "C", "text": "He is not guilty of theft, because he believed his neighbour would have consented to his using the ticket had she known the circumstances." },
+    { "key": "D", "text": "He is not guilty of theft, because a single-use concert ticket records a contractual right that is not capable of being stolen." },
+    { "key": "E", "text": "He is guilty of fraud by false representation, because he presented a ticket at the arena door that he had no right to present." }
   ],
-  "answer": "D",
-  "reasoning": "Theft Act 1968, s 1(1) requires a dishonest appropriation of property belonging to another with the intention of permanently depriving the other of it. The ticket belongs to the neighbour within s 5(1), which treats property as belonging to anyone having possession or control of it or a proprietary right or interest in it. Taking and using the ticket is an appropriation under s 3(1), an assumption of the rights of an owner. The real issue is intention. Section 6(1) provides that a person who appropriates property without meaning the other permanently to lose the thing itself is nevertheless treated as having that intention if he intends to treat the thing as his own to dispose of regardless of the other's rights, and that a borrowing may amount to this where it is for a period and in circumstances making it equivalent to an outright taking or disposal. A ticket admitting one person on one evening is exhausted by a single use. Once the stub is torn off nothing of value remains to hand back, so the borrowing is equivalent to an outright taking and s 6(1) supplies the intention. Option A is the closest distractor, but not wanting to keep the ticket misses the point of s 6(1) entirely.",
+  "answer": "B",
+  "reasoning": "Theft Act 1968, s 1(1) requires a dishonest appropriation of property belonging to another with the intention of permanently depriving the other of it. The ticket is property under s 4(1) and belongs to the neighbour under s 5(1) as the person having possession and control of it. Opening the envelope and using the ticket is an assumption of the rights of an owner and so an appropriation under s 3(1). Dishonesty is decided as Ivey v Genting Casinos [2017] UKSC 67, para 74 requires: the facts the man believed are established, and ordinary decent people would call using a ticket he had been refused dishonest. None of the s 2(1) beliefs applies, because he knew she would not agree. The one remaining question is intention. Section 6(1) provides that a person who appropriates property without meaning the other permanently to lose the thing itself is nevertheless to be regarded as having that intention if his intention is to treat the thing as his own to dispose of regardless of the other's rights, and a borrowing may amount to that if the borrowing is for a period and in circumstances making it equivalent to an outright taking or disposal. The man intended to use up the ticket on the night in question, leaving his neighbour nothing but an exhausted stub, and R v Lloyd [1985] QB 829 treats a borrowing as equivalent to an outright taking when the thing is returned with all its goodness, virtue or practical value gone. Option B is therefore correct. The closest distractor is A, which correctly identifies that a stub came back but ignores the first limb of s 6(1): the intention to dispose of the ticket as his own whatever she wanted defeats the argument that he meant her to have it back in substance.",
   "whyWrong": {
-    "A": "Section 6(1) of the Theft Act 1968 treats a borrowing as an intention permanently to deprive where it is for a period and in circumstances making it equivalent to an outright taking. Meaning to give back a used stub is not meaning to give back the thing taken.",
-    "B": "Section 4(1) defines property as including money and all other property, real or personal, including things in action. A ticket is a piece of paper and also represents a right, and each is capable of being stolen.",
-    "C": "Theft does not require the owner to suffer financial loss or to have been able to make use of the property. Depriving her of the ticket itself, which she had chosen to keep, is sufficient."
+    "A": "Returning the torn stub does not show he meant his neighbour to lose nothing. Section 6(1) looks at whether he intended to treat the thing as his own to dispose of regardless of her rights, and the borrowed ticket had to be used up to serve that intention.",
+    "C": "Section 2(1)(b) only helps where the accused actually believed the owner would consent if she knew the circumstances. He had asked for the ticket and been refused, and he admits he knew she would not agree, so that belief was never held.",
+    "D": "Section 4(1) includes things in action and other intangible property within property. A concert ticket is at least a piece of paper, and the right it evidences is also property, so it is capable of being stolen.",
+    "E": "Fraud by false representation under the Fraud Act 2006, s 2 requires a false representation made dishonestly. The man made no representation; he presented a genuine ticket that had been validly issued, so the elements of that offence are not made out."
   },
   "authorities": [
-    { "type": "statute", "cite": "Theft Act 1968, s 6(1)", "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/6" },
+    { "type": "statute", "cite": "Theft Act 1968, s 1(1)", "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/1" },
+    { "type": "statute", "cite": "Theft Act 1968, s 2(1)", "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/2" },
+    { "type": "statute", "cite": "Theft Act 1968, s 3(1)", "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/3" },
+    { "type": "statute", "cite": "Theft Act 1968, s 4(1)", "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/4" },
     { "type": "statute", "cite": "Theft Act 1968, s 5(1)", "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/5" },
-    { "type": "statute", "cite": "Theft Act 1968, s 1(1) and s 3(1)", "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/1" },
-    { "type": "statute", "cite": "Theft Act 1968, s 4(1)", "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/4" }
+    { "type": "statute", "cite": "Theft Act 1968, s 6(1)", "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/6" },
+    { "type": "statute", "cite": "Fraud Act 2006, s 2", "url": "https://www.legislation.gov.uk/ukpga/2006/35/section/2" },
+    { "type": "case", "cite": "Ivey v Genting Casinos (UK) Ltd (t/a Crockfords) [2017] UKSC 67", "url": "https://www.bailii.org/uk/cases/UKSC/2017/67.html" },
+    { "type": "case", "cite": "R v Lloyd [1985] QB 829", "url": "https://www.bailii.org/ew/cases/EWCA/Crim/1985/1.html" }
   ],
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Criminal Law and Practice — theft and related offences",
   "difficulty": "standard",
   "status": "pending",
-  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-4",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-7",
   "createdAt": "2026-12-03T12:00:00.000Z"
 }

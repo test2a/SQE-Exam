@@ -1,38 +1,89 @@
 {
   "schemaVersion": 1,
   "id": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
-  "revision": 2,
+  "revision": 3,
   "flk": "FLK1",
   "subject": "constitutional-and-administrative-law-and-eu-law",
-  "topics": ["human-rights-act-and-echr"],
+  "topics": [
+    "human-rights-act-and-echr"
+  ],
   "stem": "A local authority has refused a woman's application for a tenancy of a council flat. The decision was taken last month under regulations made by a government minister under powers contained in an Act of Parliament. The regulations require applicants to have lived in the borough for at least five years, and she has lived there for four years and eleven months. She alleges that the rule interferes with her right to respect for her private and family life under Article 8 of the Convention. She has asked a solicitor whether she can challenge the regulation itself, as well as the decision made under it, and what difference a Convention argument would make for her personally. Which course of action is best?",
   "options": [
-    { "key": "A", "text": "Advise that, under section 3 of the Human Rights Act 1998, the High Court must read and give effect to the five-year rule so far as possible compatibly with Article 8, and that if no compatible reading is possible it should quash the regulation; section 7 permits her to rely on Article 8 as its victim." },
-    { "key": "B", "text": "Advise that only a declaration of incompatibility is available, and that under section 4 the regulation would cease to have effect, allowing her application to be reconsidered under the earlier rules." },
-    { "key": "C", "text": "Advise that she has no case because Article 8 does not apply to the allocation of social housing, which is an economic entitlement rather than a private or family matter." },
-    { "key": "D", "text": "Advise that, because sections 3 and 4 of the Human Rights Act 1998 apply to primary legislation only, she must ask the council to change its own policy rather than challenge the regulations in court." }
+    {
+      "key": "A",
+      "text": "Advise that, under section 3 of the Human Rights Act 1998, the High Court must read and give effect to the five-year rule so far as possible compatibly with Article 8, and that if no compatible reading is possible it should quash the regulation; section 7 permits her to rely on Article 8 as its victim."
+    },
+    {
+      "key": "B",
+      "text": "Advise that only a declaration of incompatibility is available, and that under section 4 the regulation would cease to have effect, allowing her application to be reconsidered under the earlier rules."
+    },
+    {
+      "key": "C",
+      "text": "Advise that she has no case because Article 8 does not apply to the allocation of social housing, which is an economic entitlement rather than a private or family matter."
+    },
+    {
+      "key": "D",
+      "text": "Advise that, because sections 3 and 4 of the Human Rights Act 1998 apply to primary legislation only, she must ask the council to change its own policy rather than challenge the regulations in court."
+    },
+    {
+      "key": "E",
+      "text": "Advise that she must first take her complaint through the council's own complaints procedure and then to the Local Government and Social Care Ombudsman, because a Convention right cannot be relied on in court until those routes are exhausted."
+    }
   ],
   "answer": "A",
   "reasoning": "Section 3(1) of the Human Rights Act 1998 provides that, so far as it is possible to do so, primary legislation and subordinate legislation must be read and given effect in a way which is compatible with the Convention rights, and section 3(2)(a) applies that duty to legislation whenever enacted. The five-year residency rule is subordinate legislation made by a minister under an Act of Parliament, so the High Court hearing her judicial review must first attempt a compatible construction. Section 3(2)(c), however, withholds that protection from incompatible subordinate legislation only where, disregarding any possibility of revocation, primary legislation prevents removal of the incompatibility. Here nothing in the parent Act stops the minister revoking or amending his own regulations, so removal is possible and the court is free to act compatibly. If the rule cannot be read compatibly, the court quashes it: section 6(1) makes it unlawful for a court as a public authority to act incompatibly, and the Supreme Court held in RR v Secretary of State for Work and Pensions [2019] UKSC 52, at paragraph 29, that had it been intended that section 3 would not affect incurably incompatible subordinate legislation where no primary legislation prevented removal of the incompatibility, the Act would have said so. Option B is the closest distractor, but section 4(4)(b) permits a declaration for subordinate legislation only where the parent Act prevents removal of the incompatibility, which is not the case here, and section 4(6)(a) means a declaration would in any event leave the rule in force. Section 7(1) read with section 7(7) and Article 34 lets her rely on Article 8 as the disappointed applicant, a victim of the council's act, and her decision was taken last month, well inside the one-year period in section 7(5).",
   "whyWrong": {
     "B": "Section 4(3) and 4(4)(b) allow a declaration of incompatibility for subordinate legislation only where, disregarding any possibility of revocation, the parent Act prevents removal of the incompatibility. The minister can revoke or amend these regulations, so that condition fails and no declaration is available. Even if one were made, section 4(6)(a) provides that it does not affect the validity, continuing operation or enforcement of the provision, so the regulation would not cease to have effect.",
     "C": "Article 8 is engaged by the allocation of social housing; in R (Carmichael) v Secretary of State for Work and Pensions [2016] UKSC 58, at paragraph 13, the Supreme Court treated Article 8 as protecting private and family life in a challenge to housing benefit rules for social tenants and found a violation taken with Article 14. Calling the tenancy an economic entitlement does not remove the rule's effect on her home and family life.",
-    "D": "Section 3(1) expressly binds the court to read and give effect to both primary and subordinate legislation compatibly with Convention rights, and section 3(2)(a) applies it whenever enacted; section 4(3) similarly contemplates declarations about subordinate legislation. The regulations can therefore be construed, or quashed, in judicial review, and section 31(1)(a) of the Senior Courts Act 1981 supplies the quashing order."
+    "D": "Section 3(1) expressly binds the court to read and give effect to both primary and subordinate legislation compatibly with Convention rights, and section 3(2)(a) applies it whenever enacted; section 4(3) similarly contemplates declarations about subordinate legislation. The regulations can therefore be construed, or quashed, in judicial review, and section 31(1)(a) of the Senior Courts Act 1981 supplies the quashing order.",
+    "E": "There is no duty to exhaust a complaints procedure or to go to the Ombudsman before relying on a Convention right: section 7(1)(b) permits a person to rely on the right in any proceedings, and judicial review of the regulation is available without that step. The Ombudsman is an alternative remedy, not a precondition."
   },
   "authorities": [
-    { "type": "statute", "cite": "Human Rights Act 1998, s 3 (interpretation of legislation)", "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/3" },
-    { "type": "statute", "cite": "Human Rights Act 1998, s 4 (declaration of incompatibility), especially s 4(3), s 4(4)(b) and s 4(6)(a)", "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4" },
-    { "type": "statute", "cite": "Human Rights Act 1998, s 6 (acts of public authorities)", "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/6" },
-    { "type": "statute", "cite": "Human Rights Act 1998, s 7 (proceedings), especially s 7(1), s 7(5) and s 7(7)", "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/7" },
-    { "type": "statute", "cite": "Senior Courts Act 1981, s 31(1)(a) (application for judicial review; quashing order)", "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/31" },
-    { "type": "case", "cite": "RR v Secretary of State for Work and Pensions [2019] UKSC 52", "url": "https://caselaw.nationalarchives.gov.uk/uksc/2019/52" },
-    { "type": "case", "cite": "R (Carmichael) v Secretary of State for Work and Pensions [2016] UKSC 58", "url": "https://caselaw.nationalarchives.gov.uk/uksc/2016/58" },
-    { "type": "guidance", "cite": "Administrative Court Judicial Review Guide 2024, paras 12.6.2 to 12.6.4 (declarations of incompatibility)", "url": "https://www.judiciary.uk/wp-content/uploads/2024/09/24.85_HMCTS_Administrative_Court_Guide_2024_WEB1.pdf" }
+    {
+      "type": "statute",
+      "cite": "Human Rights Act 1998, s 3 (interpretation of legislation)",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/3"
+    },
+    {
+      "type": "statute",
+      "cite": "Human Rights Act 1998, s 4 (declaration of incompatibility), especially s 4(3), s 4(4)(b) and s 4(6)(a)",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4"
+    },
+    {
+      "type": "statute",
+      "cite": "Human Rights Act 1998, s 6 (acts of public authorities)",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/6"
+    },
+    {
+      "type": "statute",
+      "cite": "Human Rights Act 1998, s 7 (proceedings), especially s 7(1), s 7(5) and s 7(7)",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/7"
+    },
+    {
+      "type": "statute",
+      "cite": "Senior Courts Act 1981, s 31(1)(a) (application for judicial review; quashing order)",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/31"
+    },
+    {
+      "type": "case",
+      "cite": "RR v Secretary of State for Work and Pensions [2019] UKSC 52",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2019/52"
+    },
+    {
+      "type": "case",
+      "cite": "R (Carmichael) v Secretary of State for Work and Pensions [2016] UKSC 58",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2016/58"
+    },
+    {
+      "type": "guidance",
+      "cite": "Administrative Court Judicial Review Guide 2024, paras 12.6.2 to 12.6.4 (declarations of incompatibility)",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2024/09/24.85_HMCTS_Administrative_Court_Guide_2024_WEB1.pdf"
+    }
   ],
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 Constitutional and Administrative Law and EU Law — the Human Rights Act 1998 and the ECHR",
   "difficulty": "standard",
   "status": "pending",
-  "createdBy": "agent:bharatcode/glm-5.3-flash:author-6",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
   "createdAt": "2026-12-03T08:06:40.000Z"
 }
