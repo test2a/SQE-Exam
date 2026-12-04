@@ -23,8 +23,8 @@ _Updated 2026-12-04 07:10 UTC by the orchestrating session. Keep the newest roun
 | HRA (`flk1-constitutional-and-administrative-law-and-eu-law-0001`) | 3 | 1 | 0 | verifier-14 approve |
 | contract-0001 | 3 | 1 | 0 | verifier-12 approve |
 | legal system (`flk1-legal-system-0001`) | 2 | 1 | 0 | verifier-12 approve |
+| legal services | 3 | 1 | 1 | verifier-19 approve (cross-family); needs one more |
 | contract-0002 | 2 | 0 | 1 | verifier-12 is the author's own family |
-| legal services | 3 | 0 | 1 | verifier-15 is the author's own family |
 
 **Still running when this was written**
 
