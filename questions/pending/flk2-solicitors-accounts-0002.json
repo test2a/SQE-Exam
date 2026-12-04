@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0002",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "interest"
+  ],
+  "stem": "Your firm acts for a client who is selling her late mother's house. On completion the net proceeds of sale of £310,000 are paid into your firm's client account, where they remain for two months at the client's request while she is abroad. The client care terms she signed before the matter began set out how the firm calculates interest on client money, the rate applied and the fact that interest is paid only where the total exceeds £50, and she was given sufficient information to give informed consent to those terms. At the end of the two months the firm pays her the interest calculated under those terms. She now complains that she is entitled to the whole of the interest her bank says the account actually earned. Which statement best describes the firm's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm has complied with the Accounts Rules: rule 7.1 requires accounting to the client for a fair sum of interest, and rule 7.2 permits a different written arrangement about interest where the client gives informed consent with sufficient information."
+    },
+    {
+      "key": "B",
+      "text": "The firm has breached the Accounts Rules, because interest on client money must always be calculated using a formula prescribed by the SRA, and a firm's own client care terms cannot displace that formula."
+    },
+    {
+      "key": "C",
+      "text": "The firm has breached the Accounts Rules, because a firm may never agree in advance with a client that interest on client money will be paid on any basis other than the rate actually earned on the client account."
+    },
+    {
+      "key": "D",
+      "text": "The firm has complied with the Accounts Rules, because interest earned on money in a client account belongs to the firm as the holder of the account, and the client has no claim to it in any circumstances."
+    },
+    {
+      "key": "E",
+      "text": "The firm has breached the Accounts Rules, because the proceeds of sale are client money that should have been kept in the firm's office account rather than the client account, where the interest rules do not apply."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Rule 7.1 of the SRA Accounts Rules 2019 provides that you account to clients or third parties for a fair sum of interest on any client money held by you on their behalf, and rule 7.2 provides that you may by written agreement come to a different arrangement with the client or third party as to the payment of interest, but you must provide sufficient information to enable them to give informed consent. The net proceeds of sale are client money within rule 2.1(a), and rule 2.3 required the firm to pay them promptly into a client account unless an exemption applied; no exemption applies and the firm paid them in on the day they arrived. The client care terms the client signed are a written agreement under rule 7.2 made with sufficient information for informed consent, so the firm was entitled to pay the interest calculated under those terms rather than the sum the bank says the account actually earned. Option D reaches the same outcome but fails because its reasoning is the opposite of the rules: money in a client account is kept separate from the firm's own money under rule 4.1, and rule 7.1 exists precisely because the firm must account to the client for a fair sum of interest on it. The firm's position would be different only if no written arrangement had been agreed, in which case rule 7.1 would require accounting for a fair sum in all the circumstances.",
+  "whyWrong": {
+    "B": "The Accounts Rules contain no prescribed formula for interest. The default duty in rule 7.1 is to account for a fair sum of interest, and rule 7.2 expressly allows the firm and the client to agree a different written arrangement.",
+    "C": "Rule 7.2 expressly permits a written agreement for a different arrangement about the payment of interest, provided the client has sufficient information to give informed consent. No rule ties interest to the rate actually earned on the client account.",
+    "D": "Money in a client account is client money, kept separate from the firm's own money under rule 4.1, and rule 7.1 imposes a duty to account to the client for a fair sum of interest on it. The firm cannot keep the interest simply because it holds the account.",
+    "E": "Rule 2.3 requires client money to be paid promptly into a client account unless an exemption applies, and none applies here. Proceeds of sale are client money under rule 2.1(a) and belong in the client account, not the office account."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rules 2.1(a), 2.3, 4.1, 7.1 and 7.2 (current version in effect from 25 November 2019)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts — interest on client money (SRA Accounts Rules 2019, rules 7.1 and 7.2)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-14",
+  "createdAt": "2026-12-04T10:12:09.000Z"
+}

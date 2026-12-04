@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0003",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "non-fatal-offences"
+  ],
+  "stem": "A man and another drinker argue over a spilled drink in a public house. In the course of the argument the man picks up a glass bottle and swings it at the other drinker's head. The bottle shatters, cutting the other drinker's cheek deeply and driving glass into the wound. At hospital the cut is stitched under general anaesthetic, the other drinker receives a blood transfusion for blood loss, and he is left with permanent facial scarring and permanent numbness in the cheek. The man tells the police that he realised the blow could cut the other drinker, but he denies wanting or intending really serious harm, and there is no evidence of planning, of prior threats or of anything being used beyond the bottle that came to hand. A prosecutor asks you to advise on the charge. Which offence is the most appropriate charge on this evidence?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Wounding or causing grievous bodily harm with intent, contrary to section 18 of the Offences against the Person Act 1861, because he swung the bottle knowing that it could cut the other drinker."
+    },
+    {
+      "key": "B",
+      "text": "Unlawful wounding or inflicting grievous bodily harm, contrary to section 20 of the Offences against the Person Act 1861, because he unlawfully caused really serious harm while foreseeing that some injury might result."
+    },
+    {
+      "key": "C",
+      "text": "Assault occasioning actual bodily harm, contrary to section 47 of the Offences against the Person Act 1861, because the other drinker suffered harm that was more than transient and trifling."
+    },
+    {
+      "key": "D",
+      "text": "Battery, contrary to section 39 of the Criminal Justice Act 1988, because the intentional application of unlawful force with a bottle is a battery whatever injury it produces."
+    },
+    {
+      "key": "E",
+      "text": "No offence is made out on this evidence, because an offence under section 20 can be committed only by a defendant who intended really serious harm."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 20 of the Offences against the Person Act 1861 is committed where a person unlawfully and maliciously wounds or inflicts grievous bodily harm. A wound is a break in the continuity of the skin, and grievous bodily harm means really serious harm; stitching under general anaesthetic, a blood transfusion and permanent scarring and numbness put this injury well beyond harm that is transient and trifling. Maliciously requires only an intention, or foresight of the risk, that the act might cause some physical harm: R v Savage; DPP v Parmenter [1992] 1 AC 699, as the CPS charging standard for offences against the person states. The man admitted realising the blow could cut, so the mens rea for section 20 is made out even though he did not intend really serious harm. The closest distractor is section 18: that offence requires proof of an intention to wound or cause grievous bodily harm, or an intention to resist or prevent a lawful apprehension, and foresight that some injury might result is not that intent; there is also no planning, prior threat or admission from which such an intent could be inferred. Section 47 is the charge where the harm occasioned by the assault is actual bodily harm only, whereas here the harm is really serious. Section 20 is triable either way with a maximum of five years' custody under the Sentencing Council guideline, against a maximum of life imprisonment for section 18.",
+  "whyWrong": {
+    "A": "Section 18 requires proof that the defendant intended to wound or cause really serious harm, or intended to resist or prevent a lawful apprehension. Foresight that the blow might cut is recklessness as to some harm, which cannot satisfy section 18, and the facts disclose no planning, prior threats or admission from which an intent to cause really serious harm could be inferred.",
+    "C": "The injury is not actual bodily harm but really serious harm: it required surgery under general anaesthetic and a blood transfusion and left permanent scarring and numbness. Section 47 is the appropriate charge where the assault occasions harm more than transient and trifling but short of grievous bodily harm.",
+    "D": "Battery under section 39 of the Criminal Justice Act 1988 is complete on the intentional or reckless application of unlawful force and requires no injury at all, so it cannot be the charge that reflects injuries requiring surgery and a transfusion. The charge must reflect the really serious harm actually caused.",
+    "E": "An offence under section 20 does not require an intention to cause really serious harm. Maliciously is satisfied by an intention, or foresight of the risk, that the act might cause some physical harm, per R v Savage; DPP v Parmenter [1992] 1 AC 699."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Offences against the Person Act 1861, s 20",
+      "url": "https://www.legislation.gov.uk/ukpga/1861/100/section/20"
+    },
+    {
+      "type": "statute",
+      "cite": "Offences against the Person Act 1861, s 18",
+      "url": "https://www.legislation.gov.uk/ukpga/1861/100/section/18"
+    },
+    {
+      "type": "statute",
+      "cite": "Offences against the Person Act 1861, s 47",
+      "url": "https://www.legislation.gov.uk/ukpga/1861/100/section/47"
+    },
+    {
+      "type": "case",
+      "cite": "R v Savage; DPP v Parmenter [1992] 1 AC 699 (HL)"
+    },
+    {
+      "type": "guidance",
+      "cite": "CPS, Offences against the Person, incorporating the Charging Standard (updated 26 February 2026), sections on ss 18, 20 and 47",
+      "url": "https://www.cps.gov.uk/legal-guidance/offences-against-person-incorporating-charging-standard"
+    },
+    {
+      "type": "guidance",
+      "cite": "Sentencing Council, Inflicting grievous bodily harm / Unlawful wounding guideline (in force from 1 July 2021, last updated 5 October 2026), section 20 maximum",
+      "url": "https://sentencingcouncil.org.uk/guidelines/inflicting-grievous-bodily-harm-unlawful-wounding-racially-or-religiously-aggravated-gbh-unlawful-wounding/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Criminal Law and Practice — non-fatal offences against the person (ss 18, 20 and 47 OAPA 1861)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-14",
+  "createdAt": "2026-12-04T10:12:09.000Z"
+}

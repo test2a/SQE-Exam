@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0004",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "police-investigation-and-pace"
+  ],
+  "stem": "A man is arrested at 4pm on Tuesday on suspicion of robbery, an indictable offence, and arrives at the police station at 5pm that day. He is interviewed three times about the robbery. The investigation is being conducted diligently and expeditiously but has not yet established sufficient evidence to charge him, and the officer in charge of the inquiry wants to question him again overnight. At 3pm on Wednesday the detective inspector asks the officer responsible for the police station, who holds the rank of superintendent, to authorise the man's continued detention without charge. The man has asked to consult a solicitor and has been allowed to do so. Which statement best describes the legal position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "He must be released on or before 5pm on Wednesday, because section 41 of the Police and Criminal Evidence Act 1984 fixes 24 hours as the maximum period of detention without charge and permits no extension of that period in any circumstances."
+    },
+    {
+      "key": "B",
+      "text": "The custody officer may authorise a further 12 hours of detention, taking the total to 36 hours, so long as the grounds for detention are reviewed and recorded before the man is questioned again."
+    },
+    {
+      "key": "C",
+      "text": "An officer of at least the rank of inspector may authorise continued detention for up to 96 hours, because robbery is an indictable offence and the investigation is being conducted diligently and expeditiously."
+    },
+    {
+      "key": "D",
+      "text": "While the request for an extension is being considered, the man may be refused access to a solicitor, because the right to legal advice under section 58 of the Act applies only during the first 24 hours of detention."
+    },
+    {
+      "key": "E",
+      "text": "Further detention may be authorised by an officer of superintendent rank or above, but only until 36 hours after the relevant time and only where detention without charge is necessary to obtain evidence by questioning for an indictable offence being investigated diligently and expeditiously."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 41(1) of the Police and Criminal Evidence Act 1984 provides that a person shall not be kept in police detention for more than 24 hours without being charged, but that limit is expressly subject to sections 42 and 43. The relevant time here is 5pm on Tuesday, when the man arrived at the first police station after his arrest (section 41(2)(d)), so 24 hours expire at 5pm on Wednesday and 36 hours expire at 5am on Thursday. Under section 42(1), an officer of the rank of superintendent or above who is responsible for the police station may authorise continued detention, before the 24 hours expire, where he has reasonable grounds for believing that detention without charge is necessary to secure or preserve evidence or to obtain such evidence by questioning, that the offence for which the person is under arrest is an indictable offence, and that the investigation is being conducted diligently and expeditiously; section 42(10) requires release no later than 36 hours after the relevant time unless the person is charged or further detention is authorised under section 43. Robbery is an indictable offence, the investigation is diligent and expeditious, and further questioning is planned, so the superintendent may authorise detention until 5am on Thursday. Detention beyond 36 hours is possible only on a warrant of further detention from a magistrates' court under section 43. The closest distractor is option A: it is right that 24 hours is the default limit, but wrong because section 41(1) is expressly subject to section 42, so release at 24 hours is not mandatory where a valid authorisation has been given. The right to legal advice under section 58(1) subsists throughout detention.",
+  "whyWrong": {
+    "A": "Section 41(1) is expressly subject to sections 42 and 43, and section 41(8) disapplies the duty to release at 24 hours where continued detention has been authorised under section 42. An authorisation extending detention to 36 hours after the relevant time is available for an indictable offence such as robbery.",
+    "B": "The power to authorise continued detention under section 42(1) belongs to an officer of the rank of superintendent or above who is responsible for the police station. A custody officer has no such power, and the authorisation depends on the conditions in section 42(1) being satisfied.",
+    "C": "A police authorisation under section 42 can extend detention only until 36 hours after the relevant time. Detention beyond 36 hours requires a warrant of further detention from a magistrates' court under section 43, and the rank required under section 42(1) is superintendent or above, not inspector.",
+    "D": "Section 58(1) entitles a person arrested and held in custody to consult a solicitor privately at any time, and section 42(9) requires the authorising officer to inform the detainee of that right when continued detention is authorised. The right does not lapse after the first 24 hours."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Police and Criminal Evidence Act 1984, s 41",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/60/section/41"
+    },
+    {
+      "type": "statute",
+      "cite": "Police and Criminal Evidence Act 1984, s 42",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/60/section/42"
+    },
+    {
+      "type": "statute",
+      "cite": "Police and Criminal Evidence Act 1984, s 43",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/60/section/43"
+    },
+    {
+      "type": "statute",
+      "cite": "Police and Criminal Evidence Act 1984, s 58",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/60/section/58"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Criminal Law and Practice — police powers: detention without charge under PACE 1984 (ss 41, 42, 43 and 58)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-14",
+  "createdAt": "2026-12-04T10:12:09.000Z"
+}
