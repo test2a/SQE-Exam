@@ -32,8 +32,13 @@ _Updated 2026-12-04 07:10 UTC by the orchestrating session. Keep the newest roun
 - `Second verify FLK2 land + wills` (deepseek verifier-25) — land-law-0002, wills-0002.
 - `Second verify trusts-0002` (deepseek verifier-26).
 - `Second verify property-0002` (deepseek verifier-27).
+- `Verify FLK2 criminal + accounts trio` (deepseek verifier-28 and glm verifier-29).
 - `Author FLK1 tort + dispute topics` (deepseek author-13) — tort-0003, tort-0004, dispute-0003.
-- `Author FLK2 criminal + accounts topics` (glm author-14) — criminal-0003, criminal-0004, accounts-0002.
+- `Author FLK1 legal services + con law` (glm author-15) — legal-services-0002, con-0002, legal-services-0003.
+- `Author FLK2 wills + accounts` (deepseek author-16) — wills-0003, wills-0004, accounts-0003.
+
+Done this round: FLK2 criminal-0003, criminal-0004 and accounts-0002 authored with five options each
+and are in review.
 
 **Next, in order**
 
