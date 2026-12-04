@@ -53,7 +53,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 Legal Services — confidentiality and disclosure (SRA Code of Conduct for Solicitors, RELs and RFLs, paras 6.3-6.5)",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
-  "createdAt": "2026-12-03T08:06:40.000Z"
+  "createdAt": "2026-12-03T08:06:40.000Z",
+  "verifiedAt": "2026-12-04T08:04:00.831Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-19",
+      "agent:bharatcode/glm-5.3-flash:verifier-20"
+    ],
+    "lawCheckedAt": "2026-12-04T07:51:22.000Z",
+    "disputesResolved": 0
+  }
 }

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0003",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "leases-and-leasehold-covenants"
+  ],
+  "stem": "In 2016 a landlord granted a tenant a tenancy of office premises for a term of fifteen years at a yearly rent. The tenancy contains a tenant covenant to keep the premises in good repair, a tenant covenant not to assign without the landlord's written consent, and a landlord covenant to keep the structure and common parts in repair. The tenant has now assigned the whole of the premises to a new occupier with the landlord's written consent, and the landlord has since sold and transferred its reversion to a property company. Both assignments were registered. The assignee is refusing to carry out internal repairs and says the old tenant must pay for them, and the new landlord denies that it now owes the structural repairing obligation. What is the best advice on the position of the outgoing tenant and the new landlord?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The assignee is bound by the repairing covenant and may enforce the structural covenant, the new landlord owes that covenant, and the outgoing tenant is released on assignment."
+    },
+    {
+      "key": "B",
+      "text": "The assignee is bound by the repairing covenant, but the outgoing tenant remains liable to the landlord for any breach by the assignee because assignment does not release the original covenantor."
+    },
+    {
+      "key": "C",
+      "text": "The assignee is bound by the repairing covenant, but the new landlord cannot be sued on the structural covenant because only the original landlord can be bound by covenants given before the transfer of the reversion."
+    },
+    {
+      "key": "D",
+      "text": "The assignee is bound by the repairing covenant and the new landlord by the structural covenant, but the outgoing tenant releases itself only by applying to the landlord for a written release after the assignment."
+    },
+    {
+      "key": "E",
+      "text": "The assignee is bound by the repairing covenant and the outgoing tenant is released, but only from the date on which the landlord registers the assignment in the register of title."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The tenancy was granted in 2016, so it is a new tenancy for the purposes of the Landlord and Tenant (Covenants) Act 1995 under section 1(1) and (3), because it was granted after the Act came into force on 1 January 1996, and its covenants transmit under that Act rather than under the old rules. Section 3(1) annexes the benefit and burden of all landlord and tenant covenants to the premises and the reversion and makes them pass on assignment. Section 3(2) provides that on an assignment by the tenant the assignee becomes bound by the tenant covenants and entitled to the benefit of the landlord covenants, so the assignee is liable on the repairing covenant and may enforce the structural covenant against the reversioner. Section 3(3) provides that on an assignment by the landlord the assignee is bound by the landlord covenants, so the property company owes the structural obligation. Section 5(2) is decisive against the assignee's claim against the old tenant: a tenant that assigns the whole of the premises is released from the tenant covenants as from the assignment. Option B is the closest distractor, because it states the pre-1996 position, where the original covenantor remained liable on privity of contract; section 5 abolished that result for new tenancies.",
+  "whyWrong": {
+    "B": "Section 5(2) of the Landlord and Tenant (Covenants) Act 1995 releases a tenant that assigns the whole of the demised premises from the tenant covenants as from the assignment. The old rule preserving the original tenant's liability on privity of contract applies to tenancies granted before 1996.",
+    "C": "Section 3(1) and (3) provide that the burden of landlord covenants passes on assignment of the reversion, so the property company takes the reversion subject to the structural repairing obligation. The burden does not stay with the original landlord.",
+    "D": "Release under section 5 is automatic on assignment of the whole premises and does not depend on an application to the landlord. The release provisions requiring consent in section 8 apply to a landlord seeking release from landlord covenants, not to a tenant.",
+    "E": "Registration of the assignment in the register of title does not determine when release takes effect. Section 5(2) releases the outgoing tenant as from the assignment itself."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant (Covenants) Act 1995, s 3",
+      "url": "https://www.legislation.gov.uk/ukpga/1995/30/section/3"
+    },
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant (Covenants) Act 1995, s 5",
+      "url": "https://www.legislation.gov.uk/ukpga/1995/30/section/5"
+    },
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant (Covenants) Act 1995, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1995/30/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 141",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/141"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 142",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/142"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Land Law — leases and leasehold covenants: transmission of covenants on assignment",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-12",
+  "createdAt": "2026-12-04T07:59:43.000Z"
+}

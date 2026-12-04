@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0002",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "constitution-and-formalities"
+  ],
+  "stem": "A client wishes to make a gift of 4,000 shares in an unquoted family company to his adult niece. In January he tells her the shares are hers and says he will have the transfer put through. He signs a short note recording that he has given the shares to her, but he never executes a stock transfer form and never hands the share certificate to her. The company's articles restrict transfers and require directors' approval. In June he tells the niece he has changed his mind and the gift is withdrawn. She has paid nothing for the shares and has not acted to her detriment in reliance on his promise. She wants to know whether she can compel him to complete the gift, and whether his signed note makes any difference. What is the best advice on her position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She can compel the transfer, because his signed note is a written disposition of an equitable interest that satisfies section 53(1)(c) of the Law of Property Act 1925."
+    },
+    {
+      "key": "B",
+      "text": "She can compel the transfer, because the signed note shows a clear intention to give her the beneficial interest, and equity enforces such an intention against a donor who later changes his mind."
+    },
+    {
+      "key": "C",
+      "text": "She can compel the transfer, because he did everything necessary on his part short of the company's registration, so the gift is already complete in equity under the Re Rose principle and cannot be withdrawn."
+    },
+    {
+      "key": "D",
+      "text": "She cannot compel the transfer, because a gift of shares is void unless made by deed, and a signed note recorded on plain paper is not a deed."
+    },
+    {
+      "key": "E",
+      "text": "She cannot compel the transfer, because equity will not perfect an imperfect gift by treating his intended transfer as a declaration of trust."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Shares are personal property, so section 53(1)(b) of the Law of Property Act 1925, which requires a declaration of trust of land to be evidenced in writing, has no application, and section 53(1)(c), which requires writing for a disposition of a subsisting equitable interest, is not engaged because the niece claims under a new gift rather than dealing with an existing beneficial interest. The question is therefore one of constitution. In Milroy v Lord (1862) 45 ER 1185 Turner LJ held that the settlor must have done everything necessary, according to the nature of the property, to transfer it and render the settlement binding, and that equity will not perfect an imperfect gift or give effect to an intended transfer by treating it as a declaration of trust. That is decisive here: the client intended an outright transfer, never executed a stock transfer form and never delivered the certificate, so the effective step remained in his own hands. The signed note does not help the niece, because it records the intended transfer rather than declaring that the client himself holds the shares on trust, and equity will not convert a failed transfer into a declaration. Option C is the closest distractor: the Re Rose exception in [1952] 1 All ER 1217 applies only where the donor has executed and delivered the appropriate transfer so that nothing further remains within his power.",
+  "whyWrong": {
+    "A": "Section 53(1)(c) applies to a disposition of an equitable interest that already subsists, such as a sale of a beneficial interest. It does not validate an initial gift, and the niece had no existing equitable interest to dispose of or receive under it.",
+    "B": "An intention to make a gift is not enough. Equity will not assist a volunteer, so a clear intention to give remains unenforceable until the gift is properly constituted by the transfer or other step the property requires.",
+    "C": "The Re Rose principle requires the donor to have executed the appropriate transfer and delivered it so that nothing remains in his power but the third party's registration. This client never executed a stock transfer form or delivered the certificate, so the exception cannot apply.",
+    "D": "A deed is not required to give shares. Transfers of shares are effected by a stock transfer form and registration, and the reason this gift fails is that the transfer was never executed and delivered, not that no deed was used."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 53(1)(b) and s 53(1)(c)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/53"
+    },
+    {
+      "type": "case",
+      "cite": "Milroy v Lord (1862) 4 De GF & J 264; 45 ER 1185",
+      "url": "https://vlex.co.uk/vid/milroy-v-lord-806237233"
+    },
+    {
+      "type": "case",
+      "cite": "Re Rose, Rose v Inland Revenue Commissioners [1952] 1 All ER 1217, CA",
+      "url": "https://www.ato.gov.au/law/view/document?DocID=JUD%2F%2A1952%2A1AllER1217%2F00003"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Trusts — constitution of trusts and formalities; equity will not assist a volunteer",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-12",
+  "createdAt": "2026-12-04T07:59:43.000Z"
+}

@@ -19,12 +19,12 @@ _Updated 2026-12-04 07:10 UTC by the orchestrating session. Keep the newest roun
 | Question | Rev | Independent approvals | Same-family | Note |
 | --- | --- | --- | --- | --- |
 | theft (`flk2-criminal-law-and-practice-0002`) | 2 | 2 | 0 | promoted |
+| HRA (`flk1-constitutional-and-administrative-law-and-eu-law-0001`) | 3 | 2 | 0 | promoted (verifier-14, verifier-20) |
+| legal services | 3 | 2 | 1 | promoted (verifier-19, verifier-20) |
 | business law (`flk1-business-law-and-practice-0001`) | 2 | 1 | 0 | verifier-12 approve |
-| HRA (`flk1-constitutional-and-administrative-law-and-eu-law-0001`) | 3 | 1 | 0 | verifier-14 approve |
 | contract-0001 | 3 | 1 | 0 | verifier-12 approve |
 | legal system (`flk1-legal-system-0001`) | 2 | 1 | 0 | verifier-12 approve |
-| legal services | 3 | 1 | 1 | verifier-19 approve (cross-family); needs one more |
-| contract-0002 | 2 | 0 | 1 | verifier-12 is the author's own family |
+| contract-0002 | 2 | 0 | 1 | verifier-12 is the author's own family; verifier-18 running |
 
 **Still running when this was written**
 
