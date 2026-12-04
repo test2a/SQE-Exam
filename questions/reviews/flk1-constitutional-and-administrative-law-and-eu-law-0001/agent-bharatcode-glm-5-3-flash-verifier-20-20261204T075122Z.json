@@ -1,0 +1,28 @@
+{
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
+  "revision": 3,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-20",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A from the stem before reading the key (s 3 read-down, quashing fallback where no compatible reading is possible, s 7 victim status); the key is A. Both s 3 and s 4 were opened through r.jina.ai and returned title 'Human Rights Act 1998' for the requested URLs. VERBATIM: s 3(1) 'So far as it is possible to do so, primary legislation and subordinate legislation must be read and given effect in a way which is compatible with the Convention rights'; s 3(2)(a) applies it 'whenever enacted'; s 3(2)(c) withholds that effect from 'incompatible subordinate legislation if (disregarding any possibility of revocation) primary legislation prevents removal of the incompatibility'. s 4(3) brings minister-made subordinate legislation within s 4(4); s 4(4)(b) makes a declaration available only where '(disregarding any possibility of revocation) the primary legislation concerned prevents removal of the incompatibility'; s 4(6)(a) provides that a declaration 'does not affect the validity, continuing operation or enforcement of the provision'. APPLICATION: the five-year rule is subordinate legislation under a parent Act, and the stem discloses nothing in the parent Act preventing the minister from revoking or amending it, so the s 3(2)(c) and s 4(4)(b) proviso is not engaged. s 3(1) therefore bites and s 4(4)(b) bars a declaration; s 4(3) is the reason B's premise that only a declaration is available fails. RR v Secretary of State for Work and Pensions [2019] UKSC 52 was opened on Find Case Law (title 'RR v Secretary of State for Work and Pensions'); para 29 reads 'as must subordinate legislation if primary legislation prevents removal of the incompatibility. If it had been intended that the section would not affect the validity, continuing operation or enforcement of incurably incompatible subordinate legislation, where there was no primary legislation preventing removal of the incompatibility, the HRA would have said so.' The reasoning's attribution of that proposition to para 29 is accurate, as is its reliance on s 6(1) with s 6(2) limited to acts required by primary legislation. DISTRACTORS: B fails twice - no declaration for want of s 4(4)(b), and s 4(6)(a) means even a declaration would leave the rule in force rather than cause it to cease to have effect. C fails because Carmichael [2016] UKSC 58, opened on Find Case Law, at para 13 states 'Article 8 protects private and family life' and the Court found a violation of Article 14 taken with Article 8 on the housing-benefit/social-tenancy facts, so allocation is not a purely economic matter outside Article 8. D fails because s 3(1) and s 4(3) expressly reach subordinate legislation. E fails because s 7(1)(b) allows reliance on a Convention right 'in any legal proceedings' subject only to victim status in s 7(1) and s 7(7)/Article 34; no exhaustion of a council complaints procedure or the LGSCO is a precondition. VICTIM: s 7(5)(a) gives one year from the act, s 7(7) ties victim to Article 34; the decision was taken last month, so A's s 7 limb is sound. Quashing is available under Senior Courts Act 1981 s 31(1)(a) as a 'mandatory, prohibiting or quashing order'. LAW CURRENT: s 3, s 4(3), s 4(4)(b), s 4(6)(a), s 6, s 7 and SCA 1981 s 31 opened in their current versions; the only textual amendments noted relate to s 4(5) (court definition) and do not touch the operative provisions. Nothing after lawAsOf 2026-12-03 changes the answer. SPEC: taxonomy has subject constitutional-and-administrative-law-and-eu-law and topic human-rights-act-and-echr; the SRA SQE1 FLK1 specification lists under Human Rights Act 1998 and the ECHR: 'ss.2, 3, 4, 6, 7, 8, 10 Human Rights Act 1998'. English and Welsh law only; difficulty appropriate. SINGLE BEST: A is the only option correct on all three limbs (s 3 duty, quashing where construction fails, s 7 standing); B, C, D and E are each legally wrong, so no second defensible answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1998/42/section/3",
+    "https://www.legislation.gov.uk/ukpga/1998/42/section/4",
+    "https://www.legislation.gov.uk/ukpga/1998/42/section/6",
+    "https://www.legislation.gov.uk/ukpga/1998/42/section/7",
+    "https://www.legislation.gov.uk/ukpga/1981/54/section/31",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2019/52",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2016/58",
+    "https://sqe.sra.org.uk/docs/default-source/pdfs/sqe1-flk1-(from-1-september-2026).pdf"
+  ],
+  "checkedAt": "2026-12-04T07:51:22.000Z"
+}

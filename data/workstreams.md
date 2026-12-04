@@ -30,7 +30,10 @@ _Updated 2026-12-04 07:10 UTC by the orchestrating session. Keep the newest roun
 
 - `Second verify FLK1 rev set` (deepseek) — business law, contract-0002, legal system, contract-0001.
 - `Verify FLK2 revision set` (deepseek) — land-law-0002, wills-0002.
-- `Second verify theft rev2` (glm) — finished, promoted.
+- `Cross-family verify contract-0002` (deepseek verifier-18).
+- `Second independent HRA + legal services` (glm verifier-20).
+- `Author FLK1 contract + legal system` (deepseek author-11) — contract-0003, legal-system-0002.
+- `Author FLK2 property + land topics` (glm author-12) — property-0002, land-0003, trusts-0002.
 
 **Next, in order**
 
