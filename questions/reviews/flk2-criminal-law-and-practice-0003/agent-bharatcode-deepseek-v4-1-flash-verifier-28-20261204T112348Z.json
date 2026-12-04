@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-28",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Opened OAPA 1861 ss 18, 20 and 47 on legislation.gov.uk through r.jina.ai; the returned titles were 'Offences against the Person Act 1861' and the E+W text of s 20 (version noted as extending to England and Wales only) reads 'unlawfully and maliciously wound or inflict any grievous bodily harm'. Note on the penalty point: the E+W s 20 text still carries the unmodified 'penal servitude' wording, and the 'not exceeding 7 years' text on the page is the separate NORTHERN IRELAND version, not the E+W one; the reasoning's 'maximum of five years' custody' is therefore correct for England and Wales and agrees with the Sentencing Council guideline, which I opened and which states 'Section 20 Maximum: 5 years' custody' (section 29 CDA 1998 being the 7-year offence). s 18 on the page requires intent to do grievous bodily harm or intent to resist/prevent lawful apprehension, none of which is present here (no planning, no prior threats, weapon the bottle that came to hand, express denial of intent), so A fails. GBH question: a deep cut through the cheek into which glass is driven, stitched under general anaesthetic with a blood transfusion for blood loss, plus permanent scarring and permanent numbness, is on any view really serious harm, well beyond the 'more than transient and trifling' threshold for ABH, so C fails. D fails because battery is complete on unlawful force and cannot be the appropriate charge where really serious harm was caused (s 39 CJA 1988 creates it as a summary offence). E states the law wrongly: s 20 needs only intention or foresight of some harm, not intent of really serious harm. Mens rea authority: BAILII was bot-blocked as the author warned - I followed the CPS link to https://www.bailii.org/uk/cases/UKHL/1991/15.html and got an Anubis challenge page with a 500 error, so I could NOT open the judgment itself. I did, however, open the CPS charging standard, which states verbatim that 'for a section 20 GBH the suspect must intend, or foresee, that the act might cause some harm: R v Savage; DPP v Parmenter [1992] 1 AC 699', which is exactly the proposition the reasoning attributes to the case; the same proposition is confirmed by the Sentencing Council guideline page context and is consistent with the E+W s 20 text ('maliciously'). No amendment between lawAsOf 2026-12-03 and today changes any of this. Topic non-fatal-offences exists in data/taxonomy.json under criminal-law-and-practice; English and Welsh law; standard difficulty. Reasoning applies the rule to these facts with no gap and reaches B. Single best answer: B is the only option that is correct and answers the prosecutor's question.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/18",
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/20",
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/47",
+    "https://www.cps.gov.uk/legal-guidance/offences-against-person-incorporating-charging-standard",
+    "https://sentencingcouncil.org.uk/guidelines/inflicting-grievous-bodily-harm-unlawful-wounding-racially-or-religiously-aggravated-gbh-unlawful-wounding/"
+  ],
+  "checkedAt": "2026-12-04T11:23:48.000Z"
+}

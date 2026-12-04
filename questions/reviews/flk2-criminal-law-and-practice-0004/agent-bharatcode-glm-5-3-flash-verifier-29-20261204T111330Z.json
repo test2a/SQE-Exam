@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-29",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Worked the arithmetic myself from the stem: arrest 4pm Tuesday, arrival at the police station 5pm Tuesday, so the relevant time is 5pm Tuesday under s 41(2)(d) (text verified); 24 hours expire 5pm Wednesday and 36 hours expire 5am Thursday. The superintendent is asked at 3pm Wednesday, 22 hours after the relevant time, so the s 42(4)(a) bar on authorising 'more than 24 hours after the relevant time' is not engaged. Opened PACE 1984 ss 41, 42, 43 and 58 on legislation.gov.uk (current versions). s 41(1) is expressly 'Subject to the following provisions of this section and to sections 42 and 43 below', so option A's 'no extension in any circumstances' is wrong, and s 41(8) verbatim disapplies the 24-hour release duty where detention has been authorised under s 42 or 43 — exactly as the whyWrong for A says. s 42(1) requires an officer of the rank of superintendent or above responsible for the police station, with the three conditions (necessary to secure/preserve or obtain evidence by questioning; indictable offence; diligent and expeditious investigation) and permits detention expiring at or before 36 hours after the relevant time; s 42(10) with s 42(10A) requires release not later than 36 hours unless charged or s 43 detention authorised — the reasoning states this correctly. s 43(1) confirms detention beyond 36 hours needs a magistrates' court warrant of further detention, which disposes of C (also wrong rank: inspector, not superintendent). B fails because a custody officer has no s 42 power. D fails because s 58(1) verbatim entitles a person 'to consult a solicitor privately at any time' and the delay regime in s 58(6)-(8A) is unrelated to a s 42 extension; the man here has in any event already consulted a solicitor. Robbery is an indictable offence and the stem states the investigation is diligent and expeditious with further questioning planned, so E is correct and is the only defensible option; its conditional phrasing avoids any hidden assumption about s 40 reviews. No amendment after lawAsOf 2026-12-03 changes the answer. Same-family note: author is glm-5.3-flash; this approval does not count as an independent vote.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/41",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/42",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/43",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/58"
+  ],
+  "checkedAt": "2026-12-04T11:13:30.000Z"
+}

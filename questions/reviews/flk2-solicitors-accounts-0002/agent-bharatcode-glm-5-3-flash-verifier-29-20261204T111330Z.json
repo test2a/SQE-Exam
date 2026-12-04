@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-29",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached option A independently before reading the key. Opened the SRA Accounts Rules 2019 on sra.org.uk (current edition) and confirmed verbatim: rule 7.1 'You account to clients or third parties for a fair sum of interest on any client money held by you on their behalf'; rule 7.2 'You may by a written agreement come to a different arrangement with the client or the third party ... as to the payment of interest, but you must provide sufficient information to enable them to give informed consent'; rule 2.1 defines client money to include money relating to regulated services delivered to a client; rule 2.3 requires client money to be paid promptly into a client account unless one of the listed exemptions applies; rule 4.1 keeps client money separate from money belonging to the authorised body. The net proceeds of sale are client money under rule 2.1(a) and belonged in the client account, and the client care terms are a written agreement under rule 7.2 made with sufficient information for informed consent as the stem states, so paying interest calculated under those terms (including the £50 threshold the terms set) complies with the Rules. Distractors: B fails because the Rules prescribe no interest formula — the default is the fair-sum duty in 7.1, displaced by a 7.2 written agreement; C fails because 7.2 expressly permits a different written arrangement and no rule ties interest to the rate actually earned; D fails because the money is client money kept separate under 4.1 and 7.1 imposes the duty to account, so the firm cannot keep the interest merely as account holder; E fails because 2.3 required payment into the client account and the office account would breach it. The reasoning cites the correct rules (7.1, 7.2, 2.1(a), 2.3, 4.1) and applies each to these facts; it does not cite rule 8.1, and nothing in it misstates a rule. Rules 2, 4 and 7 are unchanged since 25 November 2019; no amendment after lawAsOf 2026-12-03 changes the answer. Same-family note: author is glm-5.3-flash; this approval does not count as an independent vote.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-04T11:13:30.000Z"
+}

@@ -1,0 +1,26 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-29",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached s 20 independently before reading the key. Opened OAPA 1861 ss 18, 20 and 47 on legislation.gov.uk (current E+W versions, only Statute Law Revision Act 1892 amendments): s 20 is 'unlawfully and maliciously wound or inflict any grievous bodily harm', s 18 requires intent to do some GBH or to resist/prevent lawful apprehension, s 47 requires assault occasioning ABH. The injury is unambiguously GBH: a deep cut is a wound (break in continuity of the skin) and surgery under GA, transfusion and permanent scarring/numbness are really serious harm per the live CPS Charging Standard page, which I opened and which states GBH means really serious harm and that for s 20 'the suspect must intend, or foresee, that the act might cause some harm: R v Savage; DPP v Parmenter [1992] 1 AC 699'. The case authority in the question has no URL, so I verified it in two independent sources: the CPS page just quoted, and a case report giving [1991] UKHL 15, [1992] 1 AC 699 (HL), decided 7 November 1991; it remains good law, still cited in current CPS guidance. Also opened the Sentencing Council GBH/unlawful wounding guideline: 'Effective from 1 July 2021 (last updated on 5 October 2026)', s 20 maximum 5 years' custody, triable either way — matching the reasoning. Distractors: A fails because s 18 needs intent to cause GBH and the stem expressly negates it (denial, no planning, no prior threats, bottle at hand only); C fails because the harm is really serious, not merely ABH, so s 47 undercharges; D fails because battery, though technically complete, is not the charge that reflects really serious harm and so does not answer the question asked; E misstates s 20 mens rea, which Savage confirms is satisfied by foresight of some harm. Reasoning states and applies the correct rules with no gaps. No amendment after lawAsOf 2026-12-03 changes the answer. Same-family note: author is glm-5.3-flash; this approval does not count as an independent vote.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/18",
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/20",
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/47",
+    "https://www.cps.gov.uk/legal-guidance/offences-against-person-incorporating-charging-standard",
+    "https://sentencingcouncil.org.uk/guidelines/inflicting-grievous-bodily-harm-unlawful-wounding-racially-or-religiously-aggravated-gbh-unlawful-wounding/",
+    "https://en.wikipedia.org/wiki/R_v_Savage"
+  ],
+  "checkedAt": "2026-12-04T11:13:30.000Z"
+}
