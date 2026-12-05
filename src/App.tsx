@@ -22,6 +22,9 @@ import { Quiz } from './screens/Quiz'
 import { Results } from './screens/Results'
 import { History } from './screens/History'
 import { About } from './screens/About'
+import { Simulators } from './screens/Simulators'
+import { ClientAccountSim } from './simulators/ClientAccountSim'
+import { IncomeTaxSim } from './simulators/IncomeTaxSim'
 
 const taxonomy = taxonomyJson as unknown as Taxonomy
 const bank = bankJson as unknown as QuestionBank
@@ -175,6 +178,17 @@ export default function App() {
     case 'history':
       content = <History attempts={attempts} onClear={clearHistory} />
       break
+    case 'simulators': {
+      const which = route.parts[1] ?? 'client-account'
+      content = (
+        <Simulators active={which}>
+          {(id) =>
+            id === 'income-tax' ? <IncomeTaxSim /> : <ClientAccountSim />
+          }
+        </Simulators>
+      )
+      break
+    }
     case 'about':
       content = <About taxonomy={taxonomy} bank={bank} />
       break

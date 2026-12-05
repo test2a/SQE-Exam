@@ -14,6 +14,7 @@ const REPO_URL = 'https://github.com/test2a/SQE-Exam'
 
 const NAV = [
   { id: 'practice', label: 'Practice' },
+  { id: 'simulators', label: 'Simulators' },
   { id: 'history', label: 'History' },
   { id: 'about', label: 'About' },
 ]
