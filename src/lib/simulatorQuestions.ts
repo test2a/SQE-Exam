@@ -19,7 +19,7 @@ export interface SimulatorQuestion {
  * Pending questions are included here, labelled as in review, so a scenario can be practised while
  * its question is still being verified. The quiz itself still reads only verified questions.
  */
-const questions = (simulatorQuestions as { questions: SimulatorQuestion[] }).questions
+const questions = (simulatorQuestions as unknown as { questions: SimulatorQuestion[] }).questions
 const byId = new Map(questions.map((question) => [question.id, question]))
 
 export function simulatorQuestion(id: string | undefined): SimulatorQuestion | undefined {
