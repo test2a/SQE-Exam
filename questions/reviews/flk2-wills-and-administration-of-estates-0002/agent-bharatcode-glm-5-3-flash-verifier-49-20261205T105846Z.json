@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-49",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently computed the distribution before reading the key: chattels £30,000 to the widow; residuary £592,000 charged with the fixed net sum; £270,000 balance halved — £135,000 widow absolute, £135,000 on statutory trusts for the three children at £45,000 each; widow total £487,000. This matches option C exactly. Sources: opened AEA 1925 s 46 (current revised version; case (2) of the Table — chattels absolute, fixed net sum free of death duties and costs charged on the whole residuary estate other than chattels, then half to spouse absolutely and half on statutory trusts for issue, post-ITPA 2014; s 46(2A) 28-day rule, not engaged as the widow survived three months; s 46(1A) BoE-rate interest) and s 55(1)(x) (chattels: car, furniture, tools, model railway collection are tangible movables, not money/securities, not business use, not solely investment — all qualify); opened SI 2023/758 /made: art 2 fixes the sum at £322,000, in force 26 July 2023, and Sch 1A para 3(2) confines the order to deaths after commencement, so a death last month takes £322,000; opened Sch 1A (para 5: next review only within 5 years of July 2023) and HMRC IHTM12122 (updated 7 April 2026: £322,000 from 26 July 2023 'to the present' — no later order exists). Plain legislation.gov.uk fetches returned empty, so statutes and SI were read via the r.jina.ai text proxy with title and URL verified. Distractors: A fails because the whole-estate spouse rule is case (1) where the intestate leaves no issue; three children survive here. B fails because the life interest in half the residue was abolished for deaths from 1 October 2014 by ITPA 2014; the spouse now takes the half absolutely. D fails because spouse and issue are not equal claimants — the charge and the half-share structure contradict equal quarters. E fails because it charges the fixed net sum to the issue's half alone and takes half the whole residue (£296,000); para (B) charges the sum on the whole residuary estate before the halving. Reasoning states the rule correctly and applies it to these figures. Both topics exist in taxonomy ('intestacy'); E&W law only; difficulty standard for SQE1. Nothing after lawAsOf 2026-12-03 changes the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/55",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/schedule/1A",
+    "https://www.legislation.gov.uk/uksi/2023/758/made",
+    "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12122"
+  ],
+  "checkedAt": "2026-12-05T10:58:46.000Z"
+}

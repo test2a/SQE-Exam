@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-49",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently concluded before reading the key that destruction of the 2016 will pending an unexecuted replacement is conditional revocation defeated by the doctrine of dependent relative revocation, so the will stands and the estate does not pass on intestacy — matching option B. Sources: opened Wills Act 1837 s 20 (current revised version, last amendment 2005: revocation only by a later executed will/codicil, an executed revocation writing, or burning, tearing or otherwise destroying with intention) and s 18 (current revised version, last amendment 2020: revocation by marriage subject to exceptions for appointments and wills made in expectation of marriage — no replacement-preservation rule). Opened Stoney-Andersen v Abbas [2023] EWHC 2964 (Ch) on Find Case Law (HHJ Paul Matthews, 24 November 2023): para 32 states the doctrine ('where the intention to revoke is dependent on a condition which is not fulfilled, the revocation (being a matter of intention) does not take effect') and para 35 records the Court of Appeal's approval in Re Southerden's Estate, Adams v Southerden [1925] P 177 — both cited accurately in the reasoning; para 32 also supports why C is wrong, since DRR is a matter of intention operating as a matter of law, not a discretionary restoration remedy. Re McCabe, applied at paras 33-34, involved substituting a different beneficiary (Louisa for Edith), so DRR operates on facts of changed beneficiary like niece-to-sister here. No appeal against Stoney-Andersen found (reported [2024] WTLR 741). Distractors: A fails because the conditional animus is defeated by DRR on these facts and s 20 is not the only revocation route (s 18 revokes by marriage). C states the right outcome for a false reason — the doctrine gives the court no discretion to restore. D misreads s 18, which revokes on marriage rather than preserving a will for an incomplete replacement. E is internally incoherent: shredding throughout is 'otherwise destroying' within s 20, and if it were not revocation the will would stand rather than pass on intestacy. Currency: legislation.gov.uk shows no outstanding effects on ss 18/20, and the Law Commission's draft Bill for a new Wills Act (Modernising Wills Law, May 2025) has not been introduced into Parliament as of late 2026, so the 1837 Act governs at lawAsOf 2026-12-03 and today. Southerden [1925] P 177 predates online reporting; its approval of the doctrine was verified through the High Court's account at para 35, a primary source. Topics exist in taxonomy ('revocation-and-alteration'); E&W law only; advanced but squarely on-spec for revocation.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/20",
+    "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2023/2964",
+    "https://lawcom.gov.uk/project/wills/"
+  ],
+  "checkedAt": "2026-12-05T10:58:46.000Z"
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0004",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "billing-vat-and-disbursements"
+  ],
+  "stem": "Your VAT-registered firm acts for Mrs Patel on the purchase of a house. On 1 May she pays £5,000 on account of costs into the firm's client account, from which the firm pays the £300 Land Registry registration fee, a statutory charge Mrs Patel is liable to pay, invoiced without VAT, and the firm reclaims no VAT on it. The firm receives an invoice for a search pack of £250 plus £50 VAT addressed to the firm itself, pays £300 from the business account, and uses the search results to report to Mrs Patel. On 10 May it delivers a bill of £2,040: profit costs of £1,200 plus £240 VAT, the search pack recharged at £250 plus £50 VAT, and the Land Registry fee of £300 with no VAT, and transfers the amount due from the client account to the business account. On 15 May it reduces the bill by £100 plus £20 VAT and refunds £120 to the client account. Which statement best describes the VAT treatment of the two disbursements and the transfer the firm could make on delivering the bill?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The search pack was an agency disbursement because the firm recharged the exact amount, so no VAT was chargeable on it and the firm could transfer only £1,690."
+    },
+    {
+      "key": "B",
+      "text": "The firm could reclaim the £50 input VAT on the search pack invoice and charge no output VAT on the recharge, and could transfer £1,690."
+    },
+    {
+      "key": "C",
+      "text": "The Land Registry fee was an agency disbursement carrying no output VAT and no input VAT recovery, the search pack formed part of the firm's own supply so it was recharged with £50 output VAT, and the transfer was £1,740 because the £300 fee had already been paid from the client account."
+    },
+    {
+      "key": "D",
+      "text": "The Land Registry fee formed part of the firm's own supply, so the recharge should have carried £60 output VAT and the firm could have transferred £1,800."
+    },
+    {
+      "key": "E",
+      "text": "The firm could treat the search pack as a disbursement for VAT purposes while still reclaiming the £50 input tax on the invoice, and transfer £1,690."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "The £5,000 paid on account was client money under rule 2.1(d), and rule 4.3 required a bill to be delivered before any transfer, limited to the specific sum in the bill. For VAT, HMRC VAT Notice 700 section 25.1.1 asks who received the third-party supply. The Land Registry fee is a statutory charge for which Mrs Patel is liable; the registry supplies her, not the firm, so it is an agency disbursement: the firm charges no output VAT and reclaims no input VAT (HMRC manual VTAXPER46000). The search pack invoice was addressed to the firm and the firm used the results to advise her, so the firm received the supply; the recharge forms part of the firm's own supply and carries output VAT of £50 (Notice 700 section 25.1.3, example 2). The bill totals £2,040, of which the £300 fee was already paid from the client account, so rule 4.3 allowed a transfer of £1,740. The closest distractor is B: reclaiming input tax and passing on the exact amount cannot be combined, because a payment treated as a disbursement is not a supply made to the firm, so no input tax may be reclaimed on it, and once input tax is reclaimed the recharge is taxable in full.",
+  "whyWrong": {
+    "A": "The search pack invoice was addressed to the firm and the firm used the results in its own advice, so the firm received the supply; the recharge forms part of the firm's own supply and carries output VAT of £50, and the correct transfer was £1,740.",
+    "B": "Input tax may only be reclaimed on a supply made to the firm, and where it is reclaimed the recharge is part of the firm's taxable supply on which output VAT of £50 is due; the two treatments cannot be mixed.",
+    "D": "The Land Registry fee is a statutory charge the client is liable to pay and the registry supplies the client, so it is an agency disbursement: the firm charges no VAT on it and reclaims none, and the transfer was £1,740.",
+    "E": "A payment treated as a disbursement for VAT purposes is not a supply made to the firm, so section 25.1.1 of VAT Notice 700 forbids reclaiming input tax on it; the firm correctly reclaimed the £50 as input tax on its own supply and charged £50 output VAT on the recharge."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 4.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC VAT Notice 700, section 25.1 (disbursements for VAT purposes)",
+      "url": "https://www.gov.uk/guidance/vat-guide-notice-700"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC internal manual VTAXPER46000 (identifying disbursements: solicitors)",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/vat-taxable-person/vtaxper46000"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, VAT: costs or disbursements passed to customers",
+      "url": "https://www.gov.uk/guidance/vat-costs-or-disbursements-passed-to-customers"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts — billing, VAT and disbursements: agency and principal disbursements, output VAT on recharges, transfer for the specific sum in the bill (rule 4.3)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-18",
+  "createdAt": "2026-12-05T11:00:00.000Z"
+}

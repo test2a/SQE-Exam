@@ -9,7 +9,7 @@ const SIMULATORS = [
   {
     id: 'income-tax',
     label: 'Income tax',
-    blurb: 'Income tax and Class 1 national insurance for a sole trader or employee, with every step of the calculation shown.',
+    blurb: 'Income tax and national insurance for a sole trader, partner or employee, with every step of the calculation shown.',
   },
 ]
 

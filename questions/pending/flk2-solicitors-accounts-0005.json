@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0005",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "interest"
+  ],
+  "stem": "A firm acts for the executors of a deceased estate. On 1 March the firm receives £10,000, the proceeds of sale of a property in the estate, and the bookkeeper pays it into the firm's business account by mistake. The error is discovered on 11 March, and the £10,000 is transferred to the client account the same day. Before the matter began the firm gave the executors its written interest policy, which they accepted with sufficient information for informed consent: interest at 2 per cent per annum simple, calculated daily on a 365-day year; interest accruing from the date of receipt whether or not the money was correctly banked; and payment only where the total exceeds £25. The firm keeps the money in the client account until 30 May, when it repays £10,000 plus interest of £49.32, being 90 days at 2 per cent. Which statement best describes the firm's position under the SRA Accounts Rules?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm breached rules 2.3 and 4.1 while the money was in the business account, discharged rule 6.1 by correcting the breach promptly upon discovery, and must account for a fair sum of interest, which under the written policy agreed with informed consent under rule 7.2 is £49.32."
+    },
+    {
+      "key": "B",
+      "text": "The firm committed no breach of the Accounts Rules because the money remained under the firm's control throughout and was moved to the client account on the day the mistake was found."
+    },
+    {
+      "key": "C",
+      "text": "Interest is payable only from 11 March, when the money first entered the client account, because rule 7.1 applies only to client money properly held in the client account and the policy cannot count the period in the business account."
+    },
+    {
+      "key": "D",
+      "text": "The firm need pay interest of no more than £25, because the written policy makes £25 the most that can ever become payable under it."
+    },
+    {
+      "key": "E",
+      "text": "Once the firm replaced the money on the day of discovery it had discharged all its obligations, because the estate suffered no loss and rule 7.1 requires interest only where the client is out of pocket."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The £10,000 was client money under rule 2.1(a), rule 2.3 required it to be paid promptly into a client account, and rule 4.1 required client money to be kept separate from the firm's own money; leaving it in the business account from 1 to 11 March breached both. Rule 6.1 requires breaches to be corrected promptly upon discovery, and its clock starts when the firm discovers the breach: the firm corrected it the same day, so that duty was discharged, although correcting it did not undo the breach. Rule 7.1 requires the firm to account to clients for a fair sum of interest on client money held on their behalf, and rule 7.2 allows a written agreement to fix a different arrangement where sufficient information is given for informed consent. The policy was agreed with the executors before the matter began with informed consent, counts interest from the date of receipt and pays whenever the total exceeds £25, so £49.32 for the 90 days from 1 March is the fair sum. The closest distractor is C, which accepts interest but restarts the clock on 11 March; the arrangement agreed in writing under rule 7.2 governs the payment of interest and expressly counts from receipt, whether or not the money was correctly banked.",
+  "whyWrong": {
+    "B": "Rules 2.3 and 4.1 were breached while the £10,000 sat in the business account from 1 to 11 March; prompt correction under rule 6.1 remedies the breach but does not mean that no breach occurred.",
+    "C": "Rule 7.2 allows the firm and the client to agree a different interest arrangement in writing with informed consent, and this policy expressly accrues interest from the date of receipt whether or not the money was correctly banked, so the period from 1 March counts.",
+    "D": "The £25 figure in the policy is a payment threshold, not a cap: interest accrues in full and is paid because the total of £49.32 exceeds £25.",
+    "E": "Rule 7.1 requires a fair sum of interest on client money held on the client's behalf whether or not the client has suffered loss; replacing the money answers rule 6.1 only and does not displace the duty to account for interest."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 7.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 7.2",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 6.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rules 2.3 and 4.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts — interest on client money (rules 7.1 and 7.2) and the duty to correct breaches promptly upon discovery (rule 6.1)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-18",
+  "createdAt": "2026-12-05T11:00:00.000Z"
+}

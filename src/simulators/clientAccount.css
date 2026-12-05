@@ -85,9 +85,21 @@
 
 .ca-setup-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.7rem;
   margin-top: 0.7rem;
+}
+
+@media (min-width: 1040px) {
+  .ca-setup-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .ca-setup-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .ca-setup-line {
@@ -155,7 +167,9 @@
 }
 
 .ca-choice legend {
-  padding: 0 0.25rem;
+  padding: 0 0.35rem;
+  margin-left: -0.1rem;
+  background: var(--surface);
   color: var(--muted);
   font-size: 0.8rem;
 }
