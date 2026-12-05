@@ -56,6 +56,8 @@ The SRA’s SQE PDFs (S8, S9) and the consultation annex (S14) would not downloa
 
 The 2019 Rules page itself opened normally. The text below is taken from that page, not from memory.
 
+There is **no separate SRA guidance page titled “third-party money”**. The definition is rule 2.1(b), and S2 Q1 gives examples of third-party receipts (mortgage money from a lender, money held for a nursing home resident, and so on). For client-account banking, S6 is the warning notice. For interest, there is no dedicated SRA guidance page in the Accounts Rules guidance list; rule 7 is the source, and S15 is the SRA’s 2024 commentary confirming that the SRA does not prescribe a rate. I used those, not memory.
+
 ---
 
 ## 2. Scope
@@ -845,7 +847,7 @@ The firm does not presently operate a client account and holds no other client m
 | Cash book | Dr | Cr | Balance |
 |---|---:|---:|---:|
 | Client cash book | £3,175.00 | £0.00 | **Dr £3,175.00** |
-| Business cash book | £0.00 | £0.00 | £0.00 |
+| Business cash book | £10,000.00 opening | £0.00 | **Dr £10,000.00** |
 
 **Reconciliation**
 
@@ -867,7 +869,7 @@ The firm does not presently operate a client account and holds no other client m
 | R12 account name/bank | Pass | “Example Firm LLP Client Account” at an England and Wales branch. |
 | R15 records | Pass | Client/matter identified; client side used for client money; cash book running total. |
 
-**Why C is right.** The £3,000 is client money under 2.1(d): fees and an unpaid disbursement received before a bill. The £175 is client money under 2.1(b): money held as a stakeholder in relation to regulated services. Rule 2.2 is not a free-standing “fees can stay in the business account” rule; it applies only if the **only** client money is 2.1(d). The stakeholder money defeats that condition for the whole holding. No 2.3(c) written alternative is in the facts, so both sums must be paid promptly into a client account. The firm must open one complying with 3.1/3.2.
+**Why C is right.** The £3,000 is client money under 2.1(d): fees and an unpaid disbursement received before a bill. The £175 is client money under 2.1(b): money held as a stakeholder in relation to regulated services. Rule 2.2 is not a free-standing “fees can stay in the business account” rule; it applies only if the **only** client money is 2.1(d). The stakeholder money defeats that condition for the whole holding. S2 Q11 confirms that once the firm starts to receive other types of client money, the Accounts Rules apply in their entirety and the money must go into a client account or an alternative arrangement must be considered. No 2.3(c) written alternative is in the facts, so both sums must be paid promptly into a client account. The firm must open one complying with 3.1/3.2.
 
 **Implementation note on 2.1(a) vs 2.1(d).** The question’s reasoning also labels the £3,000 as 2.1(a). If the simulator tags it as both 2.1(a) and 2.1(d), a naive “only 2.1(d)” test will fail even before the stakeholder money is considered. For the 2.2 gateway, classify the £3,000 under **2.1(d)** (its operative basis). A 2.1(a) tag may be shown as a secondary description but must not defeat the gateway. The reviewer’s caveat on Q0001 says the 2.1(a) reference is surplus.
 
@@ -899,7 +901,7 @@ The firm does not presently operate a client account and holds no other client m
 | Business bank account | £10,000.00 | |
 | Client bank account | £0.00 | |
 | Client ledger — Mrs A Patel, 12 Elm Road | | £0.00 |
-| Profit costs, VAT input, VAT output | | £0.00 |
+| Office ledgers (profit costs, VAT input, VAT output) | £0.00 | £0.00 |
 
 **Entries**
 
@@ -931,7 +933,7 @@ The firm does not presently operate a client account and holds no other client m
 | Cash book | Dr | Cr | Balance |
 |---|---:|---:|---:|
 | Client cash book | £5,000.00 + £120.00 = £5,120.00 | £300.00 + £1,740.00 = £2,040.00 | **Dr £3,080.00** |
-| Business cash book | £1,740.00 | £300.00 + £120.00 = £420.00 | **Dr £11,320.00** (including £10,000 opening) |
+| Business cash book | £10,000.00 opening + £1,740.00 = £11,740.00 | £300.00 + £120.00 = £420.00 | **Dr £11,320.00** |
 
 **Bill proof**
 
@@ -1036,7 +1038,7 @@ The 90 days are 1 March to 30 May 2026: March 30 days (2–31), April 30, May 30
 | Cash book | Dr | Cr | Balance |
 |---|---:|---:|---:|
 | Client cash book | £10,000.00 + £49.32 = £10,049.32 | £10,049.32 | **£0.00** |
-| Business cash book | £10,000.00 opening | £10,000.00 correction | **£10,000.00** (back to opening) |
+| Business cash book | £10,000.00 opening + £10,000.00 wrong receipt = £20,000.00 | £10,000.00 correction | **£10,000.00** (back to opening) |
 
 **Rule outcome**
 
@@ -1045,6 +1047,8 @@ The 90 days are 1 March to 30 May 2026: March 30 days (2–31), April 30, May 30
 | R01 client money in business account | **Breach — corrected** | The £10,000 was client money under 2.1(a) and sat in the business account from 1 to 11 March. Rule 4.1 and 2.3 were breached. |
 | R17 breach correction | Pass | The firm discovered the breach on 11 March and corrected it the same day. Rule 6.1 requires prompt correction upon discovery. |
 | R09 interest | Pass | £49.32 is a fair sum under the written policy; it exceeds the £25 de minimis; it is paid. Rule 7.1/7.2. |
+
+**Teaching note — breach duration vs correction duty.** The 2.3/4.1 breach lasted 10 days, but rule 6.1’s “promptly upon discovery” clock starts on 11 March, when the firm discovered it. The firm corrected it the same day. Do not label the 10-day pre-discovery period as a rule 6.1 breach; label it as the duration of the 2.3/4.1 breach, and show the correction date separately.
 | R08 residual/repayment | Pass | Capital and interest are repaid; the client ledger is zero. Rule 2.5. |
 | R22 business-side credit | Pass after correction | The preset business-side credit is reversed. |
 | R19 retention | Pass | The audit trail keeps the wrong entry and the correction for six years. |
