@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-dispute-resolution-0002",
+  "revision": 3,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-38",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CPR Part 36 on justice.gov.uk (current consolidated text) and did the arithmetic myself. Offer: 50,000 inclusive of interest. Judgment: 48,500 damages + 2,400 interest = 50,900. 50,900 - 50,000 = 900, so the judgment is at least as advantageous by 900 and r 36.17(1)(b) is engaged; r 36.17(2) makes comparison of total money terms (damages plus interest) with the offer, by any amount however small. Relevant period: 14 April + 21 days = 5 May, so the enhanced interest, indemnity costs and additional amount all run from 5 May, and r 36.17(7)(c) is not engaged because the offer was served well before 21 days before the 20 November trial. The current rule text confirms every citation the question uses: (4)(a) interest not exceeding 10 per cent above base rate on the sum awarded (excluding interest) from expiry of the relevant period; (4)(b) indemnity-basis costs from expiry; (4)(c) interest on those costs; (4)(d) additional amount capped at 75,000 (10 per cent of up to 500,000, then 5 per cent - on a 48,500 award that amount would be 4,850, a figure the question sensibly does not state); (5)(e) expressly lists whether the offer was a genuine attempt to settle. I audited every figure in stem, options, reasoning and whyWrong: 85,000 claim, 50,000 offer, 5 May expiry, 48,500 damages, 2,400 interest, 50,900 total in option D, the reasoning and whyWrong.A (48,500 + 2,400 = 50,900, the revision 3 correction, now correct), 10 per cent and 75,000 cap - all consistent. A fails because the comparison is of the whole money judgment with the offer under r 36.17(2); B fails because r 36.17(4)(a) permits enhanced interest and nothing in Part 36 bars an offer framed as inclusive of interest; C fails because rr 36.17(3) and (4) impose no burden on the offeror to prove genuineness - genuineness is one factor under r 36.17(5). I reached D independently before reading the key. No amendment after lawAsOf 2026-12-03 changes the rule.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+  ],
+  "checkedAt": "2026-12-05T09:00:18.000Z"
+}

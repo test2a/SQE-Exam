@@ -356,15 +356,6 @@ function bankBalance(state: SimState, bankId: BankId): Pence {
   return balance
 }
 
-function officeBalance(state: SimState, officeId: OfficeId): Pence {
-  let balance = 0
-  for (const posting of state.postings) {
-    if (posting.account.type !== 'office-ledger' || posting.account.officeId !== officeId) continue
-    balance += posting.side === 'debit' ? posting.amount : -posting.amount
-  }
-  return balance
-}
-
 function everClientDebit(state: SimState, ledgerId: string): boolean {
   let balance = 0
   for (const posting of state.postings) {

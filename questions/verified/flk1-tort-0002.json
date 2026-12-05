@@ -48,8 +48,18 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 Tort — occupiers' liability: OLA 1957 visitor duty and OLA 1984 non-visitor duty (knowledge, vicinity and reasonable protection)",
   "difficulty": "advanced",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
   "createdAt": "2026-12-03T07:35:46.000Z",
-  "optionsStandard": 4
+  "optionsStandard": 4,
+  "verifiedAt": "2026-12-05T09:05:52.629Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-36",
+      "agent:bharatcode/glm-5.3-flash:verifier-38"
+    ],
+    "lawCheckedAt": "2026-12-05T09:00:18.000Z",
+    "disputesResolved": 1
+  }
 }

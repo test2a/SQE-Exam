@@ -1,7 +1,7 @@
 {
-  "bankVersion": "46f5493c0038",
-  "generatedAt": "2026-12-04T09:30:26.384Z",
-  "lastVerifiedAt": "2026-12-04T09:30:26.384Z",
+  "bankVersion": "15028a253668",
+  "generatedAt": "2026-12-05T09:05:52.630Z",
+  "lastVerifiedAt": "2026-12-05T09:05:52.629Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -341,6 +341,67 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0002",
+      "revision": 3,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "settlement-and-part-36"
+      ],
+      "stem": "The chronology is agreed. 2 February: your client, a builder, is sued by a householder for £85,000 over a leaking extension roof. 14 April: after both sides have exchanged schedules of loss, the householder serves a Part 36 offer to accept £50,000 in full settlement, expressed to be inclusive of interest, and the relevant period expires on 5 May. 6 May: your client writes that the figure is too high and the offer is ignored in every other respect. 20 November: at trial the householder recovers damages assessed at £48,500 with interest to judgment of £2,400. The court has made no finding of dishonesty and accepts that the offer was a genuine attempt to settle. The householder now claims indemnity costs, enhanced interest and the additional amount from 5 May. Your client asks whether the court really has to make those orders. Which statement best describes the position under CPR r 36.17?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The orders cannot be made because the householder recovered less than the sum offered, and the rule rewards only a claimant who recovers more in damages than the offer."
+        },
+        {
+          "key": "B",
+          "text": "The orders cannot be made because a Part 36 offer inclusive of interest cannot found an award of enhanced interest on the damages, so the claim fails at the threshold."
+        },
+        {
+          "key": "C",
+          "text": "The orders must be made unless your client shows that the householder was at fault in making the offer, since it is the offeror who bears the burden of showing the offer was genuine."
+        },
+        {
+          "key": "D",
+          "text": "The orders must be made unless the court considers it unjust, because a judgment of £50,900 including interest is at least as advantageous as an offer of £50,000 inclusive of interest."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "CPR r 36.17(1)(b) applies where judgment against a defendant is at least as advantageous to the claimant as the proposals in the claimant's Part 36 offer. By r 36.17(2), for a money claim more advantageous means better in money terms by any amount however small, and at least as advantageous is construed accordingly, so the comparison is not between the damages and the offer but between the total value of the judgment and the offer. Judgment here is £48,500 plus £2,400 interest, £50,900 in all, which exceeds an offer expressed to be inclusive of interest at £50,000. Where r 36.17(1)(b) is met, r 36.17(4) requires the court, unless it considers it unjust to do so, to order interest on the damages at up to 10 per cent above base rate from 5 May, indemnity costs from that date with interest, and the additional amount capped by r 36.17(4)(d) at £75,000; r 36.17(5) lists the factors relevant to injustice, and none of them helps a defendant who simply ignored the offer. Option A is the closest distractor: it takes the right rule but counts only the damages and ignores the award of interest.",
+      "whyWrong": {
+        "A": "Rule 36.17(2) requires comparison of the whole money judgment with the offer, and the damages of £48,500 plus interest of £2,400 come to £50,900, so the judgment is better in money terms than an offer of £50,000 inclusive of interest.",
+        "B": "Rule 36.17(4)(a) expressly permits interest on the awarded sum at a rate not exceeding 10 per cent above base rate from the expiry of the relevant period, and nothing in Part 36 bars an offer framed as inclusive of interest.",
+        "C": "Rules 36.17(3) and 36.17(4) place no burden on the claimant to prove the offer genuine; rule 36.17(1) applies on the judgment figures, and genuineness is merely one of the circumstances the court weighs under rule 36.17(5) when deciding whether an order would be unjust."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "CPR Pt 36, r 36.17(1)(b), (2), (4) and (5)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Dispute Resolution — case management and settlement: Part 36 offers and the costs consequences under CPR r 36.17",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "createdAt": "2026-12-03T07:35:46.000Z",
+      "optionsStandard": 4,
+      "verifiedAt": "2026-12-05T09:05:52.615Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-38",
+          "agent:bharatcode/glm-5.3-flash:verifier-37"
+        ],
+        "crossModelApprovals": null,
+        "lawCheckedAt": "2026-12-05T09:00:18.000Z",
+        "disputesResolved": 1
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-legal-services-0001",
       "revision": 3,
       "flk": "FLK1",
@@ -475,6 +536,72 @@
         "disputesResolved": 0
       },
       "optionsStandard": 4
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0002",
+      "revision": 2,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "occupiers-liability"
+      ],
+      "stem": "A client runs an outdoor activity centre through a company. The company's manager knew that last winter's storms had shifted a heavy steel storage container at the far edge of the centre's land, so that it overhung a worn track across a corner of the centre's land which local people used as a short cut late at night. Nothing was done to prop up the container, fence it off or warn anyone. A local man, who used the short cut and had twice climbed on the container himself, was walking the track at night, caught his foot on a concealed stub of a fence post, fell against the container and broke his leg. He had no permission to be on the site. The client accepts that the manager knew the container was unstable and that people came along the path, but tells you that a hand-painted sign saying keep out would have discharged any responsibility. Which statement best describes the company's position under the Occupiers' Liability Acts 1957 and 1984?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The 1957 Act applies, and the company is liable because the common duty of care requires an occupier to make premises reasonably safe for anyone who in fact comes onto the land."
+        },
+        {
+          "key": "B",
+          "text": "The 1984 Act applies, and liability turns on whether a warning or other step would have been enough; a sign that said only keep out would not have made him reasonably safe from an unstable container, so a reasonable-duty case survives."
+        },
+        {
+          "key": "C",
+          "text": "The 1984 Act applies, and because the company knew of the danger and of his likely presence it owes an absolute duty to make the site safe, so the claim succeeds without further enquiry."
+        },
+        {
+          "key": "D",
+          "text": "Neither Act applies because the injury began with a concealed fence post stub, and dangers from the state of the land are outside the statutory occupiers' liability regime."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 1(3) of the Occupiers' Liability Act 1984 governs a person who is not a visitor for the purposes of section 2 of the 1957 Act, since he was using the track across the company's land with no permission from the company; the 1957 Act's common duty of care and its section 2(2) standard do not apply to him. Section 1(3) creates a duty only where the occupier is aware of the danger or has reasonable grounds to believe it exists, knows or has reasonable grounds to believe that the other is in the vicinity or may come into it, and the risk is one against which in all the circumstances he may reasonably be expected to offer some protection. The first two limbs are satisfied on these facts: the manager knew the container was unstable and knew people used the path. Where the duty arises, section 1(4) requires such care as is reasonable, and section 1(5) allows it to be discharged in an appropriate case by a reasonable warning or by discouraging entry. That is why B is right and why the client's confidence about a sign is misplaced: a bare keep out sign neither identifies the container as the danger nor makes him reasonably safe from it, so the reasonableness question is live rather than answered. Section 1(6) does not help the company either: the risk he willingly accepted was that of climbing on the container, not the separate risk of walking the track past an unstable container at night. Option C is the closest distractor, since it selects the correct Act but misstates the standard of care.",
+      "whyWrong": {
+        "A": "Section 1(2) of the Occupiers' Liability Act 1957 confines the common duty of care to persons who are the occupier's visitors, and section 1(1) of the 1984 Act replaces the common law rules for those who are not; the claimant had no permission to be on the site.",
+        "C": "Section 1(4) of the 1984 Act requires only such care as is reasonable in all the circumstances, and section 1(5) allows that duty to be discharged by a reasonable warning or by discouraging entry, so there is no absolute duty to make the premises safe.",
+        "D": "Section 1(3) of the 1984 Act applies to risks of injury on premises by reason of any danger due to the state of the premises or to things done or omitted on them, and the unstable container placed on the land falls squarely within that description."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Occupiers' Liability Act 1984, s 1(3), s 1(4), s 1(5)",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/3/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Occupiers' Liability Act 1957, s 1(2), s 2(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Tort — occupiers' liability: OLA 1957 visitor duty and OLA 1984 non-visitor duty (knowledge, vicinity and reasonable protection)",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "createdAt": "2026-12-03T07:35:46.000Z",
+      "optionsStandard": 4,
+      "verifiedAt": "2026-12-05T09:05:52.629Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-38",
+          "agent:bharatcode/glm-5.3-flash:verifier-36"
+        ],
+        "crossModelApprovals": null,
+        "lawCheckedAt": "2026-12-05T09:00:18.000Z",
+        "disputesResolved": 1
+      }
     },
     {
       "schemaVersion": 1,

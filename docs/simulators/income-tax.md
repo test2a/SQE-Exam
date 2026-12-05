@@ -290,7 +290,7 @@ in v1, and the 2025/26 column is a read-only comparison card.
 
 ### 3.6 What is not verified, and how the UI must handle it
 
-Nothing in §3.1–3.2 is unverified. Two items are partially verified and one is out of reach:
+Nothing in §3.1–3.2 is unverified. Four items are partial or out of reach:
 
 | Item | Status | UI treatment |
 |---|---|---|
@@ -460,8 +460,8 @@ Within dividends:
 2. **The balance** at 10.75 / 35.75 / 39.35% according to the band.
 
 **Both nil-rate slices consume band space.** The £500 dividend allowance and the £500 PSA are rates
-of 0%, not deductions from income. A £500 dividend therefore still uses £500 of the basic band, and
-the *next* £570 of dividend is the part taxed at 10.75% in the worked example below.
+of 0%, not deductions from income. A £500 dividend therefore still uses £500 of the basic band; in
+the Scenario B working, £4,770 of dividend is taxed at 10.75% after the nil slice.
 
 **Trap.** Treating the dividend allowance or the PSA as a deduction from total income (that changes
 both the taxable income and the band allocation). Applying the PSA before the starting rate.
@@ -476,11 +476,11 @@ income tax      = sum of slice taxes
 
 **Trap — the classic.** Applying the higher rate to everything above the personal allowance:
 
-| Method | Scenario A (£60,000 profit) | Result |
-|---|---|---|
-| Wrong: 40% × £47,430 | | £18,972.00 |
-| Right: 20% × £37,700 + 40% × £9,730 | | **£11,432.00** |
-| Overstatement | | £7,540.00 — exactly the tax on the basic band |
+| Method | Result |
+|---|---|
+| Wrong: 40% × £47,430 | £18,972.00 |
+| Right: 20% × £37,700 + 40% × £9,730 | **£11,432.00** |
+| Overstatement | £7,540.00 — exactly the tax on the basic band |
 
 The £7,540 is not a coincidence: it is 20% of £37,700, the tax the wrong method loses by charging
 the basic band at 40% instead of 20%.
@@ -530,7 +530,7 @@ wrong thing.
 | E3 | Forgets the dividend allowance | B | £19,468.51 | £19,414.76 | +£53.75 |
 | E4 | Forgets the PA taper | C | £31,432.00 | £33,432.00 | −£2,000.00 |
 | E5 | Class 4 charged on taxable income, not profits | A | £2,091.60 | £2,456.60 | −£365.00 |
-| E6 | NIC charged on total income, including dividends | B | £5,794.40 | £2,594.40 | +£3,200.00 |
+| E6 | NIC at a flat 8% on all income above the PA (no upper limit, dividends included) | B | £5,794.40 | £2,594.40 | +£3,200.00 |
 | E7 | Gift Aid deducted from income as well as band-extended | B + £1,000 gift | Relief given twice (up to £500 extra at 40%) | £312.51 relief | over-relief |
 | E8 | Ignores the starting rate for savings | A variant: £15,000 profit + £3,000 savings | £400.00 | £86.00 | +£314.00 |
 
@@ -1006,8 +1006,8 @@ Columns: **Step and label** | **Working** | **Amount** | **Running total** | **S
 - The "Working" column shows the formula string from the ledger, with the actual numbers. Clicking a
   row expands it from the one-line formula to a three-line expansion:
   `£47,430 − £37,700 = £9,730` / `× 40%` / `= £3,892.00`.
-- The source column shows a chip: `ITA 2007 s 10(3)` linking to S18-style URL. Pure arithmetic rows
-  show `derived` with no link, and the chip is visually quieter.
+- The source column shows a chip: `ITA 2007 s 10(3)` linking to that source's URL (S13 for s 10(3)).
+  Pure arithmetic rows show `derived` with no link, and the chip is visually quieter.
 - Negative amounts are shown in parentheses and with a minus, never colour alone.
 - The running total column is the value after that line, and it is monotonic in the direction of the
   stage (rising through income, falling through deductions, rising through tax).
@@ -1068,9 +1068,10 @@ The NIC overlay table (clearly labelled derived):
 | Dividends | 18.75% | 37.75% | 55.625% | 41.35% |
 | Savings | 20% (or 0% within PSA) | 40% (or 0% within PSA) | 60% | 45% |
 
-The dividend row assumes the individual also has earnings attracting the 2% Class 1 upper rate; the
-caption must say so, or the row is misleading. If that caveat cannot be shown without clutter, drop
-the dividend row and keep the three earnings rows.
+The dividend row assumes the individual also has earnings attracting the Class 1 rate for that band
+(8% in the basic band, 2% above the upper earnings limit). The caption must say so, or the row is
+misleading. If that caveat cannot be shown without clutter, drop the dividend row and keep the three
+earnings rows.
 
 ### 6.6 The NIC panel
 

@@ -43,8 +43,18 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 Dispute Resolution — case management and settlement: Part 36 offers and the costs consequences under CPR r 36.17",
   "difficulty": "advanced",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
   "createdAt": "2026-12-03T07:35:46.000Z",
-  "optionsStandard": 4
+  "optionsStandard": 4,
+  "verifiedAt": "2026-12-05T09:05:52.615Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-37",
+      "agent:bharatcode/glm-5.3-flash:verifier-38"
+    ],
+    "lawCheckedAt": "2026-12-05T09:00:18.000Z",
+    "disputesResolved": 1
+  }
 }

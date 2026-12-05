@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-tort-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-38",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened OLA 1984 s 1 and OLA 1957 ss 1-2 on legislation.gov.uk via the r.jina.ai text proxy, with titles and URLs confirmed; current revised text in force. I reached B independently before checking the key. s 1(7) bars a duty only to persons using the highway: revision 2's track is a worn private track across a corner of the company's land and the claimant had no permission and no stated right of way, so s 1(7) is not engaged. He is a non-visitor (no invitation or permission; 1984 s 1(3) owes a duty to one not being the occupier's visitor), so the 1957 common duty of care under s 2(1)-(2) does not reach him. s 1(6) does not bar the claim: the risk he willingly accepted was climbing on the container, whereas the injury arose from a different risk, an unstable container overhanging the track while walking at night, and s 1(6) removes only risks willingly accepted. s 1(3)(a) and (b) are satisfied on the manager's admitted knowledge of the danger and of users of the track; s 1(4) sets a reasonable-care standard and s 1(5) permits discharge by a reasonable warning or discouraging entry, so liability genuinely turns on whether a bare keep out sign would have been enough - exactly option B. A fails because the 1957 common duty is owed to visitors only; C fails because s 1(4)-(5) impose a reasonable-duty regime, not an absolute duty; D fails because s 1(1) expressly covers injury by reason of any danger due to the state of the premises or things done or omitted to be done on them, and the fence post stub and unstable container are both such dangers. No amendment after lawAsOf 2026-12-03 changes the answer; the CROW 2000 access-land carve-outs (s 1(6A)-(6C)) do not apply to activity-centre land on these facts.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/3/section/1",
+    "https://www.legislation.gov.uk/ukpga/1957/31/section/2",
+    "https://www.legislation.gov.uk/ukpga/1957/31/section/1"
+  ],
+  "checkedAt": "2026-12-05T09:00:18.000Z"
+}
