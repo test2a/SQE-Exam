@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0004",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-47",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer independently before reading the key. The client is the deceased's son, so s 1(1)(c) ('a child of the deceased') applies in his own right with no maintenance requirement - option A's route and deadline are right. Opened IPFDA 1975 ss 1, 3 and 4 on legislation.gov.uk (current consolidated text): s 1(1)(ba) read with s 1(1A) requires living in the same household as if a married couple or civil partners for the whole of the two years ending with death, impossible between mother and son; s 1(1)(e) read with s 1(3) requires the deceased to be making a substantial contribution towards the applicant's reasonable needs, and the stem frames the son as a contributing member of the household (mortgage and utility bills from a joint account) rather than a maintained person; s 4 bars an application after the end of the period of six months from the date representation is first taken out 'except with the permission of the court', so the court does have power to allow a late application. Six months from the grant of probate on 12 November 2026 ends 12 May 2027, matching option A ('12 May next year'). s 3 confirms the matters the court will have regard to, as the reasoning says. Distractors: B has the right deadline but the wrong statutory route; C gives a 12-month deadline (12 Nov 2027) where s 4 gives six, and the maintenance route is unavailable on the stem; D wrongly says s 4 leaves the court no power to extend, and doubles the period; E is wrong on both limbs - grandchildren are not children of the deceased for s 1(1)(c) (the reasoning fairly notes s 1(1)(d) as a separate route) and s 4's six-month limit with permission applies to every applicant, not only spouses. One nuance noted but not answer-affecting: a s 1(1)(e) claim by the son is arguable on a generous reading of 'supported by her', yet option C fails independently on the deadline, so A remains the single best answer. No amendment after lawAsOf 2026-12-03 changes the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1975/63/section/1",
+    "https://www.legislation.gov.uk/ukpga/1975/63/section/3",
+    "https://www.legislation.gov.uk/ukpga/1975/63/section/4"
+  ],
+  "checkedAt": "2026-12-05T10:47:55.000Z"
+}

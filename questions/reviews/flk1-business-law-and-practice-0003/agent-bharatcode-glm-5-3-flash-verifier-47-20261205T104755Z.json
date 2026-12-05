@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-business-law-and-practice-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-47",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer independently before reading the key. Arithmetic: ANI 110,000 (no pension or Gift Aid); s 35(2) taper: excess over 100,000 is 10,000, allowance falls by 5,000 to 7,570; taxable income 102,430. Critical check on the additional rate: ITA 2007 s 10(5A) (current consolidated text) defines the higher rate limit as twice the s 35(1) allowance plus the s 35(2) taper threshold, i.e. 2 x 12,570 + 100,000 = 125,140 of taxable income, so 102,430 stays wholly within the 40% band - no 45% slice. Tax = 20% x 37,700 = 7,540 + 40% x 64,730 = 25,892; total 33,432 = option B, matching the key. Opened ITA 2007 ss 10 and 35 on legislation.gov.uk and GOV.UK income-tax-rates fetched live on 2026-12-05 (current year 6 Apr 2026 to 5 Apr 2027: PA 12,570, taper 1-for-2 above 100,000, zero at 125,140, higher band 50,271-125,140, additional over 125,140). Distractors: A keeps the full PA (7,540 + 40% x 59,730 = 31,432) and ignores the taper; C is 33,432 + Class 4 NIC of 3,456.60 (2,262 + 2% x 59,730 = 1,194.60) = 36,888.60, but the stem asks for income tax before NIC; D charges 40% on all 97,430 = 38,972, ignoring both the taper and the basic band; E charges the bands with no allowance deducted = 7,540 + 40% x 72,300 = 36,460. All five options are internally consistent, only B is legally correct, and figures agree with the 2026/27 rule in data/rules.json. No amendment after lawAsOf 2026-12-03 changes the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.gov.uk/income-tax-rates"
+  ],
+  "checkedAt": "2026-12-05T10:47:55.000Z"
+}

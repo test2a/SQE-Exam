@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-business-law-and-practice-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-47",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer independently before reading the key. Arithmetic: trading profit 84,000 - 24,000 = 60,000 (accounts year to 5 Apr 2027 falls in 2026/27 under the tax-year basis). ANI 60,000 < 100,000, so full PA 12,570; taxable income 47,430. ITA 2007 s 10: 20% x 37,700 = 7,540; 40% x 9,730 = 3,892; total 11,432 = option B, matching the key. Checked the additional-rate point myself: s 10(5A) sets the higher rate limit at twice the s 35(1) allowance plus the s 35(2) taper threshold = 125,140, so taxable income 47,430 attracts no 45% slice. Opened ITA 2007 ss 10 and 35 on legislation.gov.uk (current consolidated versions: s 10(5) basic rate limit 37,700; s 35(1) PA 12,570; s 35(2) reduction by one-half of the excess over 100,000) and GOV.UK income-tax-rates fetched live on 2026-12-05, which states the current year is 6 Apr 2026 to 5 Apr 2027 with PA 12,570, taper 1-for-2 above 100,000, 20% to 50,270, 40% to 125,140, 45% over. Distractors: A charges only the basic band (7,540) and ignores the 9,730 at 40%; C is 11,432 + Class 4 NIC of 2,456.60 (6% x 37,700 = 2,262 plus 2% x 9,730 = 194.60) = 13,888.60, but the stem expressly leaves NIC out of account; D charges 40% on all 47,430 = 18,972, ignoring the 20% basic band; E is 18,972 + 2,456.60 = 21,428.60, wrong on both counts. Every distractor is arithmetically consistent but legally wrong for a stated reason; NIC figures agree with the 2026/27 thresholds in data/rules.json. No amendment after lawAsOf 2026-12-03 changes the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.gov.uk/income-tax-rates"
+  ],
+  "checkedAt": "2026-12-05T10:47:55.000Z"
+}

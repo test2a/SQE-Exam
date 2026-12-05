@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0003",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-42",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Downloaded the live SRA Accounts Rules page (sra.org.uk/solicitors/standards-regulations/accounts-rules/, fetched 2026-12-05) and read rules 2.1, 4.3, 5.1, 5.2 and 5.3 verbatim from the numbered text. Verified the revision 1 fix: rule 2.1(d) is 'in respect of your fees and any unpaid disbursements if held or received prior to delivery of a bill for the same' — the correct limb for the 25,000 paid on account of costs before any bill; 2.1(a) (money relating to regulated services delivered) is no longer cited anywhere in the question. Rule 4.3(a)-(c) verbatim: bill of costs or other written notification of the costs incurred, given before any transfer, payment for the specific sum identified and covered by the amount held for the particular client — the 6 November transfer of 10,800 (9,000 plus 20% VAT, arithmetic checked) breached 4.3(a) and (b) since nothing in writing had been sent. Rule 5.1 has exactly three limbs: (a) purpose for which it is being held, (b) following receipt of instructions from the client or the third party, (c) on the SRA's prior written authorisation or in prescribed circumstances; 5.2 authorise/supervise; 5.3 sufficient funds for that specific client. Every limb citation in the reasoning and whyWrong matches these verbatim limbs, so no other rule is mis-cited. Answer E follows: the 10,800 transfer was improper under 4.3, the 14,200 completion payment proper under 5.1(a) and/or (b) with 5.2/5.3 satisfied. Distractors: A wrongly treats the standing written authority as a substitute for the bill or written notification of costs incurred required by 4.3(a)-(b) — an authority given on 2 October, before any costs were incurred, cannot notify costs incurred; B wrongly makes client instructions a precondition of every withdrawal, contradicting 5.1(a) (and the completion payment was in fact instructed and purpose-held); C wrongly says 4.3 is satisfied by an interim authority given at the outset; D wrongly treats the SRA's prior written authorisation in 5.1(c) as required for an ordinary third-party payment, when 5.1(c) is an alternative route only. The stem compresses the purpose of the 25,000 ('on account of costs'), but E cites both 5.1 limbs for the completion payment so it is correct on either reading, and no other option survives. Subject solicitors-accounts and topic transfers-and-withdrawals exist in data/taxonomy.json; the point is squarely within FLK2 Solicitors Accounts in the SRA SQE1 specification. The 2019 Rules are the current edition (in force since 25 November 2019); the fetched page is the current live text, unchanged from the 2019 numbering (rules 1-13), so nothing between lawAsOf 2026-12-03 and today changes the answer.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-05T10:00:47.000Z"
+}

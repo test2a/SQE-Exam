@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-43",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Worked the distribution myself from the s 46(1)(i) case (2) table, which I opened today and read verbatim: chattels to the spouse absolutely; the residuary estate other than chattels charged with the fixed net sum plus simple interest from death at the s 46(1A) Bank of England rate; then one half to the spouse absolutely and one half on statutory trusts for the issue. Checked the figure is the one in force on 2026-12-03: SI 2023/758 art 2 sets GBP 322,000 for deaths on or after 26 July 2023, Schedule 1A para 3(1) shows only a Lord Chancellor order changes it, HMRC IHTM12122 (fetched 2026-12-05) states 'From 26 July 2023 to the present - 322,000', and no later Fixed Net Sum Order is listed anywhere. Arithmetic checked: 592,000 - 322,000 = 270,000; widow 135,000; children 45,000 each. s 55(1)(x) opened and read verbatim; car, furniture, tools and the model railway collection are chattels because they are not money or securities, not business property and not held solely as investment. s 46(2A) 28-day rule read verbatim and satisfied by three months' survival. A fails because the whole-estate spouse share is case (1), no issue; B fails because the life interest was abolished for deaths after 1 October 2014 (current text shows an absolute half-share); D fails because spouse and issue are not equal claimants; E fails because para (B) charges the whole residuary estate other than chattels and its own arithmetic collapses. The distractor disposals in the reasoning match the verified texts. In taxonomy under intestacy; standard SQE1 point. One best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/55",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/schedule/1A",
+    "https://www.legislation.gov.uk/uksi/2023/758/made",
+    "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12122"
+  ],
+  "checkedAt": "2026-12-05T10:11:34.000Z"
+}

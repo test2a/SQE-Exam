@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0004",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "Ben is a director and employee of a trading company. In 2026/27 he is paid a salary of 45,000 pounds and receives dividends of 40,000 pounds from the company. He has no savings income, makes no pension contributions and no Gift Aid donations, and his adjusted net income is well below 100,000 pounds. He asks what his income tax liability is for the year, leaving national insurance out of account. Which figure is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "19,414.76 pounds, because the salary fills part of the basic band and the dividends are taxed on top with the 500 pound allowance at nil rate."
+    },
+    {
+      "key": "B",
+      "text": "19,468.51 pounds, because the dividends are taxed at the dividend rates without any nil-rate allowance."
+    },
+    {
+      "key": "C",
+      "text": "20,786 pounds, because all of the dividends are taxed at the dividend upper rate."
+    },
+    {
+      "key": "D",
+      "text": "21,432 pounds, because the dividends are taxed as non-savings income at the higher rate."
+    },
+    {
+      "key": "E",
+      "text": "22,009.16 pounds, because income tax and Class 1 national insurance are both payable."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Dividends are treated as the top slice of income, so the salary is taxed first. Total income is 85,000 pounds; the personal allowance is the full 12,570 pounds, leaving taxable income of 72,430 pounds. The salary less the allowance is 32,430 pounds, all within the basic band, taxed at 20 per cent to give 6,486 pounds. That leaves 5,270 pounds of basic band. The dividend allowance of 500 pounds is taxed at the dividend nil rate and uses 500 pounds of that band, leaving 4,770 pounds taxed at the dividend ordinary rate of 10.75 per cent, which is 512.78 pounds. The remaining 34,730 pounds falls above the basic band and is taxed at the dividend upper rate of 35.75 per cent, which is 12,415.98 pounds. The total is 19,414.76 pounds. Option B is the closest distractor: it applies the same rates but forgets that the first 500 pounds of dividend is taxed at nil, which also shifts the band boundary.",
+  "whyWrong": {
+    "B": "This taxes the whole dividend at the ordinary and upper rates without the 500 pound nil-rate allowance, so it overstates the tax by 53.75 pounds.",
+    "C": "This applies the upper rate to all 40,000 pounds of dividend, ignoring both the nil-rate allowance and the 5,270 pounds of basic band available to the dividend.",
+    "D": "This treats the dividends as non-savings income and taxes the 34,730 pounds above the basic band at 40 per cent instead of the dividend upper rate.",
+    "E": "22,009.16 pounds adds Class 1 national insurance of 2,594.40 pounds; the question asks for income tax alone."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, ss 8 and 16 (dividend rates and ordering of income)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/8"
+    },
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 10 (rates and limits)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/10"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Tax on dividends, rates from 6 April 2026",
+      "url": "https://www.gov.uk/tax-on-dividends"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 BLP - business taxation: dividends and the dividend allowance",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+  "createdAt": "2026-12-05T10:45:45.944Z"
+}

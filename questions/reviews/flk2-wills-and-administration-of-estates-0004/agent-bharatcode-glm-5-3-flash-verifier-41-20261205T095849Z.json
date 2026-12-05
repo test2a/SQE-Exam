@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0004",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-41",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key: A. Opened ss 1, 3 and 4 of the 1975 Act on legislation.gov.uk; direct curl returned HTTP 202 (WAF), so read through r.jina.ai and confirmed each returned Title and URL Source matched ukpga/1975/63 sections 1, 3, 4. Current consolidated s 1 includes the ITPA 2014 substitutions (s 1(1)(d), s 1(3)) and the SI 2019/1458 (2.12.2019) opposite-sex civil partner wording in s 1(1A). Verified: s 1(1)(c) is 'a child of the deceased' with no maintenance or age limit, so the client (her son) applies under (c); s 1(1)(e) is confined to persons 'not being a person included in the foregoing paragraphs', so a child cannot use it at all — the reasoning's s 1(3) analysis (no substantial contribution towards his reasonable needs; he shared expenses and paid the mortgage) is additionally sound but the proviso is the cleaner bar, which I note rather than fault. s 1(1A) requires living in the same household 'as if ... a married couple or civil partners' for the whole of two years ending with death: a son cannot satisfy it, so B is wrong on route though right on deadline. s 4: six months from first taking out of representation, 'except with the permission of the court'; grant 12 Nov 2026, so deadline is 12 May 2027 (12 Nov + 6 months) — D is wrong on both the date and its denial of the extension power; E is wrong because grandchildren are not children of the deceased under (c) and s 4's permission power is not confined to husbands/wives; C is wrong on the 12-month date and on the maintenance route. Grandchildren: s 1(1)(d) with s 1(2A) (family of which deceased was only member apart from the applicant) and s 1(1)(e) leave them arguable routes, but the reasoning hedges correctly ('if that were established') and no option offers a correctly framed grandchildren claim, so no second defensible answer. s 3 confirmed as the matters-to-which-court-has-regard provision cited in the reasoning. No amendment after lawAsOf 2026-12-03 changes the answer. Topic id claims-under-1975-act verified in data/taxonomy.json line 189; matches SRA FLK2 Wills syllabus (eligible applicants, s 3 matters, s 4 time limit). Revision 2 correctly recasts A as the s 1(1)(c) child claim that revision 1 omitted.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1975/63/section/1",
+    "https://www.legislation.gov.uk/ukpga/1975/63/section/3",
+    "https://www.legislation.gov.uk/ukpga/1975/63/section/4"
+  ],
+  "checkedAt": "2026-12-05T09:58:49.000Z"
+}

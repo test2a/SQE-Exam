@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T05:36:52.523Z",
+  "generatedAt": "2026-12-05T10:46:59.323Z",
   "counts": {
     "accepted": 16,
-    "pending": 3
+    "pending": 5
   },
   "rules": [
     {
@@ -39,7 +39,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T09:17:20.000Z",
-      "ageDays": 0,
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -98,7 +98,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T09:17:20.000Z",
-      "ageDays": 0,
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -232,7 +232,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T07:51:22.000Z",
-      "ageDays": 0,
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -256,6 +256,44 @@
           "checkedAt": "2026-12-04T07:51:22.000Z"
         }
       ]
+    },
+    {
+      "schemaVersion": 1,
+      "id": "income-tax-2026-27-rates-england-wales",
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "business-taxation-income-and-corporation-tax"
+      ],
+      "statement": "For 2026/27 in England and Wales: the personal allowance is £12,570, reduced by £1 for every £2 of adjusted net income above £100,000 (exhausted at £125,140) and rounded up to the next whole pound; income tax is 20% on taxable income up to £37,700, 40% above that up to £125,140, and 45% above; the dividend allowance is £500, with dividend ordinary, upper and additional rates of 10.75%, 35.75% and 39.35%",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Income Tax Act 2007, ss 35 and 10 (personal allowance and bands)",
+          "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/35"
+        },
+        {
+          "type": "statute",
+          "cite": "Income Tax Act 2007, s 8 as amended by Finance Act 2026 s 4 (dividend rates)",
+          "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/8"
+        },
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, Income Tax rates and Personal Allowances (current year 2026/27)",
+          "url": "https://www.gov.uk/income-tax-rates"
+        }
+      ],
+      "evidence": [],
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "status": "pending",
+      "reviewerCount": 0,
+      "independentCount": 0,
+      "citingCount": 0,
+      "families": [],
+      "lastConfirmedAt": null,
+      "ageDays": null,
+      "deniedBy": [],
+      "confirmations": []
     },
     {
       "schemaVersion": 1,
@@ -483,6 +521,44 @@
     },
     {
       "schemaVersion": 1,
+      "id": "nic-2026-27-class-1-and-4-thresholds",
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "business-taxation-income-and-corporation-tax"
+      ],
+      "statement": "For 2026/27 the Class 1 primary threshold and the Class 4 lower profits limit are £12,570 and the upper earnings and upper profits limits are £50,270; employee Class 1 is 8% between those limits and 2% above, and Class 4 is 6% between the limits and 2% above; Class 2 is treated as paid for profits at or above the £7,105 small profits threshold",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Social Security Contributions and Benefits Act 1992, s 15 (Class 4)",
+          "url": "https://www.legislation.gov.uk/ukpga/1992/4/section/15"
+        },
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, National Insurance rates and categories",
+          "url": "https://www.gov.uk/national-insurance-rates-letters"
+        },
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, Self-employed National Insurance rates",
+          "url": "https://www.gov.uk/self-employed-national-insurance-rates"
+        }
+      ],
+      "evidence": [],
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "status": "pending",
+      "reviewerCount": 0,
+      "independentCount": 0,
+      "citingCount": 0,
+      "families": [],
+      "lastConfirmedAt": null,
+      "ageDays": null,
+      "deniedBy": [],
+      "confirmations": []
+    },
+    {
+      "schemaVersion": 1,
       "assertedBy": "agent:bharatcode/glm-5.3-flash:author-3",
       "createdAt": "2026-12-05T04:49:10.836Z",
       "id": "ola-1984-s1-3-trespasser-duty-limbs",
@@ -503,14 +579,14 @@
         "flk1-tort-0002"
       ],
       "status": "pending",
-      "reviewerCount": 2,
+      "reviewerCount": 4,
       "independentCount": 0,
-      "citingCount": 2,
+      "citingCount": 4,
       "families": [
         "glm-5.3-flash"
       ],
-      "lastConfirmedAt": "2026-12-03T12:20:00.000Z",
-      "ageDays": 1,
+      "lastConfirmedAt": "2026-12-05T09:00:18.000Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -532,6 +608,28 @@
           "questionId": "flk1-tort-0002",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T12:20:00.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-36",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-tort-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-05T08:01:49.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-38",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-tort-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-05T09:00:18.000Z",
+          "source": "review"
         }
       ]
     },
@@ -565,7 +663,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-03T09:23:09.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -612,14 +710,14 @@
         "flk1-dispute-resolution-0002"
       ],
       "status": "pending",
-      "reviewerCount": 2,
+      "reviewerCount": 4,
       "independentCount": 0,
-      "citingCount": 2,
+      "citingCount": 4,
       "families": [
         "glm-5.3-flash"
       ],
-      "lastConfirmedAt": "2026-12-03T12:20:00.000Z",
-      "ageDays": 1,
+      "lastConfirmedAt": "2026-12-05T09:00:18.000Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -641,6 +739,28 @@
           "questionId": "flk1-dispute-resolution-0002",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T12:20:00.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-37",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-05T08:38:44.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-38",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-05T09:00:18.000Z",
+          "source": "review"
         }
       ]
     },
@@ -888,7 +1008,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T08:33:31.000Z",
-      "ageDays": 0,
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -947,7 +1067,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T09:19:40.000Z",
-      "ageDays": 0,
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1007,7 +1127,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-03T09:23:09.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1068,7 +1188,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T07:51:22.000Z",
-      "ageDays": 0,
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1197,7 +1317,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-03T09:23:09.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {

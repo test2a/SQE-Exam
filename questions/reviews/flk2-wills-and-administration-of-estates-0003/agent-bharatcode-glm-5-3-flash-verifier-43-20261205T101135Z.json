@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-43",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Answered independently before comparing: the destruction was conditional on the engrossed replacement will taking effect, the condition failed, so dependent relative revocation leaves the 2016 will standing (B). Opened Wills Act 1837 s 20 and s 18 on legislation.gov.uk today: s 20 reads verbatim as the reasoning states (another will or codicil, an executed writing declaring intent to revoke, or burning, tearing or otherwise destroying by the testator or by another in his presence and by his direction, with intent to revoke), and shredding is otherwise destroying; s 18 is revocation by marriage only, subject to ss (2)-(4), with no preservation for an unexecuted replacement. Opened Stoney-Andersen v Abbas [2023] EWHC 2964 (Ch) on Find Case Law (title: Heinie Elizabeth Stoney-Andersen v Ghani Abdul Muttalib Abbas & Ors, HHJ Paul Matthews): para 32 states the doctrine in the terms quoted (revocation dependent on an unfulfilled condition, being a matter of intention, does not take effect) and para 35 records the approval in Re Southerden's Estate, Adams v Southerden [1925] P 177; web search found no appeal or reversal. A fails because the act and intent were conditional and s 20 is not the only route (s 18); C fails because the doctrine is not a discretion, per para 32 the revocation simply does not take effect; D fails on the verified text of s 18; E is internally incoherent (if shredding were not revocation under s 20 the will would stand, not pass on intestacy) and contradicts s 20's wording. Difficulty advanced is appropriate for DRR. In taxonomy under revocation-and-alteration. One best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/20",
+    "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2023/2964"
+  ],
+  "checkedAt": "2026-12-05T10:11:35.000Z"
+}

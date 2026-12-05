@@ -1,0 +1,27 @@
+{
+  "questionId": "flk2-land-law-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-43",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before comparing: sole registered proprietor holds on resulting trust for the contributor; payment of the price to one trustee cannot overreach (LPA 1925 s 2(1)(ii) with s 27(2), opened today, which caps payees at two persons or a trust corporation), but s 29(1) LRA 2002 still postpones the interest because it was neither protected nor overriding. Verified s 29(1)-(2)(a) and Schedule 3 para 2 verbatim on legislation.gov.uk: para 2 protects only an interest of a person in actual occupation, and the mother never occupied (lives in Canada, never visited), so contribution alone is not overriding; s 27(2)(a) makes a transfer registrable and s 28 is the pre-disposition basic rule. B is wrong because it stops at the overreaching point; C wrong because para 2 needs occupation; D wrong because priority under ss 28-29 does not turn on knowledge (knowledge matters only inside para 2(c), no occupation here); E wrong because Sch 8 para 1(1) indemnity arises on rectification/mistake (checked the Schedule 8 text), not on failure to overreach. Reasoning cites the provisions accurately and matches the verified texts. No amendment after lawAsOf affects ss 27-29 or Sch 3 para 2. Topic key exists in data/taxonomy.json and the point is a core SQE1 land-law item. Exactly one defensible option.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29",
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/27",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/28",
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/8",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/2",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/27"
+  ],
+  "checkedAt": "2026-12-05T10:11:33.000Z"
+}
