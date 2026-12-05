@@ -874,6 +874,8 @@ export function ClientAccountSim() {
   const clientBank = bankBalance(state, 'client')
   const netPreview = parseMoney(draft.billNet)
   const vatPreview = netPreview === null ? 0 : vat20(netPreview)
+  const officeFlat = OFFICE_IDS.flatMap((id) => officeRows(state, id).map((row) => ({ ...row, account: OFFICE_NAMES[id] })))
+
 
   const setupField = (key: Exclude<keyof Setup, 'clientBranchType'>, label: string) => (
     <label className="sim-field">
@@ -1042,12 +1044,444 @@ export function ClientAccountSim() {
           )}
         </section>
 
-        {/* __ENTRY__ */}
+        <section className="sim-card ca-stack">
+          <div>
+            <h2>Entry</h2>
+            <p className="sim-note">Every entry is a balanced journal. Classify the money yourself; the simulator does not infer it. Money is stored in integer pence.</p>
+            <div className="ca-seg" role="group" aria-label="Entry type">
+              {ENTRY_TYPES.map((item) => (
+                <button key={item.id} type="button" aria-pressed={entryType === item.id}
+                  onClick={() => { setEntryType(item.id); setPendingPost(null); setFormError('') }}>
+                  {item.label}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="ca-form-grid">
+            <label className="sim-field">
+              <span>Date</span>
+              <input type="date" value={draft.date} onChange={(event) => patchDraft({ date: event.target.value })} />
+            </label>
+            {entryType === 'bill' ? (
+              <label className="sim-field">
+                <span>Bill number</span>
+                <input value={draft.billNumber} onChange={(event) => patchDraft({ billNumber: event.target.value })} />
+              </label>
+            ) : (
+              <label className="sim-field">
+                <span>Amount (£)</span>
+                <input inputMode="decimal" placeholder="3,000.00" value={draft.amount} onChange={(event) => patchDraft({ amount: event.target.value })} />
+              </label>
+            )}
+            <label className="sim-field ca-wide">
+              <span>Details / narrative</span>
+              <input value={draft.narrative} placeholder="Advance against future costs" onChange={(event) => patchDraft({ narrative: event.target.value })} />
+            </label>
 
-        {/* __RULES__ */}
+            {entryType === 'receipt' && (
+              <>
+                <fieldset className="ca-choice ca-wide">
+                  <legend>Why is the money held? (rule 2.1)</legend>
+                  {[
+                    ['2.1(a)', 'Rule 2.1(a) — regulated services delivered by the firm to a client'],
+                    ['2.1(b)', 'Rule 2.1(b) — third party money: stakeholder, agent or to the sender’s order'],
+                    ['2.1(c)', 'Rule 2.1(c) — trustee or holder of a specified office or appointment'],
+                    ['2.1(d)', 'Rule 2.1(d) — fees or unpaid disbursements received before a bill'],
+                    ['firm', 'The firm’s own money — not client money'],
+                  ].map(([value, label]) => (
+                    <label key={value}>
+                      <input type="radio" name="basis" checked={draft.basis === value} onChange={() => patchDraft({ basis: value as BasisChoice })} />
+                      <span>{label}</span>
+                    </label>
+                  ))}
+                </fieldset>
+                <label className="sim-field">
+                  <span>Paid into</span>
+                  <select value={draft.bankId} onChange={(event) => patchDraft({ bankId: event.target.value as BankId })}>
+                    <option value="client">Client account</option>
+                    <option value="business">Business account</option>
+                  </select>
+                </label>
+                <label className="sim-field">
+                  <span>Payer</span>
+                  <input value={draft.payee} placeholder="Client, brother, supplier" onChange={(event) => patchDraft({ payee: event.target.value })} />
+                </label>
+              </>
+            )}
+
+            {entryType !== 'receipt' && (
+              <label className="sim-field ca-wide">
+                <span>Client / matter ledger</span>
+                <select value={draft.ledgerId} onChange={(event) => patchDraft({ ledgerId: event.target.value })}>
+                  {state.ledgers.map((ledger) => (
+                    <option key={ledger.id} value={ledger.id}>{ledger.name} — {ledger.matter} ({ledger.kind})</option>
+                  ))}
+                </select>
+              </label>
+            )}
+
+            {entryType === 'payment' && (
+              <>
+                <label className="sim-field">
+                  <span>Paid from</span>
+                  <select value={draft.bankId} onChange={(event) => patchDraft({ bankId: event.target.value as BankId })}>
+                    <option value="client">Client account</option>
+                    <option value="business">Business account</option>
+                  </select>
+                </label>
+                <label className="sim-field">
+                  <span>Payee</span>
+                  <input value={draft.payee} placeholder="HM Land Registry, court, supplier" onChange={(event) => patchDraft({ payee: event.target.value })} />
+                </label>
+                <label className="sim-field ca-wide">
+                  <span>Purpose (rule 5.1)</span>
+                  <input value={draft.purpose} placeholder="Court fee on the client’s behalf" onChange={(event) => patchDraft({ purpose: event.target.value })} />
+                </label>
+                <label className="sim-field">
+                  <span>Client instruction reference</span>
+                  <input value={draft.instructionRef} placeholder="Email of 5 December" onChange={(event) => patchDraft({ instructionRef: event.target.value })} />
+                </label>
+                <label className="sim-field">
+                  <span>Authorised by (rule 5.2)</span>
+                  <input value={draft.authorisedBy} placeholder="Supervising solicitor" onChange={(event) => patchDraft({ authorisedBy: event.target.value })} />
+                </label>
+                <label className="sim-field">
+                  <span>Authorisation time</span>
+                  <input type="datetime-local" value={draft.authorisedAt} onChange={(event) => patchDraft({ authorisedAt: event.target.value })} />
+                </label>
+              </>
+            )}
+
+            {entryType === 'client-to-business' && (
+              <>
+                <label className="sim-field ca-wide">
+                  <span>Delivered bill (rule 4.3)</span>
+                  <select value={draft.billId} onChange={(event) => patchDraft({ billId: event.target.value })}>
+                    <option value="">No bill — this will breach rule 4.3</option>
+                    {state.bills.filter((bill) => bill.delivered).map((bill) => (
+                      <option key={bill.id} value={bill.id}>{bill.number} — {money(bill.total)}</option>
+                    ))}
+                  </select>
+                </label>
+                <label className="sim-field">
+                  <span>Client instruction reference</span>
+                  <input value={draft.instructionRef} placeholder="Authority to pay the bill" onChange={(event) => patchDraft({ instructionRef: event.target.value })} />
+                </label>
+                <label className="sim-field">
+                  <span>Authorised by (rule 5.2)</span>
+                  <input value={draft.authorisedBy} placeholder="Supervising solicitor" onChange={(event) => patchDraft({ authorisedBy: event.target.value })} />
+                </label>
+                <label className="sim-field">
+                  <span>Authorisation time</span>
+                  <input type="datetime-local" value={draft.authorisedAt} onChange={(event) => patchDraft({ authorisedAt: event.target.value })} />
+                </label>
+              </>
+            )}
+
+            {(entryType === 'business-to-client' || entryType === 'client-to-client') && (
+              <>
+                {entryType === 'business-to-client' && (
+                  <label className="sim-field ca-wide">
+                    <span>Purpose (refund or firm money paid in)</span>
+                    <input value={draft.purpose} placeholder="Refund of an overpayment" onChange={(event) => patchDraft({ purpose: event.target.value })} />
+                  </label>
+                )}
+                {entryType === 'client-to-client' && (
+                  <label className="sim-field">
+                    <span>Transfer to</span>
+                    <select value={draft.toLedgerId} onChange={(event) => patchDraft({ toLedgerId: event.target.value })}>
+                      {state.ledgers.map((ledger) => (
+                        <option key={ledger.id} value={ledger.id}>{ledger.name} — {ledger.matter}</option>
+                      ))}
+                    </select>
+                  </label>
+                )}
+                <label className="sim-field">
+                  <span>Client instruction reference</span>
+                  <input value={draft.instructionRef} placeholder="Written instruction to transfer" onChange={(event) => patchDraft({ instructionRef: event.target.value })} />
+                </label>
+                {entryType === 'business-to-client' && (
+                  <>
+                    <label className="sim-field">
+                      <span>Authorised by (rule 5.2)</span>
+                      <input value={draft.authorisedBy} placeholder="Supervising solicitor" onChange={(event) => patchDraft({ authorisedBy: event.target.value })} />
+                    </label>
+                    <label className="sim-field">
+                      <span>Authorisation time</span>
+                      <input type="datetime-local" value={draft.authorisedAt} onChange={(event) => patchDraft({ authorisedAt: event.target.value })} />
+                    </label>
+                  </>
+                )}
+              </>
+            )}
+
+            {entryType === 'bill' && (
+              <>
+                <label className="sim-field">
+                  <span>Profit costs, net (£)</span>
+                  <input inputMode="decimal" placeholder="1,200.00" value={draft.billNet} onChange={(event) => patchDraft({ billNet: event.target.value })} />
+                </label>
+                <div className="sim-field">
+                  <span>VAT at 20%</span>
+                  <strong className="sim-figure">{money(vatPreview)}</strong>
+                  <span className="sim-cite">Standard rate 20% from 4 January 2011. <a href={VAT_URL} target="_blank" rel="noopener noreferrer">GOV.UK VAT rates</a> · {CHECKED}.</span>
+                </div>
+                <label className="ca-check ca-wide">
+                  <input type="checkbox" checked={draft.delivered} onChange={(event) => patchDraft({ delivered: event.target.checked })} />
+                  <span>Bill is delivered to the client (required before a costs transfer under rule 4.3)</span>
+                </label>
+              </>
+            )}
+          </div>
+
+          <div>
+            <h3>Preview postings</h3>
+            {preview.ok ? (
+              <>
+                <div className="sim-scroll">
+                  <table className="sim-table">
+                    <thead><tr><th>Account</th><th className="num">Dr</th><th className="num">Cr</th></tr></thead>
+                    <tbody>
+                      {preview.built.postings.map((posting) => (
+                        <tr key={posting.id}>
+                          <td>{accountLabel(state, posting.account)}</td>
+                          <td className="num">{posting.side === 'debit' ? money(posting.amount) : ''}</td>
+                          <td className="num">{posting.side === 'credit' ? money(posting.amount) : ''}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <p className="sim-note"><span className="sim-badge good">Debits = Credits</span> The journal balances.</p>
+                {preview.built.bill && <p className="sim-note">Bill total {money(preview.built.bill.total)} = net {money(preview.built.bill.net)} + VAT {money(preview.built.bill.vat)}.</p>}
+              </>
+            ) : (
+              <p className="sim-note">{preview.error}</p>
+            )}
+          </div>
+
+          {pendingPost && (
+            <div className="ca-confirm" role="alert">
+              <strong>This will breach a rule.</strong> {pendingPost.fails.map((check) => `${check.id} (rule ${check.rule}): ${check.label}`).join('; ')}. You may post it anyway, because seeing the breach and correcting it is the point.
+              <p className="sim-note">{pendingPost.fails[0].message}</p>
+              <div className="sim-actions">
+                <button type="button" className="sim-button primary" onClick={() => commit(pendingPost.built)}>Post anyway</button>
+                <button type="button" className="sim-button" onClick={() => setPendingPost(null)}>Cancel</button>
+              </div>
+            </div>
+          )}
+
+          <div className="sim-actions">
+            <button type="button" className="sim-button primary" disabled={!preview.ok} onClick={submit}>Post entry</button>
+            <span className="sim-cite">Malformed or unbalanced entries are rejected. Breaching entries need confirmation.</span>
+          </div>
+          <p className="sim-note" aria-live="polite">{formError || message}</p>
+        </section>
+
+
+        <section className="sim-card ca-rules-card ca-stack">
+          <div>
+            <h2>Rules engine</h2>
+            <p className="sim-note" aria-live="polite">
+              {breaches.length === 0 && warnings.length === 0
+                ? 'No check needs attention. All applicable checks pass.'
+                : `${breaches.length} breach${breaches.length === 1 ? '' : 'es'} and ${warnings.length} warning${warnings.length === 1 ? '' : 's'} need attention.`}
+            </p>
+            <div className="ca-seg" role="group" aria-label="Filter rules">
+              <button type="button" aria-pressed={ruleFilter === 'all'} onClick={() => setRuleFilter('all')}>All ({checks.length})</button>
+              <button type="button" aria-pressed={ruleFilter === 'attention'} onClick={() => setRuleFilter('attention')}>Needs attention ({fails.length})</button>
+            </div>
+          </div>
+          {ruleGroups.map((group) => (
+            <div key={group}>
+              <h3>{group}</h3>
+              <ul className="ca-rules-list">
+                {filteredChecks.filter((check) => check.group === group).map((check) => {
+                  const tone = check.status === 'pass' ? 'good' : check.status === 'fail' ? (check.severity === 'warning' ? 'warn' : 'bad') : ''
+                  const statusText = check.status === 'pass' ? 'Pass' : check.status === 'fail' ? (check.severity === 'warning' ? 'Fail — warning' : 'Fail — breach') : 'Not applicable'
+                  return (
+                    <li key={check.id} className="ca-rule" data-status={check.status} data-sev={check.severity}>
+                      <div className="ca-rule-head">
+                        <span className={`sim-badge ${tone}`}>{statusText}</span>
+                        <strong>{check.id}</strong>
+                        <a href={RULE_URL} target="_blank" rel="noopener noreferrer">rule {check.rule}</a>
+                      </div>
+                      <p className="ca-rule-label">{check.label}</p>
+                      <p className="ca-rule-msg">{check.message}</p>
+                    </li>
+                  )
+                })}
+              </ul>
+            </div>
+          ))}
+          {filteredChecks.length === 0 && <p className="sim-note">No check needs attention.</p>}
+          <p className="sim-cite">Each rule number links to the SRA Accounts Rules 2019. Every rule, threshold and law date shown was {CHECKED}. The Rules contain rules 1 to 13; this panel uses 2019 numbering only.</p>
+        </section>
+
       </div>
 
-      {/* __LEDGERS__ */}
+      <div className="sim-grid">
+        <section className="sim-card">
+          <h2>Client ledgers</h2>
+          <p className="sim-note">The client side is client money: a credit balance means the firm owes the client. The business side is the firm’s money: a debit balance means the client owes the firm. The two sides are never netted.</p>
+          {state.ledgers.map((ledger) => {
+            const rows = ledgerRows(state, ledger.id)
+            const clientDr = rows.reduce((sum, row) => sum + row.clientDr, 0)
+            const clientCr = rows.reduce((sum, row) => sum + row.clientCr, 0)
+            const businessDr = rows.reduce((sum, row) => sum + row.businessDr, 0)
+            const businessCr = rows.reduce((sum, row) => sum + row.businessCr, 0)
+            const clientBalance = ledgerBalance(state, ledger.id, 'client')
+            const businessBalance = ledgerBalance(state, ledger.id, 'business')
+            return (
+              <div className="ca-ledger-block" key={ledger.id}>
+                <div className="ca-ledger-head">
+                  <strong>{ledger.name}</strong>
+                  <span className="sim-note">{ledger.matter} · {ledger.kind === 'stakeholder' ? 'stakeholder ledger' : 'client ledger'}</span>
+                  <span className="ca-balance">Client: {sideText(clientBalance, 'credit')} · Business: {sideText(businessBalance, 'debit')}</span>
+                </div>
+                <div className="sim-scroll">
+                  <table className="sim-table">
+                    <thead>
+                      <tr>
+                        <th>Date</th><th>Details</th><th className="num">Client Dr</th><th className="num">Client Cr</th><th className="num">Client balance</th>
+                        <th className="num">Business Dr</th><th className="num">Business Cr</th><th className="num">Business balance</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {rows.length === 0 ? (
+                        <tr><td colSpan={8}>No entries yet.</td></tr>
+                      ) : rows.map((row) => (
+                        <tr key={row.id}>
+                          <td>{row.date}</td><td>{row.details}</td>
+                          <td className="num">{row.clientDr ? money(row.clientDr) : ''}</td>
+                          <td className="num">{row.clientCr ? money(row.clientCr) : ''}</td>
+                          <td className={`num ca-balance ${row.clientBalance < 0 ? 'ca-warn-text' : ''}`}>{sideText(row.clientBalance, 'credit')}</td>
+                          <td className="num">{row.businessDr ? money(row.businessDr) : ''}</td>
+                          <td className="num">{row.businessCr ? money(row.businessCr) : ''}</td>
+                          <td className={`num ca-balance ${row.businessBalance < 0 ? 'ca-warn-text' : ''}`}>{sideText(row.businessBalance, 'debit')}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                    <tfoot>
+                      <tr>
+                        <th colSpan={2}>Totals</th><th className="num">{money(clientDr)}</th><th className="num">{money(clientCr)}</th>
+                        <th className="num">{sideText(clientBalance, 'credit')}</th><th className="num">{money(businessDr)}</th>
+                        <th className="num">{money(businessCr)}</th><th className="num">{sideText(businessBalance, 'debit')}</th>
+                      </tr>
+                    </tfoot>
+                  </table>
+                </div>
+              </div>
+            )
+          })}
+        </section>
+
+        <section className="sim-card ca-stack">
+          <div>
+            <h2>Cash book</h2>
+            <p className="sim-note">The cash book records movements through each bank account with a running total (rule 8.1(c)). It is not the client ledger.</p>
+            {(['client', 'business'] as BankId[]).map((bankId) => {
+              const rows = cashRows(state, bankId)
+              return (
+                <div className="ca-ledger-block" key={bankId}>
+                  <div className="ca-ledger-head">
+                    <strong>{bankName(state, bankId)}</strong>
+                    <span className="ca-balance">{sideText(bankBalance(state, bankId), 'debit')}</span>
+                  </div>
+                  <div className="sim-scroll">
+                    <table className="sim-table">
+                      <thead><tr><th>Date</th><th>Details</th><th className="num">Dr</th><th className="num">Cr</th><th className="num">Balance</th></tr></thead>
+                      <tbody>
+                        {rows.length === 0 ? <tr><td colSpan={5}>No entries yet.</td></tr> : rows.map((row) => (
+                          <tr key={row.id}>
+                            <td>{row.date}</td><td>{row.details}</td>
+                            <td className="num">{row.debit ? money(row.debit) : ''}</td>
+                            <td className="num">{row.credit ? money(row.credit) : ''}</td>
+                            <td className={`num ca-balance ${row.balance < 0 ? 'ca-warn-text' : ''}`}>{sideText(row.balance, 'debit')}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              )
+            })}
+          </div>
+          <div>
+            <h2>Office / business ledgers</h2>
+            <div className="sim-scroll">
+              <table className="sim-table">
+                <thead><tr><th>Office ledger</th><th>Date</th><th>Details</th><th className="num">Dr</th><th className="num">Cr</th><th className="num">Balance</th></tr></thead>
+                <tbody>
+                  {officeFlat.length === 0 ? <tr><td colSpan={6}>No entries yet.</td></tr> : officeFlat.map((row) => (
+                    <tr key={`${row.account}-${row.id}`}>
+                      <td>{row.account}</td><td>{row.date}</td><td>{row.details}</td>
+                      <td className="num">{row.debit ? money(row.debit) : ''}</td>
+                      <td className="num">{row.credit ? money(row.credit) : ''}</td>
+                      <td className={`num ca-balance ${row.balance < 0 ? 'ca-warn-text' : ''}`}>{sideText(row.balance, 'debit')}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div className="sim-grid">
+        <section className="sim-card">
+          <h2>Central bills record</h2>
+          <p className="sim-note">Rule 8.4 requires a readily accessible central record of all bills or other written notifications of costs. VAT is shown at 20% with the GOV.UK source.</p>
+          <div className="sim-scroll">
+            <table className="sim-table">
+              <thead><tr><th>Bill</th><th>Date</th><th>Ledger</th><th className="num">Net</th><th className="num">VAT</th><th className="num">Total</th><th>Delivered</th></tr></thead>
+              <tbody>
+                {state.bills.length === 0 ? <tr><td colSpan={7}>No bill has been delivered yet.</td></tr> : state.bills.map((bill) => {
+                  const ledger = state.ledgers.find((item) => item.id === bill.ledgerId)
+                  return (
+                    <tr key={bill.id}>
+                      <td>{bill.number}</td><td>{bill.date}</td><td>{ledger?.name ?? bill.ledgerId}</td>
+                      <td className="num">{money(bill.net)}</td><td className="num">{money(bill.vat)}</td><td className="num">{money(bill.total)}</td>
+                      <td><span className={`sim-badge ${bill.delivered ? 'good' : 'warn'}`}>{bill.delivered ? 'Delivered' : 'Draft'}</span></td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="sim-cite">VAT standard rate 20% from 4 January 2011: <a href={VAT_URL} target="_blank" rel="noopener noreferrer">GOV.UK VAT rates</a> · {CHECKED}. A VAT error is a tax error, not a breach of the SRA Accounts Rules.</p>
+        </section>
+
+        <section className="sim-card">
+          <h2>Reconciliation and trial balance</h2>
+          <p className="sim-note">Rule 8.3 compares the bank statement balance, cash book balance and client ledger total at least every five weeks, signed by the COFA or a manager.</p>
+          <div className="sim-scroll">
+            <table className="sim-table">
+              <thead><tr><th>Item</th><th className="num">Amount</th></tr></thead>
+              <tbody>
+                <tr><td>Client bank statement / cash book balance</td><td className="num">{money(clientBank)}</td></tr>
+                <tr><td>Client ledger credit balances (debit balances listed separately)</td><td className="num">{money(clientCreditTotal)}</td></tr>
+                <tr>
+                  <td>Difference</td>
+                  <td className={`num ${clientBank - clientCreditTotal === 0 ? '' : 'ca-warn-text'}`}>
+                    {money(clientBank - clientCreditTotal)} {clientBank - clientCreditTotal === 0 ? '' : '(investigate)'}
+                  </td>
+                </tr>
+                <tr><td>Trial balance: total debits = total credits</td><td className="num">{money(trialDebit)} = {money(trialCredit)}</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="sim-note">
+            <span className={`sim-badge ${trialDebit === trialCredit ? 'good' : 'bad'}`}>{trialDebit === trialCredit ? 'Trial balance balanced' : 'Trial balance does not balance'}</span>{' '}
+            <span className={`sim-badge ${clientBank - clientCreditTotal === 0 ? 'good' : 'warn'}`}>{clientBank - clientCreditTotal === 0 ? 'Reconciliation agrees' : 'Difference to resolve'}</span>
+          </p>
+          <p className="sim-cite">Next five-weekly reconciliation: the simulator does not set a calendar date; rule 8.3 requires one at least every five weeks. <a href={RULE_URL} target="_blank" rel="noopener noreferrer">Rule 8.2 and 8.3 source</a> · {CHECKED}.</p>
+          {clientBalances.some((row) => row.client < 0) && (
+            <p className="sim-note ca-warn-text">Client-side debit balances are listed separately, not netted: {clientBalances.filter((row) => row.client < 0).map((row) => `${row.ledger.name} ${sideText(row.client, 'credit')}`).join('; ')}.</p>
+          )}
+        </section>
+      </div>
+
 
     </div>
   )

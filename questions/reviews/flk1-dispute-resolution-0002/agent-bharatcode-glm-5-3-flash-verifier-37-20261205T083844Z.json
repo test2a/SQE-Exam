@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-dispute-resolution-0002",
+  "revision": 3,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-37",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Revision-3 arithmetic audit done figure by figure before comparing with the key: stem damages £48,500 plus interest to judgment £2,400 = £50,900 (48,500 + 2,400 = 50,900), which beats the £50,000 offer expressed inclusive of interest by £900; additional amount under r 36.17(4)(d) is 10% of the £48,500 awarded = £4,850, within the £75,000 cap; enhanced interest and indemnity costs run from 5 May, the day the relevant period expired (14 April plus 21 days). Opened the live CPR Part 36 page at justice.gov.uk and read r 36.17(1)-(8) verbatim plus r 36.5(1)-(5) and r 36.3(g): (1)(b) trigger; (2) 'better in money terms by any amount, however small' for a money claim or money element; (4)(a) interest not exceeding 10% above base rate from expiry of the relevant period on the sum awarded excluding interest; (4)(b) indemnity costs from expiry; (4)(c) interest on those costs; (4)(d) prescribed-percentage table, 10% up to £500,000 then 10% of the first £500,000 plus 5% of any excess, capped at £75,000; (5) injustice factors including (e) whether the offer was a genuine attempt to settle; (7) withdrawal/change/less-than-21-days carve-outs. All match the question's assertions, and r 36.5(4)-(5) affirmatively treat money offers as inclusive of interest. I reached D independently from the stem: the judgment total of £50,900 is at least as advantageous as the £50,000 all-in offer under (1)(b) read with (2), so (4) makes the orders presumptively mandatory unless unjust, and no (5) factor helps a defendant who simply ignored a genuine offer; the fixed-costs and Protocol carve-outs in rr 36.21-36.24 are not engaged on an £85,000 multi-track building dispute, and the offer was not withdrawn, changed or made under 21 days before trial. Distractor dispositions: A fails because it counts damages only, contrary to (2), when 48,500 + 2,400 = 50,900 beats the offer, and it misstates the threshold as 'more in damages' rather than 'at least as advantageous'; B fails because (4)(a) expressly allows enhanced interest and r 36.5(4)-(5) treat money offers as inclusive of interest, so there is no threshold bar; C fails because rr 36.17(3)-(4) impose no burden on the offeror to prove genuineness, which is only one (5)(e) circumstance the court weighs and the stem already records it as accepted. History check confirmed against the dispute record: revision 1's 48,500 + 1,200 = 49,700 was 300 below the offer, so its marked answer was false, and the dispute was resolved by amendment; grep of the current file finds no remnant of 1,200 or 49,700, and whyWrong.A now carries the corrected £2,400/£50,900 figures consistent with the stem, option D and the reasoning. lawCurrent passes: the page read live today (2026-12-05) matches every proposition and is the same text an earlier same-day review saw; no commencement between lawAsOf 2026-12-03 and today changes r 36.17. specInScope passes: dispute-resolution and settlement-and-part-36 exist in data/taxonomy.json and Part 36 costs consequences are core FLK1 dispute resolution. singleBestAnswer passes: only D is defensible; A, B and C each assert a false legal premise rather than a merely less good alternative.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+  ],
+  "checkedAt": "2026-12-05T08:38:44.000Z"
+}
