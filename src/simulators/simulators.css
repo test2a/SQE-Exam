@@ -59,6 +59,7 @@
 
 .sim-body {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
 }
 
@@ -139,6 +140,9 @@
 
 .sim-scroll {
   overflow-x: auto;
+  max-width: 100%;
+  min-width: 0;
+  -webkit-overflow-scrolling: touch;
 }
 
 .sim-badge {
@@ -187,6 +191,10 @@
 .sim-field input,
 .sim-field select {
   font: inherit;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  min-height: 2.4rem;
   padding: 0.45rem 0.55rem;
   border-radius: var(--radius-xs);
   border: 1px solid var(--line-strong);
@@ -210,8 +218,9 @@
 .sim-button {
   font: inherit;
   font-size: 0.88rem;
-  padding: 0.45rem 0.85rem;
-  border-radius: 999px;
+  min-height: 2.5rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: 10px;
   border: 1px solid var(--line-strong);
   background: var(--surface-2);
   color: var(--ink);

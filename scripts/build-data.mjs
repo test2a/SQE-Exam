@@ -113,6 +113,25 @@ writeJson(path.join(PATHS.generated, 'questions.json'), {
   questions,
 })
 
+// The simulators may show a question before it is verified, so that a scenario can be practised
+// while its question is still in review. Each entry carries the flag, and the UI labels it. This
+// file is not the bank: the app's quiz only ever reads questions.json.
+writeJson(path.join(PATHS.generated, 'simulator-questions.json'), {
+  generatedAt,
+  questions: entries
+    .map((entry) => ({
+      id: entry.question.id,
+      verified: entry.location === 'verified',
+      stem: entry.question.stem,
+      options: entry.question.options,
+      answer: entry.question.answer,
+      reasoning: entry.question.reasoning,
+      whyWrong: entry.question.whyWrong ?? {},
+      lawAsOf: entry.question.lawAsOf,
+    }))
+    .sort((a, b) => a.id.localeCompare(b.id)),
+})
+
 const byFlk = questions.reduce((acc, question) => {
   acc[question.flk] = (acc[question.flk] ?? 0) + 1
   return acc
