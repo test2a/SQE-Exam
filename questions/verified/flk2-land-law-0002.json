@@ -4,14 +4,31 @@
   "revision": 2,
   "flk": "FLK2",
   "subject": "land-law",
-  "topics": ["registered-land-priority-and-protection"],
+  "topics": [
+    "registered-land-priority-and-protection"
+  ],
   "stem": "A woman paid £120,000 towards the purchase price of a house that was bought in her son's sole name and registered in his sole name. She has never lived in the house, having moved to Canada some years before the purchase, and she has not visited it since. No notice or restriction protecting her interest appears in the register. The son has now sold the house at full market value to a buyer who knew nothing of the arrangement. The transfer has been completed and the buyer registered as proprietor, and the whole price was paid to the son alone, who has spent it. She says she has an interest in the house because of her contribution and asks whether she can recover the house from the buyer. What is the best advice about the buyer's title?",
   "options": [
-    { "key": "A", "text": "The buyer's title takes free of her interest, because it was neither protected in the register nor overriding when the transfer was registered." },
-    { "key": "B", "text": "The buyer's title is subject to her interest, because payment of the price to a single trustee could not overreach her equitable interest." },
-    { "key": "C", "text": "The buyer's title is subject to her interest, because a contribution to the purchase price creates an interest that overrides a registered transfer." },
-    { "key": "D", "text": "The buyer's title is free of her interest only if he can prove that he did not know of her contribution, because knowledge decides priority under the 2002 Act." },
-    { "key": "E", "text": "The buyer's title is free of her interest in the register only for as long as she receives nothing from the sale proceeds, because the loss then falls on the insurance fund." }
+    {
+      "key": "A",
+      "text": "The buyer's title takes free of her interest, because it was neither protected in the register nor overriding when the transfer was registered."
+    },
+    {
+      "key": "B",
+      "text": "The buyer's title is subject to her interest, because payment of the price to a single trustee could not overreach her equitable interest."
+    },
+    {
+      "key": "C",
+      "text": "The buyer's title is subject to her interest, because a contribution to the purchase price creates an interest that overrides a registered transfer."
+    },
+    {
+      "key": "D",
+      "text": "The buyer's title is free of her interest only if he can prove that he did not know of her contribution, because knowledge decides priority under the 2002 Act."
+    },
+    {
+      "key": "E",
+      "text": "The buyer's title is free of her interest in the register only for as long as she receives nothing from the sale proceeds, because the loss then falls on the insurance fund."
+    }
   ],
   "answer": "A",
   "reasoning": "The transfer is a registrable disposition of a registered estate made for valuable consideration and completed by registration under s 27(2)(a), so Land Registration Act 2002, s 29(1) postpones to the buyer's title any prior interest whose priority was not protected at the time of registration. Section 29(2) treats priority as protected only where the interest is a registered charge or the subject of a notice, falls within a paragraph of Schedule 3, or appears from the register to be excepted from registration. The woman's interest appears nowhere in the register. Schedule 3 paragraph 2 protects only an interest belonging to a person in actual occupation, and she has never occupied the house, having lived abroad since before the purchase, so her contribution alone gives her nothing overriding. That is enough to decide the question, and it is why the absence of overreaching does not save her. Law of Property Act 1925, s 2(1)(ii), read with s 27(2), requires capital money to be paid to two trustees or a trust corporation, so payment to the son alone did not overreach her interest; s 29 defeats it regardless. Option B states the overreaching rule correctly but draws the wrong conclusion from it. Option E confuses priority with compensation: s 29 postpones the unprotected interest once and for all, whether or not she is paid, and Schedule 8 paragraph 1(1) provides an indemnity only where the register is rectified or lost as a result of a mistake, which is not this case. Her remedy is a personal claim against the son for the proceeds.",
@@ -22,16 +39,46 @@
     "E": "Her entitlement does not depend on whether she is paid something from the proceeds. Section 29 postpones an unprotected interest permanently, and Schedule 8 indemnity is available only for loss caused by rectification or by a mistake in the register."
   },
   "authorities": [
-    { "type": "statute", "cite": "Land Registration Act 2002, s 29", "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29" },
-    { "type": "statute", "cite": "Land Registration Act 2002, s 28", "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/28" },
-    { "type": "statute", "cite": "Land Registration Act 2002, s 27(1) and s 27(2)(a)", "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/27" },
-    { "type": "statute", "cite": "Land Registration Act 2002, Schedule 3, paragraph 2", "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3" },
-    { "type": "statute", "cite": "Law of Property Act 1925, s 2(1)(ii) and s 27(2)", "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/27" }
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 29",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 28",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/28"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 27(1) and s 27(2)(a)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/27"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, Schedule 3, paragraph 2",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 2(1)(ii) and s 27(2)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/27"
+    }
   ],
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Land Law — registered land: registration, priority and protection",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-9",
-  "createdAt": "2026-12-03T12:00:00.000Z"
+  "createdAt": "2026-12-03T12:00:00.000Z",
+  "verifiedAt": "2026-12-05T12:24:38.249Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-40",
+      "agent:bharatcode/glm-5.3-flash:verifier-43"
+    ],
+    "lawCheckedAt": "2026-12-05T10:11:33.000Z",
+    "disputesResolved": 0
+  }
 }

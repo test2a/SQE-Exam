@@ -1,7 +1,7 @@
 {
-  "bankVersion": "9bc1b4712268",
-  "generatedAt": "2026-12-05T09:41:20.108Z",
-  "lastVerifiedAt": "2026-12-05T09:41:20.101Z",
+  "bankVersion": "c5740bd7ae72",
+  "generatedAt": "2026-12-05T12:24:38.291Z",
+  "lastVerifiedAt": "2026-12-05T12:24:38.291Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -929,6 +929,91 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-land-law-0002",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "registered-land-priority-and-protection"
+      ],
+      "stem": "A woman paid £120,000 towards the purchase price of a house that was bought in her son's sole name and registered in his sole name. She has never lived in the house, having moved to Canada some years before the purchase, and she has not visited it since. No notice or restriction protecting her interest appears in the register. The son has now sold the house at full market value to a buyer who knew nothing of the arrangement. The transfer has been completed and the buyer registered as proprietor, and the whole price was paid to the son alone, who has spent it. She says she has an interest in the house because of her contribution and asks whether she can recover the house from the buyer. What is the best advice about the buyer's title?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The buyer's title takes free of her interest, because it was neither protected in the register nor overriding when the transfer was registered."
+        },
+        {
+          "key": "B",
+          "text": "The buyer's title is subject to her interest, because payment of the price to a single trustee could not overreach her equitable interest."
+        },
+        {
+          "key": "C",
+          "text": "The buyer's title is subject to her interest, because a contribution to the purchase price creates an interest that overrides a registered transfer."
+        },
+        {
+          "key": "D",
+          "text": "The buyer's title is free of her interest only if he can prove that he did not know of her contribution, because knowledge decides priority under the 2002 Act."
+        },
+        {
+          "key": "E",
+          "text": "The buyer's title is free of her interest in the register only for as long as she receives nothing from the sale proceeds, because the loss then falls on the insurance fund."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The transfer is a registrable disposition of a registered estate made for valuable consideration and completed by registration under s 27(2)(a), so Land Registration Act 2002, s 29(1) postpones to the buyer's title any prior interest whose priority was not protected at the time of registration. Section 29(2) treats priority as protected only where the interest is a registered charge or the subject of a notice, falls within a paragraph of Schedule 3, or appears from the register to be excepted from registration. The woman's interest appears nowhere in the register. Schedule 3 paragraph 2 protects only an interest belonging to a person in actual occupation, and she has never occupied the house, having lived abroad since before the purchase, so her contribution alone gives her nothing overriding. That is enough to decide the question, and it is why the absence of overreaching does not save her. Law of Property Act 1925, s 2(1)(ii), read with s 27(2), requires capital money to be paid to two trustees or a trust corporation, so payment to the son alone did not overreach her interest; s 29 defeats it regardless. Option B states the overreaching rule correctly but draws the wrong conclusion from it. Option E confuses priority with compensation: s 29 postpones the unprotected interest once and for all, whether or not she is paid, and Schedule 8 paragraph 1(1) provides an indemnity only where the register is rectified or lost as a result of a mistake, which is not this case. Her remedy is a personal claim against the son for the proceeds.",
+      "whyWrong": {
+        "B": "It is right that payment to a sole trustee did not overreach the interest, but that is not the end of the matter. Section 29 postpones any interest that is neither protected in the register nor overriding, so the interest does not survive against the buyer merely because it was not overreached.",
+        "C": "Schedule 3 paragraph 2 requires actual occupation by the person whose interest is claimed. A contribution to the purchase price creates a beneficial interest, but it is a minor interest that must be protected by notice or restriction to survive a registered disposition for value.",
+        "D": "Priority under sections 28 and 29 does not turn on the purchaser's knowledge. Knowledge matters only within the Schedule 3 paragraph 2 exception for an occupier whose occupation is not obvious, and this woman was not in occupation at all.",
+        "E": "Her entitlement does not depend on whether she is paid something from the proceeds. Section 29 postpones an unprotected interest permanently, and Schedule 8 indemnity is available only for loss caused by rectification or by a mistake in the register."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 29",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 28",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/28"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 27(1) and s 27(2)(a)",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/27"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, Schedule 3, paragraph 2",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3"
+        },
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 2(1)(ii) and s 27(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/27"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Land Law — registered land: registration, priority and protection",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-9",
+      "createdAt": "2026-12-03T12:00:00.000Z",
+      "verifiedAt": "2026-12-05T12:24:38.249Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-43",
+          "agent:bharatcode/glm-5.3-flash:verifier-40"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-05T10:11:33.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-property-practice-0001",
       "revision": 1,
       "flk": "FLK2",
@@ -1191,6 +1276,242 @@
         "disputesResolved": 0
       },
       "optionsStandard": 4
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0002",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "intestacy"
+      ],
+      "stem": "A client's father died last month without leaving a valid will. He was married to the client's stepmother, who survived him by three months. He had three children, all of whom survived him: the client and her two brothers. After debts and funeral expenses the net estate is £622,000. It consists of personal chattels worth £30,000, being his car, furniture, tools and a collection of model railways, none of which was used for business or held as an investment, and £592,000 in cash and investments. The client says the estate should simply be divided equally between the widow and the three children. The widow asks what she is entitled to. What is the best advice on how the estate is to be distributed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The widow takes the whole estate absolutely, because a surviving spouse takes everything on intestacy where the deceased left issue."
+        },
+        {
+          "key": "B",
+          "text": "The widow takes the personal chattels and a life interest in one half of the residue, and the three children take the other half in equal shares."
+        },
+        {
+          "key": "C",
+          "text": "The widow takes the chattels and £322,000, plus £135,000 being half the remaining £270,000, and the children share the other £135,000."
+        },
+        {
+          "key": "D",
+          "text": "The widow and the three children each take an equal quarter of the estate, because spouse and issue are treated alike on intestacy."
+        },
+        {
+          "key": "E",
+          "text": "The widow takes the chattels and £296,000, being half the residue, because the fixed net sum is charged on the children's half alone."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Administration of Estates Act 1925, s 46(1)(i) governs where the intestate leaves a spouse and issue. Under case (2) of the Table the spouse takes the personal chattels absolutely; the rest of the residuary estate is charged with the fixed net sum, free of death duties and costs, with simple interest from the date of death at the interest rate specified under s 46(1A); and subject to that charge one half is held for the spouse absolutely and the other half on the statutory trusts for the issue. Personal chattels are defined by s 55(1)(x) as tangible movable property other than money, securities, property used at death solely or mainly for business, or property held solely as an investment, so the car, furniture, tools and collection qualify. The fixed net sum for deaths on or after 26 July 2023 is £322,000, set by the Administration of Estates Act 1925 (Fixed Net Sum) Order 2023, SI 2023/758. The widow survived by three months, so the 28-day rule in s 46(2A) is satisfied. She therefore takes £30,000 of chattels, £322,000, and half of the remaining £270,000, which is £135,000. The three children share the other £135,000 equally, £45,000 each. Option D is the closest distractor: it treats spouse and issue as equal claimants and ignores both the priority charge and the half-share rule. Option E applies the half-share arithmetic but charges the fixed net sum to the wrong fund: paragraph (B) of case (2) charges the whole residuary estate, not the issue's half, and the sum is paid before the halving is done.",
+      "whyWrong": {
+        "A": "Section 46 gives the spouse the whole estate only where the deceased left no issue. Here there are three children, so the estate is shared under case (2) of the Table.",
+        "B": "The life interest in half of the residue was the scheme before 1 October 2014. Since the Inheritance and Trustees' Powers Act 2014 the surviving spouse takes that half absolutely.",
+        "D": "Spouse and issue do not take equal shares. The fixed net sum is provided for first out of the estate, and only the residue above it is halved between the spouse and the issue.",
+        "E": "The arithmetic is wrong because the sum is charged on the whole residuary estate, not on the children's half. Taking the sum first leaves £270,000 to halve, so the widow's half share is £135,000, not £296,000."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Administration of Estates Act 1925, s 46(1)(i) and s 46(1A)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46"
+        },
+        {
+          "type": "statute",
+          "cite": "Administration of Estates Act 1925, s 55(1)(x)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/55"
+        },
+        {
+          "type": "regulation",
+          "cite": "Administration of Estates Act 1925 (Fixed Net Sum) Order 2023, SI 2023/758, arts 1 and 2",
+          "url": "https://www.legislation.gov.uk/uksi/2023/758/made"
+        },
+        {
+          "type": "guidance",
+          "cite": "HMRC Inheritance Tax Manual, IHTM12122, statutory legacy for deaths on or after 1 October 2014",
+          "url": "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12122"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Wills and the Administration of Estates — intestacy and the statutory legacy",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-9",
+      "createdAt": "2026-12-03T12:00:00.000Z",
+      "verifiedAt": "2026-12-05T12:24:38.280Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-49",
+          "agent:bharatcode/glm-5.3-flash:verifier-43",
+          "agent:bharatcode/glm-5.3-flash:verifier-40"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-05T10:58:46.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0003",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "revocation-and-alteration"
+      ],
+      "stem": "A client made a professionally drafted will in 2016 in which she gave her entire residuary estate to her niece. She has recently asked your firm to prepare a new will leaving the residue to her sister instead. The draft new will was engrossed and delivered to her at home, with instructions to sign it in the presence of two neighbours, neither of whom is a beneficiary. Before she did so, she took the original 2016 will from her desk drawer, put it in the shredder and destroyed it throughout. She was taken into hospital that evening and died two days later without having signed the new will. The 2016 will is the only testamentary document she ever made. The estate is solvent and she has no spouse or children. Which statement best describes the effect of her destruction of the 2016 will?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The destruction is effective and the estate is distributed in accordance with the intestacy rules, because section 20 of the Wills Act 1837 makes destruction with intent to revoke the only means by which a will may be revoked in these circumstances."
+        },
+        {
+          "key": "B",
+          "text": "The destruction is ineffective and the 2016 will stands, because the doctrine of dependent relative revocation treats the destruction as conditional on the new will taking effect, and that condition was never fulfilled."
+        },
+        {
+          "key": "C",
+          "text": "The destruction is ineffective and the 2016 will stands, because the doctrine of dependent relative revocation gives the court a discretion to restore a will destroyed in reliance on instructions for a replacement that was never executed."
+        },
+        {
+          "key": "D",
+          "text": "The destruction is ineffective and the 2016 will stands, because section 18 of the Wills Act 1837 preserves a will where the testator has taken steps to replace it before death and the replacement is not completed."
+        },
+        {
+          "key": "E",
+          "text": "The destruction is effective and the estate is distributed in accordance with the intestacy rules, because a will destroyed by shredding rather than by burning is not revoked under section 20 of the Wills Act 1837."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 20 of the Wills Act 1837 allows a will to be revoked only by a later will or codicil, by a written declaration executed like a will, or by burning, tearing or otherwise destroying it by the testator with the intention of revoking it, so destruction without animus revocandi is no revocation. The doctrine of dependent relative revocation qualifies that: where the testator's intention to revoke is conditional on a substituted disposition taking effect, and the condition fails, the revocation does not take effect. The High Court restated and applied the doctrine in Stoney-Andersen v Abbas [2023] EWHC 2964 (Ch), paras 32 to 35, describing it as holding that where the intention to revoke depends on a condition which is not fulfilled, the revocation does not take effect, and noting its approval by the Court of Appeal in Re Southerden's Estate, Adams v Southerden [1925] P 177. Here the client destroyed the 2016 will in order to replace it with a will leaving the residue to her sister. The replacement was never signed, so the condition failed and the destruction takes effect as no revocation. Option A is the closest distractor because the physical act and the intent to destroy are plainly present, but they were conditional, not absolute.",
+      "whyWrong": {
+        "A": "Section 20 is not the only route to revocation, since section 18 revokes a will by marriage, and the physical destruction here was conditional. The doctrine of dependent relative revocation therefore defeats it, so the will is not revoked and the estate does not pass under the intestacy rules.",
+        "C": "The doctrine is not a discretionary remedy. As described in Stoney-Andersen v Abbas at para 32, it is an application of ordinary testimonial intention, so where the revocation was conditional on a condition that failed the revocation simply does not take effect as a matter of law.",
+        "D": "Section 18 revokes a will by the testator's marriage, subject to exceptions for appointments and wills made in expectation of a particular marriage. It has no provision preserving a will where a prepared replacement was not executed before death.",
+        "E": "Section 20 gives burning, tearing and otherwise destroying as illustrations of one category. Shredding an original will throughout is destroying it within the section, so the objection fails on its wording."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Wills Act 1837, s 20",
+          "url": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/20"
+        },
+        {
+          "type": "statute",
+          "cite": "Wills Act 1837, s 18",
+          "url": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18"
+        },
+        {
+          "type": "case",
+          "cite": "Stoney-Andersen v Abbas [2023] EWHC 2964 (Ch)",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2023/2964"
+        },
+        {
+          "type": "case",
+          "cite": "Re Southerden's Estate, Adams v Southerden [1925] P 177"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Wills and the Administration of Estates — revocation, alteration and codicils: revocation by destruction under Wills Act 1837 s 20 and the doctrine of dependent relative revocation",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-16",
+      "createdAt": "2026-12-04T11:58:40.000Z",
+      "verifiedAt": "2026-12-05T12:24:38.286Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-49",
+          "agent:bharatcode/glm-5.3-flash:verifier-43",
+          "agent:bharatcode/glm-5.3-flash:verifier-40"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-05T10:58:46.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0004",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "claims-under-1975-act"
+      ],
+      "stem": "A client came to England in 2022 with his two young children after the death of his wife. He lived with his mother from that date, sharing all household expenses from a joint account and contributing to the mortgage and utility bills. His mother supported his children and, until her death in May this year, he and the children remained in her home and were supported by her. She was domiciled in England and left a valid will giving her entire estate, worth about 600,000 pounds, to a charity; her only other relative is an estranged adult son. He has consulted you because the grant of probate to the charity was taken out on 12 November this year and he believes the will makes no reasonable financial provision for him or his children. Which claim, if any, gives the family the best prospect of relief under the Inheritance (Provision for Family and Dependants) Act 1975?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The client may apply as a child of the deceased under section 1(1)(c) of the Act, and his application must be filed by 12 May next year unless the court gives permission to apply out of time."
+        },
+        {
+          "key": "B",
+          "text": "The client may apply as a cohabitant under section 1(1)(ba) of the Act, and his application must be filed by 12 May next year unless the court gives permission to apply out of time."
+        },
+        {
+          "key": "C",
+          "text": "The client may apply as a person being maintained by the deceased under section 1(1)(e) of the Act, and his application must be filed by 12 November next year unless the court gives permission to apply out of time."
+        },
+        {
+          "key": "D",
+          "text": "The client may apply as a person being maintained by the deceased under section 1(1)(e) of the Act, and his application must be filed by 12 November next year, because section 4 of the Act leaves the court no power to extend that period."
+        },
+        {
+          "key": "E",
+          "text": "The client's children may apply as children of the deceased, and their application must be filed by 12 November next year because section 4 of the Act allows the court to extend the period only for a claim by a husband or wife of the deceased."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 1(1) of the Inheritance (Provision for Family and Dependants) Act 1975 lists who may apply, and section 1(1)(c) covers a child of the deceased. The client is her son, so he qualifies in his own right as an adult child; there is no requirement that a child be maintained by the deceased, and the court will have regard to his circumstances under section 3. His two children are her grandchildren, not her children, so they cannot apply under section 1(1)(c), although section 1(1)(d) would allow a person treated as a child of the family to apply if that were established. Section 1(1A) does not assist the client as a cohabitant because it requires the couple to have lived in the same household as if married for the whole of the two years ending with the death, and here they lived as parent and son. Section 1(1)(e) is also unavailable: section 1(3) requires substantial contributions towards maintenance other than for full valuable consideration, and he was sharing household expenses rather than being maintained. Section 4 requires an application within six months of the first taking out of representation unless the court gives permission, and the grant issued on 12 November 2026, so the period ends on 12 May 2027. Option B is the closest distractor: it gives the right deadline but the wrong route, since the cohabitant category is not open to a son.",
+      "whyWrong": {
+        "B": "Section 1(1A), which section 1(1)(ba) relies on, requires the applicant to have lived in the same household as the deceased as if they were a married couple for the whole of the two years before death. The client lived with his mother as her son, so he does not qualify on that basis.",
+        "C": "The time limit in section 4 runs for six months from the date representation is first taken out, which was 12 November 2026, so it expires on 12 May 2027 and not twelve months later. The maintenance route also fails because he was contributing to the household rather than being maintained by the deceased.",
+        "D": "Section 4 bars an application after six months from the grant except with the permission of the court, so the court does have power to allow a late application. The date given is also twice the statutory period.",
+        "E": "The client's children are grandchildren of the deceased, not her children, so section 1(1)(c) does not give them a claim. Section 4 permits an out-of-time application with the court's permission and applies the six-month period to every applicant, not only to a spouse, so the deadline is 12 May 2027."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Inheritance (Provision for Family and Dependants) Act 1975, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/1975/63/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Inheritance (Provision for Family and Dependants) Act 1975, s 3",
+          "url": "https://www.legislation.gov.uk/ukpga/1975/63/section/3"
+        },
+        {
+          "type": "statute",
+          "cite": "Inheritance (Provision for Family and Dependants) Act 1975, s 4",
+          "url": "https://www.legislation.gov.uk/ukpga/1975/63/section/4"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Wills and the Administration of Estates — claims under the Inheritance (Provision for Family and Dependants) Act 1975: eligible applicants (s 1), matters for the court (s 3) and the six-month time limit (s 4)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "createdAt": "2026-12-04T11:58:40.000Z",
+      "verifiedAt": "2026-12-05T12:24:38.291Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-47",
+          "agent:bharatcode/glm-5.3-flash:verifier-41"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-05T10:47:55.000Z",
+        "disputesResolved": 0
+      }
     }
   ]
 }

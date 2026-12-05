@@ -4,14 +4,31 @@
   "revision": 2,
   "flk": "FLK2",
   "subject": "wills-and-administration-of-estates",
-  "topics": ["intestacy"],
+  "topics": [
+    "intestacy"
+  ],
   "stem": "A client's father died last month without leaving a valid will. He was married to the client's stepmother, who survived him by three months. He had three children, all of whom survived him: the client and her two brothers. After debts and funeral expenses the net estate is £622,000. It consists of personal chattels worth £30,000, being his car, furniture, tools and a collection of model railways, none of which was used for business or held as an investment, and £592,000 in cash and investments. The client says the estate should simply be divided equally between the widow and the three children. The widow asks what she is entitled to. What is the best advice on how the estate is to be distributed?",
   "options": [
-    { "key": "A", "text": "The widow takes the whole estate absolutely, because a surviving spouse takes everything on intestacy where the deceased left issue." },
-    { "key": "B", "text": "The widow takes the personal chattels and a life interest in one half of the residue, and the three children take the other half in equal shares." },
-    { "key": "C", "text": "The widow takes the chattels and £322,000, plus £135,000 being half the remaining £270,000, and the children share the other £135,000." },
-    { "key": "D", "text": "The widow and the three children each take an equal quarter of the estate, because spouse and issue are treated alike on intestacy." },
-    { "key": "E", "text": "The widow takes the chattels and £296,000, being half the residue, because the fixed net sum is charged on the children's half alone." }
+    {
+      "key": "A",
+      "text": "The widow takes the whole estate absolutely, because a surviving spouse takes everything on intestacy where the deceased left issue."
+    },
+    {
+      "key": "B",
+      "text": "The widow takes the personal chattels and a life interest in one half of the residue, and the three children take the other half in equal shares."
+    },
+    {
+      "key": "C",
+      "text": "The widow takes the chattels and £322,000, plus £135,000 being half the remaining £270,000, and the children share the other £135,000."
+    },
+    {
+      "key": "D",
+      "text": "The widow and the three children each take an equal quarter of the estate, because spouse and issue are treated alike on intestacy."
+    },
+    {
+      "key": "E",
+      "text": "The widow takes the chattels and £296,000, being half the residue, because the fixed net sum is charged on the children's half alone."
+    }
   ],
   "answer": "C",
   "reasoning": "Administration of Estates Act 1925, s 46(1)(i) governs where the intestate leaves a spouse and issue. Under case (2) of the Table the spouse takes the personal chattels absolutely; the rest of the residuary estate is charged with the fixed net sum, free of death duties and costs, with simple interest from the date of death at the interest rate specified under s 46(1A); and subject to that charge one half is held for the spouse absolutely and the other half on the statutory trusts for the issue. Personal chattels are defined by s 55(1)(x) as tangible movable property other than money, securities, property used at death solely or mainly for business, or property held solely as an investment, so the car, furniture, tools and collection qualify. The fixed net sum for deaths on or after 26 July 2023 is £322,000, set by the Administration of Estates Act 1925 (Fixed Net Sum) Order 2023, SI 2023/758. The widow survived by three months, so the 28-day rule in s 46(2A) is satisfied. She therefore takes £30,000 of chattels, £322,000, and half of the remaining £270,000, which is £135,000. The three children share the other £135,000 equally, £45,000 each. Option D is the closest distractor: it treats spouse and issue as equal claimants and ignores both the priority charge and the half-share rule. Option E applies the half-share arithmetic but charges the fixed net sum to the wrong fund: paragraph (B) of case (2) charges the whole residuary estate, not the issue's half, and the sum is paid before the halving is done.",
@@ -22,15 +39,42 @@
     "E": "The arithmetic is wrong because the sum is charged on the whole residuary estate, not on the children's half. Taking the sum first leaves £270,000 to halve, so the widow's half share is £135,000, not £296,000."
   },
   "authorities": [
-    { "type": "statute", "cite": "Administration of Estates Act 1925, s 46(1)(i) and s 46(1A)", "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46" },
-    { "type": "statute", "cite": "Administration of Estates Act 1925, s 55(1)(x)", "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/55" },
-    { "type": "regulation", "cite": "Administration of Estates Act 1925 (Fixed Net Sum) Order 2023, SI 2023/758, arts 1 and 2", "url": "https://www.legislation.gov.uk/uksi/2023/758/made" },
-    { "type": "guidance", "cite": "HMRC Inheritance Tax Manual, IHTM12122, statutory legacy for deaths on or after 1 October 2014", "url": "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12122" }
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, s 46(1)(i) and s 46(1A)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46"
+    },
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, s 55(1)(x)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/55"
+    },
+    {
+      "type": "regulation",
+      "cite": "Administration of Estates Act 1925 (Fixed Net Sum) Order 2023, SI 2023/758, arts 1 and 2",
+      "url": "https://www.legislation.gov.uk/uksi/2023/758/made"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC Inheritance Tax Manual, IHTM12122, statutory legacy for deaths on or after 1 October 2014",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12122"
+    }
   ],
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Wills and the Administration of Estates — intestacy and the statutory legacy",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-9",
-  "createdAt": "2026-12-03T12:00:00.000Z"
+  "createdAt": "2026-12-03T12:00:00.000Z",
+  "verifiedAt": "2026-12-05T12:24:38.280Z",
+  "verification": {
+    "approvals": 3,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-40",
+      "agent:bharatcode/glm-5.3-flash:verifier-43",
+      "agent:bharatcode/glm-5.3-flash:verifier-49"
+    ],
+    "lawCheckedAt": "2026-12-05T10:58:46.000Z",
+    "disputesResolved": 0
+  }
 }
