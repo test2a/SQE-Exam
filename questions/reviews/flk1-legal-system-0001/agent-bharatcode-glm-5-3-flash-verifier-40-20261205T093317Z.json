@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-legal-system-0001",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-40",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer independently before reading the key: the locked-gate remark was made on facts the Court of Appeal did not have to decide, so it is obiter dicta and carries weight at most; C follows, and the marked key agrees. Opened the Practice Statement (Judicial Precedent) [1966] 1 WLR 1234 at the cited uniset.ca page and cross-checked the full text against the official Hansard record for 26 July 1966: it permits departure only from former decisions of 'this House' (now the Supreme Court) and expressly says the announcement 'is not intended to affect the use of precedent elsewhere than in this House' — exactly as the reasoning states, so the Statement is neither overbroad nor misapplied. Opened Senior Courts Act 1981 s 1(1) (the Senior Courts consist of the Court of Appeal, the High Court and the Crown Court) and Constitutional Reform Act 2005 s 40(2) (appeal lies from the Court of Appeal to the Supreme Court in civil matters); both background citations in the authorities list are accurate and current, revised text in force on lawAsOf 2026-12-03, and nothing after that date affects the answer. Distractors: A wrongly treats every statement in a judgment as binding rather than the ratio alone; B garbles the Young v Bristol Aeroplane exceptions and even on its own terms cannot make an obiter remark binding on a first-instance judge; D invents a general 'unjust' discretion that no first-instance judge has; E misapplies the Practice Statement, which only the Supreme Court may use to depart from its own decisions and which a judge cannot deploy against a Court of Appeal ruling. The reasoning identifies the ratio (the unlocked-gate duty) correctly, applies it to these facts, and reaches C without a gap; one clumsy sentence in whyWrong B does not change the rule it teaches. Topic precedent-and-courts exists in data/taxonomy.json under FLK1 legal-system and is squarely in the SQE1 specification.",
+  "citations": [
+    "https://www.uniset.ca/other/cs2/19661WLR1234.html",
+    "https://www.legislation.gov.uk/ukpga/1981/54/section/1",
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/40"
+  ],
+  "checkedAt": "2026-12-05T09:33:17.000Z"
+}

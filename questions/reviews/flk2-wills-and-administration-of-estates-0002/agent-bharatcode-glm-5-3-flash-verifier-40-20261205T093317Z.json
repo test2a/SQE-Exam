@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-40",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Worked the distribution independently before the key: widow takes chattels £30,000 + fixed net sum £322,000 + half of the £270,000 remaining after the charge (£592,000 non-chattel residue minus £322,000), i.e. £487,000 in all, and the three children share £135,000 (£45,000 each) — option C states exactly this and the arithmetic checks. Opened AEA 1925 s 46 on legislation.gov.uk (latest revised): Table case (2)(A) personal chattels to the surviving spouse absolutely, (B) the residuary estate other than chattels charged with the fixed net sum free of death duties and costs plus simple interest from death at the s 46(1A) Bank of England rate, (C) half to the spouse absolutely and half on statutory trusts for issue; s 46(2A) 28-day survivorship satisfied since the widow survived three months. Opened the operative Order, SI 2023/758 as made: art 2 fixes the fixed net sum at £322,000, coming into force 26 July 2023, and the father died last month (November 2026) so it applies; HMRC IHTM12122 (manual updated 7 April 2026) independently confirms £322,000 'from 26 July 2023 to the present', so no later Order changes the figure at lawAsOf 2026-12-03. Opened s 55(1)(x): car, furniture, tools and a model-railway collection are personal chattels where none was used for business or held as an investment, matching the stem. Distractors: A and D ignore case (2) of the Table, under which a spouse with issue does not take everything or share equally; B restates the pre-1 October 2014 life-interest scheme replaced by ITPA 2014 (the spouse now takes half absolutely); E charges the legacy to the children's half and gives the widow £296,000, impossible once the £322,000 charge is met first from the whole non-chattel residue. The reasoning cites each provision accurately, applies it to these facts, and acknowledges the statutory-interest point, which affects no option. Intestacy topic exists in the taxonomy and is in the SQE1 FLK2 specification.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/55",
+    "https://www.legislation.gov.uk/uksi/2023/758/made",
+    "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12122"
+  ],
+  "checkedAt": "2026-12-05T09:33:17.000Z"
+}

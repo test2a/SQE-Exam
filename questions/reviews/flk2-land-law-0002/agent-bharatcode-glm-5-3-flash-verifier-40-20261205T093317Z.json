@@ -1,0 +1,27 @@
+{
+  "questionId": "flk2-land-law-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-40",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer independently first: the mother has an equitable interest under a trust of land, payment to the son as sole trustee did not overreach it, but it was neither protected by entry nor overriding (she never occupied), so the registered buyer takes free and her remedy is personal against the son — A. Opened on legislation.gov.uk (latest revised texts, no outstanding effects): LRA 2002 s 27(1)-(2) (a transfer of a registered estate is a registrable disposition under s 27(2)(a) and does not operate at law until registration), s 28 (basic priority rule, subject to ss 29-30), s 29(1)-(2) (postponement of any unprotected prior interest on completion of registration for value; protection only via registered charge or notice, a Schedule 3 paragraph, or a register exception), Schedule 3 para 2 (interest of a person in actual occupation, with the (c) exception for non-obvious occupation of which the disponee lacks actual knowledge) and Schedule 8 para 1(1) (indemnity only for rectification or listed mistakes, which does not cover loss from s 29 postponement); and LPA 1925 s 2(1)(ii) with s 2(2) (overreaching only where the conveyance is made by trustees and the s 27 capital-money requirements are met) and s 27(2) (proceeds must not be paid to fewer than two trustees except a trust corporation), confirming payment to the son alone overreached nothing. Nothing amended after lawAsOf changes any of these. Distractors: B states the no-overreaching premise correctly but draws the wrong conclusion, ignoring s 29; C misreads Schedule 3 para 2, which requires actual occupation the mother never had; D wrongly makes knowledge the priority test when it matters only inside para 2(c) for occupiers; E confuses priority with the Schedule 8 indemnity. The reasoning states each rule accurately, applies them to the facts and reaches A, including the correct Schedule 8 disposal. Topic registered-land-priority-and-protection exists in data/taxonomy.json and matches the SQE1 FLK2 specification.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/27",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/28",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29",
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3",
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/8",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/2",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/27"
+  ],
+  "checkedAt": "2026-12-05T09:33:17.000Z"
+}

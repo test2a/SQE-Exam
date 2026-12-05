@@ -4,14 +4,31 @@
   "revision": 2,
   "flk": "FLK1",
   "subject": "legal-system",
-  "topics": ["precedent-and-courts"],
+  "topics": [
+    "precedent-and-courts"
+  ],
   "stem": "A solicitor acts in a negligence claim that turns on whether a property owner owed a duty of care to an unexpected visitor who entered through an unlocked side gate. The Court of Appeal has dismissed an appeal on this point. In the course of its judgment the Court of Appeal also remarked that it considered the position would have been the same if the gate had been locked and the visitor had climbed over a wall. The solicitor has now settled a materially different matter in the same area in which the claimant tripped on a broken step inside a shop to which the public were admitted. The defendant there relies on the Court of Appeal's remark about locked gates. The solicitor wants to know how far that remark binds the judge in the new matter. Which statement best describes the position?",
   "options": [
-    { "key": "A", "text": "The remark binds the judge because any statement made in a judgment of the Court of Appeal is binding on courts of first instance." },
-    { "key": "B", "text": "The remark binds the judge because a decision of the Court of Appeal cannot be departed from by a court of first instance unless it was decided without proper argument." },
-    { "key": "C", "text": "The remark is not binding because it went beyond the facts the Court of Appeal had to decide, so it is obiter dicta and carries weight at most." },
-    { "key": "D", "text": "The remark is not binding because a court of first instance may depart from any previous decision of a higher court that it considers unjust." },
-    { "key": "E", "text": "The judge in the new matter may depart from the remark only by following the Practice Statement procedure for departing from precedent." }
+    {
+      "key": "A",
+      "text": "The remark binds the judge because any statement made in a judgment of the Court of Appeal is binding on courts of first instance."
+    },
+    {
+      "key": "B",
+      "text": "The remark binds the judge because a decision of the Court of Appeal cannot be departed from by a court of first instance unless it was decided without proper argument."
+    },
+    {
+      "key": "C",
+      "text": "The remark is not binding because it went beyond the facts the Court of Appeal had to decide, so it is obiter dicta and carries weight at most."
+    },
+    {
+      "key": "D",
+      "text": "The remark is not binding because a court of first instance may depart from any previous decision of a higher court that it considers unjust."
+    },
+    {
+      "key": "E",
+      "text": "The judge in the new matter may depart from the remark only by following the Practice Statement procedure for departing from precedent."
+    }
   ],
   "answer": "C",
   "reasoning": "The doctrine of precedent binds lower courts only to the ratio decidendi of a higher court's decision, that is the legal principle necessary to the outcome of the case before it; statements of law that go beyond those facts, or are made in the course of reasoning on a situation that did not arise, are obiter dicta and are persuasive rather than binding. In this judgment the Court of Appeal had to decide whether a duty was owed on the facts of an unlocked side gate, so that is the ratio. The observation about what would have happened had the gate been locked and the visitor climbed the wall was made on facts the court did not have to decide and is therefore obiter. It may be considered and given weight because it comes from the Court of Appeal, but it does not bind the judge in the shop-matter, where the facts differ again. Option B is the closest distractor: it states the general rule that decisions of a superior court bind courts below, but that rule applies to the ratio decidendi alone, not to every sentence in the judgment. Option E names the right mechanism but the wrong court: the Practice Statement [1966] 1 WLR 1234 allows only the Supreme Court to depart from its own previous decisions, and a judge of first instance has no power to depart from a Court of Appeal decision at all, whether obiter or ratio.",
@@ -22,14 +39,36 @@
     "E": "The Practice Statement permits the Supreme Court alone to depart from its own previous decisions. A court of first instance cannot use it against a Court of Appeal judgment, and there is nothing to depart from here because an obiter remark binds no one."
   },
   "authorities": [
-    { "type": "case", "cite": "Practice Statement (Judicial Precedent) [1966] 1 WLR 1234", "url": "https://www.uniset.ca/other/cs2/19661WLR1234.html" },
-    { "type": "statute", "cite": "Senior Courts Act 1981, s 1 (constitution of the Senior Courts: Court of Appeal, High Court, Crown Court)", "url": "https://www.legislation.gov.uk/ukpga/1981/54" },
-    { "type": "statute", "cite": "Constitutional Reform Act 2005, s 40 (jurisdiction of the Supreme Court; appeals from the Court of Appeal)", "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/40" }
+    {
+      "type": "case",
+      "cite": "Practice Statement (Judicial Precedent) [1966] 1 WLR 1234",
+      "url": "https://www.uniset.ca/other/cs2/19661WLR1234.html"
+    },
+    {
+      "type": "statute",
+      "cite": "Senior Courts Act 1981, s 1 (constitution of the Senior Courts: Court of Appeal, High Court, Crown Court)",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54"
+    },
+    {
+      "type": "statute",
+      "cite": "Constitutional Reform Act 2005, s 40 (jurisdiction of the Supreme Court; appeals from the Court of Appeal)",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/40"
+    }
   ],
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 Legal System — court structure, hierarchy and the doctrine of precedent",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-9",
-  "createdAt": "2026-12-03T08:06:40.000Z"
+  "createdAt": "2026-12-03T08:06:40.000Z",
+  "verifiedAt": "2026-12-05T09:41:20.101Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-12",
+      "agent:bharatcode/glm-5.3-flash:verifier-40"
+    ],
+    "lawCheckedAt": "2026-12-05T09:33:17.000Z",
+    "disputesResolved": 0
+  }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-solicitors-accounts-0003",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "solicitors-accounts",
   "topics": [
@@ -31,11 +31,11 @@
     }
   ],
   "answer": "E",
-  "reasoning": "The firm held the 25,000 pounds as client money under rule 2.1(a) of the SRA Accounts Rules, because it was received on account of fees and unpaid disbursements before any bill was delivered. Where client money is to be used to pay the firm's costs, rule 4.3 requires the firm to give a bill of costs or other written notification of the costs incurred, to do so before transferring any client money from the client account, and to transfer only the specific sum identified in that bill or notification which is covered by the money held for that client. The firm had sent nothing in writing, so the transfer of 10,800 pounds on 6 November breached rule 4.3, and the client's authority to take fees as they were earned does not displace the requirement for a bill or written notification. Rule 5.1 permits a withdrawal of client money for the purpose for which it is being held or following receipt of the client's instructions, subject to rule 5.2 on authorising and supervising withdrawals and rule 5.3 on sufficient funds. The 14,200 pounds was paid to the vendor's solicitor on completion, which is the very purpose for which it was held, so that withdrawal satisfied rule 5.1. Option A is the closest distractor because it gives the right answer on the completion payment but wrongly treats the written authority as a substitute for a bill under rule 4.3.",
+  "reasoning": "The firm held the 25,000 pounds as client money under rule 2.1(d) of the SRA Accounts Rules, because it was received in respect of fees and unpaid disbursements before any bill was delivered. Where client money is to be used to pay the firm's costs, rule 4.3 requires the firm to give a bill of costs or other written notification of the costs incurred, to do so before transferring any client money from the client account, and to transfer only the specific sum identified in that bill or notification which is covered by the money held for that client. The firm had sent nothing in writing, so the transfer of 10,800 pounds on 6 November breached rule 4.3, and the client's authority to take fees as they were earned does not displace the requirement for a bill or written notification. Rule 5.1 permits a withdrawal of client money for the purpose for which it is being held or following receipt of the client's instructions, subject to rule 5.2 on authorising and supervising withdrawals and rule 5.3 on sufficient funds. The 14,200 pounds was paid to the vendor's solicitor on completion, which is the very purpose for which it was held, so that withdrawal satisfied rule 5.1. Option A is the closest distractor because it gives the right answer on the completion payment but wrongly treats the written authority as a substitute for a bill under rule 4.3.",
   "whyWrong": {
     "A": "Rule 4.3 requires a bill of costs or other written notification of the costs incurred before client money is transferred to pay the firm's own costs, and it limits the payment to the specific sum identified. A general authority to take fees as they are earned does not satisfy either requirement.",
     "B": "Rule 5.1(b) allows a withdrawal following receipt of instructions from the client, but rule 5.1(a) independently allows a withdrawal for the purpose for which the money is held. The completion payment met that first limb, so the firm did not need separate instructions for it.",
-    "C": "The 25,000 pounds was client money under rule 2.1(a), not a payment of costs, so it could not be taken in full. Rule 4.3 also requires a bill or written notification delivered before the transfer and limited to the specific sum identified, which an interim authority given at the outset is not.",
+    "C": "The 25,000 pounds was client money under rule 2.1(d), not a payment of costs, so it could not be taken in full. Rule 4.3 also requires a bill or written notification delivered before the transfer and limited to the specific sum identified, which an interim authority given at the outset is not.",
     "D": "Rule 5.1(c) mentions the SRA's prior written authorisation only as an alternative route, usually for withdrawals to correct a breach or in prescribed circumstances. Ordinary payments to third parties on completion are made under rule 5.1(a) or (b), and the firm needed no such authorisation here."
   },
   "authorities": [
@@ -51,7 +51,7 @@
     },
     {
       "type": "regulation",
-      "cite": "SRA Accounts Rules, rule 2.1(a)",
+      "cite": "SRA Accounts Rules, rule 2.1(d)",
       "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
     }
   ],
@@ -59,6 +59,6 @@
   "specRef": "FLK2 Solicitors Accounts — transfers, withdrawals and the use of client money: withdrawal to pay the firm's costs (rule 4.3) and withdrawals from client account (rules 5.1 to 5.3)",
   "difficulty": "standard",
   "status": "pending",
-  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-16",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
   "createdAt": "2026-12-04T11:58:40.000Z"
 }

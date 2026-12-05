@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-40",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "The marked answer is legally wrong, so I worked the eligibility myself from the opened statute. Section 1(1)(c) of the Inheritance (Provision for Family and Dependants) Act 1975 (opened, latest revised text, up to date with changes in force) entitles 'a child of the deceased' to apply; on the stem's own words the deceased is the client's mother ('He lived with his mother from that date... until her death in May this year'), so the client himself may apply as of right — yet option A states 'the client himself cannot', and no option offers his correct claim (a s 1(1)(c) child claim with a 12 May 2027 deadline), so answerCorrect and singleBestAnswer both fail. A also asserts the client's children 'may apply as children of the deceased', but they are grandchildren and s 1(1)(c) does not cover them (they could only proceed under s 1(1)(d) if the deceased stood in a parental role towards them — an argument, not the best claim). The reasoning never engages s 1(1)(c) as to the client at all, so reasoningSound fails independently of the answer. Time-limit arithmetic checked against s 4 (opened, current, amended by ITPA 2014): six months from representation first taken out on 12 November 2026 ends 12 May 2027, with the court's permission available for late applications — that part of A and B is right; C and E give a twelve-month deadline (12 November 2027) and D denies the extension power, so the four distractors B-E are each genuinely wrong (B also fails s 1(1A), which requires living in the same household as a married couple for the whole two years before death; verified). s 1(3) (opened, as substituted by ITPA 2014) requires the deceased's substantial contribution to the applicant's reasonable needs other than under a commercial arrangement, so the reasoning's disposal of C is textually right, though the stem's line that 'he and the children... were supported by her' blurs the maintenance point. s 3(3) verified: education or training is the additional factor for child claims. Law currency passes because ss 1, 3 and 4 are as described; the defect is eligibility, not currency. Fix: rewrite the options so the best answer is the client's own s 1(1)(c) claim filed by 12 May 2027 (permission needed only for later applications) and re-key; the stem itself is usable.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1975/63/section/1",
+    "https://www.legislation.gov.uk/ukpga/1975/63/section/3",
+    "https://www.legislation.gov.uk/ukpga/1975/63/section/4"
+  ],
+  "checkedAt": "2026-12-05T09:33:17.000Z"
+}

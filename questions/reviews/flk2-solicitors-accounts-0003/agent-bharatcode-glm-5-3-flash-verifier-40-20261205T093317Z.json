@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-40",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Substantive answer confirmed independently and against the SRA page: the 10,800 transfer breached rule 4.3 because no bill of costs or other written notification of the costs incurred was delivered before the transfer (a general standing authority to take fees as earned is not such a notification), while the 14,200 completion payment to the vendor's solicitor was a proper withdrawal under rule 5.1(a) for the purpose for which the money was held and/or 5.1(b) on instructions — so E is the best answer. I downloaded and grepped the SRA Accounts Rules page and verified the current 2019 numbering: rule 2.1 client money including limb (d) 'in respect of your fees and any unpaid disbursements if held or received prior to delivery of a bill for the same'; rule 4.3(a)-(c); rule 5.1(a)-(c); rule 5.2 (authorise and supervise all withdrawals); rule 5.3 (sufficient funds). The question does not cite the obsolete 2011 Rules numbers 20/21 — the rules cited are the current ones. One citation defect blocks approval: the reasoning, whyWrong C and the authorities entry all cite 'rule 2.1(a)' for money received on account of fees before any bill, but that ground is rule 2.1(d); rule 2.1(a) covers money relating to regulated services delivered to a client and does not state the pre-bill fees ground the reasoning asserts (the rule 2.2 exemption in the same page turns expressly on 2.1(d)). The cited limb therefore does not say what the reasoning claims, so reasoningSound fails; the fix is one letter in three places (2.1(a) to 2.1(d)). Distractors: A treats the standing authority as satisfying rule 4.3; B invents a requirement of client instructions for every withdrawal contrary to verified 5.1(a); D invents SRA prior written authorisation for ordinary third-party payments contrary to verified 5.1(c); C wrongly treats the whole 25,000 as billable without a bill or notification. Arithmetic verified: 9,000 plus 20% VAT is 10,800, leaving 14,200 of 25,000.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-05T09:33:17.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-40",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer independently before the key: the 2016 will stands because the destruction was conditional on the engrossed replacement taking effect and the replacement was never executed, so dependent relative revocation defeats the animus revocandi — B, matching the key. Opened Wills Act 1837 s 20 on legislation.gov.uk (revocation only by a later will or codicil, by an executed written declaration, or by burning, tearing or otherwise destroying by the testator with intention; no outstanding effects) and s 18 (revocation by marriage subject to the expectation-of-marriage exceptions) — both current at lawAsOf and unchanged since. Opened Stoney-Andersen v Abbas [2023] EWHC 2964 (Ch) on the National Archives Find Case Law (HHJ Paul Matthews sitting as a High Court judge, 24 November 2023): para 32 states the doctrine in the very terms the reasoning quotes ('where the intention to revoke is dependent on a condition which is not fulfilled, the revocation (being a matter of intention) does not take effect') and para 35 records that it 'was approved by the Court of Appeal in Re Southerden's Estate, Adams v Southerden [1925] P 177'. I could not open an independent 1925 report of Re Southerden, so I rely on that primary-source citation within the judgment and note it here; the doctrinal statement itself is verified verbatim. Distractors: A's 'only means' misstates s 20 (which also preserves marriage revocation via s 18) and ignores that the intention to revoke was conditional; C wrongly converts the doctrine into a discretionary remedy, contrary to para 32's statement that it operates as a matter of intention; D invents a preservation mechanism in s 18, which is the marriage-revocation rule; E is wrong on the words of s 20 ('otherwise destroying' covers shredding throughout) and is internally incoherent, so no competent candidate could defensibly choose it. The reasoning applies the doctrine to these facts (engrossed replacement, instructions to sign before two neighbours, destruction before signing, death without execution) and reaches B soundly. Revocation-and-alteration is a taxonomy topic and the doctrine is squarely in the SQE1 FLK2 specification; 'advanced' difficulty is appropriate.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/20",
+    "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2023/2964"
+  ],
+  "checkedAt": "2026-12-05T09:33:17.000Z"
+}
