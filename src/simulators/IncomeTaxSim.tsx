@@ -395,6 +395,9 @@ function buildLedger(calc: Calc): LedgerLine[] {
 
   lines.push({ id: 'taxable', stage: 'Taxable income', step: '7', label: 'Taxable income', formula: `${formatPence(calc.totalIncome)} − ${formatPence(calc.personalAllowance)}`, amount: calc.taxableIncome, running: calc.taxableIncome, kind: 'subtotal', sourceIds: [] })
 
+  // Each stage counts from zero. Band allocation is a slice of taxable income, not additional
+  // income on top of it, so the running total must not carry the income figure in.
+  run = 0
   let allocated = 0
   const bands: Band[] = ['basic', 'higher', 'additional']
   for (const band of bands) {
