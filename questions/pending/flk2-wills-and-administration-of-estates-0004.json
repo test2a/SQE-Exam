@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0004",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "claims-under-1975-act"
+  ],
+  "stem": "A client came to England in 2022 with his two young children after the death of his wife. He lived with his mother from that date, sharing all household expenses from a joint account and contributing to the mortgage and utility bills. His mother supported his children and, until her death in May this year, he and the children remained in her home and were supported by her. She was domiciled in England and left a valid will giving her entire estate, worth about 600,000 pounds, to a charity; her only other relative is an estranged adult son. He has consulted you because the grant of probate to the charity was taken out on 12 November this year and he believes the will makes no reasonable financial provision for him or his children. Which claim, if any, gives the family the best prospect of relief under the Inheritance (Provision for Family and Dependants) Act 1975?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The client's children may apply as children of the deceased, but the client himself cannot, and any application must be filed by 12 May next year unless the court gives permission to apply out of time."
+    },
+    {
+      "key": "B",
+      "text": "The client may apply as a cohabitant under section 1(1)(ba) of the Act, and his application must be filed by 12 May next year unless the court gives permission to apply out of time."
+    },
+    {
+      "key": "C",
+      "text": "The client may apply as a person being maintained by the deceased under section 1(1)(e) of the Act, and his application must be filed by 12 November next year unless the court gives permission to apply out of time."
+    },
+    {
+      "key": "D",
+      "text": "The client may apply as a person being maintained by the deceased under section 1(1)(e) of the Act, and his application must be filed by 12 November next year, because section 4 of the Act leaves the court no power to extend that period."
+    },
+    {
+      "key": "E",
+      "text": "The client's children may apply as children of the deceased, and their application must be filed by 12 November next year because section 4 of the Act allows the court to extend the period only for a claim by a husband or wife of the deceased."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 1(1) of the Inheritance (Provision for Family and Dependants) Act 1975 lists who may apply: a spouse or civil partner, a former spouse or former civil partner who has not remarried, a cohabitant within section 1(1A), a child, a person treated as a child of the family, and a person maintained by the deceased within section 1(3). A child qualifies simply as such, so the client's children may apply and the court will have regard to their education or training under section 3(3). Section 1(1A) does not assist the client because it requires the couple to have lived in the same household as if married for the whole of the two years ending with the death, and here they were parent and child. He is not within section 1(1)(e) either, because section 1(3) requires substantial contributions other than under a commercial arrangement, and he was sharing expenses rather than being maintained. Section 4 bars an application made after six months from the first taking out of representation except with the court's permission; the grant issued on 12 November 2026, so the period ends on 12 May 2027. Option C is the closest distractor: it captures the maintenance point but misstates the deadline as twelve months.",
+  "whyWrong": {
+    "B": "Section 1(1A), which section 1(1)(ba) relies on, requires the applicant to have lived in the same household as the deceased as if they were a married couple for the whole of the two years before death. The client lived with his mother as her son, so he does not qualify on that basis.",
+    "C": "The time limit in section 4 runs for six months from the date representation is first taken out, which was 12 November 2026, so it expires on 12 May 2027 and not twelve months later. The maintenance route also fails because he was contributing to the household rather than being maintained by the deceased.",
+    "D": "Section 4 bars an application after six months from the grant except with the permission of the court, so the court does have power to allow a late application. The date given is also twice the statutory period.",
+    "E": "Section 4 permits an out-of-time application with the court's permission and applies the six-month period to every applicant, not only to a husband or wife. The children's deadline is 12 May 2027, not 12 November 2027."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Inheritance (Provision for Family and Dependants) Act 1975, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1975/63/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Inheritance (Provision for Family and Dependants) Act 1975, s 3",
+      "url": "https://www.legislation.gov.uk/ukpga/1975/63/section/3"
+    },
+    {
+      "type": "statute",
+      "cite": "Inheritance (Provision for Family and Dependants) Act 1975, s 4",
+      "url": "https://www.legislation.gov.uk/ukpga/1975/63/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Wills and the Administration of Estates — claims under the Inheritance (Provision for Family and Dependants) Act 1975: eligible applicants (s 1), matters for the court (s 3) and the six-month time limit (s 4)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-16",
+  "createdAt": "2026-12-04T11:58:40.000Z"
+}

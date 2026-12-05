@@ -1,0 +1,1226 @@
+{
+  "generatedAt": "2026-12-05T05:02:07.813Z",
+  "counts": {
+    "accepted": 16,
+    "pending": 3
+  },
+  "rules": [
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-7",
+      "createdAt": "2026-12-05T04:49:10.836Z",
+      "id": "ca-2006-s175-3-excludes-s177-applies",
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "directors-duties-and-powers"
+      ],
+      "statement": "Companies Act 2006 s 175(3) excludes the duty to avoid conflicts where the conflict arises in relation to a transaction or arrangement with the company. In that situation s 177 is the operative duty: a director interested in a proposed transaction must declare the nature and extent of the interest to the other directors, and failure makes the transaction voidable at the company's instance under s 178.",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, ss 175(3), 177 and 178",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/175"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 177",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/177"
+        }
+      ],
+      "evidence": [
+        "flk1-business-law-and-practice-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 2,
+      "independentCount": 2,
+      "citingCount": 2,
+      "families": [
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-04T09:17:20.000Z",
+      "ageDays": 0,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-12",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-business-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T05:10:40.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-23",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-business-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T09:17:20.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-7",
+      "createdAt": "2026-12-05T04:49:10.836Z",
+      "id": "ca-2006-s239-4-interested-votes-disregarded",
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "board-and-shareholder-decisions"
+      ],
+      "statement": "Ratification of a director's conduct under Companies Act 2006 s 239 requires a resolution of the members, and by s 239(4) the votes of the director concerned and of any member connected with him are disregarded in deciding whether the necessary majority is obtained. A sister is not a connected person for this purpose: s 253(2) lists spouse, civil partner, children, step-children and parents only.",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, ss 239 and 253",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/239"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 252",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/252"
+        }
+      ],
+      "evidence": [
+        "flk1-business-law-and-practice-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 2,
+      "independentCount": 2,
+      "citingCount": 2,
+      "families": [
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-04T09:17:20.000Z",
+      "ageDays": 0,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-12",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-business-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T05:10:40.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-23",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-business-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T09:17:20.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/glm-5.3-flash:author-1",
+      "createdAt": "2026-12-05T04:49:10.835Z",
+      "id": "cja-1967-s8-no-binding-inference",
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "homicide-murder"
+      ],
+      "statement": "Criminal Justice Act 1967 s 8 provides that a court or jury is not bound in law to infer that a person intended or foresaw a result of his actions merely because it was a natural and probable consequence of them; the question remains what he actually intended or foresaw on the evidence.",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Criminal Justice Act 1967, s 8",
+          "url": "https://www.legislation.gov.uk/ukpga/1967/80/section/8"
+        }
+      ],
+      "evidence": [
+        "flk2-criminal-law-and-practice-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 3,
+      "independentCount": 1,
+      "citingCount": 3,
+      "families": [
+        "deepseek-v4.1-flash",
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T12:05:00.000Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-1",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T06:12:02.468Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T08:26:05.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T09:14:28.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-6",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T12:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/glm-5.3-flash:author-6",
+      "createdAt": "2026-12-05T04:49:10.836Z",
+      "id": "hra-s3-subordinate-legislation-and-s4-limits",
+      "flk": "FLK1",
+      "subject": "constitutional-and-administrative-law-and-eu-law",
+      "topics": [
+        "human-rights-act-and-echr"
+      ],
+      "statement": "HRA 1998 s 3(1) requires both primary and subordinate legislation to be read and given effect compatibly with Convention rights so far as possible. Section 3(2)(c) withholds that interpretative obligation only where, disregarding any possibility of revocation, primary legislation prevents removal of the incompatibility; and s 4(4)(b) allows a declaration of incompatibility for subordinate legislation only in the same case. Where the minister could revoke his own regulations, the court reads down or quashes instead, and s 4(6)(a) means a declaration would not affect the provision's validity or operation.",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Human Rights Act 1998, ss 3, 4, 6 and 7",
+          "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/3"
+        },
+        {
+          "type": "case",
+          "cite": "RR v Secretary of State for Work and Pensions [2019] UKSC 52",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2019/52"
+        }
+      ],
+      "evidence": [
+        "flk1-constitutional-and-administrative-law-and-eu-law-0001"
+      ],
+      "status": "pending",
+      "reviewerCount": 2,
+      "independentCount": 0,
+      "citingCount": 2,
+      "families": [
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-04T07:51:22.000Z",
+      "ageDays": 0,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-14",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T05:10:11.805Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-20",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T07:51:22.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+      "createdAt": "2026-12-05T04:49:10.836Z",
+      "id": "limitation-personal-injury-three-years",
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "pre-action-protocols-and-limitation"
+      ],
+      "statement": "An action for damages for personal injury has a three-year limitation period running from the date the cause of action accrued or, if later, the date of knowledge of the injured person (Limitation Act 1980 ss 11(1), 11(2) and 11(4), with knowledge explained by s 14). Section 33 gives the court a discretion to extend the period, and that discretion is exercised after proceedings are issued, not before.",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Limitation Act 1980, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/11"
+        },
+        {
+          "type": "statute",
+          "cite": "Limitation Act 1980, s 33",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/33"
+        },
+        {
+          "type": "regulation",
+          "cite": "Pre-Action Protocol for Personal Injury Claims, para 1.6",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/protocol/prot_pic"
+        }
+      ],
+      "evidence": [
+        "flk1-dispute-resolution-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 2,
+      "independentCount": 2,
+      "citingCount": 2,
+      "families": [
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T12:20:00.000Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-4",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T09:20:56.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-9",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T12:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-2",
+      "createdAt": "2026-12-05T04:49:10.835Z",
+      "id": "lpa-1925-s36-2-notice-in-writing-severs",
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "co-ownership-and-severance"
+      ],
+      "statement": "Severance by notice under the proviso to Law of Property Act 1925 s 36(2) is a free-standing statutory route: a joint tenant who wishes to sever the beneficial joint tenancy may give the other joint tenants notice in writing of that desire, or do such other acts or things as would previously have been sufficient to sever, such as an alienation or a course of dealing under Williams v Hensman.",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 36(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/36"
+        },
+        {
+          "type": "statute",
+          "cite": "Trusts of Land and Appointment of Trustees Act 1996, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/1996/47/section/1"
+        }
+      ],
+      "evidence": [
+        "flk2-land-law-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 3,
+      "independentCount": 2,
+      "citingCount": 3,
+      "families": [
+        "deepseek-v4.1-flash",
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T12:05:00.000Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-1",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-land-law-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T06:12:02.468Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-land-law-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T08:24:10.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-land-law-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T09:14:28.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-6",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-land-law-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T12:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/glm-5.3-flash:author-1",
+      "createdAt": "2026-12-05T04:49:10.835Z",
+      "id": "murder-mens-rea-intent-to-cause-really-serious-harm",
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "homicide-murder"
+      ],
+      "statement": "The mens rea of murder is malice aforethought, which is satisfied by an intention to kill or an intention to cause really serious bodily injury; a desire to kill is not required (R v Woollin; R v Powell; R v English).",
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "R v Woollin [1999] 1 AC 82",
+          "url": "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd980722/wool.htm"
+        },
+        {
+          "type": "case",
+          "cite": "R v Powell; R v English [1999] 1 AC 1",
+          "url": "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd971030/powell02.htm"
+        }
+      ],
+      "evidence": [
+        "flk2-criminal-law-and-practice-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 3,
+      "independentCount": 1,
+      "citingCount": 3,
+      "families": [
+        "deepseek-v4.1-flash",
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T12:05:00.000Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-1",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T06:12:02.468Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T08:26:05.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T09:14:28.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-6",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T12:05:00.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/glm-5.3-flash:author-3",
+      "createdAt": "2026-12-05T04:49:10.836Z",
+      "id": "ola-1984-s1-3-trespasser-duty-limbs",
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "occupiers-liability"
+      ],
+      "statement": "The duty to a non-visitor arises under Occupiers' Liability Act 1984 s 1(3) only where all three conditions are met: the occupier is aware of the danger or has reasonable grounds to believe it exists; he knows or has reasonable grounds to believe the other is in the vicinity; and the risk is one against which, in all the circumstances, he might reasonably be expected to offer the other some protection. A warning does not discharge the duty unless it is enough to enable the danger to be avoided (s 1(5)).",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Occupiers' Liability Act 1984, s 1(3), s 1(4), s 1(5)",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/3/section/1"
+        }
+      ],
+      "evidence": [
+        "flk1-tort-0002"
+      ],
+      "status": "pending",
+      "reviewerCount": 2,
+      "independentCount": 0,
+      "citingCount": 2,
+      "families": [
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T12:20:00.000Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-3",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-tort-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T09:25:04.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-9",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-tort-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T12:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-2",
+      "createdAt": "2026-12-05T04:49:10.835Z",
+      "id": "palmer-v-simmonds-bulk-uncertain-subject",
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "creation-and-three-certainties"
+      ],
+      "statement": "A precatory direction over \"the bulk\" of an estate fails for uncertainty of subject matter: in Palmer v Simmonds the words of confidence were sufficient to create a trust, but \"the bulk\" means the greater part rather than the whole and designates no certain part, so the absolute donee took the estate outright.",
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Palmer v Simmonds (1854) 2 Drew 221; 61 ER 704",
+          "url": "https://trusts.it/admincp/UploadedPDF/201012061140220.jEngPalmer.pdf"
+        }
+      ],
+      "evidence": [
+        "flk2-trusts-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 2,
+      "independentCount": 1,
+      "citingCount": 2,
+      "families": [
+        "deepseek-v4.1-flash",
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T09:23:09.000Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-2",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-trusts-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T06:10:02.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-2",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-trusts-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T09:23:09.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/glm-5.3-flash:author-3",
+      "createdAt": "2026-12-05T04:49:10.836Z",
+      "id": "part-36-better-in-money-terms",
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "settlement-and-part-36"
+      ],
+      "statement": "CPR r 36.17(1)(b) engages where the judgment is at least as advantageous as the claimant's Part 36 offer; by r 36.17(2) a money judgment is more advantageous if it is better in money terms by any amount, however small, and total value including interest is compared with the offer. The consequences in r 36.17(4) are presumptive unless it is unjust to award them under r 36.17(5).",
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "CPR Part 36, rr 36.17(1)-(5)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+        }
+      ],
+      "evidence": [
+        "flk1-dispute-resolution-0002"
+      ],
+      "status": "pending",
+      "reviewerCount": 2,
+      "independentCount": 0,
+      "citingCount": 2,
+      "families": [
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T12:20:00.000Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-3",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T09:25:04.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-9",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T12:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+      "createdAt": "2026-12-05T04:49:10.836Z",
+      "id": "robinson-no-universal-caparo-test",
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "negligence-duty-of-care"
+      ],
+      "statement": "There is no universal Caparo test applied to every negligence claim: Robinson v Chief Constable of West Yorkshire Police holds that where a case falls within an established category of liability the court applies existing law, and develops the law incrementally by analogy, without a fresh policy inquiry into fair, just and reasonable.",
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2018/4"
+        },
+        {
+          "type": "statute",
+          "cite": "Occupiers' Liability Act 1957, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+        }
+      ],
+      "evidence": [
+        "flk1-tort-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 2,
+      "independentCount": 2,
+      "citingCount": 2,
+      "families": [
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T12:20:00.000Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-4",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-tort-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T09:20:56.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-9",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-tort-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T12:20:00.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+      "createdAt": "2026-12-05T04:49:10.837Z",
+      "id": "scs-6-8-2-ten-working-days-time-of-essence",
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "contract-and-exchange"
+      ],
+      "statement": "Under the Standard Conditions of Sale (Fifth Edition, 2018 Revision), completion is due twenty working days after the date of the contract (SC 6.1.1) and time is not of the essence unless a notice to complete is served (SC 6.1.1, SC 6.8.1). A notice under SC 6.8.1 makes time of the essence after ten working days, excluding the day the notice is given (SC 6.8.2), and a \"working day\" excludes weekends and bank holidays.",
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "Standard Conditions of Sale (Fifth Edition, 2018 Revision), conditions 6.1.1, 6.8.1 and 6.8.2",
+          "url": "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale"
+        }
+      ],
+      "evidence": [
+        "flk2-property-practice-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 3,
+      "independentCount": 2,
+      "citingCount": 2,
+      "families": [
+        "deepseek-v4.1-flash",
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T10:51:58.224Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-1",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T06:12:02.468Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T08:22:20.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": false,
+          "checkedAt": "2026-12-03T09:14:28.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-6",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T10:51:58.224Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+      "createdAt": "2026-12-05T04:49:10.837Z",
+      "id": "scs-7-4-2-seller-rescission-forfeits-deposit",
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "contract-and-exchange"
+      ],
+      "statement": "Under the Standard Conditions of Sale (Fifth Edition, 2018 Revision) condition 7.4.2, where the buyer fails to comply with a notice to complete the seller may rescind, and on rescission may forfeit and keep the deposit. Rescission for the buyer's default is the seller's remedy, not the buyer's.",
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "Standard Conditions of Sale (Fifth Edition, 2018 Revision), condition 7.4.2",
+          "url": "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale"
+        }
+      ],
+      "evidence": [
+        "flk2-property-practice-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 3,
+      "independentCount": 2,
+      "citingCount": 2,
+      "families": [
+        "deepseek-v4.1-flash",
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T10:51:58.224Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-1",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T06:12:02.468Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T08:22:20.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": false,
+          "checkedAt": "2026-12-03T09:14:28.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-6",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T10:51:58.224Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/glm-5.3-flash:author-8",
+      "createdAt": "2026-12-05T04:49:10.833Z",
+      "id": "soga-15a-so-slight-limbs",
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "terms-conditions-and-warranties"
+      ],
+      "statement": "Where the buyer would have a right to reject goods for breach of a term implied by s 13, 14 or 15 of the Sale of Goods Act 1979 but the breach is so slight that rejection would be unreasonable, the breach is not treated as a breach of condition and may be treated as a breach of warranty (s 15A(1)); this applies unless a contrary intention appears in or is implied from the contract (s 15A(2)), and the seller must show the breach fell within s 15A(1)(b) (s 15A(3)).",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sale of Goods Act 1979, s 15A",
+          "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/15A"
+        },
+        {
+          "type": "statute",
+          "cite": "Sale of Goods Act 1979, s 11(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/11"
+        }
+      ],
+      "evidence": [
+        "flk1-contract-0002"
+      ],
+      "status": "accepted",
+      "reviewerCount": 2,
+      "independentCount": 1,
+      "citingCount": 2,
+      "families": [
+        "deepseek-v4.1-flash",
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-04T08:33:31.000Z",
+      "ageDays": 0,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-12",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-contract-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T05:10:40.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-18",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-contract-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T08:33:31.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+      "createdAt": "2026-12-05T04:49:10.833Z",
+      "id": "soga-auction-bid-retractable-until-hammer",
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "formation-offer-and-acceptance"
+      ],
+      "statement": "A sale by auction is complete when the auctioneer announces completion by the fall of the hammer or in other customary manner, and until that announcement any bidder may retract a bid (Sale of Goods Act 1979 s 57(2)). A bid is an offer, so a withdrawal communicated before the hammer leaves nothing for the auctioneer to accept.",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sale of Goods Act 1979, s 57(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/57"
+        },
+        {
+          "type": "statute",
+          "cite": "Sale of Goods Act 1979, s 4(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/4"
+        }
+      ],
+      "evidence": [
+        "flk1-contract-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 2,
+      "independentCount": 2,
+      "citingCount": 2,
+      "families": [
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-04T09:19:40.000Z",
+      "ageDays": 0,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-12",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-contract-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T05:10:40.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-23",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-contract-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T09:19:40.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
+      "createdAt": "2026-12-05T04:49:10.832Z",
+      "id": "sra-accounts-only-client-money-gateway",
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "client-money-and-third-party-money"
+      ],
+      "statement": "The rule 2.2 exemption applies only where the only client money held or received falls within rule 2.1(d). Once any other client money is held, such as stakeholder money within rule 2.1(b), the exemption is lost for the whole holding: rule 2.3 then requires prompt payment of all of it into a client account unless an alternative arrangement is agreed in writing under rule 2.3(c).",
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rules 2.1, 2.2 and 2.3",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA, Do I need to operate a client account? (16 February 2023), Q2 and Q11",
+          "url": "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+        }
+      ],
+      "evidence": [
+        "flk2-solicitors-accounts-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 2,
+      "independentCount": 1,
+      "citingCount": 2,
+      "families": [
+        "deepseek-v4.1-flash",
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T09:23:09.000Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-2",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-solicitors-accounts-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T06:10:02.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-2",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-solicitors-accounts-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T09:23:09.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/glm-5.3-flash:author-6",
+      "createdAt": "2026-12-05T04:49:10.837Z",
+      "id": "sra-code-6-5-adverse-client-bar",
+      "flk": "FLK1",
+      "subject": "legal-services",
+      "topics": [
+        "confidentiality-and-disclosure",
+        "conflicts-of-interest"
+      ],
+      "statement": "SRA Code of Conduct for Solicitors para 6.5 prevents a firm acting for a client whose interest is adverse to a current or former client for whom the firm holds confidential information material to the matter, unless effective measures have been taken that result in no real risk of disclosure, or both clients have given informed consent in writing. Paragraph 6.5 is a bar on acting, not merely a restriction on using the information.",
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, paras 6.3-6.5",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA, Confidentiality of client information",
+          "url": "https://www.sra.org.uk/solicitors/guidance/confidentiality-client-information/"
+        }
+      ],
+      "evidence": [
+        "flk1-legal-services-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 3,
+      "independentCount": 1,
+      "citingCount": 3,
+      "families": [
+        "deepseek-v4.1-flash",
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-04T07:51:22.000Z",
+      "ageDays": 0,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-15",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-legal-services-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T05:23:36.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-19",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-legal-services-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T07:22:06.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-20",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-legal-services-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T07:51:22.000Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-7",
+      "createdAt": "2026-12-05T04:49:10.837Z",
+      "id": "theft-s6-1-outright-taking",
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "theft-and-related-offences"
+      ],
+      "statement": "Theft Act 1968 s 6(1) treats an intention to treat the thing as one's own regardless of the other's rights as an intention to deprive permanently, which covers borrowing that is equivalent to an outright taking because the value of the thing will be gone when it is returned. Dishonesty under s 1(1) is assessed objectively under Ivey v Genting Casinos, and s 2(1)(b) is unavailable where the defendant knew the owner would not agree.",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Theft Act 1968, ss 1-6",
+          "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/6"
+        },
+        {
+          "type": "case",
+          "cite": "Ivey v Genting Casinos (UK) Ltd [2017] UKSC 67",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2017/67"
+        }
+      ],
+      "evidence": [
+        "flk2-criminal-law-and-practice-0002"
+      ],
+      "status": "accepted",
+      "reviewerCount": 2,
+      "independentCount": 2,
+      "citingCount": 2,
+      "families": [
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-04T05:19:10.182Z",
+      "ageDays": 0,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-14",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T05:10:11.805Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-17",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-04T05:19:10.182Z"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-2",
+      "createdAt": "2026-12-05T04:49:10.835Z",
+      "id": "wills-act-1837-s9-formalities",
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "will-validity-and-formalities"
+      ],
+      "statement": "Wills Act 1837 s 9 requires that a will be in writing and signed by the testator (or by someone in his presence and by his direction); that it appear the testator intended by his signature to give effect to the will; that the signature be made or acknowledged in the presence of two or more witnesses present at the same time; and that each witness attest and sign, or acknowledge his signature, in the testator's presence. No form of attestation is necessary.",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Wills Act 1837, s 9",
+          "url": "https://www.legislation.gov.uk/ukpga/1837/26/section/9"
+        },
+        {
+          "type": "statute",
+          "cite": "Administration of Justice Act 1982, s 17",
+          "url": "https://www.legislation.gov.uk/ukpga/1982/53/section/17"
+        }
+      ],
+      "evidence": [
+        "flk2-wills-and-administration-of-estates-0001"
+      ],
+      "status": "accepted",
+      "reviewerCount": 2,
+      "independentCount": 1,
+      "citingCount": 2,
+      "families": [
+        "deepseek-v4.1-flash",
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-03T09:23:09.000Z",
+      "ageDays": 1,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-2",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-wills-and-administration-of-estates-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T06:10:02.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-2",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-wills-and-administration-of-estates-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T09:23:09.000Z"
+        }
+      ]
+    }
+  ]
+}

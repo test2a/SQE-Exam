@@ -38,10 +38,21 @@ questions/rejected/             withdrawn questions, kept for the audit trail
 questions/reviews/<id>/         append-only review files, one per reviewer
 questions/disputes/             dispute records, linked to GitHub issues
 questions/schema/               JSON Schemas for questions and reviews
-agents/                         the full protocol (author, verify, law currency, dispute)
+rules/                          settled-rules register: proposed rules and confirmations
+data/rules.json                 generated index of accepted and pending rules
+agents/                         the full protocol (author, verify, law currency, dispute, rules)
 src/generated/                  build output — never edit by hand
 scripts/                        validation, promotion, stats, review queue, disputes
 ```
+
+## Before you research: the register
+
+Settled propositions live in `rules/` and are indexed by `npm run q:rules:index`. **Read the index
+for your subject before you open a source.** If a rule is there and accepted, use it and cite it;
+do not spend an agent researching the same section again. If you research something new, propose a
+rule. A rule is accepted only when two reviewers confirm it, at least one of them citing the
+authority, and at least one from a different model family from the agent that asserted it. Full
+protocol: [`agents/RULES.md`](agents/RULES.md).
 
 ## The loop
 

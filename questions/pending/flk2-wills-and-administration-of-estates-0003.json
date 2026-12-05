@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0003",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "revocation-and-alteration"
+  ],
+  "stem": "A client made a professionally drafted will in 2016 in which she gave her entire residuary estate to her niece. She has recently asked your firm to prepare a new will leaving the residue to her sister instead. The draft new will was engrossed and delivered to her at home, with instructions to sign it in the presence of two neighbours, neither of whom is a beneficiary. Before she did so, she took the original 2016 will from her desk drawer, put it in the shredder and destroyed it throughout. She was taken into hospital that evening and died two days later without having signed the new will. The 2016 will is the only testamentary document she ever made. The estate is solvent and she has no spouse or children. Which statement best describes the effect of her destruction of the 2016 will?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The destruction is effective and the estate is distributed in accordance with the intestacy rules, because section 20 of the Wills Act 1837 makes destruction with intent to revoke the only means by which a will may be revoked in these circumstances."
+    },
+    {
+      "key": "B",
+      "text": "The destruction is ineffective and the 2016 will stands, because the doctrine of dependent relative revocation treats the destruction as conditional on the new will taking effect, and that condition was never fulfilled."
+    },
+    {
+      "key": "C",
+      "text": "The destruction is ineffective and the 2016 will stands, because the doctrine of dependent relative revocation gives the court a discretion to restore a will destroyed in reliance on instructions for a replacement that was never executed."
+    },
+    {
+      "key": "D",
+      "text": "The destruction is ineffective and the 2016 will stands, because section 18 of the Wills Act 1837 preserves a will where the testator has taken steps to replace it before death and the replacement is not completed."
+    },
+    {
+      "key": "E",
+      "text": "The destruction is effective and the estate is distributed in accordance with the intestacy rules, because a will destroyed by shredding rather than by burning is not revoked under section 20 of the Wills Act 1837."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 20 of the Wills Act 1837 allows a will to be revoked only by a later will or codicil, by a written declaration executed like a will, or by burning, tearing or otherwise destroying it by the testator with the intention of revoking it, so destruction without animus revocandi is no revocation. The doctrine of dependent relative revocation qualifies that: where the testator's intention to revoke is conditional on a substituted disposition taking effect, and the condition fails, the revocation does not take effect. The High Court restated and applied the doctrine in Stoney-Andersen v Abbas [2023] EWHC 2964 (Ch), paras 32 to 35, describing it as holding that where the intention to revoke depends on a condition which is not fulfilled, the revocation does not take effect, and noting its approval by the Court of Appeal in Re Southerden's Estate, Adams v Southerden [1925] P 177. Here the client destroyed the 2016 will in order to replace it with a will leaving the residue to her sister. The replacement was never signed, so the condition failed and the destruction takes effect as no revocation. Option A is the closest distractor because the physical act and the intent to destroy are plainly present, but they were conditional, not absolute.",
+  "whyWrong": {
+    "A": "Section 20 is not the only route to revocation, since section 18 revokes a will by marriage, and the physical destruction here was conditional. The doctrine of dependent relative revocation therefore defeats it, so the will is not revoked and the estate does not pass under the intestacy rules.",
+    "C": "The doctrine is not a discretionary remedy. As described in Stoney-Andersen v Abbas at para 32, it is an application of ordinary testimonial intention, so where the revocation was conditional on a condition that failed the revocation simply does not take effect as a matter of law.",
+    "D": "Section 18 revokes a will by the testator's marriage, subject to exceptions for appointments and wills made in expectation of a particular marriage. It has no provision preserving a will where a prepared replacement was not executed before death.",
+    "E": "Section 20 gives burning, tearing and otherwise destroying as illustrations of one category. Shredding an original will throughout is destroying it within the section, so the objection fails on its wording."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 20",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/20"
+    },
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 18",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18"
+    },
+    {
+      "type": "case",
+      "cite": "Stoney-Andersen v Abbas [2023] EWHC 2964 (Ch)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2023/2964"
+    },
+    {
+      "type": "case",
+      "cite": "Re Southerden's Estate, Adams v Southerden [1925] P 177"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Wills and the Administration of Estates — revocation, alteration and codicils: revocation by destruction under Wills Act 1837 s 20 and the doctrine of dependent relative revocation",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-16",
+  "createdAt": "2026-12-04T11:58:40.000Z"
+}

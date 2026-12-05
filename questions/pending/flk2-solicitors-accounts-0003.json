@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0003",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "transfers-and-withdrawals"
+  ],
+  "stem": "Your firm is acting for a client in the purchase of a flat. On 2 October the client paid 25,000 pounds of her own money into the firm's client account, on account of costs expected to be incurred. On 6 November the firm had carried out work worth 9,000 pounds plus VAT at 20 per cent but had not sent the client any bill or other written notification. That afternoon a cashier transferred 10,800 pounds from the client ledger to the firm's business account, noting it as legal costs, and the same day the firm transferred the balance of 14,200 pounds to the vendor's solicitor on completion of the purchase. The client had signed a written authority for fees to be taken on account as they were earned. An SRA investigation subsequently examines the two transfers made on 6 November. Which statement best describes the firm's position under the SRA Accounts Rules?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The transfer of 10,800 pounds for costs was proper because the client had given a written authority for fees to be taken as they were earned, and the completion payment was a withdrawal for the purpose for which the money was held."
+    },
+    {
+      "key": "B",
+      "text": "The transfer of 10,800 pounds for costs was improper because no bill had been delivered, but the completion payment was also improper because rule 5 required the firm to obtain the client's instructions before making any withdrawal from the client account."
+    },
+    {
+      "key": "C",
+      "text": "Both transfers were proper, because the whole of the 25,000 pounds was a payment on account of the firm's costs and rule 4.3 is satisfied by an interim written authority delivered when the client first instructed the firm."
+    },
+    {
+      "key": "D",
+      "text": "The transfer of 10,800 pounds for costs was improper because no bill had been delivered, but the completion payment was also improper because rule 5 requires the firm to have obtained the SRA's prior written authorisation before paying money to a third party such as the vendor's solicitor."
+    },
+    {
+      "key": "E",
+      "text": "The transfer of 10,800 pounds for costs was improper because no bill had been delivered before the transfer, while the completion payment was proper because it was a withdrawal for the purpose for which the money was held and following the client's instructions."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "The firm held the 25,000 pounds as client money under rule 2.1(a) of the SRA Accounts Rules, because it was received on account of fees and unpaid disbursements before any bill was delivered. Where client money is to be used to pay the firm's costs, rule 4.3 requires the firm to give a bill of costs or other written notification of the costs incurred, to do so before transferring any client money from the client account, and to transfer only the specific sum identified in that bill or notification which is covered by the money held for that client. The firm had sent nothing in writing, so the transfer of 10,800 pounds on 6 November breached rule 4.3, and the client's authority to take fees as they were earned does not displace the requirement for a bill or written notification. Rule 5.1 permits a withdrawal of client money for the purpose for which it is being held or following receipt of the client's instructions, subject to rule 5.2 on authorising and supervising withdrawals and rule 5.3 on sufficient funds. The 14,200 pounds was paid to the vendor's solicitor on completion, which is the very purpose for which it was held, so that withdrawal satisfied rule 5.1. Option A is the closest distractor because it gives the right answer on the completion payment but wrongly treats the written authority as a substitute for a bill under rule 4.3.",
+  "whyWrong": {
+    "A": "Rule 4.3 requires a bill of costs or other written notification of the costs incurred before client money is transferred to pay the firm's own costs, and it limits the payment to the specific sum identified. A general authority to take fees as they are earned does not satisfy either requirement.",
+    "B": "Rule 5.1(b) allows a withdrawal following receipt of instructions from the client, but rule 5.1(a) independently allows a withdrawal for the purpose for which the money is held. The completion payment met that first limb, so the firm did not need separate instructions for it.",
+    "C": "The 25,000 pounds was client money under rule 2.1(a), not a payment of costs, so it could not be taken in full. Rule 4.3 also requires a bill or written notification delivered before the transfer and limited to the specific sum identified, which an interim authority given at the outset is not.",
+    "D": "Rule 5.1(c) mentions the SRA's prior written authorisation only as an alternative route, usually for withdrawals to correct a breach or in prescribed circumstances. Ordinary payments to third parties on completion are made under rule 5.1(a) or (b), and the firm needed no such authorisation here."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules, rule 4.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules, rule 5.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules, rule 2.1(a)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts — transfers, withdrawals and the use of client money: withdrawal to pay the firm's costs (rule 4.3) and withdrawals from client account (rules 5.1 to 5.3)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-16",
+  "createdAt": "2026-12-04T11:58:40.000Z"
+}
