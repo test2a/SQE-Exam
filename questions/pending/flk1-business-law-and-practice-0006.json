@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0006",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "A client is employed and is paid a salary of 30,000 pounds in 2026/27. She also received 3,000 pounds of interest from a savings account during the year. She has no other income, made no pension contributions and no Gift Aid donations, and her adjusted net income is well below 100,000 pounds. She asks what her income tax liability is for the year, leaving national insurance out of account. Which figure is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "3,886 pounds, because the savings nil rate covers the first 1,000 pounds of interest and the rest is taxed at the basic rate."
+    },
+    {
+      "key": "B",
+      "text": "3,486 pounds, because the interest is covered by the personal savings allowance in full."
+    },
+    {
+      "key": "C",
+      "text": "4,086 pounds, because all of the interest is taxed at the basic rate with no savings allowance."
+    },
+    {
+      "key": "D",
+      "text": "5,280.40 pounds, because income tax and Class 1 national insurance are both payable."
+    },
+    {
+      "key": "E",
+      "text": "3,986 pounds, because the personal savings allowance for a basic rate taxpayer is 500 pounds."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Savings income is taxed after non-savings income, so the salary is dealt with first. Total income is 33,000 pounds and the personal allowance is 12,570 pounds, leaving non-savings taxable income of 17,430 pounds, all within the basic band, taxed at 20 per cent to give 3,486 pounds. That leaves 20,270 pounds of basic band for the interest. Income Tax Act 2007 s 12B gives a basic rate taxpayer a personal savings allowance of 1,000 pounds, taxed at the savings nil rate, so 1,000 pounds of the 3,000 pounds is taxed at nil and the remaining 2,000 pounds at 20 per cent, which is 400 pounds. The total is 3,886 pounds. Option E is the closest distractor: it uses the 500 pound allowance that applies only where some income is taxed at the higher rate.",
+  "whyWrong": {
+    "B": "The personal savings allowance is 1,000 pounds, not 3,000 pounds, so 2,000 pounds of interest remains taxable at 20 per cent: 400 pounds, making the total 3,886 pounds rather than 3,486 pounds.",
+    "C": "This taxes all 3,000 pounds of interest at 20 per cent, which is 600 pounds, and ignores the 1,000 pound personal savings allowance, giving 4,086 pounds.",
+    "D": "This adds Class 1 national insurance of 1,394.40 pounds to the income tax of 3,886 pounds, giving 5,280.40 pounds, but the question asks for income tax alone.",
+    "E": "The 500 pound allowance applies where any income is taxed at the higher rate; on these facts she is a basic rate taxpayer, so the allowance is 1,000 pounds and the tax is 3,886 pounds, not 3,986 pounds."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 10 (rates and limits)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/10"
+    },
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 35 (personal allowance and taper)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/35"
+    },
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, ss 414 and 12B (Gift Aid band extension; personal savings allowance)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/414"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and allowances 2026/27",
+      "url": "https://www.gov.uk/income-tax-rates"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 BLP - business taxation: income tax computation",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+  "createdAt": "2026-12-05T12:21:01.615Z"
+}

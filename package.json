@@ -20,7 +20,8 @@
     "q:status": "node scripts/status.mjs",
     "q:rules": "node scripts/rules.mjs --command build",
     "q:rules:index": "node scripts/rules.mjs --command index",
-    "q:rules:stale": "node scripts/rules.mjs --command stale"
+    "q:rules:stale": "node scripts/rules.mjs --command stale",
+    "q:figures": "node scripts/figures.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

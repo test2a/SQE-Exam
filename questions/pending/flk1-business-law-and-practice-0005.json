@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0005",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "Cleo runs a garden-design business as a sole trader and her trading profit for the year to 5 April 2027 is 110,000 pounds. She made a Gift Aid donation of 2,000 pounds net during the year and has no other income, no pension contributions and no reliefs. Her accountant says the donation affects both her allowance and the width of her rate bands. Cleo asks what her income tax liability is for 2026/27, before any national insurance. Which figure is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "32,432 pounds, because the donation widens both rate limits and reduces her adjusted net income."
+    },
+    {
+      "key": "B",
+      "text": "32,932 pounds, because the donation reduces her allowance but the rate limits stay at 37,700 and 125,140 pounds."
+    },
+    {
+      "key": "C",
+      "text": "31,432 pounds, because the donation is ignored and the allowance tapers from 12,570 pounds."
+    },
+    {
+      "key": "D",
+      "text": "35,888.60 pounds, because income tax and Class 4 national insurance are both charged on the profit."
+    },
+    {
+      "key": "E",
+      "text": "31,932 pounds, because the gross donation is deducted from her total income as well as extending the bands."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A Gift Aid payment of 2,000 pounds net is grossed up at the basic rate to 2,500 pounds. Her adjusted net income is 110,000 minus 2,500, which is 107,500 pounds, so the allowance falls by 3,750 pounds to 8,820 pounds and taxable income is 110,000 minus 8,820, which is 101,180 pounds. Income Tax Act 2007 s 414 increases both the basic rate limit and the higher rate limit by the gross gift, so the basic limit is 37,700 plus 2,500, which is 40,200 pounds. Tax is 40,200 at 20 per cent, which is 8,040 pounds, plus 60,980 at 40 per cent, which is 24,392 pounds, giving 32,432 pounds. The donation is not deducted from income a second time. Option B is the closest distractor: it applies the taper but leaves the bands unextended, which overtaxes the slice between 37,700 and 40,200 pounds.",
+  "whyWrong": {
+    "B": "With the bands left at 37,700 and 125,140 pounds, the tax is 7,540 pounds on the first 37,700 and 25,392 pounds on the remaining 63,480, giving 32,932 pounds. Section 414 requires both limits to be extended by the gross gift of 2,500 pounds.",
+    "C": "Ignoring the donation leaves the allowance tapering from 12,570 pounds to 7,570 pounds on an adjusted net income of 110,000, giving tax of 7,540 plus 25,892, which is 31,432 pounds. The donation reduces adjusted net income to 107,500 pounds and widens the bands.",
+    "D": "This adds Class 4 national insurance of 3,456.60 pounds to the 32,432 pounds of income tax, giving 35,888.60 pounds, but the question asks for income tax alone.",
+    "E": "This deducts the 2,500 pound gross gift from total income and also extends the bands, so it taxes 99,930 pounds: 8,040 on the first 40,200 and 23,892 on the remaining 59,730, giving 31,932 pounds. The gift reduces adjusted net income, not total income."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 10 (rates and limits)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/10"
+    },
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 35 (personal allowance and taper)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/35"
+    },
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, ss 414 and 12B (Gift Aid band extension; personal savings allowance)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/414"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and allowances 2026/27",
+      "url": "https://www.gov.uk/income-tax-rates"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 BLP - business taxation: income tax computation",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+  "createdAt": "2026-12-05T12:21:01.615Z"
+}

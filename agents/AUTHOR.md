@@ -107,6 +107,24 @@ The reasoning is the teaching. Minimum 180 characters; aim for 120–220 words.
 
 Do not hedge ("it could be argued"). If the law is genuinely unsettled, do not write the question.
 
+## Figures
+
+If the options are figures, the reasoning must show the sum, step by step, and every wrong option's
+figure must be explained in `whyWrong` — not only that it is wrong, but where that number comes from.
+Then run:
+
+```bash
+npm run q:figures -- --id <questionId>
+```
+
+It lists every amount in the stem, the options and the reasoning, and fails where an option figure
+is unaccounted for. A reviewer will fail the question if it does not pass.
+
+- Name the tax year with every rate. "20 per cent" alone is not a rate; "20 per cent for 2026/27" is.
+- Keep money in integer pence if the working has pence in it, and say where you rounded.
+- Do not reuse a rate because a previous question used it. Check `data/rules.json` and the source.
+- If a simulator scenario already works the same facts, reuse its figures so the two cannot drift.
+
 ## Authorities
 
 - `type`: `statute`, `case`, `regulation` or `guidance`.

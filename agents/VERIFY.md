@@ -35,6 +35,14 @@ Decide the question yourself, from the stem, before reading the marked answer. T
 For each wrong option, state the precise reason it is wrong. Every question has five options (A–E),
 so there are four wrong options to dispose of.
 
+**Numeric questions.** If the options are figures, run `npm run q:figures -- --id <questionId>`
+before you start reading the question. It lists every amount in the stem, the options and the
+reasoning, and fails when an option figure is unexplained or the reasoning shows no working. Then
+recompute the answer yourself, from the rates for the stated year, and put the arithmetic in your
+notes. An approval that does not show the sum does not count as a check: three numeric defects have
+reached the verified bank, one an addition error, one a running total that carried income into the
+band rows, and one an option with no working at all.
+
 - A distractor that is actually correct is a fail.
 - A distractor that is wrong only because of a fact not in the stem is a fail.
 - A distractor that is "less good" than the answer, rather than wrong, is a fail: it creates a

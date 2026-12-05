@@ -27,6 +27,10 @@ read this file, `agents/AUTHOR.md`, `agents/VERIFY.md`, `agents/LAW_CURRENCY.md`
 7. **One best answer, four demonstrably wrong distractors.** Five options (A–E) are required, matching
    the real SQE1. No "all of the above", no trick wording, no second defensible answer.
 8. **Plain text only.** No HTML or Markdown inside `stem`, options, reasoning or `whyWrong`.
+9. **Every figure is recomputed, never remembered.** A question whose options are figures must show
+   the working in its reasoning, and `npm run q:figures -- --id <id>` must pass before it goes to
+   review. Reviewers must redo the arithmetic in their notes; a review that does not show the sum is
+   not a review of a numeric question. Rates and thresholds must name the tax year they belong to.
 
 ## Repository map
 

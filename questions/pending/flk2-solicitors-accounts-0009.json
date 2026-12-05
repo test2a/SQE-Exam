@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0009",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "transfers-and-withdrawals"
+  ],
+  "stem": "You act for two clients in separate matters. Client A has 5,000 pounds held in the client account for his purchase. Client B has 9,000 pounds held for her divorce. On Friday the firm delivers a bill to Client A for 6,000 pounds plus VAT of 1,200 pounds, making 7,200 pounds, and A instructs the firm to pay it from the money held. A's matter has not yet completed and no further money has arrived from him. A cashier transfers 7,200 pounds from A's ledger to the business account, taking the shortfall from B's money, and notes that it will be corrected when A sends more. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The transfer was proper, because the bill had been delivered and the firm was entitled to be paid from money held for A."
+    },
+    {
+      "key": "B",
+      "text": "The transfer was improper only to the extent of 2,200 pounds, because rule 5.3 prohibits using one client's money for another client."
+    },
+    {
+      "key": "C",
+      "text": "The transfer was proper in full, because the client account as a whole held more than 7,200 pounds."
+    },
+    {
+      "key": "D",
+      "text": "The transfer was improper because rule 5.1 requires the SRA's prior written authorisation before any payment of the firm's costs from client money."
+    },
+    {
+      "key": "E",
+      "text": "The transfer was improper because the bill was delivered before completion, so no costs could be taken until the matter completed."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Rule 4.3 permits client money to be used for the firm's costs only after a bill or other written notification of the costs has been delivered and only for the specific sum in that bill. A bill of 7,200 pounds was delivered, so the requirement in rule 4.3 was met. Rule 5.3, however, prohibits the firm from withdrawing more money than it holds for that particular client, and here only 5,000 pounds was held for A. Taking the remaining 2,200 pounds from B's money is a breach of rule 5.3, and the firm must correct it promptly under rule 6.1 by replacing the shortfall from its own funds. Option C is the closest distractor: it looks at the total balance rather than the balance held for A, which is the balance rule 5.3 protects.",
+  "whyWrong": {
+    "A": "The bill was properly delivered, but rule 5.3 still limits the transfer to the money held for that client, which was 5,000 pounds rather than 7,200 pounds.",
+    "C": "Rule 5.3 is client-specific: the fact that B's money brought the total above 7,200 pounds does not entitle the firm to use it for A.",
+    "D": "Rule 5.1(c) mentions SRA authorisation as an alternative route in prescribed circumstances; it does not require authorisation for an ordinary payment of delivered costs under rule 5.1(a).",
+    "E": "Costs may be taken once a bill has been delivered, whether or not the matter has completed; the defect here is the 2,200 pound shortfall, not the timing of the bill."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rules 5.3, 6.1 and 7.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA, Do I need to operate a client account?",
+      "url": "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+  "createdAt": "2026-12-05T12:21:01.615Z"
+}

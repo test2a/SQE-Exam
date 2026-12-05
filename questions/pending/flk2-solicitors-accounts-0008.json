@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0008",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "interest"
+  ],
+  "stem": "Your firm acted for an executor on a probate matter. On 3 March the firm received 40,000 pounds from the sale of the deceased's flat and paid it into the client account. The administration was delayed by a dispute between the beneficiaries, and the money stayed in the client account for 90 days before the estate was distributed. The firm's written policy, given to the executor at the outset, is to account for interest at 2 per cent a year on client money held for more than 30 days. The executor now asks what interest the estate is owed. Which statement best describes the firm's obligation?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm must account for 197.26 pounds, being 40,000 pounds at 2 per cent for 90 days, because a fair sum of interest is due under rule 7.1."
+    },
+    {
+      "key": "B",
+      "text": "The firm owes nothing, because interest is payable only where the client account actually earned interest and the bank paid none."
+    },
+    {
+      "key": "C",
+      "text": "The firm must account for 800 pounds, being 40,000 pounds at 2 per cent, because the policy applies the annual rate to the sum held."
+    },
+    {
+      "key": "D",
+      "text": "The firm must account for 65.75 pounds, because under its policy interest runs only for the 30 day threshold period."
+    },
+    {
+      "key": "E",
+      "text": "The firm must pay the money to the SRA, because interest on client money belongs to the regulator rather than the client."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Rule 7.1 of the SRA Accounts Rules 2019 requires a firm to account to the client or third party for a fair sum of interest on client money, and rule 7.2 permits a different arrangement if the client is given sufficient information to give informed consent. The firm's written policy of 2 per cent a year after 30 days is such an arrangement, and the executor was told about it at the outset. Interest for 90 days is 40,000 pounds multiplied by 2 per cent, which is 800 pounds a year, multiplied by 90/365, which is 197.26 pounds. Option C is the closest distractor: it applies the annual rate as though it were the rate for the whole period and so overstates the interest fourfold.",
+  "whyWrong": {
+    "B": "Rule 7.1 is not limited to interest the bank actually pays; it requires a fair sum to be accounted for, and the firm's written policy fixes what is fair here.",
+    "C": "800 pounds is the interest for a full year at 2 per cent; the money was held for 90 days, so the interest is 800 multiplied by 90/365, which is 197.26 pounds.",
+    "D": "65.75 pounds is 40,000 pounds at 2 per cent for 30 days (800 multiplied by 30/365). The 30 days is a threshold before interest becomes due, not the whole period for which it runs: the money was held for 90 days, so the interest is 197.26 pounds.",
+    "E": "Interest on client money belongs to the client or third party for whom the money is held, not to the SRA; rules 7.1 and 7.2 govern accounting to them."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rules 5.3, 6.1 and 7.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA, Do I need to operate a client account?",
+      "url": "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+  "createdAt": "2026-12-05T12:21:01.615Z"
+}
