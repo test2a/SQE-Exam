@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-tort-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-36",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened OLA 1984 s 1, OLA 1957 s 1 and s 2 on legislation.gov.uk (direct HTTP returned 202 WAF, empty body; read via r.jina.ai text proxy per LAW_CURRENCY.md, URL source and title matched, latest revised versions, no known outstanding effects). Read 1984 s 1(3), 1(4), 1(5), 1(6), 1(7) verbatim before deciding. History verified in git: rev 1 stem said the container 'overhung a public footpath crossing the site'; rev 2 replaces that with 'a worn track across a corner of the centre's land' and states 'He had no permission to be on the site', so the claimant is a non-visitor and no public right of way is established on the facts — s 1(7) (no duty to persons using the highway) is not engaged and the dispute's defect is removed. I decided the answer from the stem before confirming the key: 1984 s 1(3) all three limbs are met (manager knew the container was unstable; knew people came along the track; fencing, propping or warning were reasonably available protections), s 1(4) imposes only reasonable care and s 1(5) permits discharge by warning 'in an appropriate case', so the claim survives and a bare 'keep out' sign neither warns of the danger concerned nor answers the reasonableness question — that is option B, matching the marked answer. s 1(6): willing acceptance is risk-specific ('risks willingly accepted as his by that person'), and the risk he accepted was climbing on the container, not walking the track past an unstable container at night, so s 1(6) does not bar; the reasoning addresses this correctly. A is wrong: 1957 s 2(1) confines the common duty of care to visitors and s 1(2) grounds that duty in invitation or permission, which he lacked. C is wrong: s 1(4) is a reasonable-care duty, knowledge of danger and presence goes only to the s 1(3) gateway, and s 1(5) allows discharge — no absolute duty. D is wrong: 1984 s 1(1) expressly covers danger 'due to the state of the premises or to things done or omitted to be done on them', and the unstable container is squarely such a danger. Minor imprecision noted, not a gate failure: whyWrong A cites 1957 s 1(2) where s 2(1) is the tightest anchor for 'confines the common duty of care to visitors', but s 1(2) does restrict the statutory duty to permission-based entrants (common-law invitees/licensees), so the substance taught is correct. The CROW 2000 amendments (1984 s 1(6A)-(6C), 1957 s 1(4)) concern access land and coastal margin and are not engaged on these facts. Nothing after lawAsOf 2026-12-03 changes the answer; both Acts long in force. Difficulty appropriate; topic occupiers-liability present in data/taxonomy.json under FLK1 tort.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/3/section/1",
+    "https://www.legislation.gov.uk/ukpga/1957/31/section/1",
+    "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+  ],
+  "checkedAt": "2026-12-05T08:01:49.000Z"
+}

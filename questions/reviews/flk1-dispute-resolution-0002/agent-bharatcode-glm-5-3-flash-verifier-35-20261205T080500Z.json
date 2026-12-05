@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-dispute-resolution-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-35",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Arithmetic done myself before reading the key: on the revision-2 stem, damages of £48,500 plus interest to judgment of £2,400 is £50,900 (48,500 + 2,400 = 50,900), which exceeds the £50,000 offer expressed inclusive of interest by £900; the old revision-1 total of 49,700 from 48,500 + 1,200 is confirmed as having been below the offer, so the dispute was right about revision 1. Opened the live CPR Part 36 page at justice.gov.uk (HTTP 200, current in-force text) and read rr 36.3(g), 36.5(1)(c), 36.5(4) and 36.17(1)-(8) verbatim, including the r 36.17(4)(d) prescribed percentages (10% up to £500,000, then 10% of the first £500,000 plus 5% of any excess, all capped at £75,000) and the 10% above base rate ceilings. answerCorrect passes: r 36.17(2) compares the whole money judgment with an offer inclusive of interest, so £50,900 vs £50,000 satisfies r 36.17(1)(b), and r 36.17(4) then makes the orders presumptively mandatory; I reached D from the stem before checking the key. Option A's text is wrong because it applies a damages-only comparison contrary to r 36.17(2); on the true comparison the judgment beats the offer, so its conclusion is false. Option B's text is wrong: r 36.17(4)(a) expressly allows enhanced interest on the sum awarded excluding interest and r 36.5(4) treats money offers as inclusive of interest by default, so there is no threshold bar. Option C's text is wrong: r 36.17(4) places no burden on the offeror to prove genuineness; genuineness is only one r 36.17(5)(e) circumstance in the injustice assessment, and the stem already records the court accepting it. lawCurrent passes: everything the reasoning asserts matches the Part 36 text published today, and nothing after lawAsOf 2026-12-03 changes r 36.17; the defect found is arithmetic, not currency. specInScope passes: settlement-and-part-36 exists in data/taxonomy.json and Part 36 costs consequences are core FLK1 dispute resolution. singleBestAnswer passes: only D is defensible on the revised figures. reasoningSound FAILS on one remnant: whyWrong.A is candidate-facing (rendered in src/screens/Quiz.tsx and src/screens/Results.tsx) and still says 'the damages of £48,500 plus interest of £1,200 come to £50,900', but 48,500 + 1,200 = 49,700, not 50,900 - the unrevised remainder of the same arithmetic error that caused the revision-1 withdrawal and the still-open dispute. The main reasoning field was correctly updated to £2,400 and is otherwise accurate. Minimal fix: change '£1,200' to '£2,400' in whyWrong.A and bump the revision. I have not resolved the dispute and have not promoted.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+  ],
+  "checkedAt": "2026-12-05T08:05:00.000Z"
+}
