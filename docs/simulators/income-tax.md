@@ -53,10 +53,8 @@ otherwise. "Read" means I read the passage in the returned page, not that I reco
 - **The SRA PDFs would not download.** The FLK1 specification URL above returns a 404 on the
   guessed path, and the specification landing page returned an empty shell to both fetch and curl.
   The specification text quoted in §2.1 is the text of the SRA document as surfaced by the search
-  index, cross-checked against the two quotations that appear in it (the "figures provided"
-  paragraph and the Business Law and Practice "Taxation" list). The repository's
-  `data/taxonomy.json` is consistent with it. **Re-open the PDF before build** and record the date
-  in this table.
+  index, cross-checked against the passages quoted there and against the repository's
+  `data/taxonomy.json`. **Re-open the PDF before build** and record the date in this table.
 - **gov.uk pages are stable and were read in full.** The two HMRC pages that matter most for the
   figures (S2 and S6) are tax-year publications with explicit "2026 to 2027" columns, so they are
   the primary check for the numbers; the legislation is the check that the numbers are lawful.
@@ -129,7 +127,7 @@ this year's basic rate limit. The simulator must therefore:
    what the exam does — and a "closed book" mode that hides them, because that is what the syllabus
    says may still be expected for long-standing figures.
 
-That distinction is a product decision, not a legal one. See open question Q1.
+That distinction is a product decision, not a legal one. See open question 1.
 
 ### 2.2 What the simulator must do
 
@@ -159,8 +157,7 @@ That distinction is a product decision, not a legal one. See open question Q1.
 - Self Assessment mechanics: filing dates, penalties, payments on account, the 60% payment on
   account cap. One explanatory line only.
 - Marriage allowance, blind person's allowance, married couple's allowance, the high income child
-  benefit charge, student loan repayments, tax-free childcare, the personal savings allowance's
-  interaction with the child benefit charge.
+  benefit charge, student loan repayments, tax-free childcare.
 - Loss relief mechanics: carry-forward, carry-back, sideways relief, terminal relief. A loss is an
   input described as "loss relief claimed", not a computed set-off.
 - Pension annual allowance, lifetime allowance, tapered annual allowance, carry-forward, and the
@@ -251,9 +248,9 @@ These are arithmetic, not new law. The UI must label them **derived** and show t
 | Employee combined marginal rate, basic band | 28% | 20% + 8% Class 1 | Derived |
 | Combined marginal rate, higher band (either) | 42% | 40% + 2% | Derived |
 
-### 3.4 The increase that takes effect in April 2026 — confirmed
+### 3.4 The increase that took effect in April 2026 — confirmed
 
-The brief asks specifically about the dividend increase. It is confirmed in three places:
+The design brief asks specifically about the dividend increase. It is confirmed in three places:
 S3 (gov.uk, "from 6 April 2026 to 5 April 2027": 10.75 / 35.75 / 39.35), S2 (the 2026/27 column),
 and the statute itself: **Finance Act 2026, s 4**, headed *"Increase in dividend ordinary and upper
 rates"*, substitutes "10.75%" and "35.75%" and provides that the amendments have effect "for the tax
@@ -1079,8 +1076,8 @@ A separate card, visually distinct, headed "National insurance is not income tax
 
 1. **Class 1 (employee)** — 8% on £12,570–£50,270, 2% above; on earnings only.
 2. **Class 4 (self-employed)** — 6% on £12,570–£50,270, 2% above; on trading profits only.
-3. **Class 2** — £0 because profits are at or above £7,105, so contributions are treated as paid.
-   "Voluntary £3.65 a week applies only below £7,105."
+3. **Class 2** — £0. At or above £7,105 of profits the contributions are treated as paid; below
+   £7,105 there is no liability unless the individual volunteers £3.65 a week.
 
 Each line shows its own arithmetic, and the panel says in terms that savings and dividends attract
 no NIC. If the taxpayer has both employment and a trade, both Class 1 and Class 4 appear, with a
@@ -1187,9 +1184,8 @@ Wales, 2026/27, standard PA unless the scenario says otherwise.
 ### 7.1 Scenario A — sole trader, the band-slice lesson
 
 **Facts.** Amara is a sole trader. Her accounts for the year to 5 April 2027 show turnover of
-£84,000 and allowable expenses of £24,000. She bought equipment qualifying for capital allowances
-of £0 (fully expensed). She has no other income, no pension and makes no Gift Aid donations. She
-claims expenses, not the trading allowance.
+£84,000 and allowable expenses of £24,000. She has no capital expenditure in the year, no other
+income, no pension and makes no Gift Aid donations. She claims expenses, not the trading allowance.
 
 **Inputs.** `trade.grossTurnover = 84,000`, `trade.allowableExpenses = 24,000`,
 `tradingAllowanceElection = 'none'`.
@@ -1215,9 +1211,9 @@ claims expenses, not the trading allowance.
 Effective rate 23.15%. Marginal rate on the next £1 of profit: 42% (40% + 2%).
 
 **Exam question (not a bank question).** "What is Amara's income tax liability for 2026/27?"
-A £7,540.00 · B £11,432.00 · C £13,888.60 · D £18,972.00 · E £20,786.00.
-Answer B. C adds NIC (the question asks for income tax). D applies 40% to all income above the PA.
-E applies 40% to the whole £47,430 and adds NIC.
+A £7,540.00 · B £11,432.00 · C £13,888.60 · D £18,972.00 · E £21,428.60.
+Answer B. A taxes only the basic band. C adds NIC (the question asks for income tax). D applies 40%
+to all income above the PA. E applies 40% to all income above the PA and adds Class 4.
 
 ### 7.2 Scenario B — director, salary and dividends
 
@@ -1323,8 +1319,9 @@ Each is testable. "Golden" means the value is fixed by §7.
 16. Starting rate for savings: non-savings taxable income £0 → £5,000 available; £3,000 → £2,000;
     £5,000 or more → £0.
 17. Ordering: for the same total income and PA, dividends are always the top slice and savings sit
-    above non-savings. A property test over random inputs asserts that swapping a pound between
-    non-savings and dividends never lowers the tax.
+    above non-savings. A property test over random inputs asserts that moving £1 of income from
+    dividends to non-savings never lowers the total tax, because the dividend slice sits on top of
+    the non-savings slice.
 18. NIC isolation: changing dividends or savings by any amount never changes `nic.total`.
 19. NIC base: Class 4 is computed on trading profit, not on taxable income. At £60,000 profit the
     Class 4 is £2,456.60; charging 6% on taxable income (£47,430) would give £2,091.60.
