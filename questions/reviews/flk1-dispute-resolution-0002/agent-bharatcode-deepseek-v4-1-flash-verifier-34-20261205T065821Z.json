@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-dispute-resolution-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-34",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "I decided the question from the stem before reading the key: on the figures stated the claimant has not beaten her own offer, so no order under r 36.17 can be made, and the key (D) is wrong. Opened the current CPR Part 36 at https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36 (HTTP 200) and read rr 36.3(g), 36.5(1)(c), 36.5(4) and 36.17(1)-(8) verbatim. Arithmetic: damages 48,500 plus interest to judgment 1,200 is 49,700, not 50,900. The offer was 50,000 inclusive of interest, a valid form of offer (r 36.5(4) treats a money offer as inclusive of all interest in any event). 49,700 is 300 worse in money terms than 50,000, so r 36.17(1)(b) is not satisfied: judgment against the defendant is not 'at least as advantageous' as the offer, and r 36.17(2) requires the comparison in money terms. The consequence is that the court cannot make the r 36.17(4) orders at all: no enhanced interest, no indemnity costs, no additional amount. D is therefore false in its stated premise ('a judgment of 50,900 including interest') and in its conclusion. The same slip is repeated in the reasoning ('48,500 plus 1,200 interest, 50,900 in all') and in whyWrong A ('come to 50,900'). Note that the conclusion does not depend on whether interest is added at all: on damages alone 48,500 is also below 50,000, so the offer is not beaten on either comparison. Because the true total is below the offer, option A's conclusion ('the orders cannot be made') is the correct outcome, but A's stated ground ('the rule rewards only a claimant who recovers more in damages than the offer') misstates r 36.17(2), which compares the whole money judgment and not damages alone; so A cannot stand as the key either. The question as drafted therefore has no correct option, and answerCorrect, distractorsWrong, reasoningSound and singleBestAnswer all fail. What must change: either (i) put the interest at 2,400 so that 48,500 plus 2,400 is 50,900, which makes D, the reasoning and whyWrong A arithmetically true and keeps the intended teaching point (smallest fix), or (ii) keep 1,200 and make A the key, restating it to say in terms that a judgment of 49,700 is worth less in money terms than a 50,000 offer inclusive of interest, with D replaced by a distractor that applies the right rule to the wrong figures; revise the reasoning and both whyWrong entries to match whichever route is taken. lawCurrent passes: the r 36.17 text read today is current (the 10 per cent above base rate ceiling, indemnity costs, the 75,000 cap and the r 36.17(5) injustice factors are all stated accurately), and no amendment after lawAsOf 2026-12-03 changes the rule; the defect is arithmetic, not currency. specInScope passes: dispute-resolution / settlement-and-part-36 exists in data/taxonomy.json, Part 36 costs consequences are within the FLK1 settlement topic, the law is English and Welsh, and the advanced difficulty is appropriate.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+  ],
+  "checkedAt": "2026-12-05T06:58:21.000Z"
+}

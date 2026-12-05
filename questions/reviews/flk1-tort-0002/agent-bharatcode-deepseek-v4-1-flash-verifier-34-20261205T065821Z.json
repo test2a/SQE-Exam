@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-tort-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-34",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "I reached B before reading the key, but B cannot stand on these facts. Opened OLA 1984 s 1 (returned title 'Occupiers' Liability Act 1984'), OLA 1957 s 2 (returned title 'Occupiers' Liability Act 1957') and Highways Act 1980 ss 328-329 (returned title 'Highways Act 1980') through r.jina.ai. The stem puts the claimant on 'a public footpath crossing the site' and says he 'was walking the path at night' when he was injured. A public footpath is a highway (Highways Act 1980 s 329(1): 'footpath' means a highway over which the public have a right of way on foot only), and OLA 1984 s 1(7) says in terms: 'No duty is owed by virtue of this section to persons using the highway'. He was therefore outside the 1984 Act at the moment of injury, so B's premise that 'the 1984 Act applies' and that a 'reasonable-duty case survives' is wrong. On the 1957 side the reasoning is right that he is not a visitor and s 2(2)/s 2(1) is correctly excluded, but the stem's facts also leave OLA 1957 s 2(6) live (persons entering in exercise of a right conferred by law are to be treated as permitted), which the reasoning neither confronts nor cites authority on; I could not open a primary report of McGeown v Northern Ireland Housing Executive [1995] 1 AC 233 today (BAILII returned its bot challenge, page not loaded), so I do not rest this review on it. The result is worse than a wrong key: B is wrong, while option D's conclusion ('Neither Act applies') is the correct outcome on s 1(7), even though D's stated reason ('dangers from the state of the land are outside the statutory occupiers' liability regime') is false, because s 1(1)(a) and s 1(3) OLA 1984 expressly cover dangers due to the state of the premises. No option is both correct and correctly reasoned, so answerCorrect, distractorsWrong and singleBestAnswer fail. reasoningSound also fails independently of s 1(7), and this ground alone would justify changes-requested: the reasoning recites all three limbs of s 1(3), finds only limbs (a) and (b) satisfied, and then moves straight to 'Where the duty arises' without ever applying limb (c). On these facts limb (c) is satisfied (a heavy container shifted by storms, propped by nothing, overhanging a route used at night, where a strut, fence or warning was cheap), but the reasoning must say so; as written it teaches that awareness plus vicinity alone create the duty, which is the very element Tomlinson v Congleton Borough Council [2003] UKHL 47 turns on. It also never addresses s 1(6) although the stem says the claimant had twice climbed on the container. What must change: either (i) remove the highway element so that he is a trespasser when injured (for example he had left the footpath and was crossing the site, or the route is a permissive path with no public right of way), keeping B as the key and adding an express finding on limb (c) plus a sentence disposing of s 1(6); or (ii) keep the public footpath and rebuild the question around s 1(7) and the 1957 Act's visitor limit, with the key being that neither Act imposes a duty on a highway user and new distractors. As drafted it cannot be answered correctly. The s 1(5) point is otherwise sound in substance: discharge by warning of the danger or by discouraging persons from incurring the risk is available only 'in an appropriate case' and only where the steps are reasonable in all the circumstances, so a sign that identifies no danger would not necessarily discharge a duty in respect of an unstable container beside a route the public may use; but B states it too categorically for a question that tests the statutory test. lawCurrent passes: the provisions read today are in force and unamended in any way that matters (the s 1(6A)-(6C) CRoW and coastal carve-outs do not apply, a steel container not being a natural feature of the landscape); the failure is one of application, not currency. specInScope passes: tort / occupiers-liability exists in data/taxonomy.json and matches, the law is English and Welsh, and the advanced difficulty is appropriate.",
+  "citations": [
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1984/3/section/1",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1957/31/section/2",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1980/66/section/329",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1980/66/section/328"
+  ],
+  "checkedAt": "2026-12-05T06:58:21.000Z"
+}

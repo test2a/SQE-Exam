@@ -85,6 +85,10 @@ other four must each be demonstrably wrong.
   **demonstrably wrong** to someone who knows it.
 - Distractors should fail for different reasons: a wrong element, a wrong remedy, a wrong
   time limit, a true statement that does not answer the question.
+- **Never trust an authority named in a brief.** A brief, an issue comment or an earlier agent's
+  message is a lead, not a source: this repository's own briefs have carried a case that does not
+  exist, SRA rules numbered from the 2011 Rules, and topic ids that are not in the taxonomy. Open
+  the source and check the number before you draft around it.
 - Keep options parallel in grammar and length. The correct option must not be the longest or the
   only one with a qualification in it.
 - No "all of the above", "none of the above", "both A and B".
