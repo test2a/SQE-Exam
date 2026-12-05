@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0002",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "Amara has traded alone as a soft-furnishings maker since 2019. Her accounts for the year to 5 April 2027 show turnover of 84,000 pounds and allowable expenses of 24,000 pounds. She bought no plant or machinery in the year, had no other income of any kind, paid nothing into a pension and made no Gift Aid donations. She claims her actual expenses rather than the trading allowance. She asks what her income tax liability is for 2026/27, leaving national insurance out of account. Which figure is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "7,540 pounds, because only the basic rate band is charged on her profits."
+    },
+    {
+      "key": "B",
+      "text": "11,432 pounds, because the profits fill the basic band and the excess is charged at the higher rate."
+    },
+    {
+      "key": "C",
+      "text": "13,888.60 pounds, because income tax and Class 4 national insurance are both payable on the profits."
+    },
+    {
+      "key": "D",
+      "text": "18,972 pounds, because the higher rate applies to all of her income above the personal allowance."
+    },
+    {
+      "key": "E",
+      "text": "21,428.60 pounds, because the higher rate applies above the personal allowance and Class 4 is added."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Trading profit is turnover less allowable expenses, so 84,000 minus 24,000 gives 60,000 pounds. She has no other income and no reliefs, so her total income and adjusted net income are both 60,000, which is below the 100,000 pound point at which the personal allowance begins to taper: the allowance is therefore the full 12,570 pounds, leaving taxable income of 47,430 pounds. Under Income Tax Act 2007 s 10 the basic rate of 20 per cent applies to the first 37,700 pounds of taxable income, which is 7,540 pounds, and the higher rate of 40 per cent applies to the remaining 9,730 pounds, which is 3,892 pounds. Her income tax liability is 11,432 pounds. Option C is the closest distractor because it reaches a real total for the year, but 13,888.60 pounds includes Class 4 national insurance of 2,456.60 pounds, and the question asks only for income tax.",
+  "whyWrong": {
+    "A": "This charges only the basic band and stops at 37,700 pounds of taxable income, ignoring the 9,730 pounds that falls into the higher band.",
+    "C": "13,888.60 pounds is the combined income tax and Class 4 figure; the question asks for income tax alone, which is 11,432 pounds.",
+    "D": "This applies 40 per cent to the whole of the 47,430 pounds above the personal allowance, whereas the first 37,700 pounds is charged at 20 per cent.",
+    "E": "This both applies the higher rate to the whole of the taxable income and adds Class 4 national insurance, which is outside the question."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 10 (basic, higher and additional rates and limits)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/10"
+    },
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 35 (personal allowance and taper)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/35"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and Personal Allowances, 2026/27",
+      "url": "https://www.gov.uk/income-tax-rates"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 BLP - business taxation: income tax",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+  "createdAt": "2026-12-05T10:33:05.073Z"
+}
