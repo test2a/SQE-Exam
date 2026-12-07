@@ -1,0 +1,28 @@
+{
+  "questionId": "flk2-property-practice-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-68",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Date arithmetic (worked myself, before reading the key): effective date = completion Friday 15 January 2027. FA 2003 s 76(1) requires the return before the end of 14 days after the effective date. The 14 days are calendar days, not working days: s 76 contains no reference to working days or business days, and HMRC states 'within 14 days of completion' (/stamp-duty-land-tax). 15 Jan 2027 + 14 calendar days = Friday 29 January 2027. Payment is due at the filing date: s 86(1) 'not later than the filing date'. Distractor figures reproduce correctly: 15 Jan + 30 days = 14 Feb 2027 (B); 15 Jan + 14 working days (Mon-Fri) = Thu 4 Feb 2027 (C). So A's date is right. Option A is still wrong in its penalty limb and the reasoning repeats the error. Sourced from FA 2003 Sch 10 para 3(2): the flat-rate penalty is £100 ONLY if the return is delivered within three months after the filing date, and £200 in any other case; para 4 adds a tax-related penalty if filed more than twelve months late. A flatly says 'a late return attracts a 100 pound penalty', and the reasoning says 'a return filed late attracts a 100 pound penalty', without the three-month qualification. The stem does not state how long the delay lasts (waiting for a document), so the unqualified £100 statement is not correct for all late filings, and a careful candidate who knows the £200 band would mark A's penalty as wrong. The reasoning therefore states the rule wrongly (wrong/misleading even if the answer is right). Interest on late payment: s 87(1) (30-day run, s 87(1A) shorter for 14-day cases). Date history verified: FA 2019 s 46(2) substituted '30 days' with '14 days' in s 76(1), so the buyer's memory of 30 days is the pre-2019 position. Distractors checked: B fails, 30 days repealed; C fails, calendar not working days; D fails, 31 Jan is the self-assessment date and here falls on a Sunday; E fails, the purchaser is liable to file/pay under s 76(1)/s 80, not the seller. Subject property-practice / topic completion-and-post-completion exist in data/taxonomy.json. Fix: qualify the penalty in option A and the reasoning as £100 where the return is delivered within three months, £200 otherwise. Law current at 2026-12-03 and today; no amendment after lawAsOf changes the 14-day period. Ran npm run q:figures: no figure-audit problems.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/76",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/80",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/86",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/87",
+    "https://www.legislation.gov.uk/ukpga/2003/14/schedule/10",
+    "https://www.legislation.gov.uk/ukpga/2019/1/section/46",
+    "https://www.gov.uk/stamp-duty-land-tax",
+    "https://www.gov.uk/guidance/sdlt-hmrc-compliance-checks"
+  ],
+  "checkedAt": "2026-12-07T06:37:25.000Z"
+}

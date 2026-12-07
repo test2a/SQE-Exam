@@ -1,0 +1,32 @@
+{
+  "questionId": "flk2-property-practice-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-67",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Date arithmetic worked myself before reading the key: effective date = completion, Friday 15 January 2027 (FA 2003 s 43/44(3): where a contract is completed without prior substantial performance the effective date is the date of completion). FA 2003 s 76(1) requires the return before the end of the period of 14 days after the effective date; HMRC manual SDLTM50100 reads this as '14 days beginning the day after the effective date'. So day 1 is Saturday 16 January 2027 and day 14 is Friday 29 January 2027 (16 Jan + 13 days = 29 Jan). The 14 days are calendar days: s 76 contains no reference to working days and no Interpretation Act business-day rule applies, so weekends count. Payment is due at the same date under s 86(1) ('not later than the filing date'). A's date limb is therefore correct, and the answer letter is right. Distractors recomputed and disposed of: B = 15 Jan + 30 days = Sunday 14 February 2027, wrong because the 30-day period was replaced by 14 days by FA 2019 s 46(2), commencement s 46(10) for effective dates on or after 1 March 2019; C = 15 Jan + 14 Monday-Friday days = Thursday 4 February 2027, wrong because the period is calendar not working days; D = 31 January 2027 is the self-assessment filing date for income tax, not an SDLT date (and in 2027 it is a Sunday), and the SDLT deadline here is 29 January; E is wrong because s 85(1) puts liability to pay on the purchaser, and s 76(1) obliges the purchaser to deliver the return - a solicitor usually acts as agent but the seller does not account for the buyer's SDLT. FAILURE, reasoningSound: option A and the reasoning both state that 'a late return attracts a 100 pound penalty' without qualification. FA 2003 Sch 10 para 3(2) (opened on legislation.gov.uk) provides a flat-rate penalty of 100 pounds ONLY if the return is delivered within three months after the filing date, and 200 pounds in any other case; para 4 adds a tax-related penalty where the return is more than twelve months late. HMRC's 'Penalties and interest on a late SDLT return' page states the same two bands. The stem expressly asks 'what happens if the firm files late' and does not state how long the delay lasts, so the unqualified 100 pound statement is wrong as a general proposition and a candidate who knows the 200 pound band can legitimately read A's penalty limb as incorrect - the reasoning teaches an incomplete rule. The interest limb is correct: s 87(1A) makes interest run from the end of the 14-day period where the return is due within 14 days, and HMRC confirms interest on any late payment. Law currency: s 76 and s 86 read as up to date to 1 December 2026 / 27 November 2026 respectively; no amendment after lawAsOf 2026-12-03 or before today changes the 14-day period or the penalty bands. Scope: data/taxonomy.json has FLK2 property-practice and the stamp-duty-land-tax and completion-and-post-completion topics, and the SRA specification covers SDLT post-completion filing. English and Welsh law only. Note for the gate: I am from the same model family as an existing reviewer on this question (verifier-68), so per AGENTS.md this review does not count toward the two-approval requirement. Suggested fix: qualify the penalty in option A and the reasoning ('100 pounds if filed within three months of the filing date, 200 pounds otherwise'), and drop the unqualified statement, then bump the revision.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/76",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/86",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/87",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/85",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/44",
+    "https://www.legislation.gov.uk/ukpga/2003/14/schedule/10",
+    "https://www.legislation.gov.uk/ukpga/2019/1/section/46",
+    "https://www.gov.uk/stamp-duty-land-tax",
+    "https://www.gov.uk/pay-stamp-duty-land-tax",
+    "https://www.gov.uk/guidance/stamp-duty-land-tax-online-and-paper-returns",
+    "https://www.gov.uk/guidance/penalties-and-interest-on-a-late-stamp-duty-land-tax-return",
+    "https://www.gov.uk/hmrc-internal-manuals/stamp-duty-land-tax-manual/sdltm50100"
+  ],
+  "checkedAt": "2026-12-07T06:43:00.000Z"
+}
