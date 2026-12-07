@@ -1,0 +1,28 @@
+{
+  "questionId": "flk2-property-practice-0004",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-70",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer before reading the key: completion Friday 15 January 2027, so the return and tax are due 14 days after the effective date, which is 29 January 2027, with a 100 pound penalty for a return filed within three months and 200 pounds thereafter. That is option A. Arithmetic checked independently: s 76(1) FA 2003 requires delivery before the end of 14 days after the effective date, and HM Revenue & Customs' own reading at SDLTM50100 is a period of 14 days beginning the day after the effective date, so day 1 is Saturday 16 January 2027 and day 14 is Friday 29 January 2027. Counting from 15 January inclusive would give Saturday 30 January, but the day-after construction is the Revenue's published view and on this stem both readings are covered because the marked option names Friday 29 January, a business day, so no weekend roll-over question arises. 16 Jan (1), 17 (2), 18 (3), 19 (4), 20 (5), 21 (6), 22 (7), 23 (8), 24 (9), 25 (10), 26 (11), 27 (12), 28 (13), 29 (14) January. Penalty: Schedule 10 paragraph 3(2)(a) is 100 pounds if the return is delivered within three months after the filing date and 3(2)(b) is 200 pounds in any other case, which is exactly what revision 2 now states, closing the revision 1 defect. Interest: section 87(1) charges interest on unpaid tax from the end of 30 days after the relevant date, and section 87(1A) brings it forward to the end of the 14 day period where the relevant date is under section 87(3)(aa), (aaa), (ab) or (c); for an ordinary completion the relevant date is the effective date under section 87(3)(c), so the reasoning's statement that interest runs on late paid tax is sound though it cites section 87 generally rather than 87(1A), which is an imprecision of citation and not an error of law. Distractors: B is thirty days, abolished by Finance Act 2019 s 46 for effective dates on or after 1 March 2019, and 15 January 2027 plus 30 days is 14 February 2027, which is also a Sunday, so the option is doubly wrong on timing; C uses the right number of days but counts working days, and 14 working days from Friday 15 January 2027 would run to Thursday 4 February 2027, which confirms the option's own figure but misstates the statutory unit, the statute counting calendar days; D substitutes the self assessment date for income tax; E is wrong because the purchaser is liable under s 76(1) and s 85, the return is required in any event at 425,000 pounds, and on the published residential rates (0 per cent to 125,000 pounds, 2 per cent to 250,000 pounds, 5 per cent to 925,000 pounds) the tax on 425,000 pounds is 2 per cent of 125,000 pounds (2,500 pounds) plus 5 per cent of 175,000 pounds (8,750 pounds), 11,250 pounds, so tax is payable and the seller does not account for the buyer's SDLT. Law currency: opened legislation.gov.uk through the text proxy because the site returns HTTP 202 with an empty body to a plain client; s 76 showed the 14 day period substituted by Finance Act 2019 s 46(2) with effect from 12 February 2019, Schedule 10 paragraph 3 showed the current 100 and 200 pound figures and was marked up to date to 7 December 2026 with no pending change to the penalties, and s 87 showed subsections (1) and (1A) in force. No amendment after lawAsOf of 2026-12-03 changes the answer. Scope: property-practice and completion-and-post-completion exist in data/taxonomy.json, SDLT on completion is within the SQE1 FLK2 Property Law and Practice specification, and the law is English. Single best answer: the stem asks one question and only A gives the 29 January 2027 date with the correctly qualified penalty; the bank's own q:figures run reports no figure-audit problems. Approved.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/76",
+    "https://www.legislation.gov.uk/ukpga/2003/14/schedule/10/paragraph/3",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/87",
+    "https://www.gov.uk/stamp-duty-land-tax",
+    "https://www.gov.uk/hmrc-internal-manuals/stamp-duty-land-tax-manual/sdltm50100",
+    "https://www.gov.uk/hmrc-internal-manuals/stamp-duty-land-tax-manual/sdltm00070",
+    "https://www.gov.uk/guidance/sdlt-hmrc-compliance-checks",
+    "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+  ],
+  "checkedAt": "2026-12-07T06:52:14.120Z"
+}
