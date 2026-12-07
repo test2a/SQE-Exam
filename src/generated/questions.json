@@ -1,7 +1,7 @@
 {
-  "bankVersion": "86a9ad379b7a",
-  "generatedAt": "2026-12-07T06:08:56.611Z",
-  "lastVerifiedAt": "2026-12-07T06:08:56.605Z",
+  "bankVersion": "3afa4ae19af1",
+  "generatedAt": "2026-12-07T06:16:33.600Z",
+  "lastVerifiedAt": "2026-12-07T06:16:33.600Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -1875,6 +1875,92 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-land-law-0003",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "leases-and-leasehold-covenants"
+      ],
+      "stem": "In 2016 a landlord granted a tenant a tenancy of office premises for a term of fifteen years at a yearly rent. The tenancy contains a tenant covenant to keep the premises in good repair, a tenant covenant not to assign without the landlord's written consent, and a landlord covenant to keep the structure and common parts in repair. The tenant has now assigned the whole of the premises to a new occupier with the landlord's written consent, and the landlord has since sold and transferred its reversion to a property company. Both assignments were registered. The assignee is refusing to carry out internal repairs and says the old tenant must pay for them, and the new landlord denies that it now owes the structural repairing obligation. What is the best advice on the position of the outgoing tenant and the new landlord?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The assignee is bound by the repairing covenant and may enforce the structural covenant, the new landlord owes that covenant, and the outgoing tenant is released on assignment."
+        },
+        {
+          "key": "B",
+          "text": "The assignee is bound by the repairing covenant, but the outgoing tenant remains liable to the landlord for any breach by the assignee because assignment does not release the original covenantor."
+        },
+        {
+          "key": "C",
+          "text": "The assignee is bound by the repairing covenant, but the new landlord cannot be sued on the structural covenant because only the original landlord can be bound by covenants given before the transfer of the reversion."
+        },
+        {
+          "key": "D",
+          "text": "The assignee is bound by the repairing covenant and the new landlord by the structural covenant, but the outgoing tenant releases itself only by applying to the landlord for a written release after the assignment."
+        },
+        {
+          "key": "E",
+          "text": "The assignee is bound by the repairing covenant and the outgoing tenant is released, but only from the date on which the landlord registers the assignment in the register of title."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The tenancy was granted in 2016, so it is a new tenancy for the purposes of the Landlord and Tenant (Covenants) Act 1995 under section 1(1) and (3), because it was granted after the Act came into force on 1 January 1996, and its covenants transmit under that Act rather than under the old rules. Section 3(1) annexes the benefit and burden of all landlord and tenant covenants to the premises and the reversion and makes them pass on assignment. Section 3(2) provides that on an assignment by the tenant the assignee becomes bound by the tenant covenants and entitled to the benefit of the landlord covenants, so the assignee is liable on the repairing covenant and may enforce the structural covenant against the reversioner. Section 3(3) provides that on an assignment by the landlord the assignee is bound by the landlord covenants, so the property company owes the structural obligation. Section 5(2) is decisive against the assignee's claim against the old tenant: a tenant that assigns the whole of the premises is released from the tenant covenants as from the assignment. Option B is the closest distractor, because it states the pre-1996 position, where the original covenantor remained liable on privity of contract; section 5 abolished that result for new tenancies.",
+      "whyWrong": {
+        "B": "Section 5(2) of the Landlord and Tenant (Covenants) Act 1995 releases a tenant that assigns the whole of the demised premises from the tenant covenants as from the assignment. The old rule preserving the original tenant's liability on privity of contract applies to tenancies granted before 1996.",
+        "C": "Section 3(1) and (3) provide that the burden of landlord covenants passes on assignment of the reversion, so the property company takes the reversion subject to the structural repairing obligation. The burden does not stay with the original landlord.",
+        "D": "Release under section 5 is automatic on assignment of the whole premises and does not depend on an application to the landlord. The release provisions requiring consent in section 8 apply to a landlord seeking release from landlord covenants, not to a tenant.",
+        "E": "Registration of the assignment in the register of title does not determine when release takes effect. Section 5(2) releases the outgoing tenant as from the assignment itself."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Landlord and Tenant (Covenants) Act 1995, s 3",
+          "url": "https://www.legislation.gov.uk/ukpga/1995/30/section/3"
+        },
+        {
+          "type": "statute",
+          "cite": "Landlord and Tenant (Covenants) Act 1995, s 5",
+          "url": "https://www.legislation.gov.uk/ukpga/1995/30/section/5"
+        },
+        {
+          "type": "statute",
+          "cite": "Landlord and Tenant (Covenants) Act 1995, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/1995/30/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 141",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/141"
+        },
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 142",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/142"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Land Law — leases and leasehold covenants: transmission of covenants on assignment",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-12",
+      "createdAt": "2026-12-04T07:59:43.000Z",
+      "verifiedAt": "2026-12-07T06:16:33.529Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-64",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-62",
+          "agent:bharatcode/glm-5.3-flash:verifier-22"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-07T06:15:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-property-practice-0001",
       "revision": 1,
       "flk": "FLK2",
@@ -1939,6 +2025,77 @@
         "disputesResolved": 0
       },
       "optionsStandard": 4
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0002",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "completion-and-post-completion"
+      ],
+      "stem": "Your firm acts for the buyer of a leasehold flat let to a tenant. Contracts were exchanged on the Standard Conditions of Sale (Fifth Edition, 2018 Revision) without amendment, with the sale subject to the existing tenancy. Completion date was Monday 2 March, a working day. The buyer's lender released the funds late and the money due on completion did not reach the seller's conveyancer until 3.40pm that day. The tenant's quarterly service charge of £1,200 falls due on 1 January, 1 April, 1 July and 1 October. The buyer telephones to ask when the contract treats completion as having taken place and how the service charge and other outgoings will be divided between the parties. What is the best advice to give the buyer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Completion is treated as taking place on Tuesday 3 March, but as the sale is not with vacant possession the apportionment runs from actual completion, so the seller bears part of Tuesday."
+        },
+        {
+          "key": "B",
+          "text": "Completion takes place when the money arrives at 3.40pm on Monday, and apportionment is made from the date of actual completion, so the seller is charged for part of Monday only."
+        },
+        {
+          "key": "C",
+          "text": "Completion is treated as taking place on Tuesday 3 March, but the seller still bears the outgoings for the whole of the Monday and the sum is apportioned from completion date."
+        },
+        {
+          "key": "D",
+          "text": "Completion is treated as taking place at midnight on Monday 2 March, and the outgoings of the property are apportioned from the date of the contract rather than from completion date."
+        },
+        {
+          "key": "E",
+          "text": "Completion is treated as taking place on Tuesday 3 March, but outgoings are apportioned from the date of exchange because the parties fixed that date when they made the contract."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Standard Condition 6.1.2 provides that if the money due on completion is received after 2.00pm, completion is treated, for the purposes only of conditions 6.3 and 7.2, as taking place on the next working day as a result of the buyer's default. Condition 6.1.3 disapplies that rule and treats the seller as in default where the buyer is held up by the seller's failure to vacate a sale with vacant possession. That cannot apply here because the flat is sold subject to an existing tenancy, so the late money is the buyer's default and completion is treated as taking place on Tuesday 3 March. Condition 6.3.2 fixes apportionment from completion date where the whole property is not sold with vacant possession. Condition 6.3.3 then assumes the seller owns the property until the end of the day from which apportionment is made, so the seller bears the whole of Monday and the buyer is charged from Tuesday, with condition 6.3.4 assuming sums accrue at an equal daily rate. Option A is the closest distractor: it reaches the right treated date but applies the vacant-possession rule and apportions from actual completion.",
+      "whyWrong": {
+        "A": "The treated completion date is right, but condition 6.3.2 apportions from the date of actual completion only where the whole property is sold with vacant possession. This sale is subject to a tenancy, so apportionment runs from completion date under condition 6.3.3.",
+        "B": "This ignores condition 6.1.2, which treats money received after 2.00pm as received on the next working day for the purposes of the apportionment and late completion conditions. The treated date, not the clock time of payment, governs.",
+        "D": "Condition 6.1.2 moves completion to the next working day, not to midnight of the original completion date, and outgoings are apportioned from completion date under condition 6.3.2, not from the date of the contract.",
+        "E": "Exchange of contracts fixes the contractual completion date but does not fix the apportionment date. Condition 6.3.2 makes that completion date, which condition 6.1.2 moves to Tuesday 3 March."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "Standard Conditions of Sale (Fifth Edition, 2018 Revision), conditions 6.1.2, 6.1.3, 6.3.2, 6.3.3 and 6.3.4 (Law Society specimen, reached from the Standard Conditions of Sale page)",
+          "url": "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale"
+        },
+        {
+          "type": "guidance",
+          "cite": "The Law Society, Standard Conditions of Sale (5th edition, 2018 revision) — overview page",
+          "url": "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice — completion, apportionments and post-completion steps",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-12",
+      "createdAt": "2026-12-04T07:59:43.000Z",
+      "verifiedAt": "2026-12-07T06:16:33.563Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-64",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-62",
+          "agent:bharatcode/glm-5.3-flash:verifier-22"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-07T06:15:20.000Z",
+        "disputesResolved": 0
+      }
     },
     {
       "schemaVersion": 1,
@@ -2212,6 +2369,82 @@
         "disputesResolved": 0
       },
       "optionsStandard": 4
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0002",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "constitution-and-formalities"
+      ],
+      "stem": "A client wishes to make a gift of 4,000 shares in an unquoted family company to his adult niece. In January he tells her the shares are hers and says he will have the transfer put through. He signs a short note recording that he has given the shares to her, but he never executes a stock transfer form and never hands the share certificate to her. The company's articles restrict transfers and require directors' approval. In June he tells the niece he has changed his mind and the gift is withdrawn. She has paid nothing for the shares and has not acted to her detriment in reliance on his promise. She wants to know whether she can compel him to complete the gift, and whether his signed note makes any difference. What is the best advice on her position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She can compel the transfer, because his signed note is a written disposition of an equitable interest that satisfies section 53(1)(c) of the Law of Property Act 1925."
+        },
+        {
+          "key": "B",
+          "text": "She can compel the transfer, because the signed note shows a clear intention to give her the beneficial interest, and equity enforces such an intention against a donor who later changes his mind."
+        },
+        {
+          "key": "C",
+          "text": "She can compel the transfer, because he did everything necessary on his part short of the company's registration, so the gift is already complete in equity under the Re Rose principle and cannot be withdrawn."
+        },
+        {
+          "key": "D",
+          "text": "She cannot compel the transfer, because a gift of shares is void unless made by deed, and a signed note recorded on plain paper is not a deed."
+        },
+        {
+          "key": "E",
+          "text": "She cannot compel the transfer, because equity will not perfect an imperfect gift by treating his intended transfer as a declaration of trust."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Shares are personal property, so section 53(1)(b) of the Law of Property Act 1925, which requires a declaration of trust of land to be evidenced in writing, has no application, and section 53(1)(c), which requires writing for a disposition of a subsisting equitable interest, is not engaged because the niece claims under a new gift rather than dealing with an existing beneficial interest. The question is therefore one of constitution. In Milroy v Lord (1862) 45 ER 1185 Turner LJ held that the settlor must have done everything necessary, according to the nature of the property, to transfer it and render the settlement binding, and that equity will not perfect an imperfect gift or give effect to an intended transfer by treating it as a declaration of trust. That is decisive here: the client intended an outright transfer, never executed a stock transfer form and never delivered the certificate, so the effective step remained in his own hands. The signed note does not help the niece, because it records the intended transfer rather than declaring that the client himself holds the shares on trust, and equity will not convert a failed transfer into a declaration. Option C is the closest distractor: the Re Rose exception in [1952] 1 All ER 1217 applies only where the donor has executed and delivered the appropriate transfer so that nothing further remains within his power.",
+      "whyWrong": {
+        "A": "Section 53(1)(c) applies to a disposition of an equitable interest that already subsists, such as a sale of a beneficial interest. It does not validate an initial gift, and the niece had no existing equitable interest to dispose of or receive under it.",
+        "B": "An intention to make a gift is not enough. Equity will not assist a volunteer, so a clear intention to give remains unenforceable until the gift is properly constituted by the transfer or other step the property requires.",
+        "C": "The Re Rose principle requires the donor to have executed the appropriate transfer and delivered it so that nothing remains in his power but the third party's registration. This client never executed a stock transfer form or delivered the certificate, so the exception cannot apply.",
+        "D": "A deed is not required to give shares. Transfers of shares are effected by a stock transfer form and registration, and the reason this gift fails is that the transfer was never executed and delivered, not that no deed was used."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 53(1)(b) and s 53(1)(c)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/53"
+        },
+        {
+          "type": "case",
+          "cite": "Milroy v Lord (1862) 4 De GF & J 264; 45 ER 1185",
+          "url": "https://vlex.co.uk/vid/milroy-v-lord-806237233"
+        },
+        {
+          "type": "case",
+          "cite": "Re Rose, Rose v Inland Revenue Commissioners [1952] 1 All ER 1217, CA",
+          "url": "https://www.ato.gov.au/law/view/document?DocID=JUD%2F%2A1952%2A1AllER1217%2F00003"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Trusts — constitution of trusts and formalities; equity will not assist a volunteer",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-12",
+      "createdAt": "2026-12-04T07:59:43.000Z",
+      "verifiedAt": "2026-12-07T06:16:33.600Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-64",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-62",
+          "agent:bharatcode/glm-5.3-flash:verifier-22"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-07T06:15:40.000Z",
+        "disputesResolved": 0
+      }
     },
     {
       "schemaVersion": 1,

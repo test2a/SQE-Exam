@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-trusts-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-64",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided E from the stem before reading the key. Opened LPA 1925 s 53 on legislation.gov.uk through r.jina.ai (title 'Law of Property Act 1925'; latest available text). s 53(1)(b) requires writing only for a declaration of trust respecting land or an interest in land, so it is irrelevant to shares. s 53(1)(c) requires writing for a 'disposition of an equitable interest or trust subsisting at the time of the disposition'; it is not engaged because this is an outright gift of the whole legal and beneficial interest, not a dealing with an existing beneficial interest, so A fails in principle. For the cases I opened the full judgment in Pennington v Waine [2002] EWCA Civ 227 (CA, 4 March 2002) as a PDF copy of the text, because bailii.org returned a bot challenge. At [19] the court sets out Turner LJ's dictum in Milroy v Lord (1862) 4 De GF & J 264; 45 ER 1185 verbatim: the settlor 'must have done everything which, according to the nature of the property comprised in the settlement, was necessary to be done in order to transfer the property and render the settlement binding upon him'; 'there is no equity in this Court to perfect an imperfect gift'; and where the intended mode is transfer 'the Court will not hold the intended transfer to operate as a declaration of trust'. At [22] Richards v Delbridge is summarised: 'for a man to make himself a trustee, he must express an intention to become a trustee'. At [26]-[27] both Re Rose decisions are set out, Re Rose, Midland Bank v Rose [1949] Ch 78 and Re Rose, Rose v IRC [1952] Ch 499: the donor had executed a transfer in the company's form and delivered it with the certificate, so that only the directors' discretionary registration remained. I also opened the vLex report of Milroy v Lord, whose headnote records that the disposition failed 'as being an imperfect voluntary gift'. Applied here: no stock transfer form was executed, no certificate delivered and no board approval sought, so nothing passed at law or in equity; the signed note records an intended outright transfer and, on Richards v Delbridge, is not a declaration of trust. C fails the Re Rose test because nothing was executed and delivered; B fails because a clear intention to give is not enough and equity will not assist a volunteer; D fails because shares are transferred by instrument of transfer and registration, not by deed. E is therefore right. I checked whether Pennington v Waine creates a second answer and it does not: there the donor had executed the share transfer form and placed it with the company's auditor, and the donee had agreed to become a director in reliance, so it was unconscionable to resile. The stem expressly negates reliance and detriment and there is no executed instrument, so the unconscionability route is closed. Law current: s 53 is unamended in the relevant respects; Milroy v Lord and Re Rose have not been overruled, and Pennington, doubted in later cases but not overruled, does not apply on these facts. I could not open the ato.gov.au URL given in the authorities (HTTP 403), so I verified Re Rose from the Court of Appeal's account at [26]-[27] of Pennington rather than that link; the question cites [1952] 1 All ER 1217 and the judgment cites [1952] Ch 499, the same decision. Spec: taxonomy FLK2 trusts topic constitution-and-formalities matches, and constitution of trusts and equity's refusal to assist a volunteer are within the SQE1 Trusts specification.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/53",
+    "https://www.trusts.it/admincp/UploadedPDF/201104211048250.jEngPennington%20%5B2002%5D%20EWCA%20Civ%20227.pdf",
+    "https://vlex.co.uk/vid/milroy-v-lord-806237233"
+  ],
+  "checkedAt": "2026-12-07T06:15:40.000Z"
+}
