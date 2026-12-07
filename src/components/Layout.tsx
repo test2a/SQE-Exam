@@ -42,7 +42,7 @@ export function Layout({
   const themeLabel = theme === 'system' ? 'Auto' : theme === 'light' ? 'Light' : 'Dark'
 
   return (
-    <div className="app-shell">
+    <div className={active === 'quiz' ? 'app-shell quiz-mode' : 'app-shell'}>
       <a className="skip-link" href="#main">
         Skip to content
       </a>

@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { simulatorQuestion } from '../lib/simulatorQuestions'
 import './clientAccount.css'
 
 const RULE_URL = 'https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/'
@@ -115,13 +116,6 @@ interface Draft {
   delivered: boolean
 }
 
-interface QuestionData {
-  options: Array<{ key: string; text: string }>
-  answer: string
-  reasoning: string
-  whyWrong: Record<string, string>
-}
-
 interface Expected {
   ledgers: Record<string, { client: Pence; business: Pence }>
   bank: Record<BankId, Pence>
@@ -136,10 +130,12 @@ interface ScenarioDef {
   facts: string
   setup: Setup
   ledgers: ClientLedger[]
+  openingClient?: Array<{ ledgerId: string; amount: Pence }>
   openingBusiness: Pence
   tasks: Array<{ id: string; label: string }>
-  question?: QuestionData
+  questionId?: string
   expected?: Expected
+  expectedNote?: string
 }
 
 interface CheckResult {
@@ -177,7 +173,7 @@ const SCENARIOS: ScenarioDef[] = [
     area: 'Divorce and financial settlement',
     minutes: 15,
     facts:
-      'You act for a client in a divorce and financial settlement. On Monday the firm receives two payments. First, a cheque for £3,000 from the client, described on the payment slip as an advance against the firm’s future costs and against the court fee, which the firm will pay on her behalf and for which the firm will be liable to the court. Second, a cheque for £175 from her brother, with written instructions asking the firm to hold it as a stakeholder until the financial settlement is concluded. The firm does not presently operate a client account and holds no other client money. A partner tells you the two payments are treated the same way because both are held for someone other than the firm.',
+      'Divorce and financial settlement. The firm has no client account and holds no other client money. The question sets out the two payments the firm receives on Monday. Post each one to the right ledger, check the client account details, then answer the question.',
     setup: BASE_SETUP,
     ledgers: [
       { id: 'cl-client', kind: 'client', name: 'Client', matter: 'Divorce and financial settlement' },
@@ -190,34 +186,7 @@ const SCENARIOS: ScenarioDef[] = [
       { id: 'post-stakeholder', label: 'Post the brother’s £175 to a stakeholder ledger' },
       { id: 'answer', label: 'Answer the question' },
     ],
-    question: {
-      options: [
-        {
-          key: 'A',
-          text: 'The 3,000 pounds may be held outside a client account under the exemption for fees and disbursements received before a bill, provided the client was informed in advance where and how it would be held, and the brother’s money may be dealt with on the same footing.',
-        },
-        {
-          key: 'B',
-          text: 'Neither sum is client money, because the firm is entitled to retain the costs advance as its own money on receipt and the brother’s payment is owed to a third party who is not the firm’s client.',
-        },
-        {
-          key: 'C',
-          text: 'Both sums must be paid promptly into a client account, unless the firm agrees an alternative arrangement in writing with the client or the third party for whom the money is held.',
-        },
-        {
-          key: 'D',
-          text: 'Both sums may be paid into the firm’s business account because the firm holds no other client money, so the requirement to keep client money separate from the firm’s own money does not yet apply.',
-        },
-      ],
-      answer: 'C',
-      reasoning:
-        'The £3,000 is client money under rule 2.1(d): fees and an unpaid disbursement received before a bill. The £175 is client money under rule 2.1(b): money held as a stakeholder in relation to regulated services. Rule 2.2 is not a free-standing permission to keep fees in the business account. It applies only where the only client money is within 2.1(d). The stakeholder money defeats that condition for the whole holding. No 2.3(c) written alternative is in the facts, so both sums must be paid promptly into a client account. The firm must open one complying with rules 3.1 and 3.2.',
-      whyWrong: {
-        A: 'Rule 2.2 applies only where the only client money is within rule 2.1(d). Once the firm also holds the brother’s rule 2.1(b) stakeholder money, the exemption is unavailable for the whole holding.',
-        B: 'Rule 2.1(d) treats fees and unpaid disbursements received before a bill as client money, and rule 2.1(b) treats stakeholder money as client money. Neither sum is the firm’s own money.',
-        D: 'Rule 4.1 requires client money to be kept separate from the firm’s money. Holding no other client money does not license paying client money into a business account, and rule 2.3 requires prompt payment into a client account.',
-      },
-    },
+    questionId: 'flk2-solicitors-accounts-0001',
     expected: {
       ledgers: {
         'cl-client': { client: 300000, business: 0 },
@@ -226,6 +195,97 @@ const SCENARIOS: ScenarioDef[] = [
       bank: { client: 317500, business: 1000000 },
       office: { opening: -1000000, 'profit-costs': 0, 'vat-input': 0, 'vat-output': 0, suspense: 0 },
     },
+    expectedNote:
+      'Worked result: client bank £3,175.00 = £3,000.00 held on the client’s ledger + £175.00 held on the brother’s stakeholder ledger. Opening business cash is £10,000.00; the client bank starts at zero.',
+  },
+  {
+    id: 'q0008',
+    title: 'Interest on client money',
+    area: 'Wills and administration of estates — probate',
+    minutes: 15,
+    facts:
+      'Probate. The firm holds £40,000 for the estate of Mr J Cole for 90 days under a written interest policy of 2% a year on money held for more than 30 days. Post the sale proceeds into the client account, post the interest due on the estate’s ledger, then answer the question. The 2% rate and the 30-day trigger are the firm’s written policy under rules 7.1 and 7.2, not SRA rates.',
+    setup: BASE_SETUP,
+    ledgers: [
+      { id: 'cl-estate', kind: 'client', name: 'Estate of Mr J Cole', matter: 'Probate — sale of the deceased’s flat' },
+    ],
+    openingBusiness: 1000000,
+    tasks: [
+      { id: 'post-receipt-estate', label: 'Post the £40,000 sale proceeds into the client account' },
+      { id: 'post-interest', label: 'Post £197.26 interest to the estate ledger' },
+      { id: 'answer', label: 'Answer the question' },
+    ],
+    questionId: 'flk2-solicitors-accounts-0008',
+    expected: {
+      ledgers: {
+        'cl-estate': { client: 4019726, business: 0 },
+      },
+      bank: { client: 4019726, business: 1000000 },
+      office: { opening: -1000000, 'profit-costs': 0, 'vat-input': 0, 'vat-output': 0, suspense: 0 },
+    },
+    expectedNote:
+      'Worked result: client bank £40,197.26 = £40,000.00 capital + £197.26 interest on the estate’s ledger. Interest is £40,000 × 2% × 90/365 = £800 × 90/365 = £197.26 (half-up to the penny). This simulator has no separate interest transaction type, so the interest journal (Dr client cash, Cr client ledger — client side) is posted as a client-account receipt; the interest check (R09) stays not applicable.',
+  },
+  {
+    id: 'q0009',
+    title: 'Shortfall between two clients',
+    area: 'Property law and practice — two client matters',
+    minutes: 18,
+    facts:
+      'Two client matters. £5,000 is held for Client A’s purchase and £9,000 for Client B’s divorce. A bill of £7,200 has been delivered to Client A, whose matter has not completed. Post the bill, then post the transfer the cashier made, and read rule 5.3.',
+    setup: BASE_SETUP,
+    ledgers: [
+      { id: 'cl-a', kind: 'client', name: 'Client A', matter: 'Purchase — money held on account' },
+      { id: 'cl-b', kind: 'client', name: 'Client B', matter: 'Divorce' },
+    ],
+    openingClient: [
+      { ledgerId: 'cl-a', amount: 500000 },
+      { ledgerId: 'cl-b', amount: 900000 },
+    ],
+    openingBusiness: 1000000,
+    tasks: [
+      { id: 'post-bill', label: 'Deliver a bill to Client A for £6,000 plus VAT of £1,200' },
+      { id: 'post-transfer', label: 'Transfer £7,200 from Client A to the business account' },
+      { id: 'answer', label: 'Answer the question' },
+    ],
+    questionId: 'flk2-solicitors-accounts-0009',
+    expected: {
+      ledgers: {
+        'cl-a': { client: -220000, business: 0 },
+        'cl-b': { client: 900000, business: 0 },
+      },
+      bank: { client: 680000, business: 1720000 },
+      office: { opening: -1000000, 'profit-costs': -600000, 'vat-input': 0, 'vat-output': -120000, suspense: 0 },
+    },
+    expectedNote:
+      'Worked result after the bill and the £7,200.00 transfer: Client A’s client side is £5,000.00 − £7,200.00 = −£2,200.00 (a £2,200.00 debit), Client B is untouched at £9,000.00, and the client bank falls from £14,000.00 to £6,800.00. That £2,200.00 is the rule 5.3 shortfall taken from Client B’s money.',
+  },
+  {
+    id: 'q0007',
+    title: 'Mixed payment',
+    area: 'Property law and practice — conveyancing',
+    minutes: 15,
+    facts:
+      'Conveyancing. One cheque for £6,000 covers a bill delivered last week and an advance for a court fee the firm will pay. The clerk has paid the whole cheque into the business account. Post the receipt as the clerk did, then read rules 4.1 and 4.2 in the rules panel.',
+    setup: BASE_SETUP,
+    ledgers: [
+      { id: 'cl-client', kind: 'client', name: 'Client', matter: 'Conveyancing' },
+    ],
+    openingBusiness: 1000000,
+    tasks: [
+      { id: 'post-receipt-mixed', label: 'Post the £6,000 cheque into the business account as the clerk did' },
+      { id: 'answer', label: 'Answer the question' },
+    ],
+    questionId: 'flk2-solicitors-accounts-0007',
+    expected: {
+      ledgers: {
+        'cl-client': { client: 600000, business: 0 },
+      },
+      bank: { client: 0, business: 1600000 },
+      office: { opening: -1000000, 'profit-costs': 0, 'vat-input': 0, 'vat-output': 0, suspense: 0 },
+    },
+    expectedNote:
+      'Worked result of reproducing the clerk’s entry, including the breach: the whole £6,000.00 is classified as client money under rule 2.1(a) and paid into the business account, so the client ledger shows £6,000.00 on the client side while the client bank holds £0.00 and the business bank rises from £10,000.00 to £16,000.00. Rules 4.1 and 4.2 fail. The correct treatment is a split receipt: £3,500.00 to the business account and £2,500.00 to the client account.',
   },
   {
     id: 'free',
@@ -291,13 +351,22 @@ function createState(scenario: ScenarioDef): SimState {
       { id: 'p-0001-2', txId: opening.id, date: opening.date, narrative: opening.narrative, account: { type: 'office-ledger', officeId: 'opening' }, side: 'credit', amount: scenario.openingBusiness },
     )
   }
+  let openingClient = 0
+  for (const [index, balance] of (scenario.openingClient ?? []).entries()) {
+    if (balance.amount <= 0) continue
+    openingClient += balance.amount
+    postings.push(
+      { id: `p-0001-l${index + 1}-1`, txId: opening.id, date: opening.date, narrative: opening.narrative, account: { type: 'bank', bankAccountId: 'client' }, side: 'debit', amount: balance.amount },
+      { id: `p-0001-l${index + 1}-2`, txId: opening.id, date: opening.date, narrative: opening.narrative, account: { type: 'client-ledger', ledgerId: balance.ledgerId, column: 'client' }, side: 'credit', amount: balance.amount },
+    )
+  }
   return {
     setup: { ...scenario.setup },
     ledgers: scenario.ledgers.map((ledger) => ({ ...ledger })),
     bills: [],
     postings,
     transactions: [opening],
-    openingClient: 0,
+    openingClient,
     openingBusiness: scenario.openingBusiness,
     counter: 2,
   }
@@ -365,6 +434,18 @@ function everClientDebit(state: SimState, ledgerId: string): boolean {
     if (balance < 0) return true
   }
   return false
+}
+
+function clientShortfall(state: SimState, ledgerId: string): Pence {
+  let balance = 0
+  let lowest = 0
+  for (const posting of state.postings) {
+    const account = posting.account
+    if (account.type !== 'client-ledger' || account.ledgerId !== ledgerId || account.column !== 'client') continue
+    balance += posting.side === 'credit' ? posting.amount : -posting.amount
+    if (balance < lowest) lowest = balance
+  }
+  return -lowest
 }
 
 interface LedgerRow {
@@ -659,10 +740,11 @@ function evaluate(state: SimState): CheckResult[] {
       : 'Every client-account withdrawal has an authoriser and time recorded.')
 
   const shortLedger = overdrawn[0]
+  const shortfall = shortLedger ? clientShortfall(state, shortLedger.id) : 0
   add('R07', 'Withdrawals and costs', '5.3', 'Sufficient funds held for that client',
     shortLedger || clientBank < 0 ? 'fail' : 'pass', shortLedger || clientBank < 0 ? 'breach' : 'none',
     shortLedger
-      ? `There is not enough money held for ${shortLedger.name}. Rule 5.3 prohibits withdrawing more than is held for that specific client or third party. Pay from the business account and bill the client, ask the client to top up, or reduce the payment.`
+      ? `There is not enough money held for ${shortLedger.name}: the client side is ${formatPence(shortfall)} short. Rule 5.3 prohibits withdrawing more than is held for that specific client or third party. Pay from the business account and bill the client, ask the client to top up, or reduce the payment.`
       : clientBank < 0
         ? 'The client bank account is overdrawn. Rule 5.3 prohibits using one client’s money for another. Replace the shortfall immediately under rule 6.1.'
         : 'Every client ledger has enough money for the withdrawals posted and the client bank account is not overdrawn.')
@@ -673,7 +755,7 @@ function evaluate(state: SimState): CheckResult[] {
 
   add('R09', 'Interest and residual', '7.1, 7.2', 'Fair sum of interest on client money',
     'na', 'none',
-    'No interest calculation has been posted. Rule 7.1 requires a fair sum of interest on client money held. Rule 7.2 permits a different written arrangement only with sufficient information for informed consent. Any rate shown in a scenario is a firm or scenario assumption, not an SRA rate.')
+    'This simulator does not calculate or check interest. Rule 7.1 requires a fair sum of interest on client money held, and rule 7.2 permits a different written arrangement only with sufficient information for informed consent. Any rate or holding period shown in a scenario is a firm or scenario assumption, not an SRA rate.')
 
   const name = state.setup.clientName.trim()
   const nameOk = name.toLowerCase().includes(state.setup.firmName.trim().toLowerCase()) && /(^|\s)client(\s|$)/i.test(name)
@@ -698,11 +780,12 @@ function evaluate(state: SimState): CheckResult[] {
       ? 'The client cash book agrees with the total of the client ledger credit balances. Rule 8.3 requires this reconciliation at least every five weeks, signed off by the COFA or a manager.'
       : `The client bank and ledger totals differ by ${formatPence(Math.abs(difference))}. Rule 8.3 requires the statement balance, cash book balance and client ledger total to be reconciled at least every five weeks and signed off by the COFA or a manager. Investigate and resolve the difference before sign-off.`)
 
+  const coverShortfall = creditTotal - clientBank
   add('R23', 'Records, accounts and reconciliation', '5.3, 8.3', 'Client bank covers all client ledger balances',
     clientBank < 0 || clientBank < creditTotal ? 'fail' : 'pass',
     clientBank < 0 || clientBank < creditTotal ? 'breach' : 'none',
     clientBank < 0 || clientBank < creditTotal
-      ? 'The client bank account is overdrawn, or holds less than the total client ledger credit balances. Rule 5.3 prohibits using one client’s money for another. Investigate and replace the shortfall immediately under rule 6.1.'
+      ? `The client bank account is overdrawn, or holds ${formatPence(coverShortfall)} less than the total client ledger credit balances. Rule 5.3 prohibits using one client’s money for another. Investigate and replace the shortfall immediately under rule 6.1.`
       : 'The client bank balance covers the total of the client ledger credit balances.')
 
   add('R18', 'Breach and period end', '12.1, 12.2', 'Accountant’s report at period end',
@@ -778,6 +861,7 @@ export function ClientAccountSim() {
 
   const checks = useMemo(() => evaluate(state), [state])
   const preview = useMemo(() => buildEntry(entryType, draft, state, 'preview'), [entryType, draft, state])
+  const question = simulatorQuestion(scenario.questionId)
   const fails = checks.filter((check) => check.status === 'fail')
   const breaches = fails.filter((check) => check.severity === 'breach')
   const warnings = fails.filter((check) => check.severity === 'warning')
@@ -845,10 +929,17 @@ export function ClientAccountSim() {
   }
 
   function taskDone(id: string): boolean {
+    const receiptTo = (ledgerId: string, amount: Pence) =>
+      state.transactions.some((tx) => tx.meta.kind === 'receipt' && tx.meta.ledgerId === ledgerId && txAmount(tx) === amount)
     if (id === 'answer') return answerChecked
     if (id === 'open-account') return checks.find((check) => check.id === 'R12')?.status === 'pass'
-    if (id === 'post-fees') return state.transactions.some((tx) => tx.meta.kind === 'receipt' && tx.meta.ledgerId === 'cl-client' && txAmount(tx) === 300000)
-    if (id === 'post-stakeholder') return state.transactions.some((tx) => tx.meta.kind === 'receipt' && tx.meta.ledgerId === 'cl-brother' && txAmount(tx) === 17500)
+    if (id === 'post-fees') return receiptTo('cl-client', 300000)
+    if (id === 'post-stakeholder') return receiptTo('cl-brother', 17500)
+    if (id === 'post-receipt-estate') return receiptTo('cl-estate', 4000000)
+    if (id === 'post-interest') return receiptTo('cl-estate', 19726)
+    if (id === 'post-bill') return state.bills.some((bill) => bill.ledgerId === 'cl-a' && bill.total === 720000 && bill.delivered)
+    if (id === 'post-transfer') return state.transactions.some((tx) => tx.meta.kind === 'client-to-business' && tx.meta.ledgerId === 'cl-a' && txAmount(tx) === 720000)
+    if (id === 'post-receipt-mixed') return state.transactions.some((tx) => tx.meta.kind === 'receipt' && tx.meta.bankId === 'business' && txAmount(tx) === 600000)
     if (id === 'post-receipt') return state.transactions.some((tx) => tx.meta.kind === 'receipt')
     if (id === 'deliver-bill') return state.bills.some((bill) => bill.delivered)
     if (id === 'bill-transfer') return state.transactions.some((tx) => tx.meta.kind === 'client-to-business')
@@ -963,12 +1054,19 @@ export function ClientAccountSim() {
               ))}
             </ul>
           </div>
-          {scenario.question && (
+          {question && (
             <div className="ca-question">
               <h3>Question</h3>
+              <p className="ca-qmeta">
+                <span className={`sim-badge ${question.verified ? 'good' : 'warn'}`}>
+                  {question.verified ? 'From the verified bank' : 'In review — not yet in the question bank'}
+                </span>
+                <span>{question.id} · law as at {question.lawAsOf}</span>
+              </p>
+              <p className="ca-question-stem">{question.stem}</p>
               <fieldset className="ca-choice">
                 <legend className="sim-note">Choose one option. The key and reasoning stay hidden until you check your answer.</legend>
-                {scenario.question.options.map((option) => (
+                {question.options.map((option) => (
                   <label key={option.key}>
                     <input
                       type="radio"
@@ -985,19 +1083,22 @@ export function ClientAccountSim() {
                 <button type="button" className="sim-button primary" disabled={!answerChoice} onClick={() => setAnswerChecked(true)}>Check answer</button>
               ) : (
                 <div className="ca-answer" aria-live="polite">
-                  <p><strong>{answerChoice === scenario.question.answer ? 'Correct.' : `Not quite. The approved answer is ${scenario.question.answer}.`}</strong></p>
-                  <p>{scenario.question.reasoning}</p>
-                  {Object.entries(scenario.question.whyWrong).map(([key, text]) => (
+                  <p><strong>{answerChoice === question.answer ? 'Correct.' : `Not quite. The approved answer is ${question.answer}.`}</strong></p>
+                  <p>{question.reasoning}</p>
+                  {Object.entries(question.whyWrong).map(([key, text]) => (
                     <p key={key}><strong>Why {key} is wrong:</strong> {text}</p>
                   ))}
                 </div>
               )}
             </div>
           )}
+          {scenario.questionId && !question && (
+            <p className="sim-note">The question for this scenario is not in this build. Run the data build and reload.</p>
+          )}
           {scenario.expected && (
             <details className="ca-expected">
               <summary>Expected ledgers and comparison</summary>
-              <p className="sim-note">Expected result for scenario 1, from the verified Q0001 worked answer. Opening business cash is £10,000; the client bank starts at zero.</p>
+              <p className="sim-note">{scenario.expectedNote ?? 'Expected result for the worked answer. Opening business cash is £10,000.00; the client bank starts at whatever the scenario holds.'}</p>
               <div className="sim-scroll">
                 <table className="sim-table">
                   <thead><tr><th>Item</th><th className="num">Expected</th><th className="num">Current</th><th>Result</th></tr></thead>

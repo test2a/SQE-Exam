@@ -1,11 +1,12 @@
 import { useMemo, useState } from 'react'
+import { simulatorQuestion } from '../lib/simulatorQuestions'
 import './incomeTax.css'
 
 type Pence = number
 type IncomeType = 'non-savings' | 'savings' | 'dividend'
 type Band = 'basic' | 'higher' | 'additional'
 type NilKind = 'starting' | 'psa' | 'dividend'
-type ScenarioId = 'blank' | 'a' | 'b' | 'c'
+type ScenarioId = 'blank' | 'a' | 'b' | 'c' | 'd' | 'e'
 type FieldKey = keyof InputStrings
 
 interface InputStrings {
@@ -157,9 +158,15 @@ const RATES = {
 
 const GBP = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP' })
 const PCT = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 3 })
+const LAW_DATE = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 
 function formatPence(pence: Pence): string {
   return GBP.format(pence / 100)
+}
+
+function formatLawDate(iso: string): string {
+  const date = new Date(`${iso}T00:00:00Z`)
+  return Number.isNaN(date.getTime()) ? iso : LAW_DATE.format(date)
 }
 
 function formatSigned(pence: Pence): string {
@@ -490,13 +497,9 @@ interface Scenario {
     class4: Pence
     total: Pence
   }
-  question?: {
-    stem: string
-    options: Array<{ key: string; text: string }>
-    answer: string
-    reasoning: string
-    whyWrong: Record<string, string>
-  }
+  /** The bank question this scenario practises. The text is never copied here: it is resolved
+   *  from the same build the quiz reads, so the scenario and the bank cannot disagree. */
+  questionId: string
 }
 
 const BLANK_INPUTS: InputStrings = { tradingProfit: '', employment: '', savings: '', dividends: '', pension: '', giftAid: '' }
@@ -509,25 +512,7 @@ const SCENARIOS: Scenario[] = [
       'Amara is a sole trader. Her accounts for the year to 5 April 2027 show turnover of £84,000 and allowable expenses of £24,000. She bought equipment qualifying for capital allowances of £0 (it was fully expensed). She has no other income, no pension contributions and makes no Gift Aid donations. She claims expenses, not the trading allowance. Trading profit is therefore £84,000 − £24,000 = £60,000. England and Wales, 2026/27.',
     inputs: { ...BLANK_INPUTS, tradingProfit: '60000' },
     expected: { totalIncome: 6000000, personalAllowance: 1257000, taxableIncome: 4743000, incomeTax: 1143200, class1: 0, class4: 245660, total: 1388860 },
-    question: {
-      stem: 'What is Amara’s income tax liability for 2026/27?',
-      options: [
-        { key: 'A', text: '£7,540.00' },
-        { key: 'B', text: '£11,432.00' },
-        { key: 'C', text: '£13,888.60' },
-        { key: 'D', text: '£18,972.00' },
-        { key: 'E', text: '£20,786.00' },
-      ],
-      answer: 'B',
-      reasoning:
-        'Trading profit is £84,000 − £24,000 = £60,000. Taxable income is £60,000 − £12,570 = £47,430. The basic band takes £37,700 at 20% = £7,540.00. The remaining £9,730 is taxed at the higher rate of 40% = £3,892.00. Income tax is therefore £11,432.00. Class 4 NIC of £2,456.60 is separate and is not part of the income tax liability.',
-      whyWrong: {
-        A: '£7,540.00 is the tax on the basic band only. It ignores the £9,730 that falls into the higher band.',
-        C: '£13,888.60 is income tax plus Class 4 NIC. The question asks for income tax alone.',
-        D: '£18,972.00 applies 40% to the whole of the £47,430 instead of slicing the basic and higher bands.',
-        E: '£20,786.00 applies 40% to the whole taxable income and then adds NIC. Both steps are wrong.',
-      },
-    },
+    questionId: 'flk1-business-law-and-practice-0002',
   },
   {
     id: 'b',
@@ -536,6 +521,7 @@ const SCENARIOS: Scenario[] = [
       'Ben is a director and employee of a trading company. He is paid a salary of £45,000 and receives dividends of £40,000 in 2026/27. He has no savings income, no pension contributions and makes no Gift Aid donations. The salary is employment income and is charged to Class 1 NIC. The dividends are the top slice of income, charged at dividend rates, and attract no NIC. England and Wales, 2026/27.',
     inputs: { ...BLANK_INPUTS, employment: '45000', dividends: '40000' },
     expected: { totalIncome: 8500000, personalAllowance: 1257000, taxableIncome: 7243000, incomeTax: 1941476, class1: 259440, class4: 0, total: 2200916 },
+    questionId: 'flk1-business-law-and-practice-0004',
   },
   {
     id: 'c',
@@ -544,6 +530,25 @@ const SCENARIOS: Scenario[] = [
       'Cleo is a sole trader with trading profit of £110,000. She has no other income and no reliefs. Her adjusted net income is therefore £110,000, inside the £100,000 to £125,140 taper zone. The personal allowance is reduced by £1 for every £2 above £100,000. England and Wales, 2026/27.',
     inputs: { ...BLANK_INPUTS, tradingProfit: '110000' },
     expected: { totalIncome: 11000000, personalAllowance: 757000, taxableIncome: 10243000, incomeTax: 3343200, class1: 0, class4: 345660, total: 3688860 },
+    questionId: 'flk1-business-law-and-practice-0003',
+  },
+  {
+    id: 'd',
+    title: 'Scenario D — savings and the personal savings allowance',
+    facts:
+      'Dara is employed on a salary of £30,000 and also receives £3,000 of non-ISA savings interest. She has no other income, no pension contributions and makes no Gift Aid donations. Adjusted net income is £33,000, so the personal allowance is not tapered. Savings income is taxed after non-savings income, so the basic-rate personal savings allowance of £1,000 is available, and the £3,000 of interest therefore uses £1,000 at 0% and £2,000 at 20%. Interest and salary both sit inside the basic band. England and Wales, 2026/27.',
+    inputs: { ...BLANK_INPUTS, employment: '30000', savings: '3000' },
+    expected: { totalIncome: 3300000, personalAllowance: 1257000, taxableIncome: 2043000, incomeTax: 388600, class1: 139440, class4: 0, total: 528040 },
+    questionId: 'flk1-business-law-and-practice-0006',
+  },
+  {
+    id: 'e',
+    title: 'Scenario E — Gift Aid and the extended bands',
+    facts:
+      'Cleo is a sole trader with trading profit of £110,000 and makes a Gift Aid donation of £2,000 net. She has no other income, no pension contributions and claims no reliefs. The donation is grossed up to £2,500. It is not deducted from total income: it reduces adjusted net income to £107,500, which cuts the personal allowance to £8,820, and it extends both the basic and higher rate limits by £2,500. England and Wales, 2026/27.',
+    inputs: { ...BLANK_INPUTS, tradingProfit: '110000', giftAid: '2000' },
+    expected: { totalIncome: 11000000, personalAllowance: 882000, taxableIncome: 10118000, incomeTax: 3243200, class1: 0, class4: 345660, total: 3588860 },
+    questionId: 'flk1-business-law-and-practice-0005',
   },
 ]
 
@@ -682,6 +687,7 @@ export function IncomeTaxSim() {
   const ledger = useMemo(() => buildLedger(calc), [calc])
   const marginal = useMemo(() => buildMarginal(calc), [calc])
   const scenario = SCENARIOS.find((item) => item.id === scenarioId)
+  const question = scenario ? simulatorQuestion(scenario.questionId) : undefined
   const stages = [...new Set(ledger.map((line) => line.stage))]
   const bands: Band[] = ['basic', 'higher', 'additional']
   const errorCount = Object.keys(parsed.errors).length
@@ -760,13 +766,19 @@ export function IncomeTaxSim() {
                 <h3>{scenario.title}</h3>
                 <p>{scenario.facts}</p>
                 <p className="sim-cite">Law as at {CHECKED_LABEL}. England and Wales, 2026/27.</p>
-                {scenario.question && (
+                {scenario && question && (
                   <div className="it-question">
-                    <p className="it-question-label">Practice question — not a bank question</p>
-                    <p><strong>{scenario.question.stem}</strong></p>
+                    <div className="it-question-head">
+                      <p className="it-question-label">Practice question</p>
+                      <span className={`sim-badge it-question-badge ${question.verified ? 'good' : 'warn'}`}>
+                        {question.verified ? 'From the verified bank' : 'In review — not yet in the question bank'}
+                      </span>
+                    </div>
+                    <p className="it-question-meta">{question.id} · law as at {formatLawDate(question.lawAsOf)}</p>
+                    <p><strong>{question.stem}</strong></p>
                     <fieldset className="it-choice">
                       <legend className="it-sr-only">Choose one answer</legend>
-                      {scenario.question.options.map((option) => (
+                      {question.options.map((option) => (
                         <label key={option.key}>
                           <input
                             type="radio"
@@ -783,14 +795,19 @@ export function IncomeTaxSim() {
                       <button type="button" className="sim-button primary" disabled={!answerChoice} onClick={() => setAnswerChecked(true)}>Check answer</button>
                     ) : (
                       <div className="it-answer" aria-live="polite">
-                        <p><strong>{answerChoice === scenario.question.answer ? 'Correct.' : `Not quite. The answer is ${scenario.question.answer}.`}</strong></p>
-                        <p>{scenario.question.reasoning}</p>
-                        {Object.entries(scenario.question.whyWrong).map(([key, text]) => (
+                        <p><strong>{answerChoice === question.answer ? 'Correct.' : `Not quite. The answer is ${question.answer}.`}</strong></p>
+                        <p>{question.reasoning}</p>
+                        {Object.entries(question.whyWrong).map(([key, text]) => (
                           <p key={key}><strong>Why {key} is wrong:</strong> {text}</p>
                         ))}
                       </div>
                     )}
                   </div>
+                )}
+                {scenario && !question && (
+                  <p className="sim-note it-question-missing">
+                    This scenario&apos;s bank question ({scenario.questionId}) is not in the current build of the question data, so no practice question is shown. The calculator still works.
+                  </p>
                 )}
                 <button type="button" className="sim-button" onClick={() => setShowExpected((current) => !current)}>
                   {showExpected ? 'Hide the expected result' : 'Show the expected result'}

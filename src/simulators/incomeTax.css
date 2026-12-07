@@ -66,6 +66,25 @@
 
 .it-scenario-select {
   margin: 0.6rem 0 0.8rem;
+  min-width: 0;
+}
+
+/* A long scenario title must truncate inside the select, not widen the page. */
+.it-scenario-select select {
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+
+/* Touch targets: the shared stylesheet sets inputs and buttons to 2.4–2.5rem; these are
+   the controls this page adds, and they are all at least 2.5rem high. */
+.it-root .sim-field input,
+.it-root .sim-field select,
+.it-root .sim-button {
+  min-height: 2.5rem;
+}
+
+.it-root .sim-card {
+  min-width: 0;
 }
 
 .it-fieldset {
@@ -101,6 +120,8 @@
 .it-money {
   display: flex;
   align-items: center;
+  min-width: 0;
+  max-width: 100%;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-xs);
   background: var(--surface);
@@ -108,13 +129,19 @@
 }
 
 .it-money > span {
+  flex: 0 0 auto;
   padding-left: 0.55rem;
   color: var(--muted);
   font-size: 0.9rem;
 }
 
 .it-money input {
+  flex: 1 1 0;
   width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-height: 2.5rem;
   border: 0;
   border-radius: 0;
   background: transparent;
@@ -159,7 +186,10 @@
 
 .it-why summary {
   cursor: pointer;
+  display: inline-flex;
+  align-items: center;
   width: fit-content;
+  min-height: 2.5rem;
 }
 
 .it-why p {
@@ -194,9 +224,42 @@
   margin: 0.7rem 0;
   padding-top: 0.65rem;
   border-top: 1px solid var(--line);
+  min-width: 0;
+}
+
+.it-question-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* The provenance badge is a sentence, not a tag word: uppercase and nowrap would
+   overflow a 390px card. */
+.it-question-badge {
+  text-transform: none;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+.it-question-meta {
+  margin: 0.3rem 0 0.4rem;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  line-height: 1.4;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.it-question-missing {
+  margin: 0.7rem 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--line);
 }
 
 .it-question-label {
+  margin: 0;
   font-size: 0.7rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -216,11 +279,16 @@
   display: flex;
   align-items: flex-start;
   gap: 0.45rem;
+  min-height: 2.5rem;
+  padding: 0.3rem 0;
   font-size: 0.8rem;
   line-height: 1.45;
 }
 
 .it-choice input {
+  flex: 0 0 auto;
+  width: 1.15rem;
+  height: 1.15rem;
   margin-top: 0.15rem;
   accent-color: var(--primary);
 }
@@ -243,6 +311,12 @@
   margin-top: 0.55rem;
 }
 
+/* Four money columns cannot shrink to a phone width; let them scroll inside the wrapper
+   rather than crushing the values or widening the card. */
+.it-expected .sim-table {
+  min-width: 28rem;
+}
+
 /* Summary and warnings */
 
 .it-summary {
@@ -259,6 +333,7 @@
 .it-summary-grid > div {
   display: grid;
   gap: 0.15rem;
+  min-width: 0;
   padding: 0.55rem 0.65rem;
   border: 1px solid var(--line);
   border-radius: var(--radius-xs);
@@ -277,6 +352,7 @@
   font-size: 1.35rem;
   font-weight: 600;
   color: var(--ink);
+  overflow-wrap: anywhere;
 }
 
 .it-summary-total {
@@ -367,9 +443,11 @@
 }
 
 .it-chip {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
   margin: 0 0.2rem 0.15rem 0;
-  padding: 0.08rem 0.34rem;
+  padding: 0 0.45rem;
   border: 1px solid var(--line-strong);
   border-radius: 999px;
   background: var(--surface-2);
@@ -456,6 +534,8 @@
   position: absolute;
   left: 0.25rem;
   bottom: 0.35rem;
+  max-width: calc(100% - 0.5rem);
+  overflow: hidden;
   padding: 0.02rem 0.25rem;
   border: 1px solid var(--line);
   border-radius: 4px;
@@ -464,6 +544,7 @@
   font-size: 0.62rem;
   line-height: 1.25;
   white-space: nowrap;
+  text-overflow: ellipsis;
   pointer-events: none;
 }
 
@@ -562,13 +643,44 @@
 }
 
 .it-source-link {
-  display: block;
-  margin-bottom: 0.15rem;
+  display: flex;
+  align-items: center;
+  min-height: 2.5rem;
   color: var(--ink-2);
   text-decoration: underline;
   text-underline-offset: 2px;
   font-size: 0.72rem;
   line-height: 1.35;
+}
+
+/* Long prose must wrap, not push the card wider. */
+.it-facts,
+.it-answer,
+.it-warnings li,
+.it-nic-card p,
+.it-question {
+  overflow-wrap: break-word;
+}
+
+/* Phone layout: the grid is already single column below 1024px; trim card padding so the
+   text column stays usable at 390px. Tables keep their min-width and scroll inside
+   .sim-scroll rather than widening the page. */
+@media (max-width: 640px) {
+  .it-root .sim-card {
+    padding: 0.9rem 0.95rem;
+  }
+
+  .it-facts {
+    padding: 0.65rem 0.7rem;
+  }
+
+  .it-summary-grid strong {
+    font-size: 1.15rem;
+  }
+
+  .it-taper-note {
+    padding: 0.6rem 0.65rem;
+  }
 }
 
 @media print {

@@ -2249,6 +2249,16 @@ code {
     display: none;
   }
 
+  /* The quiz has its own exit control and needs the vertical space; the site nav also pushes the
+     header to two rows, which broke the quiz bar's sticky offset. */
+  .quiz-mode .site-nav {
+    display: none;
+  }
+
+  .quiz-mode .site-header-inner {
+    padding-block: 0.45rem;
+  }
+
   .site-header-inner {
     gap: 0.6rem;
     padding: 0.6rem 0.9rem;
@@ -2356,6 +2366,24 @@ code {
 
   .brand-name {
     font-size: 1rem;
+  }
+
+  .start-bar {
+    padding: 0.7rem 0.8rem;
+    gap: 0.55rem;
+    border-radius: var(--radius-sm);
+  }
+
+  .start-scope {
+    font-size: 0.92rem;
+  }
+
+  .start-meta {
+    font-size: 0.8rem;
+  }
+
+  .start-bar .btn-large {
+    width: 100%;
   }
 
   .hero h1 {

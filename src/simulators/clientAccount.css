@@ -141,7 +141,7 @@
   width: 100%;
   min-height: 2.5rem;
   padding: 0.35rem 0.5rem;
-  border-radius: 10px;
+  border-radius: 999px;
   border: 1px solid var(--line-strong);
   background: var(--surface-2);
   color: var(--ink);
@@ -245,6 +245,9 @@
   font-size: 0.86rem;
   font-weight: 600;
   padding: 0.3rem 0;
+  min-height: 2.5rem;
+  display: flex;
+  align-items: center;
 }
 
 .ca-expected[open] summary {
@@ -356,6 +359,87 @@
 .ca-confirm .sim-note {
   color: var(--ink-2);
   margin: 0.4rem 0 0;
+}
+
+/* Question block: the stem and its provenance come from the bank and can be long. */
+.ca-qmeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.ca-qmeta .sim-badge {
+  text-transform: none;
+  letter-spacing: 0.01em;
+  white-space: normal;
+  line-height: 1.35;
+  max-width: 100%;
+}
+
+.ca-question-stem {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+/* Nothing inside a card may widen the page: long names, figures and rule text wrap. */
+.ca-root,
+.ca-root > *,
+.ca-head-meta,
+.ca-ledger-block,
+.ca-question,
+.ca-answer,
+.ca-confirm,
+.ca-expected,
+.ca-rules-list,
+.ca-rule {
+  min-width: 0;
+}
+
+.ca-head-meta,
+.ca-ledger-head,
+.ca-ledger-head strong,
+.ca-scenario-facts,
+.ca-question-stem,
+.ca-qmeta,
+.ca-tasks li,
+.ca-rule,
+.ca-rule-label,
+.ca-rule-msg,
+.ca-answer p {
+  overflow-wrap: anywhere;
+}
+
+/* Table figures stay on one line and scroll inside their wrapper; the ledger summary may wrap. */
+.ca-ledger-head .ca-balance {
+  white-space: normal;
+}
+
+@media (max-width: 560px) {
+  .ca-root .sim-field input,
+  .ca-root .sim-field select {
+    min-height: 2.5rem;
+  }
+
+  .ca-choice label,
+  .ca-check {
+    min-height: 2.5rem;
+    align-items: center;
+    padding-block: 0.15rem;
+  }
+
+  .ca-choice input,
+  .ca-check input {
+    width: 1.15rem;
+    height: 1.15rem;
+    margin-top: 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
