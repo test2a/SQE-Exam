@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-tort-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-84",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent answer before reading the key: D. Opened the full judgment Coventry and others v Lawrence and another [2014] UKSC 13 on Find Case Law (caselaw.nationalarchives.gov.uk/uksc/2014/13). Para 47: 'it is not a defence to a claim in nuisance to show that the claimant acquired, or started to occupy, her property after the nuisance had started - ie that it is no defence that the claimant has come to the nuisance', citing Bliss, Sturges v Bridgman, LBCSCR v Truman and Miller v Jackson. The residents' arrival three years ago therefore does not defeat the claim and the company's twenty-two-year presence is irrelevant to the conduct complained of. The judgment's own issue list frames the question as the character of the locality and the extent to which a defendant may invoke the actual use of his premises, which supports D. Checked the nuisance/negligence distinction: the reasoning correctly asks whether the use of land is unreasonable, not whether the defendant took care, and rejects C on that footing; the 'everything practicable' plea is a statutory nuisance point (EPA 1990 s 80(7)) which the reasoning confines to statutory nuisance. A is wrong: a prescriptive right needs twenty years of actionable nuisance as of right (Sturges v Bridgman line) and the heavier plant is only eighteen months old, so no right has accrued for the conduct complained of. B is wrong: several affected householders still bring private nuisance as occupiers, and public nuisance requires a class of the public and special damage. C is wrong: reasonable care is not a complete answer in common law nuisance. E is wrong: Rylands v Fletcher concerns escape of things accumulated likely to do mischief, whereas noise and dust causing personal discomfort go to nuisance, and it is not the only route. Substantial and unreasonable interference is made out by sustained noise well above normal residential levels plus dust settling on gardens, so D is the single best answer. Law current at lawAsOf 2026-12-03 and today; Coventry v Lawrence is not overruled and no change after lawAsOf affects the answer.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2014/13"
+  ],
+  "checkedAt": "2026-12-07T09:24:31.256Z"
+}

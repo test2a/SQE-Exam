@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:19:34.881Z",
+  "generatedAt": "2026-12-07T09:26:36.002Z",
   "questions": [
     {
       "id": "flk1-business-law-and-practice-0001",
@@ -362,6 +362,42 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-contract-0004",
+      "verified": true,
+      "stem": "A company agreed to buy a commercial cleaning business from its owner for £240,000. In the pre-contract information the owner stated that the business held fourteen commercial clients, all on rolling annual contracts. The statement was wrong: five of the clients had served notice to terminate six weeks earlier. The owner had been working abroad and had relied on a one-page summary from her office manager without checking the client file, where the notices were held. She believed the summary was accurate and had no intention of deceiving the buyer. The buyer completed the purchase and the business's income then fell sharply. The contract contained a term stating that the seller gave no warranty as to client numbers and accepted no liability for any pre-contract statement. Which statement best describes the buyer's position under the Misrepresentation Act 1967?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The buyer has no remedy, because the owner honestly believed the statement was true and a claim for damages requires proof of an intention to deceive."
+        },
+        {
+          "key": "B",
+          "text": "The buyer's only remedy is rescission, because damages are not available for a non-fraudulent misrepresentation once the contract has been completed."
+        },
+        {
+          "key": "C",
+          "text": "The buyer may recover damages under section 2(1), because the owner cannot show that she had reasonable grounds for believing the statement was true."
+        },
+        {
+          "key": "D",
+          "text": "The buyer may rescind the contract and recover damages under section 2(2) as of right, because every misrepresentation entitles the representee to both remedies."
+        },
+        {
+          "key": "E",
+          "text": "The exclusion term is effective, because a term excluding liability for a pre-contract statement is valid between two businesses without more."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 2(1) of the Misrepresentation Act 1967 makes a party who has made a non-fraudulent misrepresentation liable in damages as if the representation had been made fraudulently, unless that party proves that he had reasonable ground to believe, and did believe up to the time the contract was made, that the facts represented were true. The burden is on the representor; the buyer does not have to prove dishonesty. The number of clients and their contract terms were statements of existing fact, not opinion, and they induced the purchase. The owner cannot discharge the burden: the client file was in her office, the termination notices were in it, and she did not check it before the information was given. Her honest belief is not enough without reasonable grounds for it, so damages are available under section 2(1). Rescission is a separate equitable remedy and is discretionary: section 2(2) permits the court to award damages in lieu of rescission where that is equitable, which is why D's claim to both remedies as of right fails. The exclusion term in E is subject to section 3 of the 1967 Act, which makes it of no effect unless it satisfies the requirement of reasonableness in section 11(1) of the Unfair Contract Terms Act 1977, and the party relying on it must prove that it does.",
+      "whyWrong": {
+        "A": "Honest belief does not defeat a section 2(1) claim. The representor must show both an honest belief and reasonable grounds for it, and here the client file holding the termination notices was never checked.",
+        "B": "Rescission is not the only remedy. Section 2(1) gives damages for a non-fraudulent misrepresentation, and section 1 of the 1967 Act preserves rescission even where the contract has been performed.",
+        "D": "Rescission and damages under section 2(2) are not available as of right together. Section 2(2) allows the court to award damages in lieu of rescission where it is equitable to do so, and rescission may be barred altogether.",
+        "E": "Section 3 of the Misrepresentation Act 1967 makes such a term ineffective unless it satisfies the requirement of reasonableness in section 11(1) of the Unfair Contract Terms Act 1977, and the seller must prove that it does."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-dispute-resolution-0001",
       "verified": true,
       "stem": "Your firm is instructed by a warehouse operative who injured his back at work on 1 March 2024 when a forklift struck him. The employer's insurer admits that the forklift was driven carelessly but alleges that the client was partly to blame. The client consulted your firm only last week, and the parties have begun to exchange evidence under the Pre-Action Protocol for Personal Injury Claims. The client asks how long he has to bring his claim and whether following the protocol protects his position. What is the best advice to give him?",
@@ -604,6 +640,42 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-legal-system-0003",
+      "verified": true,
+      "stem": "A solicitor acts for a defendant in a claim for £18,000 arising from a disputed building contract, which has been allocated to the fast track. Two weeks before the trial window opens, the claimant's solicitor asks the defendant to agree a three-week extension of time for serving a witness statement, explaining that counsel has been taken ill. The extension would not affect the trial date and would not add significantly to costs. The defendant's insurer instructs the solicitor to refuse, hoping that the claimant's evidence will be excluded and the claim will fail. The solicitor is uneasy about that instruction. Which statement best describes how the overriding objective applies to it?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The parties must help the court to further the overriding objective, so refusing a reasonable extension merely for tactical advantage is inconsistent with that duty."
+        },
+        {
+          "key": "B",
+          "text": "The overriding objective governs the trial itself but has no application to interlocutory decisions such as extensions of time and case management directions."
+        },
+        {
+          "key": "C",
+          "text": "The overriding objective makes the saving of expense the paramount consideration, so the court should refuse the extension to avoid further costs."
+        },
+        {
+          "key": "D",
+          "text": "The overriding objective is a statement of good practice only, so a party who refuses a reasonable extension cannot be ordered to pay the costs caused by that refusal."
+        },
+        {
+          "key": "E",
+          "text": "The overriding objective requires the court to decide the case in whatever way is fairest between the parties, even where that means departing from the applicable law."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "CPR rule 1.1(1) provides that the Civil Procedure Rules are a procedural code with the overriding objective of enabling the court to deal with cases justly and at proportionate cost. Rule 1.2 requires the court to seek to give effect to the overriding objective whenever it exercises any power under the Rules, and rule 1.3 requires the parties to help the court to further it. Rule 1.4 requires the court to further the objective by actively managing cases, which includes encouraging co-operation, fixing timetables and considering whether the likely benefit of a step justifies its cost. The insurer's instruction is not aimed at the just resolution of the claim; it seeks a forensic advantage from the claimant's counsel's illness, in circumstances where the trial date and the overall cost would be unaffected. That is inconsistent with the duty in rule 1.3. If the court is asked to extend time, it will apply rule 1.1 and weigh the matters listed in rule 1.1(2), including the parties' conduct. Option C is the closest distractor because proportionality is indeed part of the objective, but saving expense is one factor to be balanced against equality, fairness and expedition, not a paramount consideration.",
+      "whyWrong": {
+        "B": "Rule 1.2 applies the overriding objective to the exercise of any power under the Rules, and rule 1.4 requires active case management of interlocutory matters such as extensions and timetables, not only of the trial.",
+        "C": "Proportionality and the saving of expense are factors listed in rule 1.1(2), to be balanced with equality, fairness, expedition and the other matters. None is made paramount, and this refusal would not save costs overall.",
+        "D": "The overriding objective is a rule of procedural law, not merely guidance. Rule 1.3 imposes a duty on the parties, and the court may reflect a party's conduct in its case management decisions and in costs.",
+        "E": "The overriding objective governs procedure, not the substantive law. The court must still apply the law to the facts, and rule 1.1 does not permit it to depart from a legal rule in order to reach a fairer result."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-tort-0001",
       "verified": true,
       "stem": "An electrician was engaged by the occupier of a warehouse to rewire its lighting circuits. He finished the work on a Friday, leaving one circuit live and unearthed, having been told that the area would not be used until the following week. On the Monday a self-employed delivery driver, delivering to the warehouse, switched on a light in that area and was electrocuted, injuring his hand. The driver sues the electrician in negligence. The electrician denies that he owed the driver any duty, arguing that the driver was not his client and that the court must weigh all three Caparo factors before imposing a duty. Which statement best describes the correct approach to duty of care?",
@@ -662,6 +734,42 @@
         "A": "Section 1(2) of the Occupiers' Liability Act 1957 confines the common duty of care to persons who are the occupier's visitors, and section 1(1) of the 1984 Act replaces the common law rules for those who are not; the claimant had no permission to be on the site.",
         "C": "Section 1(4) of the 1984 Act requires only such care as is reasonable in all the circumstances, and section 1(5) allows that duty to be discharged by a reasonable warning or by discouraging entry, so there is no absolute duty to make the premises safe.",
         "D": "Section 1(3) of the 1984 Act applies to risks of injury on premises by reason of any danger due to the state of the premises or to things done or omitted on them, and the unstable container placed on the land falls squarely within that description."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-tort-0003",
+      "verified": true,
+      "stem": "A metal recycling company has operated a yard on the edge of a town for twenty-two years. Eighteen months ago it installed heavier shearing and crushing plant, and since then the noise, vibration and dust from the yard have increased sharply. The adjoining houses have been used as homes since the 1960s. The current residents bought their houses three years ago and now complain that the noise wakes them early and that dust settles on their gardens, making them unpleasant to use. The company says that it was operating before the residents arrived, that it has done everything practicable to reduce the noise, and that the residents chose to live next to a working yard. Expert evidence shows that the noise from the new plant is sustained and well above normal residential levels. Which statement best describes the company's liability in private nuisance?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claim must fail, because a defendant who has carried on the activity on its land for more than twenty years acquires a right to commit what would otherwise be a nuisance."
+        },
+        {
+          "key": "B",
+          "text": "The claim must be brought as a public nuisance, because the noise and dust affect a group of residents rather than a single occupier."
+        },
+        {
+          "key": "C",
+          "text": "The claim must fail, because the company has taken every practicable step to reduce the noise, and reasonable care is a complete answer in nuisance."
+        },
+        {
+          "key": "D",
+          "text": "The residents' later arrival is not a defence, and the character of the locality as it now is must be weighed in deciding whether the interference is unreasonable."
+        },
+        {
+          "key": "E",
+          "text": "The residents can recover only under Rylands v Fletcher, because noise and dust escaping from the yard amount to a non-natural use of land."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Private nuisance protects an occupier's use and enjoyment of land against interference that is substantial and unreasonable. Whether interference is unreasonable is judged objectively by reference to the character of the locality, its duration and intensity, any abnormal sensitivity of the claimant's use, and malice; the question is the reasonableness of the defendant's use of land, not the care it takes. In Coventry v Lawrence the Supreme Court confirmed that it is no defence that the claimant came to the nuisance, at least where the claimant's property is used for the same purpose as it was before the activity complained of began. These houses have been homes since the 1960s, long before the heavier plant was installed eighteen months ago, so the residents' own arrival three years ago does not reset the position. The locality is residential and the new noise is sustained and well above normal residential levels, so the company's long presence does not defeat the claim. Nor is it answered by showing that practicable steps were taken: that is a defence to statutory nuisance, not to common law nuisance. A prescriptive right would need twenty years of actionable nuisance as of right, which the new plant does not have.",
+      "whyWrong": {
+        "A": "A prescriptive right to commit a nuisance requires twenty years of actionable nuisance enjoyed as of right. The heavier shearing and crushing began only eighteen months ago, so no such right can have arisen for the conduct complained of.",
+        "B": "Private nuisance is actionable by each occupier with a proprietary interest in affected land. The fact that several households are affected does not convert the claim into public nuisance, which concerns a class of the public and requires special damage.",
+        "C": "Reasonableness in nuisance concerns the use of land, not the care taken. Taking practicable steps to reduce noise is a defence to statutory nuisance; it is not a complete answer to a claim in common law nuisance.",
+        "E": "Rylands v Fletcher concerns the escape of a thing accumulated on land which is likely to do mischief if it escapes. Noise and dust causing personal discomfort are dealt with in nuisance, and that rule is not the only route to recovery here."
       },
       "lawAsOf": "2026-12-03"
     },

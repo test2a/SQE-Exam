@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-tort-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-83",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D before reading the key, and the key is D. Opened Coventry and others v Lawrence and another [2014] UKSC 13 on Find Case Law (caselaw.nationalarchives.gov.uk/uksc/2014/13, 200, title 'Coventry and others v Lawrence and another'), not overruled. Para 47 states that 'it is no defence that the claimant has come to the nuisance', tracing Bliss, Sturges v Bridgman and LBR v Truman; Lord Neuberger adds that in a case where the claimant uses the property for essentially the same purpose as her predecessors since before the nuisance started, 'the defence of coming to the nuisance must fail'. That is these facts: the houses have been homes since the 1960s and were homes when the heavier plant went in eighteen months ago, so the residents' purchase three years ago changes nothing. The same judgment records that the character of the locality is 'a classic issue of fact and judgment' and that the defendant's pre-existing activity may be weighed as part of it (paras 59, 66, 68), so weighing the residential character against a long-standing yard is right, and on the expert evidence of sustained noise above normal residential levels the interference is substantial and unreasonable. Distractors: A needs twenty years of actionable nuisance as of right, but the new plant is eighteen months old and a prescription point could not reach an intensification begun eighteen months ago; B confuses private with public nuisance - several occupiers each suing for their own use and enjoyment is ordinary private nuisance, and public nuisance needs an interference with a class of the public plus special damage; C is the classic error that nuisance is a fault-based tort, whereas the question is the reasonableness of the use of land, not the care taken, and practicable steps are an answer in statutory nuisance under EPA 1990 s 80(7), not common law nuisance; E misstates Rylands v Fletcher, which is confined to the escape of a dangerous thing accumulated in a non-natural use and does not displace ordinary nuisance for noise and dust causing personal discomfort. No figure in the question, so no figures check was required. Spec: FLK1 Tort, topic nuisance, exists in data/taxonomy.json and matches the SQE1 specification on unreasonable interference, locality and coming to the nuisance. Standard difficulty; only one option is defensible.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2014/13"
+  ],
+  "checkedAt": "2026-12-07T09:24:14.000Z"
+}

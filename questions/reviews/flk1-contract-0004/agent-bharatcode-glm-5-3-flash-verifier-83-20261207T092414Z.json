@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-contract-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-83",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key, and the key is C. Opened MA 1967 ss 1, 2 and 3 on legislation.gov.uk through the text proxy (plain HTTP returned WAF 202/0 bytes). Section 2 shows 'up to date with all changes known to be in force on or before 06 December 2026'; nothing after lawAsOf 2026-12-03 changes the answer. s 2(1) verbatim: liability arises 'unless he proves that he had reasonable ground to believe and did believe up to the time the contract was made the facts represented were true' - conjunctive, burden on representor. Owner looked at a one-page summary while the client file holding the notices was in her office: honest belief shown, reasonable grounds not shown, so s 2(1) damages follow. The statement is of existing fact (client numbers and contract terms) and induced the purchase, so the s 2(1) gateway is met. Distractors: A reverses the burden and adds a dishonesty requirement s 2(1) expressly removes; B is wrong twice - s 2(1) gives damages and s 1 preserves rescission where the contract has been performed; D fails on 'as of right', because s 2(2) is discretionary ('may declare the contract subsisting and award damages in lieu of rescission'), and rescission itself is barred by lapse of time, third-party rights or affirmation, so no one is entitled to both as of right; E fails on s 3, which makes an exclusion of pre-contract misrepresentation liability of no effect unless it satisfies UCTA 1977 s 11(1) reasonableness, with the burden on the party relying on it. The s 3(2) carve-out for Part 2 CRA 2015 consumer contracts is irrelevant: two businesses. Noted for the author, non-blocking: at common law there is a respectable line that damages under s 2(1) and damages in lieu of rescission under s 2(2) can be claimed together, so D is best defeated on its 'as of right' and 'every misrepresentation' language rather than on any assertion that the two can never coexist; the reasoning in fact says only that both are not available as of right and points to the discretion in s 2(2), which is accurate as worded and does not teach the false proposition. Spec: FLK1 Contract, topic misrepresentation, exists in data/taxonomy.json; MA 1967 s 2(1), s 2(2) and s 3 are SQE1 specification material. Standard difficulty. One option is best; no second defensible answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1967/7/section/1",
+    "https://www.legislation.gov.uk/ukpga/1967/7/section/2",
+    "https://www.legislation.gov.uk/ukpga/1967/7/section/3"
+  ],
+  "checkedAt": "2026-12-07T09:24:14.000Z"
+}

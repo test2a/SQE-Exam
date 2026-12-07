@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-legal-system-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-84",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent answer before reading the key: A. Opened CPR Part 1 on justice.gov.uk (page updated Tuesday, 1 October 2024). Verified text: r 1.1(1) 'These Rules are a procedural code with the overriding objective of enabling the court to deal with cases justly and at proportionate cost'; r 1.1(2) lists saving expense at (b) alongside equal footing (a), proportionality (c), expedition and fairness (d), court resources (e), ADR (f) and enforcing compliance (g), so none is paramount and C is wrong. r 1.2 requires the court to give effect to the objective when exercising any power or interpreting any rule, and r 1.4(2) active case management includes (a) encouraging the parties to co-operate, (g) fixing timetables or otherwise controlling the progress of the case and (h) considering whether the likely benefits of a step justify its cost, so interlocutory extensions are squarely within the objective and B is wrong. r 1.3 reads 'The parties are required to help the court to further the overriding objective', which is the duty A relies on. D is wrong because r 1.3 is a rule and rr 1.4(2)(g)-(h) plus the costs jurisdiction give the court levers; the reasoning's statement that conduct may be reflected in case management and costs is consistent with that text. E is wrong because the objective is procedural and does not license departure from substantive law. Supersession check: r 1.1 was amended in 2013 (Jackson) to add 'and at proportionate cost' and the current text still reads that way; CPR now also contain r 1.5 (Welsh language) and r 1.6 (vulnerable parties, PD 1A), neither of which the question misstates. Nothing cited is stale or superseded. The 18,000 fast track context is consistent with current track allocation under CPR Part 26. A is the single best answer: refusing a reasonable, non-prejudicial extension purely for tactical advantage conflicts with the r 1.3 duty, and B to E are each disposed of above. Law current at lawAsOf 2026-12-03 and today.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part01"
+  ],
+  "checkedAt": "2026-12-07T09:24:31.256Z"
+}

@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-contract-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-84",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent answer before reading the key: C. Opened Misrepresentation Act 1967 s 2 on legislation.gov.uk (revised version, up to date with all changes in force on or before 06 December 2026). s 2(1) verbatim: a party who enters a contract after a non-fraudulent misrepresentation and suffers loss is liable in damages as if the representation had been fraudulent 'unless he proves that he had reasonable ground to believe and did believe up to the time the contract was made the facts represented were true', so the burden lies on the representor and an honest belief alone is not enough where the client file holding the termination notices was never checked. s 2(2) verbatim: damages there are awarded 'in lieu of rescission', by the court, if 'equitable' - discretionary and not cumulative with rescission as D asserts. Opened s 3 (substituted by UCTA 1977 s 8(1)): a term excluding liability or any remedy for misrepresentation 'shall be of no effect except in so far as it satisfies the requirement of reasonableness as stated in section 11(1) of the Unfair Contract Terms Act 1977; and it is for those claiming that the term satisfies that requirement to show that they do' - the reasoning and whyWrong E state this accurately. Checked s 3(2): the Consumer Rights Act 2015 carve-out is confined to consumer contracts, and this is a company-to-company sale of a commercial cleaning business, so s 3(1) governs. Opened UCTA 1977 s 11: s 11(1) is fair and reasonable having regard to circumstances known when the contract was made, and s 11(5) puts the burden on the party relying on the term, matching whyWrong E. Opened s 1: it preserves rescission where the contract has been performed, which is what defeats B. s 2(4) (CPUTR 2008 Part 4A) is inapplicable as the buyer is not a consumer. Distractors: A is wrong because s 2(1) removes any requirement of dishonesty; B is wrong because s 2(1) gives damages and s 1 keeps rescission after completion; D is wrong because s 2(2) damages are in lieu of, not in addition to, rescission and are discretionary; E is wrong because s 3 makes such a term of no effect unless the seller proves reasonableness. Law current at lawAsOf 2026-12-03 and today; no amendment after that date changes the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1967/7/section/2",
+    "https://www.legislation.gov.uk/ukpga/1967/7/section/3",
+    "https://www.legislation.gov.uk/ukpga/1967/7/section/1",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/11"
+  ],
+  "checkedAt": "2026-12-07T09:24:31.256Z"
+}
