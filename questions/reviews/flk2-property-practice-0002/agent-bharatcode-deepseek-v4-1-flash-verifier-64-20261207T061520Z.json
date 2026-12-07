@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-property-practice-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-64",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided C from the stem before reading the key. Opened the Law Society page 'Standard Conditions of Sale (5th edition – 2018 revision)' through r.jina.ai (rendered 07/12/2026; the page offers the 2018 revision and no later edition), then downloaded the linked specimen PDF (659,515 bytes) and read it with pdftotext at conditions 1.1.1(c), 6.1.1-6.1.3, 6.3.1-6.3.6, 6.4 and 7.2. The money reached the seller's conveyancer at 3.40pm on Monday 2 March, so 6.1.2 treats completion, 'for the purposes only of conditions 6.3 and 7.2', as taking place on the next working day, Tuesday 3 March, 'as a result of the buyer's default'. 6.1.3 cannot reverse that: it applies only where (a) the sale is with vacant possession of the property or part and (b) the buyer is held up because the seller has not vacated. Here the flat is sold subject to an existing tenancy, so limb (a) fails, and the delay was the lender's late release, not the seller's failure to vacate, so limb (b) fails. On apportionment, 6.3.2 sends a sale with vacant possession (or the 7.2.4 option) to 'the date of actual completion' and every other sale to 'completion date'. This is the latter. 'Completion date' is a defined term: 1.1.1(c) gives it the meaning in 6.1.1, the date fixed by the contract, Monday 2 March; 6.1.2 changes when completion is treated as taking place, not that definition. 6.3.3 then assumes the seller owns the property 'until the end of the day from which apportionment is made', so the seller bears the whole of Monday 2 March and the buyer from Tuesday 3 March: option C exactly, and its 'whole of Monday' is the very point 6.3.3 supplies against B's 'part of Monday only'. The options call for no figures, but on 6.3.4's equal-daily-rate basis I checked the division: the 1 January quarter is 90 days at 1,200/90 = 13.3333 a day; 1 January to 2 March inclusive is 61 days, 813.33 to the seller, and 3 to 31 March is 29 days, 386.67 to the buyer, which adds to 1,200. Distractors: A has the right treated date but applies the vacant-possession limb of 6.3.2 and so puts part of Tuesday on the seller; B ignores 6.1.2 and uses the clock time of payment; D invents midnight and apportions from the contract date; E apportions from exchange, for which no condition provides. Law current: the 2018 revision is the edition the Law Society publishes today; the conditions are contractual terms and nothing in statute or case law since lawAsOf 2026-12-03 alters them. Spec: taxonomy FLK2 property-practice topic completion-and-post-completion matches, and completion, apportionments and delayed completion are within the SQE1 Property Law and Practice specification.",
+  "citations": [
+    "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale",
+    "https://tls-sc104-prd-glo-fde-01-duatf0eka4hpcxe6.a03.azurefd.net/-/media/files/topics/property/specimen-standard-conditions-of-sale-residential-property-2018.pdf?rev=36b3e84aea024ecbbfedefc01ec9d129&hash=0C2390831E8BF689D8BD9FB43C9643BC"
+  ],
+  "checkedAt": "2026-12-07T06:15:20.000Z"
+}

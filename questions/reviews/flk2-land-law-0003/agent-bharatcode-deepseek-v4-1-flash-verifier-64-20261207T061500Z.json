@@ -1,0 +1,28 @@
+{
+  "questionId": "flk2-land-law-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-64",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided A from the stem before reading the key. Opened the Landlord and Tenant (Covenants) Act 1995 ss 1, 3, 5, 25 and 30 on legislation.gov.uk through r.jina.ai (each page returned the title 'Landlord and Tenant (Covenants) Act 1995'), and the commencement order S.I. 1995/2963, article 2 of which provides that the Act 'shall come into force on 1st January 1996'. A tenancy granted in 2016 is a 'new tenancy' under s 1(3), being granted on or after commencement otherwise than in pursuance of a pre-commencement agreement, court order or option, so ss 3 to 16 apply (s 1(1)). s 3(1) annexes the benefit and burden of all landlord and tenant covenants to the premises and the reversion and passes them on assignment; s 3(2)(a) binds the tenant's assignee to the tenant covenants, so the assignee owes the internal repairs; s 3(2)(b) entitles the assignee to the benefit of the landlord covenants, so it may enforce the structural repair covenant; s 3(3)(a) binds the assignee of the reversion to the landlord covenants, so the property company owes the structural obligation. s 5(2)(a) releases a tenant who assigns the whole of the demised premises from the tenant covenants 'as from the assignment', with no application to the landlord and no consent step, and the release is not deferred to registration of the assignment. s 25(1)(a) makes void any agreement that would 'exclude, modify or otherwise frustrate' the operation of the Act, so a consent condition purporting to keep the outgoing tenant liable contrary to the s 5 release would be void (s 25(3) preserves only authorised guarantee agreements, and none is pleaded); B's continuing-liability position is therefore the pre-1996 privity rule and, if agreed, contrary to s 25. Distractors: B states the pre-1996 privity position abolished for new tenancies by s 5; C contradicts s 3(3)(a); D confuses the automatic s 5 release with the s 8 procedure, by which a landlord or former landlord seeks release from ss 6-7 covenants, and s 5 requires no application or written release; E confuses the date of registration of the transfer with the date of statutory release. Observation on the authorities list: LPA 1925 ss 141 and 142 are cited, but s 30(4)(b) of the 1995 Act expressly disapplies both sections 'in relation to new tenancies'; I opened both and they are in force but inapplicable to a 2016 tenancy. The reasoning correctly relies only on the 1995 Act, so this is a metadata tidying point, not a defect in the answer or reasoning. Law current: the revised text read is the latest available (changes in force to 26 November 2026); the only amendments to these sections are s 5(5) (Communications Act 2003 code rights) and s 1(8) (Welsh occupation contracts), neither relevant to an English office tenancy. Nothing after lawAsOf 2026-12-03 changes the answer. Spec: taxonomy FLK2 land-law topic leases-and-leasehold-covenants matches, and transmission of leasehold covenants on assignment is within the SQE1 Land Law specification.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1995/30/section/1",
+    "https://www.legislation.gov.uk/ukpga/1995/30/section/3",
+    "https://www.legislation.gov.uk/ukpga/1995/30/section/5",
+    "https://www.legislation.gov.uk/ukpga/1995/30/section/25",
+    "https://www.legislation.gov.uk/ukpga/1995/30/section/30",
+    "https://www.legislation.gov.uk/uksi/1995/2963/article/2/made",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/141",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/142"
+  ],
+  "checkedAt": "2026-12-07T06:15:00.000Z"
+}
