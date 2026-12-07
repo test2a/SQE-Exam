@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-58",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B from the stem before reading the key. Opened R (Nadarajah) v Secretary of State for the Home Department [2005] EWCA Civ 1363 on Find Case Law and read para 68 in full: 'Where a public authority has issued a promise or adopted a practice which represents how it proposes to act in a given area, the law will require the promise or practice to be honoured unless there is good reason not to do so', grounded in good administration, with departure allowed only where legally required or a proportionate response to a legitimate aim; para 69 holds there is no distinction of principle between procedural and substantive expectations and treats detrimental reliance as a pointer to proportionality, not a precondition. Also read the Coughlan [2001] QB 213 passage quoted by Laws LJ at para 51 (Coughlan [57]-[58]): category (b) is an expectation of 'being consulted before a particular decision', which the court will require 'unless there is an overriding reason to resile from it'. The reasoning's proposition and its use of Coughlan's second category are accurate. On the facts, a published concession applied without exception for nine years and never stated to be temporary is a practice within para 68; the council withdrew it with three months' notice, no representations and no reason beyond saving money. Checked currency: para 68 remains the leading Court of Appeal statement and was cited and applied in 2025-2026 (R (Duke of Sussex) v SSHD, CA, 2 May 2025; Martin v Chancellor of the Exchequer, 2026), so nothing after lawAsOf 2026-12-03 changes the answer. Distractors: A is contradicted by the stem, which states the council has power but is not required to waive the charge, so the concession was lawful when made; C fails because an economy-driven decision is within the council's discretion and is not Wednesbury unreasonable; D asserts a general right to an oral hearing before the council's committee, which does not exist (the protection is the opportunity to make representations); E misstates the law, since Nadarajah (para 69 and the passage quoted at para 62) makes clear detrimental reliance is not required where an agency departs from an established policy in relation to a particular person. B is the only ground properly made out on these facts; D's procedural label is not a second defensible answer because of its false 'oral hearing before committee' absolute.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/1363",
+    "https://www.judiciary.uk/wp-content/uploads/2025/05/Sussex-v-Secretary-of-State-for-the-Home-Department.pdf",
+    "https://www.judiciary.uk/wp-content/uploads/2026/05/Martin-v-Chancellor-of-Exchequer-Jmt-FINAL.pdf"
+  ],
+  "checkedAt": "2026-12-07T05:20:18.000Z"
+}

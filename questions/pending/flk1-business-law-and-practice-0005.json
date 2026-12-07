@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-business-law-and-practice-0005",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "business-law-and-practice",
   "topics": [
@@ -19,7 +19,7 @@
     },
     {
       "key": "C",
-      "text": "31,432 pounds, because the donation is ignored and the allowance tapers from 12,570 pounds."
+      "text": "33,432 pounds, because the donation is ignored and the allowance still tapers from 12,570 pounds to 7,570 pounds."
     },
     {
       "key": "D",
@@ -27,16 +27,16 @@
     },
     {
       "key": "E",
-      "text": "31,932 pounds, because the gross donation is deducted from her total income as well as extending the bands."
+      "text": "32,632 pounds, because the donation is treated as 2,000 pounds rather than 2,500 pounds in both the allowance taper and the band extension."
     }
   ],
   "answer": "A",
-  "reasoning": "A Gift Aid payment of 2,000 pounds net is grossed up at the basic rate to 2,500 pounds. Her adjusted net income is 110,000 minus 2,500, which is 107,500 pounds, so the allowance falls by 3,750 pounds to 8,820 pounds and taxable income is 110,000 minus 8,820, which is 101,180 pounds. Income Tax Act 2007 s 414 increases both the basic rate limit and the higher rate limit by the gross gift, so the basic limit is 37,700 plus 2,500, which is 40,200 pounds. Tax is 40,200 at 20 per cent, which is 8,040 pounds, plus 60,980 at 40 per cent, which is 24,392 pounds, giving 32,432 pounds. The donation is not deducted from income a second time. Option B is the closest distractor: it applies the taper but leaves the bands unextended, which overtaxes the slice between 37,700 and 40,200 pounds.",
+  "reasoning": "A Gift Aid payment of 2,000 pounds net is grossed up at the basic rate to 2,500 pounds. Her adjusted net income is 110,000 minus 2,500, which is 107,500 pounds, so the allowance falls by 3,750 pounds to 8,820 pounds and taxable income is 110,000 minus 8,820, which is 101,180 pounds. Income Tax Act 2007 s 414 increases both the basic rate limit and the higher rate limit by the gross gift, so the basic limit is 37,700 plus 2,500, which is 40,200 pounds. Tax is 40,200 at 20 per cent, which is 8,040 pounds, plus 60,980 at 40 per cent, which is 24,392 pounds, giving 32,432 pounds. The donation is not deducted from income a second time. Option E is the closest distractor: failing to gross up the 2,000 pound donation treats it as 2,000 rather than 2,500 throughout, so adjusted net income is 108,000, the allowance is 8,570, the basic limit is 39,700 and the tax is 7,940 plus 24,692, which is 32,632 pounds.",
   "whyWrong": {
     "B": "With the bands left at 37,700 and 125,140 pounds, the tax is 7,540 pounds on the first 37,700 and 25,392 pounds on the remaining 63,480, giving 32,932 pounds. Section 414 requires both limits to be extended by the gross gift of 2,500 pounds.",
-    "C": "Ignoring the donation leaves the allowance tapering from 12,570 pounds to 7,570 pounds on an adjusted net income of 110,000, giving tax of 7,540 plus 25,892, which is 31,432 pounds. The donation reduces adjusted net income to 107,500 pounds and widens the bands.",
+    "C": "Ignoring the donation leaves the allowance tapering from 12,570 pounds to 7,570 pounds on an adjusted net income of 110,000, so taxable income is 102,430 and the tax is 7,540 plus 25,892, which is 33,432 pounds. The donation reduces adjusted net income to 107,500 pounds and widens the bands.",
     "D": "This adds Class 4 national insurance of 3,456.60 pounds to the 32,432 pounds of income tax, giving 35,888.60 pounds, but the question asks for income tax alone.",
-    "E": "This deducts the 2,500 pound gross gift from total income and also extends the bands, so it taxes 99,930 pounds: 8,040 on the first 40,200 and 23,892 on the remaining 59,730, giving 31,932 pounds. The gift reduces adjusted net income, not total income."
+    "E": "Failing to gross up treats the donation as 2,000 pounds instead of 2,500 pounds: adjusted net income is 108,000, the allowance falls by 4,000 to 8,570, the basic limit rises only to 39,700, and the tax is 7,940 plus 24,692, which is 32,632 pounds."
   },
   "authorities": [
     {

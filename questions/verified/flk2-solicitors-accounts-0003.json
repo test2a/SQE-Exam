@@ -58,7 +58,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Solicitors Accounts — transfers, withdrawals and the use of client money: withdrawal to pay the firm's costs (rule 4.3) and withdrawals from client account (rules 5.1 to 5.3)",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
-  "createdAt": "2026-12-04T11:58:40.000Z"
+  "createdAt": "2026-12-04T11:58:40.000Z",
+  "verifiedAt": "2026-12-07T05:32:00.312Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-42",
+      "agent:bharatcode/glm-5.3-flash:verifier-55"
+    ],
+    "lawCheckedAt": "2026-12-07T05:14:56.000Z",
+    "disputesResolved": 0
+  }
 }

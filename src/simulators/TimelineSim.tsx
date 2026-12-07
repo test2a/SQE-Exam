@@ -323,7 +323,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'SC 6.1.1: the completion date is 20 working days after the date of the contract; time is not of the essence unless a notice to complete is served.',
         kind: 'past',
         sourceIds: ['scs'],
-        calc: 'Anchor date: Monday 5 October 2026.',
+        calc: `Anchor date: ${formatDate(S1_EXCHANGE)}.`,
       },
       {
         date: S1_COMPLETION,
@@ -341,7 +341,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'SC 6.8.1: after the completion date, a party who is ready, able and willing to complete may give the other a notice to complete.',
         kind: 'action',
         sourceIds: ['scs'],
-        calc: 'Notice given on Monday 9 November 2026, after the completion date had passed.',
+        calc: `Notice given on ${formatDate(S1_NOTICE)}, after the completion date had passed.`,
       },
       {
         date: S1_NOTICE_END,
@@ -359,7 +359,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'Completing by the last day of the notice avoids rescission. If the buyer does not, SC 7.4.2 lets the seller rescind and forfeit the deposit.',
         kind: 'goal',
         sourceIds: ['scs'],
-        calc: 'The goal has to be met by the last day of the notice, Monday 23 November 2026.',
+        calc: `The goal has to be met by the last day of the notice, ${formatDate(S1_NOTICE_END)}.`,
       },
     ],
   },
@@ -385,7 +385,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'LRR 2003 r 147: a purchaser may apply for an official search with priority. The priority period runs for 30 working days (r 131).',
         kind: 'action',
         sourceIds: ['lrr', 'pg12'],
-        calc: 'Chosen search date: Monday 4 January 2027. The period starts when the search is entered on the day list.',
+        calc: `Chosen search date: ${formatDate(S2_SEARCH)}. The period starts when the search is entered on the day list.`,
       },
       {
         date: S2_COMPLETION,
@@ -393,7 +393,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'FA 2003 s 76: the SDLT return is due before the end of 14 days after the effective date. For an ordinary sale, the effective date is completion.',
         kind: 'past',
         sourceIds: ['fa2003', 'hmrcSdlt'],
-        calc: 'Completion date: Friday 15 January 2027.',
+        calc: `Completion date: ${formatDate(S2_COMPLETION)}.`,
       },
       {
         date: S2_SDLT,
@@ -401,7 +401,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'FA 2003 s 76(1), read with HMRC SDLTM50100: the 14 days begin on the day after the effective date.',
         kind: 'deadline',
         sourceIds: ['fa2003', 'hmrcSdlt'],
-        calc: 'Completion on Friday 15 January 2027. The 14 days begin on Saturday 16 January 2027 and end on Friday 29 January 2027.',
+        calc: `Completion on ${formatDate(S2_COMPLETION)}. The 14 days begin on ${formatDate(addDays(S2_COMPLETION, 1))} and end on ${formatDate(S2_SDLT)}.`,
         then: 'A late return and late payment can attract penalties and interest. The registration priority period is separate and runs on to 15 February 2027.',
       },
       {
@@ -420,7 +420,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'Registration is not complete until HM Land Registry registers the transfer. The application must be lodged within the priority period to keep the buyer’s priority.',
         kind: 'goal',
         sourceIds: ['lrr', 'pg12'],
-        calc: 'The last day to protect the registration is Monday 15 February 2027.',
+        calc: `The last day to protect the registration is ${formatDate(S2_PRIORITY_END)}.`,
       },
     ],
   },
@@ -447,7 +447,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'Limitation Act 1980 s 11(1): the three-year period runs from the date the cause of action accrued.',
         kind: 'past',
         sourceIds: ['la1980'],
-        calc: 'Anchor date: Friday 1 March 2024.',
+        calc: `Anchor date: ${formatDate(S3_ACCIDENT)}.`,
       },
       {
         date: S3_LETTER,
@@ -455,7 +455,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'Pre-Action Protocol for Personal Injury Claims, paragraph 5.1: the claimant sends a letter of claim with enough information for the defendant to assess liability.',
         kind: 'action',
         sourceIds: ['papPi'],
-        calc: 'Letter sent on Tuesday 15 September 2026.',
+        calc: `Letter sent on ${formatDate(S3_LETTER)}.`,
       },
       {
         date: S3_ACK,
@@ -463,7 +463,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'Protocol paragraph 6.2: the defendant must reply within 21 calendar days of the date of posting, identifying the insurer.',
         kind: 'deadline',
         sourceIds: ['papPi'],
-        calc: '21 calendar days after Tuesday 15 September 2026 gives Tuesday 6 October 2026.',
+        calc: `21 calendar days after ${formatDate(S3_LETTER)} gives ${formatDate(S3_ACK)}.`,
         then: 'The insurer’s full response is due three months from acknowledgment.',
       },
       {
@@ -472,7 +472,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'Protocol paragraph 6.3: the defendant has a maximum of three months from the date of acknowledgment to investigate and respond.',
         kind: 'deadline',
         sourceIds: ['papPi'],
-        calc: 'Three months from the acknowledgment on Tuesday 6 October 2026 gives Wednesday 6 January 2027, assuming acknowledgment on the last permitted day.',
+        calc: `Three months from the acknowledgment on ${formatDate(S3_ACK)} gives ${formatDate(S3_RESPONSE)}, assuming acknowledgment on the last permitted day.`,
         then: 'The limitation period still runs to 1 March 2027. The protocol does not stop time.',
       },
       {
@@ -481,7 +481,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'Limitation Act 1980 ss 11(1), 11(4) and 14: three years from accrual or, if later, the date of knowledge. Section 33 allows the court to extend time.',
         kind: 'deadline',
         sourceIds: ['la1980', 'papPi'],
-        calc: 'Three years from Friday 1 March 2024, excluding the day of the accident (Marren v Dawson Bentley, approved in Pritam Kaur), gives Monday 1 March 2027.',
+        calc: `Three years from ${formatDate(S3_ACCIDENT)}, excluding the day of the accident (Marren v Dawson Bentley, approved in Pritam Kaur), gives ${formatDate(S3_LIMITATION)}.`,
         then: 'Section 33 gives the court a discretion to extend time, but it is exercised after proceedings are issued. Issue on or before this day.',
       },
       {
@@ -490,7 +490,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'The protocol recommends three months for the defendant to respond but does not suspend the limitation period (protocol paragraph 1.6). Issue before the period expires.',
         kind: 'goal',
         sourceIds: ['la1980', 'papPi'],
-        calc: 'The last day to issue is Monday 1 March 2027.',
+        calc: `The last day to issue is ${formatDate(S3_LIMITATION)}.`,
       },
     ],
   },
@@ -517,7 +517,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'The estate opens on death. The claim is brought under the Inheritance (Provision for Family and Dependants) Act 1975.',
         kind: 'past',
         sourceIds: ['ipfda'],
-        calc: 'Anchor date: Tuesday 12 May 2026.',
+        calc: `Anchor date: ${formatDate(S4_DEATH)}.`,
       },
       {
         date: S4_GRANT,
@@ -525,7 +525,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'IPFDA 1975 s 4: the six-month period runs from the date representation is first taken out, not from the date of death.',
         kind: 'action',
         sourceIds: ['ipfda'],
-        calc: 'Grant taken out on Thursday 12 November 2026.',
+        calc: `Grant taken out on ${formatDate(S4_GRANT)}.`,
       },
       {
         date: S4_DEADLINE,
@@ -533,7 +533,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'IPFDA 1975 s 4: an application under s 2 must be made within six months of the first grant unless the court permits a later application.',
         kind: 'deadline',
         sourceIds: ['ipfda'],
-        calc: 'Six months from Thursday 12 November 2026 gives Wednesday 12 May 2027.',
+        calc: `Six months from ${formatDate(S4_GRANT)} gives ${formatDate(S4_DEADLINE)}.`,
         then: 'After this day an application needs the court’s permission. Section 4 lets the court extend time, but the application is out of time unless permission is granted.',
       },
       {
@@ -542,7 +542,7 @@ const SCENARIOS: Scenario[] = [
         rule: 'Filing by the six-month anniversary keeps the claim inside s 4 and avoids the need to ask the court for permission to apply out of time.',
         kind: 'goal',
         sourceIds: ['ipfda'],
-        calc: 'The last day to file is Wednesday 12 May 2027.',
+        calc: `The last day to file is ${formatDate(S4_DEADLINE)}.`,
       },
     ],
   },

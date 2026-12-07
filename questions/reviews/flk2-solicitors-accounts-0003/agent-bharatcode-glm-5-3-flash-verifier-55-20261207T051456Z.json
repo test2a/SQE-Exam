@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0003",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-55",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided before reading the key: the 10,800 costs transfer was a breach and the 14,200 completion payment was proper, so E. Checked every rule number against the SRA Accounts Rules page: rule 2.1(d) makes money received for fees and unpaid disbursements before delivery of a bill client money (confirmed); rule 4.3 requires a bill of costs or other written notification of the costs incurred, delivered before any transfer of client money to pay the firm's costs, and limits the payment to the specific sum identified in it and covered by the client's balance (confirmed, all three limbs); rule 5.1 permits withdrawal (a) for the purpose for which the money is held, (b) following the client's instructions, or (c) on the SRA's prior written authorisation (confirmed); rule 5.2 requires withdrawals to be authorised and supervised; rule 5.3 allows withdrawal only if sufficient funds are held for that specific client. Arithmetic: client money held 25,000. Costs incurred 9,000 + VAT at 20% (1,800) = 10,800 shifted to business account, leaving 25,000 - 10,800 = 14,200 transferred to the vendor's solicitor. Rule 5.3 is satisfied for the completion payment because 14,200 is exactly the client's remaining balance, so nothing is drawn against another client; the 10,800 transfer also did not exceed her balance but fails on rule 4.3, not on 5.3. The standing written authority for fees as earned is not a bill of costs or written notification of costs incurred, so it does not displace rule 4.3. Distractors: A fails on the costs limb (treats the authority as satisfying rule 4.3); B fails because rule 5.1(a) independently authorises a withdrawal for the purpose for which the money is held, so no separate instructions were needed; C fails because the 25,000 was client money under rule 2.1(d) rather than a payment of costs and an interim authority at the outset is not a bill under rule 4.3; D invents an SRA prior-authorisation requirement that rule 5.1(c) offers only as one alternative route and which is not needed for an ordinary completion payment. Law current: the SRA Accounts Rules page (in force edition) was opened on 2026-12-07 and the text of rules 2, 4 and 5 read in full; the provisions are unchanged since the 2019 edition and nothing after lawAsOf 2026-12-03 changes the answer. In scope: FLK2 solicitors-accounts, taxonomy topic transfers-and-withdrawals exists in data/taxonomy.json and the specRef matches; rules 4.3 and 5.1-5.3 are core SQE1 accounts material. Single best answer: E is the only option that gets both limbs right, and each of A to D carries a demonstrable error of rule identification or application.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-07T05:14:56.000Z"
+}

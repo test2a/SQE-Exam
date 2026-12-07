@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-business-law-and-practice-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-55",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Numeric question; ran q:figures --id flk1-business-law-and-practice-0002 first (no figure-audit problems). Decided the answer from the stem before reading the key, then recomputed. Trading profit 84,000 - 24,000 = 60,000. No other income, no pension or Gift Aid, actual expenses claimed, so adjusted net income 60,000, below the 100,000 taper point: full allowance 12,570 (ITA 2007 s 35(1)). Taxable income 60,000 - 12,570 = 47,430. Basic band first 37,700 at 20% = 7,540 (s 10(2), (5): basic rate limit 37,700). Higher band 47,430 - 37,700 = 9,730 at 40% = 3,892. Total 7,540 + 3,892 = 11,432 = option B. Distractors: A is 37,700 x 20% = 7,540 only, ignoring the 9,730 in the higher band; C is 11,432 + Class 4 NIC 2,456.60 ((50,270-12,570) x 6% = 2,262.00, plus (60,000-50,270) x 2% = 194.60) = 13,888.60, wrong because the stem excludes NIC; D is (60,000-12,570) x 40% = 18,972, ignoring the basic band; E is 18,972 + 2,456.60 = 21,428.60, combining D's error with NIC. All five option figures reproduce exactly. Law current: opened ITA 2007 s 10 and s 35 on legislation.gov.uk (s 10(5) basic rate limit 37,700; s 35(1) 12,570; s 35(2) one-half reduction above 100,000) and the GOV.UK rates page, which states the current tax year is 6 April 2026 to 5 April 2027, standard allowance 12,570, bands 12,571-50,270 at 20% and 50,271-125,140 at 40%; the GOV.UK current-and-past table confirms 12,570 and the 100,000 income limit for 2026 to 2027. Nothing after lawAsOf 2026-12-03 changes the answer. NIC figures checked against GOV.UK Class 4 rates for 2026/27 (6% between 12,570 and 50,270, 2% above). In scope: FLK1 business-law-and-practice, topic business-taxation-income-and-corporation-tax exists in data/taxonomy.json; sole trader income tax is SQE1 syllabus material and English law. Single best answer: the stem clearly asks for income tax alone leaving NIC out, so C and E (which add Class 4) answer a different question; B is the only income-tax-only figure that is correct.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.gov.uk/income-tax-rates",
+    "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+    "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions"
+  ],
+  "checkedAt": "2026-12-07T05:14:56.000Z"
+}

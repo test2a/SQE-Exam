@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-business-law-and-practice-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-57",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Ran q:figures (no figure-audit problems). Decided independently: PA 12,570; non-savings taxable 30,000-12,570 = 17,430 at 20% = 3,486.00; basic band left 37,700-17,430 = 20,270. She has no higher-rate income, so s 12B(4) gives a savings allowance of 1,000 (nil where any income is additional-rate, 500 where any is higher-rate; the GOV.UK savings page confirms 1,000 basic / 500 higher / 0 additional). Interest 3,000: 1,000 at the savings nil rate, the remaining 2,000 within the 20,270 basic band at 20% = 400.00. Total 3,486+400 = 3,886. Marked A. The personal allowance is used first, as HMRC's own worked example on the savings page does, and on these figures the alternative starting-rate-for-savings route gives the same 3,886, so there is no defensible second answer. Distractors: B 3,486 treats the whole 3,000 as covered, but the allowance is 1,000 not 3,000; C 3,486+3,000x20%=600 = 4,086, ignoring the allowance; D adds 37,700x8%=3,016 of Class 1 (the option prints 1,394.40), but either way the stem excludes NI and asks for income tax alone, so D is wrong on its own face; E 3,486+2,500x20%=500 = 3,986, wrongly applying the 500 higher-rate allowance. A is the only option below 3,986, so there is no rounding ambiguity. Law: ss 12B(2)-(4) and 10(5) checked as in force on legislation.gov.uk; GOV.UK income-tax-rates confirms 2026/27 with PA 12,570 and basic band 12,571 to 50,270. No amendment after lawAsOf 2026-12-03 changes the answer. In scope: FLK1 business-law-and-practice, topic business-taxation-income-and-corporation-tax is in data/taxonomy.json.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/12B",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.gov.uk/income-tax-rates",
+    "https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free"
+  ],
+  "checkedAt": "2026-12-07T05:14:59.000Z"
+}

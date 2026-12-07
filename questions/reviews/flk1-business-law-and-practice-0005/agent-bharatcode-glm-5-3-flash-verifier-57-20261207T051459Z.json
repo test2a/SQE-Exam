@@ -1,0 +1,26 @@
+{
+  "questionId": "flk1-business-law-and-practice-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-57",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "fail",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Ran q:figures (no figure-audit problems). Arithmetic checked independently and the marked answer is right: gross Gift Aid 2,000/0.8 = 2,500 (s 58(2)); adjusted net income 110,000-2,500 = 107,500; taper (107,500-100,000)/2 = 3,750 so PA 12,570-3,750 = 8,820 (s 35(1)-(2)); taxable 110,000-8,820 = 101,180; s 414(2)(b) increases both the basic rate limit and the higher rate limit by the grossed up gift, so basic limit 37,700+2,500 = 40,200; tax 40,200x20% = 8,040 plus 60,980x40% = 24,392, total 32,432. Options A, B (32,932 on unextended bands) and D (32,432 plus Class 4 of 2,262+1,194.60 = 3,456.60 = 35,888.60) all recompute correctly. BLOCKING DEFECT in option E. E's stated sum is arithmetically right: deducting the gross gift from 110,000 leaves 107,500, taxable 107,500-7,570 (PA ignoring the taper) = 99,930, and 40,200x20%=8,040 plus 59,730x40%=23,892 = 31,932. But that premise cannot survive: the same 2,500 has already reduced adjusted net income, so a candidate applying E's own logic grosses the gift up once, keeps PA 8,820 and gets 98,680 taxable: 8,040 plus 58,480x40%=23,392 = 31,432. E's deduction-in-full premise thus does not produce E's figure, and on its own terms it lands exactly on option C (31,432), which is already a trap. Separately, C's stated figure is internally inconsistent: 110,000-7,570 = 102,430, so C should be 7,540+25,892 = 33,432, which is exactly what the whyWrong for C says, not the 31,432 stated (31,432 is only reached by ignoring the donation while also extending the bands). Two of five options are explained by sums that do not give their printed figures. Fix E's premise and figure and C's figure, then re-review. Law checked as in force: ss 10(5)-(6), 35, 58 and 414 on legislation.gov.uk; GOV.UK adjusted-net-income confirms the 1.25 gross-up; no change after lawAsOf 2026-12-03 affects the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/414",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/58",
+    "https://www.gov.uk/income-tax-rates",
+    "https://www.gov.uk/guidance/adjusted-net-income"
+  ],
+  "checkedAt": "2026-12-07T05:14:59.000Z"
+}

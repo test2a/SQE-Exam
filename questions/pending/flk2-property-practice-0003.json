@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0003",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "contract-and-exchange"
+  ],
+  "stem": "Your firm acts for the seller of a freehold house. Contracts were exchanged on 5 October 2026, a Monday, on the Standard Conditions of Sale (Fifth Edition, 2018 Revision) without amendment. The buyer failed to complete on the completion date and has still not paid the balance. Nothing in the contract varies the standard position and no bank holiday falls in the relevant periods. On Monday 9 November 2026 your firm serves a notice to complete on the buyer. The seller asks when the notice expires, what the position becomes at that point, and what the seller may then do. Which statement is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The notice expires on 23 November 2026; time then becomes of the essence, and if the buyer still fails to complete the seller may rescind and forfeit the deposit."
+    },
+    {
+      "key": "B",
+      "text": "The notice expires on 20 November 2026; time is of the essence from service, and the seller may rescind on 20 November."
+    },
+    {
+      "key": "C",
+      "text": "The notice expires on 23 November 2026; time then becomes of the essence, but the seller may only claim damages and must still complete."
+    },
+    {
+      "key": "D",
+      "text": "The notice expires on 9 December 2026, being twenty working days from service, and the seller may then rescind."
+    },
+    {
+      "key": "E",
+      "text": "The notice expires on 23 November 2026; the buyer may then rescind and recover the deposit because the seller has delayed completion."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Condition 6.1.1 makes completion due twenty working days after the date of the contract and provides that time is not of the essence unless a notice to complete is served. Condition 6.8.1 allows a party who is ready, able and willing to complete to serve such a notice after the completion date, and condition 6.8.2 gives the buyer ten working days after service, excluding the day on which the notice is given, and makes time of the essence. Counting from Tuesday 10 November 2026 and excluding weekends, the days are 10, 11, 12, 13, 16, 17, 18, 19, 20 and 23 November, so the notice expires on 23 November 2026. If the buyer still fails to comply, condition 7.4.2 allows the seller to rescind the contract, and on rescission the deposit is forfeited and kept. Option C is the closest distractor: it gives the right date and the right effect on time, but understates the seller's remedy, which includes rescission and forfeiture, not damages alone.",
+  "whyWrong": {
+    "B": "Ten working days excluding the day of service runs to 23 November 2026, not 20 November; time becomes of the essence at the end of the notice period, not on service.",
+    "C": "The date is right, but condition 7.4.2 permits rescission and forfeiture of the deposit once the buyer fails to comply; the seller is not confined to damages.",
+    "D": "Twenty working days is the period for completion under condition 6.1.1, not the period of a notice to complete, which is ten working days under condition 6.8.2.",
+    "E": "Rescission for failure to complete is the seller's remedy for the buyer's default; the buyer cannot rescind and recover the deposit where the buyer is the party in default."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "Standard Conditions of Sale (Fifth Edition, 2018 Revision), conditions 6.1.1, 6.8.1, 6.8.2 and 7.4.2",
+      "url": "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Property Law and Practice - contract and exchange: completion and notices",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+  "createdAt": "2026-12-07T05:15:22.172Z"
+}

@@ -1,0 +1,30 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-56",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key, and B is right: the injury is unambiguously grievous bodily harm (a deep cut through the cheek with glass driven into the wound, stitched under general anaesthetic, a blood transfusion for blood loss, and permanent facial scarring and numbness - really serious harm, well beyond the 'more than transient and trifling' threshold for ABH), and s 20 is the only defensible charge: the man unlawfully and maliciously wounded/inflicted GBH, and 'maliciously' is satisfied by his admitted foresight that the blow could cut, which is foresight of some physical harm (R v Savage; DPP v Parmenter [1992] 1 AC 699). s 18 fails because there is no intent to cause really serious harm and no intent to resist or prevent lawful apprehension. C fails because the harm is GBH, not ABH. D fails because s 39 CJA 1988 battery is a summary offence that cannot reflect really serious harm. E states s 20 wrongly: s 20 needs only intention or foresight of some harm. THE DEFECT (reasoningSound): both the reasoning and whyWrong A say s 18 requires 'an intention to wound or cause grievous bodily harm' / 'intended to wound or cause really serious harm'. That is wrong: the ulterior intent in s 18 is 'intent to do some grievous bodily harm' (or intent to resist or prevent lawful apprehension); an intention merely to wound is not enough - R v Taylor [2009] EWCA Crim 544, para 3: 'an intent to wound is insufficient' (opened on Find Case Law; the trial judge's direction that intent to cause GBH or a wound sufficed was a misdirection and the conviction was quashed). The reasoning even quotes the statutory phrase 'grievous bodily harm' while inserting 'wound' into the intent, which teaches candidates the wrong s 18 test and would lead them to choose s 18 on facts showing only intent to wound. The answer is unaffected because this man had only foresight, but a right answer with a wrong statement of the governing mens rea fails reasoningSound under VERIFY.md. FIX: in the reasoning and in whyWrong A, state that s 18 requires an intention to cause really serious harm (or an intention to resist/prevent lawful apprehension), that an intention merely to wound is insufficient (R v Taylor), and that foresight that the blow might cut satisfies neither. SOURCES: opened OAPA 1861 ss 18, 20 and 47 through r.jina.ai (titles 'Offences against the Person Act 1861'); s 18 text read ('wound or cause any grievous bodily harm ... with intent ... to do some grievous bodily harm ... or with intent to resist or prevent the lawful apprehension or detainer of any person'); s 20 E+W text read; s 47 read (assault occasioning actual bodily harm, 7 years on indictment in the E+W version). Sentencing Council guideline opened (title 'Inflicting grievous bodily harm/ Unlawful wounding/ ...'), 'Section 20 Maximum: 5 years' custody', effective 1 July 2021, last updated 5 October 2026. CPS charging standard opened (title 'Offences against the Person, incorporating the Charging Standard', page footer 'Updated: ... 21 Nov 2025; 26 Feb 2026'), which states the s 20 mens rea as intending or foreseeing that the act might cause some harm and confirms the s 18/s 20 distinction turns on intention. I could NOT open the Savage/Parmenter report: BAILII (both www and beta) returned bot-challenge pages and Find Case Law has no copy of [1992] 1 AC 699; the proposition the question attributes to it is quoted verbatim in the CPS charging standard and is not affected by any later authority I found, and the statutes themselves are unchanged, so lawCurrent passes on this record. No amendment after lawAsOf 2026-12-03 changes the answer. Topic non-fatal-offences exists in data/taxonomy.json; English and Welsh law; standard difficulty.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/18",
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/20",
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/47",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1861/100/section/18",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1861/100/section/20",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1861/100/section/47",
+    "https://caselaw.nationalarchives.gov.uk/ewca/crim/2009/544",
+    "https://caselaw.nationalarchives.gov.uk/ewca/crim/2009/544/data.pdf",
+    "https://www.cps.gov.uk/legal-guidance/offences-against-person-incorporating-charging-standard",
+    "https://sentencingcouncil.org.uk/guidelines/inflicting-grievous-bodily-harm-unlawful-wounding-racially-or-religiously-aggravated-gbh-unlawful-wounding/"
+  ],
+  "checkedAt": "2026-12-07T05:26:11.000Z"
+}

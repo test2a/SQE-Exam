@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-criminal-law-and-practice-0003",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "criminal-law-and-practice",
   "topics": [
@@ -31,9 +31,9 @@
     }
   ],
   "answer": "B",
-  "reasoning": "Section 20 of the Offences against the Person Act 1861 is committed where a person unlawfully and maliciously wounds or inflicts grievous bodily harm. A wound is a break in the continuity of the skin, and grievous bodily harm means really serious harm; stitching under general anaesthetic, a blood transfusion and permanent scarring and numbness put this injury well beyond harm that is transient and trifling. Maliciously requires only an intention, or foresight of the risk, that the act might cause some physical harm: R v Savage; DPP v Parmenter [1992] 1 AC 699, as the CPS charging standard for offences against the person states. The man admitted realising the blow could cut, so the mens rea for section 20 is made out even though he did not intend really serious harm. The closest distractor is section 18: that offence requires proof of an intention to wound or cause grievous bodily harm, or an intention to resist or prevent a lawful apprehension, and foresight that some injury might result is not that intent; there is also no planning, prior threat or admission from which such an intent could be inferred. Section 47 is the charge where the harm occasioned by the assault is actual bodily harm only, whereas here the harm is really serious. Section 20 is triable either way with a maximum of five years' custody under the Sentencing Council guideline, against a maximum of life imprisonment for section 18.",
+  "reasoning": "Section 20 of the Offences against the Person Act 1861 is committed where a person unlawfully and maliciously wounds or inflicts grievous bodily harm. A wound is a break in the continuity of the skin, and grievous bodily harm means really serious harm; stitching under general anaesthetic, a blood transfusion and permanent scarring and numbness put this injury well beyond harm that is transient and trifling. Maliciously requires only an intention, or foresight of the risk, that the act might cause some physical harm: R v Savage; DPP v Parmenter [1992] 1 AC 699, as the CPS charging standard for offences against the person states. The man admitted realising the blow could cut, so the mens rea for section 20 is made out even though he did not intend really serious harm. The closest distractor is section 18: that offence requires proof of an intention to cause grievous bodily harm, or an intention to resist or prevent a lawful apprehension; an intention to wound alone is not enough, as R v Taylor confirms, and foresight that some injury might result is not that intent; there is also no planning, prior threat or admission from which such an intent could be inferred. Section 47 is the charge where the harm occasioned by the assault is actual bodily harm only, whereas here the harm is really serious. Section 20 is triable either way with a maximum of five years' custody under the Sentencing Council guideline, against a maximum of life imprisonment for section 18.",
   "whyWrong": {
-    "A": "Section 18 requires proof that the defendant intended to wound or cause really serious harm, or intended to resist or prevent a lawful apprehension. Foresight that the blow might cut is recklessness as to some harm, which cannot satisfy section 18, and the facts disclose no planning, prior threats or admission from which an intent to cause really serious harm could be inferred.",
+    "A": "Section 18 requires proof that the defendant intended to cause really serious harm, or intended to resist or prevent a lawful apprehension; an intention to wound is not sufficient (R v Taylor [2009] EWCA Crim 544). Foresight that the blow might cut is recklessness as to some harm, which cannot satisfy section 18.",
     "C": "The injury is not actual bodily harm but really serious harm: it required surgery under general anaesthetic and a blood transfusion and left permanent scarring and numbness. Section 47 is the appropriate charge where the assault occasions harm more than transient and trifling but short of grievous bodily harm.",
     "D": "Battery under section 39 of the Criminal Justice Act 1988 is complete on the intentional or reckless application of unlawful force and requires no injury at all, so it cannot be the charge that reflects injuries requiring surgery and a transfusion. The charge must reflect the really serious harm actually caused.",
     "E": "An offence under section 20 does not require an intention to cause really serious harm. Maliciously is satisfied by an intention, or foresight of the risk, that the act might cause some physical harm, per R v Savage; DPP v Parmenter [1992] 1 AC 699."
@@ -67,12 +67,17 @@
       "type": "guidance",
       "cite": "Sentencing Council, Inflicting grievous bodily harm / Unlawful wounding guideline (in force from 1 July 2021, last updated 5 October 2026), section 20 maximum",
       "url": "https://sentencingcouncil.org.uk/guidelines/inflicting-grievous-bodily-harm-unlawful-wounding-racially-or-religiously-aggravated-gbh-unlawful-wounding/"
+    },
+    {
+      "type": "case",
+      "cite": "R v Taylor [2009] EWCA Crim 544",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2009/544"
     }
   ],
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Criminal Law and Practice — non-fatal offences against the person (ss 18, 20 and 47 OAPA 1861)",
   "difficulty": "standard",
   "status": "pending",
-  "createdBy": "agent:bharatcode/glm-5.3-flash:author-14",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
   "createdAt": "2026-12-04T10:12:09.000Z"
 }

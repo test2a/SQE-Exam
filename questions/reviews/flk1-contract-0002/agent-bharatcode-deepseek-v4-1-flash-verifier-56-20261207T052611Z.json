@@ -1,0 +1,30 @@
+{
+  "questionId": "flk1-contract-0002",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-56",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C from the stem before reading the key. The breach relied on is the botched first service visit, not the description: the mixer worked until the dealer's own engineer failed to reconnect the valve during that visit, so there was no breach of the s 13 or s 14 terms at delivery. The servicing and parts promise is an express term with no statutory condition status; s 11(3) requires classification by construction, and the Hong Kong Fir test asks whether the breach deprived the buyer of substantially the whole benefit. Eight days' lost production inside a twelve-month servicing contract, followed by a year of trouble-free running and a promise to complete the remaining visits, leaves the substantial benefit intact, so damages only. SOURCES: opened SOGA 1979 ss 11, 13, 14 and 15A through r.jina.ai (each returned title 'Sale of Goods Act 1979'); s 11(3) (classification by construction), s 11(4) (acceptance converts a condition breach into a warranty breach, damages survive), s 13(1A) and s 14(6) (description and satisfactory quality/fitness terms are conditions), s 15A(1)(a)-(b) (right to reject for breach of a s 13, 14 or 15 term, but where the breach is 'so slight that it would be unreasonable for him to reject them' it is not treated as a condition), s 15A(2) ('This section applies unless a contrary intention appears in, or is to be implied from, the contract') and s 15A(3) (burden on the seller). The old 'if the buyer does not deal as consumer' words in s 15A(1) were omitted on 1.10.2015 by CRA 2015 Sch 1 para 15, so the current text is the one used. Hong Kong Fir Shipping v Kawasaki Kisen Kaisha [1961] EWCA Civ 7 opened at beta.bailii.org through r.jina.ai (title confirmed) and contains the 'substantially the whole benefit which it was intended that he should obtain from the contract' test; nothing suggests it has been overruled. FOUR DISTRACTORS: A is false on its own words - the universal 'always a breach of condition' contradicts s 11(3), which makes classification a question of construction; an express promise is not a condition merely because it is express. B invents a requirement to allow the seller a further reasonable time to cure, which neither SOGA nor Hong Kong Fir imposes. D treats the service promise as a condition and says acceptance has extinguished damages, whereas s 11(4) only downgrades a condition breach to a warranty breach and leaves damages available. E reverses s 15A(1)(a): s 15A operates precisely where there would be a right to reject for breach of a s 13, 14 or 15 term, and only a contrary intention under s 15A(2), not the existence of a description, displaces it. The reasoning states the 'so slight' limb and the contrary-intention limb accurately and applies them to these facts without a gap; its s 15A discussion is relevant surplusage explaining why the statutory conditions give no right to reject, and it correctly identifies the service promise as the operative term. Law unchanged at lawAsOf 2026-12-03 and today; CRA 2015 does not apply to this commercial buyer. Topic terms-conditions-and-warranties exists in data/taxonomy.json; English and Welsh law; standard difficulty. C is the only defensible option.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/11",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/13",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/14",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/15A",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1979/54/section/11",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1979/54/section/13",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1979/54/section/14",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1979/54/section/15A",
+    "https://beta.bailii.org/ew/cases/EWCA/Civ/1961/7.html",
+    "https://r.jina.ai/https://beta.bailii.org/ew/cases/EWCA/Civ/1961/7.html"
+  ],
+  "checkedAt": "2026-12-07T05:26:11.000Z"
+}

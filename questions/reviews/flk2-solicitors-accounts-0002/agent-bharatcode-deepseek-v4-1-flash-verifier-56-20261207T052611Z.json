@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-56",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A before reading the key. The net sale proceeds are client money under rule 2.1(a) of the SRA Accounts Rules 2019 (money held or received relating to regulated services delivered to a client) and rule 2.3 required them to be paid promptly into a client account; none of the 2.3 exceptions applies, and the firm did so. The interest question is governed by rule 7: rule 7.1 requires the firm to account to the client for 'a fair sum of interest' on client money held on her behalf, but rule 7.2 permits 'a written agreement' coming to 'a different arrangement ... as to the payment of interest', provided the firm gives 'sufficient information to enable them to give informed consent'. The client care terms signed before the retainer set out the calculation, the rate and the £50 de minimis, and the stem states she had sufficient information to give informed consent, so there is a valid rule 7.2 arrangement and the firm may pay on that basis rather than the bank's actual figure. A states this correctly. SOURCES: opened the SRA Accounts Rules page on sra.org.uk through r.jina.ai (title 'SRA Accounts Rules', published 25 November 2019) and read the rules myself rather than trusting the citation: rule 2.1(a) (definition of client money), rule 2.3 (prompt payment into a client account unless an exception applies), rule 4.1 ('You keep client money separate from money belonging to the authorised body'), rule 7.1 ('You account to clients or third parties for a fair sum of interest on any client money held by you on their behalf'), rule 7.2 (written agreement and informed consent) and rule 8.1 (records). The £50 threshold is the firm's own agreed de minimis, not an SRA figure, so there is no stale-threshold issue. DISTRACTORS: B is wrong because the Rules prescribe no interest formula; the default is a fair sum under rule 7.1. C is wrong because rule 7.2 expressly allows an advance written arrangement on a different basis. D reaches the right result for the wrong reason and is therefore wrong: client money is kept separate under rule 4.1 and rule 7.1 imposes the duty to account, so the firm cannot treat the interest as its own simply because it holds the account. E is wrong because proceeds of sale are client money under rule 2.1(a) and rule 2.3 requires them in a client account; the office account would be the breach, and the interest rules apply to client money. The reasoning applies rules 7.1 and 7.2 to these facts, correctly identifies the written arrangement and informed consent, and explains why D's reasoning is the opposite of the Rules. No amendment to the Rules since 25 November 2019 affects the rules cited, and nothing after lawAsOf 2026-12-03 changes the answer. Topic interest ('Interest on client money') exists in data/taxonomy.json; English and Welsh law (SRA-regulated firm); standard difficulty. A is the only statement that is both correct and complete.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://r.jina.ai/https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-07T05:26:11.000Z"
+}

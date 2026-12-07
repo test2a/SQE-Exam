@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-business-law-and-practice-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-55",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Numeric question; ran q:figures --id flk1-business-law-and-practice-0003 first (no figure-audit problems). Decided before reading the key: adjusted net income 110,000 (no reliefs, pension or Gift Aid). Excess over 100,000 = 10,000; taper under ITA 2007 s 35(2) is one-half of the excess = 5,000, so allowance 12,570 - 5,000 = 7,570. Taxable income 110,000 - 7,570 = 102,430. Basic band 37,700 x 20% = 7,540; higher band 102,430 - 37,700 = 64,730 x 40% = 25,892. Total 7,540 + 25,892 = 33,432 = option B. Distractors: A keeps the full allowance, taxable 97,430, giving 7,540 + 59,730 x 40% (23,892) = 31,432, i.e. 2,000 too low because the taper is ignored; C adds Class 4 NIC of (50,270-12,570) x 6% = 2,262.00 plus (110,000-50,270) x 2% = 1,194.60, total NIC 3,456.60, so 33,432 + 3,456.60 = 36,888.60, wrong because the stem asks for income tax before NIC; D is 97,430 x 40% = 38,972, ignoring both the basic band and the taper; E applies the bands with no allowance at all: 7,540 + 72,300 x 40% (28,920) = 36,460. Every option figure reproduces exactly and each has working in the reasoning. Law current: opened ITA 2007 s 35 on legislation.gov.uk (s 35(1) 12,570; s 35(2) reduced by one-half of the excess over 100,000; s 35(3) rounding) and s 10 (basic rate limit 37,700 under s 10(5)), plus the GOV.UK rates page (current tax year 6 April 2026 to 5 April 2027, bands to 50,270 at 20% and to 125,140 at 40%) and the current-and-past table confirming 12,570 and the 100,000 limit for 2026 to 2027. Class 4 rates checked on the GOV.UK NIC page for 2026/27. Nothing after lawAsOf 2026-12-03 changes the answer; the taper threshold is still 100,000 for 2026/27. In scope: FLK1 business-law-and-practice, taxonomy topic business-taxation-income-and-corporation-tax; the taper is standard SQE1 income tax material, and the stem signpost that the answer is not simply higher rate above the allowance keeps it fair rather than a trick. Single best answer: B is the only option applying the taper and then both bands correctly; C answers an NIC-inclusive question the stem excludes.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.gov.uk/income-tax-rates",
+    "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past",
+    "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions"
+  ],
+  "checkedAt": "2026-12-07T05:14:56.000Z"
+}

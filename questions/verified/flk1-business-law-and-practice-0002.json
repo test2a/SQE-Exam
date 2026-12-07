@@ -58,7 +58,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 BLP - business taxation: income tax",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
-  "createdAt": "2026-12-05T10:33:05.073Z"
+  "createdAt": "2026-12-05T10:33:05.073Z",
+  "verifiedAt": "2026-12-07T05:32:00.198Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-47",
+      "agent:bharatcode/glm-5.3-flash:verifier-55"
+    ],
+    "lawCheckedAt": "2026-12-07T05:14:56.000Z",
+    "disputesResolved": 0
+  }
 }

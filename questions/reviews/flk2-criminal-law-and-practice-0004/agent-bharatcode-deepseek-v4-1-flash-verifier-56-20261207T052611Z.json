@@ -1,0 +1,28 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-56",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E before reading the key and worked the detention arithmetic from the stem. The 4pm arrest is not the relevant time: under s 41(2)(d) PACE 1984, in any case not within (a), (b), (c) or (5), the relevant time is the time the arrested person arrives at the first police station to which he is taken after arrest, which is 5pm on Tuesday. 24 hours expire at 5pm on Wednesday; 36 hours expire at 5am on Thursday. The superintendent's authorisation at 3pm on Wednesday is 22 hours after the relevant time, so it is inside the s 42(4)(a) limit ('No authorisation ... more than 24 hours after the relevant time') with two hours to spare. s 42(1) is satisfied on the facts: the officer is of superintendent rank and responsible for the station; detention without charge is necessary to obtain evidence by questioning; robbery is an indictable offence; the investigation is being conducted diligently and expeditiously. The authorisation can run to 36 hours after the relevant time, i.e. 5am Thursday, and s 42(10) requires release no later than that unless he is charged or s 43 applies. s 41(1) is expressly 'subject to ... sections 42 and 43', and s 41(8) disapplies the 24-hour release duty where detention is authorised under s 42 or 43, so A's 'no extension in any circumstances' is false. B is wrong on rank (the custody officer has no s 42 power) and on the period (a further 12 hours is not the statutory measure). C is wrong on rank (inspector) and on the limit: 96 hours is reachable only through a magistrates' court warrant of further detention under ss 43-44, never by police authorisation. D is wrong because s 58(1) entitles an arrested person to consult a solicitor privately 'at any time'; the right does not expire after 24 hours. SOURCES: opened PACE 1984 ss 41, 42, 43 and 58 through r.jina.ai (each returned title 'Police and Criminal Evidence Act 1984'), and read s 41(1), s 41(2)(d), s 41(7)-(8), s 42(1), s 42(4)(a)-(b), s 42(9)-(10), s 43(1) and s 58(1). MINOR, NON-BLOCKING PRECISION POINT: whyWrong D says s 42(9) 'requires the authorising officer to inform the detainee of that right when continued detention is authorised'; s 42(9) in fact applies only where, at the time of authorisation, the person 'has not yet exercised' a s 56 or s 58 right, so on these facts (he has already consulted a solicitor) it does not bite. That does not weaken the answer to D, which rests on s 58(1)'s 'at any time', and no other option becomes defensible. I also considered s 42(4)(b) (no authorisation before the second s 40 review): the first review is due within six hours of detention being first authorised and the second within nine hours after that, so by 3pm Wednesday both were due; the stem's diligent investigation and three interviews are consistent with that, and no option turns on it. Law current: the only recent amendments noted on these sections (Policing and Crime Act 2017, PCSC Act 2022) do not change the analysis, and nothing after lawAsOf 2026-12-03 affects the answer. Topic police-investigation-and-pace exists in data/taxonomy.json; English and Welsh law; standard difficulty. E is the only statement that is both accurate and complete.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/41",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/42",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/43",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/58",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1984/60/section/41",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1984/60/section/42",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1984/60/section/43",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1984/60/section/58"
+  ],
+  "checkedAt": "2026-12-07T05:26:11.000Z"
+}

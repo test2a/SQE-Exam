@@ -1,0 +1,28 @@
+{
+  "questionId": "flk1-business-law-and-practice-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-57",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Ran q:figures (no figure-audit problems). Decided the answer independently before reading the key: PA 12,570; taxable 85,000-12,570=72,430; salary slice 45,000-12,570=32,430 at 20% = 6,486.00; basic band left 37,700-32,430=5,270. Dividends are the top slice; the 500 dividend nil rate (s 8(A1) at 0%, allowance 500 per the GOV.UK tax-on-dividends page for 6 April 2026 to 5 April 2027) uses 500 of that 5,270, leaving 4,770 at 10.75% = 512.775, and the balance 40,000-500-4,770=34,730 at 35.75% = 12,415.975. Sum 6,486.00+512.775+12,415.975 = 19,414.75. The marked A is 19,414.76, a 1p difference arising only from rounding each slice up (512.78 and 12,415.98); immaterial and not a second defensible answer, so answerCorrect passes. Distractors recomputed, each fails on its own stated error: B 6,486 plus 5,270x10.75%=566.525 plus 34,730x35.75%=12,415.975 = 19,468.50, i.e. it omits the 500 nil-rate band; C 6,486 plus 40,000x35.75%=14,300 = 20,786, ignoring both the nil rate and the basic band open to dividends; D 37,700x20%=7,540 plus 34,730x40%=13,892 = 21,432, taxing dividends at non-savings rates; E adds Class 1 of 32,430x8%=2,594.40 to 19,414.75 = 22,009.15, but the stem asks for income tax only. No option nests inside another (all gaps between neighbouring options exceed 54 pounds), so there is no rounding ambiguity between options. The reasoning states the correct order of income, the correct band arithmetic and the correct rates. lawAsOf 2026-12-03: s 10(5) basic rate limit 37,700 and s 8 dividend rates 0/10.75/35.75/39.35 checked as in force on legislation.gov.uk; GOV.UK confirms the 2026/27 basic band 12,571 to 50,270 and the 500 dividend allowance. No amendment after that date changes the answer. In scope: FLK1 business-law-and-practice, topic business-taxation-income-and-corporation-tax is in data/taxonomy.json.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/8",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/12B",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/414",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/58",
+    "https://www.gov.uk/income-tax-rates",
+    "https://www.gov.uk/tax-on-dividends"
+  ],
+  "checkedAt": "2026-12-07T05:14:59.000Z"
+}

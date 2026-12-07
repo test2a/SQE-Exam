@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-legal-services-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-58",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D from the stem before reading the key. Opened the SRA Code of Conduct for Solicitors (current version in effect from 11 April 2025) and read paras 8.6 and 8.7 verbatim: 8.6 requires information in a way the client can understand so they can make informed decisions; 8.7 requires 'the best possible information about how their matter will be priced and, both at the time of engagement and when appropriate as their matter progresses, about the likely overall cost of the matter and any costs incurred'. The £1,800 quote met the engagement limb only. The collapsed chain and the instructed negotiation over survey defects made a progress update 'appropriate' well before completion, so silence until the £4,300 bill breaches the continuing limb of 8.7; D states exactly that. Opened the Code of Conduct for Firms and confirmed para 7.1(c) applies paras 8.1-8.11 to the firm as though references to 'you' were to the firm, so the duty bites on Kaur & Blake Ltd. Opened the SRA Transparency Rules: rule 1.1 and rule 1.3(a) (conveyance of residential freehold or leasehold sales or purchases) require website cost information for the listed services, rule 1.5 prescribes its content and rule 1.6 requires prominence. That is a separate publication duty; it is not the only source of a cost-information duty and does not displace the individual duty in 8.7, so E fails. A invents a 50 per cent tolerance that appears nowhere in the Code, rules or guidance; B contradicts the express words 'and when appropriate as their matter progresses' and adds a client-request condition that does not exist; C converts an information duty into a guarantee that the bill will not exceed the estimate, which 8.7 is not. No amendment after lawAsOf 2026-12-03 changes the answer.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/"
+  ],
+  "checkedAt": "2026-12-07T05:20:18.000Z"
+}
