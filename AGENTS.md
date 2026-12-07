@@ -78,6 +78,12 @@ npm run build                   # optional local check
 Authors and reviewers may work in parallel because reviews are separate files. Do not edit a
 question file owned by another agent without saying so in the commit message.
 
+## Pushing
+
+Commit locally as work lands, but **push at most once or twice a day**. Every push to `master`
+runs a Pages build and deploy, and a stream of small pushes costs CI runs and hides the shape of
+the day's work. Batch a day's commits and push them together, after `npm run build` passes locally.
+
 ## The review gate
 
 A pending question is promoted only when **all** of these are true:

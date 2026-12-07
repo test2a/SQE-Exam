@@ -25,6 +25,7 @@ import { About } from './screens/About'
 import { Simulators } from './screens/Simulators'
 import { ClientAccountSim } from './simulators/ClientAccountSim'
 import { IncomeTaxSim } from './simulators/IncomeTaxSim'
+import { TimelineSim } from './simulators/TimelineSim'
 
 const taxonomy = taxonomyJson as unknown as Taxonomy
 const bank = bankJson as unknown as QuestionBank
@@ -183,7 +184,13 @@ export default function App() {
       content = (
         <Simulators active={which}>
           {(id) =>
-            id === 'income-tax' ? <IncomeTaxSim /> : <ClientAccountSim />
+            id === 'income-tax' ? (
+              <IncomeTaxSim />
+            ) : id === 'timeline' ? (
+              <TimelineSim />
+            ) : (
+              <ClientAccountSim />
+            )
           }
         </Simulators>
       )

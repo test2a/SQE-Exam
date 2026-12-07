@@ -11,6 +11,11 @@ const SIMULATORS = [
     label: 'Income tax',
     blurb: 'Income tax and national insurance for a sole trader, partner or employee, with every step of the calculation shown.',
   },
+  {
+    id: 'timeline',
+    label: 'Timelines',
+    blurb: 'Property and dispute timelines: where a question sits, how many days are left for the next step, and what follows it.',
+  },
 ]
 
 export function Simulators({

@@ -1,4 +1,4 @@
-_Updated 2026-12-04 07:10 UTC by the orchestrating session. Keep the newest round at the top._
+_Updated 2026-12-07 04:30 UTC. Push at most one or two times a day; commit locally in batches and push when the build passes._
 
 ### Round: five-option conversion and the independence rule
 
