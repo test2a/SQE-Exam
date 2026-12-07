@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-72",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B from the stem before reading the key. Arithmetic: bill 6,000 + 1,200 VAT = 7,200; held for A = 5,000; shortfall = 7,200 - 5,000 = 2,200, which had to come from B's 9,000. Rule 4.3 read verbatim: a bill must be given before the transfer, the payment must be for the specific sum in the bill, and it must be 'covered by the amount held for the particular client or third party' - the bill requirement was satisfied. Rule 5.3 read verbatim: 'You only withdraw client money from a client account if sufficient funds are held on behalf of that specific client or third party to make the payment' - only 5,000 was held for A, so 2,200 was taken against B's money. Rule 5.1 read verbatim: withdrawal is permitted for the purpose for which the money is held or on the client's instructions, so no SRA prior authorisation is needed for delivered costs. Rule 6.1 read verbatim requires correction promptly upon discovery and replacement of money improperly withdrawn. A is wrong: delivery of the bill satisfies 4.3 but not 5.3. C is wrong: 5.3 is client-specific, not fund-wide. D is wrong: 5.1(c) SRA authorisation is an alternative route, not a precondition. E is wrong: costs may be taken once billed; completion is irrelevant. Law current: SRA Accounts Rules opened 7 December 2026, rules 1-13 only; no amendment after lawAsOf 2026-12-03 changes the answer. Note for the author, not a gate failure: the authorities list rule 7.1, which the reasoning never uses.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-07T10:30:00.000Z"
+}

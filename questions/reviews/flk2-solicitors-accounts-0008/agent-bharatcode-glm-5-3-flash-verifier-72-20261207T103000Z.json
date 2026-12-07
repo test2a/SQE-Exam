@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-72",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A from the stem before reading the key. Arithmetic: 40,000 x 2% = 800 for a full year; 800 x 90/365 = 197.260; 197.26 to the nearest penny (the figures script agrees). The policy's 30 days is a holding threshold that triggers the obligation, not a period for which the figure should be halted or restarted; the money was held 90 days. Rule 7.1 read verbatim: a fair sum of interest on client money held on the client's behalf, with no requirement that the bank actually pay interest and no loss condition. Rule 7.2 read verbatim allows a written arrangement with sufficient information for informed consent, which the written policy given at the outset is. B is wrong: it imports a bank-actually-paid condition that rule 7.1 does not contain. C is wrong: 800 is a full year, not 90 days, and overstates fourfold. D is wrong: 65.75 = 800 x 30/365, treating the threshold as the whole period. E is wrong: interest belongs to the client, not the SRA. Note for the author, not a gate failure: the authorities list rules 5.3 and 6.1, which the reasoning never uses, and the reasoning gives the result without showing the 800 x 90/365 working; the working is correct and figures passes, but spelling out the two steps would help candidates. specRef is the bare 'FLK2 Solicitors Accounts' rather than a topic path; the subject and the interest topic both exist in data/taxonomy.json, so the gate passes. Law current: SRA Accounts Rules opened 7 December 2026, rules 1-13 only; no amendment after lawAsOf 2026-12-03 changes the answer.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-07T10:30:00.000Z"
+}

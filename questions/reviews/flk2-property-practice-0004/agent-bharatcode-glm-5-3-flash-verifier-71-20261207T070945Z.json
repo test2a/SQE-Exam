@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-property-practice-0004",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-71",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided before reading the key: 15 January 2027 + 14 calendar days = 29 January 2027. Arithmetic: 15 Jan + 16 days = 31 Jan, so 15 + 14 = 29 Jan; computed with Date.UTC(2027,0,15) + 14 days -> 2027-01-29, a Friday. FA 2003 s 76(1) (opened via proxy) requires the land transaction return before the end of the period of 14 days after the effective date, and s 86(1) requires payment not later than the filing date, so both fall on 29 January 2027. Option A matches. Penalty: Sch 10 para 3(1)-(2) read in full - flat-rate penalty of GBP 100 if the return is delivered within three months after the filing date, and GBP 200 in any other case; the revision 2 text now carries this three-month qualification, so the revision 1 defect verifier-67 and verifier-68 raised is cured. Interest: s 87(1A) makes interest run from the end of the 14-day period where a return is due within 14 days under s 76, so the 'interest on unpaid tax' tail of A is right, not misleading. Distractors: B (14 February) applies the pre-1 March 2019 thirty-day period - 15 Jan + 30 = 14 Feb, so the arithmetic is internally consistent but the period is repealed for these transactions; C (4 February) counts 14 working days and lands on a real working-day count but the statute counts calendar days (15 Jan + 14 working days would be 4 Feb given weekends), wrong unit; D (31 January) is the income tax self assessment date, not an SDLT date, and is 2 days after the statutory deadline; E wrongly moves liability to the seller - s 76(1) and s 86(1) put return and payment on the purchaser. No second defensible answer: A is the only option giving the right date and the right penalty structure. Checked at legislation.gov.uk version stated 'up to date with all changes known to be in force on or before 05 December 2026' for Sch 10 para 3; the listed outstanding effects to Sch 10 para 3 do not touch para 3(2), and none changes the answer after lawAsOf 2026-12-03. GOV.UK SDLT returns and payments page confirms 'within 14 days of completion'. FLK2 property-practice topic completion-and-post-completion exists in data/taxonomy.json. q:figures passed. Note for the bank, not a defect: my approval is from the same model family as verifier-70, so it should not be counted as the independent second approval required alongside that one.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/76",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/86",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/87",
+    "https://www.legislation.gov.uk/ukpga/2003/14/schedule/10/paragraph/3",
+    "https://www.gov.uk/stamp-duty-land-tax/returns-and-payments"
+  ],
+  "checkedAt": "2026-12-07T07:09:45.000Z"
+}

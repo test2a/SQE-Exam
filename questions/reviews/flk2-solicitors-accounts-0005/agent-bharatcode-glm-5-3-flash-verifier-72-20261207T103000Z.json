@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-72",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A from the stem before reading the key. Arithmetic: 1 March to 30 May is 90 days by date subtraction; 10,000 x 2% = 200 a year; 200 x 90/365 = 49.315; 49.32 to the nearest penny (the figures script agrees). Rule 7.1 read verbatim: 'You account to clients or third parties for a fair sum of interest on any client money held by you on their behalf' - no loss requirement and no carve-out for money wrongly held. Rule 7.2 read verbatim permits a written arrangement given sufficient information for informed consent, which the stem establishes. Rules 2.3 and 4.1 read verbatim: client money must be paid promptly into a client account and kept separate from the authorised body's money, so the 1-11 March banking in the business account was a breach. Rule 6.1 read verbatim: 'You correct any breaches of these rules promptly upon discovery'; corrected the same day, so the correction duty was met although the breach stands. B is wrong: it denies a breach that clearly occurred. C is wrong: the rule 7.2 policy expressly accrues from receipt whether or not the money was correctly banked, so the clock does not restart on 11 March; had it restarted, 80 days would give 43.84, not 49.32. D is wrong: 25 pounds is a payment threshold, not a cap. E is wrong: rule 7.1 has no out-of-pocket condition. Law current: SRA Accounts Rules page opened 7 December 2026, rules 1-13 only; no amendment after lawAsOf 2026-12-03 changes the answer.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-07T10:30:00.000Z"
+}

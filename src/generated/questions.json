@@ -1,7 +1,7 @@
 {
-  "bankVersion": "3afa4ae19af1",
-  "generatedAt": "2026-12-07T06:16:33.600Z",
-  "lastVerifiedAt": "2026-12-07T06:16:33.600Z",
+  "bankVersion": "dfa2934de936",
+  "generatedAt": "2026-12-07T07:29:11.721Z",
+  "lastVerifiedAt": "2026-12-07T07:29:11.718Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -2094,6 +2094,76 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-07T06:15:20.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0004",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "completion-and-post-completion"
+      ],
+      "stem": "Your firm acts for the buyer of a residential freehold in England. Completion took place on Friday 15 January 2027, and the buyer paid 425,000 pounds for the property. The buyer asks when the stamp duty land tax return must be filed and the tax paid, and what happens if the firm files late because it is waiting for a document from the seller. The buyer has heard that the deadline used to be thirty days and wonders whether that still applies. Which statement is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The return must be filed and the tax paid by 29 January 2027; a return filed late attracts a 100 pound penalty if filed within three months of the filing date and 200 pounds thereafter, with interest on unpaid tax."
+        },
+        {
+          "key": "B",
+          "text": "The return must be filed and the tax paid by 14 February 2027, because the period is thirty days from completion."
+        },
+        {
+          "key": "C",
+          "text": "The return must be filed and the tax paid by 4 February 2027, because the period is fourteen working days from completion."
+        },
+        {
+          "key": "D",
+          "text": "The return must be filed by 31 January 2027, the date used for self assessment, with payment due at the same time."
+        },
+        {
+          "key": "E",
+          "text": "No return is needed from the buyer, because the seller's solicitor is responsible for accounting for stamp duty land tax on the sale."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Under Finance Act 2003 s 76 a land transaction return must be delivered, and the tax paid, within 14 days after the effective date of the transaction, which is completion. Completion on Friday 15 January 2027 gives a deadline of Friday 29 January 2027: 15 January plus 14 calendar days. A return filed late attracts a penalty of 100 pounds if it is filed within three months of the filing date and 200 pounds if it is filed later (Finance Act 2003 Schedule 10 paragraph 3(2)), and interest runs on tax paid late under section 87. The thirty day period the buyer remembers was the position before the period was shortened to 14 days, so it no longer applies. Option C is the closest distractor: it uses the right number of days but counts working days, and the statute counts calendar days.",
+      "whyWrong": {
+        "B": "Thirty days was the old period, replaced by 14 days for transactions from 1 March 2019; the deadline here is 29 January 2027, not 14 February 2027.",
+        "C": "The 14 days are calendar days, not working days, so the deadline is Friday 29 January 2027, not 4 February 2027.",
+        "D": "31 January is the self assessment date for income tax; the land transaction return is due 14 days after completion, here 29 January 2027.",
+        "E": "The buyer is the purchaser and is liable to file the return and pay the tax, although a solicitor or agent usually does it on the buyer's behalf; the seller does not account for the buyer's SDLT."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Finance Act 2003, s 76 (return and payment within 14 days)",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/14/section/76"
+        },
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, Stamp Duty Land Tax: returns and payments",
+          "url": "https://www.gov.uk/stamp-duty-land-tax"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice - completion and post-completion: SDLT",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "createdAt": "2026-12-07T06:12:58.362Z",
+      "verifiedAt": "2026-12-07T07:29:11.718Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-71",
+          "agent:bharatcode/glm-5.3-flash:verifier-70"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-07T07:09:45.000Z",
         "disputesResolved": 0
       }
     },
