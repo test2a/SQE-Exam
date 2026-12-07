@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-solicitors-accounts-0007",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "solicitors-accounts",
   "topics": [
@@ -31,17 +31,17 @@
     }
   ],
   "answer": "D",
-  "reasoning": "The cheque was a mixed payment: 3,500 pounds was the firm's own money because it paid a bill already delivered, and 2,500 pounds was client money because it was an advance for a court fee the firm would pay on the client's behalf, which is money held in relation to regulated services under rule 2.1(a). Rule 4.1 requires client money to be kept separate from the firm's money, and rule 4.2 requires the firm to allocate funds from a mixed payment promptly to the correct client account or business account. Paying the whole cheque into the business account and recording it all on the office ledger therefore breached both rules, and the firm must correct it promptly under rule 6.1 by transferring 2,500 pounds to the client account and posting it on the client side of the ledger. Option E is the closest distractor: putting the whole cheque in the client account would itself hold the firm's 3,500 pounds in the wrong account.",
+  "reasoning": "The cheque was a mixed payment: 3,500 pounds was the firm's own money because it paid a bill already delivered, and 2,500 pounds was client money because it was an advance for a court fee the firm would pay on the client's behalf, which is money held in respect of an unpaid disbursement before delivery of a bill, and so client money under rule 2.1(d). Rule 4.1 requires client money to be kept separate from the firm's money, and rule 4.2 requires the firm to allocate funds from a mixed payment promptly to the correct client account or business account. Paying the whole cheque into the business account and recording it all on the office ledger therefore breached both rules, and the firm must correct it promptly under rule 6.1 by transferring 2,500 pounds to the client account and posting it on the client side of the ledger. Option E is the closest distractor: putting the whole cheque in the client account would itself hold the firm's 3,500 pounds in the wrong account.",
   "whyWrong": {
     "A": "A receipt from a client is not the firm's money merely because it comes from the client; the character of each part of the payment decides where it belongs.",
-    "B": "Only the 3,500 pounds had become the firm's money; the 2,500 pounds advance for a court fee remained client money under rule 2.1(a).",
+    "B": "Only the 3,500 pounds had become the firm's money; the 2,500 pounds advance for a court fee remained client money under rule 2.1(d).",
     "C": "The 3,500 pounds was properly the firm's money once its bill had been delivered, so it did not need to go to the client account at all.",
     "E": "Paying the whole 6,000 pounds into the client account would place the firm's own 3,500 pounds in the client account, contrary to rule 4.1."
   },
   "authorities": [
     {
       "type": "regulation",
-      "cite": "SRA Accounts Rules 2019, rules 2.1(a), 4.1, 4.2 and 6.1",
+      "cite": "SRA Accounts Rules 2019, rules 2.1(d), 4.1, 4.2 and 6.1",
       "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
     },
     {

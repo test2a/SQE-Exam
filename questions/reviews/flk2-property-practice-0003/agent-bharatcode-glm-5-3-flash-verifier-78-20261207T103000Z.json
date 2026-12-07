@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-property-practice-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-78",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Worked the date before reading the key. Notice given Monday 9 November 2026. Condition 6.8.2 (opened in the Law Society Standard Conditions of Sale specimen PDF, Fifth Edition 2018 Revision, p 2): 'the parties are to complete the contract within ten working days of giving a notice to complete, excluding the day on which the notice is given. For this purpose, time is of the essence'. Condition 1.1(m): working day = Monday to Friday, excluding Christmas Day, Good Friday and statutory bank holidays. Counting from Tuesday 10 November, skipping Sat 14/Sun 15 and Sat 21/Sun 22, and with no bank holiday in the period (stem says so; next England and Wales bank holiday is 25 and 28 December), the ten days are 10, 11, 12, 13, 16, 17, 18, 19, 20, 23 November, so the tenth and last working day is Monday 23 November 2026. I recomputed this in Python (weekday()<5 filter over 10-30 November): the tenth element is 2026-11-23, a Monday. Weekends excluded are 14/15 and 21/22 only. So expiry is 23 November, not 20 November (nine working days) and not 9 December. Twenty working days after the 9 November notice could not even fall in November (only 15 working days remain in the month, 10-30 November), which confirms D's 'twenty working days from service' has no basis in 6.8.2. Consequence: 6.8.1 lets a party who is ready, able and willing serve the notice after the completion date; 7.4.1 and 7.4.2 (opened, same PDF) provide that if the buyer fails to complete in accordance with the notice the seller may rescind, and on rescission may forfeit and keep any deposit and accrued interest, resell and claim damages. A is therefore right. Distractors: B wrong on both limbs (20 November is the ninth working day, so it is one working day short, and time becomes of the essence during the notice period under 6.8.2, not from service); C has the right date and right time effect but denies the rescission and forfeiture that 7.4.2 expressly confers, so it understates the remedy; D applies the 6.1.1 twenty-working-day completion period instead of the 6.8.2 ten; E reverses the parties, as only the seller can rescind under 7.4.2 (the buyer's route is 7.5.2, on the seller's failure, and it would return the deposit, not forfeit it). Each wrong option fails on the instrument's own words, not on facts missing from the stem. Single best answer: only A states the correct date, the correct time effect and the correct seller remedy; C is not 'less good' but positively wrong on the remedy, so there is no second defensible answer, and the stem asks one question (date, effect, and what the seller may then do). Law current: opened the specimen PDF and read 1.1(m), 6.1.1, 6.8.1, 6.8.2 and 7.4.2 verbatim; the Fifth Edition 2018 Revision remains the current edition stated on the Law Society page at lawAsOf 2026-12-03 and today, and I found no later revision in force. No amendment or transitional provision after lawAsOf changes the answer. In scope: property-practice is in data/taxonomy.json with topic contract-and-exchange, and notices to complete are FLK2 property practice completion material. English and Welsh law only. Difficulty 'advanced' is appropriate for a computation plus remedy question. q:figures reports no amount figures (this is a date question); both dates were independently recomputed as set out above.",
+  "citations": [
+    "https://portal.pls-solicitors.co.uk/assets/pdf/Standard%20Conditions%20of%20Sale.pdf",
+    "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale"
+  ],
+  "checkedAt": "2026-12-07T10:30:00.000Z"
+}

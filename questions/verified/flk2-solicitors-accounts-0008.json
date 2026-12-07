@@ -53,7 +53,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Solicitors Accounts",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
-  "createdAt": "2026-12-05T12:21:01.615Z"
+  "createdAt": "2026-12-05T12:21:01.615Z",
+  "verifiedAt": "2026-12-07T07:49:20.348Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-76",
+      "agent:bharatcode/glm-5.3-flash:verifier-72"
+    ],
+    "lawCheckedAt": "2026-12-07T10:30:00.000Z",
+    "disputesResolved": 0
+  }
 }

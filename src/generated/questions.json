@@ -1,7 +1,7 @@
 {
-  "bankVersion": "dfa2934de936",
-  "generatedAt": "2026-12-07T07:29:11.721Z",
-  "lastVerifiedAt": "2026-12-07T07:29:11.718Z",
+  "bankVersion": "45a5052832a9",
+  "generatedAt": "2026-12-07T07:49:20.358Z",
+  "lastVerifiedAt": "2026-12-07T07:49:20.358Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -930,6 +930,76 @@
         "crossModelApprovals": null,
         "lawCheckedAt": "2026-12-05T09:00:18.000Z",
         "disputesResolved": 1
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0003",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "pre-action-protocols-and-limitation"
+      ],
+      "stem": "A client was injured at work on 1 March 2024 when a stack of untreated timber fell on him. He knew at once that the injury was significant and that the employer's storage was at fault, and he instructed your firm the following week. The employer has since denied liability, and negotiations through the Pre-Action Protocol for Personal Injury Claims have stalled. It is now early December 2026. The client asks the last date on which proceedings can be issued without needing the court's permission to proceed out of time. Which date is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 March 2027, because the three years run from the date of the accident."
+        },
+        {
+          "key": "B",
+          "text": "28 February 2027, because the three-year period expires at the end of the day before the anniversary of accrual."
+        },
+        {
+          "key": "C",
+          "text": "1 March 2026, because the period is two years for a personal injury claim."
+        },
+        {
+          "key": "D",
+          "text": "28 February 2026, because time runs from the employer's denial of liability."
+        },
+        {
+          "key": "E",
+          "text": "There is no fixed last date, because the Pre-Action Protocol suspends the limitation period while negotiations continue."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Limitation Act 1980 s 11(1) applies a three-year period to actions for damages for personal injury, and s 11(4) runs it from the date the cause of action accrued or, if later, the date of knowledge. The cause of action accrued on 1 March 2024, when the injury and the employer's breach coincided, and the client had knowledge at that time, so nothing postpones the start. Three years from 1 March 2024 expires at the end of 28 February 2027, because the period ends on the day before the anniversary and 2027 is not a leap year. Proceedings issued on or before that date are in time; s 33 gives the court a discretion to extend, but the client asks about issuing without permission. The Pre-Action Protocol expects the parties to act promptly and allows three months for a response, but paragraph 1.6 warns that it does not stop time. Option A is the closest distractor: it states the right period but treats the anniversary itself as the last day.",
+      "whyWrong": {
+        "A": "Three years from 1 March 2024 ends at the end of 28 February 2027; a claim issued on 1 March 2027 would be out of time without the court's permission.",
+        "C": "The period for personal injury claims is three years under s 11(1), not two; two years is the position in some other jurisdictions, not England and Wales.",
+        "D": "Time runs from accrual or knowledge, not from the employer's denial of liability, and the period is three years, so the date is 28 February 2027.",
+        "E": "The Pre-Action Protocol does not suspend limitation: paragraph 1.6 expressly warns that the limitation period may expire while the protocol steps are taken."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Limitation Act 1980, ss 11, 14 and 33",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/11"
+        },
+        {
+          "type": "regulation",
+          "cite": "Pre-Action Protocol for Personal Injury Claims, para 1.6",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/protocol/prot_pic"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Dispute Resolution - limitation: personal injury claims",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "createdAt": "2026-12-07T05:15:22.172Z",
+      "verifiedAt": "2026-12-07T07:49:20.329Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-78",
+          "agent:bharatcode/glm-5.3-flash:verifier-77"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-07T10:30:00.000Z",
+        "disputesResolved": 0
       }
     },
     {
@@ -2099,6 +2169,71 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-property-practice-0003",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "contract-and-exchange"
+      ],
+      "stem": "Your firm acts for the seller of a freehold house. Contracts were exchanged on 5 October 2026, a Monday, on the Standard Conditions of Sale (Fifth Edition, 2018 Revision) without amendment. The buyer failed to complete on the completion date and has still not paid the balance. Nothing in the contract varies the standard position and no bank holiday falls in the relevant periods. On Monday 9 November 2026 your firm serves a notice to complete on the buyer. The seller asks when the notice expires, what the position becomes at that point, and what the seller may then do. Which statement is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The notice expires on 23 November 2026; time then becomes of the essence, and if the buyer still fails to complete the seller may rescind and forfeit the deposit."
+        },
+        {
+          "key": "B",
+          "text": "The notice expires on 20 November 2026; time is of the essence from service, and the seller may rescind on 20 November."
+        },
+        {
+          "key": "C",
+          "text": "The notice expires on 23 November 2026; time then becomes of the essence, but the seller may only claim damages and must still complete."
+        },
+        {
+          "key": "D",
+          "text": "The notice expires on 9 December 2026, being twenty working days from service, and the seller may then rescind."
+        },
+        {
+          "key": "E",
+          "text": "The notice expires on 23 November 2026; the buyer may then rescind and recover the deposit because the seller has delayed completion."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Condition 6.1.1 makes completion due twenty working days after the date of the contract and provides that time is not of the essence unless a notice to complete is served. Condition 6.8.1 allows a party who is ready, able and willing to complete to serve such a notice after the completion date, and condition 6.8.2 gives the buyer ten working days after service, excluding the day on which the notice is given, and makes time of the essence. Counting from Tuesday 10 November 2026 and excluding weekends, the days are 10, 11, 12, 13, 16, 17, 18, 19, 20 and 23 November, so the notice expires on 23 November 2026. If the buyer still fails to comply, condition 7.4.2 allows the seller to rescind the contract, and on rescission the deposit is forfeited and kept. Option C is the closest distractor: it gives the right date and the right effect on time, but understates the seller's remedy, which includes rescission and forfeiture, not damages alone.",
+      "whyWrong": {
+        "B": "Ten working days excluding the day of service runs to 23 November 2026, not 20 November; time becomes of the essence at the end of the notice period, not on service.",
+        "C": "The date is right, but condition 7.4.2 permits rescission and forfeiture of the deposit once the buyer fails to comply; the seller is not confined to damages.",
+        "D": "Twenty working days is the period for completion under condition 6.1.1, not the period of a notice to complete, which is ten working days under condition 6.8.2.",
+        "E": "Rescission for failure to complete is the seller's remedy for the buyer's default; the buyer cannot rescind and recover the deposit where the buyer is the party in default."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "Standard Conditions of Sale (Fifth Edition, 2018 Revision), conditions 6.1.1, 6.8.1, 6.8.2 and 7.4.2",
+          "url": "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice - contract and exchange: completion and notices",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "createdAt": "2026-12-07T05:15:22.172Z",
+      "verifiedAt": "2026-12-07T07:49:20.341Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-78",
+          "agent:bharatcode/glm-5.3-flash:verifier-77"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-07T10:30:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-property-practice-0004",
       "revision": 2,
       "flk": "FLK2",
@@ -2376,6 +2511,146 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-07T05:14:56.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0008",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "interest"
+      ],
+      "stem": "Your firm acted for an executor on a probate matter. On 3 March the firm received 40,000 pounds from the sale of the deceased's flat and paid it into the client account. The administration was delayed by a dispute between the beneficiaries, and the money stayed in the client account for 90 days before the estate was distributed. The firm's written policy, given to the executor at the outset, is to account for interest at 2 per cent a year on client money held for more than 30 days. The executor now asks what interest the estate is owed. Which statement best describes the firm's obligation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The firm must account for 197.26 pounds, being 40,000 pounds at 2 per cent for 90 days, because a fair sum of interest is due under rule 7.1."
+        },
+        {
+          "key": "B",
+          "text": "The firm owes nothing, because interest is payable only where the client account actually earned interest and the bank paid none."
+        },
+        {
+          "key": "C",
+          "text": "The firm must account for 800 pounds, being 40,000 pounds at 2 per cent, because the policy applies the annual rate to the sum held."
+        },
+        {
+          "key": "D",
+          "text": "The firm must account for 65.75 pounds, because under its policy interest runs only for the 30 day threshold period."
+        },
+        {
+          "key": "E",
+          "text": "The firm must pay the money to the SRA, because interest on client money belongs to the regulator rather than the client."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Rule 7.1 of the SRA Accounts Rules 2019 requires a firm to account to the client or third party for a fair sum of interest on client money, and rule 7.2 permits a different arrangement if the client is given sufficient information to give informed consent. The firm's written policy of 2 per cent a year after 30 days is such an arrangement, and the executor was told about it at the outset. Interest for 90 days is 40,000 pounds multiplied by 2 per cent, which is 800 pounds a year, multiplied by 90/365, which is 197.26 pounds. Option C is the closest distractor: it applies the annual rate as though it were the rate for the whole period and so overstates the interest fourfold.",
+      "whyWrong": {
+        "B": "Rule 7.1 is not limited to interest the bank actually pays; it requires a fair sum to be accounted for, and the firm's written policy fixes what is fair here.",
+        "C": "800 pounds is the interest for a full year at 2 per cent; the money was held for 90 days, so the interest is 800 multiplied by 90/365, which is 197.26 pounds.",
+        "D": "65.75 pounds is 40,000 pounds at 2 per cent for 30 days (800 multiplied by 30/365). The 30 days is a threshold before interest becomes due, not the whole period for which it runs: the money was held for 90 days, so the interest is 197.26 pounds.",
+        "E": "Interest on client money belongs to the client or third party for whom the money is held, not to the SRA; rules 7.1 and 7.2 govern accounting to them."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rules 5.3, 6.1 and 7.1",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA, Do I need to operate a client account?",
+          "url": "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Solicitors Accounts",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "createdAt": "2026-12-05T12:21:01.615Z",
+      "verifiedAt": "2026-12-07T07:49:20.348Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-72",
+          "agent:bharatcode/glm-5.3-flash:verifier-76"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-07T10:30:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0009",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "transfers-and-withdrawals"
+      ],
+      "stem": "You act for two clients in separate matters. Client A has 5,000 pounds held in the client account for his purchase. Client B has 9,000 pounds held for her divorce. On Friday the firm delivers a bill to Client A for 6,000 pounds plus VAT of 1,200 pounds, making 7,200 pounds, and A instructs the firm to pay it from the money held. A's matter has not yet completed and no further money has arrived from him. A cashier transfers 7,200 pounds from A's ledger to the business account, taking the shortfall from B's money, and notes that it will be corrected when A sends more. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The transfer was proper, because the bill had been delivered and the firm was entitled to be paid from money held for A."
+        },
+        {
+          "key": "B",
+          "text": "The transfer was improper only to the extent of 2,200 pounds, because rule 5.3 prohibits using one client's money for another client."
+        },
+        {
+          "key": "C",
+          "text": "The transfer was proper in full, because the client account as a whole held more than 7,200 pounds."
+        },
+        {
+          "key": "D",
+          "text": "The transfer was improper because rule 5.1 requires the SRA's prior written authorisation before any payment of the firm's costs from client money."
+        },
+        {
+          "key": "E",
+          "text": "The transfer was improper because the bill was delivered before completion, so no costs could be taken until the matter completed."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Rule 4.3 permits client money to be used for the firm's costs only after a bill or other written notification of the costs has been delivered and only for the specific sum in that bill. A bill of 7,200 pounds was delivered, so the requirement in rule 4.3 was met. Rule 5.3, however, prohibits the firm from withdrawing more money than it holds for that particular client, and here only 5,000 pounds was held for A. Taking the remaining 2,200 pounds from B's money is a breach of rule 5.3, and the firm must correct it promptly under rule 6.1 by replacing the shortfall from its own funds. Option C is the closest distractor: it looks at the total balance rather than the balance held for A, which is the balance rule 5.3 protects.",
+      "whyWrong": {
+        "A": "The bill was properly delivered, but rule 5.3 still limits the transfer to the money held for that client, which was 5,000 pounds rather than 7,200 pounds.",
+        "C": "Rule 5.3 is client-specific: the fact that B's money brought the total above 7,200 pounds does not entitle the firm to use it for A.",
+        "D": "Rule 5.1(c) mentions SRA authorisation as an alternative route in prescribed circumstances; it does not require authorisation for an ordinary payment of delivered costs under rule 5.1(a).",
+        "E": "Costs may be taken once a bill has been delivered, whether or not the matter has completed; the defect here is the 2,200 pound shortfall, not the timing of the bill."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rules 5.3, 6.1 and 7.1",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA, Do I need to operate a client account?",
+          "url": "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Solicitors Accounts",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "createdAt": "2026-12-05T12:21:01.615Z",
+      "verifiedAt": "2026-12-07T07:49:20.358Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-72",
+          "agent:bharatcode/glm-5.3-flash:verifier-76"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-07T10:30:00.000Z",
         "disputesResolved": 0
       }
     },

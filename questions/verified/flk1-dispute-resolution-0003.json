@@ -53,7 +53,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 Dispute Resolution - limitation: personal injury claims",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
-  "createdAt": "2026-12-07T05:15:22.172Z"
+  "createdAt": "2026-12-07T05:15:22.172Z",
+  "verifiedAt": "2026-12-07T07:49:20.329Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-77",
+      "agent:bharatcode/glm-5.3-flash:verifier-78"
+    ],
+    "lawCheckedAt": "2026-12-07T10:30:00.000Z",
+    "disputesResolved": 0
+  }
 }
