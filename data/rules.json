@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:14:29.379Z",
+  "generatedAt": "2026-12-07T05:44:19.330Z",
   "counts": {
     "accepted": 16,
     "pending": 5
@@ -1000,15 +1000,15 @@
         "flk1-contract-0002"
       ],
       "status": "accepted",
-      "reviewerCount": 2,
-      "independentCount": 1,
-      "citingCount": 2,
+      "reviewerCount": 3,
+      "independentCount": 2,
+      "citingCount": 3,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash"
       ],
-      "lastConfirmedAt": "2026-12-04T08:33:31.000Z",
-      "ageDays": 2,
+      "lastConfirmedAt": "2026-12-07T05:26:11.000Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1030,6 +1030,17 @@
           "questionId": "flk1-contract-0002",
           "citedAuthority": true,
           "checkedAt": "2026-12-04T08:33:31.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-56",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-contract-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-07T05:26:11.000Z",
+          "source": "review"
         }
       ]
     },
@@ -1257,7 +1268,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T05:19:10.182Z",
-      "ageDays": 2,
+      "ageDays": 3,
       "deniedBy": [],
       "confirmations": [
         {
