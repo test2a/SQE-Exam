@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-60",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B from the stem before reading the key. Opened R (Nadarajah) v Secretary of State for the Home Department on Find Case Law (data.xml, neutralCitation [2005] EWCA Civ 1363) and read para 68 in full: 'Where a public authority has issued a promise or adopted a practice which represents how it proposes to act in a given area, the law will require the promise or practice to be honoured unless there is good reason not to do so', with departure permitted only where legally required or a proportionate response to a legitimate aim. Read para 69: the approach makes no distinction between procedural and substantive expectations, and detrimental reliance is a factor that makes denial harder to justify, not a precondition. Read the Coughlan passage quoted in the judgment, where category (b) is an expectation of being consulted before a particular decision, and the court will require the opportunity for consultation unless there is an overriding reason to resile. Nine years of a published, unconditional, uniformly applied concession gave Ena a legitimate expectation; ending it with three months' notice and no opportunity to make representations, without any overriding reason, breaches the procedural limb. Distractors: A is contradicted by the stem, which states the council has power to waive the charge; C is wrong because ending a concession to save money is within the council's discretion and not Wednesbury irrational; D is wrong because there is no free-standing right to an oral hearing before committee and the protection here is the opportunity to make representations; E is wrong because detrimental reliance is not an essential element of every legitimate expectation claim. I noted one imprecision in whyWrong E: the 'detrimental reliance should not be required' line is Craig's proposition, quoted in the judgment via Bibi in its survey of authority (paras 56-57), and the legitimate-expectation discussion at para 68 is expressly obiter; the proposition is nonetheless correct law and E remains indefensible, so this is prose, not a defect in the answer. Checked that no later appellate authority reverses or overrules Nadarajah; it remains the standing Court of Appeal statement and is current at 2026-12-03.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/1363"
+  ],
+  "checkedAt": "2026-12-07T05:51:40.000Z"
+}

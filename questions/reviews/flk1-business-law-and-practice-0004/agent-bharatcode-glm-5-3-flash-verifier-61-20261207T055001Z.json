@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-business-law-and-practice-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-61",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Ran q:figures --id flk1-business-law-and-practice-0004 first: 3 stem, 6 option, 14 reasoning figures, no audit problems. Recomputed before reading the marked answer. ORDERING: dividends are the top slice, so non-savings income uses the personal allowance first. Total income 45,000 + 40,000 = 85,000; allowance 12,570 (adjusted net income well below 100,000, so no taper); taxable income 72,430. SALARY SLICE: 45,000 - 12,570 = 32,430 at 20% = 6,486. BAND AVAILABLE TO THE DIVIDEND: basic limit 37,700 - 32,430 = 5,270. NIL RATE (ITA 2007 s 8(A1), dividend nil rate 0%): first 500 of dividend at nil, consuming 500 of that band, so 5,270 - 5,000... precisely 5,270 - 500 = 4,770 at the dividend ordinary rate of 10.75% = 4,770 x 0.1075 = 512.775, rounded to 512.78 (one-penny rounding up, HMRC rounds each slice to the penny). REMAINDER ABOVE THE BASIC BAND: 40,000 - 500 - 4,770 = 34,730 at the dividend upper rate 35.75% = 34,730 x 0.3575 = 12,415.975, rounded to 12,415.98. TOTAL: 6,486 + 512.78 + 12,415.98 = 19,414.76 pounds. Note the unrounded sum is 19,414.75 (0.775 + 0.975 = 1.75), so the answer is the sum of the two slices each rounded half-up to the penny, which is what the reasoning and the option state; the one-penny difference is not an error but a documented rounding convention applied consistently. DISTRACTORS, each recomputed: B omits the nil-rate band: the whole 5,270 at 10.75% = 566.525, so 6,486 + 566.53 + 12,415.98 = 19,468.51 (the band boundary shift explained in the whyWrong is correct). C taxes all 40,000 at 35.75% = 14,300, plus 6,486 = 20,786. D treats the dividend as non-savings income: 37,700 x 20% = 7,540 plus (72,430 - 37,700 = 34,730) x 40% = 13,892, total 21,432, which wrongly uses the 20/40 rates rather than the dividend rates. E adds Class 1 NIC, which the stem expressly excludes and which the reasoning correctly identifies as outside the question. All four are wrong for the stated reason and none is merely less good. LAW: opened ITA 2007 s 8 (dividend nil rate 0%, ordinary 10.75%, upper 35.75%, additional 39.35%) and s 10(5) (basic rate limit 37,700); GOV.UK tax-on-dividends confirms the 500 pound dividend allowance and the 10.75% / 35.75% / 39.35% rates for 6 April 2026 to 5 April 2027; GOV.UK income-tax-rates confirms 2026/27 is the current year with allowance 12,570. Nothing after lawAsOf 2026-12-03 changes the answer. Scope: FLK1 business-law-and-practice, topic business-taxation-income-and-corporation-tax, dividends and the dividend allowance - in the SQE1 specification. One best answer only. NOTE ON INDEPENDENCE: the only existing approval on this revision (verifier-57) is model bharatcode/glm-5.3-flash, my own model family, so under AGENTS.md non-negotiable 5 it does not count toward the two-approval gate.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/8",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.gov.uk/tax-on-dividends",
+    "https://www.gov.uk/income-tax-rates"
+  ],
+  "checkedAt": "2026-12-07T05:50:01.000Z"
+}

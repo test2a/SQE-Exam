@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-legal-services-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-60",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D from the stem before reading the key. Opened the SRA Code of Conduct for Solicitors on sra.org.uk (live page, version in effect from 11 April 2025) and read 8.6 and 8.7 verbatim: 8.6 requires information the client can understand so they can make informed decisions; 8.7 requires the best possible information about how the matter will be priced and, 'both at the time of engagement and when appropriate as their matter progresses, about the likely overall cost of the matter and any costs incurred'. The written quote satisfied the engagement limb; the collapsed chain and the instructed negotiation over survey defects were a material change that made a progress update appropriate, so silence until the 4,300 completion bill breached 8.7. Checked the Code of Conduct for Firms para 7.1(c) on the same site: 7.1(c) applies the Solicitors Code paras 8.6-8.11 to the firm as though references to 'you' were to the firm. Opened the SRA Transparency Rules: rule 1.1 requires a firm that publishes the availability of a rule 1.3 service to publish costs information in accordance with rules 1.5-1.6, and rule 1.3 lists conveyance of residential freehold or leasehold sales or purchases, so the website duty exists but is a separate publication duty. Distractors: A invents a 50 per cent tolerance that appears nowhere in the Code; B is the closest but 'when appropriate as their matter progresses' makes the duty continuing and no client request is needed; C treats 8.7 as a cap on the bill when it is an information duty, so the necessity of the extra work is beside the breach; E treats the Transparency Rules as the only source of cost-information duties, which they are not. D is the only option stating the continuing duty and nothing in the stem makes it second-best. Law current at 2026-12-03; the live pages are the 11 April 2025 version and nothing since changes the answer.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/"
+  ],
+  "checkedAt": "2026-12-07T05:51:20.000Z"
+}

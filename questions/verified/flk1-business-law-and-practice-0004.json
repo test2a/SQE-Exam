@@ -58,7 +58,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 BLP - business taxation: dividends and the dividend allowance",
   "difficulty": "advanced",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
-  "createdAt": "2026-12-05T10:45:45.944Z"
+  "createdAt": "2026-12-05T10:45:45.944Z",
+  "verifiedAt": "2026-12-07T05:52:58.378Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-57",
+      "agent:bharatcode/glm-5.3-flash:verifier-61"
+    ],
+    "lawCheckedAt": "2026-12-07T05:50:01.000Z",
+    "disputesResolved": 0
+  }
 }

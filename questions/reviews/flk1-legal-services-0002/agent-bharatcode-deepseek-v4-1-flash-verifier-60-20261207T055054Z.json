@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-legal-services-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-60",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C from the stem before reading the key. Opened the SRA Code of Conduct for Solicitors on sra.org.uk (live page, banner 'You are reading current version in effect from 11 April 2025') and read paras 6.1-6.2 verbatim: 6.2 bars acting where there is a conflict of interest or a significant risk of one unless the clients have a substantially common interest (or are competing for the same objective) and all three conditions are met - informed consent, given or evidenced in writing; effective safeguards where appropriate for confidential information; and the firm being satisfied it is reasonable to act for all the clients. Read paras 6.1-6.2 of the Code of Conduct for Firms on the same site (also version in effect 11 April 2025) and confirmed they are in identical terms. Read the Glossary definitions: conflict of interest is separate duties to act in the best interests of two or more clients on the same or related matters that conflict; substantially common interest is a clear common purpose and a strong consensus on how it is achieved. Read the SRA conflicts guidance, which gives taking a lease as joint tenants as its example of a substantially common interest and lists the three conditions as cumulative. Two friends buying a cottage in equal shares on agreed terms satisfy the common-purpose test, and separate best-interest duties on one purchase engage 6.2. Distractors: A is wrong because joint ownership does not remove the risk of divergence and the exception still has to be satisfied; B is wrong because 6.2 expressly permits acting with a substantially common interest plus consent, so the bar is not absolute; D is wrong because consent is only the first of three cumulative conditions; E is wrong because nothing confines the firm to one client. C is the only option stating the cumulative conditions, and the stem supplies the substantially common interest. No amendment after 2026-12-03 changes the answer; the live pages are the 11 April 2025 version.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/",
+    "https://www.sra.org.uk/solicitors/guidance/conflicts-interest/"
+  ],
+  "checkedAt": "2026-12-07T05:50:54.000Z"
+}

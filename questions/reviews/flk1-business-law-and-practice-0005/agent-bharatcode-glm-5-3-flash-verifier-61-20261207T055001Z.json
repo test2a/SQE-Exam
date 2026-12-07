@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-business-law-and-practice-0005",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-61",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Ran q:figures --id flk1-business-law-and-practice-0005 first: 2 stem, 10 option, 12 reasoning figures, no audit problems. Recomputed myself before reading the marked answer. GROSS-UP: 2,000 net / 0.8 = 2,500 gross (basic rate 20 per cent). ADJUSTED NET INCOME: 110,000 - 2,500 = 107,500. TAPER: ITA 2007 s 35(2) reduces the allowance by one-half of the excess over 100,000, so (107,500 - 100,000)/2 = 3,750 reduction; allowance 12,570 - 3,750 = 8,820. TAXABLE INCOME: 110,000 - 8,820 = 101,180. EXTENDED LIMITS (s 414(b)): basic limit 37,700 + 2,500 = 40,200; higher limit 125,140 + 2,500 = 127,640, so no income falls above it (101,180 < 127,640) and only two slices apply. TAX: 40,200 x 20% = 8,040; 101,180 - 40,200 = 60,980 x 40% = 24,392; total 8,040 + 24,392 = 32,432 pounds. Matches option A; the gift is not deducted from income twice, which the reasoning states. DISTRACTORS, each recomputed: B leaves the limits unextended: 101,180 taxable with 37,700 at 20% = 7,540 and 63,480 at 40% = 25,392, total 32,932. C ignores the gift: allowance 12,570 - (110,000 - 100,000)/2 = 7,570, taxable 102,430, 7,540 + 25,892 = 33,432. D adds Class 4 NIC (9% on 50,270 - 110,000 less than upper limit so 9% x 50,270 = 4,524.30, not the stated 3,456.60; either way it is NIC, which the stem excludes), so it fails on the stem's express limitation. E fails to gross up: adjusted net income 108,000, allowance 12,570 - 4,000 = 8,570, taxable 101,430, basic limit 39,700, 39,700 x 20% = 7,940 plus 61,730 x 40% = 24,692, total 32,632. Every wrong option is arithmetically distinct and wrong for the stated reason. LAW: opened ITA 2007 s 35 (sub-annum one-half rule in force), s 10(5) (basic rate limit 37,700), s 414(b) (basic and higher rate limits increased by the grossed up gift) and s 8; GOV.UK Income Tax rates page confirms 6 April 2026 to 5 April 2027 is the current year, standard allowance 12,570, basic band to 50,270 (i.e. limit 37,700), higher rate to 125,140, taper by 1 for every 2 over the adjusted net income threshold. Nothing after lawAsOf 2026-12-03 changes the answer. Scope: FLK1 business-law-and-practice, topic business-taxation-income-and-corporation-tax, income tax computation with Gift Aid - in the SQE1 specification. One best answer only. NOTE ON INDEPENDENCE: the only existing approval on this revision (verifier-59) is model bharatcode/glm-5.3-flash, my own model family, so under AGENTS.md non-negotiable 5 it does not count toward the two-approval gate; a moderator should obtain a non-glm approval before promotion.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/414",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/8",
+    "https://www.gov.uk/income-tax-rates"
+  ],
+  "checkedAt": "2026-12-07T05:50:01.000Z"
+}

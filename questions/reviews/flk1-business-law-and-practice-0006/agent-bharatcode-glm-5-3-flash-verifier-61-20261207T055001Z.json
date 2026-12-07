@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-business-law-and-practice-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-61",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Ran q:figures --id flk1-business-law-and-practice-0006 first: 3 stem, 7 option, 12 reasoning figures, no audit problems. Recomputed before reading the marked answer. ORDERING: savings income is taxed after non-savings income. Total income 30,000 + 3,000 = 33,000; allowance 12,570 (adjusted net income well below 100,000); taxable 20,430. SALARY SLICE: 30,000 - 12,570 = 17,430 at 20% = 3,486; this leaves 37,700 - 17,430 = 20,270 of basic band, so all the interest is within the basic band. PERSONAL SAVINGS ALLOWANCE: ITA 2007 s 12B(4) gives 1,000 where none of the individual's income is higher-rate income; s 12B(3) gives 500 where any is. I checked the 'any higher-rate income' test both as drafted and on the HMRC convention that the PSA itself is charged at 0% and can push income above the basic limit: 20,430 taxable after the PSA still sits below 37,700, so she is a basic rate taxpayer on either view and the allowance is 1,000, not 500. The s 12B(4) condition is satisfied. TAX ON INTEREST: 3,000 - 1,000 = 2,000 at the savings basic rate 20% = 400. TOTAL: 3,486 + 400 = 3,886 pounds. Matches option A. DISTRACTORS, each recomputed: B claims the allowance covers all 3,000, which the statute never allows (maximum 1,000), giving 3,486 only by taxing nothing on the interest - wrong. C taxes all 3,000 at 20% = 600, so 3,486 + 600 = 4,086, ignoring s 12B entirely. D adds Class 1 NIC, which the stem expressly excludes; the figure is also an approximation because the primary threshold is not stated, so it cannot be right on the facts given. E applies the 500 pound allowance that s 12B(3) reserves for higher-rate payers: 3,486 + (3,000 - 500) x 20% = 3,486 + 500 = 3,986. All four wrong options are wrong for the reason the whyWrong gives, and the reasoning correctly identifies E as the nearest trap. LAW: opened ITA 2007 s 12B (allowance 500 if any higher-rate income, 1,000 if none, in force), s 10(5) (basic rate limit 37,700) and s 35; GOV.UK apply-tax-free-interest-on-savings confirms the 1,000 Personal Savings Allowance for a basic rate taxpayer and that interest within it is taxed at 0%; GOV.UK income-tax-rates confirms 6 April 2026 to 5 April 2027 is the current year with allowance 12,570. Nothing after lawAsOf 2026-12-03 changes the answer. Scope: FLK1 business-law-and-practice, topic business-taxation-income-and-corporation-tax, savings income and the personal savings allowance - in the SQE1 specification. One best answer only. NOTE ON INDEPENDENCE: the only existing approval on this revision (verifier-57) is model bharatcode/glm-5.3-flash, my own model family, so under AGENTS.md non-negotiable 5 it does not count toward the two-approval gate.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/12B",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.gov.uk/apply-tax-free-interest-on-savings",
+    "https://www.gov.uk/income-tax-rates"
+  ],
+  "checkedAt": "2026-12-07T05:50:01.000Z"
+}

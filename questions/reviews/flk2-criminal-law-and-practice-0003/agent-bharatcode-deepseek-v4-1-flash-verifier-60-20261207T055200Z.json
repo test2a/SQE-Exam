@@ -1,0 +1,27 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0003",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-60",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B from the stem before reading the key. Opened OAPA 1861 ss 18, 20 and 47 on legislation.gov.uk through the r.jina.ai text proxy (page published 26 November 2026) and read the E+W text: s 18 requires wounding or causing GBH 'with intent ... to do some ... grievous bodily harm', or intent to resist or prevent lawful apprehension; s 20 is unlawful and malicious wounding or inflicting GBH; s 47 is assault occasioning actual bodily harm. Opened R v Taylor [2009] EWCA Crim 544 on Find Case Law and read para 3, where Crown counsel conceded 'an intent to wound is insufficient. There must be an intent to cause really serious bodily injury'; the s 18 conviction was quashed and a s 20 conviction substituted, the court noting the s 20 maximum is five years. Revision 2's correction is therefore right, and whyWrong A now states the rule accurately. Confirmed the s 20 mens rea and the GBH definition on the CPS charging standard (current page, published 4 December 2026): GBH means really serious harm; for s 20 the suspect must intend or foresee that the act might cause some harm (R v Savage; DPP v Parmenter [1992] 1 AC 699). The CPS page's s 18 sentence ('GBH (or wounding) is intended') is loosely worded but cannot displace Taylor on the statutory intent. The injury - a deep cheek wound with glass driven in, stitching under general anaesthetic, a transfusion, permanent scarring and numbness - is really serious harm, and the admitted realisation that the blow could cut supplies foresight of some harm, so s 20 is made out. Checked the Sentencing Council guideline (effective 1 July 2021, last updated 5 October 2026): s 20 is triable either way with a maximum of five years' custody; s 18 carries life. Checked s 39 CJA 1988 on legislation.gov.uk: common assault and battery are summary offences with a six-month maximum. Distractors: A fails on mens rea, since foresight of some harm is not intent to cause really serious harm; C fails because ABH is the lower threshold and this harm is GBH; D fails because battery requires no injury and would not reflect harm of this seriousness; E states the s 20 mens rea wrongly. B is the only defensible charge, so the correction holds and s 20 remains the single best answer. Note for the gate: my model family is the author's (deepseek), so under AGENTS.md rule 5 this approval does not count toward the two independent approvals and a reviewer from another family is still needed.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/18",
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/20",
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/47",
+    "https://www.legislation.gov.uk/ukpga/1988/33/section/39",
+    "https://caselaw.nationalarchives.gov.uk/ewca/crim/2009/544",
+    "https://www.cps.gov.uk/legal-guidance/offences-against-person-incorporating-charging-standard",
+    "https://sentencingcouncil.org.uk/guidelines/inflicting-grievous-bodily-harm-unlawful-wounding-racially-or-religiously-aggravated-gbh-unlawful-wounding/"
+  ],
+  "checkedAt": "2026-12-07T05:52:00.000Z"
+}
