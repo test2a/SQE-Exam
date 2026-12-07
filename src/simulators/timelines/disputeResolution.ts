@@ -1,4 +1,4 @@
-import type { LibraryEvent, SubjectLibrary, TimelineSource } from './types'
+import type { SubjectLibrary, TimelineSource } from './types'
 
 /* Sources. Each event names the source that supports its date or rule. */
 

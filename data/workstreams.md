@@ -1,5 +1,20 @@
-_Updated 2026-12-07 04:30 UTC. Push at most one or two times a day; commit locally in batches and push when the build passes._
+_Updated 2026-12-07 08:15 UTC. Push at most one or two times a day; commit locally in batches and push when the build passes._
 
+### Round: generic timelines and the accounts block
+
+**Built**
+- 42 verified. Solicitors accounts now has four: interest, withdrawals, mixed payments, shortfall; plus agency disbursements and the interest-policy question once their second approval lands.
+- The SDLT deadline question is verified after two reviewers caught the £100/£200 penalty split.
+- Two timeline questions verified: notice to complete (23 November 2026) and personal injury limitation (28 February 2027).
+
+**In flight**
+- Generic timeline refactor: `src/simulators/timelines/` holds per-subject event libraries (dispute resolution 21 events, property, accounts, income tax, wills, contract), a shared types file, bank holidays and an engine; `TimelineSim.tsx` is being rewired to instantiate a library from a question binding.
+- Two deepseek reviewers on the glm-authored agency and interest questions.
+
+**Next**
+1. Green build, then promote whatever is ready.
+2. Push the batch (one push).
+3. Add the account and tax scenarios to the timeline bindings once the renderer is generic.
 ### Round: five-option conversion and the independence rule
 
 **Watch out: briefs have carried three bad inputs.** The orchestrator's own briefs contained

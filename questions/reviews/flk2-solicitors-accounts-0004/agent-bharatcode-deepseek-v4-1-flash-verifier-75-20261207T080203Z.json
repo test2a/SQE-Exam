@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-solicitors-accounts-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-75",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key. Opened the SRA Accounts Rules 2019 (rr 2.1(d), 4.3) and HMRC guidance: VAT Notice 700 ss 25.1.1, 25.1.3 Example 2 and 25.5, and VTAXPER46000. Bill arithmetic: 1,200 + 240 + 250 + 50 + 300 = 2,040. Transfer: 2,040 - 300 Land Registry fee already paid out of client account = 1,740, which equals 1,200 + 240 + 250 + 50. The Land Registry fee is a statutory charge for which the client is liable, so the registry supplies her and the firm pays as agent: agency disbursement, no output VAT and no input recovery (VTAXPER46000 lists land registry fees as eligible statutory charges; Notice 700 s 25.1.1 bars reclaiming input tax on a disbursement). The search pack invoice was addressed to the firm, paid from the business account and used to report to the client, so the supply is to the firm: a taxable principal recharge with output VAT 20% x 250 = 50 (Notice 700 s 25.1.3 Example 2 and s 25.5: where the search is analysed or used to produce a report it must not be treated as a disbursement and is standard-rated). Distractors: A treats the search pack as agency merely because recharged at cost, but the test is who received the supply, and 1,690 = 1,740 - 50; B reclaims input tax and charges no output VAT, a combination Notice 700 s 25.1.1 forbids (1,690); D taxes the Land Registry fee at 20% x 300 = 60 giving 1,800, but the client bears the statutory liability; E mixes disbursement treatment with input recovery, again 1,690. Only C is defensible. Law current at 2026-12-03: the 2019 Rules are unamended and the VAT standard rate has been 20% since 2011.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.gov.uk/hmrc-internal-manuals/vat-taxable-person/vtaxper46000",
+    "https://www.gov.uk/guidance/vat-guide-notice-700"
+  ],
+  "checkedAt": "2026-12-07T08:02:03.000Z"
+}

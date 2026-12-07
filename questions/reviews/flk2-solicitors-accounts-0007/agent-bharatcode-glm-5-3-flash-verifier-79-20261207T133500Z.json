@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0007",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-79",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D from the stem before reading the key. Opened the SRA Accounts Rules 2019 page on sra.org.uk and read the rules verbatim. Rule 2.1(d): client money is money held or received 'in respect of your fees and any unpaid disbursements if held or received prior to delivery of a bill for the same'. The 2,500 court-fee advance is an unpaid disbursement received before any bill for it, so it is client money under 2.1(d), not 2.1(a) ('relating to regulated services delivered by you to a client'): revision 2's correction of the limb is sound, and the revision 1 defect (reasoning and whyWrong.B citing 2.1(a)) is fixed consistently in the reasoning, in whyWrong.B and in the authority string. The 3,500 that pays the bill delivered last week is the firm's own money: 2.1(d) does not bite because a bill has been delivered, and 2.1(a) does not bite because that sum is not client money at all once billed and due. Rule 4.1 ('keep client money separate from money belonging to the authorised body') and rule 4.2 ('allocate promptly any funds from mixed payments you receive to the correct client account or business account') are both breached by paying the whole cheque into business and posting it all to the office ledger; the glossary confirms 'mixed payments means a payment that includes both client money and non-client money', so the payment qualifies. Rule 6.1 ('You correct any breaches of these rules promptly upon discovery') supplies the remedy the reasoning states. Arithmetic: 3,500 + 2,500 = 6,000; business-account share 3,500, client-account share 2,500; the transfer needed under 6.1 is 2,500, and 3,500 + 2,500 still reconciles to the 6,000 received. q:figures reports no figure-audit problems and every option amount is explained. Distractors: A is a non-rule (source of funds does not fix character); B is wrong because only the billed 3,500 is firm money and the 2,500 remains client money under 2.1(d), which its own whyWrong now states correctly; C is wrong because it accepts the 2,500 should be in the client account but omits the 3,500 misallocation and wrongly suggests the money must sit there until the fee is 'incurred' rather than being paid out on the client's behalf under 2.1(d)/2.4; E is wrong because banking the whole 6,000 in client would hold the firm's own 3,500 in the client account contrary to 4.1. Only D is defensible, so singleBestAnswer passes. Law currency: opened the Accounts Rules 2019 page and the SRA glossary on 2026-12-07; the text of 2.1(d), 4.1, 4.2 and 6.1 is as stated, and no amendment after lawAsOf 2026-12-03 affects these rules. Spec: subject solicitors-accounts and topic receipts-and-payments both exist in data/taxonomy.json, and mixed payments are within the FLK2 Solicitors Accounts receipts-and-payments specification; English and Welsh law.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+  ],
+  "checkedAt": "2026-12-07T13:35:00.000Z"
+}

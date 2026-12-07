@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-75",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A before reading the key. Opened the SRA Accounts Rules 2019 and checked rr 2.1(a), 2.3, 4.1, 6.1, 7.1 and 7.2. The 10,000 received for the executors is client money under r 2.1(a); keeping it in the business account from 1 to 11 March breached r 2.3 (pay client money promptly into a client account) and r 4.1 (keep client money separate from the firm's own money), and moving it on 11 March, the day of discovery, met r 6.1's prompt-correction duty without erasing the breach. Interest arithmetic: 10,000 x 2% = 200; 200 x 90/365 = 18,000/365 = 49.315068, rounded to 49.32. Day count from 1 March to 30 May: 31 + 30 + 29 = 90 days. The written policy was given before the matter and accepted with sufficient information for informed consent, so r 7.2 permits it to fix interest from the date of receipt whether or not the money was correctly banked, and 49.32 exceeds the 25 payment threshold. Distractors: B denies any breach, contrary to rr 2.3 and 4.1; C restarts interest on 11 March, but r 7.1 attaches to client money held on the client's behalf and r 7.2 lets the parties fix the period; D reads the 25 threshold as a cap, but interest accrues in full and is payable once it exceeds 25; E says replacing the money ends the matter, but r 7.1 requires a fair sum of interest irrespective of loss. Only A is defensible. Law current at 2026-12-03: the 2019 Rules are unamended.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-07T08:02:03.000Z"
+}

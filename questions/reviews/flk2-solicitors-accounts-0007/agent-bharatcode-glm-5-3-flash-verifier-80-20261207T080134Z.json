@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0007",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-80",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened the SRA Accounts Rules 2019 (published 25 November 2019) on the SRA site and read rules 2, 3, 4, 6, 7 and 8 verbatim, plus the Accounts Rules glossary entry for 'mixed payments'. Rule 2.1(d) defines client money as money held or received 'in respect of your fees and any unpaid disbursements if held or received prior to delivery of a bill for the same'. I decided the answer before reading the key. Allocation: the 3,500 pounds answers a bill already delivered last week, so it falls outside 2.1(d) and is the firm's own money (business side); the 2,500 pounds is an advance towards a court fee the firm will pay on the client's behalf and which has not yet been paid or billed, so it is client money under 2.1(d). 3,500 + 2,500 = 6,000, which matches the cheque with no residue. So the cheque is a mixed payment within the glossary definition ('a payment that includes both client money and non-client money'). Rule 4.1 requires client money to be kept separate from money belonging to the authorised body, and rule 4.2 requires the firm to 'allocate promptly any funds from mixed payments you receive to the correct client account or business account'; rule 8.1(a)(i) and (ii) require the two halves to be posted on the client side and the business side of the client ledger respectively. Banked wholly to business account and wholly on the office ledger, both the bank and the ledger were wrong for the 2,500 pounds, and rule 6.1 requires the breach to be corrected promptly on discovery. D states exactly this and is the only option that both identifies the mixed payment and assigns each half of the sum. A is wrong: the source of a receipt does not determine ownership, and 2.1(d) governs the advance. B is wrong: only the billed 3,500 pounds had become the firm's money; drafting in the bill does not convert the separate 2,500 pounds advance for an unpaid court fee, which 2.1(d) expressly makes client money until the bill for it. C is wrong because it accepts that the whole sum (including the client's 2,500 pounds) belongs in client account but then says the fault was only the fee timing; it ignores that the 3,500 pounds correctly belonged in the business account, and it also fails to describe the required split. E is wrong because banking all 6,000 pounds in the client account would place the firm's 3,500 pounds in the client account, breaching rule 4.1 (and rule 3.3 service-delivery points). Rule 2.2 cannot help here: it only applies where the only client money is within 2.1(d) AND the firm does not otherwise maintain a client account, whereas the stem says the firm does hold a client account, so the firm had to pay the 2,500 pounds into it. Single best answer: D is the only option that splits the sum correctly and names rule 4.2; E is a close second but is wrong on the 3,500 pounds, and no competent candidate could defend it once 2.1(d) is applied. Figure audit: ran npm run q:figures -- --id flk2-solicitors-accounts-0007, which reported no figure-audit problems; recomputed 3,500 + 2,500 = 6,000 above. Currency: the Rules text in force today is the 2019 Rules as published 25 November 2019; no amendment after lawAsOf 2026-12-03 changes rules 2.1(d), 4.1, 4.2 or 6.1, and the SRA cut-off does not affect this point. Scope: FLK2 Solicitors Accounts, receipts and payments, mixed payments - within the SQE1 specification and English and Welsh law.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+  ],
+  "checkedAt": "2026-12-07T08:01:34.000Z"
+}

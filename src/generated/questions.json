@@ -1,7 +1,7 @@
 {
-  "bankVersion": "45a5052832a9",
-  "generatedAt": "2026-12-07T07:49:20.358Z",
-  "lastVerifiedAt": "2026-12-07T07:49:20.358Z",
+  "bankVersion": "98293e028596",
+  "generatedAt": "2026-12-07T08:05:36.300Z",
+  "lastVerifiedAt": "2026-12-07T08:05:36.297Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -2511,6 +2511,76 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-07T05:14:56.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0007",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "receipts-and-payments"
+      ],
+      "stem": "A client sends your firm a single cheque for 6,000 pounds. His covering letter says that 3,500 pounds is payment of your firm's bill, delivered last week, for the conveyancing work done so far, and that the remaining 2,500 pounds is an advance towards a court fee the firm will pay on his behalf. The firm's accounts clerk pays the whole cheque into the firm's business bank account and records the entire sum against the client's office ledger. The firm does hold a client account. The partner asks you whether the bookkeeping was wrong, and if so what should have happened. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The bookkeeping was right, because the whole sum was received from the client and can be dealt with as the firm chooses."
+        },
+        {
+          "key": "B",
+          "text": "The bookkeeping was right, because the firm had already delivered its bill, so the whole sum had become the firm's money on receipt."
+        },
+        {
+          "key": "C",
+          "text": "The bookkeeping was wrong only because the court fee had not yet been paid; the sum should have gone to the client account and stayed there until the fee was incurred."
+        },
+        {
+          "key": "D",
+          "text": "The bookkeeping was wrong: this was a mixed payment, and the firm had to allocate the 2,500 pounds to the client account and the 3,500 pounds to the business account promptly, recording each on the correct side of the ledger."
+        },
+        {
+          "key": "E",
+          "text": "The bookkeeping was wrong: the whole 6,000 pounds should have been paid into the client account and left there until the firm's bill was paid from it."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "The cheque was a mixed payment: 3,500 pounds was the firm's own money because it paid a bill already delivered, and 2,500 pounds was client money because it was an advance for a court fee the firm would pay on the client's behalf, which is money held in respect of an unpaid disbursement before delivery of a bill, and so client money under rule 2.1(d). Rule 4.1 requires client money to be kept separate from the firm's money, and rule 4.2 requires the firm to allocate funds from a mixed payment promptly to the correct client account or business account. Paying the whole cheque into the business account and recording it all on the office ledger therefore breached both rules, and the firm must correct it promptly under rule 6.1 by transferring 2,500 pounds to the client account and posting it on the client side of the ledger. Option E is the closest distractor: putting the whole cheque in the client account would itself hold the firm's 3,500 pounds in the wrong account.",
+      "whyWrong": {
+        "A": "A receipt from a client is not the firm's money merely because it comes from the client; the character of each part of the payment decides where it belongs.",
+        "B": "Only the 3,500 pounds had become the firm's money; the 2,500 pounds advance for a court fee remained client money under rule 2.1(d).",
+        "C": "The 3,500 pounds was properly the firm's money once its bill had been delivered, so it did not need to go to the client account at all.",
+        "E": "Paying the whole 6,000 pounds into the client account would place the firm's own 3,500 pounds in the client account, contrary to rule 4.1."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rules 2.1(d), 4.1, 4.2 and 6.1",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA, Helping you keep accurate client accounting records",
+          "url": "https://www.sra.org.uk/solicitors/guidance/accurate-client-accounting-records/"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Solicitors Accounts - receipts and payments: mixed payments",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "createdAt": "2026-12-05T10:45:45.944Z",
+      "verifiedAt": "2026-12-07T08:05:36.297Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-79",
+          "agent:bharatcode/glm-5.3-flash:verifier-80"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-07T13:35:00.000Z",
         "disputesResolved": 0
       }
     },

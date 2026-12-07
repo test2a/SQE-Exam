@@ -53,7 +53,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Solicitors Accounts - receipts and payments: mixed payments",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
-  "createdAt": "2026-12-05T10:45:45.944Z"
+  "createdAt": "2026-12-05T10:45:45.944Z",
+  "verifiedAt": "2026-12-07T08:05:36.297Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-80",
+      "agent:bharatcode/glm-5.3-flash:verifier-79"
+    ],
+    "lawCheckedAt": "2026-12-07T13:35:00.000Z",
+    "disputesResolved": 0
+  }
 }
