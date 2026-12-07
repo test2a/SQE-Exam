@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0003",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "nuisance"
+  ],
+  "stem": "A metal recycling company has operated a yard on the edge of a town for twenty-two years. Eighteen months ago it installed heavier shearing and crushing plant, and since then the noise, vibration and dust from the yard have increased sharply. The adjoining houses have been used as homes since the 1960s. The current residents bought their houses three years ago and now complain that the noise wakes them early and that dust settles on their gardens, making them unpleasant to use. The company says that it was operating before the residents arrived, that it has done everything practicable to reduce the noise, and that the residents chose to live next to a working yard. Expert evidence shows that the noise from the new plant is sustained and well above normal residential levels. Which statement best describes the company's liability in private nuisance?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claim must fail, because a defendant who has carried on the activity on its land for more than twenty years acquires a right to commit what would otherwise be a nuisance."
+    },
+    {
+      "key": "B",
+      "text": "The claim must be brought as a public nuisance, because the noise and dust affect a group of residents rather than a single occupier."
+    },
+    {
+      "key": "C",
+      "text": "The claim must fail, because the company has taken every practicable step to reduce the noise, and reasonable care is a complete answer in nuisance."
+    },
+    {
+      "key": "D",
+      "text": "The residents' later arrival is not a defence, and the character of the locality as it now is must be weighed in deciding whether the interference is unreasonable."
+    },
+    {
+      "key": "E",
+      "text": "The residents can recover only under Rylands v Fletcher, because noise and dust escaping from the yard amount to a non-natural use of land."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Private nuisance protects an occupier's use and enjoyment of land against interference that is substantial and unreasonable. Whether interference is unreasonable is judged objectively by reference to the character of the locality, its duration and intensity, any abnormal sensitivity of the claimant's use, and malice; the question is the reasonableness of the defendant's use of land, not the care it takes. In Coventry v Lawrence the Supreme Court confirmed that it is no defence that the claimant came to the nuisance, at least where the claimant's property is used for the same purpose as it was before the activity complained of began. These houses have been homes since the 1960s, long before the heavier plant was installed eighteen months ago, so the residents' own arrival three years ago does not reset the position. The locality is residential and the new noise is sustained and well above normal residential levels, so the company's long presence does not defeat the claim. Nor is it answered by showing that practicable steps were taken: that is a defence to statutory nuisance, not to common law nuisance. A prescriptive right would need twenty years of actionable nuisance as of right, which the new plant does not have.",
+  "whyWrong": {
+    "A": "A prescriptive right to commit a nuisance requires twenty years of actionable nuisance enjoyed as of right. The heavier shearing and crushing began only eighteen months ago, so no such right can have arisen for the conduct complained of.",
+    "B": "Private nuisance is actionable by each occupier with a proprietary interest in affected land. The fact that several households are affected does not convert the claim into public nuisance, which concerns a class of the public and requires special damage.",
+    "C": "Reasonableness in nuisance concerns the use of land, not the care taken. Taking practicable steps to reduce noise is a defence to statutory nuisance; it is not a complete answer to a claim in common law nuisance.",
+    "E": "Rylands v Fletcher concerns the escape of a thing accumulated on land which is likely to do mischief if it escapes. Noise and dust causing personal discomfort are dealt with in nuisance, and that rule is not the only route to recovery here."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Coventry and others v Lawrence and another [2014] UKSC 13, [2015] AC 106",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2014/13"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Tort — nuisance: unreasonable interference, locality and coming to the nuisance",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-19",
+  "createdAt": "2026-12-07T08:57:39.000Z"
+}

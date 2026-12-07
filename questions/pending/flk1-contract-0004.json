@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0004",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "misrepresentation"
+  ],
+  "stem": "A company agreed to buy a commercial cleaning business from its owner for £240,000. In the pre-contract information the owner stated that the business held fourteen commercial clients, all on rolling annual contracts. The statement was wrong: five of the clients had served notice to terminate six weeks earlier. The owner had been working abroad and had relied on a one-page summary from her office manager without checking the client file, where the notices were held. She believed the summary was accurate and had no intention of deceiving the buyer. The buyer completed the purchase and the business's income then fell sharply. The contract contained a term stating that the seller gave no warranty as to client numbers and accepted no liability for any pre-contract statement. Which statement best describes the buyer's position under the Misrepresentation Act 1967?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The buyer has no remedy, because the owner honestly believed the statement was true and a claim for damages requires proof of an intention to deceive."
+    },
+    {
+      "key": "B",
+      "text": "The buyer's only remedy is rescission, because damages are not available for a non-fraudulent misrepresentation once the contract has been completed."
+    },
+    {
+      "key": "C",
+      "text": "The buyer may recover damages under section 2(1), because the owner cannot show that she had reasonable grounds for believing the statement was true."
+    },
+    {
+      "key": "D",
+      "text": "The buyer may rescind the contract and recover damages under section 2(2) as of right, because every misrepresentation entitles the representee to both remedies."
+    },
+    {
+      "key": "E",
+      "text": "The exclusion term is effective, because a term excluding liability for a pre-contract statement is valid between two businesses without more."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 2(1) of the Misrepresentation Act 1967 makes a party who has made a non-fraudulent misrepresentation liable in damages as if the representation had been made fraudulently, unless that party proves that he had reasonable ground to believe, and did believe up to the time the contract was made, that the facts represented were true. The burden is on the representor; the buyer does not have to prove dishonesty. The number of clients and their contract terms were statements of existing fact, not opinion, and they induced the purchase. The owner cannot discharge the burden: the client file was in her office, the termination notices were in it, and she did not check it before the information was given. Her honest belief is not enough without reasonable grounds for it, so damages are available under section 2(1). Rescission is a separate equitable remedy and is discretionary: section 2(2) permits the court to award damages in lieu of rescission where that is equitable, which is why D's claim to both remedies as of right fails. The exclusion term in E is subject to section 3 of the 1967 Act, which makes it of no effect unless it satisfies the requirement of reasonableness in section 11(1) of the Unfair Contract Terms Act 1977, and the party relying on it must prove that it does.",
+  "whyWrong": {
+    "A": "Honest belief does not defeat a section 2(1) claim. The representor must show both an honest belief and reasonable grounds for it, and here the client file holding the termination notices was never checked.",
+    "B": "Rescission is not the only remedy. Section 2(1) gives damages for a non-fraudulent misrepresentation, and section 1 of the 1967 Act preserves rescission even where the contract has been performed.",
+    "D": "Rescission and damages under section 2(2) are not available as of right together. Section 2(2) allows the court to award damages in lieu of rescission where it is equitable to do so, and rescission may be barred altogether.",
+    "E": "Section 3 of the Misrepresentation Act 1967 makes such a term ineffective unless it satisfies the requirement of reasonableness in section 11(1) of the Unfair Contract Terms Act 1977, and the seller must prove that it does."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Misrepresentation Act 1967, s 2(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/2"
+    },
+    {
+      "type": "statute",
+      "cite": "Misrepresentation Act 1967, s 3",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/3"
+    },
+    {
+      "type": "statute",
+      "cite": "Misrepresentation Act 1967, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract — misrepresentation: Misrepresentation Act 1967, s 2(1), s 2(2) and s 3",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-19",
+  "createdAt": "2026-12-07T08:57:39.000Z"
+}
