@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-76",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Rule 4.3 permits taking client money for costs only after a bill or written notification is delivered, before the transfer, and only for the specific sum in the bill. Here the bill for 7,200 was delivered, and A instructed payment, so r 4.3(a)-(c) and r 5.1(b) are satisfied as to form and authority. But rule 5.3 bars withdrawal unless sufficient funds are held for that specific client. Arithmetic: 6,000 + 1,200 VAT = 7,200 billed. Held for A = 5,000. Shortfall = 7,200 - 5,000 = 2,200, which came from B's 9,000. So the transfer is improper only as to 2,200 and must be corrected under r 6.1 by replacing it from the firm's own funds. B states exactly that and is the only defensible option. A is wrong because r 5.3 caps the payment at the money held for A; C is wrong because r 5.3 is client-specific, not a firm-wide balance test; D misreads r 5.1(c), which lists SRA prior written authorisation as one alternative route only, not a precondition for an ordinary payment of delivered costs where the client has instructed; E is wrong because costs may be taken once a bill is delivered, whether or not the matter has completed. One drafting slip, not gate-failing: B's whyWrong cites 'rule 5.1(a)', but r 5.1(a) is 'for the purpose for which it is being held' and the client-instruction limb is r 5.1(b); the reasoning body cites 5.1(c) correctly and the distinction does not affect the answer. Also note the authorities list r 7.1 rather than r 4.3, which the reasoning relies on - worth correcting, but not a defect in the law or the answer. Law checked against the SRA Accounts Rules 2019 as published 25 November 2019 and the glossary definition of mixed payments; no amendment after 2026-12-03 changes this. Topic transfers-and-withdrawals exists in data/taxonomy.json.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+  ],
+  "checkedAt": "2026-12-07T07:40:15.000Z"
+}

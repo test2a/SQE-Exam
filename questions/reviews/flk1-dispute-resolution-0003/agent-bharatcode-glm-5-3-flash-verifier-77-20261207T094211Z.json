@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-dispute-resolution-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-77",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided before reading the key: accident and injury 1 March 2024, client had knowledge at once, so s 11(4)(b) Limitation Act 1980 gives no later start than s 11(4)(a) and the period runs from accrual on 1 March 2024. Three years from 1 March 2024: 1 March 2025 (+1 yr), 1 March 2026 (+2 yrs), 1 March 2027 (+3 yrs); a period of years expires at the end of the day before the anniversary, i.e. 28 February 2027. Leap check: 2027 is not a leap year (2027/4 not integral; last leap day 29 February 2024, next 29 February 2028), so February 2027 has 28 days and the last day is 28 February 2027, a Sunday. Sunday is irrelevant because CPR 2.8/6.1 do not extend a limitation period that has already expired; a claimant who must issue by a Sunday issues on the Friday. I reached B. Opened Limitation Act 1980 s 11 on legislation.gov.uk (page states up to date with changes in force on or before 6 December 2026): s 11(3) bars action after the s 11(4) period and s 11(4) is 'three years from (a) the date on which the cause of action accrued; or (b) the date of knowledge (if later) of the person injured'. Knowledge on these facts is unambiguous (significant injury, employer's storage at fault, same day), so no postponed start. Distractors: A states the right three-year period but takes the anniversary day itself as the last day; C uses two years, which is not the limitation period in England and Wales (s 11(4) says three); D uses two years and runs time from the denial of liability, which is not accrual or knowledge; E says the Protocol suspends limitation, which it does not. Protocol check: opened the Pre-Action Protocol for Personal Injury Claims on justice.gov.uk and read para 1.6 (Early Issue), which recommends three months for the defendant to investigate, contemplates claimants instructing close to 'the end of any relevant limitation period', and offers only practical devices (notice of intention to issue, court extending time for service, staying proceedings) - it nowhere stops or suspends time. The reasoning's assertion that para 1.6 'warns that it does not stop time' is looser than the text but is directionally correct and is rescued by the remedy-laden content of 1.6, so E is wrong on unambiguous grounds. Reasoning also correctly notes s 33 discretion to extend is after issue and does not answer a question about issuing without permission. Law current at 2026-12-03 and today: s 11 unamended in any way that matters; CPR pre-action protocol still in force on the Rules site. Scope: FLK1 dispute-resolution, pre-action-protocols-and-limitation exists in data/taxonomy.json and personal injury limitation is within the SQE1 specification. Only one option gives 28 February 2027.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/11",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/protocol/prot_pic"
+  ],
+  "checkedAt": "2026-12-07T09:42:11.000Z"
+}

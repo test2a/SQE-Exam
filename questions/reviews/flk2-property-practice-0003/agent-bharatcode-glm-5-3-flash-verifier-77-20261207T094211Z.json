@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-property-practice-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-77",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided before reading the key: notice given Monday 9 November 2026, SC 6.8.2 gives ten working days excluding the day of giving, so count Tue 10, Wed 11, Thu 12, Fri 13 (4), Mon 16, Tue 17, Wed 18, Thu 19, Fri 20 (9), Mon 23 November 2026 (10). Notice expires 23 November 2026; time of the essence for that purpose (SC 6.8.2); on failure SC 7.4.2 lets the seller rescind and forfeit and keep the deposit. That is option A. My arithmetic disagrees with nothing: weekday check confirms 5 Oct 2026 and 9 and 23 Nov 2026 are Mondays and 20 Nov counted only nine working days, so B's date is wrong. Bank holidays: none between 9 and 23 November 2026 (Guy Fawkes Day is not a bank holiday; Christmas and Boxing Day fall in December), and the stem stipulates none anyway. Opened the Law Society specimen SCS (5th ed, 2018 revision) PDF and read SC 6.1.1 (completion twenty working days after contract date, time not of the essence unless a notice is served), SC 6.8.1 (notice by party ready, able and willing after completion date), SC 6.8.2 (ten working days of giving the notice, excluding the day it is given, time of essence), SC 7.4.2 (seller may rescind; may forfeit and keep deposit and interest, resell, claim damages), and definition 1.1(m) ('working day' means Monday to Friday). Distractors: B wrong date (20 Nov is only nine working days) and shifts time of essence to service; C right date but confines seller to damages, contradicting 7.4.2(a)(i); D applies the 20-working-day completion period of 6.1.1 to the notice period; E inverts the remedy, rescission under 7.4 is the seller's for the buyer's default. Law current at 2026-12-03 and today: SCS 5th ed 2018 revision is the current edition on the Law Society page, no revision since 2018 affects 6.8.2 or 7.4.2; nothing in a pending reform changes this. Scope: FLK2 property-practice, contract-and-exchange exists in data/taxonomy.json and standard condition completion/notice material is within the SQE1 specification. Only A satisfies both limbs asked (date plus resulting position and remedy).",
+  "citations": [
+    "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale",
+    "https://tls-sc104-prd-glo-fde-01-duatf0eka4hpcxe6.a03.azurefd.net/-/media/files/topics/property/specimen-standard-conditions-of-sale-residential-property-2018.pdf?rev=36b3e84aea024ecbbfedefc01ec9d129&hash=0C2390831E8BF689D8BD9FB43C9643BC"
+  ],
+  "checkedAt": "2026-12-07T09:42:11.000Z"
+}

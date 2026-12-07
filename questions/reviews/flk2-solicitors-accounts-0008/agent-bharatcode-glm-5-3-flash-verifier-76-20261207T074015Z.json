@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-76",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A before reading the key. Rule 7.1 requires accounting for a fair sum of interest on client money; rule 7.2 permits a different arrangement by written agreement where the client has sufficient information for informed consent. The written 2 per cent policy disclosed at the outset is such an arrangement, and the 30 days is a threshold for when interest becomes due, not the period it runs for: the money sat 90 days, so the whole 90 days attract interest. Arithmetic redone: 40,000 x 0.02 = 800 per annum. 800 x 90/365 = 72,000 / 365 = 197.2603, so 197.26. Option D is 800 x 30/365 = 24,000 / 365 = 65.7534, so 65.75 - the threshold period, not the holding period. Option C is 800, the full annual rate with no day-apportionment. Both are genuinely wrong, not merely less good. Option B is wrong because 7.1 is not limited to interest the bank actually pays. Option E is wrong because interest on client money belongs to the client or third party, per r 7.1. All five figures reconcile and q:figures reports no problems. Law checked against the SRA Accounts Rules 2019 rules 7.1 and 7.2 as published 25 November 2019; nothing after 2026-12-03 changes the answer. Topic interest exists in data/taxonomy.json.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+  ],
+  "checkedAt": "2026-12-07T07:40:15.000Z"
+}

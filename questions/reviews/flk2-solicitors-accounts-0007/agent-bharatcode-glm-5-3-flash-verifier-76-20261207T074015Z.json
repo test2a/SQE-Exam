@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-76",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D before reading the key: a 6,000 cheque splitting into 3,500 firm money (bill already delivered) and 2,500 client money must be split under r 4.1 (keep client money separate) and allocated promptly under r 4.2 (mixed payments, glossary: 'a payment that includes both client money and non-client money'). Paying it all to business and posting it all to the office ledger breaches both and needs correction under r 6.1. Sum: 3,500 + 2,500 = 6,000; client-account share 2,500; business-account share 3,500. Option allocations: E diverts 6,000 to client (wrong, holds firm's 3,500 in breach of r 4.1); C wrongly implies the 3,500 also belonged in client; B wrongly characterises the whole 6,000 as firm money; A is a non-rule. Only D is defensible. FAIL on reasoningSound: the reasoning and option B's whyWrong both say the 2,500 court-fee advance is client money under rule 2.1(a) ('relating to regulated services delivered by you to a client'). That is the wrong limb. On these facts no bill has been delivered for the court fee, so the 2,500 is an unpaid disbursement received prior to delivery of a bill and sits squarely on rule 2.1(d), the sub-provision that exists precisely for this case. The outcome (client money either way) is unchanged, so answerCorrect passes, but the reasoning teaches the wrong sub-rule to candidates and should cite 2.1(d), or 2.1(d) alongside 2.1(a). Fix the limb and the authority string 'rules 2.1(a), 4.1, 4.2 and 6.1' to include 2.1(d). Law checked against the SRA Accounts Rules 2019 as published 25 November 2019; no amendment after 2026-12-03 affects these rules. Topics receipts-and-payments exists in data/taxonomy.json and matches the test.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+  ],
+  "checkedAt": "2026-12-07T07:40:15.000Z"
+}
