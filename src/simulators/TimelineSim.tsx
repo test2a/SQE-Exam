@@ -687,6 +687,9 @@ export function TimelineSim() {
               {question.verified ? 'verified bank question' : 'in review'} · law
               as at {question.lawAsOf}
             </p>
+            {questionId === binding.questionId && binding.note && (
+              <p className="sim-note tl-question-note">{binding.note}</p>
+            )}
             <p className="tl-stem">{question.stem}</p>
             <ol className="tl-options">
               {question.options.map((option) => (

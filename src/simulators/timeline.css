@@ -388,6 +388,14 @@
   font-weight: 600;
 }
 
+.tl-question-note {
+  margin: 0.5rem 0 0;
+  padding: 0.5rem 0.65rem;
+  border-left: 3px solid var(--warn);
+  background: var(--warn-bg);
+  color: var(--ink-2);
+}
+
 .tl-stem {
   line-height: 1.55;
 }
