@@ -1,0 +1,27 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0003",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-65",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B from the stem before reading the key. On these facts the injury is a wound (a deep break in the continuity of the cheek skin) and really serious harm (glass driven into the wound, stitching under general anaesthetic, a transfusion for blood loss, permanent scarring and numbness); the only mens rea available is the admitted realisation that the blow could cut, i.e. foresight of some harm, not an intent to cause really serious harm, and there is no evidence of planning, prior threats or intent to resist apprehension. That is s 20 OAPA 1861 and nothing more serious. SOURCES OPENED. OAPA 1861 ss 18, 20 and 47 on legislation.gov.uk via the r.jina.ai text proxy (page title 'Offences against the Person Act 1861'; the s 20 page shows the latest available revised text, alternative versions 01/02/1991 and 28/09/2004, with the only textual amendment of the E+W text being the Statute Law Revision Act 1892). Section 18 reads 'unlawfully and maliciously by any means whatsoever wound or cause any grievous bodily harm ... with intent ... to do some ... grievous bodily harm ... or with intent to resist or prevent the lawful apprehension or detainer of any person' - so an intention to wound alone is expressly not the s 18 mens rea; s 20 is 'unlawfully and maliciously wound or inflict any grievous bodily harm'; s 47 is 'assault occasioning actual bodily harm'. R v Taylor [2009] EWCA Crim 544 opened on Find Case Law (neutral citation confirmed on the page): the Court of Appeal held that there was a misdirection on intent and that 'an intent to wound is insufficient. There must be an intent to cause really serious bodily injury', because 'the statutory language is clear'. That supports the revision 2 correction of the reasoning and of whyWrong A exactly as stated. CPS charging standard (updated 26 February 2026) opened: 'For a section 20 GBH the suspect must intend, or foresee, that the act might cause some harm', and it records s 20 OAPA 1861 as 'maximum 5 years' imprisonment' and triable either way - so the reasoning's statement of the s 20 maximum is right, and its note that s 18 carries life is consistent with the same page's indictable-only list. R v Golding [2014] EWCA Crim 889 opened on Find Case Law at para 64 to check the GBH definition is not overstated: GBH is really serious harm and 'it is not necessary that the harm should be either permanent or dangerous' - the reasoning's definition ('really serious harm') is accurate and the question does not depend on permanence. Note on history: the revision 1 reasoning defect (s 18 said to require an intention to wound) is not present in revision 2 - the reasoning now says s 18 'requires proof of an intention to cause grievous bodily harm, or an intention to resist or prevent a lawful apprehension; an intention to wound alone is not enough, as R v Taylor confirms', which is the Taylor holding. DISTRACTORS: A is wrong because mere knowledge that a blow could cut is foresight of some harm and cannot supply the intent to do grievous bodily harm or the intent to resist apprehension that s 18 requires (Taylor); C is wrong because the harm is not ABH but really serious harm, and s 47 is the charge for ABH only; D is wrong because battery is complete on unlawful force with no injury at all and could not reflect surgery and a transfusion (and the charge must reflect the really serious harm caused); E is wrong because s 20 maliciousness is satisfied by intention or foresight that the act might cause some harm (Savage/Parmenter, and the CPS standard), not by an intention to cause really serious harm. No option other than B is defensible. Currency: no amendment to ss 18, 20 or 47 after 2026-12-03 affects this answer, Taylor is not shown as overruled and remains the statement of the s 18 mens rea, and the 5-year s 20 maximum is confirmed by the current CPS guidance. Scope: FLK2 criminal-law-and-practice, topic non-fatal-offences exists in data/taxonomy.json, and ss 18/20/47 mens rea and charging choice are squarely within the SQE1 non-fatal offences specification. Single best answer: the stem asks one question (most appropriate charge) and B is the only option that reflects both the really serious harm caused and the mens rea actually available.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/18",
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/20",
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/47",
+    "https://www.legislation.gov.uk/ukpga/1988/33/section/39",
+    "https://caselaw.nationalarchives.gov.uk/ewca/crim/2009/544",
+    "https://caselaw.nationalarchives.gov.uk/ewca/crim/2014/889",
+    "https://www.cps.gov.uk/legal-guidance/offences-against-person-incorporating-charging-standard"
+  ],
+  "checkedAt": "2026-12-07T06:04:38.000Z"
+}

@@ -77,7 +77,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Criminal Law and Practice — non-fatal offences against the person (ss 18, 20 and 47 OAPA 1861)",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
-  "createdAt": "2026-12-04T10:12:09.000Z"
+  "createdAt": "2026-12-04T10:12:09.000Z",
+  "verifiedAt": "2026-12-07T06:08:56.605Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-65",
+      "agent:bharatcode/glm-5.3-flash:verifier-66"
+    ],
+    "lawCheckedAt": "2026-12-07T06:05:32.000Z",
+    "disputesResolved": 0
+  }
 }
