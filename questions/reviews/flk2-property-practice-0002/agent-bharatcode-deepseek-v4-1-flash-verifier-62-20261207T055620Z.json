@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-property-practice-0002",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-62",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided C before reading the key. Opened the Law Society page 'Standard Conditions of Sale (5th edition – 2018 revision)' on 2026-12-07 and followed its link to the specimen PDF (659,515 bytes), which I converted with pdftotext and read at conditions 1.1.1(c), 6.1.1 to 6.1.3, 6.3.1 to 6.3.6 and 7.2. Verbatim: 6.1.1 'Completion date is twenty working days after the date of the contract'; 1.1.1(c) \"'completion date' has the meaning given in condition 6.1.1\"; 6.1.2 'If the money due on completion is received after 2.00pm, completion is to be treated, for the purposes only of conditions 6.3 and 7.2, as taking place on the next working day as a result of the buyer's default'; 6.1.3 'Condition 6.1.2 does not apply and the seller is treated as in default if: (a) the sale is with vacant possession of the property or any part of it, and (b) the buyer ... does not pay ... until after 2.00pm because the seller has not vacated'. Money reached the seller's conveyancer at 3.40pm on Monday 2 March and the lender's late release is the buyer's default, while the sale is subject to an existing tenancy, so 6.1.3 fails on limb (a) and on the cause in limb (b); 6.1.2 therefore treats completion as taking place on Tuesday 3 March for the purposes of condition 6.3. 6.3.2: apportionment is made 'with effect from the date of actual completion' only 'If the whole property is sold with vacant possession or the seller exercises his option in condition 7.2.4'; 'otherwise, it is to be made from completion date'. This sale is subject to the tenancy, so apportionment runs from completion date, Monday 2 March, and 6.3.3 ('it is to be assumed that the seller owns the property until the end of the day from which apportionment is made') puts the whole of Monday on the seller, the buyer being charged from Tuesday. That is option C exactly. I also checked the arithmetic behind 6.3.4 (equal daily rate): a 1 January quarter in a non-leap year is 90 days, so £1,200/90 = £13.3333 per day; the seller bears 1 January to 2 March = 61 days = £813.33, and the buyer 3 to 31 March = 29 days = £386.67, which sums to £1,200.00. Distractors: A reaches the right treated date but applies the vacant-possession limb of 6.3.2, which on its wording is confined to sales with vacant possession (or the 7.2.4 option), and so wrongly puts part of Tuesday on the seller; B ignores 6.1.2 and uses the clock time of payment and 'actual completion', which is not the apportionment date for a sale subject to a tenancy; D invents midnight and apportionment from the date of the contract, the opposite of 6.3.2; E apportions from exchange, which no condition provides. Only C is defensible. Law current: the 2018 revision is the edition the Law Society page publishes today, no later revision is offered on that page, and the conditions are contractual terms unaffected by later statute or case law, so nothing after lawAsOf 2026-12-03 changes the answer. In scope: the taxonomy FLK2 property-practice topic completion-and-post-completion exists and matches; apportionments on completion are within the SQE1 Property Law and Practice specification. Note only: the front sheet of the specimen carries an optional box 5 for substituting a time for the 2.00pm in 6.1.2 and 6.1.3, which is consistent with the stem's 'without amendment'.",
+  "citations": [
+    "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale",
+    "https://tls-sc104-prd-glo-fde-01-duatf0eka4hpcxe6.a03.azurefd.net/-/media/files/topics/property/specimen-standard-conditions-of-sale-residential-property-2018.pdf?rev=36b3e84aea024ecbbfedefc01ec9d129&hash=0C2390831E8BF689D8BD9FB43C9643BC"
+  ],
+  "checkedAt": "2026-12-07T05:56:20.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "questionId": "flk2-land-law-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-62",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided A before reading the key. Opened the Landlord and Tenant (Covenants) Act 1995 ss 1, 3, 5, 8 and 25 on legislation.gov.uk (each page returned the title 'Landlord and Tenant (Covenants) Act 1995', ss 1, 3 and 5 showing the latest available text incorporating changes in force on or before 26 November 2026) and the commencement order S.I. 1995/2963, whose article 2 provides that the Act 'shall come into force on 1st January 1996'. s 1(3) makes a tenancy a new tenancy if granted on or after commencement otherwise than in pursuance of a pre-commencement agreement or court order; a 2016 grant is therefore a new tenancy, ss 3 to 16 apply (s 1(1)), and neither the s 1(6) option nor s 20(1) appears on these facts. s 3(1) annexes benefit and burden to the premises and the reversion and passes them on assignment; s 3(2)(a) binds the tenant's assignee to the tenant covenants; s 3(2)(b) entitles that assignee to the benefit of the landlord covenants, so he may enforce the structural repairing covenant; s 3(3)(a) binds the assignee of the reversion to the landlord covenants, so the property company owes the structural obligation. s 5(2)(a) releases a tenant who assigns the whole of the demised premises from the tenant covenants 'as from the assignment', with no application and no consent step. Disposal of the wrong options: B states the pre-1996 privity-of-contract rule that s 5 abolished for new tenancies; C contradicts s 3(3)(a); D contradicts the automatic release in s 5(2) and misdescribes s 8, which on its face is the procedure by which a landlord or former landlord seeks release from a covenant under s 6 or 7 by serving notice on the tenant, not a route by which an outgoing tenant releases itself; E confuses registration of the transfer, which perfects the assignee's registered title, with the date of the statutory release. s 25(1)(a) voids any agreement that would exclude, modify or otherwise frustrate the Act, and s 25(2) preserves qualified covenants against assignment, so the covenant not to assign without written consent does not keep the outgoing tenant liable once consent was given; nothing in the tenancy is said to be an authorised guarantee agreement, so no option premised on one arises. Reasoning states s 1(3), s 3(1)-(3) and s 5(2) accurately and applies them to these facts without a gap, and it correctly characterises B as the pre-1996 position. Law current at lawAsOf 2026-12-03 and today: the only amendment in the sections read is the Communications Act 2003 qualification in s 5(5), which is irrelevant, and s 1(8) (Welsh occupation contracts) does not touch an English office tenancy. In scope: the taxonomy FLK2 land-law topic leases-and-leasehold-covenants exists and matches, and transmission of covenants on assignment is within the SQE1 Land Law specification. Observation only: LPA 1925 ss 141 and 142 are listed as authorities but are not cited in the reasoning. I opened s 141, which is in force and unchanged in the relevant respect; the 1995 Act is the operative scheme for a post-1995 tenancy, so the reasoning's reliance on ss 1, 3 and 5 alone is correct and the listing is background rather than error.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1995/30/section/1",
+    "https://www.legislation.gov.uk/ukpga/1995/30/section/3",
+    "https://www.legislation.gov.uk/ukpga/1995/30/section/5",
+    "https://www.legislation.gov.uk/ukpga/1995/30/section/8",
+    "https://www.legislation.gov.uk/ukpga/1995/30/section/25",
+    "https://www.legislation.gov.uk/uksi/1995/2963/made",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/141"
+  ],
+  "checkedAt": "2026-12-07T05:56:00.000Z"
+}
