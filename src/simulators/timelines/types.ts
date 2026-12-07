@@ -84,4 +84,6 @@ export interface QuestionBinding {
   inputs: Inputs
   /** Optional event ids the binding switches on. */
   optionalEvents?: string[]
+  /** A flag for the question card where the bank question and the library disagree. */
+  note?: string
 }

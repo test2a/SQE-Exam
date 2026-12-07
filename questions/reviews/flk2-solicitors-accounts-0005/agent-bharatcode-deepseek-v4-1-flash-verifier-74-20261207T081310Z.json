@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-74",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Recomputed the interest from the stem and then checked the key. Read the SRA Accounts Rules 2019 page (current version in effect from 25 November 2019, rules 1-13) at rr 2.1(a), 2.3, 4.1, 6.1, 7.1 and 7.2. The 10,000 received for the executors is client money under r 2.1(a); keeping it in the business account from 1 to 11 March breached r 2.3 (client money must be paid promptly into a client account) and r 4.1 (client money must be kept separate from the firm's own money). Moving it on 11 March, the day of discovery, met r 6.1's prompt-correction duty, although the breach itself is not erased. Interest: 10,000 x 2% = 200 a year; 200 x 90/365 = 18,000/365 = 49.315068, which rounds to 49.32; date subtraction from 1 March to 30 May gives 90 days. The written policy was given before the matter and accepted with sufficient information for informed consent, so r 7.2 permits a different arrangement, and this policy fixes interest from the date of receipt whether or not the money was correctly banked; 49.32 exceeds the 25 payment threshold, which is a threshold and not a cap. Distractors: B denies any breach, contrary to rr 2.3 and 4.1; C restarts interest on 11 March, but r 7.1 attaches to client money held on the client's behalf, including money misbanked, and r 7.2 lets the parties fix the period, which the policy expressly does (80 days would give 43.84, not 49.32); D treats the 25 threshold as a cap, but the full 49.32 is payable; E says replacing the money ends the matter because there was no loss, but r 7.1 requires a fair sum of interest irrespective of loss. A is the only defensible statement. Law current at 2026-12-03 and today, 7 December 2026: the 2019 Rules are unamended in the relevant rules.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-07T08:13:10.000Z"
+}

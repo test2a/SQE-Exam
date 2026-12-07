@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-solicitors-accounts-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-74",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Recomputed the figures from the stem and then checked the key. Read the SRA Accounts Rules 2019 page (current version in effect from 25 November 2019, rules 1-13) at rr 2.1(d) and 4.3(a)-(c); read HMRC VTAXPER46000, VAT Notice 700 ss 25.1.1, 25.1.2 and 25.1.3 example 2, and the GOV.UK costs-or-disbursements guidance. Bill: 1,200 + 240 VAT + 250 + 50 VAT + 300 Land Registry = 2,040. Transfer: 2,040 less the 300 already paid from the client account to the Land Registry = 1,740, which equals 1,200 + 240 + 250 + 50. The 15 May reduction is 100 + 20 VAT = 120, consistent. Land Registry fee: the client is liable for the statutory charge and the registry supplies her, so the firm pays as agent; VTAXPER46000 lists land registry fees as eligible statutory-charge disbursements, so no output VAT and no input recovery (Notice 700 s 25.1.1: input tax cannot be reclaimed on a payment treated as a disbursement). Search pack: the invoice is addressed to the firm, the firm pays from the business account and uses the results to report to the client, so the supply is to the firm; the recharge is part of its own standard-rated supply and carries output VAT of 20% x 250 = 50 (Notice 700 s 25.1.3 example 2; the GOV.UK guidance says a recharge bears VAT whether or not the firm paid VAT). Distractors: A wrongly treats the search pack as a disbursement merely because it was recharged at cost, and 1,690 is the bill with the 50 output VAT dropped; B combines input recovery with no output VAT, which s 25.1.1 forbids, and gives 1,690; D adds 20% x 300 = 60 to the Land Registry fee, but the client bears the statutory liability, so 1,800 is wrong; E combines disbursement treatment with input recovery, contrary to s 25.1.1, and again gives 1,690. C is the only statement that is correct on both disbursements and the transfer. Law current at 2026-12-03 and today, 7 December 2026: the 2019 Rules are unamended in the relevant rules and the VAT standard rate has been 20% since 2011.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.gov.uk/hmrc-internal-manuals/vat-taxable-person/vtaxper46000",
+    "https://www.gov.uk/guidance/vat-guide-notice-700",
+    "https://www.gov.uk/guidance/vat-costs-or-disbursements-passed-to-customers"
+  ],
+  "checkedAt": "2026-12-07T08:13:10.000Z"
+}

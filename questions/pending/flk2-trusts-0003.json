@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0003",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "trustee-duties-and-powers"
+  ],
+  "stem": "A solicitor is a trustee of a family settlement with two lay co-trustees. The trust fund is held to pay the income to the settlor's widow for life, with remainder to her adult children. The widow relies on that income for her living expenses and has no other means. On the solicitor's recommendation the trust fund, which had been spread across cash deposits and a portfolio of UK equities, was placed in full into a single unquoted company's shares in a start-up venture, because the solicitor had read that technology companies offered the highest returns. The solicitor prepared a short note recording that advice had been considered. The venture failed and the fund lost three quarters of its value. The widow alleges that the trustees are in breach. Which statement best describes the trustees' position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "There is no breach, because the Trustee Act 2000 allows a trustee to make any investment that an absolute owner could make, so the investment is within the general power."
+    },
+    {
+      "key": "B",
+      "text": "There is a breach, because the trustees had to have regard to the suitability of the investment and the need for diversification, and they did not."
+    },
+    {
+      "key": "C",
+      "text": "There is a breach only if the trustees failed to review the investment from time to time, since the power to invest is otherwise unfettered."
+    },
+    {
+      "key": "D",
+      "text": "There is a breach only in the solicitor's case, because a professional trustee owes the duty of care and a lay trustee owes no duty of skill."
+    },
+    {
+      "key": "E",
+      "text": "There is no breach, because the duty of care applies only to a trustee's functions of management and sale, and investment is not one of them."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Trustee Act 2000 s 3(1) gives a trustee the general power of investment, but s 4(1) requires the trustee, in exercising any power of investment, to have regard to the standard investment criteria. Section 4(3) defines those criteria as the suitability of the proposed investment to the trust and the need for diversification of the trust's investments in so far as appropriate to the circumstances. Here the whole fund was committed to one unquoted start-up, destroying the diversification the fund previously had, and it was unsuitable for a fund that must produce income for a life tenant with no other means. That is a breach of s 4. The duty of care in s 1(1) also bites, because paragraph 1(a) and (b) of Schedule 1 applies it when a trustee exercises the general power and when carrying out the s 4 duty, and the solicitor trustee is measured by the special knowledge reasonably expected of a person acting in the course of his profession. Option A is the nearest miss: s 3(1) makes the investment lawful in the sense that it falls within the power, but the power must be exercised with regard to s 4, and an investment made without that regard is a breach even though the kind of investment is permitted. Section 5 adds a separate obligation to obtain and consider proper advice before exercising a power of investment, but the claim here succeeds on s 4 alone and s 5 is not needed: the note showing that advice was considered goes to s 5, not to the s 4 failure to weigh suitability and diversification.",
+  "whyWrong": {
+    "A": "Section 3(1) confers the power, but s 4(1) then requires regard to the standard investment criteria in exercising it. The power is wide in scope but not free of the s 4 duty.",
+    "C": "Section 4(2) does impose a duty to review, but s 4(1) also applies when the investment is made. A failure of regard at the point of investment is a distinct breach, whatever happens later.",
+    "D": "Section 1(1) sets one duty of care for all trustees, adjusted by the special knowledge a trustee has or holds himself out as having and, for a trustee acting in a business or profession, by what is reasonably expected of that calling. A lay trustee is not exempt; he is measured by a lower but real standard.",
+    "E": "Paragraph 1(a) and (b) of Schedule 1 to the Trustee Act 2000 expressly applies the duty of care when a trustee exercises the general power of investment and when carrying out the s 4 duty, so investment is squarely within it."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, s 1 (the duty of care)",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, s 3 (general power of investment)",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/3"
+    },
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, s 4 (standard investment criteria)",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/4"
+    },
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, s 5 (advice)",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/5"
+    },
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, Schedule 1, paragraph 1 (application of duty of care to investment)",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/schedule/1"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Trusts — trustee duties and powers",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-20",
+  "createdAt": "2026-12-07T10:12:00.000Z"
+}

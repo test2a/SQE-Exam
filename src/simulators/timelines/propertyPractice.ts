@@ -15,7 +15,7 @@ const FA2003: TimelineSource = {
   short: 'Finance Act 2003, s 76',
   url: 'https://www.legislation.gov.uk/ukpga/2003/14/section/76',
   checkedOn: '2026-12-07',
-  note: 'The return must be delivered, and the tax paid, before the end of 14 days beginning the day after the effective date. text confirmed by HMRC SDLTM50100.',
+  note: 'The return must be delivered, and the tax paid, before the end of 14 days beginning the day after the effective date. The text is confirmed by HMRC SDLTM50100.',
 }
 
 const HMRC_SDLT: TimelineSource = {

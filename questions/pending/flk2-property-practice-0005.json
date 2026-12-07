@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0005",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "leasehold-transactions"
+  ],
+  "stem": "Your firm acts for the buyer of a flat held under a 125-year lease granted in 2008. The lease contains a covenant not to assign without the landlord's consent, such consent not to be unreasonably withheld. The seller has found a buyer and has applied in writing to the landlord, asking for consent and enclosing the buyer's references and the proposed deed of assignment. The landlord has replied in writing, refusing consent on the sole ground that the flat next door was sold last month for a higher price and he would prefer the seller to wait for the market to improve. The lease contains no other covenant that the assignment would breach, there are no arrears and no service charge or ground rent issues. The seller asks whether he can challenge the refusal and what the lawful consequence of it is. Which statement best describes the seller's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The refusal is effective because the landlord may refuse for any reason, the lease being a private contract between the parties."
+    },
+    {
+      "key": "B",
+      "text": "The refusal is effective because a landlord may withhold consent until any reasonable sum for his legal expenses has been paid."
+    },
+    {
+      "key": "C",
+      "text": "The refusal is a breach only if the landlord failed to reply within a reasonable time, since the ground is otherwise his to choose."
+    },
+    {
+      "key": "D",
+      "text": "The refusal is a breach, because consent may lawfully be withheld only where the transaction would put the tenant in breach of a covenant."
+    },
+    {
+      "key": "E",
+      "text": "The refusal is a breach, but the court cannot order the landlord to grant consent and the seller's only remedy is rescission of the contract."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 19(1)(a) of the Landlord and Tenant Act 1927 deems a covenant against assignment without consent to be subject to a proviso that consent is not to be unreasonably withheld, and that proviso does not preclude requiring a reasonable sum for legal expenses. Where the covenant is subject to that qualification, s 1 of the Landlord and Tenant Act 1988 imposes a qualified duty on the landlord, on a written application, to give consent within a reasonable time except where it is reasonable not to give consent, and to give written reasons if consent is withheld. Section 1(5) of the 1988 Act then narrows the question sharply: it is reasonable not to give consent only in a case where, if the landlord withheld consent and the tenant completed the transaction, the tenant would be in breach of a covenant. The landlord's stated reason is a wish to wait for a better price, which is not a covenant of the lease and would not be breached by the assignment. Because no other covenant would be broken, arrears are nil and the lease is otherwise in order, the refusal falls outside s 1(5) and the landlord is in breach of the qualified duty. Option B is the close distractor: the right to require reasonable legal expenses is a permitted condition, not a ground for refusing consent, and here no sum has been claimed. The Leasehold and Freehold Reform Act 2024 (Royal Assent 24 May 2024) does not alter this analysis on these facts: apart from the commencement provisions and the four provisions listed in s 124(2), its provisions come into force on days appointed by the Secretary of State under s 124(3), and it makes no amendment to the consent regime in s 19 of the 1927 Act or s 1 of the 1988 Act.",
+  "whyWrong": {
+    "A": "The lease is a contract, but s 19(1)(a) of the Landlord and Tenant Act 1927 implies the proviso against unreasonable withholding into any such covenant, whatever the lease says, and the 1988 Act then governs how the duty is performed.",
+    "B": "The proviso to s 19(1)(a) lets the landlord require a reasonable sum for legal or other expenses incurred, but that is a condition on consent he is prepared to give. It is not a ground on which consent may lawfully be refused, and no such sum was demanded here.",
+    "C": "Timing is only part of the duty. Under s 1(3) the landlord must both act within a reasonable time and give consent except where it is reasonable not to, and s 1(5) fixes that last question. A timely refusal on a bad ground is still a breach.",
+    "E": "Breach of a duty under the 1988 Act is actionable under s 4 as a claim in tort for breach of statutory duty, so damages are available; nothing in the Act makes rescission of the sale contract the seller's remedy or bars an order that consent be given."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant Act 1927, s 19(1)(a) (covenants not to assign without licence or consent)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/17-18/36/section/19"
+    },
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant Act 1988, s 1 (qualified duty to consent to assigning, underletting etc.)",
+      "url": "https://www.legislation.gov.uk/ukpga/1988/26/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant Act 1988, s 4 (breach of duty)",
+      "url": "https://www.legislation.gov.uk/ukpga/1988/26/section/4"
+    },
+    {
+      "type": "statute",
+      "cite": "Leasehold and Freehold Reform Act 2024, s 124 (commencement)",
+      "url": "https://www.legislation.gov.uk/ukpga/2024/22/section/124"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Property Law and Practice — leasehold transactions: assignment and licences",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-20",
+  "createdAt": "2026-12-07T10:24:00.000Z"
+}

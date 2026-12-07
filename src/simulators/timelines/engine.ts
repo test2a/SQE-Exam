@@ -350,19 +350,19 @@ export function instantiate(
   function resolveFrom(from: string, eventId: string): string {
     if (isIsoDate(from)) return from
 
-    const referenced = eventMap.get(from)
-    if (referenced) {
-      const resolved = resolveEvent(referenced)
-      if (!resolved) throw new DropEvent()
-      return resolved.date
-    }
-
     if (from in inputs) {
       const value = inputs[from]
       if (typeof value === 'string' && isIsoDate(value)) return value
       throw new Error(
         `Event "${eventId}": input "${from}" must be an ISO date (YYYY-MM-DD).`,
       )
+    }
+
+    const referenced = eventMap.get(from)
+    if (referenced) {
+      const resolved = resolveEvent(referenced)
+      if (!resolved) throw new DropEvent()
+      return resolved.date
     }
 
     throw new Error(
