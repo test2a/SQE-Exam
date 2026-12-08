@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-wills-and-administration-of-estates-0003",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "wills-and-administration-of-estates",
   "topics": [
@@ -23,7 +23,7 @@
     },
     {
       "key": "D",
-      "text": "The destruction is ineffective and the 2016 will stands, because section 18 of the Wills Act 1837 preserves a will where the testator has taken steps to replace it before death and the replacement is not completed."
+      "text": "The destruction is effective and the estate passes under intestacy, because section 18 of the Wills Act 1837 revokes a will when the testator begins to replace it but the replacement is not completed before death."
     },
     {
       "key": "E",
@@ -35,7 +35,7 @@
   "whyWrong": {
     "A": "Section 20 is not the only route to revocation, since section 18 revokes a will by marriage, and the physical destruction here was conditional. The doctrine of dependent relative revocation therefore defeats it, so the will is not revoked and the estate does not pass under the intestacy rules.",
     "C": "The doctrine is not a discretionary remedy. As described in Stoney-Andersen v Abbas at para 32, it is an application of ordinary testimonial intention, so where the revocation was conditional on a condition that failed the revocation simply does not take effect as a matter of law.",
-    "D": "Section 18 revokes a will by the testator's marriage, subject to exceptions for appointments and wills made in expectation of a particular marriage. It has no provision preserving a will where a prepared replacement was not executed before death.",
+    "D": "Section 18 revokes a will by the testator's marriage, subject to exceptions for appointments and wills made in expectation of a particular marriage; it says nothing about replacement steps. The destruction was conditional on the new will taking effect under dependent relative revocation, so the 2016 will stands.",
     "E": "Section 20 gives burning, tearing and otherwise destroying as illustrations of one category. Shredding an original will throughout is destroying it within the section, so the objection fails on its wording."
   },
   "authorities": [
@@ -62,18 +62,7 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Wills and the Administration of Estates — revocation, alteration and codicils: revocation by destruction under Wills Act 1837 s 20 and the doctrine of dependent relative revocation",
   "difficulty": "advanced",
-  "status": "verified",
-  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-16",
-  "createdAt": "2026-12-04T11:58:40.000Z",
-  "verifiedAt": "2026-12-05T12:24:38.286Z",
-  "verification": {
-    "approvals": 3,
-    "reviewers": [
-      "agent:bharatcode/glm-5.3-flash:verifier-40",
-      "agent:bharatcode/glm-5.3-flash:verifier-43",
-      "agent:bharatcode/glm-5.3-flash:verifier-49"
-    ],
-    "lawCheckedAt": "2026-12-05T10:58:46.000Z",
-    "disputesResolved": 0
-  }
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+  "createdAt": "2026-12-04T11:58:40.000Z"
 }

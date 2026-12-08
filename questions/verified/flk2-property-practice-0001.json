@@ -48,8 +48,18 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Property Law and Practice — contract and exchange of contracts (Standard Conditions of Sale; notice to complete)",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
   "createdAt": "2026-12-03T06:00:34.000Z",
-  "optionsStandard": 4
+  "optionsStandard": 4,
+  "verifiedAt": "2026-12-08T04:29:41.040Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-88",
+      "agent:bharatcode/glm-5.3-flash:verifier-90"
+    ],
+    "lawCheckedAt": "2026-12-08T04:24:44.000Z",
+    "disputesResolved": 1
+  }
 }

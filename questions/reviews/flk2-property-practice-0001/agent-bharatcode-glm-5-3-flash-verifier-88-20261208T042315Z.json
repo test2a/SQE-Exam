@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-property-practice-0001",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-88",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D from the stem before reading the key: SC 6.8.2 gives ten working days excluding the day of the notice and makes time of the essence. Contradiction checked and gone. Revision 1 failed because SCS 6.1.1 fixes completion at twenty working days after the contract, which cannot elapse inside three weeks, so on unamended SCS no completion date had passed and no 6.8.1 notice was yet available. Revision 2 removes 'without amendment' and states that a special condition varied the completion date. SC 6.1.1 is expressly 'twenty working days after the date of the contract', so it is a default displaced by a special condition; the stem is now internally possible and the twenty-day period no longer has to fit inside twenty-one days. Verified against the specimen text extracted from the Law Society PDF: 6.1.1 ('Completion date is twenty working days after the date of the contract but time is not of the essence of the contract unless a notice to complete has been served'); 6.8.1 (a notice may be given 'At any time after the time applicable under condition 6.1.2 on completion date' by a party who 'is ready, able and willing to complete'); 6.8.2 ('The parties are to complete the contract within ten working days of giving a notice to complete, excluding the day on which the notice is given. For this purpose, time is of the essence of the contract'); 7.4.1; and 7.4.2 ('The seller may rescind the contract, and if he does so: (a) he may: (i) forfeit and keep any deposit and accrued interest (ii) resell the property (iii) claim damages'). Every operative proposition in key D and in the reasoning matches that text. The 7.4.2 consequences limb is stated correctly: rescission and forfeiture follow only if the buyer then fails to comply with the notice, not on service, and rescission is the seller's remedy. Distractors: A is wrong on both limbs, since 6.8.2 counts working days and makes time of the essence on service rather than only on a later court application; B substitutes the 6.1.1 default for the notice period and invents a second notice; C is wrong because rescission does not follow at once on service, is the seller's option and not either party's right, and on rescission the seller may forfeit the deposit rather than return it. Figures: the only numbers are ten working days (6.8.2) and twenty working days (6.1.1), each tied to the condition it comes from, so there is no unstated arithmetic. Law current at 2026-12-03 and today: the Fifth Edition 2018 Revision is the edition current as at the check date and I found no later revision altering 6.1.1, 6.8.1, 6.8.2 or 7.4.2. In scope: FLK2 property-practice, topic contract-and-exchange ('The contract, conditions and exchange of contracts'); standard conditions and notice to complete are within the SQE1 specification; English and Welsh law. Single best answer: D, and no second defensible option, A being the near-miss that fails on the measure of time and on its effect. Note for the moderator, not a ground of failure: dispute flk2-property-practice-0001-01 is still recorded status open against revision 1, and revision 2 has removed the very contradiction it raised, so it should be closed as resolved/amend on revision 2 before promotion; the gate treats an open dispute as a block and I may not edit it. optionsStandard 4 is legitimate here because this question was verified before five options became mandatory and so is grandfathered, which is a different position from the one I criticise on flk1-dispute-resolution-0002. Did not run q:promote.",
+  "citations": [
+    "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale",
+    "https://tls-sc104-prd-glo-fde-01-duatf0eka4hpcxe6.a03.azurefd.net/-/media/files/topics/property/specimen-standard-conditions-of-sale-residential-property-2018.pdf?rev=36b3e84aea024ecbbfedefc01ec9d129"
+  ],
+  "checkedAt": "2026-12-08T04:23:15.000Z"
+}
