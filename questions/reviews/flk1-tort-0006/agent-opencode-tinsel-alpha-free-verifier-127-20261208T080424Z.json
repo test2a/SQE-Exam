@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-tort-0006",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-127",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently from stem as D before comparing key. Opened Law Reform (Contributory Negligence) Act 1945 ss 1 and 4 via r.jina proxy, confirmed title and URLs (final Geo6/8-9/28 URLs); s 1 stated up to date on or before 08 December 2026, s 4 on or before 07 December 2026, so unchanged at lawAsOf 2026-12-03 and today. S 1(1): claim not defeated by claimant's fault, damages reduced to extent court thinks just and equitable having regard to claimant's share in responsibility; s 1(2): court finds total damages first; s 4: fault includes negligence/other act giving rise to defence apart from Act. A wrong: complete bar abolished by s 1(1). B wrong: no fixed 50% rule. C wrong: reconstruction says driver would probably have seen cyclist had lamp worked, so claimant's failed lamp/dark clothing contributed. D correct: reduction by just and equitable share. E wrong: court, not driver's insurers, fixes reduction. FLK1 tort negligence-remoteness-and-defences matches taxonomy. q:figures run: 0 figures, pass.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1945/28/section/1",
+    "https://www.legislation.gov.uk/ukpga/1945/28/section/4"
+  ],
+  "checkedAt": "2026-12-08T08:04:24.000Z"
+}

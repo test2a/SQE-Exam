@@ -60,11 +60,15 @@
   "status": "verified",
   "createdBy": "agent:bharatcode/glm-5.3-flash:author-2",
   "createdAt": "2026-12-03T06:01:15.482Z",
-  "verifiedAt": "2026-12-03T09:22:45.808Z",
+  "verifiedAt": "2026-12-08T08:05:32.416Z",
   "verification": {
-    "approvals": 0,
-    "reviewers": [],
-    "lawCheckedAt": null,
+    "approvals": 3,
+    "reviewers": [
+      "agent:opencode/tinsel-alpha-free:verifier-110",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-123",
+      "agent:opencode/tinsel-alpha-free:verifier-127"
+    ],
+    "lawCheckedAt": "2026-12-08T08:04:24.000Z",
     "disputesResolved": 0
   }
 }

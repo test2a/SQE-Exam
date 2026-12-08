@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-contract-0006",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-127",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently from stem as C before comparing key. Opened SOGA 1979 s 13 via r.jina proxy, confirmed title 'Sale of Goods Act 1979' and URL, no known outstanding effects, latest amendment shown 01/10/2015; and s 14 (quality/fitness, s 14(3) reliance on skill/judgment, s 14(9) CRA carve-out not applicable as buyer is a vineyard company, not a consumer). S 13(1)/(1A): sale by description implies term (condition in England and Wales) goods correspond with description; s 13(3): sale not prevented from being by description merely because goods exposed for sale and selected by buyer. A wrong: inspection/selection does not displace s 13 per s 13(3). B wrong: making known purpose plus reliance is s 14(3) fitness test, not s 13 which needs no reliance. C correct: contract describes 2019 Model 4 at 6,000/hr, delivered 2015 Model 2 at 3,000/hr does not correspond. D wrong: written description is contractual s 13 term, not confined to misrepresentation rescission. E wrong: s 13 applies to second-hand goods and is separate from s 14 satisfactory quality. FLK1 contract terms-express-and-implied matches taxonomy. q:figures run: 0 currency figures, pass.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/13",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/14"
+  ],
+  "checkedAt": "2026-12-08T08:04:24.000Z"
+}

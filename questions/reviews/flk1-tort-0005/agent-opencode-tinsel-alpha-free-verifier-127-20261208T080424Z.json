@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-tort-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-127",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently from stem as A before comparing key. Opened Mohamud [2016] UKSC 11 and BXB [2023] UKSC 15 on National Archives Find Case Law, titles and neutral citations confirmed. BXB para 58: two stages (relationship; link), stage 2(iii) close-connection test from Dubai Aluminium/Lord Nicholls; BXB para 1: vicarious liability not dependent on defendant's fault. Mohamud paras 44-48: functions/field of activities entrusted, following customer out was unbroken sequence purporting to act about employer's business, motive irrelevant. A correct: agent's job was dealing with this customer over the cleaning charge, argument/following/punching was seamless abuse of that entrusted dealing. B wrong: vicarious liability is strict, employer's own carelessness is a separate direct claim. C wrong: personal motive does not sever link (Mohamud para 48). D wrong: prohibition and leaving desk did not sever link on Mohamud facts (ignored supervisor, followed customer out). E wrong: employee's criminal conviction does not extinguish employer's additional vicarious liability. No later authority in the opened judgments changes answer at lawAsOf 2026-12-03 or today. FLK1 tort employers-and-vicarious-liability matches taxonomy. q:figures run: 0 figures, pass.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2016/11",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2023/15"
+  ],
+  "checkedAt": "2026-12-08T08:04:24.000Z"
+}

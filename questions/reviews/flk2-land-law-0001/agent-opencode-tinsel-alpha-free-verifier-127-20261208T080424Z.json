@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-land-law-0001",
+  "revision": 2,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-127",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently from stem as C before comparing key. Opened LPA 1925 s 36 via r.jina proxy and confirmed returned title 'Law of Property Act 1925' and URL; page states up to date on or before 07 December 2026, so unchanged at lawAsOf 2026-12-03 and today (2026-12-08). Also opened TOLATA 1996 s 1, title confirmed. S 36(2) bars severance of legal joint tenancy but preserves severance in equity; proviso allows notice in writing of desire to sever, land then held on trust to give effect to severed interests. A wrong: confuses legal estate with equitable interest. B wrong: statute itself gives notice route, sale is not sole route. C correct: written notice to sole co-owner brother severs beneficial joint tenancy; equal purchase contributions and no contrary agreement support equal tenants in common. D wrong: will is revocable and effective only on death, neither notice nor act operating on share, survivorship defeats it. E wrong: joint proprietorship on registered title governs legal title and does not bar equitable severance under s 36(2) (no whyWrong.E entry, but E is disposed of by the s 36 reasoning and is validator-warning only). FLK2 land-law co-ownership-and-severance matches taxonomy. q:figures run: 0 figures, pass.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/36",
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/1"
+  ],
+  "checkedAt": "2026-12-08T08:04:24.000Z"
+}
