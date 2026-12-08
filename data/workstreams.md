@@ -1,5 +1,12 @@
-_Updated 2026-12-08 05:00 UTC. Push at most one or two times a day; commit locally in batches and push when the build passes._
+_Updated 2026-12-08 06:30 UTC. Push at most one or two times a day; commit locally in batches and push when the build passes._
 
+### Round: full queue cleared and four audits completed
+
+55 verified, 0 pending. Four auditors re-checked the whole earlier verified bank; three genuine defects were found and repaired through disputes (property-0001 stem, Part 36 comparator and invented case names, wills-0003 distractor). One question was withdrawn on a reviewer split (Re Jones vs Southerden).
+
+The nine-question authoring batch, the three simulators and the generic subject-library timeline are all shipped. The five-option, cross-family and figure-audit rules are enforced by scripts, not just docs.
+
+**Next:** author another batch (Contract, Tort and Land Law have the most uncovered topics), then two cross-family reviewers each.
 ### Round: the four independent audits
 
 Flint (both FLK1 and FLK2 halves), Tinsel (FLK1) and Hy4 (FLK2) re-checked every verified question. Tidepool was unavailable on two attempts. Findings, all routed through disputes and repaired:
