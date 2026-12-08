@@ -1,7 +1,7 @@
 {
-  "bankVersion": "ad5a85d8036e",
-  "generatedAt": "2026-12-08T05:47:01.312Z",
-  "lastVerifiedAt": "2026-12-08T05:47:01.312Z",
+  "bankVersion": "a5c38c509dd4",
+  "generatedAt": "2026-12-08T05:48:52.255Z",
+  "lastVerifiedAt": "2026-12-08T05:48:52.252Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -2140,13 +2140,14 @@
       "createdAt": "2026-12-08T09:50:00.000Z",
       "verifiedAt": "2026-12-08T05:47:01.296Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:opencode/hy4-flash-free:verifier-99",
           "agent:opencode/tinsel-alpha-free:verifier-98",
           "agent:opencode/hy4-flash-free:verifier-96"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T05:47:00.000Z",
+        "lawCheckedAt": "2026-12-08T05:48:30.000Z",
         "disputesResolved": 0
       }
     },
@@ -3041,6 +3042,91 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0006",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "billing-vat-and-disbursements"
+      ],
+      "stem": "Your firm is instructed by a client buying a flat. She pays £4,000 into the firm's client account on account of costs. The firm pays the £250 Land Registry fee for registration of the transfer directly from the client account; the fee is payable by the client, carries no VAT and the firm reclaims no VAT on it. The firm also buys a search pack for £200 plus VAT of £40, the invoice being addressed to the firm, and pays for it from the business account. The firm's profit costs are £1,500 plus VAT at 20 per cent. On 10 May the firm delivers a bill showing profit costs of £1,500, VAT of £300, the Land Registry fee of £250 and the search pack of £200 plus VAT of £40, a total of £2,290. On 12 May it transfers £2,040 to the business account. Which statement best describes the bill and the transfer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The transfer of £2,290 was proper because it matched the total shown on the bill, and rule 4.3 allows the firm to take any sum identified in a bill for its costs."
+        },
+        {
+          "key": "B",
+          "text": "The firm could transfer only £1,800, because the search pack was bought for the client and a principal disbursement must be borne by the firm rather than recharged."
+        },
+        {
+          "key": "C",
+          "text": "The firm could transfer £2,040 once the work was finished, because money paid on account of costs may be taken as it is earned without a bill."
+        },
+        {
+          "key": "D",
+          "text": "The bill had to precede any transfer, and no more than £2,040 was transferable: £1,800 for profit costs and VAT plus £240 for the search pack."
+        },
+        {
+          "key": "E",
+          "text": "The bill should have charged VAT of £50 on the Land Registry fee and transferred £2,090, because every disbursement is part of the firm's taxable supply."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Rule 4.3 of the SRA Accounts Rules 2019 applies where client money will be used to pay the firm's costs: the firm must give a bill of costs or other written notification of the costs incurred before transferring any client money, and may transfer only the specific sum identified in it. Rule 8.4 requires a central record of every bill. The money was therefore transferable only after the bill was delivered on 10 May, not when the work was finished. On VAT, the standard rate is 20 per cent: profit costs of £1,500 carry VAT of £300, making £1,800. The search pack was bought in the firm's own name on an invoice addressed to the firm, so it is a principal disbursement forming part of the firm's standard-rated supply: £200 plus £40 VAT, which the firm may recover from the client, making £240. The £250 Land Registry fee is an agency disbursement: the client was liable for it, the firm paid it as her agent, it carries no VAT, and it must be shown separately rather than included in the firm's taxable turnover. It had already been paid from the client account, so it could not be transferred again. The transfer should therefore have been £1,500 + £300 + £200 + £40 = £2,040, leaving £1,710 of the £3,750 held. Option A is the closest distractor because £2,290 is arithmetically the bill total, but £250 of it had already been paid to the Land Registry and was not the firm's money.",
+      "whyWrong": {
+        "A": "The £250 Land Registry fee had already been paid out of the client account to the Land Registry on the client's behalf. It was not the firm's costs, so transferring the full £2,290 would take £250 of client money to which the firm had no entitlement.",
+        "B": "A principal disbursement is bought in the firm's own name and forms part of its standard-rated supply. The firm may recharge the £200 plus £40 VAT, recovering the £240 it paid, so £1,800 understates the transferable sum.",
+        "C": "Rule 4.3 requires a bill of costs or other written notification before any transfer of client money to pay the firm's costs. The fact that the work had been done and the money was held on account of costs does not displace that requirement.",
+        "E": "The Land Registry fee is an agency disbursement: the client was liable, the firm paid as agent and the fee carries no VAT. It is excluded from the firm's taxable supply, so no £50 of VAT was due and the transfer was not £2,090."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rule 4.3",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rule 8.4",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "guidance",
+          "cite": "HMRC VAT Notice 700, section 25.1.1 (disbursements for VAT purposes)",
+          "url": "https://www.gov.uk/guidance/vat-guide-notice-700"
+        },
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, VAT rates (standard rate 20 per cent)",
+          "url": "https://www.gov.uk/vat-rates"
+        },
+        {
+          "type": "guidance",
+          "cite": "HMRC VAT Taxable Person Manual VTAXPER46000 (solicitors: disbursements)",
+          "url": "https://www.gov.uk/hmrc-internal-manuals/vat-taxable-person/vtaxper46000"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Solicitors Accounts — billing, VAT and disbursements: transfer of client money for costs under rule 4.3, record of bills under rule 8.4, and VAT treatment of agency and principal disbursements",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
+      "createdAt": "2026-12-08T09:50:00.000Z",
+      "verifiedAt": "2026-12-08T05:48:52.252Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:opencode/hy4-flash-free:verifier-101",
+          "agent:opencode/tinsel-alpha-free:verifier-100"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T05:48:26.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-solicitors-accounts-0007",
       "revision": 2,
       "flk": "FLK2",
@@ -3753,13 +3839,14 @@
       "createdAt": "2026-12-08T09:50:00.000Z",
       "verifiedAt": "2026-12-08T05:47:01.312Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:opencode/hy4-flash-free:verifier-99",
           "agent:opencode/hy4-flash-free:verifier-96",
           "agent:opencode/tinsel-alpha-free:verifier-98"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T05:48:20.000Z",
+        "lawCheckedAt": "2026-12-08T05:48:50.000Z",
         "disputesResolved": 0
       }
     }
