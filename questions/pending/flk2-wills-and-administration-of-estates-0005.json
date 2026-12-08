@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0005",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "probate-and-letters-of-administration"
+  ],
+  "stem": "Your client's father died leaving a valid will that appointed his sister, Margaret, as sole executor and gave the residue of his estate to your client. Margaret obtained probate and began administering the estate, but died last month before completing the administration. Margaret's own will appointed her husband, David, as her sole executor, and David has obtained probate of Margaret's will. The father's estate is solvent and no other grant has been made in it. Your client asks who is now entitled to deal with the remaining assets and complete the administration. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Your client is entitled to letters of administration with will annexed because Margaret's death ended the grant and no executor now remains."
+    },
+    {
+      "key": "B",
+      "text": "David may complete the administration as executor of your client's father, because the chain of representation under section 7 is unbroken."
+    },
+    {
+      "key": "C",
+      "text": "David may administer only Margaret's own estate and must obtain a grant de bonis non before he can deal with the father's assets."
+    },
+    {
+      "key": "D",
+      "text": "David must obtain a fresh grant of probate of the father's will before he can act, because the grant made to Margaret does not transfer to him on her death."
+    },
+    {
+      "key": "E",
+      "text": "David may act without proving Margaret's will, because the probate granted to her continues in his favour automatically."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 7(1) of the Administration of Estates Act 1925 provides that an executor of a sole or last surviving executor of a testator is the executor of that testator, but the provision does not apply to an executor who does not prove the will of his own testator. Section 7(2) provides that, so long as the chain of representation is unbroken, the last executor in the chain is the executor of every preceding testator. Section 7(3) breaks the chain on an intestacy, a failure to appoint an executor, or a failure to obtain probate of a will. Here Margaret was the father's sole executor and proved his will; David is Margaret's sole executor and has proved her will. The chain is therefore unbroken and David is already the executor of the father's estate, with the same rights as Margaret would have had, and may complete the administration without any new grant in the father's estate. The client's position as residuary beneficiary does not give her priority: the order of priority in rule 20 of the Non-Contentious Probate Rules 1987 begins with the executor, and a beneficiary is entitled to letters of administration with will annexed only where no executor is able and willing to act. Option A is the closest distractor, because a residuary beneficiary can apply where the executor has died without proving or has renounced, but that is not this case.",
+  "whyWrong": {
+    "A": "A residuary beneficiary may seek letters of administration with will annexed where no executor can act, but David is an executor of the father through the chain of representation, so the client has no priority while that chain is unbroken.",
+    "C": "Section 7(1) makes David the executor of the father, not merely the executor of Margaret. A grant de bonis non is needed only where the chain is broken and the original grant has run out, which has not happened here.",
+    "D": "The chain of representation operates through David proving Margaret's will. Once he has done so he is executor of the father without a fresh grant of probate of the father's will.",
+    "E": "The proviso to section 7(1) expressly excludes an executor who does not prove the will of his own testator. David had to obtain probate of Margaret's will, and he has done so."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, s 7",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/7"
+    },
+    {
+      "type": "regulation",
+      "cite": "Non-Contentious Probate Rules 1987, rule 20",
+      "url": "https://www.legislation.gov.uk/uksi/1987/2024/rule/20"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Wills and Administration of Estates — probate and letters of administration: chain of representation (Administration of Estates Act 1925 s 7) and priority of the executor (Non-Contentious Probate Rules 1987 r 20)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-22",
+  "createdAt": "2026-12-08T09:50:00.000Z"
+}

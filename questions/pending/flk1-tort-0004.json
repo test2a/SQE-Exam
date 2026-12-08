@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0004",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "economic-loss-and-psychiatric-injury"
+  ],
+  "stem": "Danube Finance Ltd is considering advancing £400,000 to a wine merchant, Cask & Co. Danube's credit manager writes to Cask's bank, Northgate Bank plc, asking for a reference and stating that it will be used to decide whether to advance that sum. Northgate's branch manager, who has handled Cask's account for six years, replies in writing that Cask is 'a sound business whose account has never been overdrawn and which we regard as good for £400,000'. He had not opened the file, which showed the account five months overdrawn. The letter contains no disclaimer of responsibility. Danube advanced the money, Cask failed three months later, and Danube lost £310,000. Danube sues Northgate for that sum alone, claiming no damage to person or property. Which statement best describes Northgate's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Northgate owed no duty, because negligence does not compensate financial loss that is unconnected with damage to person or property."
+    },
+    {
+      "key": "B",
+      "text": "Northgate owed a duty because it assumed responsibility for the reference, knowing that Danube would rely on it."
+    },
+    {
+      "key": "C",
+      "text": "Northgate owed no duty, because the reference was given free of charge and there was no contract between the two banks."
+    },
+    {
+      "key": "D",
+      "text": "Northgate owed a duty to be honest only, so it is liable just if its branch manager knew the statement was untrue."
+    },
+    {
+      "key": "E",
+      "text": "Northgate owed a duty only because it knew the precise sum Danube proposed to advance and the proposed terms of the loan."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Liability for a careless statement that causes pure economic loss rests on assumption of responsibility, as the Supreme Court confirmed in Playboy Club London Ltd v Banca Nazionale del Lavoro SpA, applying Hedley Byrne & Co Ltd v Heller & Partners Ltd. A party who gives a considered statement in the course of its business, knowing that the recipient will rely on it for a particular transaction, assumes responsibility for its accuracy and owes a duty to take reasonable care, although there is no contract with the recipient and no payment. Northgate knew Danube's identity and that the reference would be used to decide whether to advance £400,000. It gave a written reference with no disclaimer, and its failure to check a file it had held for six years fell below what a reasonably careful bank would do. The duty was therefore owed and broken. Option A is the closest: the general rule is that negligence does not recover pure economic loss, but the assumption of responsibility principle is the settled exception, and a reference given in these terms falls within it rather than within the rule.",
+  "whyWrong": {
+    "A": "The general exclusion of pure economic loss is subject to the established exception for a statement made in the knowledge that it will be relied on, which is the principle applied here.",
+    "C": "Neither payment nor privity is required. The duty rests on the assumption of responsibility, and Hedley Byrne itself concerned a reference given without any contract between the party making it and the recipient.",
+    "D": "The duty is one of reasonable care and skill in checking and reporting, not a duty of honesty alone, so an honest but careless statement can breach it.",
+    "E": "Knowledge of the exact sum and the loan terms is not a precondition. It is enough that the bank knew the purpose for which the reference was sought and that Danube would rely on it."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Playboy Club London Ltd v Banca Nazionale del Lavoro SpA [2018] UKSC 43",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2018/43"
+    },
+    {
+      "type": "case",
+      "cite": "Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Tort — economic loss and psychiatric injury",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-21",
+  "createdAt": "2026-12-08T04:28:26.000Z"
+}

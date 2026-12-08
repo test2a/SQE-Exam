@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0004",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "funding-legal-services"
+  ],
+  "stem": "A client is injured at work and wishes to claim damages of about £60,000. Her solicitor proposes a conditional fee agreement: if the claim fails she pays nothing, and if it succeeds the solicitor's base costs of £20,000 are paid by the defendant while a success fee of £6,000 is payable out of her damages. The solicitor also recommends an after-the-event insurance policy, costing £900, against the risk of having to pay the defendant's costs if the claim fails. Both arrangements are made this year and comply with the statutory conditions. The claim succeeds and the defendant is ordered to pay the client's costs. The client asks which of these sums the defendant must bear. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The defendant must pay the base costs, the success fee and the premium, because each was reasonably incurred in pursuing a successful claim."
+    },
+    {
+      "key": "B",
+      "text": "The defendant need pay nothing, because a conditional fee agreement transfers the whole costs risk to the solicitor and leaves the client with no liability."
+    },
+    {
+      "key": "C",
+      "text": "The defendant must pay the base costs only; the success fee and the premium are borne by the client out of her damages."
+    },
+    {
+      "key": "D",
+      "text": "The defendant must pay the base costs and the success fee, but not the premium, since only insurance premiums ceased to be recoverable."
+    },
+    {
+      "key": "E",
+      "text": "The client need pay neither sum, because a success fee and an after-the-event premium are unenforceable in a personal injury claim."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 58 of the Courts and Legal Services Act 1990 makes a conditional fee agreement enforceable, and defines a success fee as the increase above the fees that would otherwise be payable. The Legal Aid, Sentencing and Punishment of Offenders Act 2012 then changed who bears it. Section 44(4) substituted s 58A(6) of the 1990 Act, so that a costs order may not require one party to pay all or part of a success fee payable by another party under a conditional fee agreement. Section 46 inserted s 58C, so that a costs order in favour of a party who has taken out a costs insurance policy may not include the premium, subject only to a regulation-making power for expert reports in clinical negligence cases, which does not apply here. Both provisions apply to agreements and policies made on or after 1 April 2013, and the client's arrangements were made this year. The defendant therefore pays the base costs, which remain recoverable as costs reasonably incurred, but not the £6,000 success fee or the £900 premium, which the client bears out of her damages. Option D is the closest: it accepts that the premium is irrecoverable but assumes that only s 46 changed the law, when s 44 abolished recovery of the success fee in the same reform.",
+  "whyWrong": {
+    "A": "Reasonableness is not the test for these two sums. A costs order may not include a success fee at all, and may not include an after-the-event premium save in the narrow clinical negligence case provided for by regulations.",
+    "B": "The agreement shifts the risk of paying the solicitor, but the defendant remains liable for the base costs of a successful claim, and the client remains liable for the success fee and the premium under her own agreement.",
+    "D": "Section 44 removed the success fee from costs orders and s 46 removed the insurance premium; it is not the case that only premiums ceased to be recoverable.",
+    "E": "Both charges are lawful and enforceable in a personal injury claim when the statutory conditions are met; the effect of the 2012 Act is to make the client bear them, not to prohibit them."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Courts and Legal Services Act 1990, s 58 (conditional fee agreements)",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/41/section/58"
+    },
+    {
+      "type": "statute",
+      "cite": "Legal Aid, Sentencing and Punishment of Offenders Act 2012, s 44 (recovery of success fees)",
+      "url": "https://www.legislation.gov.uk/ukpga/2012/10/section/44"
+    },
+    {
+      "type": "statute",
+      "cite": "Legal Aid, Sentencing and Punishment of Offenders Act 2012, s 46 (recovery of insurance premiums)",
+      "url": "https://www.legislation.gov.uk/ukpga/2012/10/section/46"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Legal system — funding legal services",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-21",
+  "createdAt": "2026-12-08T04:28:26.000Z"
+}

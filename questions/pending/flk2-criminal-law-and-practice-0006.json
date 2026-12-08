@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0006",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "inchoate-offences"
+  ],
+  "stem": "Two men agree that they will break into a garden centre after dark, force the safe in the office and take the cash inside. They drive to the site late at night. One stays in the car as lookout. The other pulls on gloves, takes a crowbar from the boot and walks to the perimeter fence, where police officers arrest him. He has not entered the grounds, touched the office or interfered with any lock, and the safe is untouched. The Crown charges both men with conspiracy to commit burglary and charges the man at the fence with attempted burglary. Both accept that they agreed the plan and intended it to be carried out. Which statement best describes their criminal liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Both are guilty of conspiracy, and the man at the fence is also guilty of attempted burglary because taking the crowbar to the fence was a step towards the offence."
+    },
+    {
+      "key": "B",
+      "text": "Neither is guilty of conspiracy because the burglary was not carried out, but the man at the fence is guilty of attempted burglary."
+    },
+    {
+      "key": "C",
+      "text": "Both are guilty of conspiracy because the agreement is the offence, but the man at the fence is not guilty of attempt because his acts were merely preparatory."
+    },
+    {
+      "key": "D",
+      "text": "The man in the car cannot be guilty of conspiracy because he stayed in the car and did no act in furtherance of the agreement, and neither man can be guilty of attempt because no entry was made."
+    },
+    {
+      "key": "E",
+      "text": "Both are guilty of attempted burglary because the agreement and the journey show a settled intention to commit the offence, and conspiracy adds nothing to that liability."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 1(1) of the Criminal Law Act 1977 makes a person guilty of statutory conspiracy if he agrees with another that a course of conduct shall be pursued which, if carried out in accordance with their intentions, will necessarily amount to or involve the commission of an offence. The agreement is the actus reus: the offence is complete when the agreement is made, no step need be taken in furtherance of it, and it is no defence that the substantive offence was never carried out or had become impossible. Both men therefore committed conspiracy to burgle when they agreed the plan, whatever the lookout did afterwards. Attempt is different. Section 1(1) of the Criminal Attempts Act 1981 requires an act which is more than merely preparatory to the commission of the offence. Collecting a crowbar and walking to the perimeter fence are steps of preparation; the man had not entered the grounds, approached the office or done anything that formed part of the burglary itself, so he had not embarked on the crime proper and is not guilty of attempt. Option A is the closest distractor: it correctly convicts both of conspiracy but treats preparation as an attempt.",
+  "whyWrong": {
+    "A": "Taking the crowbar to the fence is preparation for the burglary, not an act forming part of it. The attempt test in section 1(1) of the Criminal Attempts Act 1981 requires the defendant to have gone beyond merely preparatory acts, which he had not done.",
+    "B": "Conspiracy is complete on the agreement. Section 1(1) of the Criminal Law Act 1977 does not require the agreed offence to be carried out, so the fact that the safe was untouched does not help either man.",
+    "D": "Conspiracy requires only an agreement, not an overt act by each conspirator. The lookout was a party to the agreement and is guilty even though he stayed in the car throughout.",
+    "E": "Attempt requires a personal act that is more than merely preparatory. The agreement and the journey show intention, but the lookout did no act towards the burglary at all and the man at the fence had not embarked on it."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Criminal Law Act 1977, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1977/45/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Criminal Attempts Act 1981, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/47/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Criminal Law and Practice — inchoate offences: statutory conspiracy (Criminal Law Act 1977 s 1) and attempt (Criminal Attempts Act 1981 s 1)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-22",
+  "createdAt": "2026-12-08T09:50:00.000Z"
+}
