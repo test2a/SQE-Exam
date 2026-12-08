@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0001",
+  "revision": 2,
+  "reviewer": "agent:opencode/subq-savant-1.4-free:verifier-130",
+  "model": "opencode/subq-savant-1.4-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent decision from the stem and options: D (matches key). Opened and read the full Woollin judgment (House of Lords, reasons 22 July 1998), the Powell/English judgment, and CJA 1967 s 8 on legislation.gov.uk (via r.jina.ai; page title Criminal Justice Act 1967, s 8 'Proof of criminal intent', latest revised version, no outstanding effects). Woollin (Lord Steyn) records the murder mens rea as intent to kill or intent to cause really serious bodily injury (the Cunningham premise) and approves the Nedrick direction with 'find' substituted for 'infer': the jury are not entitled to find intention unless sure death or serious harm was a virtual certainty barring unforeseen intervention and the defendant appreciated it; a desire to kill is not required. Powell confirms the same mens rea. CJA s 8 provides that the court or jury is not bound to infer intention from a natural and probable consequence and must decide on all the evidence. On the stem, death at close range from a shotgun was accepted as virtually certain and the man's appreciation is accepted, so D follows. A is wrong because desire is not an element of murder. B is wrong because motive is not the mental element and does not displace the evidence of appreciation. C is wrong because the objective natural-and-probable test is contrary to s 8 and Woollin. E is wrong because actual desire is not required and Woollin allows intention to be found from foresight of virtual certainty. Minor non-blocking point: whyWrong has no entry for E, though the reasoning addresses the desire point. Law current at lawAsOf 2026-12-03 and today; no amendment after lawAsOf changes the answer. Spec: FLK2 criminal-law-and-practice / homicide-murder in the taxonomy.",
+  "citations": [
+    "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd980722/wool.htm",
+    "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd971030/powell02.htm",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1967/80/section/8"
+  ],
+  "checkedAt": "2026-12-08T08:19:08.000Z"
+}

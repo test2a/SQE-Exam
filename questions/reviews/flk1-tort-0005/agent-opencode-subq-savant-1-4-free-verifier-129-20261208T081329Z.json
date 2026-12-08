@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-tort-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/subq-savant-1.4-free:verifier-129",
+  "model": "opencode/subq-savant-1.4-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Mohamud v WM Morrison [2016] UKSC 11 and BXB [2023] UKSC 15 on Find Case Law, and the 2025 UKSC judgment in X v The Lord Advocate (supremecourt.uk PDF) to check the latest statement. I reached A independently. The employment relationship is admitted (stage 1). At stage 2 the BXB para 58(ii) test (quoted from Morrison) is whether the conduct was so closely connected with authorised acts that it can fairly be regarded as in the ordinary course of employment. Mohamud is directly analogous and holds the employer liable where an employee followed a customer out, ignored his supervisor and assaulted him; motive is irrelevant (paras 47-48). A states that conclusion. B fails because vicarious liability is strict, not fault-based. C fails because motive is irrelevant. D fails because a prohibition and leaving the desk did not sever the link in Mohamud. E fails because the employee's conviction does not extinguish the employer's liability. X v Lord Advocate restates the same two-stage test and does not change stage 2. Law current at lawAsOf and today.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2016/11",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2023/15",
+    "https://supremecourt.uk/uploads/uksc_2024_0116_judgment_d65354b237.pdf"
+  ],
+  "checkedAt": "2026-12-08T08:13:29.000Z"
+}

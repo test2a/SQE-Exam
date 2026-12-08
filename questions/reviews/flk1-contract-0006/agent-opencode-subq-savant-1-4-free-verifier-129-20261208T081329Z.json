@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-contract-0006",
+  "revision": 1,
+  "reviewer": "agent:opencode/subq-savant-1.4-free:verifier-129",
+  "model": "opencode/subq-savant-1.4-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened SOGA 1979 ss 13 and 14 on legislation.gov.uk (revised version in force; s 13(1A) condition for England and Wales inserted 3.1.1995; s 13(5) CRA 2015 carve-out noted). The buyer is a vineyard company, not a consumer, so CRA 2015 does not displace SOGA. I reached C before reading the key: the written contract describes a 2019 Bertola Model 4 rated at 6,000 bottles/hour, but the delivered machine is a 2015 Model 2 rebuilt with Model 4 panels at 3,000 bottles/hour, so the s 13(1) implied term is broken. A fails because s 13(3) expressly preserves a sale by description where exposed goods are selected by the buyer after inspection. B states the s 14(3) reliance route, which is irrelevant to s 13. D fails because s 13 gives a contractual remedy (a condition under s 13(1A)), not merely rescission for misrepresentation. E fails because s 13 is not limited to new goods and s 14 satisfactory quality is a separate implied term. No figures, so no arithmetic. No amendment after lawAsOf changes the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/13",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/14"
+  ],
+  "checkedAt": "2026-12-08T08:13:29.000Z"
+}

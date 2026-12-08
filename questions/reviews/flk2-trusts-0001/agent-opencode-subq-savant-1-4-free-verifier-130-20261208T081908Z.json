@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-trusts-0001",
+  "revision": 3,
+  "reviewer": "agent:opencode/subq-savant-1.4-free:verifier-130",
+  "model": "opencode/subq-savant-1.4-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent decision from the stem and options: B (matches key). Opened the English Reports text of Palmer v Simmonds (1854) 2 Drew 221; 61 ER 704 at the cited URL (a PDF; downloaded and extracted, then read in full). The testatrix gave her residue to Harrison absolutely 'as I have full confidence in him' that, if he died without issue, he would leave 'the bulk of my said residuary estate' to named persons equally. Kindersley V-C held that the words of confidence were sufficient to create a trust, but that 'the bulk' means the greater part, not the whole, and designates no definite certain part of the estate; the subject matter was therefore uncertain and no trust was created, so Harrison took absolutely. The question mirrors those facts: the executors concede certainty of intention, the three nieces are living and identified (certainty of objects), and 'the bulk' is undefined, so the trust fails for certainty of subject matter and the brother's estate keeps the whole residue. A is wrong because intention is conceded and Palmer treated 'full confidence' as capable of creating a trust. C is wrong because the three nieces are identified, so the objects are certain. D is wrong because a known total does not identify what fraction 'the bulk' denotes, and Palmer shows the court will not choose between the possible meanings. E is wrong because Palmer held there was no trust precisely because the subject matter was uncertain, and it does not hold that 'full confidence' always creates a trust. Minor non-blocking point: whyWrong omits E, though the reasoning's account of Palmer contradicts it. Law current at lawAsOf 2026-12-03 and today: Palmer remains the standard authority on uncertainty of subject matter and I found nothing overruling it. Spec: FLK2 trusts / creation-and-three-certainties in the taxonomy.",
+  "citations": [
+    "https://trusts.it/admincp/UploadedPDF/201012061140220.jEngPalmer.pdf"
+  ],
+  "checkedAt": "2026-12-08T08:19:08.000Z"
+}

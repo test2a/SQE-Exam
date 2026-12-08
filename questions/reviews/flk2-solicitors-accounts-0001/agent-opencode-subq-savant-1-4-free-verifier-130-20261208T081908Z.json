@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0001",
+  "revision": 3,
+  "reviewer": "agent:opencode/subq-savant-1.4-free:verifier-130",
+  "model": "opencode/subq-savant-1.4-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent decision from the stem and options: C (matches key). Opened the SRA Accounts Rules 2019 (current version in effect from 25 November 2019): r 2.1(a) money relating to regulated services delivered to a client; 2.1(b) money held on behalf of a third party in relation to regulated services, including money held as stakeholder; 2.1(d) fees and unpaid disbursements held before delivery of a bill; 2.2 exemption only where the ONLY client money falls within 2.1(d), the disbursement money is for costs or expenses incurred on the client's behalf for which the firm is liable, no client account is maintained for any other reason, and the client is informed in advance where and how the money will be held; 2.3 prompt payment into a client account unless (c) an alternative arrangement in writing is agreed with the client or the third party; 3.1 and 4.1. Both receipts are client money - the 3,000 pounds under 2.1(a)/(d) and the brother's 175 pounds stakeholder money under 2.1(b) - so the 2.2 exemption is unavailable for the whole holding. Opened the SRA guidance 'Do I need to operate a client account?' (updated 16 February 2023): Q2 confines the 2.2 exemption to advance fees and unpaid disbursements, and Q11 confirms that once other client money is received the Accounts Rules apply in their entirety and the money must be placed in a client account or an alternative arrangement considered. C correctly states r 2.3(c). A is wrong: the 2.2 conditions apply only to 2.1(d) money, so the brother's money cannot be dealt with on the same footing. B is wrong: both sums fall within r 2.1. D is wrong: r 4.1 separation and r 2.3 still apply. E is wrong: 2.1(d) makes pre-bill money client money (the reverse of what E says), and stakeholder money is 2.1(b) client money, not ordinary third-party money. Minor non-blocking point: whyWrong omits E, but B's explanation covers its substance. Law current: the Accounts Rules current version is unchanged since 25 November 2019 and nothing after lawAsOf changes the answer. Spec: FLK2 solicitors-accounts / client-money-and-third-party-money in the taxonomy.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+  ],
+  "checkedAt": "2026-12-08T08:19:08.000Z"
+}

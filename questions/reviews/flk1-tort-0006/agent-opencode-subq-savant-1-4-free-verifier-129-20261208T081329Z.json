@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-tort-0006",
+  "revision": 1,
+  "reviewer": "agent:opencode/subq-savant-1.4-free:verifier-129",
+  "model": "opencode/subq-savant-1.4-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened the Law Reform (Contributory Negligence) Act 1945 ss 1 and 4 on legislation.gov.uk (revised version current to 2026-12-08). I reached D independently. s 1(1) provides that the claim is not defeated by the claimant's fault but damages are reduced to such extent as the court thinks just and equitable having regard to his share in responsibility; s 1(2) requires the court to find and record the total damages; s 4 defines fault to include negligence and any act or omission that would have founded the defence. The reconstruction shows the failed rear lamp contributed, so a reduction applies: A fails (no complete bar), B fails (no fixed 50% rule), C fails (the reconstruction contradicts sole causation), E fails (the court, not insurers, apportions). No figures to recompute. 2026 asp 10 changes affect Scotland only and do not alter the answer. Law current at lawAsOf and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1945/28/section/1",
+    "https://www.legislation.gov.uk/ukpga/1945/28/section/4"
+  ],
+  "checkedAt": "2026-12-08T08:13:29.000Z"
+}
