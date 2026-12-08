@@ -1,0 +1,27 @@
+{
+  "questionId": "flk2-land-law-0006",
+  "revision": 2,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-122",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent decision before key: C. Opened LRA 2002 ss 116, 29 and 28 via r.jina.ai to legislation.gov.uk (titles confirmed, latest revised text). s 116 makes an equity by estoppel capable of binding successors subject to the priority rules, not automatically overriding; s 29(1) postpones unprotected interests only where the disposition is for valuable consideration, so the son taking by gift as a volunteer is outside s 29 and s 28 preserves the earlier equity without register entry, making C correct and D wrong on mechanism (no entry was made and s 116 does not make the equity overriding). Opened Guest [2022] UKSC 27 (detriment makes the assurance irrevocable; remedy is flexible and normally fulfils the expectation subject to proportionality, not capped at the GBP 22,000 spent, so B is wrong), Thorner v Major [2008] EWCA Civ 732 and Wills v Sowray [2020] EWHC 939 at paras 64-66 (assurance, reliance, detriment; clarity is context-dependent). Repeated assurance, garage built in reliance and substantial detriment are made out. A wrong: no signed writing for a contract over land. E wrong on both permission and duration: prescription needs use as of right for 20 years (Prescription Act 1832 s 2 opened), but use was by express permission and lasted only eighteen months. q:figures passed. Law current at 2026-12-03 and today; FLK2 land-law/proprietary-estoppel in taxonomy and in scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/116",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/28",
+    "https://www.legislation.gov.uk/ukpga/1832/71/section/2",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2022/27",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2008/732",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2020/939"
+  ],
+  "checkedAt": "2026-12-08T07:49:20.000Z"
+}

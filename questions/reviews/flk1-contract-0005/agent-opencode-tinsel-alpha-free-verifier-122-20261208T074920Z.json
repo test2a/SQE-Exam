@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-contract-0005",
+  "revision": 3,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-122",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent decision before key: E. Opened UCTA 1977 ss 2, 3, 6 and 11 via r.jina.ai to legislation.gov.uk (titles confirmed, latest revised text, s 6 amendments shown as 1 Oct 2015). s 2(2) allows exclusion for other loss/damage including property only if reasonable, s 3(2)(a) applies the same test to exclusion for own breach on written standard terms, and s 6(1A) covers SOGA 1979 ss 13-15 subject to reasonableness; s 6(5) excludes consumer contracts so the B2B sale is within s 6(1A), and s 6(2)-(3) are omitted from 1 Oct 2015. s 11(1) is fair and reasonable at contracting and s 11(5) puts the burden on Precision as claimant of reasonableness. Signed order form plus four prior orders incorporate clause 12. A wrong on incorporation; B wrong on blanket voidness (s 2(1) death/personal injury and s 6(1) title only); C wrong on a blanket bar for property damage (s 2(2) permits if reasonable); D wrong on no statutory control between businesses. q:figures passed (2 stem figures, 0 option figures). Law current at 2026-12-03 and today; FLK1 contract/exemption-clauses-and-ucta in taxonomy and in scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/6",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1371"
+  ],
+  "checkedAt": "2026-12-08T07:49:20.000Z"
+}

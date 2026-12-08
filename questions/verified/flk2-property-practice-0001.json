@@ -55,12 +55,14 @@
   "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
   "createdAt": "2026-12-03T06:00:34.000Z",
-
-  "verifiedAt": "2026-12-08T04:29:41.040Z",
+  "verifiedAt": "2026-12-08T07:50:13.775Z",
   "verification": {
-    "approvals": 0,
-    "reviewers": [],
-    "lawCheckedAt": null,
-    "disputesResolved": 0
+    "approvals": 2,
+    "reviewers": [
+      "agent:opencode/tinsel-alpha-free:verifier-110",
+      "agent:bharatcode/glm-5.3-flash:verifier-120"
+    ],
+    "lawCheckedAt": "2026-12-08T07:25:15.000Z",
+    "disputesResolved": 1
   }
 }
