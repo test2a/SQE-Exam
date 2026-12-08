@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-property-practice-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-95",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D before reading the key. Opened Landlord and Tenant Act 1927 (17 and 18 Geo.5 c.36) s 19(1)(a), Landlord and Tenant Act 1988 (1988 c.26) ss 1 and 4, Leasehold and Freehold Reform Act 2024 (2024 c.22) s 124 and SI 2026/1128 via r.jina.ai, confirming titles and chapters. D paraphrases s 1(5) of the 1988 Act: withholding is reasonable only where completing the transaction would put the tenant in breach of a covenant; the stated price-waiting ground is not a covenant breach and the stem excludes any other breach, arrears or charges. A is wrong because s 19(1)(a) deems in the not-to-be-unreasonably-withheld proviso. B is wrong because the s 19 proviso allows requiring a reasonable sum for expenses as a condition, not as a ground to refuse, and none was claimed. C is wrong because s 1(3) also requires consent unless it is reasonable to withhold, tested by s 1(5); a timely refusal on a bad ground still breaches. E is wrong because s 4 makes breach actionable in tort for breach of statutory duty; rescission is not the only remedy. On the 2024 Act: s 124(1)-(3) commencement structure checked, and SI 2026/1128 (in force in part 6 Nov 2026 for service-charge regulation-making) plus earlier commencements (ss 27, 49-52, 64 in part, 114-116) do not amend the s 19 LTA 1927 or s 1 LTA 1988 consent regime, whose pages show no outstanding effects; nothing in force at 2026-12-03 changes the answer. npm run q:figures -- --id flk2-property-practice-0005 passed (0 figures). Topic leasehold-transactions is in taxonomy. Law current at 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/17-18/36/section/19",
+    "https://www.legislation.gov.uk/ukpga/1988/26/section/1",
+    "https://www.legislation.gov.uk/ukpga/1988/26/section/4",
+    "https://www.legislation.gov.uk/ukpga/2024/22/section/124",
+    "https://www.legislation.gov.uk/uksi/2026/1128/made"
+  ],
+  "checkedAt": "2026-12-08T05:43:57.000Z"
+}

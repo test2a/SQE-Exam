@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0006",
+  "revision": 1,
+  "reviewer": "agent:opencode/hy4-flash-free:verifier-96",
+  "model": "opencode/hy4-flash-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key. Opened Criminal Law Act 1977 s 1 (revised text, up to date to 6 Dec 2026): s 1(1) makes the agreement the offence, no overt act is required of each conspirator, and s 1(1)(b) confirms impossibility is no defence, so both men are guilty despite the safe being untouched and the lookout staying in the car. Opened Criminal Attempts Act 1981 s 1 (revised text, up to date to 5 Dec 2026): s 1(1) needs an act more than merely preparatory; gloves, a crowbar and arrival at the perimeter fence, with no entry to the grounds, no approach to the office and no interference with a lock, remain preparation (the 'embarked on the crime proper' line), so no attempt. A wrongly convicts on preparation; B wrongly says conspiracy needs the burglary completed; D wrongly demands an overt act from the lookout and says no entry always defeats attempt; E treats agreement and the journey as an attempt. Reasoning states the correct rules and applies them to these facts; no amendment after lawAsOf 2026-12-03 changes the answer. English/Welsh law, FLK2 inchoate-offences topic exists in taxonomy; one best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1977/45/section/1",
+    "https://www.legislation.gov.uk/ukpga/1981/47/section/1"
+  ],
+  "checkedAt": "2026-12-08T05:44:20.000Z"
+}

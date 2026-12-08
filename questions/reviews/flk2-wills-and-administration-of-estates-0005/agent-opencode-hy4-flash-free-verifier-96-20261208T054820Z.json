@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/hy4-flash-free:verifier-96",
+  "model": "opencode/hy4-flash-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Opened Administration of Estates Act 1925 s 7 (revised text, no outstanding effects): s 7(1) makes an executor of a sole/last surviving executor the executor of the original testator, with the proviso that it does not apply to an executor who fails to prove his own testator's will; s 7(2) keeps the chain unbroken and s 7(3) breaks it only on intestacy, failure to appoint an executor or failure to obtain probate; s 7(4) gives the same rights as the original executor. Margaret proved the father's will and David proved Margaret's will, so none of the breaking events occurred and David is already the father's executor without any new grant. Opened Non-Contentious Probate Rules 1987 r 20: priority starts with the executor at (a) and the residuary legatee appears at (c), so A's claim that the client outranks David is wrong; C's grant de bonis non and D's fresh probate are unnecessary where the chain is unbroken; E contradicts the s 7(1) proviso (David did prove Margaret's will). Reasoning states and applies the correct rule; no change after lawAsOf 2026-12-03 alters the answer. English/Welsh law, FLK2 probate-and-letters-of-administration topic in taxonomy; one best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/7",
+    "https://www.legislation.gov.uk/uksi/1987/2024/rule/20"
+  ],
+  "checkedAt": "2026-12-08T05:48:20.000Z"
+}

@@ -1,7 +1,7 @@
 {
-  "bankVersion": "01f36e33b100",
-  "generatedAt": "2026-12-08T04:33:27.040Z",
-  "lastVerifiedAt": "2026-12-08T04:33:27.037Z",
+  "bankVersion": "53d93323d0c4",
+  "generatedAt": "2026-12-08T05:44:43.439Z",
+  "lastVerifiedAt": "2026-12-08T05:44:43.440Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -2017,6 +2017,71 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0005",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "defences"
+      ],
+      "stem": "A man is charged with assault occasioning actual bodily harm after a late-night argument outside a takeaway. The complainant, who was drunk and much larger, had shouted threats and had twice pushed the man hard in the chest. The man picked up a wooden chair leg lying in the street and struck the complainant once on the arm, breaking it. The complainant was not carrying a weapon and did not move towards the man after the second push. In interview the man said he was frightened and struck out to stop the complainant coming at him again. He also said he could have walked away to the other side of the road, which was empty. Which statement best describes how the court should approach the defence of self-defence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defence fails because the man could have retreated and the law requires a person to withdraw from an attack where a safe route exists."
+        },
+        {
+          "key": "B",
+          "text": "The defence fails because the man used a weapon against an unarmed complainant, and any use of a weapon is disproportionate as a matter of law."
+        },
+        {
+          "key": "C",
+          "text": "The defence succeeds because the man genuinely believed he was about to be attacked, and a genuine belief is conclusive of the issue of reasonable force."
+        },
+        {
+          "key": "D",
+          "text": "The defence fails because the threat had ended when the complainant stopped pushing, and self-defence is available only while force is actually being used."
+        },
+        {
+          "key": "E",
+          "text": "The court judges the force by the circumstances as the man believed them, treating the possibility of retreat as one factor rather than a duty."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Criminal Justice and Immigration Act 2008 s 76(3) provides that the question whether the degree of force used was reasonable is decided by reference to the circumstances as the defendant believed them to be. Section 76(4) allows him to rely on a genuine mistake, whether or not it was reasonable, save where the mistake is attributable to voluntary intoxication under s 76(5). Section 76(6A) states that a possibility that the defendant could have retreated is to be considered, so far as relevant, as a factor to be taken into account, rather than as giving rise to a duty to retreat. Section 76(7) adds that a person acting for a legitimate purpose may not be able to weigh to a nicety the exact measure of necessary action, and that evidence of doing only what he honestly and instinctively thought necessary is strong evidence of reasonable action. On these facts the court must therefore ask whether the single blow with the chair leg was reasonable in the circumstances as the man believed them to be, taking his admitted ability to walk away into account as one factor. Option C is the close distractor: a genuine belief governs which circumstances are assumed, but it does not answer the separate question whether the force was reasonable in those assumed circumstances.",
+      "whyWrong": {
+        "A": "Section 76(6A) was inserted precisely to make clear that retreat is a factor to be weighed and not a duty; the man is not defeated merely because he could have crossed the road.",
+        "B": "Section 76 decides reasonableness by reference to the circumstances as the defendant believed them to be. There is no rule of law that any weapon against an unarmed person is disproportionate, and the type and amount of force are judged together under s 76(10)(c).",
+        "C": "Section 76(4) makes the genuine belief the premise for judging the circumstances, but s 76(3) and (6) still require the degree of force to be reasonable in those circumstances. A genuine belief does not conclude the question.",
+        "D": "Self-defence is not confined to the moment force is being used; s 76(3) works from the circumstances as the defendant believed them to be, and s 76(7)(a) recognises that a person may act on an instinctive response to a threat he believes is continuing."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Criminal Justice and Immigration Act 2008, s 76 (reasonable force for purposes of self-defence)",
+          "url": "https://www.legislation.gov.uk/ukpga/2008/4/section/76"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Criminal Law and Practice — general defences: self-defence",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-20",
+      "createdAt": "2026-12-07T10:18:00.000Z",
+      "verifiedAt": "2026-12-08T05:44:43.396Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:opencode/tinsel-alpha-free:verifier-95",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-85"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T05:43:57.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-land-law-0001",
       "revision": 1,
       "flk": "FLK2",
@@ -3248,6 +3313,91 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-07T06:15:40.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0003",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "trustee-duties-and-powers"
+      ],
+      "stem": "A solicitor is a trustee of a family settlement with two lay co-trustees. The trust fund is held to pay the income to the settlor's widow for life, with remainder to her adult children. The widow relies on that income for her living expenses and has no other means. On the solicitor's recommendation the trust fund, which had been spread across cash deposits and a portfolio of UK equities, was placed in full into a single unquoted company's shares in a start-up venture, because the solicitor had read that technology companies offered the highest returns. The solicitor prepared a short note recording that advice had been considered. The venture failed and the fund lost three quarters of its value. The widow alleges that the trustees are in breach. Which statement best describes the trustees' position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "There is no breach, because the Trustee Act 2000 allows a trustee to make any investment that an absolute owner could make, so the investment is within the general power."
+        },
+        {
+          "key": "B",
+          "text": "There is a breach, because the trustees had to have regard to the suitability of the investment and the need for diversification, and they did not."
+        },
+        {
+          "key": "C",
+          "text": "There is a breach only if the trustees failed to review the investment from time to time, since the power to invest is otherwise unfettered."
+        },
+        {
+          "key": "D",
+          "text": "There is a breach only in the solicitor's case, because a professional trustee owes the duty of care and a lay trustee owes no duty of skill."
+        },
+        {
+          "key": "E",
+          "text": "There is no breach, because the duty of care applies only to a trustee's functions of management and sale, and investment is not one of them."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Trustee Act 2000 s 3(1) gives a trustee the general power of investment, but s 4(1) requires the trustee, in exercising any power of investment, to have regard to the standard investment criteria. Section 4(3) defines those criteria as the suitability of the proposed investment to the trust and the need for diversification of the trust's investments in so far as appropriate to the circumstances. Here the whole fund was committed to one unquoted start-up, destroying the diversification the fund previously had, and it was unsuitable for a fund that must produce income for a life tenant with no other means. That is a breach of s 4. The duty of care in s 1(1) also bites, because paragraph 1(a) and (b) of Schedule 1 applies it when a trustee exercises the general power and when carrying out the s 4 duty, and the solicitor trustee is measured by the special knowledge reasonably expected of a person acting in the course of his profession. Option A is the nearest miss: s 3(1) makes the investment lawful in the sense that it falls within the power, but the power must be exercised with regard to s 4, and an investment made without that regard is a breach even though the kind of investment is permitted. Section 5 adds a separate obligation to obtain and consider proper advice before exercising a power of investment, but the claim here succeeds on s 4 alone and s 5 is not needed: the note showing that advice was considered goes to s 5, not to the s 4 failure to weigh suitability and diversification.",
+      "whyWrong": {
+        "A": "Section 3(1) confers the power, but s 4(1) then requires regard to the standard investment criteria in exercising it. The power is wide in scope but not free of the s 4 duty.",
+        "C": "Section 4(2) does impose a duty to review, but s 4(1) also applies when the investment is made. A failure of regard at the point of investment is a distinct breach, whatever happens later.",
+        "D": "Section 1(1) sets one duty of care for all trustees, adjusted by the special knowledge a trustee has or holds himself out as having and, for a trustee acting in a business or profession, by what is reasonably expected of that calling. A lay trustee is not exempt; he is measured by a lower but real standard.",
+        "E": "Paragraph 1(a) and (b) of Schedule 1 to the Trustee Act 2000 expressly applies the duty of care when a trustee exercises the general power of investment and when carrying out the s 4 duty, so investment is squarely within it."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Trustee Act 2000, s 1 (the duty of care)",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Trustee Act 2000, s 3 (general power of investment)",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/3"
+        },
+        {
+          "type": "statute",
+          "cite": "Trustee Act 2000, s 4 (standard investment criteria)",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/4"
+        },
+        {
+          "type": "statute",
+          "cite": "Trustee Act 2000, s 5 (advice)",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/5"
+        },
+        {
+          "type": "statute",
+          "cite": "Trustee Act 2000, Schedule 1, paragraph 1 (application of duty of care to investment)",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/29/schedule/1"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Trusts — trustee duties and powers",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-20",
+      "createdAt": "2026-12-07T10:12:00.000Z",
+      "verifiedAt": "2026-12-08T05:44:43.440Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:opencode/tinsel-alpha-free:verifier-95",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-85"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T05:43:57.000Z",
         "disputesResolved": 0
       }
     },

@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-95",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E before reading the key. Opened Criminal Justice and Immigration Act 2008 (2008 c.4) s 76 via r.jina.ai, confirming title and chapter and the current revised text including subsections (3), (4), (5), (5A), (6), (6A), (7) and (10)(c). E matches s 76(3) (circumstances as D believed them) with s 76(6A) (retreat a factor, not a duty). A is wrong on s 76(6A). B is wrong: no per se weapon rule; reasonableness under s 76(3) and (6) covers type and amount per s 76(10)(c), and the grossly-disproportionate householder test in s 76(5A) does not apply to this street case. C is wrong: s 76(4) makes a genuine belief the premise (mistake need not be reasonable, save voluntary intoxication under s 76(5)), but the degree of force must still be reasonable, not disproportionate, in those believed circumstances under s 76(3) and (6). D is wrong: the test works from believed circumstances and s 76(7) instinctive action, not only while force is actually being used. Reasoning keeps the belief premise and the separate reasonableness requirement distinct. npm run q:figures -- --id flk2-criminal-law-and-practice-0005 passed (0 figures). Topic defences is in taxonomy. Law current at 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2008/4/section/76"
+  ],
+  "checkedAt": "2026-12-08T05:43:57.000Z"
+}

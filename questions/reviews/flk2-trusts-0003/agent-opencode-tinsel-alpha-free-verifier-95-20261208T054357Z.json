@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-trusts-0003",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-95",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Opened Trustee Act 2000 (2000 c.29) ss 1, 3, 4, 5 and Schedule 1 para 1 via r.jina.ai, confirming title and chapter; revised text in force with no outstanding effects. B follows s 4(1) and (3): suitability and diversification had to be weighed, and committing the whole fund to one unquoted start-up, for a life tenant dependent on the income, shows that regard was not had. A is truly wrong, not merely incomplete: s 3(1) is subject to the provisions of Part II, so falling within the general power does not negate a s 4 breach. C is wrong because s 4(2) review is distinct from s 4(1) regard at the point of investment. D is wrong because s 1(1) imposes the duty of care on all trustees, calibrated by special knowledge and professional status. E is wrong because Schedule 1 para 1(a) and (b) expressly applies the duty to exercising the investment power and carrying out the ss 4-5 duties. Reasoning correctly treats the s 5 advice note as not answering the s 4 failure. npm run q:figures -- --id flk2-trusts-0003 passed (0 figures). Topic trustee-duties-and-powers is in taxonomy. Law current at 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/1",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/3",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/4",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/5",
+    "https://www.legislation.gov.uk/ukpga/2000/29/schedule/1"
+  ],
+  "checkedAt": "2026-12-08T05:43:57.000Z"
+}

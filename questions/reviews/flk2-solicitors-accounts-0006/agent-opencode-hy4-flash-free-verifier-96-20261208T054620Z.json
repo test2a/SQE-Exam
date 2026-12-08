@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-solicitors-accounts-0006",
+  "revision": 1,
+  "reviewer": "agent:opencode/hy4-flash-free:verifier-96",
+  "model": "opencode/hy4-flash-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D before reading the key. Ran npm run q:figures -- --id flk2-solicitors-accounts-0006: no figure-audit problems. Recomputed from primary sources: GOV.UK VAT rates confirms the 20% standard rate, so profit costs £1,500 + VAT £300 = £1,800; the search-pack invoice is addressed to the firm, so under HMRC Notice 700 paras 25.1.1 and 25.1.3 it is a principal disbursement within the firm's standard-rated supply, £200 + £40 VAT = £240; total transferable £1,500 + £300 + £200 + £40 = £2,040. The £250 Land Registry fee is the client's liability paid by the firm as agent, no VAT, already paid from client account, so of the £4,000 received £3,750 remained and £3,750 - £2,040 = £1,710. SRA Accounts Rules 2019 r 4.3(a)-(c) (bill or written notification before transfer; only the specific sum) and r 8.4 (readily accessible central record of bills) confirmed on the SRA site. A wrongly adds the already-paid £250 to make £2,290; B wrongly says a principal disbursement cannot be recharged; C wrongly allows taking money on account before a bill; E wrongly charges 20% VAT on an agency disbursement. Law unchanged at lawAsOf 2026-12-03 and today; FLK2 billing-vat-and-disbursements topic is in taxonomy; one best answer.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.gov.uk/vat-rates",
+    "https://www.gov.uk/guidance/vat-guide-notice-700",
+    "https://www.legislation.gov.uk/uksi/1995/2518/regulation/14"
+  ],
+  "checkedAt": "2026-12-08T05:46:20.000Z"
+}
