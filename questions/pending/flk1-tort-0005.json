@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0005",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "employers-and-vicarious-liability"
+  ],
+  "stem": "A customer returns a hired van to a depot and disputes a cleaning charge at the return desk. The desk agent's duties are to check returned vehicles, take payment and answer questions about charges. The argument becomes heated, the customer walks towards the exit, and the agent follows him across the forecourt, pulls him back by the arm and punches him, breaking his jaw. The depot's written instructions forbid staff to leave the desk or to touch a customer. The agent is dismissed and later convicted of assault. The customer sues the hire company, which accepts that the agent was its employee but denies vicarious liability for the assault. Which statement best describes the company's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The company is liable, because the assault arose out of the very business the agent was employed to conduct with the customer."
+    },
+    {
+      "key": "B",
+      "text": "The company is liable only if it was careless in recruiting or supervising the agent, because vicarious liability depends on the employer's own fault."
+    },
+    {
+      "key": "C",
+      "text": "The company is not liable, because an assault committed for personal reasons falls outside the employment whatever the agent's duties were."
+    },
+    {
+      "key": "D",
+      "text": "The company is not liable, because the agent was expressly forbidden to touch customers and had left the place where his work was done."
+    },
+    {
+      "key": "E",
+      "text": "The company is not liable, because the customer's only remedy is against the agent, who has been convicted of the assault."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Vicarious liability requires a relationship of employment or one akin to it, and then a sufficient connection between that relationship and the wrongdoing: Trustees of the Barry Congregation of Jehovah's Witnesses v BXB [2023] UKSC 15, para 58. The relationship here is admitted. The stage two test is whether the wrongful conduct was so closely connected with acts the employee was authorised to do that it can fairly and properly be regarded as done in the course of the employment. The agent's authorised acts were to deal with this customer about the charge, and the confrontation was an unbroken sequence beginning with that authorised dealing. In Mohamud v WM Morrison Supermarkets plc [2016] UKSC 11 the Supreme Court held an employer liable where an employee followed a customer out, ignored his supervisor and assaulted him: the employee was purporting to act about his employer's business, and his motive was irrelevant. The prohibition and the conviction do not alter that analysis. Option D is the closest distractor, because a prohibition and leaving the counter look like a severance of the link, but Mohamud decides that they are not.",
+  "whyWrong": {
+    "B": "Vicarious liability is strict and does not depend on fault of the employer, so care in recruitment or supervision is not the test; such carelessness may support a separate direct claim, which is not the claim made here.",
+    "C": "Motive is not decisive. In Mohamud the employee's personal, even racist, reasons did not prevent liability where he was acting in connection with the business of dealing with customers.",
+    "D": "An express prohibition, and the fact that the employee left the counter, did not sever the link in Mohamud, where the employee ignored his supervisor and followed the customer out; the question is the connection with his authorised functions.",
+    "E": "A conviction of the employee does not extinguish the employer's vicarious liability, which is additional to, and not a substitute for, the wrongdoer's own liability."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Mohamud v WM Morrison Supermarkets plc [2016] UKSC 11",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2016/11"
+    },
+    {
+      "type": "case",
+      "cite": "Trustees of the Barry Congregation of Jehovah's Witnesses v BXB [2023] UKSC 15",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2023/15"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Tort — employers' liability and vicarious liability",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-23",
+  "createdAt": "2026-12-08T06:38:52.000Z"
+}

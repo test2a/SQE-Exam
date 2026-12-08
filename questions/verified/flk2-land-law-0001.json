@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-land-law-0001",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "land-law",
   "topics": [
@@ -24,6 +24,10 @@
     {
       "key": "D",
       "text": "She can sever the joint tenancy by simply making a will leaving her interest to her daughter, because doing so takes her share out of the joint tenancy at once."
+    },
+    {
+      "key": "E",
+      "text": "The sister cannot sever at all because the registered title shows them as joint proprietors, and registration is conclusive on the nature of the beneficial interest."
     }
   ],
   "answer": "C",
@@ -58,13 +62,9 @@
   "createdAt": "2026-12-03T06:01:15.482Z",
   "verifiedAt": "2026-12-03T09:22:45.808Z",
   "verification": {
-    "approvals": 2,
-    "reviewers": [
-      "agent:bharatcode/glm-5.3-flash:verifier-1",
-      "agent:bharatcode/deepseek-v4.1-flash:verifier-1"
-    ],
-    "lawCheckedAt": "2026-12-03T08:24:10.000Z",
+    "approvals": 0,
+    "reviewers": [],
+    "lawCheckedAt": null,
     "disputesResolved": 0
-  },
-  "optionsStandard": 4
+  }
 }

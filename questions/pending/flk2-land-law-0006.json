@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0006",
+  "revision": 2,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "proprietary-estoppel"
+  ],
+  "stem": "A homeowner told his neighbour that he would grant him a right of way over the driveway at the back of the house, because the neighbour's own access was awkward. He repeated the assurance when the neighbour said he was thinking of building a garage. In reliance on it, the neighbour built a garage opening onto the driveway, at a cost of GBP 22,000, and has used the driveway since it was built eighteen months ago. The homeowner has now transferred the house to his son as a gift. The son knew of the arrangement, is registered as proprietor, and has locked a gate across the driveway. The neighbour has no deed, no written agreement and no entry in the register of title. What is the best claim for the neighbour to pursue against the son?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A claim in contract for the price of the garage, because the homeowner's assurance was supported by the neighbour's expenditure and so became a binding collateral contract."
+    },
+    {
+      "key": "B",
+      "text": "A claim in proprietary estoppel, but limited to the money he spent on the garage, because equity ties his recovery to the detriment he can prove."
+    },
+    {
+      "key": "C",
+      "text": "A claim in proprietary estoppel, because the three elements are made out and, the son being a volunteer, no entry on the register is needed to protect his equity."
+    },
+    {
+      "key": "D",
+      "text": "A claim in proprietary estoppel, because registration of an equity by estoppel under the 2002 Act makes it an overriding interest that binds any registered proprietor."
+    },
+    {
+      "key": "E",
+      "text": "A claim for a prescriptive easement, because his continuous use of the driveway since the garage was built has matured into a legal right."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Proprietary estoppel requires an assurance made to the claimant, reliance on it by the claimant and detriment to the claimant in consequence of that reasonable reliance, as Lord Walker put it in Thorner v Major at paragraph 29 and as the court restated in Wills & Anor v Sowray at paragraph 64. The homeowner's repeated statement that he would grant a right of way is an assurance clear enough when read in the context of two neighbours discussing the neighbour's access, which is what Thorner at paragraph 56 requires. The neighbour relied on it by building a garage opening onto the driveway, and a cost of GBP 22,000 is a substantial detriment. Guest and another v Guest confirms that the reliance detriment is what makes the assurance irrevocable and that, without it, there is no equity at all; it also confirms that the court frames a remedy, normally by holding the promisor to the promise and subject to a proportionality cross-check against the detriment. Land Registration Act 2002, s 116 then makes the equity capable of binding successors in title. Because the son took the house as a gift, he is a volunteer and not a purchaser for value, so the protection given to purchasers by s 29 does not apply and the equity binds him without any entry on the register. Option D is the closest distractor because it reaches the same practical answer; it fails on the mechanism, since s 116 subjects the equity to the priority rules and does not make it overriding.",
+  "whyWrong": {
+    "A": "There is no contract to enforce. An agreement for an interest in land must be made in writing and signed by both parties, and expenditure in reliance on a gratuitous assurance does not supply the contract that the parties never made.",
+    "B": "Detriment is a condition of the equity but not a ceiling on the remedy. Guest and another v Guest treats the aim as remedying the unconscionability of repudiating the promise, so the court is not confined to reimbursing the GBP 22,000 spent on the garage.",
+    "D": "This reaches the right practical answer on a false premise. Section 116 of the Land Registration Act 2002 says an equity by estoppel is an interest capable of binding successors subject to the priority rules; it does not make the equity an overriding interest.",
+    "E": "A prescriptive easement needs use as of right throughout the prescriptive period, without force, secrecy or permission. The neighbour's use was by express permission and had lasted only eighteen months, so it was neither as of right nor for the prescriptive period of twenty years at common law."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 116",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/116"
+    },
+    {
+      "type": "case",
+      "cite": "Guest and another v Guest [2022] UKSC 27",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2022/27"
+    },
+    {
+      "type": "case",
+      "cite": "Thorner v Major [2009] 1 WLR 776 (Court of Appeal decision [2008] EWCA Civ 732 at the cited URL)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2008/732"
+    },
+    {
+      "type": "case",
+      "cite": "Wills & Anor v Sowray [2020] EWHC 939 (Ch)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2020/939"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Land Law — proprietary estoppel: elements and remedy",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-24",
+  "createdAt": "2026-12-08T06:15:00.000Z"
+}

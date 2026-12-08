@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-trusts-0001",
+  "revision": 3,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-111",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from stem before comparing with key: intention conceded binding, three nieces living/identified equally, only defect is undefined 'bulk', so B. Opened Palmer v Simmonds report via r.jina.ai proxy to the cited trusts.it PDF (title 'Palmer v Simmonds 2 Drewry 221, 61 ER 704, Report Date: 1854' matches URL): headnote held language did not describe subject with sufficient certainty to create precatory trust; Kindersley V-C expressed clear opinion words 'as I have full confidence' were sufficient to create a trust, objects/purposes clearly certain, but 'bulk' in popular/classical sense means not whole but greater part, has 'not designated the subject', 'no trust created; Harrison took absolutely'. That maps directly: residue to brother absolutely, full confidence clause, both died without children, executors concede binding intention, no definition of bulk, residue now known figure and nieces identified. A wrong: precatory/no-intention contradicts stem concession and Palmer on confidence. C wrong: objects are three identified living nieces; certainty of objects satisfied, named-individual-only premise false. D wrong: known total supplies no fraction - court cannot fix reasonable proportion for 'bulk'; Palmer refused to designate any definite part. E wrong (new option): Palmer did not hold full confidence always creates a binding trust whenever subject known in amount - it held no trust precisely because bulk designated no definite part, despite residuary estate being ascertainable. Reasoning correctly separates the three certainties, applies Palmer to these facts, and explains brother/estate keeps whole residue on failure of trust attached to absolute gift; whyWrong omits E but reasoning substantively covers E's premises (validator warning-level only). Ran q:figures: pass, no figures. Law current at lawAsOf 2026-12-03 and today: Palmer remains orthodox certainty-of-subject-matter authority for SQE1, no overruling authority found in search/opened sources that would make an undefined 'bulk' enforceable by supplying a fraction on these facts. Taxonomy FLK2 trusts/creation-and-three-certainties exists and matches; English/Welsh law.",
+  "citations": [
+    "https://trusts.it/admincp/UploadedPDF/201012061140220.jEngPalmer.pdf"
+  ],
+  "checkedAt": "2026-12-08T06:30:20.000Z"
+}

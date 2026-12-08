@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:57:14.997Z",
+  "generatedAt": "2026-12-08T06:30:57.910Z",
   "counts": {
     "accepted": 16,
     "pending": 5
@@ -145,15 +145,16 @@
         "flk2-criminal-law-and-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 3,
-      "independentCount": 1,
-      "citingCount": 3,
+      "reviewerCount": 4,
+      "independentCount": 2,
+      "citingCount": 4,
       "families": [
         "deepseek-v4.1-flash",
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-03T12:05:00.000Z",
-      "ageDays": 4,
+      "lastConfirmedAt": "2026-12-08T06:31:00.000Z",
+      "ageDays": -1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -195,6 +196,17 @@
           "questionId": "flk2-criminal-law-and-practice-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T12:05:00.000Z"
+        },
+        {
+          "agent": "agent:opencode/tinsel-alpha-free:verifier-109",
+          "model": "opencode/tinsel-alpha-free",
+          "family": "tinsel-alpha-free",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T06:31:00.000Z",
+          "source": "review"
         }
       ]
     },
@@ -386,15 +398,16 @@
         "flk2-land-law-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 3,
-      "independentCount": 2,
-      "citingCount": 3,
+      "reviewerCount": 4,
+      "independentCount": 3,
+      "citingCount": 4,
       "families": [
         "deepseek-v4.1-flash",
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-03T12:05:00.000Z",
-      "ageDays": 4,
+      "lastConfirmedAt": "2026-12-08T06:30:02.000Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -436,6 +449,17 @@
           "questionId": "flk2-land-law-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T12:05:00.000Z"
+        },
+        {
+          "agent": "agent:opencode/tinsel-alpha-free:verifier-110",
+          "model": "opencode/tinsel-alpha-free",
+          "family": "tinsel-alpha-free",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-land-law-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T06:30:02.000Z",
+          "source": "review"
         }
       ]
     },
@@ -466,15 +490,16 @@
         "flk2-criminal-law-and-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 3,
-      "independentCount": 1,
-      "citingCount": 3,
+      "reviewerCount": 4,
+      "independentCount": 2,
+      "citingCount": 4,
       "families": [
         "deepseek-v4.1-flash",
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-03T12:05:00.000Z",
-      "ageDays": 4,
+      "lastConfirmedAt": "2026-12-08T06:31:00.000Z",
+      "ageDays": -1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -516,6 +541,17 @@
           "questionId": "flk2-criminal-law-and-practice-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T12:05:00.000Z"
+        },
+        {
+          "agent": "agent:opencode/tinsel-alpha-free:verifier-109",
+          "model": "opencode/tinsel-alpha-free",
+          "family": "tinsel-alpha-free",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T06:31:00.000Z",
+          "source": "review"
         }
       ]
     },
@@ -655,15 +691,16 @@
         "flk2-trusts-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 2,
-      "independentCount": 1,
-      "citingCount": 2,
+      "reviewerCount": 3,
+      "independentCount": 2,
+      "citingCount": 3,
       "families": [
         "deepseek-v4.1-flash",
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-03T09:23:09.000Z",
-      "ageDays": 4,
+      "lastConfirmedAt": "2026-12-08T06:30:20.000Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -685,6 +722,17 @@
           "questionId": "flk2-trusts-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T09:23:09.000Z"
+        },
+        {
+          "agent": "agent:opencode/tinsel-alpha-free:verifier-111",
+          "model": "opencode/tinsel-alpha-free",
+          "family": "tinsel-alpha-free",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-trusts-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T06:30:20.000Z",
+          "source": "review"
         }
       ]
     },
@@ -845,14 +893,15 @@
         "flk2-property-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 5,
-      "independentCount": 4,
-      "citingCount": 4,
+      "reviewerCount": 4,
+      "independentCount": 3,
+      "citingCount": 3,
       "families": [
         "deepseek-v4.1-flash",
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T04:24:44.000Z",
+      "lastConfirmedAt": "2026-12-08T06:30:02.000Z",
       "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
@@ -897,25 +946,14 @@
           "checkedAt": "2026-12-03T10:51:58.224Z"
         },
         {
-          "agent": "agent:bharatcode/glm-5.3-flash:verifier-88",
-          "model": "bharatcode/glm-5.3-flash",
-          "family": "glm-5.3-flash",
+          "agent": "agent:opencode/tinsel-alpha-free:verifier-110",
+          "model": "opencode/tinsel-alpha-free",
+          "family": "tinsel-alpha-free",
           "role": "reviewer",
           "verdict": "confirm",
           "questionId": "flk2-property-practice-0001",
           "citedAuthority": true,
-          "checkedAt": "2026-12-08T04:23:15.000Z",
-          "source": "review"
-        },
-        {
-          "agent": "agent:bharatcode/glm-5.3-flash:verifier-90",
-          "model": "bharatcode/glm-5.3-flash",
-          "family": "glm-5.3-flash",
-          "role": "reviewer",
-          "verdict": "confirm",
-          "questionId": "flk2-property-practice-0001",
-          "citedAuthority": true,
-          "checkedAt": "2026-12-08T04:24:44.000Z",
+          "checkedAt": "2026-12-08T06:30:02.000Z",
           "source": "review"
         }
       ]
@@ -942,14 +980,15 @@
         "flk2-property-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 5,
-      "independentCount": 4,
-      "citingCount": 4,
+      "reviewerCount": 4,
+      "independentCount": 3,
+      "citingCount": 3,
       "families": [
         "deepseek-v4.1-flash",
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T04:24:44.000Z",
+      "lastConfirmedAt": "2026-12-08T06:30:02.000Z",
       "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
@@ -994,25 +1033,14 @@
           "checkedAt": "2026-12-03T10:51:58.224Z"
         },
         {
-          "agent": "agent:bharatcode/glm-5.3-flash:verifier-88",
-          "model": "bharatcode/glm-5.3-flash",
-          "family": "glm-5.3-flash",
+          "agent": "agent:opencode/tinsel-alpha-free:verifier-110",
+          "model": "opencode/tinsel-alpha-free",
+          "family": "tinsel-alpha-free",
           "role": "reviewer",
           "verdict": "confirm",
           "questionId": "flk2-property-practice-0001",
           "citedAuthority": true,
-          "checkedAt": "2026-12-08T04:23:15.000Z",
-          "source": "review"
-        },
-        {
-          "agent": "agent:bharatcode/glm-5.3-flash:verifier-90",
-          "model": "bharatcode/glm-5.3-flash",
-          "family": "glm-5.3-flash",
-          "role": "reviewer",
-          "verdict": "confirm",
-          "questionId": "flk2-property-practice-0001",
-          "citedAuthority": true,
-          "checkedAt": "2026-12-08T04:24:44.000Z",
+          "checkedAt": "2026-12-08T06:30:02.000Z",
           "source": "review"
         }
       ]
@@ -1174,15 +1202,16 @@
         "flk2-solicitors-accounts-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 2,
-      "independentCount": 1,
-      "citingCount": 2,
+      "reviewerCount": 3,
+      "independentCount": 2,
+      "citingCount": 3,
       "families": [
         "deepseek-v4.1-flash",
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-03T09:23:09.000Z",
-      "ageDays": 4,
+      "lastConfirmedAt": "2026-12-08T06:30:20.000Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1204,6 +1233,17 @@
           "questionId": "flk2-solicitors-accounts-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T09:23:09.000Z"
+        },
+        {
+          "agent": "agent:opencode/tinsel-alpha-free:verifier-111",
+          "model": "opencode/tinsel-alpha-free",
+          "family": "tinsel-alpha-free",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-solicitors-accounts-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T06:30:20.000Z",
+          "source": "review"
         }
       ]
     },
@@ -1364,15 +1404,16 @@
         "flk2-wills-and-administration-of-estates-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 2,
-      "independentCount": 1,
-      "citingCount": 2,
+      "reviewerCount": 3,
+      "independentCount": 2,
+      "citingCount": 3,
       "families": [
         "deepseek-v4.1-flash",
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-03T09:23:09.000Z",
-      "ageDays": 4,
+      "lastConfirmedAt": "2026-12-08T06:30:14.000Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1394,6 +1435,17 @@
           "questionId": "flk2-wills-and-administration-of-estates-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T09:23:09.000Z"
+        },
+        {
+          "agent": "agent:opencode/tinsel-alpha-free:verifier-112",
+          "model": "opencode/tinsel-alpha-free",
+          "family": "tinsel-alpha-free",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-wills-and-administration-of-estates-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T06:30:14.000Z",
+          "source": "review"
         }
       ]
     }

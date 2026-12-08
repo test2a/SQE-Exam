@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-trusts-0001",
-  "revision": 2,
+  "revision": 3,
   "flk": "FLK2",
   "subject": "trusts",
   "topics": [
@@ -24,6 +24,10 @@
     {
       "key": "D",
       "text": "The trust is valid because the residue is a known and certain figure, and the court will fix the amount by supplying a reasonable proportion."
+    },
+    {
+      "key": "E",
+      "text": "The trust is valid because Palmer v Simmonds holds that words of 'full confidence' always create a binding trust whenever the subject matter is known in amount."
     }
   ],
   "answer": "B",
@@ -48,13 +52,9 @@
   "createdAt": "2026-12-03T06:01:15.482Z",
   "verifiedAt": "2026-12-03T10:22:55.248Z",
   "verification": {
-    "approvals": 2,
-    "reviewers": [
-      "agent:bharatcode/glm-5.3-flash:verifier-2",
-      "agent:bharatcode/deepseek-v4.1-flash:verifier-2"
-    ],
-    "lawCheckedAt": "2026-12-03T09:23:09.000Z",
+    "approvals": 0,
+    "reviewers": [],
+    "lawCheckedAt": null,
     "disputesResolved": 0
-  },
-  "optionsStandard": 4
+  }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-property-practice-0001",
-  "revision": 2,
+  "revision": 3,
   "flk": "FLK2",
   "subject": "property-practice",
   "topics": [
@@ -24,6 +24,10 @@
     {
       "key": "D",
       "text": "The notice requires completion within ten working days, excluding the day the notice is given, and once it is served time is of the essence of the contract."
+    },
+    {
+      "key": "E",
+      "text": "The notice automatically terminates the contract if the buyer does not complete within ten working days, so the seller needs take no further step to rescind."
     }
   ],
   "answer": "D",
@@ -51,15 +55,12 @@
   "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
   "createdAt": "2026-12-03T06:00:34.000Z",
-  "optionsStandard": 4,
+
   "verifiedAt": "2026-12-08T04:29:41.040Z",
   "verification": {
-    "approvals": 2,
-    "reviewers": [
-      "agent:bharatcode/glm-5.3-flash:verifier-88",
-      "agent:bharatcode/glm-5.3-flash:verifier-90"
-    ],
-    "lawCheckedAt": "2026-12-08T04:24:44.000Z",
-    "disputesResolved": 1
+    "approvals": 0,
+    "reviewers": [],
+    "lawCheckedAt": null,
+    "disputesResolved": 0
   }
 }

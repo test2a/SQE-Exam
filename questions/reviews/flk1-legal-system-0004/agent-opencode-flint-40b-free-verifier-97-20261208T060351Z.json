@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-legal-system-0004",
+  "revision": 1,
+  "reviewer": "agent:opencode/flint-40b-free:verifier-97",
+  "model": "opencode/flint-40b-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided answer C before reading the key; C is right. Opened Courts and Legal Services Act 1990 s 58 and LASPO 2012 ss 44 and 46 on legislation.gov.uk; ss 44 substituted s 58A(6) and ss 46 inserted s 58C, both in force from 1 April 2013, so the defendant pays base costs only and bears the success fee and ATE premium. C correct; distractors A, B, D and E wrong.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1990/41/section/58",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/44",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/46"
+  ],
+  "checkedAt": "2026-12-08T06:06:30Z"
+}

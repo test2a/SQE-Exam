@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-tort-0004",
+  "revision": 1,
+  "reviewer": "agent:opencode/flint-40b-free:verifier-97",
+  "model": "opencode/flint-40b-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided answer B before reading the key; B is right. Opened Playboy Club London v Banca Nazionale del Lavoro [2018] UKSC 43 on Find Case Law and checked the assumption of responsibility duty for negligent pure economic loss; the question stays on pure economic loss. A, C, D and E fail correctly. Hedley Byrne [1964] AC 465 could not be opened directly but Playboy adopts its reasoning.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2018/43"
+  ],
+  "checkedAt": "2026-12-08T06:05:40Z"
+}

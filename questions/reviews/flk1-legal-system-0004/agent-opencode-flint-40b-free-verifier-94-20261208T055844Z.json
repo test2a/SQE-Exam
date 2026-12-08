@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-legal-system-0004",
+  "revision": 1,
+  "reviewer": "agent:opencode/flint-40b-free:verifier-94",
+  "model": "opencode/flint-40b-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C myself before reading the marked answer. Opened CLSA 1990 s 58, LASPO 2012 s 44 and LASPO 2012 s 46 via r.jina.ai (titles confirmed); s 44 substituted s 58A(6) so a costs order may not include a success fee payable by another party under a CFA, s 46 inserted s 58C so a costs order in favour of a costs-insurance policy may not include the premium (clinical-negligence expert-report regulations excepted, not applicable), and omitted Access to Justice Act 1999 s 29. Answer C correct: defendant pays base costs only, success fee and premium borne by client out of damages. A, B, D and E all fail. Law current at 2026-12-03; provisions in force from 1 April 2013 and no later amendment changes the position.",
+  "citations": [
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1990/41/section/58",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/2012/10/section/44",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/2012/10/section/46"
+  ],
+  "checkedAt": "2026-12-08T05:58:44.000Z"
+}

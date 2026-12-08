@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0004",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "estates-and-interests"
+  ],
+  "stem": "A mother paid half the purchase price of a house bought for her daughter to live in while she studied. The transfer was made to a trustee company, which was registered as sole proprietor. The trustee company is a trust corporation and the transfer declared that it held the house on trust for the mother and the daughter in equal shares. The daughter has now finished her studies, the trustee company has transferred the house for its full value to a buyer, and the buyer is registered as proprietor. The buyer paid a price fixed by an independent valuation. The mother has received nothing from the proceeds and the trustee company has gone into liquidation. She asks whether she still has an interest in the house that binds the buyer. What is the best advice on her position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She has lost any interest because the trustee company's registration as sole proprietor made it the absolute owner, and its transfer to the buyer destroyed all beneficial interests."
+    },
+    {
+      "key": "B",
+      "text": "Her interest was overreached by the transfer, because a sale by trustees of land overreaches a beneficial interest so long as the capital money is paid to the trustees of land."
+    },
+    {
+      "key": "C",
+      "text": "Her interest was not overreached because no capital money was paid to her, so it binds the buyer, who must account to her for her share of the price."
+    },
+    {
+      "key": "D",
+      "text": "She has lost any interest because her interest lay only in the proceeds of sale from the moment of the original purchase, so there was never an interest in land to overreach."
+    },
+    {
+      "key": "E",
+      "text": "Her interest binds the buyer only if her contribution was protected on the register by a notice or a restriction at the time of the transfer, as the buyer admits knowing nothing of it."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under Law of Property Act 1925, s 1, the only legal estates are the fee simple absolute in possession and the term of years absolute; every other interest, including a beneficial interest under a trust, takes effect in equity under s 1(3). That equitable interest is capable of being overreached, and Law of Property Act 1925, s 2(1)(ii) does so where the conveyance is made by trustees of land and the requirements of s 27 about payment of capital money are met. Section 27(2) requires the capital money to be paid to at least two trustees or a trust corporation. The trustee company was the sole trustee, but the stem states that it is a trust corporation, so payment of the whole price to it satisfied s 27(2). The consideration was the full value fixed by an independent valuation, so this was a sale rather than an exchange of the interest for another interest in the same land, and the interest was overreached. It survives only against the proceeds, now in the hands of a company in liquidation, and does not bind the buyer. Option C is the closest distractor: non-payment to the beneficiary is irrelevant, because s 27 looks to payment to the trustees, not to the person entitled behind the trust.",
+  "whyWrong": {
+    "A": "Registration as sole proprietor does not make a trustee the beneficial owner, and it does not destroy beneficial interests. The statutory mechanism that detaches a beneficial interest from the land on a sale is overreaching under Law of Property Act 1925, s 2, not the registration itself.",
+    "C": "Section 27(2) requires the capital money to be paid to at least two trustees or a trust corporation, not to the beneficiary. Payment to the trust corporation satisfied the statute, so the interest was overreached and her remedy is against the proceeds held by the trustee company.",
+    "D": "A beneficial interest under a trust of land is an interest in land, not merely an interest in the proceeds, until the land is sold. Section 2(1A) of the Law of Property Act 1925 confirms that such an interest is overreached by a conveyance, which shows an interest exists to be overreached.",
+    "E": "Protection on the register protects a minor interest against a registered disposition for value under the Land Registration Act 2002, s 29. It has nothing to do with overreaching, which operates under Law of Property Act 1925, s 2 even where the purchaser has notice."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 2(1)(ii)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/2/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 4",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Land Law — estates and interests in land: legal estates, equitable interests and overreaching",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-24",
+  "createdAt": "2026-12-08T06:05:00.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-contract-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/flint-40b-free:verifier-97",
+  "model": "opencode/flint-40b-free",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided answer E before reading the key; E is right and distractors A-D fail correctly. ReasoningSound fails: the reasoning puts the implied quality-term exclusion under UCTA s 6(1A), but s 6(1A) was inserted by the Consumer Rights Act 2015 and does not apply to business-to-business contracts; for these B2B facts the reasonableness route is s 2(2). The closing sentence points at option B instead of concluding E.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/6",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1371"
+  ],
+  "checkedAt": "2026-12-08T06:04:12Z"
+}

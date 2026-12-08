@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-solicitors-accounts-0001",
-  "revision": 2,
+  "revision": 3,
   "flk": "FLK2",
   "subject": "solicitors-accounts",
   "topics": [
@@ -24,6 +24,10 @@
     {
       "key": "D",
       "text": "Both sums may be paid into the firm's business account because the firm holds no other client money, so the requirement to keep client money separate from the firm's own money does not yet apply."
+    },
+    {
+      "key": "E",
+      "text": "The 3,000 pounds advance may be kept in the office account because rule 2.1(d) treats pre-bill fees as client money only after a bill is delivered, and the brother's stakeholder money may be held in the business account as third-party money."
     }
   ],
   "answer": "C",
@@ -58,13 +62,9 @@
   "createdAt": "2026-12-03T06:00:34.000Z",
   "verifiedAt": "2026-12-03T10:22:55.246Z",
   "verification": {
-    "approvals": 2,
-    "reviewers": [
-      "agent:bharatcode/glm-5.3-flash:verifier-2",
-      "agent:bharatcode/deepseek-v4.1-flash:verifier-2"
-    ],
-    "lawCheckedAt": "2026-12-03T09:23:09.000Z",
+    "approvals": 0,
+    "reviewers": [],
+    "lawCheckedAt": null,
     "disputesResolved": 0
-  },
-  "optionsStandard": 4
+  }
 }

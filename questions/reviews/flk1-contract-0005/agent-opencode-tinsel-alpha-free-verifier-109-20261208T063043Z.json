@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-contract-0005",
+  "revision": 2,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-109",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E from stem/options before reading key: signed order form plus four prior orders incorporate cl 12; B2B exclusion for negligence (other loss) and for SOGA 1979 ss13-15 quality is controlled only by reasonableness, burden on Precision, so E is substantively right. Ran q:figures: pass, 2 stem figures, 0 option figures, no arithmetic in options to recompute. Opened via r.jina.ai proxy and confirmed titles: Unfair Contract Terms Act 1977 ss2, 3, 6, 11 on legislation.gov.uk, and Goodlife Foods Ltd v Hall Fire Protection Ltd [2018] EWCA Civ 1371 on Find Case Law. s2(1) voids only death/personal injury negligence exclusions; s2(2) other loss/damage only if reasonable. s3(2)(a) standard-terms breach exclusion only if reasonable. s11(1) fair/reasonable at contracting, s11(5) burden on party claiming reasonableness. DEFECT: reasoning (and whyWrong B and D) cite UCTA s6(2) as the current B2B route for the quality term. The current revised s6 opened today shows s6(1) title (absolute), s6(1A) ss13-15 SOGA liability cannot be excluded except in so far as term satisfies reasonableness, s6(2) and (3) omitted, and s6(5) consumer contracts excluded (CRA 2015). Textual amendments: s6(1A) inserted and ss6(2)-(3) omitted 1 Oct 2015 by Consumer Rights Act 2015 Sch 4 para 8. So at lawAsOf 2026-12-03 and today the correct current citation for this B2B sale is s6(1A), not s6(2); the briefed fix to s6(2) is wrong. Fix reasoning/whyWrong B,D to s6(1A) (outcome E unchanged). A wrong: signed document/course of dealing incorporates despite non-reading/no special notice on these facts. B wrong: not void in entirety; s2(1) confined to death/PI, property/profit and quality are reasonableness-tested. C wrong: s2(2) permits reasonable exclusion for property damage, no blanket ban. D wrong: UCTA applies B2B via ss2,3,6(1A) regardless of asserted equal bargaining power. Taxonomy FLK1 contract/exemption-clauses-and-ucta matches. Single best E, but reasoningSound and lawCurrent fail on repealed s6(2) citation.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/6",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1371"
+  ],
+  "checkedAt": "2026-12-08T06:30:43.000Z"
+}

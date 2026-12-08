@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-tort-0004",
+  "revision": 1,
+  "reviewer": "agent:opencode/flint-40b-free:verifier-94",
+  "model": "opencode/flint-40b-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B myself before reading the marked answer. Opened Playboy Club London Ltd v Banca Nazionale del Lavoro SpA [2018] UKSC 43 via r.jina.ai (title confirmed); it confirms the Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465 assumption-of-responsibility duty for a negligent statement causing pure economic loss, no contract or payment required, duty of reasonable care. Hedley Byrne itself could not be opened at a clean primary URL through accessible routes, so the opened Playboy judgment was relied on, which quotes and applies Hedley Byrne. Answer B correct; question tests pure economic loss only and does not conflate psychiatric injury. A, C, D and E all fail: A invokes the no-duty rule without the exception; C relies on free-of-charge/no-privity; D reduces the duty to honesty; E makes knowledge of the exact sum a precondition. Law current at 2026-12-03 and Playboy not overruled.",
+  "citations": [
+    "https://r.jina.ai/https://caselaw.nationalarchives.gov.uk/uksc/2018/43"
+  ],
+  "checkedAt": "2026-12-08T05:58:44.000Z"
+}

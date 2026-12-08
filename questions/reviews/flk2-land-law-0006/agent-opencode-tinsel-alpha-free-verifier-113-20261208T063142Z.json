@@ -1,0 +1,28 @@
+{
+  "questionId": "flk2-land-law-0006",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-113",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "Assurance, reliance and GBP 22,000 detriment are made out: opened Thorner v Major [2008] EWCA Civ 732, Guest v Guest [2022] UKSC 27 paras 4-6, 10-13 (detriment is necessary to the equity but remedy normally starts from the expectation, subject to proportionality, so B's detriment ceiling is wrong), and Wills v Sowray [2020] EWHC 939 (Ch) paras 64-66 confirming the Thorner HL elements and contextual clarity test. A fails (no signed contract for an interest in land), D fails (s 116 does not make registration create an overriding interest), and E fails on permission defeating use as of right, although 'far too short' asserts a duration the stem never gives. The defect is against the buyer: opened LRA 2002 s 116 via r.jina.ai, title 'Proprietary estoppel and mere equities', text: an equity by estoppel has effect as an interest capable of binding successors in title SUBJECT TO the priority rules; Explanatory Notes para 185 says it can be protected by notice or, where the claimant is in actual occupation of the affected land, automatically. Opened s 29(1)-(2) (registered disposition for value postpones an unprotected prior interest unless notice, a Schedule 3 paragraph or a register exception) and Schedule 3 paras 2-3 (para 2 requires actual occupation of the affected land, buyer's knowledge mattering only under para 2(c); para 3 covers legal easements). The stem gives use of the driveway and a garage opening onto it, and the buyer knew, but never plainly gives actual occupation of the servient driveway or any notice, so C's assertion that 'no entry on the register is needed to protect his equity' against this registered buyer is unestablished and the reasoning treats 'capable of binding' as 'binds this buyer', ignoring s 29 priority. Fix by pleading/proving Schedule 3 para 2 occupation of the driveway (or a notice/volunteer buyer), amending C and the reasoning accordingly, and deleting the unsupported prescription duration. npm run q:figures -- --id flk2-land-law-0006 passed (0 figures found). Topic proprietary-estoppel exists in taxonomy; the cited law is current at 2026-12-03 and today, the failure is application, not currency.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/116",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29",
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3/paragraph/2",
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3/paragraph/3",
+    "https://www.legislation.gov.uk/ukpga/2002/9/notes/division/4/12/1/2",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2022/27",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2008/732",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2020/939"
+  ],
+  "checkedAt": "2026-12-08T06:31:42.000Z"
+}

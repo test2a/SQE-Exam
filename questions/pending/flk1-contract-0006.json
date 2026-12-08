@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0006",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "terms-express-and-implied"
+  ],
+  "stem": "A vineyard company agrees in writing to buy a bottling line from a dealer in used winery equipment. The written contract describes the subject of the sale as 'a 2019 Bertola Model 4 filler, rated at 6,000 bottles an hour'. Before signing, the vineyard's engineer visited the dealer's yard, watched the line running, inspected it closely and told the dealer that this was the machine the vineyard wanted. The line delivered is a 2015 Bertola Model 2 rebuilt with Model 4 body panels; its rated capacity is 3,000 bottles an hour. The dealer says that the description was not a term of the contract because the vineyard chose the machine for itself, and that the vineyard in any event received the Bertola filler it inspected. Which statement best describes the dealer's obligation as to the description?",
+  "options": [
+    {
+      "key": "A",
+      "text": "There is no obligation as to description, because the machine was exposed for sale and selected by the buyer after inspection."
+    },
+    {
+      "key": "B",
+      "text": "The obligation as to description is owed only if the buyer made known the capacity it needed and relied on the dealer's skill and judgment."
+    },
+    {
+      "key": "C",
+      "text": "The machine must correspond with the contract description, and the buyer's own inspection and selection do not prevent that."
+    },
+    {
+      "key": "D",
+      "text": "The buyer's only right is to rescind for misrepresentation, because a statement about a machine's model and capacity is not a contractual description."
+    },
+    {
+      "key": "E",
+      "text": "The obligation is only that the machine is of satisfactory quality, because a sale of second-hand goods carries no description term."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 13(1) of the Sale of Goods Act 1979 implies into a contract for the sale of goods by description a term that the goods will correspond with the description, and s 13(1A) makes that term a condition in England and Wales. The written contract identifies the subject of the sale as a 2019 Bertola Model 4 rated at 6,000 bottles an hour. The machine delivered is a 2015 Model 2 with half that capacity, so it does not correspond with the description and the implied term is broken. Section 13(3) answers the dealer's first point directly: a sale is not prevented from being a sale by description by reason only that, the goods being exposed for sale, they are selected by the buyer. The engineer's inspection therefore does not remove the description term, and it makes no difference that the machine was second-hand, because s 13 applies to any sale of goods by description and is not confined to new goods. Option B is the closest distractor because reliance on the seller's skill and judgment is the route to the separate fitness-for-purpose term in s 14(3); it has nothing to do with s 13, which requires no reliance at all.",
+  "whyWrong": {
+    "A": "Section 13(3) provides that a sale is not prevented from being a sale by description because the goods were exposed for sale and selected by the buyer, so inspection and selection do not displace the description term.",
+    "B": "Reliance on the seller's skill and judgment is required for the fitness-for-purpose term implied by s 14(3), not for the description term in s 13, which depends only on there being a sale by description.",
+    "D": "A description in a written contract of sale is a contractual term implied by s 13; the buyer is not driven back onto misrepresentation, and rescission is not the only remedy available.",
+    "E": "Section 13 applies to second-hand goods as much as to new ones, and the satisfactory quality term in s 14 is a separate implied term that does not displace the description term."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Sale of Goods Act 1979, s 13 (sale by description)",
+      "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/13"
+    },
+    {
+      "type": "statute",
+      "cite": "Sale of Goods Act 1979, s 14(3) (fitness for purpose)",
+      "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/14"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract — express and implied terms, incorporation and construction",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-23",
+  "createdAt": "2026-12-08T06:38:52.000Z"
+}

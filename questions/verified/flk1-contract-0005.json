@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-contract-0005",
-  "revision": 1,
+  "revision": 3,
   "flk": "FLK1",
   "subject": "contract",
   "topics": [
@@ -31,7 +31,7 @@
     }
   ],
   "answer": "E",
-  "reasoning": "Clause 12 is incorporated. It sits on the reverse of an order form that Halewood's buyer signed, and a signed contractual document incorporates the terms it refers to whether or not the signer has read them; four earlier orders on the same terms confirm the course of dealing, so no separate notice was needed. Enforceability is then governed by the Unfair Contract Terms Act 1977, because both parties contract in the course of business. Section 2(1) makes an exclusion of liability for death or personal injury caused by negligence void outright, but nobody was injured here, so that absolute prohibition does not apply. Damage to the machine and the lost profit are other loss or damage, which s 2(2) permits to be excluded only so far as the term satisfies the requirement of reasonableness. Breach of the implied term as to quality is treated the same way by s 6(1A), and because Precision deals on its written standard terms s 3(2)(a) also allows exclusion of liability for its own breach only so far as reasonable. Reasonableness is the s 11(1) test of what was fair and reasonable having regard to the circumstances known to or in the contemplation of the parties when the contract was made, and s 11(5) places the burden of proving it on Precision. Option B is the closest, because the Act does strike down some exclusions outright, but s 2(1) is confined to death and personal injury and s 6(1) to the title obligation, neither of which arises on these facts.",
+  "reasoning": "Clause 12 is incorporated. It sits on the reverse of an order form that Halewood's buyer signed, and a signed contractual document incorporates the terms it refers to whether or not the signer has read them; four earlier orders on the same terms confirm the course of dealing, so no separate notice was needed. Enforceability is then governed by the Unfair Contract Terms Act 1977, because both parties contract in the course of business. Section 2(1) makes an exclusion of liability for death or personal injury caused by negligence void outright, but nobody was injured here, so that absolute prohibition does not apply. Damage to the machine and the lost profit are other loss or damage, which s 2(2) permits to be excluded only so far as the term satisfies the requirement of reasonableness. Breach of the implied term as to quality is treated the same way by s 6(1A), which covers the sale-of-goods terms as to description, quality and sample and applies here because s 6(5) excludes consumer contracts, and because Precision deals on its written standard terms s 3(2)(a) also allows exclusion of liability for its own breach only so far as reasonable. Reasonableness is the s 11(1) test of what was fair and reasonable having regard to the circumstances known to or in the contemplation of the parties when the contract was made, and s 11(5) places the burden of proving it on Precision. Option B is the closest, because the Act does strike down some exclusions outright, but s 2(1) is confined to death and personal injury and s 6(1) to the title obligation, neither of which arises on these facts.",
   "whyWrong": {
     "A": "A signed order form incorporates the terms it refers to whether or not the signer read them, and the four earlier orders on the same terms confirm the course of dealing, so the absence of a warning is not fatal.",
     "B": "Only an exclusion of liability for death or personal injury caused by negligence is void outright, under s 2(1). Damage to property and lost profit fall under s 2(2) and s 6(1A), where the test is reasonableness, not voidness.",
@@ -71,14 +71,10 @@
   "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-21",
   "createdAt": "2026-12-08T04:28:26.000Z",
-  "verifiedAt": "2026-12-08T05:55:24.503Z",
   "verification": {
-    "approvals": 2,
-    "reviewers": [
-      "agent:opencode/hy4-flash-free:verifier-99",
-      "agent:opencode/flint-40b-free:verifier-102"
-    ],
-    "lawCheckedAt": "2026-12-08T05:55:00.000Z",
+    "approvals": 0,
+    "reviewers": [],
+    "lawCheckedAt": null,
     "disputesResolved": 0
   }
 }

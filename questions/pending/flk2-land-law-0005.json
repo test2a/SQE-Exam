@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0005",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "freehold-covenants"
+  ],
+  "stem": "In 2009 the owner of a large plot obtained planning permission for housing and divided the plot into two parts. By a transfer of the northern part, made by deed and registered, she conveyed it to a buyer, who undertook for himself and his successors in title to keep that part open and free of any building other than a single house. She retained the southern part in the same transfer and has since sold it. The purchaser of the southern part, now registered as proprietor, wants to stop a second house being built on the northern part and relies on the covenant. She never took an express assignment of the benefit of that covenant. What is the best advice on whether the purchaser of the southern part can enforce it?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She can enforce it, because Law of Property Act 1925 s 56 lets anyone take the benefit of a covenant although not named as a party to the deed."
+    },
+    {
+      "key": "B",
+      "text": "She can enforce it, because the benefit of every covenant made after 1925 is annexed to whatever land the covenantee happened to own when the covenant was made."
+    },
+    {
+      "key": "C",
+      "text": "She can enforce it, because she is a successor in title of the original covenantee and no express assignment is needed to carry the benefit of a covenant over to her."
+    },
+    {
+      "key": "D",
+      "text": "She cannot enforce it, because the burden of a positive covenant does not run with freehold land, and a covenant against building is treated as positive."
+    },
+    {
+      "key": "E",
+      "text": "She cannot enforce it unless the benefit was annexed to the southern part when the transfer was made, as she holds no express assignment."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "The covenant is restrictive, since it limits the user of the northern part, so the burden of it may run with that land in equity under Tulk v Moxhay (1848) 2 Ph 774. For this purchaser to enforce it she must show that the benefit has reached her. She is not the original covenantee and she holds no express assignment, so the benefit must have been annexed to the southern part when the covenant was made. Law of Property Act 1925, s 78 deems such a covenant to be made with the covenantee's successors in title, and 89 Holland Park (Management) Ltd v Hicks confirms annexation is readily inferred where the land intended to be benefited is identified and the covenant touches and concerns it. But Crest Nicholson Residential (South) Ltd v McAllister holds that s 78 is subject to the qualification implicit in the words the land of the covenantee intended to be benefited, so annexation is not automatic. The stated facts say nothing about annexation, so her right to sue rests on it and cannot be assumed. Option A is the closest distractor: Law of Property Act 1925, s 56 lets a non-party take an immediate benefit, but PW & Co v Milton Gate Investments Ltd rejects its use to give a successor in title a right to enforce a covenant, so it does not supply what this purchaser lacks.",
+  "whyWrong": {
+    "A": "Section 56 allows a person identifiable and in existence at the date of the deed but not a party to take an immediate benefit under it. PW & Co v Milton Gate Investments Ltd treats reliance on it by a later successor in title as inconsistent with that limited scope.",
+    "B": "Section 78 of the Law of Property Act 1925 makes annexation readily inferred where the land intended to be benefited is ascertainable, but it does not annex the benefit to whatever land the covenantee happened to own. Crest Nicholson Residential (South) Ltd v McAllister grounds that limit in the words the land of the covenantee intended to be benefited.",
+    "C": "A successor in title to the original covenantee may take the benefit, but only where it was annexed to the land or expressly assigned to the successor. Succession alone does not carry the benefit, so this option states the law too broadly.",
+    "D": "A covenant not to build, or to keep land free of building, restricts the use of land and is negative in substance. The burden of such a covenant can run in equity under Tulk v Moxhay, so the positive-covenant objection does not defeat the claim."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 78",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/78"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 56",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/56"
+    },
+    {
+      "type": "case",
+      "cite": "89 Holland Park (Management) Ltd v Hicks [2013] EWHC 391 (Ch)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/391"
+    },
+    {
+      "type": "case",
+      "cite": "Crest Nicholson Residential (South) Ltd v McAllister [2004] EWCA Civ 410",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/410"
+    },
+    {
+      "type": "case",
+      "cite": "PW & Co v Milton Gate Investments Ltd [2003] EWHC 1994 (Ch)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2003/1994"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Land Law — freehold covenants: transmission of the benefit of a restrictive covenant",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-24",
+  "createdAt": "2026-12-08T06:10:00.000Z"
+}

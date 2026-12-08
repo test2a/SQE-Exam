@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0001",
+  "revision": 2,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-112",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently B before comparing with the key. Opened Wills Act 1837 s 9 via https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1837/26/section/9: returned title Wills Act 1837, s 9 headed Signing and attestation of wills, revised text with no known outstanding effects; also read the accepted s 9 rule in the register for this subject. Section 9(1)(a)-(d) requires writing, testator signature appearing intended to give effect to the will, signature made or acknowledged in the presence of two or more witnesses present at the same time, and each witness attesting/signing or acknowledging in the presence of the testator (but not necessarily any other witness), and states expressly that no form of attestation shall be necessary. The facts satisfy every element. A is wrong because a missing attestation clause is evidential only and the statute abolishes the need for one. C is wrong because s 9(1)(d) requires presence of the testator, not necessarily of the other witness. D is wrong because the statutory sequence is testator signing/acknowledging before the witnesses, then each witness attesting/signing. E is wrong because s 9 imposes no status bar on a trainee solicitor witness and none is stated to be a beneficiary; the question file omits whyWrong.E (validator warning only in scripts/lib.mjs), but E is demonstrably wrong on the s 9 text I opened and the reasoning for B is sound. Law current at lawAsOf 2026-12-03 and today 2026-12-08; the expired s 9(2) videoconference window to 31 January 2024 is irrelevant on these physical-presence facts. Taxonomy FLK2 wills-and-administration-of-estates / will-validity-and-formalities matches. No figures appear in any option.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1837/26/section/9"
+  ],
+  "checkedAt": "2026-12-08T06:30:14.000Z"
+}

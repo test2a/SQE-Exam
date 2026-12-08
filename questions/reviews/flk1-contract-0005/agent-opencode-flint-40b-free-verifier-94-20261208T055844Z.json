@@ -1,0 +1,26 @@
+{
+  "questionId": "flk1-contract-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/flint-40b-free:verifier-94",
+  "model": "opencode/flint-40b-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E myself before reading the marked answer. Opened UCTA 1977 ss 2, 3, 6 and 11 via r.jina.ai (titles confirmed as Unfair Contract Terms Act 1977, no known outstanding effects); s 2(1) voids death/personal-injury negligence exclusion absolutely, s 2(2) subject to reasonableness for other loss/damage, s 6(1A) subject to reasonableness for breach of SOGA ss 13-15 quality term, s 11(1) fair-and-reasonable test with s 11(5) burden on the party claiming reasonableness. Goodlife Foods v Hall Fire Protection Ltd [2018] EWCA Civ 1371 opened and supports the incorporation/reasonableness analysis. Answer E correct: clause incorporated by signed order form and course of dealing; property damage and lost profit fall within s 2(2)/s 6(1A) and are exclusion-only-if-reasonable. A, B, C and D each fail: B applies s 2(1) to property loss; C asserts a blanket ban on property-damage exclusion; D relies on 'equal bargaining power' instead of the UCTA business regime. Law current at 2026-12-03; no post-date amendment changes the answer.",
+  "citations": [
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1977/50/section/6",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+    "https://r.jina.ai/https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1371",
+    "https://r.jina.ai/https://caselaw.nationalarchives.gov.uk/uksc/2018/43"
+  ],
+  "checkedAt": "2026-12-08T05:58:44.000Z"
+}

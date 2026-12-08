@@ -1,0 +1,26 @@
+{
+  "questionId": "flk2-land-law-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-113",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E independently before comparing: a keep-open/no-building covenant is restrictive in substance, but this successor must show the benefit reached her by assignment, building scheme or annexation to the southern land, none of which is stated. Opened via r.jina.ai and confirmed titles and revised texts up to date on 2026-12-08: LPA 1925 s 56 'Persons taking who are not parties and as to indentures', s 78 'Benefit of covenants relating to land' (successors includes owners/occupiers of the land of the covenantee intended to be benefited) and s 79 'Burden of covenants relating to land'. Opened Crest Nicholson [2004] EWCA Civ 410 paras 22-33, 40-42 (s 78 annexation requires ascertainable land intended to be benefited; not automatic) and 89 Holland Park [2013] EWHC 391 (Ch) paras 36-41, 63-66 (annexation readily inferred on construction where that land is identified, touches/concerns and no contrary intention), and PW & Co v Milton Gate [2003] EWHC 1994 (Ch) paras 100-102 (s 56 requires a third party in existence and identifiable; a later successor cannot use it). A fails for that s 56 reason; B fails because s 78 does not annex to any land the covenantee happened to own; C fails because succession alone does not carry an unannexed, unassigned benefit; D fails because keeping land free of building restricts user and its burden can run in equity under Tulk v Moxhay. E is the only defensible option on these facts. npm run q:figures -- --id flk2-land-law-0005 passed (0 figures). Topic freehold-covenants exists in data/taxonomy.json (FLK2 land-law). No amendment after lawAsOf 2026-12-03 changes the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/56",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/78",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/79",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/410",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/391",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2003/1994"
+  ],
+  "checkedAt": "2026-12-08T06:31:42.000Z"
+}

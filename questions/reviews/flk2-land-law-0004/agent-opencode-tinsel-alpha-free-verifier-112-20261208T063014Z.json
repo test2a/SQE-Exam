@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-land-law-0004",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-112",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently B before comparing with the key. Opened via r.jina.ai: Law of Property Act 1925 s 1 (title Legal estates and equitable interests, up to date on or before 07 December 2026), s 2 (Conveyances overreaching certain equitable interests and powers), s 27 (Purchaser not to be concerned with the trusts of the proceeds of sale which are to be paid to two or more trustees or to a trust corporation, up to date on or before 08 December 2026), s 4 checked, and Land Registration Act 2002 s 29 (Effect of registered dispositions: estates). Section 1(1) permits only fee simple absolute in possession and term of years absolute as legal estates and s 1(3) makes all other interests equitable. Section 2(1)(ii) overreaches where the conveyance is by trustees of land and the s 27 capital-money requirements are complied with, whether or not the purchaser has notice; s 2(2)(b) and s 27(2) allow a trust corporation alone. On the facts the express trust for mother and daughter in equal shares is a beneficial interest in land behind the legal estate held by the stated trust corporation, and its sale for the full independently valued price to a registered buyer paid capital money to that trust corporation, so the interest was overreached to the proceeds and does not bind the buyer. A is wrong because registration as sole proprietor does not make a trustee beneficial absolute owner or itself destroy beneficial interests. C is wrong because s 27 requires payment to two trustees or a trust corporation, not to the beneficiary. D is wrong because a beneficial interest under a trust of land is an interest in land capable of being overreached (see s 2(1A)), not proceeds-only from the outset. E is wrong because s 2 operates whether or not the purchaser has notice and irrespective of a notice or restriction; s 29 priority protection is a distinct regime. The reasoning correctly applies ss 1, 2(1)(ii) and 27(2); s 27 is cited in the reasoning but omitted from the authorities array, a metadata gap only, as I checked s 27 directly and no proposition is false. Law current at lawAsOf 2026-12-03 and today 2026-12-08. Taxonomy FLK2 land-law / estates-and-interests matches. No monetary figures appear in any option to recompute.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/1",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/2",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/27",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/4",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+  ],
+  "checkedAt": "2026-12-08T06:30:14.000Z"
+}

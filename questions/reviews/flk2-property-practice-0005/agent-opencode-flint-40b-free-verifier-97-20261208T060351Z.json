@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-property-practice-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/flint-40b-free:verifier-97",
+  "model": "opencode/flint-40b-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided answer D before reading the key; D is right. Opened Landlord and Tenant Act 1927 s 19(1)(a), Housing Act 1988 ss 1 and 4 and LTFRA 2024 s 124 on legislation.gov.uk via r.jina.ai; s 1(5) fixes that consent may be withheld only if the transaction breaches a covenant, so the refusal is a breach. D correct; A, B, C and E wrong.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/17-18/36/section/19",
+    "https://www.legislation.gov.uk/ukpga/1988/26/section/1",
+    "https://www.legislation.gov.uk/ukpga/1988/26/section/4",
+    "https://www.legislation.gov.uk/ukpga/2024/22/section/124"
+  ],
+  "checkedAt": "2026-12-08T06:07:45Z"
+}

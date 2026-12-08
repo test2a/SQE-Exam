@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-property-practice-0001",
+  "revision": 3,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-110",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently from stem as D before comparing key. Opened Law Society SCS page and specimen PDF via r.jina.ai; titles confirmed 'Standard Conditions of Sale (5th edition - 2018 revision)' and specimen contract incorporating Fifth Edition 2018 Revision, current at lawAsOf 2026-12-03 and today. Specimen text: 6.1.1 completion 20 working days after contract date (here varied by special condition, date passed), time not of essence unless notice served; 6.8.1 ready able willing party may give notice to complete after completion date; 6.8.2 complete within ten working days of giving notice excluding day given, time of essence for this purpose; 7.4.2 if buyer then fails seller may rescind and may forfeit deposit. D matches 6.8.2 exactly. A wrong: calendar days and court-only essence misstate both limbs. B wrong: 20 working days is default completion, not notice period, and no second notice needed. C wrong: rescission is seller's elective remedy after failure, not either party at once on service, deposit not returned in full. E wrong: failure after 10 working days does not automatically terminate; seller may rescind under 7.4.2, a further step. Reasoning applies conditions correctly to ready/willing seller and defaulting buyer (whyWrong.E absent is validator warning only; reasoning covers elective rescission). Taxonomy FLK2 property-practice contract-and-exchange matches. q:figures run: 0 monetary figures, pass; day-counts in words verified directly against 6.8.2 text above.",
+  "citations": [
+    "https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale",
+    "https://tls-sc104-prd-glo-fde-01-duatf0eka4hpcxe6.a03.azurefd.net/-/media/files/topics/property/specimen-standard-conditions-of-sale-residential-property-2018.pdf?rev=36b3e84aea024ecbbfedefc01ec9d129",
+    "https://r.jina.ai/https://www.lawsociety.org.uk/topics/property/standard-conditions-of-sale",
+    "https://r.jina.ai/https://tls-sc104-prd-glo-fde-01-duatf0eka4hpcxe6.a03.azurefd.net/-/media/files/topics/property/specimen-standard-conditions-of-sale-residential-property-2018.pdf?rev=36b3e84aea024ecbbfedefc01ec9d129"
+  ],
+  "checkedAt": "2026-12-08T06:30:02.000Z"
+}

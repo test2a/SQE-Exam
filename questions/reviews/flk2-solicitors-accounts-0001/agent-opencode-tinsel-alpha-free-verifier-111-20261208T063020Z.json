@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0001",
+  "revision": 3,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-111",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from stem before comparing with key: both sums are client money and the r2.2 gateway fails because of the stakeholder sum, so C. Opened SRA Accounts Rules (current version in effect 25 Nov 2019) and SRA guidance 'Do I need to operate a client account?' (updated 16 Feb 2023). R2.1(a) relating to regulated services to a client, r2.1(b) on behalf of a third party such as money held as stakeholder, r2.1(d) fees/unpaid disbursements held/received prior to delivery of a bill. The 3000 advance for future costs and a court fee the firm is liable for is r2.1(d) (and relating to regulated services); the 175 stakeholder sum is r2.1(b). R2.2 applies only where the ONLY client money held/received falls within r2.1(d) plus r2.2(a)-(b) and advance information; that condition fails here, guidance Q2/Q11 confirms the exemption is then lost and the Rules apply in entirety. R2.3 therefore requires prompt payment into a client account unless r2.3(c) general alternative agreed in writing (plus inapplicable (a)/(b) limbs) - none on facts; r3.1/r4.1 consistent. A wrong: invokes r2.2 and extends it to brother's money despite gateway failure. B wrong: r2.1(d) pre-bill fees and r2.1(b) stakeholder money are expressly client money. D wrong: holding no other client money does not displace r2.3/r4.1 (r4.1 disapplied by r2.2 only where r2.2 validly applies). E wrong (new option): reverses r2.1(d) - it covers money received BEFORE a bill, not only after - and stakeholder/third-party money is client money under r2.1(b), not business-account money. Reasoning states and applies these rules correctly to both sums and reaches C without gap; whyWrong omits E but reasoning text substantively covers E's premises (validator warning-level only). Ran q:figures: pass, 3000/175 pounds accounted for in reasoning, no calculation beyond identification. Law current at lawAsOf 2026-12-03 and today; no post-lawAsOf amendment found on current SRA page changing answer. Taxonomy FLK2 solicitors-accounts/client-money-and-third-party-money exists and matches; English/Welsh law.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+  ],
+  "checkedAt": "2026-12-08T06:30:20.000Z"
+}

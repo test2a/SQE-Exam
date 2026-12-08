@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0006",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "negligence-remoteness-and-defences"
+  ],
+  "stem": "A cyclist is riding home after dark when a van turns across his path and knocks him off. The van driver had been travelling above the speed limit and looking at his phone. The cyclist's rear lamp had failed that morning and he had not replaced it, and he was wearing dark clothing. An accident reconstruction concludes that the driver would probably have seen the cyclist in time to stop had the lamp been working. The cyclist breaks his wrist and claims damages for his injury and lost earnings. The driver admits that he drove negligently but argues that the cyclist's own conduct should defeat the claim altogether. Which statement best describes the effect of the cyclist's conduct on his claim?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claim fails entirely, because a claimant whose own carelessness contributed to his injury cannot recover damages."
+    },
+    {
+      "key": "B",
+      "text": "Damages are reduced by one half, because responsibility is shared equally whenever both parties are at fault."
+    },
+    {
+      "key": "C",
+      "text": "The claim is unaffected, because the driver's speeding and use of his phone were the only effective causes of the collision."
+    },
+    {
+      "key": "D",
+      "text": "Damages are reduced by the share of responsibility that the court considers just and equitable."
+    },
+    {
+      "key": "E",
+      "text": "Damages are reduced by whatever share of blame the driver's insurers accept when the claim is settled."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 1(1) of the Law Reform (Contributory Negligence) Act 1945 provides that where damage results partly from the claimant's own fault and partly from the fault of another, the claim is not defeated by the claimant's fault, but the damages are reduced to such extent as the court thinks just and equitable having regard to the claimant's share in the responsibility for the damage. Section 4 treats as fault an act or omission which, apart from the Act, would have founded the defence of contributory negligence. The reconstruction shows that the failed lamp and dark clothing made a real contribution to the collision, so the cyclist bears a share of responsibility and the award will be reduced, perhaps substantially, but it is not extinguished. The driver's speeding and use of the phone remain operative causes, so the claim survives. Section 1(2) requires the court to find and record the total damages before applying the reduction. Option C is the closest distractor: the driver's negligence is clear, but the reconstruction defeats the assertion that the cyclist's carelessness played no part.",
+  "whyWrong": {
+    "A": "Section 1(1) abolished the complete defence of contributory negligence: the claim is not defeated by the claimant's fault, but the damages are reduced to the extent the court thinks just and equitable.",
+    "B": "There is no fixed fifty per cent rule; s 1(1) leaves the extent of the reduction to the court's judgment of what is just and equitable on the facts of the case.",
+    "C": "The reconstruction shows that the missing lamp did contribute to the collision, so the driver's speeding and phone use were not the only effective causes and the cyclist's share must be reflected.",
+    "E": "The court, not the insurer, fixes the reduction under s 1(1); a view taken by the driver's insurers in settlement negotiations has no effect on the apportionment the court makes."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law Reform (Contributory Negligence) Act 1945, s 1 (apportionment of liability)",
+      "url": "https://www.legislation.gov.uk/ukpga/1945/28/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Law Reform (Contributory Negligence) Act 1945, s 4 (meaning of fault)",
+      "url": "https://www.legislation.gov.uk/ukpga/1945/28/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Tort — negligence: remoteness, contributory negligence and volenti",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-23",
+  "createdAt": "2026-12-08T06:38:52.000Z"
+}

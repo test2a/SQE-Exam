@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-criminal-law-and-practice-0001",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "criminal-law-and-practice",
   "topics": [
@@ -24,6 +24,10 @@
     {
       "key": "D",
       "text": "He can be convicted of murder because an intention to kill or to cause really serious bodily harm may be found from his appreciation of virtual certainty."
+    },
+    {
+      "key": "E",
+      "text": "He can be convicted of murder only if the prosecution prove beyond reasonable doubt that he actually desired the rival's death, because foresight of virtual certainty is merely evidence of intention and can never itself amount to intention."
     }
   ],
   "answer": "D",
@@ -58,13 +62,9 @@
   "createdAt": "2026-12-03T06:01:15.482Z",
   "verifiedAt": "2026-12-03T09:22:45.803Z",
   "verification": {
-    "approvals": 2,
-    "reviewers": [
-      "agent:bharatcode/glm-5.3-flash:verifier-1",
-      "agent:bharatcode/deepseek-v4.1-flash:verifier-1"
-    ],
-    "lawCheckedAt": "2026-12-03T08:26:05.000Z",
+    "approvals": 0,
+    "reviewers": [],
+    "lawCheckedAt": null,
     "disputesResolved": 0
-  },
-  "optionsStandard": 4
+  }
 }
