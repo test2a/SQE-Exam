@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:55:24.524Z",
+  "generatedAt": "2026-12-08T07:59:08.668Z",
   "questions": [
     {
       "id": "flk1-business-law-and-practice-0001",
@@ -424,12 +424,48 @@
         }
       ],
       "answer": "E",
-      "reasoning": "Clause 12 is incorporated. It sits on the reverse of an order form that Halewood's buyer signed, and a signed contractual document incorporates the terms it refers to whether or not the signer has read them; four earlier orders on the same terms confirm the course of dealing, so no separate notice was needed. Enforceability is then governed by the Unfair Contract Terms Act 1977, because both parties contract in the course of business. Section 2(1) makes an exclusion of liability for death or personal injury caused by negligence void outright, but nobody was injured here, so that absolute prohibition does not apply. Damage to the machine and the lost profit are other loss or damage, which s 2(2) permits to be excluded only so far as the term satisfies the requirement of reasonableness. Breach of the implied term as to quality is treated the same way by s 6(1A), and because Precision deals on its written standard terms s 3(2)(a) also allows exclusion of liability for its own breach only so far as reasonable. Reasonableness is the s 11(1) test of what was fair and reasonable having regard to the circumstances known to or in the contemplation of the parties when the contract was made, and s 11(5) places the burden of proving it on Precision. Option B is the closest, because the Act does strike down some exclusions outright, but s 2(1) is confined to death and personal injury and s 6(1) to the title obligation, neither of which arises on these facts.",
+      "reasoning": "Clause 12 is incorporated. It sits on the reverse of an order form that Halewood's buyer signed, and a signed contractual document incorporates the terms it refers to whether or not the signer has read them; four earlier orders on the same terms confirm the course of dealing, so no separate notice was needed. Enforceability is then governed by the Unfair Contract Terms Act 1977, because both parties contract in the course of business. Section 2(1) makes an exclusion of liability for death or personal injury caused by negligence void outright, but nobody was injured here, so that absolute prohibition does not apply. Damage to the machine and the lost profit are other loss or damage, which s 2(2) permits to be excluded only so far as the term satisfies the requirement of reasonableness. Breach of the implied term as to quality is treated the same way by s 6(1A), which covers the sale-of-goods terms as to description, quality and sample and applies here because s 6(5) excludes consumer contracts, and because Precision deals on its written standard terms s 3(2)(a) also allows exclusion of liability for its own breach only so far as reasonable. Reasonableness is the s 11(1) test of what was fair and reasonable having regard to the circumstances known to or in the contemplation of the parties when the contract was made, and s 11(5) places the burden of proving it on Precision. Option B is the closest, because the Act does strike down some exclusions outright, but s 2(1) is confined to death and personal injury and s 6(1) to the title obligation, neither of which arises on these facts.",
       "whyWrong": {
         "A": "A signed order form incorporates the terms it refers to whether or not the signer read them, and the four earlier orders on the same terms confirm the course of dealing, so the absence of a warning is not fatal.",
         "B": "Only an exclusion of liability for death or personal injury caused by negligence is void outright, under s 2(1). Damage to property and lost profit fall under s 2(2) and s 6(1A), where the test is reasonableness, not voidness.",
         "C": "Section 2(2) allows liability for property damage caused by negligence to be excluded where the term is reasonable, so there is no blanket prohibition of such a term.",
         "D": "The 1977 Act applies between businesses: s 3 controls terms in written standard terms of business and s 6(1A) controls the quality term, whatever the parties' relative bargaining power."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-contract-0006",
+      "verified": false,
+      "stem": "A vineyard company agrees in writing to buy a bottling line from a dealer in used winery equipment. The written contract describes the subject of the sale as 'a 2019 Bertola Model 4 filler, rated at 6,000 bottles an hour'. Before signing, the vineyard's engineer visited the dealer's yard, watched the line running, inspected it closely and told the dealer that this was the machine the vineyard wanted. The line delivered is a 2015 Bertola Model 2 rebuilt with Model 4 body panels; its rated capacity is 3,000 bottles an hour. The dealer says that the description was not a term of the contract because the vineyard chose the machine for itself, and that the vineyard in any event received the Bertola filler it inspected. Which statement best describes the dealer's obligation as to the description?",
+      "options": [
+        {
+          "key": "A",
+          "text": "There is no obligation as to description, because the machine was exposed for sale and selected by the buyer after inspection."
+        },
+        {
+          "key": "B",
+          "text": "The obligation as to description is owed only if the buyer made known the capacity it needed and relied on the dealer's skill and judgment."
+        },
+        {
+          "key": "C",
+          "text": "The machine must correspond with the contract description, and the buyer's own inspection and selection do not prevent that."
+        },
+        {
+          "key": "D",
+          "text": "The buyer's only right is to rescind for misrepresentation, because a statement about a machine's model and capacity is not a contractual description."
+        },
+        {
+          "key": "E",
+          "text": "The obligation is only that the machine is of satisfactory quality, because a sale of second-hand goods carries no description term."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 13(1) of the Sale of Goods Act 1979 implies into a contract for the sale of goods by description a term that the goods will correspond with the description, and s 13(1A) makes that term a condition in England and Wales. The written contract identifies the subject of the sale as a 2019 Bertola Model 4 rated at 6,000 bottles an hour. The machine delivered is a 2015 Model 2 with half that capacity, so it does not correspond with the description and the implied term is broken. Section 13(3) answers the dealer's first point directly: a sale is not prevented from being a sale by description by reason only that, the goods being exposed for sale, they are selected by the buyer. The engineer's inspection therefore does not remove the description term, and it makes no difference that the machine was second-hand, because s 13 applies to any sale of goods by description and is not confined to new goods. Option B is the closest distractor because reliance on the seller's skill and judgment is the route to the separate fitness-for-purpose term in s 14(3); it has nothing to do with s 13, which requires no reliance at all.",
+      "whyWrong": {
+        "A": "Section 13(3) provides that a sale is not prevented from being a sale by description because the goods were exposed for sale and selected by the buyer, so inspection and selection do not displace the description term.",
+        "B": "Reliance on the seller's skill and judgment is required for the fitness-for-purpose term implied by s 14(3), not for the description term in s 13, which depends only on there being a sale by description.",
+        "D": "A description in a written contract of sale is a contractual term implied by s 13; the buyer is not driven back onto misrepresentation, and rescission is not the only remedy available.",
+        "E": "Section 13 applies to second-hand goods as much as to new ones, and the satisfactory quality term in s 14 is a separate implied term that does not displace the description term."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -887,6 +923,78 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-tort-0005",
+      "verified": false,
+      "stem": "A customer returns a hired van to a depot and disputes a cleaning charge at the return desk. The desk agent's duties are to check returned vehicles, take payment and answer questions about charges. The argument becomes heated, the customer walks towards the exit, and the agent follows him across the forecourt, pulls him back by the arm and punches him, breaking his jaw. The depot's written instructions forbid staff to leave the desk or to touch a customer. The agent is dismissed and later convicted of assault. The customer sues the hire company, which accepts that the agent was its employee but denies vicarious liability for the assault. Which statement best describes the company's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The company is liable, because the assault arose out of the very business the agent was employed to conduct with the customer."
+        },
+        {
+          "key": "B",
+          "text": "The company is liable only if it was careless in recruiting or supervising the agent, because vicarious liability depends on the employer's own fault."
+        },
+        {
+          "key": "C",
+          "text": "The company is not liable, because an assault committed for personal reasons falls outside the employment whatever the agent's duties were."
+        },
+        {
+          "key": "D",
+          "text": "The company is not liable, because the agent was expressly forbidden to touch customers and had left the place where his work was done."
+        },
+        {
+          "key": "E",
+          "text": "The company is not liable, because the customer's only remedy is against the agent, who has been convicted of the assault."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Vicarious liability requires a relationship of employment or one akin to it, and then a sufficient connection between that relationship and the wrongdoing: Trustees of the Barry Congregation of Jehovah's Witnesses v BXB [2023] UKSC 15, para 58. The relationship here is admitted. The stage two test is whether the wrongful conduct was so closely connected with acts the employee was authorised to do that it can fairly and properly be regarded as done in the course of the employment. The agent's authorised acts were to deal with this customer about the charge, and the confrontation was an unbroken sequence beginning with that authorised dealing. In Mohamud v WM Morrison Supermarkets plc [2016] UKSC 11 the Supreme Court held an employer liable where an employee followed a customer out, ignored his supervisor and assaulted him: the employee was purporting to act about his employer's business, and his motive was irrelevant. The prohibition and the conviction do not alter that analysis. Option D is the closest distractor, because a prohibition and leaving the counter look like a severance of the link, but Mohamud decides that they are not.",
+      "whyWrong": {
+        "B": "Vicarious liability is strict and does not depend on fault of the employer, so care in recruitment or supervision is not the test; such carelessness may support a separate direct claim, which is not the claim made here.",
+        "C": "Motive is not decisive. In Mohamud the employee's personal, even racist, reasons did not prevent liability where he was acting in connection with the business of dealing with customers.",
+        "D": "An express prohibition, and the fact that the employee left the counter, did not sever the link in Mohamud, where the employee ignored his supervisor and followed the customer out; the question is the connection with his authorised functions.",
+        "E": "A conviction of the employee does not extinguish the employer's vicarious liability, which is additional to, and not a substitute for, the wrongdoer's own liability."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-tort-0006",
+      "verified": false,
+      "stem": "A cyclist is riding home after dark when a van turns across his path and knocks him off. The van driver had been travelling above the speed limit and looking at his phone. The cyclist's rear lamp had failed that morning and he had not replaced it, and he was wearing dark clothing. An accident reconstruction concludes that the driver would probably have seen the cyclist in time to stop had the lamp been working. The cyclist breaks his wrist and claims damages for his injury and lost earnings. The driver admits that he drove negligently but argues that the cyclist's own conduct should defeat the claim altogether. Which statement best describes the effect of the cyclist's conduct on his claim?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claim fails entirely, because a claimant whose own carelessness contributed to his injury cannot recover damages."
+        },
+        {
+          "key": "B",
+          "text": "Damages are reduced by one half, because responsibility is shared equally whenever both parties are at fault."
+        },
+        {
+          "key": "C",
+          "text": "The claim is unaffected, because the driver's speeding and use of his phone were the only effective causes of the collision."
+        },
+        {
+          "key": "D",
+          "text": "Damages are reduced by the share of responsibility that the court considers just and equitable."
+        },
+        {
+          "key": "E",
+          "text": "Damages are reduced by whatever share of blame the driver's insurers accept when the claim is settled."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 1(1) of the Law Reform (Contributory Negligence) Act 1945 provides that where damage results partly from the claimant's own fault and partly from the fault of another, the claim is not defeated by the claimant's fault, but the damages are reduced to such extent as the court thinks just and equitable having regard to the claimant's share in the responsibility for the damage. Section 4 treats as fault an act or omission which, apart from the Act, would have founded the defence of contributory negligence. The reconstruction shows that the failed lamp and dark clothing made a real contribution to the collision, so the cyclist bears a share of responsibility and the award will be reduced, perhaps substantially, but it is not extinguished. The driver's speeding and use of the phone remain operative causes, so the claim survives. Section 1(2) requires the court to find and record the total damages before applying the reduction. Option C is the closest distractor: the driver's negligence is clear, but the reconstruction defeats the assertion that the cyclist's carelessness played no part.",
+      "whyWrong": {
+        "A": "Section 1(1) abolished the complete defence of contributory negligence: the claim is not defeated by the claimant's fault, but the damages are reduced to the extent the court thinks just and equitable.",
+        "B": "There is no fixed fifty per cent rule; s 1(1) leaves the extent of the reduction to the court's judgment of what is just and equitable on the facts of the case.",
+        "C": "The reconstruction shows that the missing lamp did contribute to the collision, so the driver's speeding and phone use were not the only effective causes and the cyclist's share must be reflected.",
+        "E": "The court, not the insurer, fixes the reduction under s 1(1); a view taken by the driver's insurers in settlement negotiations has no effect on the apportionment the court makes."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk2-criminal-law-and-practice-0001",
       "verified": true,
       "stem": "A man who runs a small haulage business discovers that a rival has been undercutting him and has taken his largest customer. He takes a loaded shotgun from his office safe, drives to the rival's yard, walks up to the rival at close range, points the gun at his chest and fires. The rival dies at the scene. The man admits in interview that he was furious and wanted to put the rival out of business for good, but he insists he did not want anyone to die that day and was not thinking about the consequences. In evidence it is accepted that death was a virtual certainty once the gun was fired at that range and that the man must have appreciated this. He has no defence of loss of control, diminished responsibility or self-defence. On a charge of murder, what is the position at common law on the mental element?",
@@ -906,6 +1014,10 @@
         {
           "key": "D",
           "text": "He can be convicted of murder because an intention to kill or to cause really serious bodily harm may be found from his appreciation of virtual certainty."
+        },
+        {
+          "key": "E",
+          "text": "He can be convicted of murder only if the prosecution prove beyond reasonable doubt that he actually desired the rival's death, because foresight of virtual certainty is merely evidence of intention and can never itself amount to intention."
         }
       ],
       "answer": "D",
@@ -1117,6 +1229,10 @@
         {
           "key": "D",
           "text": "She can sever the joint tenancy by simply making a will leaving her interest to her daughter, because doing so takes her share out of the joint tenancy at once."
+        },
+        {
+          "key": "E",
+          "text": "The sister cannot sever at all because the registered title shows them as joint proprietors, and registration is conclusive on the nature of the beneficial interest."
         }
       ],
       "answer": "C",
@@ -1201,6 +1317,114 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk2-land-law-0004",
+      "verified": true,
+      "stem": "A mother paid half the purchase price of a house bought for her daughter to live in while she studied. The transfer was made to a trustee company, which was registered as sole proprietor. The trustee company is a trust corporation and the transfer declared that it held the house on trust for the mother and the daughter in equal shares. The daughter has now finished her studies, the trustee company has transferred the house for its full value to a buyer, and the buyer is registered as proprietor. The buyer paid a price fixed by an independent valuation. The mother has received nothing from the proceeds and the trustee company has gone into liquidation. She asks whether she still has an interest in the house that binds the buyer. What is the best advice on her position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She has lost any interest because the trustee company's registration as sole proprietor made it the absolute owner, and its transfer to the buyer destroyed all beneficial interests."
+        },
+        {
+          "key": "B",
+          "text": "Her interest was overreached by the transfer, because a sale by trustees of land overreaches a beneficial interest so long as the capital money is paid to the trustees of land."
+        },
+        {
+          "key": "C",
+          "text": "Her interest was not overreached because no capital money was paid to her, so it binds the buyer, who must account to her for her share of the price."
+        },
+        {
+          "key": "D",
+          "text": "She has lost any interest because her interest lay only in the proceeds of sale from the moment of the original purchase, so there was never an interest in land to overreach."
+        },
+        {
+          "key": "E",
+          "text": "Her interest binds the buyer only if her contribution was protected on the register by a notice or a restriction at the time of the transfer, as the buyer admits knowing nothing of it."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Under Law of Property Act 1925, s 1, the only legal estates are the fee simple absolute in possession and the term of years absolute; every other interest, including a beneficial interest under a trust, takes effect in equity under s 1(3). That equitable interest is capable of being overreached, and Law of Property Act 1925, s 2(1)(ii) does so where the conveyance is made by trustees of land and the requirements of s 27 about payment of capital money are met. Section 27(2) requires the capital money to be paid to at least two trustees or a trust corporation. The trustee company was the sole trustee, but the stem states that it is a trust corporation, so payment of the whole price to it satisfied s 27(2). The consideration was the full value fixed by an independent valuation, so this was a sale rather than an exchange of the interest for another interest in the same land, and the interest was overreached. It survives only against the proceeds, now in the hands of a company in liquidation, and does not bind the buyer. Option C is the closest distractor: non-payment to the beneficiary is irrelevant, because s 27 looks to payment to the trustees, not to the person entitled behind the trust.",
+      "whyWrong": {
+        "A": "Registration as sole proprietor does not make a trustee the beneficial owner, and it does not destroy beneficial interests. The statutory mechanism that detaches a beneficial interest from the land on a sale is overreaching under Law of Property Act 1925, s 2, not the registration itself.",
+        "C": "Section 27(2) requires the capital money to be paid to at least two trustees or a trust corporation, not to the beneficiary. Payment to the trust corporation satisfied the statute, so the interest was overreached and her remedy is against the proceeds held by the trustee company.",
+        "D": "A beneficial interest under a trust of land is an interest in land, not merely an interest in the proceeds, until the land is sold. Section 2(1A) of the Law of Property Act 1925 confirms that such an interest is overreached by a conveyance, which shows an interest exists to be overreached.",
+        "E": "Protection on the register protects a minor interest against a registered disposition for value under the Land Registration Act 2002, s 29. It has nothing to do with overreaching, which operates under Law of Property Act 1925, s 2 even where the purchaser has notice."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-land-law-0005",
+      "verified": true,
+      "stem": "In 2009 the owner of a large plot obtained planning permission for housing and divided the plot into two parts. By a transfer of the northern part, made by deed and registered, she conveyed it to a buyer, who undertook for himself and his successors in title to keep that part open and free of any building other than a single house. She retained the southern part in the same transfer and has since sold it. The purchaser of the southern part, now registered as proprietor, wants to stop a second house being built on the northern part and relies on the covenant. She never took an express assignment of the benefit of that covenant. What is the best advice on whether the purchaser of the southern part can enforce it?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She can enforce it, because Law of Property Act 1925 s 56 lets anyone take the benefit of a covenant although not named as a party to the deed."
+        },
+        {
+          "key": "B",
+          "text": "She can enforce it, because the benefit of every covenant made after 1925 is annexed to whatever land the covenantee happened to own when the covenant was made."
+        },
+        {
+          "key": "C",
+          "text": "She can enforce it, because she is a successor in title of the original covenantee and no express assignment is needed to carry the benefit of a covenant over to her."
+        },
+        {
+          "key": "D",
+          "text": "She cannot enforce it, because the burden of a positive covenant does not run with freehold land, and a covenant against building is treated as positive."
+        },
+        {
+          "key": "E",
+          "text": "She cannot enforce it unless the benefit was annexed to the southern part when the transfer was made, as she holds no express assignment."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "The covenant is restrictive, since it limits the user of the northern part, so the burden of it may run with that land in equity under Tulk v Moxhay (1848) 2 Ph 774. For this purchaser to enforce it she must show that the benefit has reached her. She is not the original covenantee and she holds no express assignment, so the benefit must have been annexed to the southern part when the covenant was made. Law of Property Act 1925, s 78 deems such a covenant to be made with the covenantee's successors in title, and 89 Holland Park (Management) Ltd v Hicks confirms annexation is readily inferred where the land intended to be benefited is identified and the covenant touches and concerns it. But Crest Nicholson Residential (South) Ltd v McAllister holds that s 78 is subject to the qualification implicit in the words the land of the covenantee intended to be benefited, so annexation is not automatic. The stated facts say nothing about annexation, so her right to sue rests on it and cannot be assumed. Option A is the closest distractor: Law of Property Act 1925, s 56 lets a non-party take an immediate benefit, but PW & Co v Milton Gate Investments Ltd rejects its use to give a successor in title a right to enforce a covenant, so it does not supply what this purchaser lacks.",
+      "whyWrong": {
+        "A": "Section 56 allows a person identifiable and in existence at the date of the deed but not a party to take an immediate benefit under it. PW & Co v Milton Gate Investments Ltd treats reliance on it by a later successor in title as inconsistent with that limited scope.",
+        "B": "Section 78 of the Law of Property Act 1925 makes annexation readily inferred where the land intended to be benefited is ascertainable, but it does not annex the benefit to whatever land the covenantee happened to own. Crest Nicholson Residential (South) Ltd v McAllister grounds that limit in the words the land of the covenantee intended to be benefited.",
+        "C": "A successor in title to the original covenantee may take the benefit, but only where it was annexed to the land or expressly assigned to the successor. Succession alone does not carry the benefit, so this option states the law too broadly.",
+        "D": "A covenant not to build, or to keep land free of building, restricts the use of land and is negative in substance. The burden of such a covenant can run in equity under Tulk v Moxhay, so the positive-covenant objection does not defeat the claim."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-land-law-0006",
+      "verified": true,
+      "stem": "A homeowner told his neighbour that he would grant him a right of way over the driveway at the back of the house, because the neighbour's own access was awkward. He repeated the assurance when the neighbour said he was thinking of building a garage. In reliance on it, the neighbour built a garage opening onto the driveway, at a cost of GBP 22,000, and has used the driveway since it was built eighteen months ago. The homeowner has now transferred the house to his son as a gift. The son knew of the arrangement, is registered as proprietor, and has locked a gate across the driveway. The neighbour has no deed, no written agreement and no entry in the register of title. What is the best claim for the neighbour to pursue against the son?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A claim in contract for the price of the garage, because the homeowner's assurance was supported by the neighbour's expenditure and so became a binding collateral contract."
+        },
+        {
+          "key": "B",
+          "text": "A claim in proprietary estoppel, but limited to the money he spent on the garage, because equity ties his recovery to the detriment he can prove."
+        },
+        {
+          "key": "C",
+          "text": "A claim in proprietary estoppel, because the three elements are made out and, the son being a volunteer, no entry on the register is needed to protect his equity."
+        },
+        {
+          "key": "D",
+          "text": "A claim in proprietary estoppel, because registration of an equity by estoppel under the 2002 Act makes it an overriding interest that binds any registered proprietor."
+        },
+        {
+          "key": "E",
+          "text": "A claim for a prescriptive easement, because his continuous use of the driveway since the garage was built has matured into a legal right."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Proprietary estoppel requires an assurance made to the claimant, reliance on it by the claimant and detriment to the claimant in consequence of that reasonable reliance, as Lord Walker put it in Thorner v Major at paragraph 29 and as the court restated in Wills & Anor v Sowray at paragraph 64. The homeowner's repeated statement that he would grant a right of way is an assurance clear enough when read in the context of two neighbours discussing the neighbour's access, which is what Thorner at paragraph 56 requires. The neighbour relied on it by building a garage opening onto the driveway, and a cost of GBP 22,000 is a substantial detriment. Guest and another v Guest confirms that the reliance detriment is what makes the assurance irrevocable and that, without it, there is no equity at all; it also confirms that the court frames a remedy, normally by holding the promisor to the promise and subject to a proportionality cross-check against the detriment. Land Registration Act 2002, s 116 then makes the equity capable of binding successors in title. Because the son took the house as a gift, he is a volunteer and not a purchaser for value, so the protection given to purchasers by s 29 does not apply and the equity binds him without any entry on the register. Option D is the closest distractor because it reaches the same practical answer; it fails on the mechanism, since s 116 subjects the equity to the priority rules and does not make it overriding.",
+      "whyWrong": {
+        "A": "There is no contract to enforce. An agreement for an interest in land must be made in writing and signed by both parties, and expenditure in reliance on a gratuitous assurance does not supply the contract that the parties never made.",
+        "B": "Detriment is a condition of the equity but not a ceiling on the remedy. Guest and another v Guest treats the aim as remedying the unconscionability of repudiating the promise, so the court is not confined to reimbursing the GBP 22,000 spent on the garage.",
+        "D": "This reaches the right practical answer on a false premise. Section 116 of the Land Registration Act 2002 says an equity by estoppel is an interest capable of binding successors subject to the priority rules; it does not make the equity an overriding interest.",
+        "E": "A prescriptive easement needs use as of right throughout the prescriptive period, without force, secrecy or permission. The neighbour's use was by express permission and had lasted only eighteen months, so it was neither as of right nor for the prescriptive period of twenty years at common law."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk2-property-practice-0001",
       "verified": true,
       "stem": "Your firm acts for the buyer of a freehold house. Contracts were exchanged three weeks ago on the Standard Conditions of Sale (Fifth Edition, 2018 Revision), with a special condition varying the completion date. Completion was fixed by that special condition for a working day that has now passed. The buyer's mortgage funds have been delayed by the lender and the buyer did not pay the balance due on the completion date. The seller's solicitor telephones you and says she is sending a notice to complete today. You accept that the buyer is in default and that the seller is ready, able and willing to complete. The buyer asks you how long the notice will give them and what happens to the timetable once it is received. What is the best advice to give the buyer about their position under these conditions?",
@@ -1220,6 +1444,10 @@
         {
           "key": "D",
           "text": "The notice requires completion within ten working days, excluding the day the notice is given, and once it is served time is of the essence of the contract."
+        },
+        {
+          "key": "E",
+          "text": "The notice automatically terminates the contract if the buyer does not complete within ten working days, so the seller needs take no further step to rescind."
         }
       ],
       "answer": "D",
@@ -1260,7 +1488,7 @@
       "answer": "C",
       "reasoning": "Standard Condition 6.1.2 provides that if the money due on completion is received after 2.00pm, completion is treated, for the purposes only of conditions 6.3 and 7.2, as taking place on the next working day as a result of the buyer's default. Condition 6.1.3 disapplies that rule and treats the seller as in default where the buyer is held up by the seller's failure to vacate a sale with vacant possession. That cannot apply here because the flat is sold subject to an existing tenancy, so the late money is the buyer's default and completion is treated as taking place on Tuesday 3 March. Condition 6.3.2 fixes apportionment from completion date where the whole property is not sold with vacant possession. Condition 6.3.3 then assumes the seller owns the property until the end of the day from which apportionment is made, so the seller bears the whole of Monday and the buyer is charged from Tuesday, with condition 6.3.4 assuming sums accrue at an equal daily rate. Option A is the closest distractor: it reaches the right treated date but applies the vacant-possession rule and apportions from actual completion.",
       "whyWrong": {
-        "A": "The treated completion date is right, but condition 6.3.2 apportions from the date of actual completion only where the whole property is sold with vacant possession. This sale is subject to a tenancy, so apportionment runs from completion date under condition 6.3.3.",
+        "A": "The treated completion date is right, but condition 6.3.2 apportions from the date of actual completion only where the whole property is sold with vacant possession. This sale is subject to a tenancy, so apportionment runs from completion date under condition 6.3.2 instead.",
         "B": "This ignores condition 6.1.2, which treats money received after 2.00pm as received on the next working day for the purposes of the apportionment and late completion conditions. The treated date, not the clock time of payment, governs.",
         "D": "Condition 6.1.2 moves completion to the next working day, not to midnight of the original completion date, and outgoings are apportioned from completion date under condition 6.3.2, not from the date of the contract.",
         "E": "Exchange of contracts fixes the contractual completion date but does not fix the apportionment date. Condition 6.3.2 makes that completion date, which condition 6.1.2 moves to Tuesday 3 March."
@@ -1296,7 +1524,7 @@
       "answer": "A",
       "reasoning": "Condition 6.1.1 makes completion due twenty working days after the date of the contract and provides that time is not of the essence unless a notice to complete is served. Condition 6.8.1 allows a party who is ready, able and willing to complete to serve such a notice after the completion date, and condition 6.8.2 gives the buyer ten working days after service, excluding the day on which the notice is given, and makes time of the essence. Counting from Tuesday 10 November 2026 and excluding weekends, the days are 10, 11, 12, 13, 16, 17, 18, 19, 20 and 23 November, so the notice expires on 23 November 2026. If the buyer still fails to comply, condition 7.4.2 allows the seller to rescind the contract, and on rescission the deposit is forfeited and kept. Option C is the closest distractor: it gives the right date and the right effect on time, but understates the seller's remedy, which includes rescission and forfeiture, not damages alone.",
       "whyWrong": {
-        "B": "Ten working days excluding the day of service runs to 23 November 2026, not 20 November; time becomes of the essence at the end of the notice period, not on service.",
+        "B": "Ten working days excluding the day of service runs to 23 November 2026, not 20 November; time becomes of the essence on service of the notice under condition 6.8.2, not only at its expiry.",
         "C": "The date is right, but condition 7.4.2 permits rescission and forfeiture of the deposit once the buyer fails to comply; the seller is not confined to damages.",
         "D": "Twenty working days is the period for completion under condition 6.1.1, not the period of a notice to complete, which is ten working days under condition 6.8.2.",
         "E": "Rescission for failure to complete is the seller's remedy for the buyer's default; the buyer cannot rescind and recover the deposit where the buyer is the party in default."
@@ -1310,7 +1538,7 @@
       "options": [
         {
           "key": "A",
-          "text": "The return must be filed and the tax paid by 29 January 2027; a return filed late attracts a 100 pound penalty if filed within three months of the filing date and 200 pounds thereafter, with interest on unpaid tax."
+          "text": "The return must be filed and tax paid by 29 January 2027; a late return attracts a 100 pound penalty within three months and 200 pounds thereafter."
         },
         {
           "key": "B",
@@ -1395,6 +1623,10 @@
         {
           "key": "D",
           "text": "Both sums may be paid into the firm's business account because the firm holds no other client money, so the requirement to keep client money separate from the firm's own money does not yet apply."
+        },
+        {
+          "key": "E",
+          "text": "The 3,000 pounds advance may be kept in the office account because rule 2.1(d) treats pre-bill fees as client money only after a bill is delivered, and the brother's stakeholder money may be held in the business account as third-party money."
         }
       ],
       "answer": "C",
@@ -1493,7 +1725,7 @@
         },
         {
           "key": "C",
-          "text": "The Land Registry fee was an agency disbursement carrying no output VAT and no input VAT recovery, the search pack formed part of the firm's own supply so it was recharged with £50 output VAT, and the transfer was £1,740 because the £300 fee had already been paid from the client account."
+          "text": "The Land Registry fee was an agency disbursement carrying no output VAT; the search pack was part of the firm's own supply and was recharged with £50 output VAT; the transfer was £1,740."
         },
         {
           "key": "D",
@@ -1521,7 +1753,7 @@
       "options": [
         {
           "key": "A",
-          "text": "The firm breached rules 2.3 and 4.1 while the money was in the business account, discharged rule 6.1 by correcting the breach promptly upon discovery, and must account for a fair sum of interest, which under the written policy agreed with informed consent under rule 7.2 is £49.32."
+          "text": "The firm breached rules 2.3 and 4.1 while the money was in the business account, corrected the breach under rule 6.1 upon discovery, and must account for £49.32 interest under the written policy agreed with informed consent under rule 7.2."
         },
         {
           "key": "B",
@@ -1605,7 +1837,7 @@
         },
         {
           "key": "D",
-          "text": "The bookkeeping was wrong: this was a mixed payment, and the firm had to allocate the 2,500 pounds to the client account and the 3,500 pounds to the business account promptly, recording each on the correct side of the ledger."
+          "text": "The bookkeeping was wrong: this was a mixed payment, and the firm had to allocate 2,500 pounds to the client account and 3,500 pounds to the business account promptly, recording each on the correct side."
         },
         {
           "key": "E",
@@ -1714,6 +1946,10 @@
         {
           "key": "D",
           "text": "The trust is valid because the residue is a known and certain figure, and the court will fix the amount by supplying a reasonable proportion."
+        },
+        {
+          "key": "E",
+          "text": "The trust is valid because Palmer v Simmonds holds that words of 'full confidence' always create a binding trust whenever the subject matter is known in amount."
         }
       ],
       "answer": "B",
@@ -1817,6 +2053,10 @@
         {
           "key": "D",
           "text": "The will is invalid because the witnesses must have signed before the testator, so that the testator's signature can be made in their presence and in attestation of a document they have already signed."
+        },
+        {
+          "key": "E",
+          "text": "The will is invalid because a trainee solicitor cannot act as a witness to a will under the Wills Act 1837."
         }
       ],
       "answer": "B",

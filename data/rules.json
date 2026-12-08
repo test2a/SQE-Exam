@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:30:57.910Z",
+  "generatedAt": "2026-12-08T07:56:18.718Z",
   "counts": {
     "accepted": 16,
     "pending": 5
@@ -154,7 +154,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T06:31:00.000Z",
-      "ageDays": -1,
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -244,7 +244,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T07:51:22.000Z",
-      "ageDays": 3,
+      "ageDays": 4,
       "deniedBy": [],
       "confirmations": [
         {
@@ -499,7 +499,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T06:31:00.000Z",
-      "ageDays": -1,
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -893,15 +893,15 @@
         "flk2-property-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 4,
-      "independentCount": 3,
-      "citingCount": 3,
+      "reviewerCount": 5,
+      "independentCount": 4,
+      "citingCount": 4,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T06:30:02.000Z",
+      "lastConfirmedAt": "2026-12-08T07:25:15.000Z",
       "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
@@ -955,6 +955,17 @@
           "citedAuthority": true,
           "checkedAt": "2026-12-08T06:30:02.000Z",
           "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-120",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T07:25:15.000Z",
+          "source": "review"
         }
       ]
     },
@@ -980,15 +991,15 @@
         "flk2-property-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 4,
-      "independentCount": 3,
-      "citingCount": 3,
+      "reviewerCount": 5,
+      "independentCount": 4,
+      "citingCount": 4,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T06:30:02.000Z",
+      "lastConfirmedAt": "2026-12-08T07:25:15.000Z",
       "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
@@ -1041,6 +1052,17 @@
           "questionId": "flk2-property-practice-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-08T06:30:02.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-120",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T07:25:15.000Z",
           "source": "review"
         }
       ]
@@ -1283,7 +1305,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T07:51:22.000Z",
-      "ageDays": 3,
+      "ageDays": 4,
       "deniedBy": [],
       "confirmations": [
         {

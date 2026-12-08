@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0001",
+  "revision": 3,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-125",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent decision from stem before key: C. Opened SRA Accounts Rules page (title SRA Accounts Rules, current version in effect 25 November 2019) and confirmed rr2.1(a),(b),(d): relating to regulated services to client, on behalf of third party such as money held as stakeholder, and fees/unpaid disbursements held/received prior to delivery of bill. 3000 advance for future costs and court fee firm liable for is r2.1(d); 175 stakeholder sum is r2.1(b). r2.2 exemption applies only where only client money held/received falls within r2.1(d) plus r2.2(a)-(b); gateway fails due to r2.1(b) money, so exemption unavailable. r2.3 requires prompt payment into client account unless r2.3(c) alternative agreed in writing; none on facts; r3.1/r4.1 consistent. A wrong: extends r2.2 despite gateway failure. B wrong: both sums expressly client money. D wrong: holding no other client money does not displace r2.3/r4.1. E wrong: reverses r2.1(d) (before bill) and treats stakeholder money as business-account money. Reasoning covers E premises though whyWrong.E missing (warning only). q:figures passed, 3000/175 accounted for. Law current at 2026-12-03 and today. FLK2 solicitors-accounts/client-money-and-third-party-money in taxonomy.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-08T07:57:02.000Z"
+}

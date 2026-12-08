@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-land-law-0004",
+  "revision": 1,
+  "reviewer": "agent:opencode/subq-savant-1.4-free:verifier-124",
+  "model": "opencode/subq-savant-1.4-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently B before reading the key. Opened via r.jina.ai: Law of Property Act 1925 s 1 (title Legal estates and equitable interests; up to date with changes in force on or before 07 December 2026), s 2 (Conveyances overreaching certain equitable interests and powers) and s 27 (Purchaser not to be concerned with the trusts of the proceeds of sale which are to be paid to two or more trustees or to a trust corporation; up to date on or before 05 December 2026). Section 1(1) limits legal estates to fee simple absolute in possession and term of years absolute; s 1(3) makes the mother's beneficial interest equitable. Section 2(1)(ii) overreaches where trustees of land convey and the s 27 capital-money requirements are met, and s 2(1) applies whether or not the purchaser has notice. Section 27(2) permits payment to a trust corporation alone; the stem states the sole trustee company is a trust corporation and the buyer paid the full independently valued price, so the mother's interest moved to the proceeds and does not bind the buyer. A is wrong: registration as sole proprietor does not make a trustee the beneficial owner nor itself destroy beneficial interests. C is wrong: s 27 looks to payment to two trustees or a trust corporation, not to the beneficiary. D is wrong: a beneficial interest under a trust of land is an interest in land until overreached (s 2(1A)), not proceeds-only from the outset. E is wrong: overreaching is independent of register protection and operates despite no notice, so the buyer's ignorance does not make protection decisive. No amendments after lawAsOf 2026-12-03 change the answer. Taxonomy FLK2 land-law/estates-and-interests matches the spec. No figures in the options, so no arithmetic to recompute.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/1",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/2",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/27"
+  ],
+  "checkedAt": "2026-12-08T07:56:58.000Z"
+}

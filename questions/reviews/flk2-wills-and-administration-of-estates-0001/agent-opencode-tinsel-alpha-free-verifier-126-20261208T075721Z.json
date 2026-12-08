@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0001",
+  "revision": 2,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-126",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B from the stem by applying s 9 before comparing with the key. Opened Wills Act 1837 s 9 via https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1837/26/section/9 (title confirmed: Wills Act 1837, s 9 Signing and attestation of wills, latest revised text, no known outstanding effects) and Administration of Justice Act 1982 s 17 via the same proxy (title confirmed; it substituted the present s 9). I also read the accepted s 9 rule in the rules register for wills-and-administration-of-estates. Section 9(1)(a)-(d) requires writing and testator signature, apparent intention to give effect, signature made or acknowledged in the presence of two or more witnesses present at the same time, and each witness attesting/signing or acknowledging in the testator's presence (but not necessarily any other witness), and states expressly that no form of attestation shall be necessary. The facts satisfy each limb: she knows and approves the contents, signs her full name, both witnesses remain present throughout and watch her sign, then sign in her presence. A is wrong because a missing attestation clause is not required by s 9 and is evidential only. C is wrong because s 9(1)(d) requires the testator's presence, not necessarily the other witness's. D is wrong because it reverses the statutory sequence. E is wrong because s 9 imposes no bar on a trainee solicitor acting as witness and no disqualifying beneficiary fact is stated; the question file omits whyWrong.E (validator warning only), but E is demonstrably wrong on the s 9 text opened and the stated reasoning for B is sound. The s 9(2) videoconference window (31 January 2020 to 31 January 2024) is expired and irrelevant to this physical-presence execution; no later amendment changes the answer at lawAsOf 2026-12-03 or today. Taxonomy FLK2 wills-and-administration-of-estates / will-validity-and-formalities matches. npm run q:figures -- --id flk2-wills-and-administration-of-estates-0001 passed (0 figures).",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1837/26/section/9",
+    "https://www.legislation.gov.uk/ukpga/1982/53/section/17"
+  ],
+  "checkedAt": "2026-12-08T07:57:21.000Z"
+}

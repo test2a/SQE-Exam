@@ -1,7 +1,7 @@
 {
-  "bankVersion": "f768834fd7e7",
-  "generatedAt": "2026-12-08T05:55:24.524Z",
-  "lastVerifiedAt": "2026-12-08T05:55:24.524Z",
+  "bankVersion": "8cd4d8878e1d",
+  "generatedAt": "2026-12-08T07:59:08.668Z",
+  "lastVerifiedAt": "2026-12-08T07:59:08.668Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -878,7 +878,7 @@
     {
       "schemaVersion": 1,
       "id": "flk1-contract-0005",
-      "revision": 1,
+      "revision": 3,
       "flk": "FLK1",
       "subject": "contract",
       "topics": [
@@ -908,7 +908,7 @@
         }
       ],
       "answer": "E",
-      "reasoning": "Clause 12 is incorporated. It sits on the reverse of an order form that Halewood's buyer signed, and a signed contractual document incorporates the terms it refers to whether or not the signer has read them; four earlier orders on the same terms confirm the course of dealing, so no separate notice was needed. Enforceability is then governed by the Unfair Contract Terms Act 1977, because both parties contract in the course of business. Section 2(1) makes an exclusion of liability for death or personal injury caused by negligence void outright, but nobody was injured here, so that absolute prohibition does not apply. Damage to the machine and the lost profit are other loss or damage, which s 2(2) permits to be excluded only so far as the term satisfies the requirement of reasonableness. Breach of the implied term as to quality is treated the same way by s 6(1A), and because Precision deals on its written standard terms s 3(2)(a) also allows exclusion of liability for its own breach only so far as reasonable. Reasonableness is the s 11(1) test of what was fair and reasonable having regard to the circumstances known to or in the contemplation of the parties when the contract was made, and s 11(5) places the burden of proving it on Precision. Option B is the closest, because the Act does strike down some exclusions outright, but s 2(1) is confined to death and personal injury and s 6(1) to the title obligation, neither of which arises on these facts.",
+      "reasoning": "Clause 12 is incorporated. It sits on the reverse of an order form that Halewood's buyer signed, and a signed contractual document incorporates the terms it refers to whether or not the signer has read them; four earlier orders on the same terms confirm the course of dealing, so no separate notice was needed. Enforceability is then governed by the Unfair Contract Terms Act 1977, because both parties contract in the course of business. Section 2(1) makes an exclusion of liability for death or personal injury caused by negligence void outright, but nobody was injured here, so that absolute prohibition does not apply. Damage to the machine and the lost profit are other loss or damage, which s 2(2) permits to be excluded only so far as the term satisfies the requirement of reasonableness. Breach of the implied term as to quality is treated the same way by s 6(1A), which covers the sale-of-goods terms as to description, quality and sample and applies here because s 6(5) excludes consumer contracts, and because Precision deals on its written standard terms s 3(2)(a) also allows exclusion of liability for its own breach only so far as reasonable. Reasonableness is the s 11(1) test of what was fair and reasonable having regard to the circumstances known to or in the contemplation of the parties when the contract was made, and s 11(5) places the burden of proving it on Precision. Option B is the closest, because the Act does strike down some exclusions outright, but s 2(1) is confined to death and personal injury and s 6(1) to the title obligation, neither of which arises on these facts.",
       "whyWrong": {
         "A": "A signed order form incorporates the terms it refers to whether or not the signer read them, and the four earlier orders on the same terms confirm the course of dealing, so the absence of a warning is not fatal.",
         "B": "Only an exclusion of liability for death or personal injury caused by negligence is void outright, under s 2(1). Damage to property and lost profit fall under s 2(2) and s 6(1A), where the test is reasonableness, not voidness.",
@@ -948,17 +948,17 @@
       "status": "verified",
       "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-21",
       "createdAt": "2026-12-08T04:28:26.000Z",
-      "verifiedAt": "2026-12-08T05:55:24.503Z",
       "verification": {
         "approvals": 2,
         "reviewers": [
-          "agent:opencode/flint-40b-free:verifier-102",
-          "agent:opencode/hy4-flash-free:verifier-99"
+          "agent:opencode/tinsel-alpha-free:verifier-122",
+          "agent:bharatcode/glm-5.3-flash:verifier-120"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T05:55:00.000Z",
+        "lawCheckedAt": "2026-12-08T07:49:20.000Z",
         "disputesResolved": 0
-      }
+      },
+      "verifiedAt": "2026-12-08T07:50:13.763Z"
     },
     {
       "schemaVersion": 1,
@@ -1614,13 +1614,15 @@
       "createdAt": "2026-12-08T04:28:26.000Z",
       "verifiedAt": "2026-12-08T05:55:24.524Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 4,
         "reviewers": [
+          "agent:opencode/flint-40b-free:verifier-97",
+          "agent:opencode/flint-40b-free:verifier-94",
           "agent:opencode/flint-40b-free:verifier-102",
           "agent:opencode/hy4-flash-free:verifier-99"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T05:55:05.000Z",
+        "lawCheckedAt": "2026-12-08T06:06:30Z",
         "disputesResolved": 0
       }
     },
@@ -1880,20 +1882,22 @@
       "createdAt": "2026-12-08T04:28:26.000Z",
       "verifiedAt": "2026-12-08T05:50:27.356Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 4,
         "reviewers": [
+          "agent:opencode/flint-40b-free:verifier-97",
+          "agent:opencode/flint-40b-free:verifier-94",
           "agent:opencode/tinsel-alpha-free:verifier-103",
           "agent:opencode/hy4-flash-free:verifier-99"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T05:50:30.000Z",
+        "lawCheckedAt": "2026-12-08T06:05:40Z",
         "disputesResolved": 0
       }
     },
     {
       "schemaVersion": 1,
       "id": "flk2-criminal-law-and-practice-0001",
-      "revision": 1,
+      "revision": 2,
       "flk": "FLK2",
       "subject": "criminal-law-and-practice",
       "topics": [
@@ -1916,6 +1920,10 @@
         {
           "key": "D",
           "text": "He can be convicted of murder because an intention to kill or to cause really serious bodily harm may be found from his appreciation of virtual certainty."
+        },
+        {
+          "key": "E",
+          "text": "He can be convicted of murder only if the prosecution prove beyond reasonable doubt that he actually desired the rival's death, because foresight of virtual certainty is merely evidence of intention and can never itself amount to intention."
         }
       ],
       "answer": "D",
@@ -1948,19 +1956,17 @@
       "status": "verified",
       "createdBy": "agent:bharatcode/glm-5.3-flash:author-2",
       "createdAt": "2026-12-03T06:01:15.482Z",
-      "verifiedAt": "2026-12-03T09:22:45.803Z",
+      "verifiedAt": "2026-12-08T07:59:08.662Z",
       "verification": {
-        "approvals": 4,
+        "approvals": 2,
         "reviewers": [
-          "agent:bharatcode/glm-5.3-flash:verifier-6",
-          "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
-          "agent:bharatcode/glm-5.3-flash:verifier-1"
+          "agent:opencode/tinsel-alpha-free:verifier-125",
+          "agent:opencode/tinsel-alpha-free:verifier-109"
         ],
-        "crossModelApprovals": null,
-        "lawCheckedAt": "2026-12-03T12:05:00.000Z",
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T07:57:01.000Z",
         "disputesResolved": 0
-      },
-      "optionsStandard": 4
+      }
     },
     {
       "schemaVersion": 1,
@@ -2383,7 +2389,7 @@
     {
       "schemaVersion": 1,
       "id": "flk2-land-law-0001",
-      "revision": 1,
+      "revision": 2,
       "flk": "FLK2",
       "subject": "land-law",
       "topics": [
@@ -2406,6 +2412,10 @@
         {
           "key": "D",
           "text": "She can sever the joint tenancy by simply making a will leaving her interest to her daughter, because doing so takes her share out of the joint tenancy at once."
+        },
+        {
+          "key": "E",
+          "text": "The sister cannot sever at all because the registered title shows them as joint proprietors, and registration is conclusive on the nature of the beneficial interest."
         }
       ],
       "answer": "C",
@@ -2440,17 +2450,14 @@
       "createdAt": "2026-12-03T06:01:15.482Z",
       "verifiedAt": "2026-12-03T09:22:45.808Z",
       "verification": {
-        "approvals": 4,
+        "approvals": 2,
         "reviewers": [
-          "agent:bharatcode/glm-5.3-flash:verifier-6",
-          "agent:bharatcode/deepseek-v4.1-flash:verifier-1",
-          "agent:bharatcode/glm-5.3-flash:verifier-1"
+          "agent:opencode/tinsel-alpha-free:verifier-110"
         ],
-        "crossModelApprovals": null,
-        "lawCheckedAt": "2026-12-03T12:05:00.000Z",
+        "crossModelApprovals": false,
+        "lawCheckedAt": "2026-12-08T06:30:02.000Z",
         "disputesResolved": 0
-      },
-      "optionsStandard": 4
+      }
     },
     {
       "schemaVersion": 1,
@@ -2625,8 +2632,248 @@
     },
     {
       "schemaVersion": 1,
-      "id": "flk2-property-practice-0001",
+      "id": "flk2-land-law-0004",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "estates-and-interests"
+      ],
+      "stem": "A mother paid half the purchase price of a house bought for her daughter to live in while she studied. The transfer was made to a trustee company, which was registered as sole proprietor. The trustee company is a trust corporation and the transfer declared that it held the house on trust for the mother and the daughter in equal shares. The daughter has now finished her studies, the trustee company has transferred the house for its full value to a buyer, and the buyer is registered as proprietor. The buyer paid a price fixed by an independent valuation. The mother has received nothing from the proceeds and the trustee company has gone into liquidation. She asks whether she still has an interest in the house that binds the buyer. What is the best advice on her position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She has lost any interest because the trustee company's registration as sole proprietor made it the absolute owner, and its transfer to the buyer destroyed all beneficial interests."
+        },
+        {
+          "key": "B",
+          "text": "Her interest was overreached by the transfer, because a sale by trustees of land overreaches a beneficial interest so long as the capital money is paid to the trustees of land."
+        },
+        {
+          "key": "C",
+          "text": "Her interest was not overreached because no capital money was paid to her, so it binds the buyer, who must account to her for her share of the price."
+        },
+        {
+          "key": "D",
+          "text": "She has lost any interest because her interest lay only in the proceeds of sale from the moment of the original purchase, so there was never an interest in land to overreach."
+        },
+        {
+          "key": "E",
+          "text": "Her interest binds the buyer only if her contribution was protected on the register by a notice or a restriction at the time of the transfer, as the buyer admits knowing nothing of it."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Under Law of Property Act 1925, s 1, the only legal estates are the fee simple absolute in possession and the term of years absolute; every other interest, including a beneficial interest under a trust, takes effect in equity under s 1(3). That equitable interest is capable of being overreached, and Law of Property Act 1925, s 2(1)(ii) does so where the conveyance is made by trustees of land and the requirements of s 27 about payment of capital money are met. Section 27(2) requires the capital money to be paid to at least two trustees or a trust corporation. The trustee company was the sole trustee, but the stem states that it is a trust corporation, so payment of the whole price to it satisfied s 27(2). The consideration was the full value fixed by an independent valuation, so this was a sale rather than an exchange of the interest for another interest in the same land, and the interest was overreached. It survives only against the proceeds, now in the hands of a company in liquidation, and does not bind the buyer. Option C is the closest distractor: non-payment to the beneficiary is irrelevant, because s 27 looks to payment to the trustees, not to the person entitled behind the trust.",
+      "whyWrong": {
+        "A": "Registration as sole proprietor does not make a trustee the beneficial owner, and it does not destroy beneficial interests. The statutory mechanism that detaches a beneficial interest from the land on a sale is overreaching under Law of Property Act 1925, s 2, not the registration itself.",
+        "C": "Section 27(2) requires the capital money to be paid to at least two trustees or a trust corporation, not to the beneficiary. Payment to the trust corporation satisfied the statute, so the interest was overreached and her remedy is against the proceeds held by the trustee company.",
+        "D": "A beneficial interest under a trust of land is an interest in land, not merely an interest in the proceeds, until the land is sold. Section 2(1A) of the Law of Property Act 1925 confirms that such an interest is overreached by a conveyance, which shows an interest exists to be overreached.",
+        "E": "Protection on the register protects a minor interest against a registered disposition for value under the Land Registration Act 2002, s 29. It has nothing to do with overreaching, which operates under Law of Property Act 1925, s 2 even where the purchaser has notice."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 2(1)(ii)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/2/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 4",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/4"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Land Law — estates and interests in land: legal estates, equitable interests and overreaching",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-24",
+      "createdAt": "2026-12-08T06:05:00.000Z",
+      "verifiedAt": "2026-12-08T07:57:57.202Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:opencode/subq-savant-1.4-free:verifier-124",
+          "agent:opencode/tinsel-alpha-free:verifier-112"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T07:56:58.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-land-law-0005",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "freehold-covenants"
+      ],
+      "stem": "In 2009 the owner of a large plot obtained planning permission for housing and divided the plot into two parts. By a transfer of the northern part, made by deed and registered, she conveyed it to a buyer, who undertook for himself and his successors in title to keep that part open and free of any building other than a single house. She retained the southern part in the same transfer and has since sold it. The purchaser of the southern part, now registered as proprietor, wants to stop a second house being built on the northern part and relies on the covenant. She never took an express assignment of the benefit of that covenant. What is the best advice on whether the purchaser of the southern part can enforce it?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She can enforce it, because Law of Property Act 1925 s 56 lets anyone take the benefit of a covenant although not named as a party to the deed."
+        },
+        {
+          "key": "B",
+          "text": "She can enforce it, because the benefit of every covenant made after 1925 is annexed to whatever land the covenantee happened to own when the covenant was made."
+        },
+        {
+          "key": "C",
+          "text": "She can enforce it, because she is a successor in title of the original covenantee and no express assignment is needed to carry the benefit of a covenant over to her."
+        },
+        {
+          "key": "D",
+          "text": "She cannot enforce it, because the burden of a positive covenant does not run with freehold land, and a covenant against building is treated as positive."
+        },
+        {
+          "key": "E",
+          "text": "She cannot enforce it unless the benefit was annexed to the southern part when the transfer was made, as she holds no express assignment."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "The covenant is restrictive, since it limits the user of the northern part, so the burden of it may run with that land in equity under Tulk v Moxhay (1848) 2 Ph 774. For this purchaser to enforce it she must show that the benefit has reached her. She is not the original covenantee and she holds no express assignment, so the benefit must have been annexed to the southern part when the covenant was made. Law of Property Act 1925, s 78 deems such a covenant to be made with the covenantee's successors in title, and 89 Holland Park (Management) Ltd v Hicks confirms annexation is readily inferred where the land intended to be benefited is identified and the covenant touches and concerns it. But Crest Nicholson Residential (South) Ltd v McAllister holds that s 78 is subject to the qualification implicit in the words the land of the covenantee intended to be benefited, so annexation is not automatic. The stated facts say nothing about annexation, so her right to sue rests on it and cannot be assumed. Option A is the closest distractor: Law of Property Act 1925, s 56 lets a non-party take an immediate benefit, but PW & Co v Milton Gate Investments Ltd rejects its use to give a successor in title a right to enforce a covenant, so it does not supply what this purchaser lacks.",
+      "whyWrong": {
+        "A": "Section 56 allows a person identifiable and in existence at the date of the deed but not a party to take an immediate benefit under it. PW & Co v Milton Gate Investments Ltd treats reliance on it by a later successor in title as inconsistent with that limited scope.",
+        "B": "Section 78 of the Law of Property Act 1925 makes annexation readily inferred where the land intended to be benefited is ascertainable, but it does not annex the benefit to whatever land the covenantee happened to own. Crest Nicholson Residential (South) Ltd v McAllister grounds that limit in the words the land of the covenantee intended to be benefited.",
+        "C": "A successor in title to the original covenantee may take the benefit, but only where it was annexed to the land or expressly assigned to the successor. Succession alone does not carry the benefit, so this option states the law too broadly.",
+        "D": "A covenant not to build, or to keep land free of building, restricts the use of land and is negative in substance. The burden of such a covenant can run in equity under Tulk v Moxhay, so the positive-covenant objection does not defeat the claim."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 78",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/78"
+        },
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 56",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/56"
+        },
+        {
+          "type": "case",
+          "cite": "89 Holland Park (Management) Ltd v Hicks [2013] EWHC 391 (Ch)",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/391"
+        },
+        {
+          "type": "case",
+          "cite": "Crest Nicholson Residential (South) Ltd v McAllister [2004] EWCA Civ 410",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/410"
+        },
+        {
+          "type": "case",
+          "cite": "PW & Co v Milton Gate Investments Ltd [2003] EWHC 1994 (Ch)",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2003/1994"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Land Law — freehold covenants: transmission of the benefit of a restrictive covenant",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-24",
+      "createdAt": "2026-12-08T06:10:00.000Z",
+      "verifiedAt": "2026-12-08T07:57:57.220Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:opencode/tinsel-alpha-free:verifier-126",
+          "agent:opencode/tinsel-alpha-free:verifier-113"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T07:57:22.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-land-law-0006",
       "revision": 2,
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "proprietary-estoppel"
+      ],
+      "stem": "A homeowner told his neighbour that he would grant him a right of way over the driveway at the back of the house, because the neighbour's own access was awkward. He repeated the assurance when the neighbour said he was thinking of building a garage. In reliance on it, the neighbour built a garage opening onto the driveway, at a cost of GBP 22,000, and has used the driveway since it was built eighteen months ago. The homeowner has now transferred the house to his son as a gift. The son knew of the arrangement, is registered as proprietor, and has locked a gate across the driveway. The neighbour has no deed, no written agreement and no entry in the register of title. What is the best claim for the neighbour to pursue against the son?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A claim in contract for the price of the garage, because the homeowner's assurance was supported by the neighbour's expenditure and so became a binding collateral contract."
+        },
+        {
+          "key": "B",
+          "text": "A claim in proprietary estoppel, but limited to the money he spent on the garage, because equity ties his recovery to the detriment he can prove."
+        },
+        {
+          "key": "C",
+          "text": "A claim in proprietary estoppel, because the three elements are made out and, the son being a volunteer, no entry on the register is needed to protect his equity."
+        },
+        {
+          "key": "D",
+          "text": "A claim in proprietary estoppel, because registration of an equity by estoppel under the 2002 Act makes it an overriding interest that binds any registered proprietor."
+        },
+        {
+          "key": "E",
+          "text": "A claim for a prescriptive easement, because his continuous use of the driveway since the garage was built has matured into a legal right."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Proprietary estoppel requires an assurance made to the claimant, reliance on it by the claimant and detriment to the claimant in consequence of that reasonable reliance, as Lord Walker put it in Thorner v Major at paragraph 29 and as the court restated in Wills & Anor v Sowray at paragraph 64. The homeowner's repeated statement that he would grant a right of way is an assurance clear enough when read in the context of two neighbours discussing the neighbour's access, which is what Thorner at paragraph 56 requires. The neighbour relied on it by building a garage opening onto the driveway, and a cost of GBP 22,000 is a substantial detriment. Guest and another v Guest confirms that the reliance detriment is what makes the assurance irrevocable and that, without it, there is no equity at all; it also confirms that the court frames a remedy, normally by holding the promisor to the promise and subject to a proportionality cross-check against the detriment. Land Registration Act 2002, s 116 then makes the equity capable of binding successors in title. Because the son took the house as a gift, he is a volunteer and not a purchaser for value, so the protection given to purchasers by s 29 does not apply and the equity binds him without any entry on the register. Option D is the closest distractor because it reaches the same practical answer; it fails on the mechanism, since s 116 subjects the equity to the priority rules and does not make it overriding.",
+      "whyWrong": {
+        "A": "There is no contract to enforce. An agreement for an interest in land must be made in writing and signed by both parties, and expenditure in reliance on a gratuitous assurance does not supply the contract that the parties never made.",
+        "B": "Detriment is a condition of the equity but not a ceiling on the remedy. Guest and another v Guest treats the aim as remedying the unconscionability of repudiating the promise, so the court is not confined to reimbursing the GBP 22,000 spent on the garage.",
+        "D": "This reaches the right practical answer on a false premise. Section 116 of the Land Registration Act 2002 says an equity by estoppel is an interest capable of binding successors subject to the priority rules; it does not make the equity an overriding interest.",
+        "E": "A prescriptive easement needs use as of right throughout the prescriptive period, without force, secrecy or permission. The neighbour's use was by express permission and had lasted only eighteen months, so it was neither as of right nor for the prescriptive period of twenty years at common law."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 116",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/116"
+        },
+        {
+          "type": "case",
+          "cite": "Guest and another v Guest [2022] UKSC 27",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2022/27"
+        },
+        {
+          "type": "case",
+          "cite": "Thorner v Major [2009] 1 WLR 776 (Court of Appeal decision [2008] EWCA Civ 732 at the cited URL)",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2008/732"
+        },
+        {
+          "type": "case",
+          "cite": "Wills & Anor v Sowray [2020] EWHC 939 (Ch)",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2020/939"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Land Law — proprietary estoppel: elements and remedy",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-24",
+      "createdAt": "2026-12-08T06:15:00.000Z",
+      "verifiedAt": "2026-12-08T07:57:57.232Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:opencode/tinsel-alpha-free:verifier-125",
+          "agent:opencode/tinsel-alpha-free:verifier-122"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T07:57:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0001",
+      "revision": 3,
       "flk": "FLK2",
       "subject": "property-practice",
       "topics": [
@@ -2649,6 +2896,10 @@
         {
           "key": "D",
           "text": "The notice requires completion within ten working days, excluding the day the notice is given, and once it is served time is of the essence of the contract."
+        },
+        {
+          "key": "E",
+          "text": "The notice automatically terminates the contract if the buyer does not complete within ten working days, so the seller needs take no further step to rescind."
         }
       ],
       "answer": "D",
@@ -2676,16 +2927,15 @@
       "status": "verified",
       "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
       "createdAt": "2026-12-03T06:00:34.000Z",
-      "optionsStandard": 4,
-      "verifiedAt": "2026-12-08T04:29:41.040Z",
+      "verifiedAt": "2026-12-08T07:50:13.775Z",
       "verification": {
         "approvals": 2,
         "reviewers": [
-          "agent:bharatcode/glm-5.3-flash:verifier-90",
-          "agent:bharatcode/glm-5.3-flash:verifier-88"
+          "agent:bharatcode/glm-5.3-flash:verifier-120",
+          "agent:opencode/tinsel-alpha-free:verifier-110"
         ],
-        "crossModelApprovals": null,
-        "lawCheckedAt": "2026-12-08T04:24:44.000Z",
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T07:25:15.000Z",
         "disputesResolved": 1
       }
     },
@@ -2724,7 +2974,7 @@
       "answer": "C",
       "reasoning": "Standard Condition 6.1.2 provides that if the money due on completion is received after 2.00pm, completion is treated, for the purposes only of conditions 6.3 and 7.2, as taking place on the next working day as a result of the buyer's default. Condition 6.1.3 disapplies that rule and treats the seller as in default where the buyer is held up by the seller's failure to vacate a sale with vacant possession. That cannot apply here because the flat is sold subject to an existing tenancy, so the late money is the buyer's default and completion is treated as taking place on Tuesday 3 March. Condition 6.3.2 fixes apportionment from completion date where the whole property is not sold with vacant possession. Condition 6.3.3 then assumes the seller owns the property until the end of the day from which apportionment is made, so the seller bears the whole of Monday and the buyer is charged from Tuesday, with condition 6.3.4 assuming sums accrue at an equal daily rate. Option A is the closest distractor: it reaches the right treated date but applies the vacant-possession rule and apportions from actual completion.",
       "whyWrong": {
-        "A": "The treated completion date is right, but condition 6.3.2 apportions from the date of actual completion only where the whole property is sold with vacant possession. This sale is subject to a tenancy, so apportionment runs from completion date under condition 6.3.3.",
+        "A": "The treated completion date is right, but condition 6.3.2 apportions from the date of actual completion only where the whole property is sold with vacant possession. This sale is subject to a tenancy, so apportionment runs from completion date under condition 6.3.2 instead.",
         "B": "This ignores condition 6.1.2, which treats money received after 2.00pm as received on the next working day for the purposes of the apportionment and late completion conditions. The treated date, not the clock time of payment, governs.",
         "D": "Condition 6.1.2 moves completion to the next working day, not to midnight of the original completion date, and outgoings are apportioned from completion date under condition 6.3.2, not from the date of the contract.",
         "E": "Exchange of contracts fixes the contractual completion date but does not fix the apportionment date. Condition 6.3.2 makes that completion date, which condition 6.1.2 moves to Tuesday 3 March."
@@ -2795,7 +3045,7 @@
       "answer": "A",
       "reasoning": "Condition 6.1.1 makes completion due twenty working days after the date of the contract and provides that time is not of the essence unless a notice to complete is served. Condition 6.8.1 allows a party who is ready, able and willing to complete to serve such a notice after the completion date, and condition 6.8.2 gives the buyer ten working days after service, excluding the day on which the notice is given, and makes time of the essence. Counting from Tuesday 10 November 2026 and excluding weekends, the days are 10, 11, 12, 13, 16, 17, 18, 19, 20 and 23 November, so the notice expires on 23 November 2026. If the buyer still fails to comply, condition 7.4.2 allows the seller to rescind the contract, and on rescission the deposit is forfeited and kept. Option C is the closest distractor: it gives the right date and the right effect on time, but understates the seller's remedy, which includes rescission and forfeiture, not damages alone.",
       "whyWrong": {
-        "B": "Ten working days excluding the day of service runs to 23 November 2026, not 20 November; time becomes of the essence at the end of the notice period, not on service.",
+        "B": "Ten working days excluding the day of service runs to 23 November 2026, not 20 November; time becomes of the essence on service of the notice under condition 6.8.2, not only at its expiry.",
         "C": "The date is right, but condition 7.4.2 permits rescission and forfeiture of the deposit once the buyer fails to comply; the seller is not confined to damages.",
         "D": "Twenty working days is the period for completion under condition 6.1.1, not the period of a notice to complete, which is ten working days under condition 6.8.2.",
         "E": "Rescission for failure to complete is the seller's remedy for the buyer's default; the buyer cannot rescind and recover the deposit where the buyer is the party in default."
@@ -2838,7 +3088,7 @@
       "options": [
         {
           "key": "A",
-          "text": "The return must be filed and the tax paid by 29 January 2027; a return filed late attracts a 100 pound penalty if filed within three months of the filing date and 200 pounds thereafter, with interest on unpaid tax."
+          "text": "The return must be filed and tax paid by 29 January 2027; a late return attracts a 100 pound penalty within three months and 200 pounds thereafter."
         },
         {
           "key": "B",
@@ -2965,20 +3215,21 @@
       "createdAt": "2026-12-07T10:24:00.000Z",
       "verifiedAt": "2026-12-08T05:50:27.412Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:opencode/flint-40b-free:verifier-97",
           "agent:opencode/tinsel-alpha-free:verifier-103",
           "agent:opencode/tinsel-alpha-free:verifier-95"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T05:50:30.000Z",
+        "lawCheckedAt": "2026-12-08T06:07:45Z",
         "disputesResolved": 0
       }
     },
     {
       "schemaVersion": 1,
       "id": "flk2-solicitors-accounts-0001",
-      "revision": 2,
+      "revision": 3,
       "flk": "FLK2",
       "subject": "solicitors-accounts",
       "topics": [
@@ -3001,6 +3252,10 @@
         {
           "key": "D",
           "text": "Both sums may be paid into the firm's business account because the firm holds no other client money, so the requirement to keep client money separate from the firm's own money does not yet apply."
+        },
+        {
+          "key": "E",
+          "text": "The 3,000 pounds advance may be kept in the office account because rule 2.1(d) treats pre-bill fees as client money only after a bill is delivered, and the brother's stakeholder money may be held in the business account as third-party money."
         }
       ],
       "answer": "C",
@@ -3033,18 +3288,17 @@
       "status": "verified",
       "createdBy": "agent:bharatcode/glm-5.3-flash:author-1",
       "createdAt": "2026-12-03T06:00:34.000Z",
-      "verifiedAt": "2026-12-03T10:22:55.246Z",
+      "verifiedAt": "2026-12-08T07:59:08.667Z",
       "verification": {
         "approvals": 2,
         "reviewers": [
-          "agent:bharatcode/deepseek-v4.1-flash:verifier-2",
-          "agent:bharatcode/glm-5.3-flash:verifier-2"
+          "agent:opencode/tinsel-alpha-free:verifier-125",
+          "agent:opencode/tinsel-alpha-free:verifier-111"
         ],
-        "crossModelApprovals": null,
-        "lawCheckedAt": "2026-12-03T09:23:09.000Z",
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T07:57:02.000Z",
         "disputesResolved": 0
-      },
-      "optionsStandard": 4
+      }
     },
     {
       "schemaVersion": 1,
@@ -3208,7 +3462,7 @@
         },
         {
           "key": "C",
-          "text": "The Land Registry fee was an agency disbursement carrying no output VAT and no input VAT recovery, the search pack formed part of the firm's own supply so it was recharged with £50 output VAT, and the transfer was £1,740 because the £300 fee had already been paid from the client account."
+          "text": "The Land Registry fee was an agency disbursement carrying no output VAT; the search pack was part of the firm's own supply and was recharged with £50 output VAT; the transfer was £1,740."
         },
         {
           "key": "D",
@@ -3281,7 +3535,7 @@
       "options": [
         {
           "key": "A",
-          "text": "The firm breached rules 2.3 and 4.1 while the money was in the business account, discharged rule 6.1 by correcting the breach promptly upon discovery, and must account for a fair sum of interest, which under the written policy agreed with informed consent under rule 7.2 is £49.32."
+          "text": "The firm breached rules 2.3 and 4.1 while the money was in the business account, corrected the breach under rule 6.1 upon discovery, and must account for £49.32 interest under the written policy agreed with informed consent under rule 7.2."
         },
         {
           "key": "B",
@@ -3459,7 +3713,7 @@
         },
         {
           "key": "D",
-          "text": "The bookkeeping was wrong: this was a mixed payment, and the firm had to allocate the 2,500 pounds to the client account and the 3,500 pounds to the business account promptly, recording each on the correct side of the ledger."
+          "text": "The bookkeeping was wrong: this was a mixed payment, and the firm had to allocate 2,500 pounds to the client account and 3,500 pounds to the business account promptly, recording each on the correct side."
         },
         {
           "key": "E",
@@ -3647,7 +3901,7 @@
     {
       "schemaVersion": 1,
       "id": "flk2-trusts-0001",
-      "revision": 2,
+      "revision": 3,
       "flk": "FLK2",
       "subject": "trusts",
       "topics": [
@@ -3670,6 +3924,10 @@
         {
           "key": "D",
           "text": "The trust is valid because the residue is a known and certain figure, and the court will fix the amount by supplying a reasonable proportion."
+        },
+        {
+          "key": "E",
+          "text": "The trust is valid because Palmer v Simmonds holds that words of 'full confidence' always create a binding trust whenever the subject matter is known in amount."
         }
       ],
       "answer": "B",
@@ -3692,18 +3950,17 @@
       "status": "verified",
       "createdBy": "agent:bharatcode/glm-5.3-flash:author-2",
       "createdAt": "2026-12-03T06:01:15.482Z",
-      "verifiedAt": "2026-12-03T10:22:55.248Z",
+      "verifiedAt": "2026-12-08T07:59:08.668Z",
       "verification": {
         "approvals": 2,
         "reviewers": [
-          "agent:bharatcode/deepseek-v4.1-flash:verifier-2",
-          "agent:bharatcode/glm-5.3-flash:verifier-2"
+          "agent:opencode/tinsel-alpha-free:verifier-125",
+          "agent:opencode/tinsel-alpha-free:verifier-111"
         ],
-        "crossModelApprovals": null,
-        "lawCheckedAt": "2026-12-03T09:23:09.000Z",
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T07:57:03.000Z",
         "disputesResolved": 0
-      },
-      "optionsStandard": 4
+      }
     },
     {
       "schemaVersion": 1,
@@ -3753,13 +4010,11 @@
         },
         {
           "type": "case",
-          "cite": "Milroy v Lord (1862) 4 De GF & J 264; 45 ER 1185",
-          "url": "https://vlex.co.uk/vid/milroy-v-lord-806237233"
+          "cite": "Milroy v Lord (1862) 4 De GF & J 264; 45 ER 1185"
         },
         {
           "type": "case",
-          "cite": "Re Rose, Rose v Inland Revenue Commissioners [1952] 1 All ER 1217, CA",
-          "url": "https://www.ato.gov.au/law/view/document?DocID=JUD%2F%2A1952%2A1AllER1217%2F00003"
+          "cite": "Re Rose, Rose v Inland Revenue Commissioners [1952] 1 All ER 1217, CA"
         }
       ],
       "lawAsOf": "2026-12-03",
@@ -3869,7 +4124,7 @@
     {
       "schemaVersion": 1,
       "id": "flk2-wills-and-administration-of-estates-0001",
-      "revision": 1,
+      "revision": 2,
       "flk": "FLK2",
       "subject": "wills-and-administration-of-estates",
       "topics": [
@@ -3892,6 +4147,10 @@
         {
           "key": "D",
           "text": "The will is invalid because the witnesses must have signed before the testator, so that the testator's signature can be made in their presence and in attestation of a document they have already signed."
+        },
+        {
+          "key": "E",
+          "text": "The will is invalid because a trainee solicitor cannot act as a witness to a will under the Wills Act 1837."
         }
       ],
       "answer": "B",
@@ -3919,18 +4178,17 @@
       "status": "verified",
       "createdBy": "agent:bharatcode/glm-5.3-flash:author-1",
       "createdAt": "2026-12-03T06:00:34.000Z",
-      "verifiedAt": "2026-12-03T10:22:55.249Z",
+      "verifiedAt": "2026-12-08T07:59:08.668Z",
       "verification": {
         "approvals": 2,
         "reviewers": [
-          "agent:bharatcode/deepseek-v4.1-flash:verifier-2",
-          "agent:bharatcode/glm-5.3-flash:verifier-2"
+          "agent:opencode/tinsel-alpha-free:verifier-126",
+          "agent:opencode/tinsel-alpha-free:verifier-112"
         ],
-        "crossModelApprovals": null,
-        "lawCheckedAt": "2026-12-03T09:23:09.000Z",
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T07:57:21.000Z",
         "disputesResolved": 0
-      },
-      "optionsStandard": 4
+      }
     },
     {
       "schemaVersion": 1,

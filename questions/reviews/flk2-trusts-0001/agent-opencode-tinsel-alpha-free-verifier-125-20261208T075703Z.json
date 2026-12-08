@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-trusts-0001",
+  "revision": 3,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-125",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent decision from stem before key: B. Opened Palmer v Simmonds report via r.jina.ai proxy to cited trusts.it PDF (title Palmer v Simmonds 2 Drewry 221, 61 ER 704, Report Date 1854). Kindersley V-C: words as I have full confidence sufficient to create trust, objects/purposes clearly certain, but bulk in popular sense means not whole but greater part, has not designated subject, no trust created and Harrison took absolutely. Maps directly: residue to brother absolutely, full confidence clause, executors concede binding intention, no definition of bulk, residue now known figure, three nieces identified living. A wrong: precatory/no-intention contradicts stem concession and Palmer on confidence. C wrong: objects are three identified living nieces, certainty of objects satisfied. D wrong: known total supplies no fraction, court cannot fix reasonable proportion for bulk. E wrong: Palmer did not hold full confidence always creates trust when subject known; it held no trust because bulk designated no definite part. Reasoning separates three certainties and applies Palmer correctly though whyWrong.E missing (warning only). q:figures passed, 0 figures. Law current at 2026-12-03 and today, Palmer remains orthodox certainty-of-subject-matter authority. FLK2 trusts/creation-and-three-certainties in taxonomy.",
+  "citations": [
+    "https://trusts.it/admincp/UploadedPDF/201012061140220.jEngPalmer.pdf"
+  ],
+  "checkedAt": "2026-12-08T07:57:03.000Z"
+}

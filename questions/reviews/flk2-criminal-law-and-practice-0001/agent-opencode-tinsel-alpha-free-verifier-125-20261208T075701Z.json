@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0001",
+  "revision": 2,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-125",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent decision from stem before key: D. Opened via r.jina.ai and confirmed titles: House of Lords Regina v Woollin (publications.parliament.uk, reasons 22 July 1998), Regina v Powell and Another/Regina v English, and Criminal Justice Act 1967 s8 on legislation.gov.uk. Woollin/Lord Steyn: murder if intent to kill or intent to cause really serious bodily injury (Cunningham premise); jury not entitled to find intention unless sure death/serious harm was virtual certainty barring unforeseen intervention and defendant appreciated it (find replacing infer); desire not required however little desired. CJA 1967 s8: not bound to infer intent from natural/probable consequence only, decide on all evidence. Stem accepts virtual certainty at close range and appreciation, so D follows. A wrong: desire not an element. B wrong: motive distinct from intention, does not displace accepted appreciation. C wrong: objective natural/probable test contrary to s8/Woollin subjective appreciation. E wrong: requires actual desire, rejected by Woollin; virtual-certainty appreciation is basis to find intention. Reasoning substantively covers E though whyWrong.E missing (validator warning only). q:figures passed, 0 figures. Law current at 2026-12-03 and today. FLK2 criminal-law-and-practice/homicide-murder in taxonomy.",
+  "citations": [
+    "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd980722/wool.htm",
+    "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd971030/powell02.htm",
+    "https://www.legislation.gov.uk/ukpga/1967/80/section/8"
+  ],
+  "checkedAt": "2026-12-08T07:57:01.000Z"
+}

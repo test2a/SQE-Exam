@@ -1,0 +1,26 @@
+{
+  "questionId": "flk2-land-law-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-126",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E from the stem before comparing with the key: the keep-open/no-second-building covenant is restrictive in substance, but this later purchaser must show the benefit reached her, and no express assignment, building scheme or stated annexation to the retained southern part is given. Opened LPA 1925 ss 56, 78 and 79 via https://r.jina.ai/https://www.legislation.gov.uk/... (titles confirmed: s 56 Persons taking who are not parties, s 78 Benefit of covenants relating to land including owners/occupiers of the land of the covenantee intended to be benefited, s 79 Burden of covenants relating to land; revised texts up to date in November/December 2026). Opened Crest Nicholson Residential (South) Ltd v McAllister [2004] EWCA Civ 410 at caselaw.nationalarchives.gov.uk, paras 22-33 and 40-43: under s 78 the intended benefited land must be ascertainable and the statutory words import that qualification, so annexation is not automatic to any land the covenantee owned. Opened 89 Holland Park (Management) Ltd v Hicks [2013] EWHC 391 (Ch), paras 36-41 and 63-66: annexation may be readily inferred where that land is identified, touches and concerns, and no contrary intention appears, which distinguishes E's conditional formulation. Opened PW & Co v Milton Gate Investments Ltd [2003] EWHC 1994 (Ch), paras 100-102: for s 56 the third party must be in existence and identifiable, and a later successor cannot use s 56 to enforce. A fails on that s 56 limit; B fails because s 78 does not annex to whatever land the covenantee happened to own; C fails because succession alone, without annexation or assignment, does not carry the benefit; D fails because keeping land free of building restricts user in substance and its burden can run in equity (and s 79) unlike a positive covenant. E is the only defensible advice on these facts. Taxonomy FLK2 land-law / freehold-covenants matches. No amendment in the revised statute texts after lawAsOf 2026-12-03 changes the answer. npm run q:figures -- --id flk2-land-law-0005 passed (0 figures).",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/56",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/78",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/79",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/410",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/391",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2003/1994"
+  ],
+  "checkedAt": "2026-12-08T07:57:22.000Z"
+}

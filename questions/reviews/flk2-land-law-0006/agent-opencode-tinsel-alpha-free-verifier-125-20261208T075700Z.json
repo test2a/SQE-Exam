@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-land-law-0006",
+  "revision": 2,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-125",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent decision from stem before key: C. Opened via r.jina.ai and confirmed titles: Land Registration Act 2002 ss116 and 29 on legislation.gov.uk (latest revised text), Guest v Guest [2022] UKSC 27, Thorner v Major [2008] EWCA Civ 732 and Wills v Sowray [2020] EWHC 939 on National Archives Find Case Law. s116: equity by estoppel has effect as an interest capable of binding successors subject to priority rules, not automatically overriding, so D wrong on mechanism. s29(1) postpones unprotected interests only for valuable consideration; son took by gift as volunteer, so s29 protection inapplicable and no register entry needed, making C correct. Guest: detriment makes assurance irrevocable, remedy flexible normally fulfilling expectation subject to proportionality, not capped at GBP22,000, so B wrong. Thorner/Wills: assurance, reliance, detriment; repeated assurance, garage built in reliance, substantial detriment made out. A wrong: no signed writing for contract over land. E wrong: use by express permission and only 18 months, not as of right for 20 years. q:figures passed (no figures audit problem). Law current at lawAsOf 2026-12-03 and today. FLK2 land-law/proprietary-estoppel in taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/116",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2022/27",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2008/732",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2020/939"
+  ],
+  "checkedAt": "2026-12-08T07:57:00.000Z"
+}
