@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0007",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "partnership-law"
+  ],
+  "stem": "Two solicitors practise in partnership as a design firm's legal advisers. Without consulting his partner, one partner orders GBP 15,000 of printing from a supplier in the firm's name. Printing is within the ordinary course of the firm's business. The partnership agreement requires both partners to approve any purchase over GBP 5,000, but the supplier has never seen the agreement and does not know of the restriction. The other partner refuses to pay, saying that the order was unauthorised and that the firm is not bound. Which statement best describes the firm's liability under the Partnership Act 1890?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm is not liable, because the partner acted without actual authority and the partnership agreement limits what he can do."
+    },
+    {
+      "key": "B",
+      "text": "The firm is liable: an act in the usual way of the firm's business binds it unless the supplier knew of the lack of authority or did not know the actor was a partner."
+    },
+    {
+      "key": "C",
+      "text": "The firm is liable only if the other partner later ratifies the order, because unauthorised acts do not bind a partnership until adopted."
+    },
+    {
+      "key": "D",
+      "text": "The firm is not liable, because a partnership has no separate legal personality and cannot be sued on a contract made by one partner."
+    },
+    {
+      "key": "E",
+      "text": "The firm is liable, because a partnership agreement can never affect a partner's authority as against a third party, even one who actually knows of the restriction."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 5 of the Partnership Act 1890 provides that every partner is an agent of the firm and of the other partners for the purpose of the business of the partnership. An act done by a partner for carrying on in the usual way business of the kind carried on by the firm binds the firm and the other partners, unless the partner had no actual authority in the particular matter and the person dealing with him either knew that he had no authority or did not know or believe him to be a partner. The printing order was in the ordinary course of the firm's business, and the supplier knew nothing of the internal restriction. The limitation in the partnership agreement is therefore not effective against the supplier, and the firm is bound. Option A is the closest distractor because it correctly identifies the absence of actual authority, but s 5 protects an outsider who does not know of that restriction.",
+  "whyWrong": {
+    "A": "Section 5 binds the firm where the act is in the usual way of its business and the outsider does not know of the lack of authority; an internal restriction does not by itself protect the firm.",
+    "C": "The firm is bound by the partner's act under s 5 without any need for ratification by the other partner.",
+    "D": "The partners are liable for the firm's obligations, and the firm may sue and be sued in its firm name; the absence of separate legal personality does not prevent liability.",
+    "E": "The section protects an outsider who does not know of the restriction, but it does not ignore a third party who knows that the partner had no authority."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Partnership Act 1890, s 5",
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/5"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — partnership law (Partnership Act 1890, s 5)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-25",
+  "createdAt": "2026-12-08T09:05:00.000Z"
+}

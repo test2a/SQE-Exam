@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:09:11.505Z",
+  "generatedAt": "2026-12-08T10:27:08.559Z",
   "counts": {
     "accepted": 16,
     "pending": 5
@@ -39,7 +39,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T09:17:20.000Z",
-      "ageDays": 3,
+      "ageDays": 4,
       "deniedBy": [],
       "confirmations": [
         {
@@ -98,7 +98,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T09:17:20.000Z",
-      "ageDays": 3,
+      "ageDays": 4,
       "deniedBy": [],
       "confirmations": [
         {
@@ -145,15 +145,16 @@
         "flk2-criminal-law-and-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 5,
-      "independentCount": 3,
+      "reviewerCount": 6,
+      "independentCount": 4,
       "citingCount": 5,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
+        "subq-savant-1.4-free",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T07:57:01.000Z",
+      "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
       "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
@@ -217,6 +218,17 @@
           "questionId": "flk2-criminal-law-and-practice-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-08T07:57:01.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:opencode/subq-savant-1.4-free:verifier-130",
+          "model": "opencode/subq-savant-1.4-free",
+          "family": "subq-savant-1.4-free",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": false,
+          "checkedAt": "2026-12-08T08:19:08.000Z",
           "source": "review"
         }
       ]
@@ -523,15 +535,16 @@
         "flk2-criminal-law-and-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 5,
-      "independentCount": 3,
-      "citingCount": 5,
+      "reviewerCount": 6,
+      "independentCount": 4,
+      "citingCount": 6,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
+        "subq-savant-1.4-free",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T07:57:01.000Z",
+      "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
       "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
@@ -595,6 +608,17 @@
           "questionId": "flk2-criminal-law-and-practice-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-08T07:57:01.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:opencode/subq-savant-1.4-free:verifier-130",
+          "model": "opencode/subq-savant-1.4-free",
+          "family": "subq-savant-1.4-free",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T08:19:08.000Z",
           "source": "review"
         }
       ]
@@ -666,7 +690,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-05T09:00:18.000Z",
-      "ageDays": 2,
+      "ageDays": 3,
       "deniedBy": [],
       "confirmations": [
         {
@@ -735,15 +759,16 @@
         "flk2-trusts-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 4,
-      "independentCount": 3,
-      "citingCount": 4,
+      "reviewerCount": 5,
+      "independentCount": 4,
+      "citingCount": 5,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
+        "subq-savant-1.4-free",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T07:57:03.000Z",
+      "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
       "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
@@ -787,6 +812,17 @@
           "questionId": "flk2-trusts-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-08T07:57:03.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:opencode/subq-savant-1.4-free:verifier-130",
+          "model": "opencode/subq-savant-1.4-free",
+          "family": "subq-savant-1.4-free",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-trusts-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T08:19:08.000Z",
           "source": "review"
         }
       ]
@@ -1227,7 +1263,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T09:19:40.000Z",
-      "ageDays": 3,
+      "ageDays": 4,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1279,15 +1315,16 @@
         "flk2-solicitors-accounts-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 4,
-      "independentCount": 3,
-      "citingCount": 4,
+      "reviewerCount": 5,
+      "independentCount": 4,
+      "citingCount": 5,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
+        "subq-savant-1.4-free",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T07:57:02.000Z",
+      "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
       "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
@@ -1331,6 +1368,17 @@
           "questionId": "flk2-solicitors-accounts-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-08T07:57:02.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:opencode/subq-savant-1.4-free:verifier-130",
+          "model": "opencode/subq-savant-1.4-free",
+          "family": "subq-savant-1.4-free",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-solicitors-accounts-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T08:19:08.000Z",
           "source": "review"
         }
       ]

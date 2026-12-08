@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0006",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "revocation-and-alteration"
+  ],
+  "stem": "A testator made a valid will in 2020 leaving everything to his sister. In 2024 he typed a note saying 'I revoke my will', signed it at the bottom and showed it to a friend, but neither the note nor its signature was witnessed. He has now died. Which statement best describes the effect of the note under the Wills Act 1837?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The note revoked the will, because it shows a clear and signed intention to revoke."
+    },
+    {
+      "key": "B",
+      "text": "The note did not revoke the will: section 20 requires a later will or codicil, a writing executed like a will, or destruction with intention, and an unwitnessed note is none of these."
+    },
+    {
+      "key": "C",
+      "text": "The note revoked the will, because a will may be revoked by any signed writing."
+    },
+    {
+      "key": "D",
+      "text": "The note revoked the will only if the testator delivered it to his executor before death."
+    },
+    {
+      "key": "E",
+      "text": "The note revoked the will, because a will can be revoked informally without complying with formalities."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 20 of the Wills Act 1837 provides that no will or codicil, or any part of one, is revoked otherwise than by a later will or codicil executed in the manner required for a will, by a writing declaring an intention to revoke which is executed in the manner in which a will is required to be executed, or by burning, tearing or otherwise destroying the will by the testator, or by someone in his presence and by his direction, with the intention of revoking it. The typed note is signed but not witnessed, so it was not executed in the manner required for a will under s 9, and it did not destroy the will. A clear intention to revoke is not enough without one of the statutory modes. Option A is the closest distractor because the note does express an intention to revoke, but s 20 requires the intention to be put into effect in a prescribed way.",
+  "whyWrong": {
+    "A": "An intention to revoke is necessary but not sufficient; s 20 requires a later will or codicil, a writing executed like a will, or destruction with intention.",
+    "C": "A signed writing is not enough unless it is executed in the manner required for a will, which includes attestation by two witnesses.",
+    "D": "Delivery to an executor is not one of the modes of revocation in s 20; the defect is the absence of the required formalities.",
+    "E": "Section 20 prescribes the modes of revocation and does not permit informal revocation."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 20 (no will to be revoked but by another will or codicil, or by writing executed like a will, or by destruction)",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/20"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Wills and the Administration of Estates — revocation and alteration (Wills Act 1837, s 20)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-25",
+  "createdAt": "2026-12-08T09:05:00.000Z"
+}

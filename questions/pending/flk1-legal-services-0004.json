@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0004",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "money-laundering-and-sanctions"
+  ],
+  "stem": "A solicitor acts for a client on the purchase of a London flat. The client asks the solicitor to receive GBP 250,000 from an offshore company and to use it to complete the purchase. The solicitor suspects that the money may be the proceeds of crime but does not know, and the client says it is an inheritance. The solicitor completes the purchase and does not make any disclosure to a nominated officer or the National Crime Agency. Which statement best describes the solicitor's position under the Proceeds of Crime Act 2002?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The solicitor has committed an offence under section 330: he suspected money laundering in the course of regulated business and failed to disclose as soon as practicable."
+    },
+    {
+      "key": "B",
+      "text": "The solicitor has not committed an offence, because suspicion is not enough and only actual knowledge of criminal property counts."
+    },
+    {
+      "key": "C",
+      "text": "The solicitor has not committed an offence, because solicitors are exempt from the disclosure regime when acting on a property purchase for a client."
+    },
+    {
+      "key": "D",
+      "text": "The solicitor has committed an offence only if the client is later convicted of a criminal offence."
+    },
+    {
+      "key": "E",
+      "text": "The solicitor has committed an offence only if he received a personal benefit from the money."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 330 of the Proceeds of Crime Act 2002 makes it an offence to fail to disclose where four conditions are satisfied. The first is that the person knows or suspects, or has reasonable grounds for knowing or suspecting, that another person is engaged in money laundering. The second is that the information came to him in the course of a business in the regulated sector, which includes solicitors acting on property transactions. The third is that he can identify the other person or the whereabouts of the laundered property, or believes the information may assist in doing so. The fourth is that he does not make the required disclosure to a nominated officer or an authorised person as soon as practicable. The solicitor suspected money laundering and made no disclosure, so the offence is complete. Option B is the closest distractor because it fastens on the word suspicion, but the section expressly covers suspicion and reasonable grounds as alternatives to knowledge.",
+  "whyWrong": {
+    "B": "Section 330(2) is satisfied by knowledge or suspicion, or by reasonable grounds for knowing or suspecting; actual knowledge is not required.",
+    "C": "Solicitors are within the regulated sector, and the Act contains no general exemption for property purchases; any legal-privilege protection is narrow and does not apply on these facts.",
+    "D": "The offence is complete on failure to disclose; it does not depend on a later conviction of the client.",
+    "E": "The offence does not require the solicitor to have received any personal benefit from the money."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Proceeds of Crime Act 2002, s 330",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/330"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Legal Services — money laundering and sanctions (Proceeds of Crime Act 2002, s 330)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-25",
+  "createdAt": "2026-12-08T09:05:00.000Z"
+}

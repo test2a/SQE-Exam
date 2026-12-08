@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0005",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "charitable-trusts"
+  ],
+  "stem": "A testator leaves GBP 500,000 'to promote the study of astronomy among young people in the north of England'. The trustees ask whether the gift is a valid charitable trust. Which statement best describes the position under the Charities Act 2011?",
+  "options": [
+    {
+      "key": "A",
+      "text": "It is not charitable, because a trust that benefits only young people in a particular region cannot satisfy the public benefit requirement."
+    },
+    {
+      "key": "B",
+      "text": "It is charitable: the advancement of education is a charitable purpose, and study of astronomy by young people falls within it; a regional limitation does not by itself defeat charity."
+    },
+    {
+      "key": "C",
+      "text": "It is not charitable, because astronomy is a personal hobby rather than a subject of education."
+    },
+    {
+      "key": "D",
+      "text": "It is charitable only if the trustees obtain a royal charter for the trust."
+    },
+    {
+      "key": "E",
+      "text": "It is charitable only if it also relieves poverty among the young people."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 3(1) of the Charities Act 2011 lists descriptions of purposes that are charitable, including the advancement of education in s 3(1)(b). A trust to promote the study of astronomy among young people is directed to education, and the fact that it is limited to a region does not by itself prevent the class from being a sufficient section of the public for public benefit purposes. The trust must be exclusively charitable, and education is a charitable purpose; it does not need to relieve poverty, and it does not need a royal charter. Registration with the Charity Commission may follow, but it is not the source of charitable status. Option A is the closest distractor because public benefit is a real requirement, but a regional limitation is not automatically fatal.",
+  "whyWrong": {
+    "A": "A regional limitation does not by itself defeat public benefit; a class defined by age and region may still be a sufficient section of the public.",
+    "C": "The study of astronomy is an educational purpose, not merely a personal hobby, and the trust is framed to promote study among young people.",
+    "D": "A royal charter is not required for a trust to be charitable; charitable status depends on the purposes and public benefit, with registration as a separate regulatory step.",
+    "E": "Relief of poverty is only one charitable purpose; an educational trust does not need to relieve poverty as well."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Charities Act 2011, s 3 (descriptions of purposes)",
+      "url": "https://www.legislation.gov.uk/ukpga/2011/25/section/3"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Trusts — charitable trusts (Charities Act 2011, s 3)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-25",
+  "createdAt": "2026-12-08T09:05:00.000Z"
+}
