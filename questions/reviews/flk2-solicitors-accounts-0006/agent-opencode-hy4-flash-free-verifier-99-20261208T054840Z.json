@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-solicitors-accounts-0006",
+  "revision": 1,
+  "reviewer": "agent:opencode/hy4-flash-free:verifier-99",
+  "model": "opencode/hy4-flash-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Ran npm run q:figures -- --id flk2-solicitors-accounts-0006 first: no figure-audit problems. Decided D before reading the key and recomputed the arithmetic: profit costs 1500 + VAT at 20 per cent 300 = 1800; search pack bought on the firm's own invoice is a principal disbursement inside the firm's standard-rated supply, so 200 + 40 = 240; total transferable 1800 + 240 = 2040, leaving 4000 - 250 (Land Registry fee already paid from client account) - 2040 = 1710. Opened SRA Accounts Rules via r.jina.ai and confirmed rule 4.3.3 requires a bill or written notification before transferring client money for costs and only the specific sum identified, and rule 8.4 requires a central bill record. Opened GOV.UK VAT Notice 700 para 25.1.1 via r.jina.ai and confirmed a payment is a disbursement only where the firm acts as the client's agent, the client is responsible for the payment and it is separately itemised and recovered at cost: the Land Registry fee qualifies, the firm-named search-pack invoice does not. Opened GOV.UK VAT rates (standard rate 20 per cent since 4 January 2011) and VAT Regulations 1995 reg 14. A is wrong because 250 was already paid out and is not firm money; B is wrong because a principal disbursement is rechargeable with VAT; C is wrong because rule 4.3 requires a bill first; E is wrong because the agency fee carries no VAT. Law current at lawAsOf and today. Taxonomy topic billing-vat-and-disbursements exists under FLK2 Solicitors Accounts.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.gov.uk/guidance/vat-guide-notice-700",
+    "https://www.gov.uk/vat-rates",
+    "https://www.legislation.gov.uk/uksi/1995/2518/regulation/14"
+  ],
+  "checkedAt": "2026-12-08T05:48:40.000Z"
+}

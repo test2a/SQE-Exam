@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-solicitors-accounts-0006",
+  "revision": 2,
+  "reviewer": "agent:opencode/hy4-flash-free:verifier-101",
+  "model": "opencode/hy4-flash-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D from the stem before reading the key. Ran npm run q:figures -- --id flk2-solicitors-accounts-0006 first: no figure-audit problems, 20% rate recorded. Recomputed every figure myself: GOV.UK VAT rates confirms the 20% standard rate (in force since 4 January 2011), so profit costs 1500 + VAT 300 = 1800; the 200 search pack was bought in the firm's own name on an invoice addressed to the firm and paid from the business account, so under HMRC VTAXPER46000 it is a cost borne by the solicitor forming part of its standard-rated supply and the recharge is 200 + 40 = 240. Transferable specific sum under SRA Accounts Rules 2019 r 4.3(c) = 1500 + 300 + 200 + 40 = 2040. The 250 Land Registry fee is a statutory agency disbursement (VTAXPER46000: supply to client, client liable, no VAT), already paid from client account, so 4000 - 250 = 3750 remained and 3750 - 2040 = 1710. Bill total check: 2040 + 250 = 2290, matching the 10 May bill, and 4000 - 2290 = 1710, so the arithmetic is internally consistent. Opened the SRA Accounts Rules page (current version in effect 25 November 2019): r 4.3(a)-(c) requires a bill of costs or other written notification before any transfer and limits payment to the specific sum identified, and r 8.4 requires a readily accessible central record of all bills; bill 10 May, transfer 12 May, so timing and amount comply. Opened HMRC Notice 700 paras 25.1.1 and 25.1.3 and VTAXPER47000 to cross-check the agency/principal line: 25.1.1's eight conditions, the personal-search example and VTAXPER47000 confirm a search bought for the firm's own use is not an eligible disbursement. A fails because it takes the already-disbursed 250 again to reach 2290; B fails because a principal disbursement can be recharged with VAT, so 1800 understates the sum; C fails because money on account of costs cannot be taken as earned without a bill/notification under r 4.3; E fails because no VAT arises on the client's Land Registry agency fee. Every authority in the revised list now supports its attached proposition: reg 14 of the VAT Regulations 1995 is gone, and VTAXPER46000 directly supports the agency/principal distinction. No change after lawAsOf 2026-12-03 alters the answer; the SRA page still shows the 2019 Rules in effect and VTAXPER46000 was updated 23 February 2026. FLK2 solicitors-accounts / billing-vat-and-disbursements is in data/taxonomy.json and the difficulty is SQE1-standard. Only D states both the bill-first requirement and the 2040 cap, so it is the single best answer.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.gov.uk/hmrc-internal-manuals/vat-taxable-person/vtaxper46000",
+    "https://www.gov.uk/hmrc-internal-manuals/vat-taxable-person/vtaxper47000",
+    "https://www.gov.uk/guidance/vat-guide-notice-700",
+    "https://www.gov.uk/vat-rates"
+  ],
+  "checkedAt": "2026-12-08T05:48:26.000Z"
+}

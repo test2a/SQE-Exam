@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-solicitors-accounts-0006",
+  "revision": 2,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-100",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Ran npm run q:figures first (revision 2, no problems). Decided independently: bill must precede transfer and only firm costs in the bill are transferable, so D. Recomputed: profit costs £1,500 + VAT £300 (20% of £1,500) = £1,800; search pack invoiced to the firm £200 + VAT £40 = £240; £1,500+£300+£200+£40 = £2,040 transferable. Client paid £4,000 less £250 Land Registry fee already paid from client account = £3,750 held, of which £250 is not transferable again, leaving £1,710 after £2,040; bill total £2,290 = £2,040+£250 double-counts that agency fee. Opened SRA Accounts Rules: r4.3 requires a bill/other written notification before transferring client money for costs and payment only for the specific sum identified; r8.4 requires a readily accessible central record of all bills. Opened HMRC VTAXPER46000: land registry fees are usually eligible disbursements where the supply/statutory liability is the client's and the solicitor pays as a matter of convenience, while costs borne by the solicitor form part of his own standard-rated supply; opened VAT Notice 700 s25.1.1 (agent/client-liability/exact-amount conditions for disbursements) and s25.1.3 example 2 (solicitor's own search fee is supplied to the solicitor, not a disbursement); opened GOV.UK VAT rates (standard rate 20%). Distractors: A £2,290 wrongly re-takes the £250 already paid; B £1,800 wrongly omits the £240 principal search recharge; C gives the right £2,040 but wrongly allows transfer without a prior bill once work is done; E wrongly adds £50 VAT on the agency Land Registry fee (£2,090). Law checked at lawAsOf 2026-12-03 and today 2026-12-08; taxonomy FLK2 solicitors-accounts/billing-vat-and-disbursements confirmed. Revision 2 authorities now support the reasoning (former VAT Regulations 1995 reg 14 citation removed).",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.gov.uk/hmrc-internal-manuals/vat-taxable-person/vtaxper46000",
+    "https://www.gov.uk/guidance/vat-guide-notice-700",
+    "https://www.gov.uk/vat-rates"
+  ],
+  "checkedAt": "2026-12-08T05:47:55.000Z"
+}

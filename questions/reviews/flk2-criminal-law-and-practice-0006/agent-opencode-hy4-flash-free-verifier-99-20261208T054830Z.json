@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0006",
+  "revision": 1,
+  "reviewer": "agent:opencode/hy4-flash-free:verifier-99",
+  "model": "opencode/hy4-flash-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key: the agreement itself completes statutory conspiracy for both men, while gloves, a crowbar and arrival at the perimeter fence are preparation and not an act forming part of the burglary. Opened CLA 1977 s 1 and CAA 1981 s 1 on legislation.gov.uk via r.jina.ai and confirmed titles and current revised text: CLA s 1(1) makes the agreement the offence (no overt act required), and CAA s 1(1) requires an act more than merely preparatory. A is wrong because reaching the fence without entry, approaching the office or touching a lock is not more than preparatory; B is wrong because conspiracy is complete on agreement; D is wrong because the lookout's presence in the car is irrelevant once he agreed, and entry is not the universal threshold for attempt; E is wrong because intention plus a journey does not supply the required act and the lookout did nothing. The reasoning's impossibility remark concerns impossibility after agreement and does not affect these facts. Both sections are in force at lawAsOf and today with no relevant amendment. FLK2 Criminal Law topic inchoate-offences exists in the taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1977/45/section/1",
+    "https://www.legislation.gov.uk/ukpga/1981/47/section/1"
+  ],
+  "checkedAt": "2026-12-08T05:48:30.000Z"
+}

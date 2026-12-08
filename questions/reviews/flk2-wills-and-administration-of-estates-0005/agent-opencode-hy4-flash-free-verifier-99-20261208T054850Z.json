@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/hy4-flash-free:verifier-99",
+  "model": "opencode/hy4-flash-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key: Margaret proved the father's will and David, as her sole executor, proved hers, so AEA 1925 s 7 makes David executor of the father without a new grant. Opened AEA 1925 s 7 and NCPR 1987 r 20 on legislation.gov.uk via r.jina.ai and confirmed titles and current revised text: s 7(1) makes an executor of a sole executor the executor of the first testator but not where he fails to prove his own testator's will; s 7(2) continues the chain while unbroken; s 7(3) breaks it on intestacy, failure to appoint or failure to obtain probate, none of which occurred; s 7(4) gives the same rights. Rule 20(a) puts the executor first in priority, so the residuary client has no priority. A is wrong because the grant did not simply end; C is wrong because s 7 makes David executor of the father, not just of Margaret; D is wrong because no fresh probate of the father's will is needed; E is wrong because the proviso to s 7(1) requires David to prove Margaret's will, which he did. Reasoning applies the statute accurately to these facts and is current at lawAsOf and today. FLK2 Wills topic probate-and-letters-of-administration exists in the taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/7",
+    "https://www.legislation.gov.uk/uksi/1987/2024/rule/20"
+  ],
+  "checkedAt": "2026-12-08T05:48:50.000Z"
+}
