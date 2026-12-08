@@ -1,7 +1,7 @@
 {
-  "bankVersion": "b3246d242823",
-  "generatedAt": "2026-12-08T05:50:27.412Z",
-  "lastVerifiedAt": "2026-12-08T05:50:27.412Z",
+  "bankVersion": "f768834fd7e7",
+  "generatedAt": "2026-12-08T05:55:24.524Z",
+  "lastVerifiedAt": "2026-12-08T05:55:24.524Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -877,6 +877,91 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-contract-0005",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "exemption-clauses-and-ucta"
+      ],
+      "stem": "Halewood Engineering Ltd buys machined components from Precision Parts Ltd. Precision's order form, which Halewood's buyer signs without reading, carries on its reverse, in the same print as the rest, clause 12: 'Precision accepts no liability for any loss, damage or injury howsoever arising, including loss or damage caused by its negligence or by any defect in the goods.' Halewood has bought on those terms four times in the past two years. A batch supplied last month failed because Precision's inspectors had missed a crack. The failure wrecked a machining centre costing £180,000 to replace and stopped production for three weeks, losing £95,000 of profit. Halewood asks whether clause 12 protects Precision from claims in negligence and for breach of the implied term as to quality. Which statement best describes the effect of clause 12?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Clause 12 was not incorporated, because Precision never drew Halewood's attention to it, so Halewood may recover the whole of its loss."
+        },
+        {
+          "key": "B",
+          "text": "Clause 12 is incorporated but is void in its entirety, so Halewood may recover both the cost of the machine and the lost profit."
+        },
+        {
+          "key": "C",
+          "text": "Clause 12 is incorporated, but it cannot exclude liability for the damage to the machine, because the 1977 Act forbids any exclusion of liability for property damage."
+        },
+        {
+          "key": "D",
+          "text": "Clause 12 is incorporated, and because both parties are businesses of equal bargaining power it binds them according to its terms without any statutory control."
+        },
+        {
+          "key": "E",
+          "text": "Clause 12 is incorporated, and excludes each head of loss only so far as it satisfies the reasonableness requirement, which Precision must establish."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Clause 12 is incorporated. It sits on the reverse of an order form that Halewood's buyer signed, and a signed contractual document incorporates the terms it refers to whether or not the signer has read them; four earlier orders on the same terms confirm the course of dealing, so no separate notice was needed. Enforceability is then governed by the Unfair Contract Terms Act 1977, because both parties contract in the course of business. Section 2(1) makes an exclusion of liability for death or personal injury caused by negligence void outright, but nobody was injured here, so that absolute prohibition does not apply. Damage to the machine and the lost profit are other loss or damage, which s 2(2) permits to be excluded only so far as the term satisfies the requirement of reasonableness. Breach of the implied term as to quality is treated the same way by s 6(1A), and because Precision deals on its written standard terms s 3(2)(a) also allows exclusion of liability for its own breach only so far as reasonable. Reasonableness is the s 11(1) test of what was fair and reasonable having regard to the circumstances known to or in the contemplation of the parties when the contract was made, and s 11(5) places the burden of proving it on Precision. Option B is the closest, because the Act does strike down some exclusions outright, but s 2(1) is confined to death and personal injury and s 6(1) to the title obligation, neither of which arises on these facts.",
+      "whyWrong": {
+        "A": "A signed order form incorporates the terms it refers to whether or not the signer read them, and the four earlier orders on the same terms confirm the course of dealing, so the absence of a warning is not fatal.",
+        "B": "Only an exclusion of liability for death or personal injury caused by negligence is void outright, under s 2(1). Damage to property and lost profit fall under s 2(2) and s 6(1A), where the test is reasonableness, not voidness.",
+        "C": "Section 2(2) allows liability for property damage caused by negligence to be excluded where the term is reasonable, so there is no blanket prohibition of such a term.",
+        "D": "The 1977 Act applies between businesses: s 3 controls terms in written standard terms of business and s 6(1A) controls the quality term, whatever the parties' relative bargaining power."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Unfair Contract Terms Act 1977, s 2 (negligence liability)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2"
+        },
+        {
+          "type": "statute",
+          "cite": "Unfair Contract Terms Act 1977, s 3 (liability arising in contract)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/3"
+        },
+        {
+          "type": "statute",
+          "cite": "Unfair Contract Terms Act 1977, s 6 (sale and hire purchase)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/6"
+        },
+        {
+          "type": "statute",
+          "cite": "Unfair Contract Terms Act 1977, s 11 (the reasonableness test)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/11"
+        },
+        {
+          "type": "case",
+          "cite": "Goodlife Foods Ltd v Hall Fire Protection Ltd [2018] EWCA Civ 1371",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1371"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Contract — exemption clauses and the Unfair Contract Terms Act 1977",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-21",
+      "createdAt": "2026-12-08T04:28:26.000Z",
+      "verifiedAt": "2026-12-08T05:55:24.503Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:opencode/flint-40b-free:verifier-102",
+          "agent:opencode/hy4-flash-free:verifier-99"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T05:55:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-dispute-resolution-0001",
       "revision": 1,
       "flk": "FLK1",
@@ -1461,6 +1546,81 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-07T09:24:31.256Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-system-0004",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-system",
+      "topics": [
+        "funding-legal-services"
+      ],
+      "stem": "A client is injured at work and wishes to claim damages of about £60,000. Her solicitor proposes a conditional fee agreement: if the claim fails she pays nothing, and if it succeeds the solicitor's base costs of £20,000 are paid by the defendant while a success fee of £6,000 is payable out of her damages. The solicitor also recommends an after-the-event insurance policy, costing £900, against the risk of having to pay the defendant's costs if the claim fails. Both arrangements are made this year and comply with the statutory conditions. The claim succeeds and the defendant is ordered to pay the client's costs. The client asks which of these sums the defendant must bear. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defendant must pay the base costs, the success fee and the premium, because each was reasonably incurred in pursuing a successful claim."
+        },
+        {
+          "key": "B",
+          "text": "The defendant need pay nothing, because a conditional fee agreement transfers the whole costs risk to the solicitor and leaves the client with no liability."
+        },
+        {
+          "key": "C",
+          "text": "The defendant must pay the base costs only; the success fee and the premium are borne by the client out of her damages."
+        },
+        {
+          "key": "D",
+          "text": "The defendant must pay the base costs and the success fee, but not the premium, since only insurance premiums ceased to be recoverable."
+        },
+        {
+          "key": "E",
+          "text": "The client need pay neither sum, because a success fee and an after-the-event premium are unenforceable in a personal injury claim."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 58 of the Courts and Legal Services Act 1990 makes a conditional fee agreement enforceable, and defines a success fee as the increase above the fees that would otherwise be payable. The Legal Aid, Sentencing and Punishment of Offenders Act 2012 then changed who bears it. Section 44(4) substituted s 58A(6) of the 1990 Act, so that a costs order may not require one party to pay all or part of a success fee payable by another party under a conditional fee agreement. Section 46 inserted s 58C, so that a costs order in favour of a party who has taken out a costs insurance policy may not include the premium, subject only to a regulation-making power for expert reports in clinical negligence cases, which does not apply here. Both provisions apply to agreements and policies made on or after 1 April 2013, and the client's arrangements were made this year. The defendant therefore pays the base costs, which remain recoverable as costs reasonably incurred, but not the £6,000 success fee or the £900 premium, which the client bears out of her damages. Option D is the closest: it accepts that the premium is irrecoverable but assumes that only s 46 changed the law, when s 44 abolished recovery of the success fee in the same reform.",
+      "whyWrong": {
+        "A": "Reasonableness is not the test for these two sums. A costs order may not include a success fee at all, and may not include an after-the-event premium save in the narrow clinical negligence case provided for by regulations.",
+        "B": "The agreement shifts the risk of paying the solicitor, but the defendant remains liable for the base costs of a successful claim, and the client remains liable for the success fee and the premium under her own agreement.",
+        "D": "Section 44 removed the success fee from costs orders and s 46 removed the insurance premium; it is not the case that only premiums ceased to be recoverable.",
+        "E": "Both charges are lawful and enforceable in a personal injury claim when the statutory conditions are met; the effect of the 2012 Act is to make the client bear them, not to prohibit them."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Courts and Legal Services Act 1990, s 58 (conditional fee agreements)",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/41/section/58"
+        },
+        {
+          "type": "statute",
+          "cite": "Legal Aid, Sentencing and Punishment of Offenders Act 2012, s 44 (recovery of success fees)",
+          "url": "https://www.legislation.gov.uk/ukpga/2012/10/section/44"
+        },
+        {
+          "type": "statute",
+          "cite": "Legal Aid, Sentencing and Punishment of Offenders Act 2012, s 46 (recovery of insurance premiums)",
+          "url": "https://www.legislation.gov.uk/ukpga/2012/10/section/46"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Legal system — funding legal services",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-21",
+      "createdAt": "2026-12-08T04:28:26.000Z",
+      "verifiedAt": "2026-12-08T05:55:24.524Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:opencode/flint-40b-free:verifier-102",
+          "agent:opencode/hy4-flash-free:verifier-99"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T05:55:05.000Z",
         "disputesResolved": 0
       }
     },

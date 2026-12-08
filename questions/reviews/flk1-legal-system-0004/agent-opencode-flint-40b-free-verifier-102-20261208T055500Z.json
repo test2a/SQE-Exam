@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-legal-system-0004",
+  "revision": 1,
+  "reviewer": "agent:opencode/flint-40b-free:verifier-102",
+  "model": "opencode/flint-40b-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent check before reading the key: decided C. Opened CLSA 1990 ss 58, 58A and LASPO 2012 ss 44, 46 on legislation.gov.uk via r.jina.ai (titles confirmed; s 44(4) substitution of s 58A(6) and s 46 insertion of s 58C confirmed). Confirmed success-fee and ATE-premium bars commenced 1 April 2013 (S.I. 2013/77) with no outstanding effects. Defendant pays base costs only; success fee and premium borne by client. Distractors A, B, D and E each misstate the statutory bars.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1990/41/section/58",
+    "https://www.legislation.gov.uk/ukpga/1990/41/section/58A",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/44",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/46"
+  ],
+  "checkedAt": "2026-12-08T05:55:05.000Z"
+}

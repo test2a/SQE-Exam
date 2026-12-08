@@ -1,0 +1,26 @@
+{
+  "questionId": "flk1-contract-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/flint-40b-free:verifier-102",
+  "model": "opencode/flint-40b-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independent second check: answered E from the facts before reading the key. Opened UCTA 1977 ss 2, 3, 6 and 11 on legislation.gov.uk through r.jina.ai (titles confirmed, revised text current) and the National Archives for Goodlife Foods v Hall Fire Protection Ltd [2018] EWCA Civ 1371; also opened CRA 2015 s 62 via r.jina.ai. Clause 12 incorporation supported by signature and prior course of dealing. s 2(1) void only for death/personal injury negligence (not engaged); s 2(2) and s 6(1A) subject property and quality loss to the s 11 reasonableness test; CRA 2015 not operative as both parties are businesses. No amendment after lawAsOf 2026-12-03 changes the answer. All four distractors fail for the precise reasons recorded.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/6",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1371",
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/62"
+  ],
+  "checkedAt": "2026-12-08T05:55:00.000Z"
+}
