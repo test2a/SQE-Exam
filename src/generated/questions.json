@@ -1,7 +1,7 @@
 {
-  "bankVersion": "a5c38c509dd4",
-  "generatedAt": "2026-12-08T05:48:52.255Z",
-  "lastVerifiedAt": "2026-12-08T05:48:52.252Z",
+  "bankVersion": "b3246d242823",
+  "generatedAt": "2026-12-08T05:50:27.412Z",
+  "lastVerifiedAt": "2026-12-08T05:50:27.412Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -1663,6 +1663,75 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-tort-0004",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "economic-loss-and-psychiatric-injury"
+      ],
+      "stem": "Danube Finance Ltd is considering advancing £400,000 to a wine merchant, Cask & Co. Danube's credit manager writes to Cask's bank, Northgate Bank plc, asking for a reference and stating that it will be used to decide whether to advance that sum. Northgate's branch manager, who has handled Cask's account for six years, replies in writing that Cask is 'a sound business whose account has never been overdrawn and which we regard as good for £400,000'. He had not opened the file, which showed the account five months overdrawn. The letter contains no disclaimer of responsibility. Danube advanced the money, Cask failed three months later, and Danube lost £310,000. Danube sues Northgate for that sum alone, claiming no damage to person or property. Which statement best describes Northgate's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Northgate owed no duty, because negligence does not compensate financial loss that is unconnected with damage to person or property."
+        },
+        {
+          "key": "B",
+          "text": "Northgate owed a duty because it assumed responsibility for the reference, knowing that Danube would rely on it."
+        },
+        {
+          "key": "C",
+          "text": "Northgate owed no duty, because the reference was given free of charge and there was no contract between the two banks."
+        },
+        {
+          "key": "D",
+          "text": "Northgate owed a duty to be honest only, so it is liable just if its branch manager knew the statement was untrue."
+        },
+        {
+          "key": "E",
+          "text": "Northgate owed a duty only because it knew the precise sum Danube proposed to advance and the proposed terms of the loan."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Liability for a careless statement that causes pure economic loss rests on assumption of responsibility, as the Supreme Court confirmed in Playboy Club London Ltd v Banca Nazionale del Lavoro SpA, applying Hedley Byrne & Co Ltd v Heller & Partners Ltd. A party who gives a considered statement in the course of its business, knowing that the recipient will rely on it for a particular transaction, assumes responsibility for its accuracy and owes a duty to take reasonable care, although there is no contract with the recipient and no payment. Northgate knew Danube's identity and that the reference would be used to decide whether to advance £400,000. It gave a written reference with no disclaimer, and its failure to check a file it had held for six years fell below what a reasonably careful bank would do. The duty was therefore owed and broken. Option A is the closest: the general rule is that negligence does not recover pure economic loss, but the assumption of responsibility principle is the settled exception, and a reference given in these terms falls within it rather than within the rule.",
+      "whyWrong": {
+        "A": "The general exclusion of pure economic loss is subject to the established exception for a statement made in the knowledge that it will be relied on, which is the principle applied here.",
+        "C": "Neither payment nor privity is required. The duty rests on the assumption of responsibility, and Hedley Byrne itself concerned a reference given without any contract between the party making it and the recipient.",
+        "D": "The duty is one of reasonable care and skill in checking and reporting, not a duty of honesty alone, so an honest but careless statement can breach it.",
+        "E": "Knowledge of the exact sum and the loan terms is not a precondition. It is enough that the bank knew the purpose for which the reference was sought and that Danube would rely on it."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Playboy Club London Ltd v Banca Nazionale del Lavoro SpA [2018] UKSC 43",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2018/43"
+        },
+        {
+          "type": "case",
+          "cite": "Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Tort — economic loss and psychiatric injury",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-21",
+      "createdAt": "2026-12-08T04:28:26.000Z",
+      "verifiedAt": "2026-12-08T05:50:27.356Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:opencode/tinsel-alpha-free:verifier-103",
+          "agent:opencode/hy4-flash-free:verifier-99"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T05:50:30.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-criminal-law-and-practice-0001",
       "revision": 1,
       "flk": "FLK2",
@@ -2663,6 +2732,86 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-07T07:09:45.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0005",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "leasehold-transactions"
+      ],
+      "stem": "Your firm acts for the buyer of a flat held under a 125-year lease granted in 2008. The lease contains a covenant not to assign without the landlord's consent, such consent not to be unreasonably withheld. The seller has found a buyer and has applied in writing to the landlord, asking for consent and enclosing the buyer's references and the proposed deed of assignment. The landlord has replied in writing, refusing consent on the sole ground that the flat next door was sold last month for a higher price and he would prefer the seller to wait for the market to improve. The lease contains no other covenant that the assignment would breach, there are no arrears and no service charge or ground rent issues. The seller asks whether he can challenge the refusal and what the lawful consequence of it is. Which statement best describes the seller's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The refusal is effective because the landlord may refuse for any reason, the lease being a private contract between the parties."
+        },
+        {
+          "key": "B",
+          "text": "The refusal is effective because a landlord may withhold consent until any reasonable sum for his legal expenses has been paid."
+        },
+        {
+          "key": "C",
+          "text": "The refusal is a breach only if the landlord failed to reply within a reasonable time, since the ground is otherwise his to choose."
+        },
+        {
+          "key": "D",
+          "text": "The refusal is a breach, because consent may lawfully be withheld only where the transaction would put the tenant in breach of a covenant."
+        },
+        {
+          "key": "E",
+          "text": "The refusal is a breach, but the court cannot order the landlord to grant consent and the seller's only remedy is rescission of the contract."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 19(1)(a) of the Landlord and Tenant Act 1927 deems a covenant against assignment without consent to be subject to a proviso that consent is not to be unreasonably withheld, and that proviso does not preclude requiring a reasonable sum for legal expenses. Where the covenant is subject to that qualification, s 1 of the Landlord and Tenant Act 1988 imposes a qualified duty on the landlord, on a written application, to give consent within a reasonable time except where it is reasonable not to give consent, and to give written reasons if consent is withheld. Section 1(5) of the 1988 Act then narrows the question sharply: it is reasonable not to give consent only in a case where, if the landlord withheld consent and the tenant completed the transaction, the tenant would be in breach of a covenant. The landlord's stated reason is a wish to wait for a better price, which is not a covenant of the lease and would not be breached by the assignment. Because no other covenant would be broken, arrears are nil and the lease is otherwise in order, the refusal falls outside s 1(5) and the landlord is in breach of the qualified duty. Option B is the close distractor: the right to require reasonable legal expenses is a permitted condition, not a ground for refusing consent, and here no sum has been claimed. The Leasehold and Freehold Reform Act 2024 (Royal Assent 24 May 2024) does not alter this analysis on these facts: apart from the commencement provisions and the four provisions listed in s 124(2), its provisions come into force on days appointed by the Secretary of State under s 124(3), and it makes no amendment to the consent regime in s 19 of the 1927 Act or s 1 of the 1988 Act.",
+      "whyWrong": {
+        "A": "The lease is a contract, but s 19(1)(a) of the Landlord and Tenant Act 1927 implies the proviso against unreasonable withholding into any such covenant, whatever the lease says, and the 1988 Act then governs how the duty is performed.",
+        "B": "The proviso to s 19(1)(a) lets the landlord require a reasonable sum for legal or other expenses incurred, but that is a condition on consent he is prepared to give. It is not a ground on which consent may lawfully be refused, and no such sum was demanded here.",
+        "C": "Timing is only part of the duty. Under s 1(3) the landlord must both act within a reasonable time and give consent except where it is reasonable not to, and s 1(5) fixes that last question. A timely refusal on a bad ground is still a breach.",
+        "E": "Breach of a duty under the 1988 Act is actionable under s 4 as a claim in tort for breach of statutory duty, so damages are available; nothing in the Act makes rescission of the sale contract the seller's remedy or bars an order that consent be given."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Landlord and Tenant Act 1927, s 19(1)(a) (covenants not to assign without licence or consent)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/17-18/36/section/19"
+        },
+        {
+          "type": "statute",
+          "cite": "Landlord and Tenant Act 1988, s 1 (qualified duty to consent to assigning, underletting etc.)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/26/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Landlord and Tenant Act 1988, s 4 (breach of duty)",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/26/section/4"
+        },
+        {
+          "type": "statute",
+          "cite": "Leasehold and Freehold Reform Act 2024, s 124 (commencement)",
+          "url": "https://www.legislation.gov.uk/ukpga/2024/22/section/124"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice — leasehold transactions: assignment and licences",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-20",
+      "createdAt": "2026-12-07T10:24:00.000Z",
+      "verifiedAt": "2026-12-08T05:50:27.412Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:opencode/tinsel-alpha-free:verifier-103",
+          "agent:opencode/tinsel-alpha-free:verifier-95"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T05:50:30.000Z",
         "disputesResolved": 0
       }
     },

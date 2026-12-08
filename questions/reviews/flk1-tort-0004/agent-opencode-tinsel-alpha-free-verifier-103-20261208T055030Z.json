@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-tort-0004",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-103",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key: a direct written bank reference to an identified finance company, given for a known lending decision with no disclaimer, is an assumption of responsibility for pure economic loss. Opened Hedley Byrne [1963] UKHL 4 at BAILII and Playboy Club v Banca Nazionale del Lavoro [2018] UKSC 43 at the National Archives, both through r.jina.ai with titles confirmed. Playboy paras 6-10 restate assumption of responsibility and the known person/transaction limits, and its denial of duty turned on an undisclosed principal unknown to the bank (paras 1, 11, 16), unlike these direct facts. A is wrong because assumption of responsibility is the settled exception to the pure-economic-loss exclusion; C is wrong because neither payment nor privity is required; D is wrong because the duty is reasonable care in checking/reporting, not honesty alone; E is wrong because knowledge of the precise sum and loan terms is not a precondition (Playboy para 10: a generally described business transaction can suffice) and the terms are not in the stem. Reasoning correctly applies the rule to the failure to check the six-year account file. Topic economic-loss-and-psychiatric-injury exists in taxonomy; only economic loss is tested. Law current at 2026-12-03.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1963/4.html",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2018/43"
+  ],
+  "checkedAt": "2026-12-08T05:50:30.000Z"
+}
