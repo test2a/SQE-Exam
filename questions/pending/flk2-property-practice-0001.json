@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "id": "flk2-property-practice-0001",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "property-practice",
   "topics": [
     "contract-and-exchange"
   ],
-  "stem": "Your firm acts for the buyer of a freehold house. Contracts were exchanged three weeks ago on the Standard Conditions of Sale (Fifth Edition, 2018 Revision) without amendment. Completion was fixed for a working day that has now passed. The buyer's mortgage funds have been delayed by the lender and the buyer did not pay the balance due on the completion date. The seller's solicitor telephones you and says she is sending a notice to complete today. You accept that the buyer is in default and that the seller is ready, able and willing to complete. The buyer asks you how long the notice will give them and what happens to the timetable once it is received. What is the best advice to give the buyer about their position under these conditions?",
+  "stem": "Your firm acts for the buyer of a freehold house. Contracts were exchanged three weeks ago on the Standard Conditions of Sale (Fifth Edition, 2018 Revision), with a special condition varying the completion date. Completion was fixed by that special condition for a working day that has now passed. The buyer's mortgage funds have been delayed by the lender and the buyer did not pay the balance due on the completion date. The seller's solicitor telephones you and says she is sending a notice to complete today. You accept that the buyer is in default and that the seller is ready, able and willing to complete. The buyer asks you how long the notice will give them and what happens to the timetable once it is received. What is the best advice to give the buyer about their position under these conditions?",
   "options": [
     {
       "key": "A",
@@ -27,7 +27,7 @@
     }
   ],
   "answer": "D",
-  "reasoning": "Under condition 6.1.1 of the Standard Conditions of Sale (Fifth Edition, 2018 Revision) completion is due twenty working days after the date of the contract, but time is not of the essence unless a notice to complete has been served. Condition 6.8.1 then allows a party who is ready, able and willing to complete to give such a notice at any time after the time applicable on the completion date, and condition 6.8.2 provides that the parties must complete within ten working days of giving the notice, excluding the day on which it is given, and that for this purpose time is of the essence. The seller's solicitor is ready and willing, the buyer accepts it is in default, so the notice is validly available to her and it shifts the timetable to that fixed period and makes time of the essence. Option A is the closest distractor: ten calendar days and no change to the position on time closely mirror the real figures, but the condition counts working days and expressly makes time of the essence on service, so A is wrong on both limbs. The notice does not, by itself, entitle the seller to rescind immediately: condition 7.4.2 lets the seller rescind only if the buyer then fails to comply with the notice, so C misstates the consequence for the buyer and its automatic return of the deposit.",
+  "reasoning": "Under condition 6.1.1 of the Standard Conditions of Sale (Fifth Edition, 2018 Revision) completion is due twenty working days after the date of the contract unless the contract provides otherwise; here a special condition fixed an earlier completion date that has passed. Time is not of the essence unless a notice to complete has been served. Condition 6.8.1 then allows a party who is ready, able and willing to complete to give such a notice at any time after the time applicable on the completion date, and condition 6.8.2 provides that the parties must complete within ten working days of giving the notice, excluding the day on which it is given, and that for this purpose time is of the essence. The seller's solicitor is ready and willing, the buyer accepts it is in default, so the notice is validly available to her and it shifts the timetable to that fixed period and makes time of the essence. Option A is the closest distractor: ten calendar days and no change to the position on time closely mirror the real figures, but the condition counts working days and expressly makes time of the essence on service, so A is wrong on both limbs. The notice does not, by itself, entitle the seller to rescind immediately: condition 7.4.2 lets the seller rescind only if the buyer then fails to comply with the notice, so C misstates the consequence for the buyer and its automatic return of the deposit.",
   "whyWrong": {
     "A": "Ten calendar days is the wrong measure because condition 6.8.2 counts ten working days, and the condition says expressly that time becomes of the essence once the notice is given rather than only on a later court application.",
     "B": "Twenty working days is the default period from the date of the contract under condition 6.1.1, not the length of a notice to complete, and no second notice is required for time to become of the essence.",
@@ -48,18 +48,8 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Property Law and Practice — contract and exchange of contracts (Standard Conditions of Sale; notice to complete)",
   "difficulty": "standard",
-  "status": "verified",
-  "createdBy": "agent:bharatcode/glm-5.3-flash:author-1",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
   "createdAt": "2026-12-03T06:00:34.000Z",
-  "verifiedAt": "2026-12-03T10:22:55.240Z",
-  "verification": {
-    "approvals": 2,
-    "reviewers": [
-      "agent:bharatcode/glm-5.3-flash:verifier-1",
-      "agent:bharatcode/deepseek-v4.1-flash:verifier-1"
-    ],
-    "lawCheckedAt": "2026-12-03T09:14:28.000Z",
-    "disputesResolved": 0
-  },
   "optionsStandard": 4
 }
