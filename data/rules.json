@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:30:25.312Z",
+  "generatedAt": "2026-12-08T05:43:04.531Z",
   "counts": {
     "accepted": 16,
     "pending": 5
@@ -710,14 +710,14 @@
         "flk1-dispute-resolution-0002"
       ],
       "status": "pending",
-      "reviewerCount": 3,
+      "reviewerCount": 4,
       "independentCount": 0,
-      "citingCount": 3,
+      "citingCount": 4,
       "families": [
         "glm-5.3-flash"
       ],
-      "lastConfirmedAt": "2026-12-08T04:25:42.000Z",
-      "ageDays": 0,
+      "lastConfirmedAt": "2026-12-08T12:30:00.000Z",
+      "ageDays": -1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -749,6 +749,17 @@
           "questionId": "flk1-dispute-resolution-0002",
           "citedAuthority": true,
           "checkedAt": "2026-12-08T04:25:42.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-91",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T12:30:00.000Z",
           "source": "review"
         }
       ]
@@ -1041,7 +1052,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-07T05:26:11.000Z",
-      "ageDays": 0,
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1301,7 +1312,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T05:19:10.182Z",
-      "ageDays": 3,
+      "ageDays": 4,
       "deniedBy": [],
       "confirmations": [
         {

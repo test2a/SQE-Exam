@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-trusts-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-85",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the key: B, because moving the whole fund into one unquoted start-up ignores s 4(1) and both standard investment criteria. Opened the Trustee Act 2000 (2000 c 29) ss 1, 3, 4 and Sch 1 through the r.jina.ai text proxy; the returned title was 'Trustee Act 2000' and each page resolved to ukpga/2000/29, so the pages match the citations. s 3(1) reads 'Subject to the provisions of this Part, a trustee may make any kind of investment that he could make if he were absolutely entitled to the assets of the trust.' s 4(1) reads 'In exercising any power of investment, whether arising under this Part or otherwise, a trustee must have regard to the standard investment criteria.' s 4(3)(a)-(b) define those criteria as the suitability of the investment to the trust and 'the need for diversification of investments of the trust, in so far as is appropriate to the circumstances of the trust'; s 4(2) is the separate duty to review. s 1(1) requires 'such care and skill as is reasonable in the circumstances', having regard to (a) the trustee's special knowledge or experience and (b) where he acts in the course of a business or profession, the special knowledge reasonably expected of that calling. Sch 1 para 1 applies the duty of care 'when exercising the general power of investment or any other power of investment, however conferred' (a) and 'when carrying out a duty to which he is subject under section 4 or 5' (b). On distractor A specifically: it is truly wrong, not merely incomplete. Its premise is correct - s 3(1) does permit the kind of investment an absolute owner could make - but its stated conclusion, 'There is no breach', is a legal conclusion that is false, because the s 3 power must be exercised subject to the mandatory s 4(1) duty. A statement that ends in the wrong conclusion cannot be rescued as a partial statement of the rule, and the stem asks which statement best describes the trustees' position, so A cannot stand beside B. C is wrong because it confines breach to the s 4(2) review duty; s 4(1) bites when the investment is made. D is wrong because s 1(1) imposes one duty on all trustees, adjusted by (a) and (b); a lay trustee is held to a lower but real standard, not to no duty of skill. E is wrong because Sch 1 para 1(a) expressly covers the exercise of the power of investment, not only management and sale. The whole-fund concentration in a single unquoted start-up for a trust whose life tenant depends on the income is a failure of both suitability and diversification, so B is the only true ground of breach offered. Law current: the pages are the latest available (Revised) text; no amendment after lawAsOf 2026-12-03 (or before it) alters ss 1, 3, 4 or Sch 1, and the s 5 advice duty in the reasoning is accurately stated. Spec: FLK2 trusts; subject trusts and topic trustee-duties-and-powers both exist in data/taxonomy.json, the TA 2000 investment duties are within the SQE1 FLK2 trusts syllabus, the law is English and Welsh, and the difficulty is appropriate. The solicitor-as-professional-trustee sentence in the reasoning assumes he acts in the course of practice; that assumption only supports the ancillary s 1 point and does not affect the s 4 answer."
+  ,
+  "citations": [
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/2000/29/section/1",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/2000/29/section/3",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/2000/29/section/4",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/2000/29/schedule/1"
+  ],
+  "checkedAt": "2026-12-08T04:56:10.000Z"
+}
