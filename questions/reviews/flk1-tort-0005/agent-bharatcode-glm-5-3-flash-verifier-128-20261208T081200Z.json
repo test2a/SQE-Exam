@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-tort-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-128",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key: I chose A. Opened both judgments on the National Archives Find Case Law service and confirmed titles and citations. BXB [2023] UKSC 15, para 58 (Lord Burrows) restates the two-stage test exactly as the reasoning claims: stage 1 whether the relationship is employment or akin to employment (admitted here), stage 2 whether the wrongful conduct was so closely connected with acts the tortfeasor was authorised to do that it can fairly and properly be regarded as done in the course of the employment or quasi-employment. Mohamud [2016] UKSC 11 decides the near-identical configuration: para 5 facts (employee followed the customer out, punched him, ignored his supervisor's instructions), para 47 (his job was to attend to customers; the events were an unbroken sequence; he was purporting to act about his employer's business and it was just to hold the employer liable), para 48 (motive irrelevant). The cleaning-charge dispute was squarely within the agent's authorised functions (checking returns, payment, answering questions about charges), so following the customer across the forecourt and assaulting him is an extension of that dealing; the written prohibition does not define away the function. B fails because vicarious liability does not depend on fault of the employer (BXB para 1: it is not dependent on proving the fault of the defendant); careless recruitment would ground a separate direct claim, not this one. C fails on Mohamud para 48. D fails because in Mohamud leaving the counter against a supervisor's instruction did not sever the connection (para 47 rejects the metaphorical removal of the uniform on stepping out). E fails because the employee's conviction and own liability are additional to, not a substitute for, the employer's vicarious liability. Both cases remain good law at lawAsOf 2026-12-03 and today; no subsequent development changes the answer. Topic employers-and-vicarious-liability exists in data/taxonomy.json.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2016/11",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2023/15"
+  ],
+  "checkedAt": "2026-12-08T08:12:00.000Z"
+}

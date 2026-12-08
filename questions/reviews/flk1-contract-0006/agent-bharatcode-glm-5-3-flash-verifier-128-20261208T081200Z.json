@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-contract-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-128",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key: I chose C. Opened SOGA 1979 ss 13 and 14 on legislation.gov.uk via the r.jina.ai text proxy (latest revised version; last amendment 1.10.2015 inserting s 13(5); title and URL confirmed). s 13(1) implies a term that goods correspond with the description; s 13(1A) makes it a condition as regards England and Wales and Northern Ireland; s 13(3) provides that a sale of goods is not prevented from being a sale by description by reason only that, being exposed for sale or hire, they are selected by the buyer, so the pre-contract inspection and selection by the vineyard's engineer do not displace the description term. The delivered 2015 Model 2 at 3,000 bottles an hour does not correspond with the contract description (2019 Model 4 at 6,000 bottles an hour), so the condition is broken. s 13(5) does not disapply the section: this is a B2B sale between a vineyard company and a dealer, so the Consumer Rights Act 2015 Chapter 2 does not apply. A fails directly on s 13(3); B fails because making a purpose known and relying on the seller's skill and judgment (text of s 14(3) checked) is the gateway to the separate fitness-for-purpose term, not to the description term, which requires no reliance; D fails because the description is in the written contract itself and is a condition, so breach gives damages and rescission for misrepresentation is neither necessary nor the only remedy; E fails because s 13 contains no second-hand goods exception and s 14 satisfactory quality is an additional term, not a substitute. npm run q:figures passed (no numeric options). No amendment after lawAsOf 2026-12-03 changes the answer. Topic terms-express-and-implied exists in data/taxonomy.json.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/13",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/14"
+  ],
+  "checkedAt": "2026-12-08T08:12:00.000Z"
+}

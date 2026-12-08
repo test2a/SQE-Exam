@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:03:51.175Z",
+  "generatedAt": "2026-12-08T08:09:11.505Z",
   "counts": {
     "accepted": 16,
     "pending": 5
@@ -409,15 +409,15 @@
         "flk2-land-law-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 4,
-      "independentCount": 3,
-      "citingCount": 4,
+      "reviewerCount": 6,
+      "independentCount": 4,
+      "citingCount": 6,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T06:30:02.000Z",
+      "lastConfirmedAt": "2026-12-08T08:04:24.000Z",
       "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
@@ -470,6 +470,28 @@
           "questionId": "flk2-land-law-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-08T06:30:02.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-123",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-land-law-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T08:03:48.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:opencode/tinsel-alpha-free:verifier-127",
+          "model": "opencode/tinsel-alpha-free",
+          "family": "tinsel-alpha-free",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-land-law-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T08:04:24.000Z",
           "source": "review"
         }
       ]

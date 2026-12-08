@@ -1,7 +1,7 @@
 {
-  "bankVersion": "8cd4d8878e1d",
-  "generatedAt": "2026-12-08T07:59:08.668Z",
-  "lastVerifiedAt": "2026-12-08T07:59:08.668Z",
+  "bankVersion": "3df0d39be40b",
+  "generatedAt": "2026-12-08T08:11:15.350Z",
+  "lastVerifiedAt": "2026-12-08T08:11:15.350Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -962,6 +962,76 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-contract-0006",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "terms-express-and-implied"
+      ],
+      "stem": "A vineyard company agrees in writing to buy a bottling line from a dealer in used winery equipment. The written contract describes the subject of the sale as 'a 2019 Bertola Model 4 filler, rated at 6,000 bottles an hour'. Before signing, the vineyard's engineer visited the dealer's yard, watched the line running, inspected it closely and told the dealer that this was the machine the vineyard wanted. The line delivered is a 2015 Bertola Model 2 rebuilt with Model 4 body panels; its rated capacity is 3,000 bottles an hour. The dealer says that the description was not a term of the contract because the vineyard chose the machine for itself, and that the vineyard in any event received the Bertola filler it inspected. Which statement best describes the dealer's obligation as to the description?",
+      "options": [
+        {
+          "key": "A",
+          "text": "There is no obligation as to description, because the machine was exposed for sale and selected by the buyer after inspection."
+        },
+        {
+          "key": "B",
+          "text": "The obligation as to description is owed only if the buyer made known the capacity it needed and relied on the dealer's skill and judgment."
+        },
+        {
+          "key": "C",
+          "text": "The machine must correspond with the contract description, and the buyer's own inspection and selection do not prevent that."
+        },
+        {
+          "key": "D",
+          "text": "The buyer's only right is to rescind for misrepresentation, because a statement about a machine's model and capacity is not a contractual description."
+        },
+        {
+          "key": "E",
+          "text": "The obligation is only that the machine is of satisfactory quality, because a sale of second-hand goods carries no description term."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 13(1) of the Sale of Goods Act 1979 implies into a contract for the sale of goods by description a term that the goods will correspond with the description, and s 13(1A) makes that term a condition in England and Wales. The written contract identifies the subject of the sale as a 2019 Bertola Model 4 rated at 6,000 bottles an hour. The machine delivered is a 2015 Model 2 with half that capacity, so it does not correspond with the description and the implied term is broken. Section 13(3) answers the dealer's first point directly: a sale is not prevented from being a sale by description by reason only that, the goods being exposed for sale, they are selected by the buyer. The engineer's inspection therefore does not remove the description term, and it makes no difference that the machine was second-hand, because s 13 applies to any sale of goods by description and is not confined to new goods. Option B is the closest distractor because reliance on the seller's skill and judgment is the route to the separate fitness-for-purpose term in s 14(3); it has nothing to do with s 13, which requires no reliance at all.",
+      "whyWrong": {
+        "A": "Section 13(3) provides that a sale is not prevented from being a sale by description because the goods were exposed for sale and selected by the buyer, so inspection and selection do not displace the description term.",
+        "B": "Reliance on the seller's skill and judgment is required for the fitness-for-purpose term implied by s 14(3), not for the description term in s 13, which depends only on there being a sale by description.",
+        "D": "A description in a written contract of sale is a contractual term implied by s 13; the buyer is not driven back onto misrepresentation, and rescission is not the only remedy available.",
+        "E": "Section 13 applies to second-hand goods as much as to new ones, and the satisfactory quality term in s 14 is a separate implied term that does not displace the description term."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sale of Goods Act 1979, s 13 (sale by description)",
+          "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/13"
+        },
+        {
+          "type": "statute",
+          "cite": "Sale of Goods Act 1979, s 14(3) (fitness for purpose)",
+          "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/14"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Contract — express and implied terms, incorporation and construction",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-23",
+      "createdAt": "2026-12-08T06:38:52.000Z",
+      "verifiedAt": "2026-12-08T08:11:15.307Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-128",
+          "agent:opencode/tinsel-alpha-free:verifier-127"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T08:12:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-dispute-resolution-0001",
       "revision": 1,
       "flk": "FLK1",
@@ -1896,6 +1966,146 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-tort-0005",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "employers-and-vicarious-liability"
+      ],
+      "stem": "A customer returns a hired van to a depot and disputes a cleaning charge at the return desk. The desk agent's duties are to check returned vehicles, take payment and answer questions about charges. The argument becomes heated, the customer walks towards the exit, and the agent follows him across the forecourt, pulls him back by the arm and punches him, breaking his jaw. The depot's written instructions forbid staff to leave the desk or to touch a customer. The agent is dismissed and later convicted of assault. The customer sues the hire company, which accepts that the agent was its employee but denies vicarious liability for the assault. Which statement best describes the company's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The company is liable, because the assault arose out of the very business the agent was employed to conduct with the customer."
+        },
+        {
+          "key": "B",
+          "text": "The company is liable only if it was careless in recruiting or supervising the agent, because vicarious liability depends on the employer's own fault."
+        },
+        {
+          "key": "C",
+          "text": "The company is not liable, because an assault committed for personal reasons falls outside the employment whatever the agent's duties were."
+        },
+        {
+          "key": "D",
+          "text": "The company is not liable, because the agent was expressly forbidden to touch customers and had left the place where his work was done."
+        },
+        {
+          "key": "E",
+          "text": "The company is not liable, because the customer's only remedy is against the agent, who has been convicted of the assault."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Vicarious liability requires a relationship of employment or one akin to it, and then a sufficient connection between that relationship and the wrongdoing: Trustees of the Barry Congregation of Jehovah's Witnesses v BXB [2023] UKSC 15, para 58. The relationship here is admitted. The stage two test is whether the wrongful conduct was so closely connected with acts the employee was authorised to do that it can fairly and properly be regarded as done in the course of the employment. The agent's authorised acts were to deal with this customer about the charge, and the confrontation was an unbroken sequence beginning with that authorised dealing. In Mohamud v WM Morrison Supermarkets plc [2016] UKSC 11 the Supreme Court held an employer liable where an employee followed a customer out, ignored his supervisor and assaulted him: the employee was purporting to act about his employer's business, and his motive was irrelevant. The prohibition and the conviction do not alter that analysis. Option D is the closest distractor, because a prohibition and leaving the counter look like a severance of the link, but Mohamud decides that they are not.",
+      "whyWrong": {
+        "B": "Vicarious liability is strict and does not depend on fault of the employer, so care in recruitment or supervision is not the test; such carelessness may support a separate direct claim, which is not the claim made here.",
+        "C": "Motive is not decisive. In Mohamud the employee's personal, even racist, reasons did not prevent liability where he was acting in connection with the business of dealing with customers.",
+        "D": "An express prohibition, and the fact that the employee left the counter, did not sever the link in Mohamud, where the employee ignored his supervisor and followed the customer out; the question is the connection with his authorised functions.",
+        "E": "A conviction of the employee does not extinguish the employer's vicarious liability, which is additional to, and not a substitute for, the wrongdoer's own liability."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Mohamud v WM Morrison Supermarkets plc [2016] UKSC 11",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2016/11"
+        },
+        {
+          "type": "case",
+          "cite": "Trustees of the Barry Congregation of Jehovah's Witnesses v BXB [2023] UKSC 15",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2023/15"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Tort — employers' liability and vicarious liability",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-23",
+      "createdAt": "2026-12-08T06:38:52.000Z",
+      "verifiedAt": "2026-12-08T08:11:15.330Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-128",
+          "agent:opencode/tinsel-alpha-free:verifier-127"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T08:12:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0006",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "negligence-remoteness-and-defences"
+      ],
+      "stem": "A cyclist is riding home after dark when a van turns across his path and knocks him off. The van driver had been travelling above the speed limit and looking at his phone. The cyclist's rear lamp had failed that morning and he had not replaced it, and he was wearing dark clothing. An accident reconstruction concludes that the driver would probably have seen the cyclist in time to stop had the lamp been working. The cyclist breaks his wrist and claims damages for his injury and lost earnings. The driver admits that he drove negligently but argues that the cyclist's own conduct should defeat the claim altogether. Which statement best describes the effect of the cyclist's conduct on his claim?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claim fails entirely, because a claimant whose own carelessness contributed to his injury cannot recover damages."
+        },
+        {
+          "key": "B",
+          "text": "Damages are reduced by one half, because responsibility is shared equally whenever both parties are at fault."
+        },
+        {
+          "key": "C",
+          "text": "The claim is unaffected, because the driver's speeding and use of his phone were the only effective causes of the collision."
+        },
+        {
+          "key": "D",
+          "text": "Damages are reduced by the share of responsibility that the court considers just and equitable."
+        },
+        {
+          "key": "E",
+          "text": "Damages are reduced by whatever share of blame the driver's insurers accept when the claim is settled."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 1(1) of the Law Reform (Contributory Negligence) Act 1945 provides that where damage results partly from the claimant's own fault and partly from the fault of another, the claim is not defeated by the claimant's fault, but the damages are reduced to such extent as the court thinks just and equitable having regard to the claimant's share in the responsibility for the damage. Section 4 treats as fault an act or omission which, apart from the Act, would have founded the defence of contributory negligence. The reconstruction shows that the failed lamp and dark clothing made a real contribution to the collision, so the cyclist bears a share of responsibility and the award will be reduced, perhaps substantially, but it is not extinguished. The driver's speeding and use of the phone remain operative causes, so the claim survives. Section 1(2) requires the court to find and record the total damages before applying the reduction. Option C is the closest distractor: the driver's negligence is clear, but the reconstruction defeats the assertion that the cyclist's carelessness played no part.",
+      "whyWrong": {
+        "A": "Section 1(1) abolished the complete defence of contributory negligence: the claim is not defeated by the claimant's fault, but the damages are reduced to the extent the court thinks just and equitable.",
+        "B": "There is no fixed fifty per cent rule; s 1(1) leaves the extent of the reduction to the court's judgment of what is just and equitable on the facts of the case.",
+        "C": "The reconstruction shows that the missing lamp did contribute to the collision, so the driver's speeding and phone use were not the only effective causes and the cyclist's share must be reflected.",
+        "E": "The court, not the insurer, fixes the reduction under s 1(1); a view taken by the driver's insurers in settlement negotiations has no effect on the apportionment the court makes."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Law Reform (Contributory Negligence) Act 1945, s 1 (apportionment of liability)",
+          "url": "https://www.legislation.gov.uk/ukpga/1945/28/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Law Reform (Contributory Negligence) Act 1945, s 4 (meaning of fault)",
+          "url": "https://www.legislation.gov.uk/ukpga/1945/28/section/4"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Tort — negligence: remoteness, contributory negligence and volenti",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-23",
+      "createdAt": "2026-12-08T06:38:52.000Z",
+      "verifiedAt": "2026-12-08T08:11:15.350Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-128",
+          "agent:opencode/tinsel-alpha-free:verifier-127"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T08:12:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-criminal-law-and-practice-0001",
       "revision": 2,
       "flk": "FLK2",
@@ -2448,14 +2658,16 @@
       "status": "verified",
       "createdBy": "agent:bharatcode/glm-5.3-flash:author-2",
       "createdAt": "2026-12-03T06:01:15.482Z",
-      "verifiedAt": "2026-12-03T09:22:45.808Z",
+      "verifiedAt": "2026-12-08T08:05:32.416Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:opencode/tinsel-alpha-free:verifier-127",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-123",
           "agent:opencode/tinsel-alpha-free:verifier-110"
         ],
-        "crossModelApprovals": false,
-        "lawCheckedAt": "2026-12-08T06:30:02.000Z",
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T08:04:24.000Z",
         "disputesResolved": 0
       }
     },

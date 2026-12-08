@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-tort-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-128",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key: I chose D. Opened the Law Reform (Contributory Negligence) Act 1945 ss 1 and 4 on legislation.gov.uk via the r.jina.ai text proxy (latest revised text, stated up to date with all changes in force on or before 8 December 2026; title and URL confirmed). s 1(1) confirmed verbatim: where damage results partly from the claimant's own fault and partly from the fault of another, the claim is not defeated but damages are reduced to such extent as the court thinks just and equitable having regard to the claimant's share in the responsibility, which is exactly option D. s 1(2) confirmed (court shall find and record the total damages which would have been recoverable if the claimant had not been at fault) and correctly stated in the reasoning. s 4 confirmed: fault means negligence, breach of statutory duty or other act or omission which gives rise to a liability in tort or would, apart from this Act, give rise to the defence of contributory negligence; the reasoning quotes only the second limb, which is the limb relevant to the claimant's omission (failed lamp, dark clothing), so the paraphrase is accurate for the point it makes and not misleading. The reconstruction supplies the causal contribution (the driver would probably have seen the cyclist in time to stop), so a reduction is warranted while the claim survives. A fails because s 1(1) ends the complete defence as between claimant and defendant; B fails because there is no fixed half-share rule, the extent being the court's judgment; C fails because the reconstruction defeats the assertion that the cyclist's conduct played no part; E fails because s 1(1) vests the apportionment in the court, not the insurers. The 2026 asp 10 annotations on the Act page are Scottish Parliament measures (Act restricted; s 5(aa)) and do not affect the English law answer; no E+W amendment after lawAsOf 2026-12-03 changes it. Topic negligence-remoteness-and-defences exists in data/taxonomy.json.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1945/28/section/1",
+    "https://www.legislation.gov.uk/ukpga/1945/28/section/4"
+  ],
+  "checkedAt": "2026-12-08T08:12:00.000Z"
+}
