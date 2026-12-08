@@ -1,4 +1,14 @@
-_Updated 2026-12-08 06:30 UTC. Push at most one or two times a day; commit locally in batches and push when the build passes._
+_Updated 2026-12-08 08:30 UTC. Push at most one or two times a day; commit locally in batches and push when the build passes._
+
+### Round: three-model once-over audit and repair
+
+Nemotron (FLK1), Tinsel (FLK2) and Hy4 (cross-cutting) re-audited the whole bank. All 25 FLK1 questions were sound. FLK2 had six four-option questions, two Standard Conditions citation errors, four longest-option length cues and two unverifiable authority URLs; all were fixed, revised and re-reviewed. The cross-cutting pass flagged one blocking review (contract-0005) and five verified questions missing a second independent approval.
+
+contract-0005 exposed a correction: the first repair changed UCTA 1977 s 6(1A) to s 6(2), but s 6(1A) is the current B2B route (SOGA ss 13-15; s 6(5) excludes consumer contracts) and s 6(2)-(3) were omitted on 1 October 2015. Reverted to s 6(1A) and re-approved. land-law-0006 was reworked so the transferee is a volunteer and the prescriptive use is eighteen months.
+
+The three land-law and three FLK1 pending questions were promoted. Bank: 61 verified (FLK1 28, FLK2 33), 0 pending, 218 reviews. Pushed as d179840; CI green. A local metadata pass records the cross-family strengthening approvals on the re-reviewed verified questions.
+
+**Next:** the last cross-family strengthening reviews for wills-0001, land-law-0005 and land-law-0006 (currently two tinsel approvals each); fold them into the next push.
 
 ### Round: full queue cleared and four audits completed
 
