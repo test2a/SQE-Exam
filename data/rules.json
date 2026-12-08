@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:22:36.172Z",
+  "generatedAt": "2026-12-08T04:30:25.312Z",
   "counts": {
     "accepted": 16,
     "pending": 5
@@ -710,14 +710,14 @@
         "flk1-dispute-resolution-0002"
       ],
       "status": "pending",
-      "reviewerCount": 2,
+      "reviewerCount": 3,
       "independentCount": 0,
-      "citingCount": 2,
+      "citingCount": 3,
       "families": [
         "glm-5.3-flash"
       ],
-      "lastConfirmedAt": "2026-12-03T12:20:00.000Z",
-      "ageDays": 4,
+      "lastConfirmedAt": "2026-12-08T04:25:42.000Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -739,6 +739,17 @@
           "questionId": "flk1-dispute-resolution-0002",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T12:20:00.000Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-90",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T04:25:42.000Z",
+          "source": "review"
         }
       ]
     },
@@ -823,15 +834,15 @@
         "flk2-property-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 3,
-      "independentCount": 2,
-      "citingCount": 2,
+      "reviewerCount": 5,
+      "independentCount": 4,
+      "citingCount": 4,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash"
       ],
-      "lastConfirmedAt": "2026-12-03T10:51:58.224Z",
-      "ageDays": 4,
+      "lastConfirmedAt": "2026-12-08T04:24:44.000Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -873,6 +884,28 @@
           "questionId": "flk2-property-practice-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T10:51:58.224Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-88",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T04:23:15.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-90",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T04:24:44.000Z",
+          "source": "review"
         }
       ]
     },
@@ -898,15 +931,15 @@
         "flk2-property-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 3,
-      "independentCount": 2,
-      "citingCount": 2,
+      "reviewerCount": 5,
+      "independentCount": 4,
+      "citingCount": 4,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash"
       ],
-      "lastConfirmedAt": "2026-12-03T10:51:58.224Z",
-      "ageDays": 4,
+      "lastConfirmedAt": "2026-12-08T04:24:44.000Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -948,6 +981,28 @@
           "questionId": "flk2-property-practice-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T10:51:58.224Z"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-88",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T04:23:15.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-90",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-property-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-08T04:24:44.000Z",
+          "source": "review"
         }
       ]
     },
