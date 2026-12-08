@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0004",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "breach-of-trust-and-remedies"
+  ],
+  "stem": "A trustee of a family trust transferred GBP 80,000 of trust money to his own company eight years ago and used it to buy a van for the company. The beneficiaries have only now discovered the transfer. The trustee says that any claim is barred because more than six years have passed since the breach. The beneficiaries ask whether the limitation period defeats their claim. Which statement best describes the position under the Limitation Act 1980?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claim is barred, because an action by a beneficiary for breach of trust must be brought within six years of the breach in every case, whatever the trustee's conduct or dishonesty."
+    },
+    {
+      "key": "B",
+      "text": "The claim is barred, because the beneficiaries' right of action accrued when the transfer was made and they could have inspected the accounts."
+    },
+    {
+      "key": "C",
+      "text": "The claim is not barred, because actions by beneficiaries against trustees are subject to a twelve-year period."
+    },
+    {
+      "key": "D",
+      "text": "The claim is not barred, because there is no limitation period for any claim by a beneficiary against a trustee."
+    },
+    {
+      "key": "E",
+      "text": "The claim is not barred: section 21(1) imposes no period where the trustee retained trust property or acted fraudulently, and section 21(3) covers only other breaches."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 21(1) of the Limitation Act 1980 provides that no period of limitation applies to an action by a beneficiary under a trust where the action is for fraud or a fraudulent breach of trust to which the trustee was a party or privy, or to recover trust property or the proceeds of trust property from the trustee, or property previously received by the trustee and converted to his use. Section 21(3) then imposes a six-year period for other actions by a beneficiary to recover trust property or in respect of breach of trust. The trustee deliberately transferred trust money to his own company and applied it for the company's benefit, which is a fraudulent breach and a conversion of trust property to his use, so the six-year period does not bar the claim. Option A is the closest distractor because six years is the ordinary period for breach of trust, but s 21(1) removes it on these facts.",
+  "whyWrong": {
+    "A": "Six years is the period under s 21(3) for ordinary breaches, but s 21(1) removes any limitation period where the trustee has acted fraudulently or retained or converted trust property.",
+    "B": "The accrual date does not rescue the trustee: s 21(1) applies whatever the date of accrual where the breach is fraudulent or the property is retained or converted.",
+    "C": "The Act prescribes six years for ordinary breach of trust, not twelve.",
+    "D": "Section 21(3) still imposes six years for other breaches, so it is not true that no period ever applies."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 21",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/21"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Trusts — breach of trust and remedies (Limitation Act 1980, s 21)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-25",
+  "createdAt": "2026-12-08T08:45:00.000Z"
+}

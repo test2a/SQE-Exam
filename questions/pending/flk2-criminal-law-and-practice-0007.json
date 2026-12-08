@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0007",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "criminal-damage"
+  ],
+  "stem": "A man is charged with criminal damage after he broke a window in his neighbour's greenhouse to rescue his dog, which had become trapped inside. He says that he believed the neighbour had consented to him entering the greenhouse if the dog was in distress, although the neighbour had never said so and the man had never asked. The prosecution says that his belief was unreasonable and that he therefore had no lawful excuse. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "He is guilty, because a belief in consent is a lawful excuse only if it is reasonable, and his belief was not reasonable in the circumstances."
+    },
+    {
+      "key": "B",
+      "text": "He is not guilty: an honest belief in consent is a lawful excuse under section 5(2)(a), and section 5(3) makes reasonableness irrelevant."
+    },
+    {
+      "key": "C",
+      "text": "He is guilty, because a mistake about consent is a mistake of law and cannot excuse criminal damage."
+    },
+    {
+      "key": "D",
+      "text": "He is not guilty, because the greenhouse belonged to him and a person cannot damage his own property."
+    },
+    {
+      "key": "E",
+      "text": "He is guilty unless he can show that he had a written licence to enter the greenhouse."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 1(1) of the Criminal Damage Act 1971 requires the destruction or damage to be caused without lawful excuse, intending damage or being reckless as to it. Section 5(2)(a) treats a person as having a lawful excuse if, at the time of the act, he believed that the person or persons whom he believed to be entitled to consent had consented, or would have consented if they had known of the damage and its circumstances. Section 5(3) provides that it is immaterial whether the belief was justified or not, provided it was honestly held. The man's belief that the neighbour would consent in an emergency is therefore capable of being a lawful excuse even if it was unreasonable and even though the neighbour had never actually said so. Option A is the closest distractor because reasonableness feels intuitively relevant, but the statute expressly makes it irrelevant.",
+  "whyWrong": {
+    "A": "Section 5(3) makes the reasonableness of the belief irrelevant if it was honestly held; an unreasonable but honest belief can still found the excuse.",
+    "C": "A belief that the owner consented is a belief about a fact, not a mistake of law, and s 5(2)(a) is engaged.",
+    "D": "The greenhouse belonged to the neighbour, not to the man, so the ownership point is untrue.",
+    "E": "No written licence is required; s 5(2)(a) depends on an honest belief in consent, not on any document."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Criminal Damage Act 1971, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1971/48/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Criminal Damage Act 1971, s 5 (without lawful excuse)",
+      "url": "https://www.legislation.gov.uk/ukpga/1971/48/section/5"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Criminal Law and Practice — criminal damage (Criminal Damage Act 1971, ss 1 and 5)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-25",
+  "createdAt": "2026-12-08T08:45:00.000Z"
+}

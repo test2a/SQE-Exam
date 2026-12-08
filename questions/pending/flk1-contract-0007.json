@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0007",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "privity-and-third-party-rights"
+  ],
+  "stem": "Brightline Ltd contracts with EventCo to provide lighting for a music festival. The written contract states that EventCo will pay GBP 12,000 to Northgate Security Ltd, whose guards will provide crowd control at the festival. Northgate is named in the contract but is not a party to it and has given no consideration to Brightline or EventCo. EventCo cancels the festival and refuses to pay Northgate, saying that only Brightline can sue because Northgate is a stranger to the contract. Northgate asks whether it can enforce the payment term. Which statement best describes Northgate's position under the Contracts (Rights of Third Parties) Act 1999?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Northgate cannot enforce the term, because the doctrine of privity of contract prevents a person who is not a party from suing on a contract in any circumstances."
+    },
+    {
+      "key": "B",
+      "text": "Northgate can enforce the term only if it shows that it provided consideration for the promise, because the 1999 Act preserves the requirement of consideration."
+    },
+    {
+      "key": "C",
+      "text": "Northgate can enforce the term because it is named in the contract and the term purports to benefit it, unless the parties did not intend the term to be enforceable by it."
+    },
+    {
+      "key": "D",
+      "text": "Northgate can enforce the term because the 1999 Act abolishes privity entirely, so anyone who benefits from a contract may sue on any of its terms."
+    },
+    {
+      "key": "E",
+      "text": "Northgate can enforce the term only if the contract is executed as a deed, because the 1999 Act applies only to contracts made by deed."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 1(1) of the Contracts (Rights of Third Parties) Act 1999 allows a third party to enforce a term in his own right where the contract expressly provides that he may (s 1(1)(a)) or where the term purports to confer a benefit on him (s 1(1)(b)). Section 1(3) requires the third party to be expressly identified by name, as a member of a class or as answering a particular description, and Northgate is named. The exception in s 1(2) applies where, on a proper construction, the parties did not intend the term to be enforceable by the third party; nothing in these facts suggests that. The Act gives the third party a direct right and does not require consideration from him, so the old privity objection and the consideration point both fail. Option A is the closest distractor because privity is the general rule, but s 1 creates a statutory exception, and the section is engaged here.",
+  "whyWrong": {
+    "A": "Privity is the general rule, but s 1 of the 1999 Act creates an exception where the third party is identified and the term purports to benefit him, so the objection is not absolute.",
+    "B": "The 1999 Act gives the third party a right to enforce the term in his own right; it does not require him to have provided consideration, and none of the statutory conditions depends on consideration.",
+    "D": "Section 1(1) is not a general abolition of privity: it requires an identified third party and a term that expressly or purportedly benefits him, and s 1(2) preserves the parties' contrary intention.",
+    "E": "The 1999 Act applies to contracts generally, not only to deeds, and s 1(3) expressly allows identification by name, class or description."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Contracts (Rights of Third Parties) Act 1999, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1999/31/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract — privity and third-party rights (Contracts (Rights of Third Parties) Act 1999, s 1)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-25",
+  "createdAt": "2026-12-08T08:45:00.000Z"
+}

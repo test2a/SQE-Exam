@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0007",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "tort-defences-and-limitation"
+  ],
+  "stem": "On 3 February 2023 a warehouse employee injured her back when a defective hoist failed. She did not think the injury was serious and returned to work. In September 2026 a consultant told her that the accident had caused permanent nerve damage and that the hoist's brake had been defective for years. She wants to sue her employer in negligence for personal injury. The employer says that any claim is now barred because more than three years have passed since the accident. Which statement best describes the limitation position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claim is barred, because an action for personal injury must be brought within three years of the accident, and no later date is relevant."
+    },
+    {
+      "key": "B",
+      "text": "The claim is barred, because an action for personal injury must be brought within six years of the accident under the general tort limitation period."
+    },
+    {
+      "key": "C",
+      "text": "The claim may be brought at any time, because there is no limitation period for claims for personal injury."
+    },
+    {
+      "key": "D",
+      "text": "The claim is not necessarily barred: time runs from the date of knowledge under sections 11 and 14, and section 33 allows the court to extend it."
+    },
+    {
+      "key": "E",
+      "text": "The claim is barred unless it is brought within two years of the accident, because personal injury claims have a shorter period than other tort claims."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 11 of the Limitation Act 1980 applies to actions for damages for negligence where the damages include damages for personal injuries, and s 11(4) sets a period of three years from the date on which the cause of action accrued or, if later, the date of knowledge of the person injured. Section 14 defines the date of knowledge by reference to facts including that the injury was significant and attributable to the defendant's act. Here the employee knew of the injury in 2023 but only learned in September 2026 that it was permanent and attributable to the defective brake, so the later date of knowledge may start the three-year period. Section 33 also gives the court a discretion to disapply the limit where it would be equitable to do so. Option A is the closest distractor because three years is the right period, but it wrongly fixes the start at the accident and ignores the later date of knowledge and the s 33 discretion.",
+  "whyWrong": {
+    "A": "Three years is the period under s 11(4), but the period runs from the date of knowledge where that is later than the date the cause of action accrued, and s 33 permits extension.",
+    "B": "Six years is the general tort period under s 2; s 11 displaces it for actions including damages for personal injuries.",
+    "C": "Section 11 imposes a three-year limit for personal injury actions; there is no unlimited period.",
+    "E": "The period is three years, not two, and it may run from the date of knowledge rather than the accident."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 11",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/11"
+    },
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 14 (date of knowledge)",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/14"
+    },
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 33 (discretionary exclusion of time limit)",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/33"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Tort — defences and limitation (Limitation Act 1980, ss 11, 14 and 33)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-25",
+  "createdAt": "2026-12-08T08:45:00.000Z"
+}
