@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-solicitors-accounts-0006",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-98",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D independently. Ran npm run q:figures -- --id flk2-solicitors-accounts-0006: pass, no figure-audit problems. Recomputed: GOV.UK VAT rates confirms standard rate 20%, so profit costs 1500 + VAT 300 = 1800; search pack invoice addressed to firm is a principal/recharge item within its standard-rated supply (HMRC Notice 700 s 25.1.1 conditions and s 25.1.3 search example opened), 200 + 40 = 240; transferable sum = 1500 + 300 + 200 + 40 = 2040. Bill total 2290 = 2040 + 250 Land Registry agency fee already paid from client account on the client's liability with no VAT, so 4000 - 250 - 2040 = 1710 remains. Opened SRA Accounts Rules 2019 (current version in effect 25 Nov 2019): r 4.3(a)-(c) requires a bill of costs or other written notification before transfer and payment only of the specific sum identified in it, and r 8.4 requires a readily accessible central record of bills; bill delivered 10 May, transfer 12 May complies in timing and amount. A is wrong (full 2290 retakes the already-paid 250), B is wrong (principal item may be recharged at 240), C is wrong (money on account may not be taken as earned without a bill/notification), E is wrong (no VAT on the agency Land Registry fee). FAIL on reasoningSound only for citation accuracy: I opened Value Added Tax Regulations 1995 reg 14 via r.jina.ai (title confirmed The Value Added Tax Regulations 1995) and reg 14 is Contents of VAT invoice (particulars required on a VAT invoice, reg 14(1)), not the agency/principal disbursement rule - the disbursement proposition itself is correct and supported by HMRC Notice 700 s 25.1.1 / VAT costs or disbursements guidance opened, and the 20% rate and 2019 Accounts Rules are current at lawAsOf 2026-12-03 and today, but the authorities list cites reg 14 for a proposition it does not state, and authorities are candidate-facing. Fix: remove or replace the reg 14 authority with a source that states the disbursement treatment, then bump revision and re-review. Taxonomy FLK2 billing-vat-and-disbursements exists; D is the single best answer on substance.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.gov.uk/vat-rates",
+    "https://www.gov.uk/guidance/vat-guide-notice-700",
+    "https://www.gov.uk/guidance/vat-costs-or-disbursements-passed-to-customers",
+    "https://www.legislation.gov.uk/uksi/1995/2518/regulation/14"
+  ],
+  "checkedAt": "2026-12-08T05:47:10.000Z"
+}

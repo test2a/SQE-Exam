@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-98",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B independently before accepting the key. Opened Administration of Estates Act 1925 s 7 via r.jina.ai (title confirmed Administration of Estates Act 1925, revised text, no known outstanding effects for s 7): s 7(1) makes an executor of a sole or last surviving executor the executor of that testator, proviso excluding an executor who does not prove his own testator's will; s 7(2) keeps the chain unbroken while the last executor represents every preceding testator; s 7(3) breaks the chain only on intestacy, failure to appoint an executor, or failure to obtain probate; s 7(4) gives the same rights as the original executor. Margaret as sole executor proved the father's will, David as sole executor proved Margaret's will, so no s 7(3) break occurred and David is already executor of the father's estate with no new grant. Opened Non-Contentious Probate Rules 1987 r 20 via r.jina.ai (title confirmed): priority (a) executor, then (b)-(c) residuary legatee/devisee, so the residuary beneficiary client does not outrank David. A is wrong (no letters with will annexed while an executor in the chain can act), C is wrong (no grant de bonis non needed where the chain is unbroken), D is wrong (no fresh probate of the father's will), E is wrong (proving Margaret's will was required by the s 7(1) proviso and was obtained). Reasoning states and applies the correct rules. No amendment after lawAsOf 2026-12-03 changes s 7 or r 20. Taxonomy FLK2 probate-and-letters-of-administration exists; English and Welsh law; one best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/7",
+    "https://www.legislation.gov.uk/uksi/1987/2024/rule/20"
+  ],
+  "checkedAt": "2026-12-08T05:47:20.000Z"
+}

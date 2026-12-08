@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-solicitors-accounts-0006",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "solicitors-accounts",
   "topics": [
@@ -50,11 +50,6 @@
       "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
     },
     {
-      "type": "regulation",
-      "cite": "Value Added Tax Regulations 1995, reg 14",
-      "url": "https://www.legislation.gov.uk/uksi/1995/2518/regulation/14"
-    },
-    {
       "type": "guidance",
       "cite": "HMRC VAT Notice 700, section 25.1.1 (disbursements for VAT purposes)",
       "url": "https://www.gov.uk/guidance/vat-guide-notice-700"
@@ -63,12 +58,17 @@
       "type": "guidance",
       "cite": "GOV.UK, VAT rates (standard rate 20 per cent)",
       "url": "https://www.gov.uk/vat-rates"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC VAT Taxable Person Manual VTAXPER46000 (solicitors: disbursements)",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/vat-taxable-person/vtaxper46000"
     }
   ],
   "lawAsOf": "2026-12-03",
   "specRef": "FLK2 Solicitors Accounts — billing, VAT and disbursements: transfer of client money for costs under rule 4.3, record of bills under rule 8.4, and VAT treatment of agency and principal disbursements",
   "difficulty": "standard",
   "status": "pending",
-  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-22",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:orchestrator",
   "createdAt": "2026-12-08T09:50:00.000Z"
 }

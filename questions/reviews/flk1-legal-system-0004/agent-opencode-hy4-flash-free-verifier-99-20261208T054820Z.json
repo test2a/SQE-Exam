@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-legal-system-0004",
+  "revision": 1,
+  "reviewer": "agent:opencode/hy4-flash-free:verifier-99",
+  "model": "opencode/hy4-flash-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key: post-LASPO the client pays the success fee and ATE premium out of damages while the defendant pays only the base costs. Opened CLSA 1990 s 58 and LASPO 2012 ss 44 and 46 on legislation.gov.uk via r.jina.ai and confirmed titles and revised text: s 58(2)(b)-(c) defines the success fee as the increase; s 44(4) substitutes s 58A(6) barring a costs order requiring payment of another party's success fee, with commencement 1 April 2013 for ordinary proceedings; s 46 inserts s 58C(1) barring the premium save for the narrow clinical-negligence expert-report regulation power (s 58C(2)), also in force 1 April 2013. The arrangements were made this year, so the exceptions cannot apply. A is wrong because reasonableness is not the test for these two sums; B is wrong because the defendant still pays base costs; D is wrong because s 44, not only s 46, changed recovery; E is wrong because both charges are lawful and enforceable, merely borne by the client. Reasoning states the correct rule and applies it as at lawAsOf and today. FLK1 Legal System topic funding-legal-services exists in the taxonomy and the difficulty is appropriate.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1990/41/section/58",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/44",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/46"
+  ],
+  "checkedAt": "2026-12-08T05:48:20.000Z"
+}

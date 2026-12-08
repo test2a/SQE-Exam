@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-tort-0004",
+  "revision": 1,
+  "reviewer": "agent:opencode/hy4-flash-free:verifier-99",
+  "model": "opencode/hy4-flash-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key: a bank reference given in business directly to an identified enquirer, with known purpose and no disclaimer, is an assumption of responsibility for pure economic loss. Opened Hedley Byrne v Heller [1963] UKHL 4 at BAILII through r.jina.ai (title confirmed) and Playboy Club v Banca Nazionale del Lavoro [2018] UKSC 43 at the National Archives through r.jina.ai (title confirmed). Hedley Byrne establishes that a considered business statement to a known enquirer who will rely on it creates a duty of care absent a disclaimer; Playboy confirms assumption of responsibility is the foundation and only denies liability where the reference was for an undisclosed principal unknown to the maker — not these facts. A is wrong because assumption of responsibility is the settled exception to the pure-economic-loss rule; C is wrong because neither payment nor privity is needed; D is wrong because the duty is reasonable care, not honesty alone; E is wrong because knowledge of the exact sum and loan terms is not a precondition, and the proposed terms are not even in the stem. Reasoning applies the rule to the failure to check a six-year-old file and reaches B without a gap. No later authority changes the answer. FLK1 Tort topic economic-loss-and-psychiatric-injury exists in the taxonomy and only economic loss is tested.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1963/4.html",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2018/43"
+  ],
+  "checkedAt": "2026-12-08T05:48:10.000Z"
+}

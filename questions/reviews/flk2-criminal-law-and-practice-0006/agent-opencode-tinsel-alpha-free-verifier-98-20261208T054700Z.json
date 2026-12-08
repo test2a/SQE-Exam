@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0006",
+  "revision": 1,
+  "reviewer": "agent:opencode/tinsel-alpha-free:verifier-98",
+  "model": "opencode/tinsel-alpha-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C independently before accepting the key. Opened Criminal Law Act 1977 s 1 via r.jina.ai (title confirmed Criminal Law Act 1977, revised text up to date to 6 Dec 2026): s 1(1)(a)-(b) makes undertaking the agreed course of conduct that will necessarily amount to (or would but for impossible facts) an offence the conspiracy, so agreement alone completes it, no overt act by the lookout is needed and non-completion/impossibility is no defence - both men are guilty. Opened Criminal Attempts Act 1981 s 1 via r.jina.ai (title confirmed Criminal Attempts Act 1981, revised text up to date to 5 Dec 2026): s 1(1) requires intent plus an act more than merely preparatory; gloves, crowbar from the boot and walking to the perimeter fence with no entry to the grounds, no approach to the office and no interference with a lock remain preparation/positioning, not embarking on the burglary itself, so no attempt - this is the Campbell/Geddes side of the line, not the Jones/Boyle side. A wrongly treats preparation as attempt; B wrongly requires the burglary to be carried out for conspiracy; D wrongly requires an act in furtherance by the lookout; E wrongly treats agreement/journey as an attempt by both. Reasoning states both statutory tests and applies them to these facts without gap. No post-lawAsOf (2026-12-03) amendment changes s 1(1) of either Act (future s 1(5) omission in CAA 1981 is not in force for s 1(1)). Taxonomy FLK2 inchoate-offences exists; English and Welsh law; one best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1977/45/section/1",
+    "https://www.legislation.gov.uk/ukpga/1981/47/section/1"
+  ],
+  "checkedAt": "2026-12-08T05:47:00.000Z"
+}

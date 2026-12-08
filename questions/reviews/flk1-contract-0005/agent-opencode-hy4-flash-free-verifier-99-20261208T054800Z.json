@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-contract-0005",
+  "revision": 1,
+  "reviewer": "agent:opencode/hy4-flash-free:verifier-99",
+  "model": "opencode/hy4-flash-free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E from the facts before reading the key: signed order form plus four earlier orders incorporate clause 12; both parties are businesses so UCTA applies. Opened UCTA 1977 ss 2, 3, 6 and 11 on legislation.gov.uk through r.jina.ai and confirmed the returned titles and current revised text: s 2(1) voids only death/personal-injury exclusions for negligence, s 2(2) makes other negligence loss subject to reasonableness, s 6(1A) (inserted 1.10.2015, in force at lawAsOf) does the same for the quality term, s 3(2)(a) covers breach on written standard terms, and s 11(5) puts the burden on Precision. Also opened Goodlife Foods Ltd v Hall Fire Protection Ltd [2018] EWCA Civ 1371 at the National Archives: it is a real authority on incorporation and UCTA reasonableness of standard-term exclusions. A fails because signature and prior dealing incorporate without special notice; B fails because no outright voidness arises (s 2(1) and s 6(1) not engaged); C fails because s 2(2) permits reasonable property-damage exclusions; D fails because business bargaining power does not disapply UCTA. No amendment after 2026-12-03 changes the answer. Taxonomy topic exemption-clauses-and-ucta exists under FLK1 Contract and the difficulty is SQE1-standard.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/6",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/1371"
+  ],
+  "checkedAt": "2026-12-08T05:48:00.000Z"
+}
