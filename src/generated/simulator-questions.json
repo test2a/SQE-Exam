@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:59:21.188Z",
+  "generatedAt": "2026-12-09T05:48:45.087Z",
   "questions": [
     {
       "id": "flk1-business-law-and-practice-0001",
@@ -219,7 +219,7 @@
     },
     {
       "id": "flk1-business-law-and-practice-0007",
-      "verified": false,
+      "verified": true,
       "stem": "Two solicitors practise in partnership as a design firm's legal advisers. Without consulting his partner, one partner orders GBP 15,000 of printing from a supplier in the firm's name. Printing is within the ordinary course of the firm's business. The partnership agreement requires both partners to approve any purchase over GBP 5,000, but the supplier has never seen the agreement and does not know of the restriction. The other partner refuses to pay, saying that the order was unauthorised and that the firm is not bound. Which statement best describes the firm's liability under the Partnership Act 1890?",
       "options": [
         {
@@ -250,6 +250,114 @@
         "C": "The firm is bound by the partner's act under s 5 without any need for ratification by the other partner.",
         "D": "The partners are liable for the firm's obligations, and the firm may sue and be sued in its firm name; the absence of separate legal personality does not prevent liability.",
         "E": "The section protects an outsider who does not know of the restriction, but it does not ignore a third party who knows that the partner had no authority."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0008",
+      "verified": false,
+      "stem": "A private company limited by shares was formed two years ago by two sisters, who subscribed their names to a memorandum of association and delivered the application for registration to Companies House. The model articles were adopted without amendment. One sister has since transferred half of her shares to an employee, who is now registered as a member but has signed no document. The company has begun paying each director a bonus that the articles do not authorise, and the employee asks whether she can rely on the articles. Her fellow member replies that the articles are simply a form filed for the registrar and create no rights for anyone. Which statement best describes the legal effect of the articles?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They are an ordinary contract between the company and its customers and suppliers, enforceable by the company against anyone who deals with it."
+        },
+        {
+          "key": "B",
+          "text": "They bind only the two subscribers who formed the company, because later members have not covenanted to observe them."
+        },
+        {
+          "key": "C",
+          "text": "By section 33 they bind the company and its members as if each had covenanted to observe them, so a member may enforce them against the company."
+        },
+        {
+          "key": "D",
+          "text": "They are internal guidance only, because the memorandum of association is the constitution and the directors may alter the articles without member approval."
+        },
+        {
+          "key": "E",
+          "text": "They take effect only as a public record kept by the registrar, whose duty is to enforce them against the company."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 7 of the Companies Act 2006 permits a company to be formed by one or more persons subscribing their names to a memorandum of association and complying with the registration requirements of sections 9 to 13, which is how this company came into existence. Section 17 then identifies the constitution: it includes the articles, here the model articles adopted unamended, together with any resolutions and agreements to which Chapter 3 applies. Section 33(1) supplies the effect that matters: the provisions of the constitution bind the company and its members to the same extent as if there were covenants on the part of the company and of each member to observe them. That statutory contract is not confined to the original subscribers, so the employee became bound, and entitled, when the transfer was registered. Section 33(2) adds that money payable by a member under the constitution is a debt of an ordinary contract nature. The articles do not bind outsiders such as suppliers, and they cannot be altered by the directors alone, because section 21 requires a special resolution.",
+      "whyWrong": {
+        "A": "Section 33 binds the company and its members, not outsiders; the constitution creates no contractual rights for customers or suppliers, who contract with the company on ordinary terms.",
+        "B": "Section 33 applies to each member and so binds those who join after incorporation, not only the subscribers to the memorandum who formed the company under section 7.",
+        "D": "By section 17 the constitution includes the articles, and section 21 permits their amendment only by special resolution of the members, not by the board acting alone.",
+        "E": "The registrar registers the constitution and has no role in enforcing it; section 33 gives the articles effect as covenants enforceable by the company and its members."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0009",
+      "verified": false,
+      "stem": "Ridgeway Consulting Ltd is a private company limited by shares whose articles are the unamended model articles. Its three members are Hale, who holds 60 per cent of the shares, Okoro, who holds 25 per cent, and Sen, who holds 15 per cent. Hale and Okoro are the only directors. Okoro has a three-year service agreement as operations director, of which two years remain, and he says that the agreement protects him. Hale has lost confidence in him and wants him removed from the board at the next general meeting. Sen has told Hale that she will vote for whatever Hale proposes. Which statement best describes what the members must do to remove Okoro as a director?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pass an ordinary resolution at a general meeting, special notice of the resolution having been given."
+        },
+        {
+          "key": "B",
+          "text": "Pass a special resolution at a general meeting, because removing a director before the end of his term alters the company's constitution."
+        },
+        {
+          "key": "C",
+          "text": "Pass an ordinary resolution by written resolution, since a private company's members may decide any matter in writing."
+        },
+        {
+          "key": "D",
+          "text": "Pass a resolution of the board, with Okoro abstaining, because the directors manage the company and may remove one of their number."
+        },
+        {
+          "key": "E",
+          "text": "Wait until the service agreement ends, because section 168 does not override the terms of a director's contract with the company."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 168(1) of the Companies Act 2006 allows a company by ordinary resolution at a meeting to remove a director before the expiration of his period of office, notwithstanding anything in any agreement between it and him. The majority required is therefore a simple majority of the votes cast, not the 75 per cent fixed for a special resolution by section 283(1), and Hale's 60 per cent is enough even if Okoro votes against. Two procedural limits matter. First, the decision must be taken at a meeting: section 288(2)(a) expressly excludes a section 168 resolution from the written resolution procedure available to private companies. Second, section 168(2) requires special notice of the resolution, which section 312(1) defines as notice of intention to move it given to the company at least 28 days before the meeting. The service agreement does not prevent removal, because section 168(1) overrides any agreement between the company and the director; section 168(5)(a) merely preserves Okoro's claim for compensation or damages for the premature ending of his appointment.",
+      "whyWrong": {
+        "B": "Section 168(1) requires only an ordinary resolution; removing a director does not amend the articles, which would need a special resolution under section 21.",
+        "C": "Section 288(2)(a) expressly prevents a resolution under section 168 removing a director from being passed as a written resolution, so a meeting is required.",
+        "D": "The power to remove a director is conferred on the members by section 168, not on the board; the model articles allow the directors to appoint additional directors, not to remove one.",
+        "E": "Section 168(1) operates notwithstanding anything in any agreement between the company and the director, so the service agreement cannot block removal; section 168(5) preserves his compensation claim instead."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0010",
+      "verified": false,
+      "stem": "A woman has traded alone as a joiner for six years, with a business bank account in her own name and no incorporation. She now wants to bring in a second joiner and is choosing between an ordinary partnership under the Partnership Act 1890, a limited liability partnership and a private company limited by shares in which she would hold fully paid shares. The business would have few assets beyond its tools, and a timber supplier has threatened a claim for unpaid invoices. Her savings and house are the main family assets, and she asks how they would stand if the business could not pay its trade debts in each of these four ways of trading. Which statement best describes her personal liability?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Her personal assets would be exposed only while she trades alone, because a partnership, an LLP and a company each have legal personality separate from their members or owners."
+        },
+        {
+          "key": "B",
+          "text": "She would be personally liable for the debts as a sole trader and as a partner, but not as a member of an LLP or as a shareholder in the company."
+        },
+        {
+          "key": "C",
+          "text": "In a partnership her liability would be limited to the capital she agreed to contribute, because the partnership agreement fixes each partner's exposure to the firm's creditors."
+        },
+        {
+          "key": "D",
+          "text": "A company limited by shares would protect her only while she is not a director, because a director of such a company is personally liable for its trade debts."
+        },
+        {
+          "key": "E",
+          "text": "An LLP would not protect her, because section 1(3) of the Limited Liability Partnerships Act 2000 gives an LLP unlimited capacity and its members therefore have unlimited liability."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "A sole trader has no separate legal personality, so she contracts personally and her savings and house stand behind the business's debts; the GOV.UK guidance for sole traders states that a sole trader has unlimited liability and is personally responsible for all of the business's debts. A partnership is not a separate person either, and section 9 of the Partnership Act 1890 provides that every partner is liable jointly with the other partners for all debts and obligations of the firm incurred while he is a partner. Section 1(2) of the Limited Liability Partnerships Act 2000 makes an LLP a body corporate with legal personality separate from its members, and section 1(4) confines their liability to contribute to what the Act provides, so its trade creditors look to the LLP itself. A company limited by shares is also a separate person, and section 3(2) of the Companies Act 2006 limits a member's liability to the amount unpaid on her shares; as her shares would be fully paid, she risks nothing beyond her investment. A partnership agreement cannot cut down the creditors' rights under section 9.",
+      "whyWrong": {
+        "A": "A partnership has no legal personality separate from its partners: section 9 of the Partnership Act 1890 makes every partner liable jointly with the others for the firm's debts, so her exposure does not end with the sole-trader phase.",
+        "C": "An agreement between the partners cannot limit their liability to the firm's creditors; section 9 makes each partner liable for all the debts of the firm incurred while he is a partner, whatever the partnership agreement provides.",
+        "D": "A director is not liable for the company's trade debts by virtue of office: the company contracts as a separate person, and by section 3(2) of the Companies Act 2006 a member's liability is limited to any amount unpaid on the shares.",
+        "E": "Section 1(3) concerns the capacity of the LLP itself, not its members: section 1(2) makes the LLP a body corporate with legal personality separate from its members, whose liability to contribute is only that provided by the Act under section 1(4)."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -507,7 +615,7 @@
     },
     {
       "id": "flk1-contract-0007",
-      "verified": false,
+      "verified": true,
       "stem": "Brightline Ltd contracts with EventCo to provide lighting for a music festival. The written contract states that EventCo will pay GBP 12,000 to Northgate Security Ltd, whose guards will provide crowd control at the festival. Northgate is named in the contract but is not a party to it and has given no consideration to Brightline or EventCo. EventCo cancels the festival and refuses to pay Northgate, saying that only Brightline can sue because Northgate is a stranger to the contract. Northgate asks whether it can enforce the payment term. Which statement best describes Northgate's position under the Contracts (Rights of Third Parties) Act 1999?",
       "options": [
         {
@@ -754,7 +862,7 @@
     },
     {
       "id": "flk1-legal-services-0004",
-      "verified": false,
+      "verified": true,
       "stem": "A solicitor acts for a client on the purchase of a London flat. The client asks the solicitor to receive GBP 250,000 from an offshore company and to use it to complete the purchase. The solicitor suspects that the money may be the proceeds of crime but does not know, and the client says it is an inheritance. The solicitor completes the purchase and does not make any disclosure to a nominated officer or the National Crime Agency. Which statement best describes the solicitor's position under the Proceeds of Crime Act 2002?",
       "options": [
         {
@@ -898,7 +1006,7 @@
     },
     {
       "id": "flk1-legal-system-0005",
-      "verified": false,
+      "verified": true,
       "stem": "A prisoner challenges a provision of an Act of Parliament that, he argues, prevents him from corresponding with his lawyer and breaches his right to respect for private life under Article 8 of the European Convention on Human Rights. The High Court agrees that the provision is incompatible with Article 8 but concludes that it cannot be read and given effect in a way that is compatible with the Convention. The prisoner asks what the court can do and what difference it will make. Which statement best describes the effect of a declaration of incompatibility under the Human Rights Act 1998?",
       "options": [
         {
@@ -1140,7 +1248,7 @@
     },
     {
       "id": "flk1-tort-0007",
-      "verified": false,
+      "verified": true,
       "stem": "On 3 February 2023 a warehouse employee injured her back when a defective hoist failed. She did not think the injury was serious and returned to work. In September 2026 a consultant told her that the accident had caused permanent nerve damage and that the hoist's brake had been defective for years. She wants to sue her employer in negligence for personal injury. The employer says that any claim is now barred because more than three years have passed since the accident. Which statement best describes the limitation position?",
       "options": [
         {
@@ -1427,7 +1535,7 @@
     },
     {
       "id": "flk2-criminal-law-and-practice-0008",
-      "verified": false,
+      "verified": true,
       "stem": "A man applies for a job as a delivery driver. On the application form he states that he has held a clean driving licence for ten years, knowing that he has three recent penalty points and that the employer may check. He is offered the job and starts work. Which statement best describes his liability under the Fraud Act 2006?",
       "options": [
         {
@@ -1714,7 +1822,7 @@
     },
     {
       "id": "flk2-land-law-0008",
-      "verified": false,
+      "verified": true,
       "stem": "A woman has grazed her sheep for eleven years on a registered freehold field belonging to her neighbour. She has done so openly, without permission and without paying rent, and the neighbour has only just discovered it. The woman applies to the registrar to be registered as proprietor of the field. Which statement best describes her position under the Land Registration Act 2002?",
       "options": [
         {
@@ -2395,7 +2503,7 @@
     },
     {
       "id": "flk2-trusts-0005",
-      "verified": false,
+      "verified": true,
       "stem": "A testator leaves GBP 500,000 'to promote the study of astronomy among young people in the north of England'. The trustees ask whether the gift is a valid charitable trust. Which statement best describes the position under the Charities Act 2011?",
       "options": [
         {
@@ -2610,7 +2718,7 @@
     },
     {
       "id": "flk2-wills-and-administration-of-estates-0006",
-      "verified": false,
+      "verified": true,
       "stem": "A testator made a valid will in 2020 leaving everything to his sister. In 2024 he typed a note saying 'I revoke my will', signed it at the bottom and showed it to a friend, but neither the note nor its signature was witnessed. He has now died. Which statement best describes the effect of the note under the Wills Act 1837?",
       "options": [
         {

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0009",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "board-and-shareholder-decisions"
+  ],
+  "stem": "Ridgeway Consulting Ltd is a private company limited by shares whose articles are the unamended model articles. Its three members are Hale, who holds 60 per cent of the shares, Okoro, who holds 25 per cent, and Sen, who holds 15 per cent. Hale and Okoro are the only directors. Okoro has a three-year service agreement as operations director, of which two years remain, and he says that the agreement protects him. Hale has lost confidence in him and wants him removed from the board at the next general meeting. Sen has told Hale that she will vote for whatever Hale proposes. Which statement best describes what the members must do to remove Okoro as a director?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Pass an ordinary resolution at a general meeting, special notice of the resolution having been given."
+    },
+    {
+      "key": "B",
+      "text": "Pass a special resolution at a general meeting, because removing a director before the end of his term alters the company's constitution."
+    },
+    {
+      "key": "C",
+      "text": "Pass an ordinary resolution by written resolution, since a private company's members may decide any matter in writing."
+    },
+    {
+      "key": "D",
+      "text": "Pass a resolution of the board, with Okoro abstaining, because the directors manage the company and may remove one of their number."
+    },
+    {
+      "key": "E",
+      "text": "Wait until the service agreement ends, because section 168 does not override the terms of a director's contract with the company."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 168(1) of the Companies Act 2006 allows a company by ordinary resolution at a meeting to remove a director before the expiration of his period of office, notwithstanding anything in any agreement between it and him. The majority required is therefore a simple majority of the votes cast, not the 75 per cent fixed for a special resolution by section 283(1), and Hale's 60 per cent is enough even if Okoro votes against. Two procedural limits matter. First, the decision must be taken at a meeting: section 288(2)(a) expressly excludes a section 168 resolution from the written resolution procedure available to private companies. Second, section 168(2) requires special notice of the resolution, which section 312(1) defines as notice of intention to move it given to the company at least 28 days before the meeting. The service agreement does not prevent removal, because section 168(1) overrides any agreement between the company and the director; section 168(5)(a) merely preserves Okoro's claim for compensation or damages for the premature ending of his appointment.",
+  "whyWrong": {
+    "B": "Section 168(1) requires only an ordinary resolution; removing a director does not amend the articles, which would need a special resolution under section 21.",
+    "C": "Section 288(2)(a) expressly prevents a resolution under section 168 removing a director from being passed as a written resolution, so a meeting is required.",
+    "D": "The power to remove a director is conferred on the members by section 168, not on the board; the model articles allow the directors to appoint additional directors, not to remove one.",
+    "E": "Section 168(1) operates notwithstanding anything in any agreement between the company and the director, so the service agreement cannot block removal; section 168(5) preserves his compensation claim instead."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 168 (removal of a director by ordinary resolution at a meeting; special notice; compensation preserved)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/168"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 312(1) (special notice: notice of intention given to the company at least 28 days before the meeting)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/312"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 288(2)(a) (removal of a director may not be effected by written resolution)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/288"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 283(1) (special resolution requires a majority of not less than 75 per cent)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/283"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — board and shareholder decisions (Companies Act 2006 ss 168, 283, 288, 312)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-26",
+  "createdAt": "2026-12-09T05:14:14.000Z"
+}

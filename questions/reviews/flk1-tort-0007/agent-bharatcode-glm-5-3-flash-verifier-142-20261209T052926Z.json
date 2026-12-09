@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-tort-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-142",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently before comparing: s 11(1) LA 1980 applies (employer negligence claim including damages for personal injuries) and s 11(4) sets three years from accrual or, if later, the date of knowledge. Under s 14(1) the date of knowledge is when she first knew the injury was significant (s 14(2) objective test - in Feb 2023 she 'did not think the injury was serious', so the significant-injury limb was not satisfied), that it was attributable to the employer's act (s 14(1)(b)), and the defendant's identity. The September 2026 diagnosis of permanent nerve damage and the defective brake supplies the missing limbs, so the three-year period may only begin then (and a claim now is well within it); s 33(1) additionally lets the court disapply s 11 where equitable, having regard to s 33(3) factors - D. Opened ss 11, 14, 33 and (for distractor B) s 2 on legislation.gov.uk via r.jina.ai (latest revised versions; s 11(1A) and the s 33 overseas-armed-forces additions do not affect an ordinary employer liability claim). Distractors: A fails because s 11(4)(b) runs time from knowledge if later and s 33 permits disapplication - the three-year period does not inevitably start at the accident; B fails because s 11(2) disapplies the preceding provisions including s 2's six-year period for actions founded on tort where damages include personal injuries; C fails because s 11 imposes the three-year limit, there is no unlimited period; E fails because the period is three years, not two, and the start date is accrual or knowledge if later. Reasoning states s 11(4) and s 14 accurately and applies both to these facts; its s 33 description matches s 33(1). Spec: tort-defences-and-limitation topic in taxonomy under FLK1 tort. Law current at 2026-12-09.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/11",
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/14",
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/33",
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/2"
+  ],
+  "checkedAt": "2026-12-09T05:29:26.000Z"
+}

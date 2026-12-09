@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-143",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer from the stem before reading the key: an unwitnessed typed note 'I revoke my will' is none of the modes in s 20 Wills Act 1837 (another will or codicil executed in manner required by the Act; a writing declaring an intention to revoke executed in the manner in which a will is required to be executed; burning, tearing or otherwise destroying with intention), so the 2020 will stands. That is option B. Opened s 20 and s 9 WA 1837 through the r.jina.ai text proxy per LAW_CURRENCY.md; titles confirmed ('Wills Act 1837, 20 No will to be revoked but by another will or codicil, or by a writing executed like a will, or by destruction'); the current revised s 20 text matches the reasoning's paraphrase and the page shows no known outstanding effects; s 9 was substituted by AJA 1982 s 17 and its s 9(2) videoconference provision applies only to wills made 31 January 2020 to 31 January 2024, which is irrelevant because the note was unwitnessed in any event. A fails because an intention to revoke is necessary but not sufficient without one of the statutory modes. C fails because a signed writing must be executed in the manner of a will, which s 9(1)(c)-(d) requires to be attested by two or more witnesses present at the same time. D fails because delivery to an executor is not a mode of revocation under s 20; the defect is the missing formalities. E fails because s 20 prescribes the exclusive modes and permits no informal revocation. Reasoning states the rule correctly, invokes s 9 accurately and applies it to these facts. In scope: FLK2 wills-and-administration-of-estates / revocation-and-alteration per data/taxonomy.json; no change after lawAsOf 2026-12-03 alters the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/20",
+    "https://www.legislation.gov.uk/ukpga/1837/26/section/9"
+  ],
+  "checkedAt": "2026-12-09T05:35:42.000Z"
+}

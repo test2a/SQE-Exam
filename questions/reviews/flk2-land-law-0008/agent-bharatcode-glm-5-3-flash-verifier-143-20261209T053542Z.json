@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-land-law-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-143",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer from the stem before reading the key: eleven years' open, unauthorised grazing on a registered freehold field gives the possessor an application under LRA 2002 Sch 6 para 1(1) (ten years ending on the date of the application); the registrar must notify the proprietor under para 2; the proprietor may require the application to be dealt with under para 5 by notice under para 3; only if it is not so dealt with is the applicant entitled to be registered (para 4). That is option B. Opened Schedule 6 on legislation.gov.uk through the r.jina.ai text proxy per LAW_CURRENCY.md (WAF); title confirmed 'Land Registration Act 2002, SCHEDULE 6 E+W Registration of adverse possessor', revised text, textual amendment entries are commentary annotations only and paragraph 16 is repealed; paras 1-5 unamended, so no change after lawAsOf 2026-12-03 affects the answer. A fails on both limbs of its own statement: para 4 makes registration conditional on the application not being dealt with under para 5, so registration is not automatic, and s 96 stops limitation running in favour of the possessor so title is not extinguished by ten years' possession. C fails because para 11 defines adverse possession for registered land by reference to s 15 Limitation Act 1980: the Schedule keeps the doctrine alive. D fails because para 1(1) fixes ten years (twenty appears nowhere; Crown foreshore under para 13 is sixty years). E fails because there is no six-month objection window: the six months in para 1(2) governs the post-eviction application route, and the para 3 counter-notice period is set by rules. Reasoning tracks paras 1(1), 2, 3 and 4 accurately against the statutory text. In scope: FLK2 land-law / adverse-possession per data/taxonomy.json (spec applicable from 1 September 2026); difficulty appropriate.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/6"
+  ],
+  "checkedAt": "2026-12-09T05:35:42.000Z"
+}

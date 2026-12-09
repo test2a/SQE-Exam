@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0008",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "company-formation-and-constitution"
+  ],
+  "stem": "A private company limited by shares was formed two years ago by two sisters, who subscribed their names to a memorandum of association and delivered the application for registration to Companies House. The model articles were adopted without amendment. One sister has since transferred half of her shares to an employee, who is now registered as a member but has signed no document. The company has begun paying each director a bonus that the articles do not authorise, and the employee asks whether she can rely on the articles. Her fellow member replies that the articles are simply a form filed for the registrar and create no rights for anyone. Which statement best describes the legal effect of the articles?",
+  "options": [
+    {
+      "key": "A",
+      "text": "They are an ordinary contract between the company and its customers and suppliers, enforceable by the company against anyone who deals with it."
+    },
+    {
+      "key": "B",
+      "text": "They bind only the two subscribers who formed the company, because later members have not covenanted to observe them."
+    },
+    {
+      "key": "C",
+      "text": "By section 33 they bind the company and its members as if each had covenanted to observe them, so a member may enforce them against the company."
+    },
+    {
+      "key": "D",
+      "text": "They are internal guidance only, because the memorandum of association is the constitution and the directors may alter the articles without member approval."
+    },
+    {
+      "key": "E",
+      "text": "They take effect only as a public record kept by the registrar, whose duty is to enforce them against the company."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 7 of the Companies Act 2006 permits a company to be formed by one or more persons subscribing their names to a memorandum of association and complying with the registration requirements of sections 9 to 13, which is how this company came into existence. Section 17 then identifies the constitution: it includes the articles, here the model articles adopted unamended, together with any resolutions and agreements to which Chapter 3 applies. Section 33(1) supplies the effect that matters: the provisions of the constitution bind the company and its members to the same extent as if there were covenants on the part of the company and of each member to observe them. That statutory contract is not confined to the original subscribers, so the employee became bound, and entitled, when the transfer was registered. Section 33(2) adds that money payable by a member under the constitution is a debt of an ordinary contract nature. The articles do not bind outsiders such as suppliers, and they cannot be altered by the directors alone, because section 21 requires a special resolution.",
+  "whyWrong": {
+    "A": "Section 33 binds the company and its members, not outsiders; the constitution creates no contractual rights for customers or suppliers, who contract with the company on ordinary terms.",
+    "B": "Section 33 applies to each member and so binds those who join after incorporation, not only the subscribers to the memorandum who formed the company under section 7.",
+    "D": "By section 17 the constitution includes the articles, and section 21 permits their amendment only by special resolution of the members, not by the board acting alone.",
+    "E": "The registrar registers the constitution and has no role in enforcing it; section 33 gives the articles effect as covenants enforceable by the company and its members."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 7 (method of forming a company by subscription to a memorandum and registration)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/7"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 33(1) and (2) (effect of the company's constitution as a statutory contract)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/33"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 17 (a company's constitution includes its articles and certain resolutions and agreements)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/17"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 21(1) (amendment of articles by special resolution)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/21"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — company formation and constitution (Companies Act 2006 ss 7, 17, 21, 33)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-26",
+  "createdAt": "2026-12-09T05:14:14.000Z"
+}

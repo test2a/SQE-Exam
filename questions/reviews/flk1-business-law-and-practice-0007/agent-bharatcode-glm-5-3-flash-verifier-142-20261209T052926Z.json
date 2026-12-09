@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-business-law-and-practice-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-142",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer independently before comparing: under s 5 PA 1890 an act done in the usual way of business of the kind carried on by the firm binds the firm unless the partner had no authority AND the third party either knew of the lack of authority or did not know or believe him to be a partner. Printing is stipulated as ordinary course, the GBP 15,000 order exceeded the internal GBP 5,000 cap (no actual authority), but the supplier knew neither the restriction nor any want of authority, so the firm is bound - B. Opened s 5 on legislation.gov.uk via r.jina.ai (Partnership Act 1890, latest revised version, 'no known outstanding effects'; the only alternative version is the 01/02/1991 basedate artifact, no substantive amendment). Distractors: A fails because the s 5 exception needs third-party knowledge of the want of authority, which is absent; C fails because s 5 binds without ratification; D fails because a firm may be sued in its firm name (PA 1890 s 12 / CPR 7.3) despite no separate personality; E fails because it overstates - a third party who actually knows of the restriction defeats s 5 liability, so E's reason is false. Reasoning states s 5 accurately and applies both limbs to these facts. Spec: partnership-law topic exists in taxonomy under FLK1 business-law-and-practice; partner authority/liability to third parties is SQE1 BLP. Law current at 2026-12-09.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/5"
+  ],
+  "checkedAt": "2026-12-09T05:29:26.000Z"
+}

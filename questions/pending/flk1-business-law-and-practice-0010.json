@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0010",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-vehicles"
+  ],
+  "stem": "A woman has traded alone as a joiner for six years, with a business bank account in her own name and no incorporation. She now wants to bring in a second joiner and is choosing between an ordinary partnership under the Partnership Act 1890, a limited liability partnership and a private company limited by shares in which she would hold fully paid shares. The business would have few assets beyond its tools, and a timber supplier has threatened a claim for unpaid invoices. Her savings and house are the main family assets, and she asks how they would stand if the business could not pay its trade debts in each of these four ways of trading. Which statement best describes her personal liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Her personal assets would be exposed only while she trades alone, because a partnership, an LLP and a company each have legal personality separate from their members or owners."
+    },
+    {
+      "key": "B",
+      "text": "She would be personally liable for the debts as a sole trader and as a partner, but not as a member of an LLP or as a shareholder in the company."
+    },
+    {
+      "key": "C",
+      "text": "In a partnership her liability would be limited to the capital she agreed to contribute, because the partnership agreement fixes each partner's exposure to the firm's creditors."
+    },
+    {
+      "key": "D",
+      "text": "A company limited by shares would protect her only while she is not a director, because a director of such a company is personally liable for its trade debts."
+    },
+    {
+      "key": "E",
+      "text": "An LLP would not protect her, because section 1(3) of the Limited Liability Partnerships Act 2000 gives an LLP unlimited capacity and its members therefore have unlimited liability."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "A sole trader has no separate legal personality, so she contracts personally and her savings and house stand behind the business's debts; the GOV.UK guidance for sole traders states that a sole trader has unlimited liability and is personally responsible for all of the business's debts. A partnership is not a separate person either, and section 9 of the Partnership Act 1890 provides that every partner is liable jointly with the other partners for all debts and obligations of the firm incurred while he is a partner. Section 1(2) of the Limited Liability Partnerships Act 2000 makes an LLP a body corporate with legal personality separate from its members, and section 1(4) confines their liability to contribute to what the Act provides, so its trade creditors look to the LLP itself. A company limited by shares is also a separate person, and section 3(2) of the Companies Act 2006 limits a member's liability to the amount unpaid on her shares; as her shares would be fully paid, she risks nothing beyond her investment. A partnership agreement cannot cut down the creditors' rights under section 9.",
+  "whyWrong": {
+    "A": "A partnership has no legal personality separate from its partners: section 9 of the Partnership Act 1890 makes every partner liable jointly with the others for the firm's debts, so her exposure does not end with the sole-trader phase.",
+    "C": "An agreement between the partners cannot limit their liability to the firm's creditors; section 9 makes each partner liable for all the debts of the firm incurred while he is a partner, whatever the partnership agreement provides.",
+    "D": "A director is not liable for the company's trade debts by virtue of office: the company contracts as a separate person, and by section 3(2) of the Companies Act 2006 a member's liability is limited to any amount unpaid on the shares.",
+    "E": "Section 1(3) concerns the capacity of the LLP itself, not its members: section 1(2) makes the LLP a body corporate with legal personality separate from its members, whose liability to contribute is only that provided by the Act under section 1(4)."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Partnership Act 1890, s 9 (every partner liable jointly with the other partners for the debts and obligations of the firm)",
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/9"
+    },
+    {
+      "type": "statute",
+      "cite": "Limited Liability Partnerships Act 2000, s 1(2), (3) and (4) (body corporate with separate legal personality; unlimited capacity; members' liability to contribute as provided by the Act)",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 3(1) and (2) (limited company; liability limited to the amount unpaid on the shares)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/3"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Become a sole trader (sole trader businesses have unlimited liability; the owner is personally responsible for all the debts of the business)",
+      "url": "https://www.gov.uk/become-sole-trader"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — choosing a business vehicle: sole trader, partnership, LLP and private company (Partnership Act 1890 s 9; Limited Liability Partnerships Act 2000 s 1; Companies Act 2006 s 3)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-26",
+  "createdAt": "2026-12-09T05:14:14.000Z"
+}

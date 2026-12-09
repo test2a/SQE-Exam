@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-trusts-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-143",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer from the stem before reading the key: a gift to promote the study of astronomy among young people in the north of England falls within s 3(1)(b) Charities Act 2011 (advancement of education; also (f) science), the public benefit requirement applies but a regional-plus-age limitation is not automatically fatal, and the gift is exclusively charitable. That is option B. Opened s 3 and s 4 CA 2011 through the r.jina.ai text proxy per LAW_CURRENCY.md; titles confirmed 'Charities Act 2011, 3 Descriptions of purposes' and '4 The public benefit requirement'; s 3 revised text shows the 28/04/2022 amendment (Charities Act 2022) touching s 3(1)(m), with paragraph (b) advancement of education unchanged, and s 4(2) confirms no presumption of public benefit, which the reasoning respects by treating public benefit as a real requirement. A fails because a regional limitation does not by itself defeat public benefit: a class defined by geography and age can still be a sufficient section of the public. C fails because promoting the study of astronomy among young people is educational and s 3(1)(f) expressly covers the advancement of science. D fails because a royal charter is not required for charitable status, which turns on purpose and public benefit; registration is a separate regulatory step. E fails because relief of poverty (s 3(1)(a)) is an independent head, not a condition of an educational trust. The reasoning cites s 3(1)(b) correctly and does not misattribute the public benefit requirement to s 3. In scope: FLK2 trusts / charitable-trusts per data/taxonomy.json; no change after lawAsOf 2026-12-03 alters the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2011/25/section/3",
+    "https://www.legislation.gov.uk/ukpga/2011/25/section/4"
+  ],
+  "checkedAt": "2026-12-09T05:35:42.000Z"
+}

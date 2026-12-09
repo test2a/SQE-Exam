@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-contract-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-142",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently before comparing: Northgate is expressly identified by name (s 1(3)) and the GBP 12,000 payment term purports to confer a benefit on it (s 1(1)(b)); nothing on these facts shows a contrary intention under s 1(2), and the Act imposes no consideration requirement on the third party, so Northgate can enforce - C. Opened s 1 and s 6 on legislation.gov.uk via r.jina.ai (Contracts (Rights of Third Parties) Act 1999, latest revised text, 'no known outstanding effects'); s 6 exceptions (negotiable instruments, company constitution, LLP incorporation documents, employment/worker/agency contracts, carriage contracts) do not apply to a security-services payment term. Distractors: A fails because s 1 is a statutory exception to absolute privity; B fails because no statutory condition depends on the third party's consideration; D fails because s 1(1) is gated on an identified third party and a benefit-purporting/express term with s 1(2) preserving contrary intention - not an abolition of privity; E fails because the Act applies to contracts generally, not only deeds. Reasoning states s 1(1), 1(2), 1(3) accurately and applies them to these facts. Spec: privity-and-third-party-rights topic exists in taxonomy under FLK1 contract. Law current at 2026-12-09.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1999/31/section/1",
+    "https://www.legislation.gov.uk/ukpga/1999/31/section/6"
+  ],
+  "checkedAt": "2026-12-09T05:29:26.000Z"
+}
