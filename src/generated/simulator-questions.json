@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:48:45.087Z",
+  "generatedAt": "2026-12-09T07:04:59.043Z",
   "questions": [
     {
       "id": "flk1-business-law-and-practice-0001",
@@ -255,7 +255,7 @@
     },
     {
       "id": "flk1-business-law-and-practice-0008",
-      "verified": false,
+      "verified": true,
       "stem": "A private company limited by shares was formed two years ago by two sisters, who subscribed their names to a memorandum of association and delivered the application for registration to Companies House. The model articles were adopted without amendment. One sister has since transferred half of her shares to an employee, who is now registered as a member but has signed no document. The company has begun paying each director a bonus that the articles do not authorise, and the employee asks whether she can rely on the articles. Her fellow member replies that the articles are simply a form filed for the registrar and create no rights for anyone. Which statement best describes the legal effect of the articles?",
       "options": [
         {
@@ -291,7 +291,7 @@
     },
     {
       "id": "flk1-business-law-and-practice-0009",
-      "verified": false,
+      "verified": true,
       "stem": "Ridgeway Consulting Ltd is a private company limited by shares whose articles are the unamended model articles. Its three members are Hale, who holds 60 per cent of the shares, Okoro, who holds 25 per cent, and Sen, who holds 15 per cent. Hale and Okoro are the only directors. Okoro has a three-year service agreement as operations director, of which two years remain, and he says that the agreement protects him. Hale has lost confidence in him and wants him removed from the board at the next general meeting. Sen has told Hale that she will vote for whatever Hale proposes. Which statement best describes what the members must do to remove Okoro as a director?",
       "options": [
         {
@@ -327,7 +327,7 @@
     },
     {
       "id": "flk1-business-law-and-practice-0010",
-      "verified": false,
+      "verified": true,
       "stem": "A woman has traded alone as a joiner for six years, with a business bank account in her own name and no incorporation. She now wants to bring in a second joiner and is choosing between an ordinary partnership under the Partnership Act 1890, a limited liability partnership and a private company limited by shares in which she would hold fully paid shares. The business would have few assets beyond its tools, and a timber supplier has threatened a claim for unpaid invoices. Her savings and house are the main family assets, and she asks how they would stand if the business could not pay its trade debts in each of these four ways of trading. Which statement best describes her personal liability?",
       "options": [
         {
@@ -650,6 +650,42 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-contract-0008",
+      "verified": false,
+      "stem": "Your firm acts for a builder who owes a supplier 10,000 pounds for materials. The supplier agreed in writing to accept 6,000 pounds payable in monthly instalments of 1,000 pounds in full and final settlement of the debt, and the builder paid the first two instalments, which the supplier accepted. The builder would have been unable to keep trading if the supplier had pressed for the full amount, and he paid the instalments on the faith of the agreement. The supplier has now written demanding the remaining 8,000 pounds and threatening proceedings. The builder asks whether he can be made to pay. Which statement best describes the builder's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The written agreement is a binding variation of the contract, because the builder's payment of part of the debt and the supplier's acceptance of it provide good consideration for the promise to accept 6,000 pounds in full settlement."
+        },
+        {
+          "key": "B",
+          "text": "The builder can bring proceedings to enforce the supplier's promise and require the supplier to accept 6,000 pounds in full satisfaction, using promissory estoppel as a sword to extinguish the balance."
+        },
+        {
+          "key": "C",
+          "text": "Because there is no consideration for the supplier's promise, the builder has no defence of any kind and must pay the balance in full."
+        },
+        {
+          "key": "D",
+          "text": "Part payment of an existing debt is not consideration for the supplier's promise, but the builder may rely on promissory estoppel to defend a claim for the balance; the estoppel bars enforcement for so long as it would be inequitable, and suspends the debt rather than extinguishing it."
+        },
+        {
+          "key": "E",
+          "text": "The builder can reclaim the two instalments of 2,000 pounds as money paid on a failure of consideration, because an agreement to accept a lesser sum is void at common law."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "At common law, payment of a lesser sum cannot be satisfaction for a greater liquidated debt: that is the rule in Pinnel's case, as explained by the House of Lords in Foakes v Beer (1884) 9 App Cas 605, where payment of part of the judgment debt was held not to be consideration for the creditor's promise to forgo interest. The Court of Appeal restated the rule in Collier v P and M J Wright (Holdings) Ltd [2007] EWCA Civ 1329 at paragraph 23: an agreement to pay part of an existing debt is not sufficient to constitute consideration in law. The builder's instalments therefore bought him no new contract, and option A fails. Equity answers differently. In Central London Property Trust Ltd v High Trees House Ltd [1947] KB 130, Denning J held that a promise intended to create legal relations, known to be relied on and in fact relied on, prevents the promisor from acting inconsistently with it: the courts have not given a cause of action on such a promise, but they refuse to allow the promisor to go back on it. Here the supplier made a clear written promise, the builder paid on the faith of it and the supplier accepted those payments, so it would be inequitable for the supplier to insist on the balance: per D and C Builders v Rees, as quoted in Collier at paragraph 33, where there is a true accord and the debtor pays the lesser sum on that accord, the creditor may not afterwards insist on the balance. The estoppel operates as a shield for the builder, not as a sword. Its effect is suspensory: Collier at paragraph 37 states that the effect of promissory estoppel is usually suspensory only, and in High Trees itself the reduction bound the landlord only while the wartime conditions which gave rise to it continued, so once those conditions passed the full rent again became payable. The debt of 10,000 pounds therefore survives, suspended for so long as it would be inequitable to enforce the balance; it is not extinguished, and if the builder stops paying the agreed instalments the supplier's right to enforce can revive. Option D states this position.",
+      "whyWrong": {
+        "A": "Under Pinnel's case as explained in Foakes v Beer (1884) 9 App Cas 605, and restated in Collier v P and M J Wright (Holdings) Ltd [2007] EWCA Civ 1329 at paragraph 23, payment of part of an existing debt is not good consideration for a promise to accept it in full satisfaction, so there is no binding variation.",
+        "B": "Promissory estoppel does not found a cause of action: in High Trees Denning J said the courts have not gone so far as to give a cause of action for breach of such a promise, and it is relied on only to stop the promisor acting inconsistently with it, so it is a shield and not a sword.",
+        "C": "The absence of consideration at common law is not the end of the matter; the equitable doctrine of promissory estoppel (High Trees, applied in Collier) can bar the creditor from enforcing the balance where there is a true accord and the debtor has paid the lesser sum on the faith of it.",
+        "E": "The instalments were payments towards a debt genuinely owed, so they discharge the debt pro tanto and are not recoverable; the rule in Foakes v Beer leaves the original claim intact and gives the debtor no restitutionary claim for money paid under the accord."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-dispute-resolution-0001",
       "verified": true,
       "stem": "Your firm is instructed by a warehouse operative who injured his back at work on 1 March 2024 when a forklift struck him. The employer's insurer admits that the forklift was driven carelessly but alleges that the client was partly to blame. The client consulted your firm only last week, and the parties have begun to exchange evidence under the Pre-Action Protocol for Personal Injury Claims. The client asks how long he has to bring his claim and whether following the protocol protects his position. What is the best advice to give him?",
@@ -749,6 +785,78 @@
         "C": "The period for personal injury claims is three years under s 11(1), not two; two years is the position in some other jurisdictions, not England and Wales.",
         "D": "Time runs from accrual or knowledge, not from the employer's denial of liability, and the period is three years, so the date is 28 February 2027.",
         "E": "The Pre-Action Protocol does not suspend limitation: paragraph 1.6 expressly warns that the limitation period may expire while the protocol steps are taken."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-dispute-resolution-0004",
+      "verified": false,
+      "stem": "Your firm acts for a manufacturer that is owed 15,000 pounds by a distributor which has refused to pay for goods delivered and, through its solicitors, has indicated that it will defend any claim. The solicitor prepares a claim form under CPR Part 7 and the court issues it. The manufacturer's finance director telephones. He has read that a claim form can go to the defendant before the full details of the claim are provided, and he asks when the distributor will receive the particulars of claim, because he wants the debt pursued as quickly as possible. The solicitor turns to CPR Part 7. Which statement best describes what CPR Part 7 requires with respect to the particulars of claim?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The particulars of claim must be contained in the claim form and filed with it when the claim form is issued; separate service of the particulars afterwards is not permitted under Part 7."
+        },
+        {
+          "key": "B",
+          "text": "The solicitor may serve the particulars of claim at any time before the trial, provided the claim form has been served on the defendant first."
+        },
+        {
+          "key": "C",
+          "text": "The solicitor may serve the particulars of claim with the claim form or, failing that, within 14 days after the claim form is served, and in any event no later than the latest time for serving the claim form."
+        },
+        {
+          "key": "D",
+          "text": "The solicitor must serve the claim form on the defendant within 14 days of issue, together with the particulars of claim, or the claim will lapse."
+        },
+        {
+          "key": "E",
+          "text": "The court office serves the particulars of claim on the defendant at the same time as it issues the claim form, so the solicitor need take no further step."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Proceedings are started when the court issues a claim form at the request of the claimant, and a claim form is issued on the date entered on the form by the court (rule 7.2), so the claim is already on foot and only the particulars remain to be dealt with. Rule 7.4(1) of the Civil Procedure Rules gives the claimant two routes: the particulars of claim must either be contained in or served with the claim form, or be served on the defendant by the claimant within 14 days after service of the claim form. Rule 7.4(2) adds an outside limit: particulars served separately must be served no later than the latest time for serving the claim form, which under rule 7.5(1) is 12.00 midnight on the calendar day four months after the date of issue. On these facts the solicitor may lawfully serve the particulars with the claim form to press the distributor quickly, but Part 7 does not require that: serving them within 14 days after the claim form is served is equally compliant. If the particulars are served separately, rule 7.4(3) requires a copy to be filed within 7 days of service unless one has already been filed. Option C states this position accurately. Option D is the closest distractor because it moves the 14-day period to the wrong document and the wrong event: the 14 days in rule 7.4(1)(b) attaches to the particulars and runs from service of the claim form, not from issue, and the claim form itself has a four-month service window under rule 7.5(1).",
+      "whyWrong": {
+        "A": "Rule 7.4(1)(a) and (b) permit the particulars to be contained in or served with the claim form or served within 14 days after service of the claim form, so separate later service is expressly permitted.",
+        "B": "Rule 7.4(1)(b) requires particulars served separately to be served within 14 days after service of the claim form, and rule 7.4(2) bars service later than the latest time for serving the claim form, so service at any time before trial is not allowed.",
+        "D": "Rule 7.5(1) allows four months after issue for serving the claim form within the jurisdiction; the 14-day period in rule 7.4(1)(b) relates to the particulars of claim and runs from service of the claim form, not from issue.",
+        "E": "Rule 7.4(1)(b) requires the claimant to serve the particulars on the defendant; the court office does not serve them on issue, and rule 7.4(3) places a filing duty on the claimant after separate service."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-dispute-resolution-0005",
+      "verified": false,
+      "stem": "Your firm acts for a wholesale supplier of plumbing materials which has issued proceedings against a builders merchant, also a limited company, for goods sold and delivered under monthly invoices. The claim is for 12,500 pounds, excluding interest and costs. The builders merchant filed a defence disputing the amount owed, and the parties have now returned their directions questionnaires. The claim is a straightforward commercial debt: liability turns on documents, the trial is expected to last no more than a day, no oral expert evidence will be needed, and one claimant sues one defendant. At the allocation stage, to which track should the court normally allocate the claim?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The fast track, because the claim has a financial value of more than 10,000 pounds but not more than 25,000 pounds and the small claims track is not the normal track for it."
+        },
+        {
+          "key": "B",
+          "text": "The multi-track, because the claim exceeds the 10,000 pound small claims limit and the defendant genuinely disputes the amount owed."
+        },
+        {
+          "key": "C",
+          "text": "The small claims track, because the sum is modest, the trial will be short, and both parties are limited companies of comparable size."
+        },
+        {
+          "key": "D",
+          "text": "The intermediate track, because the claim exceeds the 10,000 pound small claims limit and its financial value is well within the intermediate track's ceiling."
+        },
+        {
+          "key": "E",
+          "text": "Whichever track the parties indicate they prefer on their directions questionnaires, because their agreement fixes the track for the court."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Rule 26.1(2) of the Civil Procedure Rules establishes four tracks: small claims, fast track, intermediate and multi-track. Rule 26.9(4) makes the small claims track the normal track for any claim with a value of not more than 10,000 pounds. Rule 26.9(5) makes the fast track the normal track for monetary claims which are not small claims track claims and whose value is not more than 25,000 pounds, and rule 26.9(6) qualifies this by requiring the court to consider that the trial is likely to last no longer than one day and that oral expert evidence will be limited to one expert per party in any field and two fields in all. Rule 26.9(7)(a) confines the intermediate track to claims suitable for neither the small claims track nor the fast track, and rule 26.9(12) sends a claim to the multi-track only when none of the other tracks is its normal track. Under rule 26.13(2) the financial value is assessed disregarding interest and costs. Applied here, the claim is worth 12,500 pounds, will take no more than a day and needs no expert evidence, so it falls squarely within the fast track; rule 26.15 in any event assigns defended debt claims to fast track complexity band 1. Allocation follows the filing of the directions questionnaires under rule 26.7(1), after the court officer's provisional decision when the defence was filed under rule 26.4(1).",
+      "whyWrong": {
+        "B": "Exceeding the 10,000 pound small claims limit does not send a claim to the multi-track; rule 26.9(5) makes the fast track the normal track for monetary claims of more than 10,000 pounds and not more than 25,000 pounds, and rule 26.9(12) keeps the multi-track for claims for which no other track is normal.",
+        "C": "Rule 26.9(4) makes the small claims track the normal track only for claims valued at not more than 10,000 pounds, and the parties' status as limited companies is not one of the allocation criteria in rule 26.13(1); at 12,500 pounds this claim is above the small claims limit.",
+        "D": "Rule 26.9(7)(a) makes the intermediate track the normal track only where the claim is suitable for neither the small claims track nor the fast track; a one-day document claim needing no expert evidence is suitable for the fast track, whatever the intermediate track's monetary ceiling.",
+        "E": "The track is decided by the court after the directions questionnaires are filed under rule 26.7(1); under rule 26.13(1)(h) the parties' views are only one factor in the allocation decision, and rule 26.14 allows the parties to agree a complexity band within a track, not the track itself."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -893,6 +1001,114 @@
         "C": "Solicitors are within the regulated sector, and the Act contains no general exemption for property purchases; any legal-privilege protection is narrow and does not apply on these facts.",
         "D": "The offence is complete on failure to disclose; it does not depend on a later conviction of the client.",
         "E": "The offence does not require the solicitor to have received any personal benefit from the money."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-legal-services-0005",
+      "verified": false,
+      "stem": "A solicitor is acting for a company in a claim for payment under a supply contract, listed for trial next month. The client's managing director sends her a letter which, he says, proves the company chased the debt in time. Comparing it with her own file copy, the solicitor sees that the date of the letter has been altered from the previous year to the current one. She tells the managing director she cannot rely on it. He replies that she is paid to act in the company's best interests and insists that the letter is included in the trial bundle. What is the best statement of the solicitor's position under the SRA Principles?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Principle 7 requires the solicitor to act in the best interests of each client, so she must include the letter in the trial bundle and leave the tribunal to assess its reliability."
+        },
+        {
+          "key": "B",
+          "text": "Principle 3 requires the solicitor to act with independence, so she must cease to act and return the papers, after which she has no further obligations in the matter."
+        },
+        {
+          "key": "C",
+          "text": "The solicitor must not rely on the altered letter, because upholding the rule of law and the proper administration of justice, and acting with honesty, take precedence over the client's interests where the Principles conflict."
+        },
+        {
+          "key": "D",
+          "text": "Principle 2 is engaged only if the alteration becomes public, so the solicitor may keep the letter on file provided she does not refer to it in court."
+        },
+        {
+          "key": "E",
+          "text": "The Principles apply only to what a solicitor does in court, so nothing done while preparing the case in the office can breach them."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "The SRA Principles require a solicitor to act in a way that upholds the constitutional principle of the rule of law and the proper administration of justice (Principle 1) and with honesty (Principle 4), while Principle 7 requires acting in the best interests of each client. The introduction to the Principles resolves a conflict between them: those which safeguard the wider public interest, such as the rule of law and public confidence in a trustworthy solicitors' profession, take precedence over an individual client's interests, and the client should be informed where the duty to the court outweighs the duty to them. The solicitor knows from her own file copy that the letter's date has been altered. Putting it forward, or knowingly allowing the client to put it forward, would mislead the trial court: paragraph 1.4 of the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs prohibits misleading the court by a solicitor's own acts or omissions or allowing or being complicit in the acts or omissions of others, including the client, and paragraph 2.1 prohibits misusing or tampering with evidence. She must therefore refuse to rely on the letter, as option C states, whatever the client insists. The close distractor is A: Principle 7 is genuinely engaged, but it is expressly subordinate to the public interest principles when they conflict, so acting in the client's best interests cannot justify presenting a document known to be false.",
+      "whyWrong": {
+        "A": "Principle 7 is engaged, but the introduction to the Principles provides that where the Principles conflict, those which safeguard the wider public interest, such as the rule of law, take precedence over an individual client's interests, so best interests cannot require presenting a document the solicitor knows to be altered.",
+        "B": "Principle 3 (independence) is not the operative principle here, and ceasing to act would not cure the position: the duties not to mislead the court and not to tamper with evidence would still be breached if the altered letter were put forward, and withdrawal does not make earlier or continued involvement compliant.",
+        "D": "The breach does not wait for publicity. Presenting the altered letter, or knowingly allowing it into the trial bundle, would itself be misleading conduct and a misuse of evidence whether or not anyone outside the firm ever learns of the alteration.",
+        "E": "The Principles and the Code apply to conduct relating to practice wherever it happens; the Code of Conduct states that conduct does not need to take place in a workplace in order to relate to practice, and preparing a trial bundle is core practice."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-legal-services-0006",
+      "verified": false,
+      "stem": "A client instructed a firm in October 2025 to obtain probate and administer her mother's estate. The administration has been slow and the firm's bill includes charges she says were never explained to her. She complained to the firm in January 2026. On 3 March 2026 the firm sent her a final written response rejecting the complaint. The letter prominently stated that the Legal Ombudsman was available if she remained dissatisfied, gave the Legal Ombudsman's full contact details, and warned that any complaint must be referred to the Legal Ombudsman within six months of the date of the written response. In June 2026 she has done nothing further and asks what she should do. What is the best advice about referring her complaint to the Legal Ombudsman?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She must first ask the SRA to review the firm's decision about the charges, because only the SRA can decide complaints about solicitors' bills."
+        },
+        {
+          "key": "B",
+          "text": "She can refer the complaint at any time within six years of the acts or omissions she complains of, so there is no urgency."
+        },
+        {
+          "key": "C",
+          "text": "The Legal Ombudsman cannot investigate the complaint, because disputes about the amount of a firm's charges can be decided only by a court."
+        },
+        {
+          "key": "D",
+          "text": "She needed to refer the complaint within eight weeks of the firm's final written response, and that period has passed, so the complaint can no longer be accepted."
+        },
+        {
+          "key": "E",
+          "text": "She should refer the complaint now, and in any event ordinarily within six months of the firm's final written response, that is by 3 September 2026."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "The Legal Ombudsman's scheme rules, in force since 1 April 2023, set the time limits for referring a complaint. Rule 4.4 applies a six-month limit from the authorised person's written response, but only if that response prominently included an explanation that the Legal Ombudsman was available if the complainant remained dissatisfied, the Legal Ombudsman's full contact details, and a warning that the complaint must be referred to the Legal Ombudsman within six months of the date of the response. Rule 4.5 ordinarily requires referral no later than one year from the act or omission complained about, or one year from when the complainant should reasonably have known there was cause for complaint. The firm's letter of 3 March 2026 contained all three elements prominently, so the six-month limit applies and runs to 3 September 2026. The one-year limits expire later: she knew of the cause for complaint when she complained in January 2026, giving a limit of January 2027, and the delay she complains of was a continuing omission up to the final response, so the six-month limit is the one that bites. In June 2026 she is still in time but should refer promptly; after the limit expires the complaint is ordinarily refused unless rule 4.7 makes an extension fair and reasonable in exceptional circumstances. Option A is the closest distractor: the SRA regulates the conduct of solicitors and firms but does not adjudicate individual service or costs complaints, so no SRA review is a precondition to the Legal Ombudsman's investigation; paragraph 8.4 of the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs merely obliges firms to tell clients about their right to complain to the Legal Ombudsman.",
+      "whyWrong": {
+        "A": "The SRA regulates solicitors' and firms' conduct and discipline; it does not adjudicate individual service or costs complaints, and nothing in the scheme rules makes an SRA review a precondition to the Legal Ombudsman's investigation.",
+        "B": "Six years from the act or omission was the time limit for complaints referred before 1 April 2023; complaints referred after that date are subject to the one-year rule in rule 4.5 and the six-month rule in rule 4.4, so in her case time was running short.",
+        "C": "The Legal Ombudsman's jurisdiction covers poor service, including complaints about charges and costs; a dispute about the amount of a bill is not reserved to the courts, and the ombudsman decides what is fair and reasonable in all the circumstances of the case.",
+        "D": "Eight weeks is the period after which a complainant may refer an unresolved complaint under rule 4.2(a); it is not a deadline for referral, and the real deadlines, six months from the final response and one year from the act, omission or knowledge, had not passed."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-legal-services-0007",
+      "verified": false,
+      "stem": "A solicitor acts for a claimant in a professional negligence action. To secure an adjournment of a hearing, she sends an email to the defendant's solicitors stating that 'our client will pay your client's costs of the adjourned hearing within 14 days'. The defendant's solicitors rely on that statement and the hearing is adjourned. The email was sent from her firm's address and signed with her own name. The claimant then refuses to pay and instructs the solicitor to write confirming that the promise was made on the claimant's behalf alone and that the firm takes no responsibility for it. What is the best statement of the solicitor's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claimant's instruction is effective: an undertaking given on behalf of a client is the client's undertaking, so the solicitor has done nothing she needs to correct and the firm may send the confirmation."
+        },
+        {
+          "key": "B",
+          "text": "The solicitor must ensure the costs are paid: her undertaking is personal to her under paragraph 1.3 of the Code of Conduct, and the claimant's refusal to pay does not release her from performing it."
+        },
+        {
+          "key": "C",
+          "text": "The email created no binding obligation, because an undertaking is effective only if it is given in a signed letter on the firm's letterhead and expressly uses the word 'undertake'."
+        },
+        {
+          "key": "D",
+          "text": "The solicitor's only duty is to report the claimant's refusal to the SRA; once she has reported it she has no further obligation in respect of the promise she gave."
+        },
+        {
+          "key": "E",
+          "text": "The obligation is owed by the firm alone, because undertakings are governed only by the Code of Conduct for Firms, so the solicitor herself commits no breach of the Code of Conduct for Solicitors."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "An undertaking is defined in the SRA glossary as a statement, given orally or in writing, whether or not it includes the word 'undertake' or 'undertaking', to someone who reasonably places reliance on it, that you or a third party will do something or cause something to be done, or refrain from doing something. Paragraph 1.3 of the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs requires the solicitor to perform all undertakings given by her, within an agreed timescale or, if none is agreed, within a reasonable amount of time, and paragraph 1.3 of the SRA Code of Conduct for Firms imposes the same duty on the firm. Her email statement that the client would pay within 14 days was sent in the course of practice from the firm's address over her own name, and the defendant's solicitors reasonably relied on it in agreeing to the adjournment. It is therefore an undertaking given by her: an undertaking that a third party, here the client, will do something is still the solicitor's undertaking. The obligation is personal to her and to the firm, and the claimant's later refusal neither releases her nor converts the promise into a client-only commitment, so she must see that the costs are paid, if necessary by satisfying the obligation herself. SRA guidance confirms that breach of an undertaking gives rise to a breach of professional conduct and could result in disciplinary action against the solicitor, the firm, its members and/or directors, and that undertakings given by solicitors can be enforced through the court's supervisory jurisdiction because solicitors are officers of the court (s 50 of the Solicitors Act 1974; Harcus Sinclair LLP and another v Your Lawyers Ltd [2021] UKSC 32). Option E is the close distractor: the Code of Conduct for Solicitors applies to the solicitor individually and she is personally accountable for compliance with it.",
+      "whyWrong": {
+        "A": "Under the glossary definition an undertaking includes a statement that a third party will do something; given by a solicitor in the course of practice it is an undertaking given by her, so paragraph 1.3 binds her whatever the client later instructs, and sending the confirmation would compound the breach.",
+        "C": "An undertaking may be given orally or in writing and need not use the word 'undertake'; the definition turns on whether someone reasonably places reliance on the statement, not on its form, signature or letterhead.",
+        "D": "Reporting the client's refusal does not discharge paragraph 1.3: the duty to perform the undertaking continues until it is performed or released by the person to whom it was given, and a report to the SRA is no substitute for performance.",
+        "E": "The Code of Conduct for Solicitors applies to solicitors, RELs, RFLs and RSLs personally, its paragraph 1.3 uses 'you', and the solicitor is personally accountable for compliance with it, so an undertaking she gave engages her own obligations as well as the firm's."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -1857,6 +2073,42 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk2-land-law-0009",
+      "verified": false,
+      "stem": "A man and a woman, who were never married, bought a house together four years ago as joint legal owners and made equal contributions to the purchase price and to the instalments of a repayment mortgage. On separation the man moved out. The woman continues to live in the house with the couple's five-year-old daughter. The man wants to realise his half share now and has consulted solicitors about applying to the court under the Trusts of Land and Appointment of Trustees Act 1996 for an order that the house be sold. The woman says she will not agree to a sale while their daughter needs a home. Which statement best describes the man's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court has no choice but to order an immediate sale, because he is entitled to half the beneficial interest and the woman's consent is not required."
+        },
+        {
+          "key": "B",
+          "text": "The welfare of the daughter is the paramount consideration, so the court can order a sale only if the daughter would otherwise be left without a home."
+        },
+        {
+          "key": "C",
+          "text": "The court cannot order sale while the daughter occupies the house as her home, and must defer any application until she reaches the age of 18."
+        },
+        {
+          "key": "D",
+          "text": "The interests of the mortgage lender are irrelevant, because the application is made between the two beneficial co-owners and the lender is not a party to the trust dispute."
+        },
+        {
+          "key": "E",
+          "text": "He may apply to the court, which has a discretion whether to order sale, weighing the parties' intentions on purchase, the purpose of the trust, the daughter's welfare and the lender's interests."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Under Trusts of Land and Appointment of Trustees Act 1996, s 1(1)(a), the house, which consists of land, is held on a trust of land, whatever description of trust it is. Section 14(1) allows any person who is a trustee of land or has an interest in property subject to a trust of land to apply to the court for an order; the man is both a trustee of the legal estate and a beneficial co-owner, so he has standing. Section 14(2) then allows the court to make any order relating to the exercise by the trustees of their functions, including an order for sale, as the court thinks fit, so the order is discretionary. Section 15(1) requires the court to have regard to the intentions of the persons who created the trust, the purposes for which the property is held, the welfare of any minor who occupies or might reasonably be expected to occupy the land as his home, and the interests of any secured creditor of any beneficiary; s 15(3) adds the circumstances and wishes of the adult beneficiaries. Applying that, E correctly states both the right to apply and the discretionary, factor-based decision. The closest distractor is A: an equal beneficial interest gives standing but does not compel an immediate sale, since s 15(1) factors, notably the daughter's welfare and the lender's position, must be weighed.",
+      "whyWrong": {
+        "A": "An order under TOLATA 1996 s 14(2) is made as the court thinks fit; an equal beneficial interest gives standing to apply but does not compel sale, and the s 15(1) factors, including the child's welfare and the secured creditor, must be considered.",
+        "B": "Section 15(1)(c) makes the welfare of a minor occupying the land one of several matters the court must consider; it is not a paramount consideration and there is no rule limiting an order for sale to cases where the child would otherwise be homeless.",
+        "C": "TOLATA 1996 contains no moratorium preventing an order for sale while a minor occupies the property; the daughter's welfare is a s 15(1)(c) factor to be weighed, not a bar to the court's jurisdiction or to an order.",
+        "D": "Section 15(1)(d) requires the court to have regard to the interests of any secured creditor of any beneficiary, so the mortgage lender's interests are a mandatory consideration even though the application is between the co-owners."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk2-property-practice-0001",
       "verified": true,
       "stem": "Your firm acts for the buyer of a freehold house. Contracts were exchanged three weeks ago on the Standard Conditions of Sale (Fifth Edition, 2018 Revision), with a special condition varying the completion date. Completion was fixed by that special condition for a working day that has now passed. The buyer's mortgage funds have been delayed by the lender and the buyer did not pay the balance due on the completion date. The seller's solicitor telephones you and says she is sending a notice to complete today. You accept that the buyer is in default and that the seller is ready, able and willing to complete. The buyer asks you how long the notice will give them and what happens to the timetable once it is received. What is the best advice to give the buyer about their position under these conditions?",
@@ -2032,6 +2284,114 @@
         "B": "The proviso to s 19(1)(a) lets the landlord require a reasonable sum for legal or other expenses incurred, but that is a condition on consent he is prepared to give. It is not a ground on which consent may lawfully be refused, and no such sum was demanded here.",
         "C": "Timing is only part of the duty. Under s 1(3) the landlord must both act within a reasonable time and give consent except where it is reasonable not to, and s 1(5) fixes that last question. A timely refusal on a bad ground is still a breach.",
         "E": "Breach of a duty under the 1988 Act is actionable under s 4 as a claim in tort for breach of statutory duty, so damages are available; nothing in the Act makes rescission of the sale contract the seller's remedy or bars an order that consent be given."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-property-practice-0006",
+      "verified": false,
+      "stem": "Your firm acts for the buyer of a registered freehold house in England. The official copies show that the title is registered with absolute title. In the charges register there is a unilateral notice, entered four years ago in favour of the owner of the neighbouring house, which states that he claims a right of way over the driveway. There are no other entries. The seller says that the claim has never been pursued and is without foundation, and asks whether the sale can proceed without the notice being removed. The buyer will pay the full purchase price and will then be registered as proprietor. Which statement best describes the effect of the notice and the advice the buyer should be given?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The notice establishes that the right of way exists, so the buyer will take the house subject to it and can look only to the seller for compensation."
+        },
+        {
+          "key": "B",
+          "text": "The notice does not establish that the right of way is valid, but it protects its priority if valid, so the buyer should not complete until the neighbour releases it."
+        },
+        {
+          "key": "C",
+          "text": "The buyer takes free of the claim because the notice is unilateral rather than agreed, and a unilateral notice does not protect priority against a buyer without actual knowledge."
+        },
+        {
+          "key": "D",
+          "text": "The notice lapses five years after registration unless the neighbour has begun court proceedings to substantiate the claim, so the buyer can proceed and ignore it."
+        },
+        {
+          "key": "E",
+          "text": "Registration of the buyer as proprietor will extinguish the claim, because section 58 of the Land Registration Act 2002 makes the registered title conclusive against all earlier interests."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 32(3) of the Land Registration Act 2002 provides that the fact that an interest is the subject of a notice does not necessarily mean that the interest is valid, but does mean that its priority, if valid, is protected for the purposes of sections 29 and 30. Section 29(1) then provides that a registrable disposition of a registered estate for valuable consideration postpones only those interests whose priority is not protected at the time of registration, and section 29(2)(a)(i) treats an interest that is the subject of a notice as protected. The buyer is paying the full price, so on registration the claimed right of way, if it is valid, will bind the house. The notice does not decide the dispute: it preserves the neighbour's position while the claim is unresolved. Cancellation under section 36 removes that protection but does not itself decide validity, so the buyer's protection lies in obtaining a release from the neighbour, or at least a withdrawal of the notice with an acknowledgement that the claim is abandoned, before completion. Option E is the closest distractor, but section 58(1) only deems the legal estate to vest on registration; it does not override interests whose priority is protected.",
+      "whyWrong": {
+        "A": "Section 32(3) says expressly that a notice does not necessarily mean the interest is valid, so the notice is not proof that the right of way exists.",
+        "C": "Section 32(3) applies to any notice, agreed or unilateral, and section 29(2)(a)(i) protects an interest that is the subject of a notice in the register; the buyer's actual knowledge is irrelevant.",
+        "D": "There is no five-year lapse. A unilateral notice remains on the register until it is cancelled, which requires an application under section 36 by the registered proprietor.",
+        "E": "Section 58(1) deems the legal estate to vest in the registered proprietor; it does not extinguish interests whose priority is protected under section 29."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-property-practice-0007",
+      "verified": false,
+      "stem": "Your firm acts for the buyer of a registered freehold house in England. In September 2026 the buyer's solicitor requisitioned an official local land charges search and received a certificate showing no entries affecting the house. Contracts were exchanged in October 2026 and completion took place in November 2026. In December 2026 the council demanded payment from the buyer of a charge for street works that it carried out in 2024, which it had first demanded from the seller in 2024; the charge is expressed to bind successive owners of the house. The council accepts that the charge was not entered in the local land charges register until November 2026, and that the search certificate did not show it. The buyer knew nothing of the charge before completion. Which statement best describes the buyer's position in relation to the charge?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The buyer takes free of the charge, because an official search certificate showing no entries is conclusive in the buyer's favour against the council."
+        },
+        {
+          "key": "B",
+          "text": "The charge is enforceable only against the seller, because the liability arose while the seller owned the house and does not bind a later owner."
+        },
+        {
+          "key": "C",
+          "text": "The buyer must pay the charge and has no remedy, because non-registration is a matter between the council and the Chief Land Registrar alone."
+        },
+        {
+          "key": "D",
+          "text": "The buyer must pay the charge, but may claim compensation from the Chief Land Registrar for the loss caused by the certificate not showing it."
+        },
+        {
+          "key": "E",
+          "text": "The buyer may require the council to cancel the charge, because a charge that was unregistered when the certificate was issued cannot be enforced."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 10(1) of the Local Land Charges Act 1975 begins by providing that failure to register a local land charge does not affect the enforceability of the charge, and section 1(1)(a) makes a charge acquired by a local authority under the Highways Act 1980 a local land charge where it binds successive owners of the land. Section 212(1) and (2) of the Highways Act 1980 allow a street works authority to recover apportioned expenses from the owner for the time being and make the sum a charge on the premises until recovered, and section 212(3) expressly contemplates enforcement before the charge is registered under the 1975 Act. The charge therefore remains enforceable against the buyer even though it was entered in the register only after completion. The same subsection then gives a purchaser a remedy: where a material official search of the register was made and the charge was in existence at the time of the search but was not shown by the official search certificate as registered, the purchaser is entitled to compensation for any loss suffered in consequence. The search was requisitioned by the buyer's solicitor, so it is material under section 10(3)(d), and the street works charge existed in 2024, well before the September 2026 search. Compensation for loss under section 10 is paid by the Chief Land Registrar under section 10(4). The buyer therefore pays the council and looks to the Registrar for the loss.",
+      "whyWrong": {
+        "A": "Section 10(1) provides that non-registration does not affect enforceability, so a clear certificate does not defeat the charge; it gives a right to compensation instead.",
+        "B": "A local land charge of this kind is binding on successive owners under section 1(1)(a), so it is not confined to the person who owned the land when the works were done.",
+        "C": "Section 10(1) gives the purchaser a right to compensation, and section 10(4) makes the Chief Land Registrar the payer, so the buyer is not without a remedy.",
+        "E": "The council has no power to cancel the charge, which arises from the works and the statute rather than from the entry in the register; the absence of an entry gives a right to compensation, not a right to have the charge cancelled."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-property-practice-0008",
+      "verified": false,
+      "stem": "Your firm acts for the buyer of a barn in England that was converted to a dwelling in 2019 under a planning permission granted to the then owner. One condition of the permission requires the dwelling to be occupied only by a person who works locally in agriculture or forestry. The current owner has lived there since 2021 and has never worked in agriculture. The council has now written to her saying that it is considering enforcement action. No enforcement notice and no breach of condition notice have been served. The buyer intends to live in the barn and asks whether, five years after the owner moved in, the council can still act. Which statement best describes the council's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Occupation in breach of the condition is a breach of planning control, and the council may act because the ten-year period in section 171B(3) has not expired."
+        },
+        {
+          "key": "B",
+          "text": "The council is out of time, because the four-year period for enforcing a change of use to a single dwellinghouse expired four years after the owner moved in."
+        },
+        {
+          "key": "C",
+          "text": "The condition ceased to bind the barn when the original owner sold it, so the council can pursue only that owner personally for the breach."
+        },
+        {
+          "key": "D",
+          "text": "The council may act only by applying to the High Court for an injunction, because an enforcement notice cannot be used to enforce a planning condition."
+        },
+        {
+          "key": "E",
+          "text": "The council cannot act until it has served a breach of condition notice and the owner has failed to comply within the period specified in it."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 171A(1)(b) of the Town and Country Planning Act 1990 provides that failing to comply with any condition or limitation subject to which planning permission has been granted constitutes a breach of planning control. The permission authorised the use of the barn as a dwelling, so the change of use itself was lawful; what is unlawful is the occupation in disregard of the occupancy condition. Section 171B(3) applies to any breach of planning control other than the carrying out of operations or a change of use to a single dwellinghouse, and allows enforcement action within ten years beginning with the date of the breach. The owner began occupying in 2021, so in 2026 the ten-year period has some five years left to run and the council is in time. It may issue an enforcement notice under section 172(1), which must be served on the owner and occupier, and it also has the alternative of a breach of condition notice under section 187A. Option B is the close distractor: it applies the period for an unauthorised change of use to a single dwellinghouse, but the use here was authorised and the failure is a breach of condition, which falls under section 171B(3).",
+      "whyWrong": {
+        "B": "The four-year limit in section 171B(2) is directed at an unauthorised change of use to a single dwellinghouse; this use was authorised and the breach is of a condition, so section 171B(3) applies, and in England the period for that limb is now ten years in any event.",
+        "C": "Planning conditions run with the land and bind later owners and occupiers, and an enforcement notice may be served on the current owner and occupier under section 172(2).",
+        "D": "Section 171A(2)(a) makes the issue of an enforcement notice enforcement action for a breach of condition, and section 187A provides a breach of condition notice; an injunction is an additional power, not the only route.",
+        "E": "A breach of condition notice is an alternative to an enforcement notice, not a precondition; the breach arises from the failure to comply with the condition itself."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -2749,6 +3109,78 @@
         "C": "A signed writing is not enough unless it is executed in the manner required for a will, which includes attestation by two witnesses.",
         "D": "Delivery to an executor is not one of the modes of revocation in s 20; the defect is the absence of the required formalities.",
         "E": "Section 20 prescribes the modes of revocation and does not permit informal revocation."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-wills-and-administration-of-estates-0007",
+      "verified": false,
+      "stem": "An 84-year-old widow sold her house after her husband died and moved into a rented flat close to her daughter. The daughter does her shopping and manages her bills, and sees her most days. Her son visits occasionally and has argued with his mother about money. The widow, whose doctor confirms she is lucid and knows the value of what she owns, instructs a solicitor at an appointment she attends alone and makes a new will leaving everything to the daughter and nothing to the son. She tells the solicitor that the son rarely visits and that the daughter cares for her daily. After her death the son challenges the will, saying the daughter took over his mother's life and must have pressured her into making the will. Which statement best describes the son's challenge?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The burden of proving undue influence rests on the son, and the daughter's opportunity and motive are not enough; only pressure that overbears the widow's will, not lawful persuasion, invalidates the will."
+        },
+        {
+          "key": "B",
+          "text": "A presumption of undue influence arises from the daughter's close involvement in the widow's affairs and daily contact, and the will stands only if the daughter can disprove that presumption."
+        },
+        {
+          "key": "C",
+          "text": "The will is invalid because a beneficiary who has daily contact with an elderly testator exercises influence which the law forbids, whatever the testator's own wishes."
+        },
+        {
+          "key": "D",
+          "text": "The will is protected from challenge because it was drafted and executed through a solicitor, and a will prepared by a solicitor cannot be set aside for undue influence."
+        },
+        {
+          "key": "E",
+          "text": "The son must first prove that the widow lacked testamentary capacity, because undue influence is actionable against a will only where the testator was also mentally incapable."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The governing principles are those restated by Lewison J in Edwards v Edwards [2007] EWHC 1119 (Ch) at [47]. In a case of testamentary disposition, unlike a lifetime disposition, there is no presumption of undue influence; the burden lies on the person who asserts it, and it is not enough to show facts consistent with the hypothesis of undue influence; undue influence means coercion, in the sense that the testator's will is overborne, or fraud, while mere persuasion and appeals to ties of affection are legitimate. Capacity is governed by Banks v Goodfellow (1870) LR 5 QB 549, but on these facts capacity is not in issue, since the doctor confirms the widow is lucid and knows the extent of her property. Applying the rule, the daughter's shopping and bill management show only opportunity and motive, which Edwards v Edwards at [55] treats as insufficient; the widow instructed the solicitor alone and gave rational reasons for the dispositions, so the son must prove actual overbearing of her will, which A correctly states. The closest distractor is D: solicitor involvement weighs against undue influence but is not conclusive, and in Edwards v Edwards itself the disputed will was drawn by a solicitor and was still pronounced against.",
+      "whyWrong": {
+        "B": "Edwards v Edwards [2007] EWHC 1119 (Ch) at [47](i) holds that in testamentary dispositions, unlike lifetime dispositions, there is no presumption of undue influence; the allegation is a question of fact to be proved by the person asserting it.",
+        "C": "Mere persuasion and appeals to ties of affection are legitimate, per Edwards v Edwards at [47](v); only pressure that overpowers the volition without convincing the judgment, or fraud, invalidates a will, so lawful daily contact by a beneficiary is not itself fatal.",
+        "D": "A solicitor-drafted will is not immune: in Edwards v Edwards itself the disputed will had been drawn and executed through a solicitor and was nevertheless pronounced against for undue influence and fraudulent calumny.",
+        "E": "Testamentary capacity under Banks v Goodfellow (1870) LR 5 QB 549 and undue influence are separate grounds for challenge; the son need not first defeat the presumption of capacity, and a fully capable testator's will can still be set aside for coercion or fraud."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-wills-and-administration-of-estates-0008",
+      "verified": false,
+      "stem": "A man died in January 2027. After payment of his debts and funeral expenses his estate is worth £760,000, consisting of bank deposits and quoted shares. He and his wife, both of whom were born in England and always lived there, made no gifts in the seven years before his death, and the estate includes no pension death benefits. By his will he left £40,000 absolutely to an old friend and the whole of the remainder, £720,000, absolutely to his wife, who survives him. How much inheritance tax is payable on his death estate for the 2026/27 tax year?",
+      "options": [
+        {
+          "key": "A",
+          "text": "£304,000, being 40 per cent of the whole estate of £760,000, no exemption applying."
+        },
+        {
+          "key": "B",
+          "text": "£174,000, being 40 per cent of £435,000 after deducting the £325,000 nil rate band from the estate."
+        },
+        {
+          "key": "C",
+          "text": "Nothing: the wife's residue is exempt under s 18 and the friend's £40,000 is covered by the £325,000 nil rate band."
+        },
+        {
+          "key": "D",
+          "text": "£16,000, being 40 per cent of the £40,000 legacy to the friend, the residue being exempt."
+        },
+        {
+          "key": "E",
+          "text": "£8,000, being 20 per cent of the £40,000 legacy to the friend under the lifetime rate."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 4(1) of the Inheritance Tax Act 1984 charges tax on death as if the deceased immediately before death had made a transfer of value equal to the value of his estate, and s 1 charges inheritance tax on the value transferred by a chargeable transfer. Section 18(1) exempts property which becomes comprised in the estate of the surviving spouse, so the £720,000 residue passing absolutely to the wife is wholly exempt; both spouses were long-term UK residents, so the cap in s 18(2) does not apply. The only chargeable element is the £40,000 legacy to the friend. Under s 7(1) and s 7(3) the rates are those in the Schedule 1 table: nil per cent on the first £325,000 and 40 per cent above it. The nil rate band maximum is £325,000 for 2026/27, frozen by s 86 of FA 2021 and extended by Finance Act 2026, s 72. Working: 40 per cent of £760,000 would be £304,000, but only £40,000 is chargeable; £40,000 is below the £325,000 band, so the tax on it is 40 per cent of £0, which is £0. Total inheritance tax for 2026/27: £nil. The other figures all fail for one reason: 40 per cent of £760,000 is £304,000, which ignores both the exemption and the band; 40 per cent of £435,000 is £174,000, which overlooks the exempt residue; 40 per cent of £40,000 is £16,000, which forgets the band; and 20 per cent of £40,000 is £8,000, wrongly using the lifetime rate equal to half the death rate under s 7(2), which applies to chargeable transfers before death and not to the s 4 charge on death. The unused £285,000 of band (£325,000 less £40,000) is transferable to the wife on a claim under s 8A on her later death. No lifetime transfers fall to be aggregated because none were made in the seven years before death, and the residence nil rate band is not engaged because nothing passes to a direct descendant.",
+      "whyWrong": {
+        "A": "£304,000 comes from taxing the whole £760,000 at 40 per cent (0.40 x £760,000); it ignores both the s 18 spouse exemption on the £720,000 residue and the £325,000 nil rate band for 2026/27.",
+        "B": "£174,000 comes from 40 per cent of £435,000 (£760,000 less £325,000); it applies the nil rate band but overlooks that the £720,000 residue to the wife is exempt under s 18, leaving only £40,000 chargeable.",
+        "D": "£16,000 comes from 40 per cent of the £40,000 legacy (0.40 x £40,000) and forgets that the £325,000 nil rate band for 2026/27 absorbs that legacy before any 40 per cent charge arises.",
+        "E": "£8,000 comes from applying 20 per cent, the lifetime rate equal to half the death rate under s 7(2), to the £40,000; that halving applies to chargeable transfers made before death, not to the death charge under s 4."
       },
       "lawAsOf": "2026-12-03"
     }

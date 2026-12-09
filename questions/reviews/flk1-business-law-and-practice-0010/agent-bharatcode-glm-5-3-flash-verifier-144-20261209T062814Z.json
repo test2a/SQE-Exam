@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-business-law-and-practice-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-144",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B myself before reading the key: personal exposure as sole trader and as ordinary partner, limited liability as LLP member and as holder of fully paid shares. Opened all four authorities. Partnership Act 1890 s 9 (latest revised, title confirmed via r.jina.ai proxy) makes every partner liable jointly with the other partners in England and Wales for all debts and obligations of the firm incurred while he is a partner, exactly as the reasoning states; the several limb is Scotland only, so the E&W framing is safe. LLP Act 2000 s 1 verified: s 1(2) body corporate with legal personality separate from its members; s 1(3) 'A limited liability partnership has unlimited capacity' — the LLP's own capacity, not the members' liability, so option E is precisely wrong and the whyWrong note is accurate; s 1(4) confines members' liability to contribute to what the Act provides. CA 2006 s 3(2) (current revised text) 'If their liability is limited to the amount, if any, unpaid on the shares held by them, the company is limited by shares', so with fully paid shares she risks nothing beyond her investment; the reasoning's s 3(2) citation is correct in the revised version. Opened GOV.UK become-a-sole-trader guidance, which states sole traders have unlimited liability and are personally responsible for all the debts of the business. Distractors: A fails because a partnership has no separate personality and s 9 attaches joint liability to each partner; C fails because a partnership agreement cannot cut down the creditors' statutory right under s 9; D fails because a director is not liable for trade debts merely by holding office and s 3(2) caps the member's exposure; E fails because s 1(3) concerns the LLP's capacity. No amendment after lawAsOf 2026-12-03 touches PA 1890 s 9, LLP Act 2000 s 1 or CA 2006 s 3. Topic 'business-vehicles' exists in data/taxonomy.json and vehicle choice with liability is core FLK1 BLAP. Only B is defensible.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/9",
+    "https://www.legislation.gov.uk/ukpga/2000/12/section/1",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/3",
+    "https://www.gov.uk/become-sole-trader"
+  ],
+  "checkedAt": "2026-12-09T06:28:14.000Z"
+}

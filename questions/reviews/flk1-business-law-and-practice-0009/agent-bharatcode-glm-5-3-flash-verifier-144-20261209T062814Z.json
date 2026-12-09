@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-business-law-and-practice-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-144",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A myself first: s 168(1) CA 2006 permits removal of a director by ordinary resolution at a meeting notwithstanding anything in any agreement between the company and him, with special notice required by s 168(2), and s 288(2)(a) bars the written-resolution route. Opened ss 168, 283, 288 and 312 on legislation.gov.uk (via r.jina.ai proxy), Latest available (Revised), titles confirmed. Verified each citation against the current text: s 168(1) ordinary resolution notwithstanding agreement; s 168(2) special notice; s 288(2)(a) expressly excludes 'a resolution under section 168 removing a director before the expiration of his period of office' from written resolutions; s 312(1) 'the resolution is not effective unless notice of the intention to move it has been given to the company at least 28 days before the meeting'; s 283(1) special resolution is not less than 75 per cent; s 168(5)(a) preserves compensation or damages for termination of the appointment. Arithmetic checked: Hale 60 per cent plus Sen 15 per cent equals 75 per cent of votes cast, a simple majority against Okoro's 25 per cent, so the ordinary resolution passes; 75 per cent coincidentally also exceeds the special-resolution threshold, but B is still wrong because removal needs no special resolution and does not amend the articles. Also opened model article 17, Sch 1 SI 2008/3229, which gives directors power to appoint directors (17(1)(b)) and no power to remove one, confirming D's disposal; E fails on s 168(1) 'notwithstanding anything in any agreement' with s 168(5)(a) preserving the claim. All four sections in force from 1.10.2007 with no outstanding effects; the 31.12.2023 central-counterparties modification does not touch these facts and nothing after lawAsOf 2026-12-03 changes the answer. Topic 'board-and-shareholder-decisions' exists in data/taxonomy.json. Only A is defensible: C is excluded by s 288(2)(a) so the meeting requirement is statutory, not stylistic.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/168",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/283",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/288",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/312",
+    "https://www.legislation.gov.uk/uksi/2008/3229/schedule/1/article/17/made"
+  ],
+  "checkedAt": "2026-12-09T06:28:14.000Z"
+}

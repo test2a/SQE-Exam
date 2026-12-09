@@ -1,7 +1,7 @@
 {
-  "bankVersion": "c6f2396f011e",
-  "generatedAt": "2026-12-09T05:48:45.087Z",
-  "lastVerifiedAt": "2026-12-09T05:48:45.086Z",
+  "bankVersion": "4d3956215c0e",
+  "generatedAt": "2026-12-09T07:04:59.043Z",
+  "lastVerifiedAt": "2026-12-09T07:04:59.043Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -545,6 +545,246 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-09T05:29:26.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0008",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "company-formation-and-constitution"
+      ],
+      "stem": "A private company limited by shares was formed two years ago by two sisters, who subscribed their names to a memorandum of association and delivered the application for registration to Companies House. The model articles were adopted without amendment. One sister has since transferred half of her shares to an employee, who is now registered as a member but has signed no document. The company has begun paying each director a bonus that the articles do not authorise, and the employee asks whether she can rely on the articles. Her fellow member replies that the articles are simply a form filed for the registrar and create no rights for anyone. Which statement best describes the legal effect of the articles?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They are an ordinary contract between the company and its customers and suppliers, enforceable by the company against anyone who deals with it."
+        },
+        {
+          "key": "B",
+          "text": "They bind only the two subscribers who formed the company, because later members have not covenanted to observe them."
+        },
+        {
+          "key": "C",
+          "text": "By section 33 they bind the company and its members as if each had covenanted to observe them, so a member may enforce them against the company."
+        },
+        {
+          "key": "D",
+          "text": "They are internal guidance only, because the memorandum of association is the constitution and the directors may alter the articles without member approval."
+        },
+        {
+          "key": "E",
+          "text": "They take effect only as a public record kept by the registrar, whose duty is to enforce them against the company."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 7 of the Companies Act 2006 permits a company to be formed by one or more persons subscribing their names to a memorandum of association and complying with the registration requirements of sections 9 to 13, which is how this company came into existence. Section 17 then identifies the constitution: it includes the articles, here the model articles adopted unamended, together with any resolutions and agreements to which Chapter 3 applies. Section 33(1) supplies the effect that matters: the provisions of the constitution bind the company and its members to the same extent as if there were covenants on the part of the company and of each member to observe them. That statutory contract is not confined to the original subscribers, so the employee became bound, and entitled, when the transfer was registered. Section 33(2) adds that money payable by a member under the constitution is a debt of an ordinary contract nature. The articles do not bind outsiders such as suppliers, and they cannot be altered by the directors alone, because section 21 requires a special resolution.",
+      "whyWrong": {
+        "A": "Section 33 binds the company and its members, not outsiders; the constitution creates no contractual rights for customers or suppliers, who contract with the company on ordinary terms.",
+        "B": "Section 33 applies to each member and so binds those who join after incorporation, not only the subscribers to the memorandum who formed the company under section 7.",
+        "D": "By section 17 the constitution includes the articles, and section 21 permits their amendment only by special resolution of the members, not by the board acting alone.",
+        "E": "The registrar registers the constitution and has no role in enforcing it; section 33 gives the articles effect as covenants enforceable by the company and its members."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 7 (method of forming a company by subscription to a memorandum and registration)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/7"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 33(1) and (2) (effect of the company's constitution as a statutory contract)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/33"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 17 (a company's constitution includes its articles and certain resolutions and agreements)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/17"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 21(1) (amendment of articles by special resolution)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/21"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Business Law and Practice — company formation and constitution (Companies Act 2006 ss 7, 17, 21, 33)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-26",
+      "createdAt": "2026-12-09T05:14:14.000Z",
+      "verifiedAt": "2026-12-09T07:04:59.000Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-144",
+          "agent:bharatcode/glm-5.3-flash:verifier-145"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T06:28:14.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0009",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "board-and-shareholder-decisions"
+      ],
+      "stem": "Ridgeway Consulting Ltd is a private company limited by shares whose articles are the unamended model articles. Its three members are Hale, who holds 60 per cent of the shares, Okoro, who holds 25 per cent, and Sen, who holds 15 per cent. Hale and Okoro are the only directors. Okoro has a three-year service agreement as operations director, of which two years remain, and he says that the agreement protects him. Hale has lost confidence in him and wants him removed from the board at the next general meeting. Sen has told Hale that she will vote for whatever Hale proposes. Which statement best describes what the members must do to remove Okoro as a director?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pass an ordinary resolution at a general meeting, special notice of the resolution having been given."
+        },
+        {
+          "key": "B",
+          "text": "Pass a special resolution at a general meeting, because removing a director before the end of his term alters the company's constitution."
+        },
+        {
+          "key": "C",
+          "text": "Pass an ordinary resolution by written resolution, since a private company's members may decide any matter in writing."
+        },
+        {
+          "key": "D",
+          "text": "Pass a resolution of the board, with Okoro abstaining, because the directors manage the company and may remove one of their number."
+        },
+        {
+          "key": "E",
+          "text": "Wait until the service agreement ends, because section 168 does not override the terms of a director's contract with the company."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 168(1) of the Companies Act 2006 allows a company by ordinary resolution at a meeting to remove a director before the expiration of his period of office, notwithstanding anything in any agreement between it and him. The majority required is therefore a simple majority of the votes cast, not the 75 per cent fixed for a special resolution by section 283(1), and Hale's 60 per cent is enough even if Okoro votes against. Two procedural limits matter. First, the decision must be taken at a meeting: section 288(2)(a) expressly excludes a section 168 resolution from the written resolution procedure available to private companies. Second, section 168(2) requires special notice of the resolution, which section 312(1) defines as notice of intention to move it given to the company at least 28 days before the meeting. The service agreement does not prevent removal, because section 168(1) overrides any agreement between the company and the director; section 168(5)(a) merely preserves Okoro's claim for compensation or damages for the premature ending of his appointment.",
+      "whyWrong": {
+        "B": "Section 168(1) requires only an ordinary resolution; removing a director does not amend the articles, which would need a special resolution under section 21.",
+        "C": "Section 288(2)(a) expressly prevents a resolution under section 168 removing a director from being passed as a written resolution, so a meeting is required.",
+        "D": "The power to remove a director is conferred on the members by section 168, not on the board; the model articles allow the directors to appoint additional directors, not to remove one.",
+        "E": "Section 168(1) operates notwithstanding anything in any agreement between the company and the director, so the service agreement cannot block removal; section 168(5) preserves his compensation claim instead."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 168 (removal of a director by ordinary resolution at a meeting; special notice; compensation preserved)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/168"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 312(1) (special notice: notice of intention given to the company at least 28 days before the meeting)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/312"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 288(2)(a) (removal of a director may not be effected by written resolution)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/288"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 283(1) (special resolution requires a majority of not less than 75 per cent)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/283"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Business Law and Practice — board and shareholder decisions (Companies Act 2006 ss 168, 283, 288, 312)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-26",
+      "createdAt": "2026-12-09T05:14:14.000Z",
+      "verifiedAt": "2026-12-09T07:04:59.026Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-144",
+          "agent:bharatcode/glm-5.3-flash:verifier-145"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T06:28:14.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0010",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "business-vehicles"
+      ],
+      "stem": "A woman has traded alone as a joiner for six years, with a business bank account in her own name and no incorporation. She now wants to bring in a second joiner and is choosing between an ordinary partnership under the Partnership Act 1890, a limited liability partnership and a private company limited by shares in which she would hold fully paid shares. The business would have few assets beyond its tools, and a timber supplier has threatened a claim for unpaid invoices. Her savings and house are the main family assets, and she asks how they would stand if the business could not pay its trade debts in each of these four ways of trading. Which statement best describes her personal liability?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Her personal assets would be exposed only while she trades alone, because a partnership, an LLP and a company each have legal personality separate from their members or owners."
+        },
+        {
+          "key": "B",
+          "text": "She would be personally liable for the debts as a sole trader and as a partner, but not as a member of an LLP or as a shareholder in the company."
+        },
+        {
+          "key": "C",
+          "text": "In a partnership her liability would be limited to the capital she agreed to contribute, because the partnership agreement fixes each partner's exposure to the firm's creditors."
+        },
+        {
+          "key": "D",
+          "text": "A company limited by shares would protect her only while she is not a director, because a director of such a company is personally liable for its trade debts."
+        },
+        {
+          "key": "E",
+          "text": "An LLP would not protect her, because section 1(3) of the Limited Liability Partnerships Act 2000 gives an LLP unlimited capacity and its members therefore have unlimited liability."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "A sole trader has no separate legal personality, so she contracts personally and her savings and house stand behind the business's debts; the GOV.UK guidance for sole traders states that a sole trader has unlimited liability and is personally responsible for all of the business's debts. A partnership is not a separate person either, and section 9 of the Partnership Act 1890 provides that every partner is liable jointly with the other partners for all debts and obligations of the firm incurred while he is a partner. Section 1(2) of the Limited Liability Partnerships Act 2000 makes an LLP a body corporate with legal personality separate from its members, and section 1(4) confines their liability to contribute to what the Act provides, so its trade creditors look to the LLP itself. A company limited by shares is also a separate person, and section 3(2) of the Companies Act 2006 limits a member's liability to the amount unpaid on her shares; as her shares would be fully paid, she risks nothing beyond her investment. A partnership agreement cannot cut down the creditors' rights under section 9.",
+      "whyWrong": {
+        "A": "A partnership has no legal personality separate from its partners: section 9 of the Partnership Act 1890 makes every partner liable jointly with the others for the firm's debts, so her exposure does not end with the sole-trader phase.",
+        "C": "An agreement between the partners cannot limit their liability to the firm's creditors; section 9 makes each partner liable for all the debts of the firm incurred while he is a partner, whatever the partnership agreement provides.",
+        "D": "A director is not liable for the company's trade debts by virtue of office: the company contracts as a separate person, and by section 3(2) of the Companies Act 2006 a member's liability is limited to any amount unpaid on the shares.",
+        "E": "Section 1(3) concerns the capacity of the LLP itself, not its members: section 1(2) makes the LLP a body corporate with legal personality separate from its members, whose liability to contribute is only that provided by the Act under section 1(4)."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Partnership Act 1890, s 9 (every partner liable jointly with the other partners for the debts and obligations of the firm)",
+          "url": "https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/9"
+        },
+        {
+          "type": "statute",
+          "cite": "Limited Liability Partnerships Act 2000, s 1(2), (3) and (4) (body corporate with separate legal personality; unlimited capacity; members' liability to contribute as provided by the Act)",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 3(1) and (2) (limited company; liability limited to the amount unpaid on the shares)",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/3"
+        },
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, Become a sole trader (sole trader businesses have unlimited liability; the owner is personally responsible for all the debts of the business)",
+          "url": "https://www.gov.uk/become-sole-trader"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Business Law and Practice — choosing a business vehicle: sole trader, partnership, LLP and private company (Partnership Act 1890 s 9; Limited Liability Partnerships Act 2000 s 1; Companies Act 2006 s 3)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-26",
+      "createdAt": "2026-12-09T05:14:14.000Z",
+      "verifiedAt": "2026-12-09T07:04:59.043Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-144",
+          "agent:bharatcode/glm-5.3-flash:verifier-145"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T06:28:14.000Z",
         "disputesResolved": 0
       }
     },
