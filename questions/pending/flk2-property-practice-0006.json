@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0006",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "title-investigation-registered"
+  ],
+  "stem": "Your firm acts for the buyer of a registered freehold house in England. The official copies show that the title is registered with absolute title. In the charges register there is a unilateral notice, entered four years ago in favour of the owner of the neighbouring house, which states that he claims a right of way over the driveway. There are no other entries. The seller says that the claim has never been pursued and is without foundation, and asks whether the sale can proceed without the notice being removed. The buyer will pay the full purchase price and will then be registered as proprietor. Which statement best describes the effect of the notice and the advice the buyer should be given?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The notice establishes that the right of way exists, so the buyer will take the house subject to it and can look only to the seller for compensation."
+    },
+    {
+      "key": "B",
+      "text": "The notice does not establish that the right of way is valid, but it protects the claim's priority if it is valid, so the buyer should not complete until the neighbour has released it."
+    },
+    {
+      "key": "C",
+      "text": "The buyer takes free of the claim because the notice is unilateral rather than agreed, and a unilateral notice does not protect priority against a buyer without actual knowledge."
+    },
+    {
+      "key": "D",
+      "text": "The notice lapses five years after registration unless the neighbour has begun court proceedings to substantiate the claim, so the buyer can proceed and ignore it."
+    },
+    {
+      "key": "E",
+      "text": "Registration of the buyer as proprietor will extinguish the claim, because section 58 of the Land Registration Act 2002 makes the registered title conclusive against all earlier interests."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 32(3) of the Land Registration Act 2002 provides that the fact that an interest is the subject of a notice does not necessarily mean that the interest is valid, but does mean that its priority, if valid, is protected for the purposes of sections 29 and 30. Section 29(1) then provides that a registrable disposition of a registered estate for valuable consideration postpones only those interests whose priority is not protected at the time of registration, and section 29(2)(a)(i) treats an interest that is the subject of a notice as protected. The buyer is paying the full price, so on registration the claimed right of way, if it is valid, will bind the house. The notice does not decide the dispute: it preserves the neighbour's position while the claim is unresolved. Cancellation under section 36 removes that protection but does not itself decide validity, so the buyer's protection lies in obtaining a release from the neighbour, or at least a withdrawal of the notice with an acknowledgement that the claim is abandoned, before completion. Option E is the closest distractor, but section 58(1) only deems the legal estate to vest on registration; it does not override interests whose priority is protected.",
+  "whyWrong": {
+    "A": "Section 32(3) says expressly that a notice does not necessarily mean the interest is valid, so the notice is not proof that the right of way exists.",
+    "C": "Section 29(2)(a)(i) protects an interest that is the subject of a notice, and section 34(2) puts agreed and unilateral notices on the same footing for priority; the buyer's actual knowledge is irrelevant.",
+    "D": "There is no five-year lapse. A unilateral notice remains on the register until it is cancelled, which requires an application under section 36 by the registered proprietor.",
+    "E": "Section 58(1) deems the legal estate to vest in the registered proprietor; it does not extinguish interests whose priority is protected under section 29."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 29",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 32(3)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/32"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 34",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/34"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 36",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/36"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 58",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/58"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Property Law and Practice - investigating registered title: notices in the charges register",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-28",
+  "createdAt": "2026-12-09T05:55:20.000Z"
+}

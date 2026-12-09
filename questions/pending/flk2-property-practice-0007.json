@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0007",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "pre-contract-searches-and-enquiries"
+  ],
+  "stem": "Your firm acts for the buyer of a registered freehold house in England. In September 2026 the buyer's solicitor requisitioned an official local land charges search and received a certificate showing no entries affecting the house. Contracts were exchanged in October 2026 and completion took place in November 2026. In December 2026 the council demanded payment from the buyer of a charge for street works that it carried out in 2024; the charge is expressed to bind successive owners of the house. The council accepts that the charge was not entered in the local land charges register until November 2026, and that the search certificate did not show it. The buyer knew nothing of the charge before completion. Which statement best describes the buyer's position in relation to the charge?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The buyer takes free of the charge, because an official search certificate showing no entries is conclusive in the buyer's favour against the council."
+    },
+    {
+      "key": "B",
+      "text": "The charge is enforceable only against the seller, because the liability arose while the seller owned the house and does not bind a later owner."
+    },
+    {
+      "key": "C",
+      "text": "The buyer must pay the charge and has no remedy, because non-registration is a matter between the council and the Chief Land Registrar alone."
+    },
+    {
+      "key": "D",
+      "text": "The buyer must pay the charge, but may claim compensation from the Chief Land Registrar for the loss caused by the certificate not showing it."
+    },
+    {
+      "key": "E",
+      "text": "The buyer may require the council to cancel the charge, because a charge that was unregistered when the certificate was issued cannot be enforced."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 10(1) of the Local Land Charges Act 1975 begins by providing that failure to register a local land charge does not affect the enforceability of the charge, and section 1(1)(a) makes a charge acquired by a local authority under the Highways Act 1980, which binds successive owners, a local land charge in the first place. The charge therefore remains enforceable against the buyer even though it was entered in the register only after completion. The same subsection then gives a purchaser a remedy: where a material official search of the register was made and the charge was in existence at the time of the search but was not shown by the official search certificate as registered, the purchaser is entitled to compensation for any loss suffered in consequence. The search was requisitioned by the buyer's solicitor, so it is material under section 10(3)(d), and the street works charge existed in 2024, well before the September 2026 search. Compensation for loss under section 10 is paid by the Chief Land Registrar under section 10(4). The buyer therefore pays the council and looks to the Registrar for the loss.",
+  "whyWrong": {
+    "A": "Section 10(1) provides that non-registration does not affect enforceability, so a clear certificate does not defeat the charge; it gives a right to compensation instead.",
+    "B": "A local land charge of this kind is binding on successive owners under section 1(1)(a), so it is not confined to the person who owned the land when the works were done.",
+    "C": "Section 10(1) gives the purchaser a right to compensation, and section 10(4) makes the Chief Land Registrar the payer, so the buyer is not without a remedy.",
+    "E": "The council has no power to cancel the charge, which arises from the works and the statute, not from the entry in the register; registration affects enforceability against a purchaser only through the compensation regime."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Local Land Charges Act 1975, s 1(1)(a)",
+      "url": "https://www.legislation.gov.uk/ukpga/1975/76/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Local Land Charges Act 1975, s 10(1), (3) and (4)",
+      "url": "https://www.legislation.gov.uk/ukpga/1975/76/section/10"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Property Law and Practice - pre-contract searches and enquiries: official local land charges search",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-28",
+  "createdAt": "2026-12-09T05:55:20.000Z"
+}

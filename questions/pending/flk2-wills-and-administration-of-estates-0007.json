@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0007",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "testamentary-capacity-and-undue-influence"
+  ],
+  "stem": "An 84-year-old widow sold her house after her husband died and moved into a rented flat close to her daughter. The daughter does her shopping and manages her bills, and sees her most days. Her son visits occasionally and has argued with his mother about money. The widow, whose doctor confirms she is lucid and knows the value of what she owns, instructs a solicitor at an appointment she attends alone and makes a new will leaving everything to the daughter and nothing to the son. She tells the solicitor that the son rarely visits and that the daughter cares for her daily. After her death the son challenges the will, saying the daughter took over his mother's life and must have pressured her into making the will. Which statement best describes the son's challenge?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The burden of proving undue influence rests on the son, and the daughter's opportunity and motive are not enough; only pressure that overbears the widow's will, as distinct from lawful persuasion, will invalidate the will."
+    },
+    {
+      "key": "B",
+      "text": "A presumption of undue influence arises from the daughter's close involvement in the widow's affairs and daily contact, and the will stands only if the daughter can disprove that presumption."
+    },
+    {
+      "key": "C",
+      "text": "The will is invalid because a beneficiary who has daily contact with an elderly testator exercises influence which the law forbids, whatever the testator's own wishes."
+    },
+    {
+      "key": "D",
+      "text": "The will is protected from challenge because it was drafted and executed through a solicitor, and a will prepared by a solicitor cannot be set aside for undue influence."
+    },
+    {
+      "key": "E",
+      "text": "The son must first prove that the widow lacked testamentary capacity, because undue influence is actionable against a will only where the testator was also mentally incapable."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The governing principles are those restated by Lewison J in Edwards v Edwards [2007] EWHC 1119 (Ch) at [47]. In a case of testamentary disposition, unlike a lifetime disposition, there is no presumption of undue influence; the burden lies on the person who asserts it, and it is not enough to show facts consistent with the hypothesis of undue influence; undue influence means coercion, in the sense that the testator's will is overborne, or fraud, while mere persuasion and appeals to ties of affection are legitimate. Capacity is governed by Banks v Goodfellow (1870) LR 5 QB 549, but on these facts capacity is not in issue, since the doctor confirms the widow is lucid and knows the extent of her property. Applying the rule, the daughter's shopping and bill management show only opportunity and motive, which Edwards v Edwards at [55] treats as insufficient; the widow instructed the solicitor alone and gave rational reasons for the dispositions, so the son must prove actual overbearing of her will, which A correctly states. The closest distractor is D: solicitor involvement weighs against undue influence but is not conclusive, and in Edwards v Edwards itself the disputed will was drawn by a solicitor and was still pronounced against.",
+  "whyWrong": {
+    "B": "Edwards v Edwards [2007] EWHC 1119 (Ch) at [47](i) holds that in testamentary dispositions, unlike lifetime dispositions, there is no presumption of undue influence; the allegation is a question of fact to be proved by the person asserting it.",
+    "C": "Mere persuasion and appeals to ties of affection are legitimate, per Edwards v Edwards at [47](v); only pressure that overpowers the volition without convincing the judgment, or fraud, invalidates a will, so lawful daily contact by a beneficiary is not itself fatal.",
+    "D": "A solicitor-drafted will is not immune: in Edwards v Edwards itself the disputed will had been drawn and executed through a solicitor and was nevertheless pronounced against for undue influence and fraudulent calumny.",
+    "E": "Testamentary capacity under Banks v Goodfellow (1870) LR 5 QB 549 and undue influence are separate grounds for challenge; the son need not first defeat the presumption of capacity, and a fully capable testator's will can still be set aside for coercion or fraud."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Banks v Goodfellow (1870) LR 5 QB 549"
+    },
+    {
+      "type": "case",
+      "cite": "Edwards v Edwards [2007] EWHC 1119 (Ch)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2007/1119"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Wills and the Administration of Estates — testamentary capacity, knowledge and approval, undue influence and fraud",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-29",
+  "createdAt": "2026-12-09T06:09:20.000Z"
+}
