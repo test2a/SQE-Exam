@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-business-law-and-practice-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-146",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided C myself before reading the key. Opened CA 2006 ss 7, 17, 21 and 33 on legislation.gov.uk (latest revised text; ss 7 and 33 last amended 1.10.2009, no outstanding effects). s 33(1) binds the company and each member as if there were covenants, so the registered employee-member is bound and entitled without signing anything; s 33(2) makes member debt an ordinary contract debt in England and Wales. s 7(1) formation by subscription to the memorandum plus registration under ss 9-13; s 17 includes the articles in the constitution; s 21(1) amendment only by special resolution. A wrong: the constitution binds company and members only, not customers or suppliers. B wrong: s 33 attaches to every member, not only the s 7 subscribers. D wrong: s 17 includes the articles and s 21(1) reserves amendment to the members. E wrong: the registrar registers the constitution but enforces nothing. Reasoning is accurate on all four sections. No figures in the options, so q:figures was not applicable. Topic company-formation-and-constitution is in the taxonomy and the SQE1 spec. Law current at lawAsOf 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/7",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/17/data.xht",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/21/data.xht",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/33"
+  ],
+  "checkedAt": "2026-12-09T07:10:17.000Z"
+}

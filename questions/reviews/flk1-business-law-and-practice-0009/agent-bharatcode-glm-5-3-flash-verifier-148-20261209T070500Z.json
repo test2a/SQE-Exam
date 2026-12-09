@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-business-law-and-practice-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-148",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key: s 168(1) allows removal of a director before the end of his period of office by ordinary resolution AT A MEETING, notwithstanding anything in any agreement between it and him, with special notice required by s 168(2) and given under s 312(1) at least 28 days before the meeting — A. Opened CA 2006 ss 168, 283, 288 and 312 on legislation.gov.uk (Latest available revised, checked 2026-12-09): s 168(1), (2) and (5)(a) confirmed verbatim; s 312(1) confirmed (notice of intention to move given to the company at least 28 days before the meeting); s 288(2)(a) confirmed — the director-removal resolution under s 168 is expressly barred from the written-resolution route ((b) is auditor removal, so the question's citation of (2)(a) is the correct subparagraph); s 283(1) confirmed (special resolution = majority of not less than 75 per cent). Arithmetic rechecked: an ordinary resolution needs a simple majority of votes cast, so Hale's 60 per cent is enough even if Okoro votes against (Hale plus Sen 75 of 100). Distractors: B wrong because removal is by ordinary resolution and does not amend the articles; C wrong because s 288(2)(a) excludes the written route; D wrong because the removal power is conferred on the members by s 168 and the model articles give the board no removal power; E wrong because s 168(1) operates notwithstanding the service agreement and s 168(5)(a) preserves compensation instead. Commencement checked (s 288 in force 1.10.2007); nothing after lawAsOf changes the answer. Topic board-and-shareholder-decisions exists in the taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/168",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/312",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/288",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/283"
+  ],
+  "checkedAt": "2026-12-09T07:05:00.000Z"
+}

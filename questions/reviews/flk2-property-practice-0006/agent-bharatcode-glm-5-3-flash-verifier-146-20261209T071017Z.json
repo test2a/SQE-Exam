@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-property-practice-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-146",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided B myself before reading the key. Opened LRA 2002 ss 29, 32, 34, 36 and 58 on legislation.gov.uk (current revised text). s 32(3): the fact that an interest is the subject of a notice does not necessarily mean it is valid, but it does protect its priority, if valid, for the purposes of ss 29 and 30; s 29(2)(a)(i) protects an interest that is the subject of a notice, so on registration of the buyer's full-price registrable disposition the claim, if valid, will bind the house. A wrong: s 32(3) expressly negatives the notice proving validity. C wrong: s 34(2) allows agreed or unilateral notices and s 29(2)(a)(i) protects either; the buyer's actual knowledge is irrelevant to s 29 postponement. D wrong: s 36 contains no five-year lapse - a unilateral notice stands until cancelled on an application under s 36(1) with the beneficiary given an objection period. E wrong: s 58(1) only deems the legal estate to vest on registration and does not extinguish interests whose priority is protected. The advice in B, to resolve the claim before completing, is the orthodox response and no other option is defensible. Topic title-investigation-registered is in the taxonomy and matches the SQE1 spec. Law current at lawAsOf 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29/data.xht",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/32/data.xht",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/34/data.xht",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/36/data.xht",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/58/data.xht"
+  ],
+  "checkedAt": "2026-12-09T07:10:17.000Z"
+}

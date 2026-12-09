@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-property-practice-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-148",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key: occupation in breach of the agricultural occupancy condition is a breach of planning control under s 171A(1)(b), and s 171B(3) allows enforcement within ten years of the breach for anything other than building operations or a change of use to a single dwellinghouse, so a breach beginning in 2021 leaves the council in time in 2026 — A. Opened TCPA 1990 ss 171A, 171B, 172 and 187A on legislation.gov.uk (Latest available revised, checked 2026-12-09) and SI 2024/452 (made): s 171A(1)(b) confirmed; s 171A(2)(a) confirmed (the issue of an enforcement notice is taking enforcement action); s 171B(3) confirmed (ten years from the date of the breach); s 172(1)-(2) confirmed (enforcement notice for a breach of planning control, served on the owner and occupier); s 187A(2) confirmed ('may' serve a breach of condition notice, so it is an alternative). Currency check for the England amendments: LURA 2023 s 115 was brought into force on 25 April 2024 by SI 2024/452 reg 3(b), extending the s 171B(1) and (2) periods in England to ten years, with reg 5 transitional provisions confined to s 171B(1) and (2) breaches occurring before commencement; s 171B(3) is untouched by the amendment, so the answer is right both at lawAsOf and today. Distractors: B wrong because the change of use was authorised by the permission and the breach is of a condition, so s 171B(2) does not apply (and in England that limb is now ten years in any event, as the whyWrong note says); C wrong because planning conditions bind successors and s 172(2) reaches the current owner and occupier; D wrong because an enforcement notice can be issued for a breach of condition and an injunction under s 187B would be additional; E wrong because a breach of condition notice is an alternative, not a precondition. Topic planning-and-environmental exists in the taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1990/8/section/171A",
+    "https://www.legislation.gov.uk/ukpga/1990/8/section/171B",
+    "https://www.legislation.gov.uk/ukpga/1990/8/section/172",
+    "https://www.legislation.gov.uk/ukpga/1990/8/section/187A",
+    "https://www.legislation.gov.uk/uksi/2024/452/made"
+  ],
+  "checkedAt": "2026-12-09T07:05:00.000Z"
+}

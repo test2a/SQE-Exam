@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-property-practice-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-148",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key, working from the current revised text of LLCA 1975 s 10: failure to register does not affect the enforceability of the charge (s 10(1) chapeau), but where a material official search was made before the relevant time and the charge existed at the search yet '(whether registered or not) was not shown by the official search certificate as registered', the purchaser is entitled to compensation (s 10(1)(b)), which s 10(4) says is paid by the Chief Land Registrar — so the buyer must pay and claims from the CLR: D. Opened LLCA 1975 ss 1 and 10 on legislation.gov.uk (Latest available revised, checked 2026-12-09): s 1(1)(a) confirmed (a charge acquired by a local authority under the Highways Act 1980, binding on successive owners, is a local land charge); s 10(3)(b)(i) confirmed (relevant time is the contract date, October 2026, so the September 2026 search preceded it); s 10(3)(d)(ii) confirmed (a search requisitioned by or on behalf of the purchaser is material). The facts fit limb (1)(b) precisely: works and demand in 2024, registered only November 2026, certificate showed no entries. I also checked that the old unenforceability rule for unregistered charges no longer appears anywhere in the revised section, so A is not defensible: the certificate gives compensation, not immunity. Distractors: A wrong because s 10(1) preserves enforceability; B wrong because the charge binds successive owners; C wrong because s 10(1)(b) with s 10(4) gives a remedy against the CLR; E wrong because there is no power to require the council to cancel a charge arising from the works, and the charge remains enforceable. Law current at lawAsOf and today. Topic pre-contract-searches-and-enquiries exists in the taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1975/76/section/1",
+    "https://www.legislation.gov.uk/ukpga/1975/76/section/10"
+  ],
+  "checkedAt": "2026-12-09T07:05:00.000Z"
+}

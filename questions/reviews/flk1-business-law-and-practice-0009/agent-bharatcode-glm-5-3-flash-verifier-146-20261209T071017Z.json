@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-business-law-and-practice-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-146",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided A myself before reading the key. Opened CA 2006 ss 168, 283, 288 and 312 on legislation.gov.uk (latest revised text, no outstanding effects). s 168(1): removal by ordinary resolution at a meeting notwithstanding anything in any agreement between the company and the director; s 168(2) requires special notice; s 312(1) makes the resolution ineffective unless notice of intention to move it reaches the company at least 28 days before the meeting; s 288(2)(a) expressly bars passing a s 168 removal as a written resolution; s 283(1) fixes special resolutions at 75%. Arithmetic: Hale 60% + Sen 15% = 75%, a simple majority of votes cast even if Okoro votes his 25%, so no hidden assumption is needed. B wrong: removal needs only an ordinary resolution, not a s 21 articles amendment. C wrong: s 288(2)(a) excludes the written-resolution route. D wrong: s 168 vests the power in the members; the model articles let the board appoint additional directors, not remove one. E wrong: s 168(1) overrides the service agreement and s 168(5)(a) merely preserves his compensation or damages claim. Law current at lawAsOf 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/168/data.xht",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/288/data.xht",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/283/data.xht",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/312/data.xht"
+  ],
+  "checkedAt": "2026-12-09T07:10:17.000Z"
+}

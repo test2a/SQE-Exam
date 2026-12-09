@@ -1,7 +1,7 @@
 {
-  "bankVersion": "4d3956215c0e",
-  "generatedAt": "2026-12-09T07:04:59.043Z",
-  "lastVerifiedAt": "2026-12-09T07:04:59.043Z",
+  "bankVersion": "0ea411c204b4",
+  "generatedAt": "2026-12-09T07:28:50.609Z",
+  "lastVerifiedAt": "2026-12-09T07:28:50.609Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -618,13 +618,15 @@
       "createdAt": "2026-12-09T05:14:14.000Z",
       "verifiedAt": "2026-12-09T07:04:59.000Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 4,
         "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-146",
+          "agent:bharatcode/glm-5.3-flash:verifier-148",
           "agent:bharatcode/glm-5.3-flash:verifier-144",
           "agent:bharatcode/glm-5.3-flash:verifier-145"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T06:28:14.000Z",
+        "lawCheckedAt": "2026-12-09T07:10:17.000Z",
         "disputesResolved": 0
       }
     },
@@ -698,13 +700,15 @@
       "createdAt": "2026-12-09T05:14:14.000Z",
       "verifiedAt": "2026-12-09T07:04:59.026Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 4,
         "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-146",
+          "agent:bharatcode/glm-5.3-flash:verifier-148",
           "agent:bharatcode/glm-5.3-flash:verifier-144",
           "agent:bharatcode/glm-5.3-flash:verifier-145"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T06:28:14.000Z",
+        "lawCheckedAt": "2026-12-09T07:10:17.000Z",
         "disputesResolved": 0
       }
     },
@@ -778,13 +782,15 @@
       "createdAt": "2026-12-09T05:14:14.000Z",
       "verifiedAt": "2026-12-09T07:04:59.043Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 4,
         "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-146",
+          "agent:bharatcode/glm-5.3-flash:verifier-148",
           "agent:bharatcode/glm-5.3-flash:verifier-144",
           "agent:bharatcode/glm-5.3-flash:verifier-145"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T06:28:14.000Z",
+        "lawCheckedAt": "2026-12-09T07:10:17.000Z",
         "disputesResolved": 0
       }
     },
@@ -4284,6 +4290,246 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-08T06:07:45Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0006",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "title-investigation-registered"
+      ],
+      "stem": "Your firm acts for the buyer of a registered freehold house in England. The official copies show that the title is registered with absolute title. In the charges register there is a unilateral notice, entered four years ago in favour of the owner of the neighbouring house, which states that he claims a right of way over the driveway. There are no other entries. The seller says that the claim has never been pursued and is without foundation, and asks whether the sale can proceed without the notice being removed. The buyer will pay the full purchase price and will then be registered as proprietor. Which statement best describes the effect of the notice and the advice the buyer should be given?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The notice establishes that the right of way exists, so the buyer will take the house subject to it and can look only to the seller for compensation."
+        },
+        {
+          "key": "B",
+          "text": "The notice does not establish that the right of way is valid, but it protects its priority if valid, so the buyer should not complete until the neighbour releases it."
+        },
+        {
+          "key": "C",
+          "text": "The buyer takes free of the claim because the notice is unilateral rather than agreed, and a unilateral notice does not protect priority against a buyer without actual knowledge."
+        },
+        {
+          "key": "D",
+          "text": "The notice lapses five years after registration unless the neighbour has begun court proceedings to substantiate the claim, so the buyer can proceed and ignore it."
+        },
+        {
+          "key": "E",
+          "text": "Registration of the buyer as proprietor will extinguish the claim, because section 58 of the Land Registration Act 2002 makes the registered title conclusive against all earlier interests."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 32(3) of the Land Registration Act 2002 provides that the fact that an interest is the subject of a notice does not necessarily mean that the interest is valid, but does mean that its priority, if valid, is protected for the purposes of sections 29 and 30. Section 29(1) then provides that a registrable disposition of a registered estate for valuable consideration postpones only those interests whose priority is not protected at the time of registration, and section 29(2)(a)(i) treats an interest that is the subject of a notice as protected. The buyer is paying the full price, so on registration the claimed right of way, if it is valid, will bind the house. The notice does not decide the dispute: it preserves the neighbour's position while the claim is unresolved. Cancellation under section 36 removes that protection but does not itself decide validity, so the buyer's protection lies in obtaining a release from the neighbour, or at least a withdrawal of the notice with an acknowledgement that the claim is abandoned, before completion. Option E is the closest distractor, but section 58(1) only deems the legal estate to vest on registration; it does not override interests whose priority is protected.",
+      "whyWrong": {
+        "A": "Section 32(3) says expressly that a notice does not necessarily mean the interest is valid, so the notice is not proof that the right of way exists.",
+        "C": "Section 32(3) applies to any notice, agreed or unilateral, and section 29(2)(a)(i) protects an interest that is the subject of a notice in the register; the buyer's actual knowledge is irrelevant.",
+        "D": "There is no five-year lapse. A unilateral notice remains on the register until it is cancelled, which requires an application under section 36 by the registered proprietor.",
+        "E": "Section 58(1) deems the legal estate to vest in the registered proprietor; it does not extinguish interests whose priority is protected under section 29."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 29",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 32(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/32"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 34",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/34"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 36",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/36"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 58",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/58"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice - investigating registered title: notices in the charges register",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-28",
+      "createdAt": "2026-12-09T05:55:20.000Z",
+      "verifiedAt": "2026-12-09T07:28:50.570Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-146",
+          "agent:bharatcode/glm-5.3-flash:verifier-148"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T07:10:17.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0007",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "pre-contract-searches-and-enquiries"
+      ],
+      "stem": "Your firm acts for the buyer of a registered freehold house in England. In September 2026 the buyer's solicitor requisitioned an official local land charges search and received a certificate showing no entries affecting the house. Contracts were exchanged in October 2026 and completion took place in November 2026. In December 2026 the council demanded payment from the buyer of a charge for street works that it carried out in 2024, which it had first demanded from the seller in 2024; the charge is expressed to bind successive owners of the house. The council accepts that the charge was not entered in the local land charges register until November 2026, and that the search certificate did not show it. The buyer knew nothing of the charge before completion. Which statement best describes the buyer's position in relation to the charge?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The buyer takes free of the charge, because an official search certificate showing no entries is conclusive in the buyer's favour against the council."
+        },
+        {
+          "key": "B",
+          "text": "The charge is enforceable only against the seller, because the liability arose while the seller owned the house and does not bind a later owner."
+        },
+        {
+          "key": "C",
+          "text": "The buyer must pay the charge and has no remedy, because non-registration is a matter between the council and the Chief Land Registrar alone."
+        },
+        {
+          "key": "D",
+          "text": "The buyer must pay the charge, but may claim compensation from the Chief Land Registrar for the loss caused by the certificate not showing it."
+        },
+        {
+          "key": "E",
+          "text": "The buyer may require the council to cancel the charge, because a charge that was unregistered when the certificate was issued cannot be enforced."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 10(1) of the Local Land Charges Act 1975 begins by providing that failure to register a local land charge does not affect the enforceability of the charge, and section 1(1)(a) makes a charge acquired by a local authority under the Highways Act 1980 a local land charge where it binds successive owners of the land. Section 212(1) and (2) of the Highways Act 1980 allow a street works authority to recover apportioned expenses from the owner for the time being and make the sum a charge on the premises until recovered, and section 212(3) expressly contemplates enforcement before the charge is registered under the 1975 Act. The charge therefore remains enforceable against the buyer even though it was entered in the register only after completion. The same subsection then gives a purchaser a remedy: where a material official search of the register was made and the charge was in existence at the time of the search but was not shown by the official search certificate as registered, the purchaser is entitled to compensation for any loss suffered in consequence. The search was requisitioned by the buyer's solicitor, so it is material under section 10(3)(d), and the street works charge existed in 2024, well before the September 2026 search. Compensation for loss under section 10 is paid by the Chief Land Registrar under section 10(4). The buyer therefore pays the council and looks to the Registrar for the loss.",
+      "whyWrong": {
+        "A": "Section 10(1) provides that non-registration does not affect enforceability, so a clear certificate does not defeat the charge; it gives a right to compensation instead.",
+        "B": "A local land charge of this kind is binding on successive owners under section 1(1)(a), so it is not confined to the person who owned the land when the works were done.",
+        "C": "Section 10(1) gives the purchaser a right to compensation, and section 10(4) makes the Chief Land Registrar the payer, so the buyer is not without a remedy.",
+        "E": "The council has no power to cancel the charge, which arises from the works and the statute rather than from the entry in the register; the absence of an entry gives a right to compensation, not a right to have the charge cancelled."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Local Land Charges Act 1975, s 1(1)(a)",
+          "url": "https://www.legislation.gov.uk/ukpga/1975/76/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Local Land Charges Act 1975, s 10(1), (3) and (4)",
+          "url": "https://www.legislation.gov.uk/ukpga/1975/76/section/10"
+        },
+        {
+          "type": "statute",
+          "cite": "Highways Act 1980, s 212(1) to (3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/66/section/212"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice - pre-contract searches and enquiries: official local land charges search",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-28",
+      "createdAt": "2026-12-09T05:55:20.000Z",
+      "verifiedAt": "2026-12-09T07:28:50.594Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-146",
+          "agent:bharatcode/glm-5.3-flash:verifier-148"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T07:10:17.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0008",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "planning-and-environmental"
+      ],
+      "stem": "Your firm acts for the buyer of a barn in England that was converted to a dwelling in 2019 under a planning permission granted to the then owner. One condition of the permission requires the dwelling to be occupied only by a person who works locally in agriculture or forestry. The current owner has lived there since 2021 and has never worked in agriculture. The council has now written to her saying that it is considering enforcement action. No enforcement notice and no breach of condition notice have been served. The buyer intends to live in the barn and asks whether, five years after the owner moved in, the council can still act. Which statement best describes the council's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Occupation in breach of the condition is a breach of planning control, and the council may act because the ten-year period in section 171B(3) has not expired."
+        },
+        {
+          "key": "B",
+          "text": "The council is out of time, because the four-year period for enforcing a change of use to a single dwellinghouse expired four years after the owner moved in."
+        },
+        {
+          "key": "C",
+          "text": "The condition ceased to bind the barn when the original owner sold it, so the council can pursue only that owner personally for the breach."
+        },
+        {
+          "key": "D",
+          "text": "The council may act only by applying to the High Court for an injunction, because an enforcement notice cannot be used to enforce a planning condition."
+        },
+        {
+          "key": "E",
+          "text": "The council cannot act until it has served a breach of condition notice and the owner has failed to comply within the period specified in it."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 171A(1)(b) of the Town and Country Planning Act 1990 provides that failing to comply with any condition or limitation subject to which planning permission has been granted constitutes a breach of planning control. The permission authorised the use of the barn as a dwelling, so the change of use itself was lawful; what is unlawful is the occupation in disregard of the occupancy condition. Section 171B(3) applies to any breach of planning control other than the carrying out of operations or a change of use to a single dwellinghouse, and allows enforcement action within ten years beginning with the date of the breach. The owner began occupying in 2021, so in 2026 the ten-year period has some five years left to run and the council is in time. It may issue an enforcement notice under section 172(1), which must be served on the owner and occupier, and it also has the alternative of a breach of condition notice under section 187A. Option B is the close distractor: it applies the period for an unauthorised change of use to a single dwellinghouse, but the use here was authorised and the failure is a breach of condition, which falls under section 171B(3).",
+      "whyWrong": {
+        "B": "The four-year limit in section 171B(2) is directed at an unauthorised change of use to a single dwellinghouse; this use was authorised and the breach is of a condition, so section 171B(3) applies, and in England the period for that limb is now ten years in any event.",
+        "C": "Planning conditions run with the land and bind later owners and occupiers, and an enforcement notice may be served on the current owner and occupier under section 172(2).",
+        "D": "Section 171A(2)(a) makes the issue of an enforcement notice enforcement action for a breach of condition, and section 187A provides a breach of condition notice; an injunction is an additional power, not the only route.",
+        "E": "A breach of condition notice is an alternative to an enforcement notice, not a precondition; the breach arises from the failure to comply with the condition itself."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Town and Country Planning Act 1990, s 171A",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/171A"
+        },
+        {
+          "type": "statute",
+          "cite": "Town and Country Planning Act 1990, s 171B(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/171B"
+        },
+        {
+          "type": "statute",
+          "cite": "Town and Country Planning Act 1990, s 172",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/172"
+        },
+        {
+          "type": "statute",
+          "cite": "Town and Country Planning Act 1990, s 187A",
+          "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/187A"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice - planning and environmental: enforcement against breach of condition",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-28",
+      "createdAt": "2026-12-09T05:55:20.000Z",
+      "verifiedAt": "2026-12-09T07:28:50.609Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-146",
+          "agent:bharatcode/glm-5.3-flash:verifier-148"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T07:10:17.000Z",
         "disputesResolved": 0
       }
     },

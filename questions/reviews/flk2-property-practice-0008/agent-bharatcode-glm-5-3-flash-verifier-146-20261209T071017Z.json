@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-property-practice-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-146",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided A myself before reading the key. Opened TCPA 1990 ss 171A, 171B, 172 and 187A on legislation.gov.uk (current revised text, including the Levelling-up and Regeneration Act 2023 amendments). s 171A(1)(b): failing to comply with a condition of planning permission is a breach of planning control. s 171B(3): ten years from the date of the breach for any breach other than operations or a change of use to a single dwellinghouse; the breach here began with the owner's 2021 occupation, so in 2026 only about five years have run and the council is in time. s 172(1) allows an enforcement notice where there has been a breach of planning control; s 187A provides the alternative breach of condition notice. B wrong twice over: the breach is of a condition, not an unauthorised change of use to a single dwellinghouse (the use was authorised), and in England s 171B(2)(a) is now ten years, not four - the whyWrong note states this correctly. C wrong: conditions bind successors and s 172(2) requires service on the owner and occupier. D wrong: s 171A(2)(a) makes issuing an enforcement notice enforcement action; an injunction is an additional power, not the only route. E wrong: a breach of condition notice under s 187A is an alternative, not a precondition. No figures in the options, so q:figures was not applicable. Topic planning-and-environmental is in the taxonomy and enforcement of planning conditions is in the SQE1 FLK2 spec. Law current at lawAsOf 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1990/8/section/171A/data.xht",
+    "https://www.legislation.gov.uk/ukpga/1990/8/section/171B/data.xht",
+    "https://www.legislation.gov.uk/ukpga/1990/8/section/172/data.xht",
+    "https://www.legislation.gov.uk/ukpga/1990/8/section/187A/data.xht"
+  ],
+  "checkedAt": "2026-12-09T07:10:17.000Z"
+}

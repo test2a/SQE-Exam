@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-business-law-and-practice-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-146",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided B myself before reading the key. Opened PA 1890 s 9, LLP Act 2000 s 1 and CA 2006 s 3 on legislation.gov.uk (current revised text). s 9: every partner is liable jointly with the other partners for all debts and obligations of the firm incurred while he is a partner, so in an ordinary partnership her house and savings are exposed. LLP Act 2000 s 1(2) makes the LLP a body corporate with legal personality separate from its members and s 1(4) confines members' liability to contribute to what the Act provides. CA 2006 s 3(2) limits a member to the amount unpaid on her shares, which is nil on fully paid shares. A wrong: a partnership is not a separate person and s 9 exposes every partner. C wrong: an inter-partner agreement cannot cut down the creditors' s 9 rights. D wrong: a director is not personally liable for the company's trade debts by virtue of office. E wrong: s 1(3) is the LLP's own unlimited capacity, not members' liability. The GOV.UK sole-trader guidance is cited as support only; the operative rule (no separate personality) needs no authority and is uncontroversial. No figures in the options, so q:figures was not applicable. Topic business-vehicles is in the taxonomy and matches the SQE1 spec. Law current at lawAsOf 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/9/data.xht",
+    "https://www.legislation.gov.uk/ukpga/2000/12/section/1/data.xht",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/3/data.xht"
+  ],
+  "checkedAt": "2026-12-09T07:10:17.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-property-practice-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-148",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key: s 32(3) LRA 2002 means the unilateral notice does not establish the right of way but, if valid, its priority is protected against a registrable disposition for valuable consideration, so the buyer should not complete until the neighbour releases or withdraws it — B. Opened LRA 2002 ss 29, 32, 36 and 58 on legislation.gov.uk (Latest available revised, no known outstanding effects, checked 2026-12-09): s 32(3) confirmed verbatim ('does not necessarily mean that the interest is valid, but does mean that the priority of the interest, if valid, is protected for the purposes of sections 29 and 30'); s 29(1) confirmed (postpones interests whose priority is not protected at the time of registration) and s 29(2)(a)(i) confirmed — an interest that 'is a registered charge or the subject of a notice in the register' is protected, so the subparagraph cited in the reasoning is the correct one; s 36 confirmed (cancellation of a unilateral notice requires an application by the registered proprietor with the beneficiary's right to object; there is no five-year lapse); s 58(1) confirmed (deems the legal estate to vest; it does not extinguish protected interests). Distractors: A wrong because s 32(3) expressly negatives the notice proving validity; C wrong because a unilateral notice protects priority like an agreed notice under s 29(2)(a)(i) and the buyer's actual knowledge is irrelevant; D wrong because no lapse provision exists; E wrong because s 58(1) vests the legal estate and does not defeat notice-protected priority. Law current at lawAsOf 2026-12-03 and today. Topic title-investigation-registered exists in the taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/32",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/36",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/58"
+  ],
+  "checkedAt": "2026-12-09T07:05:00.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-business-law-and-practice-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-148",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key: the articles are part of the constitution (s 17) and bind the company and each member to the same extent as if there were covenants (s 33(1)), so the registered transferee can enforce them against the company — C. Opened CA 2006 ss 7, 17, 21 and 33 on legislation.gov.uk (Latest available revised, checked 2026-12-09): s 7(1) formation by one or more persons subscribing names to a memorandum and complying with ss 9-13 registration; s 17(1)(a) constitution includes the articles; s 33(1) verbatim supports option C; s 33(2) ordinary contract debt (E&W); s 21(1) amendment only by special resolution. Distractors: A wrong because s 33 binds the company and members, not outsiders such as suppliers; B wrong because s 33 applies to each member, not only the subscribers, so the employee who became a member on registration is bound; D wrong because the articles are the constitution under s 17 and directors cannot amend them, s 21(1) requiring a special resolution; E wrong because the registrar registers but does not enforce the constitution. Commencement checked (ss 17, 21 and 33 wholly in force at 1.10.2009); no amendment after lawAsOf 2026-12-03 changes the answer. Topic company-formation-and-constitution exists in data/taxonomy.json and the rule is core FLK1 Business Law and Practice. No figures appear, so the figures check does not apply.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/7",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/17",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/21",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/33"
+  ],
+  "checkedAt": "2026-12-09T07:05:00.000Z"
+}

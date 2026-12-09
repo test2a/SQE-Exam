@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-property-practice-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-146",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided D myself before reading the key. Opened LLCA 1975 ss 1, 10 and 11 on legislation.gov.uk (current revised text, i.e. the wording in force after the 2002-era amendments). s 10(1) first limb: failure to register does not affect enforceability of the charge. Limb (b): where a material official search was made before the relevant time and the charge existed at the time of the search but was not shown by the official search certificate as registered, the purchaser is entitled to compensation for the loss suffered. s 10(3)(b) fixes the relevant time at the contract date (October 2026; the search was September 2026) and s 10(3)(d) makes a search requisitioned by or on behalf of the purchaser material, as here. s 10(4) requires compensation to be paid by the Chief Land Registrar; s 11(1) concerns mortgagees and is no bar since the buyer knew nothing. s 1(1)(a) makes a charge acquired by a local authority under the Highways Act 1980, binding on successive owners, a local land charge. A wrong: a clear certificate is not conclusive - s 10(1) keeps the charge enforceable and gives compensation instead. B wrong: the charge binds successive owners under s 1(1)(a). C wrong: s 10(1) and 10(4) give a real remedy against the Registrar. E wrong: the council cannot cancel a charge that arises from the works and the statute; registration governs only the compensation route. No figures in the options, so q:figures was not applicable. Topic pre-contract-searches-and-enquiries is in the taxonomy. Law current at lawAsOf 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1975/76/section/1/data.xht",
+    "https://www.legislation.gov.uk/ukpga/1975/76/section/10/data.xht",
+    "https://www.legislation.gov.uk/ukpga/1975/76/section/11/data.xht"
+  ],
+  "checkedAt": "2026-12-09T07:10:17.000Z"
+}
