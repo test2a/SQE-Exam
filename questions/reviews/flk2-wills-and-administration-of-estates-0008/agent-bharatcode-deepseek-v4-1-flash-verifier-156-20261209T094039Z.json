@@ -1,0 +1,29 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-156",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer from the stem before opening the key: nil, i.e. C. Ran npm run q:figures -- --id flk2-wills-and-administration-of-estates-0008 first: it reports no figure-audit problems, with 3 amounts in the stem, 11 in the options and 22 in the reasoning. Recomputing from the provisions I opened. IHTA 1984 s 1 charges inheritance tax on the value transferred by a chargeable transfer; s 4(1) charges on death as if the deceased had immediately before death made a transfer of value equal to the value of his estate; s 18(1) makes a transfer of value an exempt transfer to the extent the value is attributable to property becoming comprised in the spouse's estate, and s 18(2) caps the exemption only where the transferor but not the spouse is a long-term UK resident, which cannot apply here as both were UK resident. Step 1: estate 760,000 less the spouse-exempt residue 720,000 leaves a chargeable transfer of 40,000 to the friend. Step 2: rate table in IHTA 1984 Schedule 1 (opened today): portion of value 0 to 325,000 at nil per cent, above 325,000 at 40 per cent; s 7(1) and s 7(3) apply that table. Step 3: 40,000 is below 325,000, so tax is 40 per cent of 0 = 0. Cross-checks on the distractors: 760,000 x 0.40 = 304,000 (A, ignores both the exemption and the band); 760,000 - 325,000 = 435,000 and 435,000 x 0.40 = 174,000 (B, arithmetic right but law wrong, it overlooks the exempt residue); 40,000 x 0.40 = 16,000 (D, forgets the nil rate band); 40,000 x 0.20 = 8,000 (E, applies the half rate in s 7(2), which is confined to chargeable transfers made before death). So every wrong option is arithmetically explained and legally wrong, and C is the only answer. The reasoning's remaining statements also check out: s 8A permits the unused nil rate band to be transferred to the survivor on a claim (325,000 - 40,000 = 285,000 unused), no lifetime transfers fall to be aggregated on the stated facts, and the residence nil rate band is not engaged as nothing passes to a direct descendant. Tax year: death in January 2027 falls in 2026/27, and the question states that year; the nil rate band maximum for 2026/27 is 325,000 because IHTA 1984 Schedule 1 sets that table figure and s 86 of the Finance Act 2021, as amended by Finance Act 2026 s 72 (opened today; headed 'Rate bands etc for tax year 2030-31'), switches off indexation for tax years up to and including 2030-31, so no CPI uplift applies for 2026-27. The cited authority for the freeze is therefore accurate. Spec: the FLK2 specification opened today lists inheritance tax 'transfers on death' and 'exemptions and reliefs', and taxonomy has FLK2 wills-and-administration-of-estates/inheritance-tax-lifetime-and-death. Currency: nothing after lawAsOf 2026-12-03 changes the charge on death, the spouse exemption or the frozen 325,000 band. Single best answer: only C is right on the statute.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/1",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/4",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/7",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/8A",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/18",
+    "https://www.legislation.gov.uk/ukpga/1984/51/schedule/1",
+    "https://www.legislation.gov.uk/ukpga/2021/26/section/86",
+    "https://www.legislation.gov.uk/ukpga/2026/11/section/72",
+    "https://sqe.sra.org.uk/assessments/sqe1-assessments/sqe1-specification/flk2"
+  ],
+  "checkedAt": "2026-12-09T09:40:39.000Z"
+}

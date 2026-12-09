@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-legal-services-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-151",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached E from the stem before reading the key. Opened the Legal Ombudsman Scheme Rules (April 2023, still the current edition) at rr 4.2, 4.4, 4.5, 4.7 and the LeO Guidance: Scheme Rules page. Rule 4.4(a) lists the three matters the written response must contain prominently (LeO available, full contact details, six-month warning); rule 4.4(b) then imposes a six-month limit from the date of that response. The 3 March 2026 letter contained all three, so the limit runs to 3 September 2026; in June 2026 she is in time and E is right. Rule 4.5's one-year limits (from the act/omission, or from knowledge) run later on these facts: she knew by January 2026, so they would not expire before January 2027, and rule 4.7 permits extension only where fair and reasonable. A is wrong: the SRA regulates conduct and does not adjudicate individual service or costs complaints, and Code of Conduct para 8.4 only requires signposting to LeO. B is wrong: six years was the pre-1 April 2023 limit. C is wrong: LeO's jurisdiction covers charges/costs complaints, which are not reserved to the courts. D is wrong: the eight weeks in rule 4.2(a) is the earliest point at which an unresolved complaint may be referred, not a referral deadline. The April 2023 scheme rules remain current, so nothing after lawAsOf changes the answer.",
+  "citations": [
+    "https://www.legalombudsman.org.uk/who-we-are/corporate-publications/scheme-rules/",
+    "https://www.legalombudsman.org.uk/media/oughytel/scheme-rules-april-23-final.pdf",
+    "https://www.legalombudsman.org.uk/for-legal-service-providers/learning-resources/guidance-scheme-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-09T08:56:53.000Z"
+}

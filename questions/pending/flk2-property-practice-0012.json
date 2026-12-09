@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0012",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "mortgages-and-lenders"
+  ],
+  "stem": "A company owns a registered freehold factory. In January it grants a legal charge over the factory to a private investor to secure a loan, but nothing is ever sent to HM Land Registry and no application for registration or for a notice is made. In March the company contracts to sell the factory to a buyer funded by a loan from a bank; the bank's mortgage offer requires its charge to secure the loan. The purchase completes on 28 April, and the application registering the buyer as proprietor and the bank's legal charge is completed on 1 May. Before completion the investor wrote to the bank's solicitors stating that its charge existed and demanding that the sale proceeds repay its loan, but the letter was overlooked. On 4 May the investor applies to register its charge, claiming priority as the earlier chargee. Which statement best describes the priority of the two charges?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The investor's charge has priority, because it was created in January and an earlier charge ranks ahead of a later charge regardless of registration."
+    },
+    {
+      "key": "B",
+      "text": "The bank's charge has priority, because completion of its disposition by registration postponed the investor's charge, whose priority was not protected at that time."
+    },
+    {
+      "key": "C",
+      "text": "The investor's charge has priority, because a legal charge takes effect at law when the charge deed is executed and registration is optional."
+    },
+    {
+      "key": "D",
+      "text": "The bank's charge is postponed, because the bank's solicitors were told of the investor's charge before completion and a lender with actual notice is postponed."
+    },
+    {
+      "key": "E",
+      "text": "The investor's charge has priority, because an unregistered charge is an overriding interest which binds any later registered disposition."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under section 27(1) and (2)(f) of the Land Registration Act 2002 the grant of a legal charge over a registered estate is a disposition required to be completed by registration, and it does not operate at law until the relevant registration requirements are met; Swift 1st Ltd v Chief Land Registrar [2015] EWCA Civ 330 confirms this at paragraph 7. The investor's January deed therefore affected the factory only in equity, and its priority was unprotected: it was neither a registered charge nor the subject of a notice (section 29(2)(a)), and it does not fall within Schedule 3. Section 28 gives priority by order of time as the basic rule, but expressly subject to sections 29 and 30. Section 29(1) applies because the transfer of the estate to the buyer and the grant of the bank's charge were registrable dispositions for valuable consideration: completion by registration on 1 May postponed to the bank's interest any interest affecting the estate whose priority was not protected at the time of registration. The investor's 4 May application cannot restore a priority already lost. Actual notice of the unprotected interest is irrelevant, because section 29 protects priority by registration alone. The bank's charge therefore has priority over the investor's charge.",
+  "whyWrong": {
+    "A": "Section 28 gives priority by order of time only as the basic rule, and it is expressly subject to sections 29 and 30. Section 29(1) postponed the investor's unprotected interest when the bank's disposition was completed by registration on 1 May.",
+    "C": "Under section 27(1) and (2)(f) the grant of a legal charge over a registered estate does not operate at law until the registration requirements are met, so the investor's January deed never became a legal charge at law and registration was not optional.",
+    "D": "Section 29(2) protects priority only where the interest is a registered charge, the subject of a notice, within Schedule 3, or appears from the register to be excepted from the effect of registration. There is no postponement for actual notice of an unprotected interest, so the letter to the bank's solicitors does not help the investor.",
+    "E": "An unregistered charge is a registrable disposition under section 27(2)(f), not an interest within Schedule 3. It was neither a registered charge nor the subject of a notice, so it was not an overriding interest and did not bind the bank's registered disposition."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 27(1) and (2)(f) (dispositions required to be completed by registration: legal charge)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/27"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 28 (basic rule: priority unaffected by disposition except as provided by ss 29 and 30)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/28"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 29 (effect of registered dispositions: postponement of unprotected interests)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+    },
+    {
+      "type": "case",
+      "cite": "Swift 1st Ltd v Chief Land Registrar [2015] EWCA Civ 330",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/330"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Property Law and Practice — mortgages and lenders: priority of competing charges on registered land (LRA 2002 ss 27-29)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-36",
+  "createdAt": "2026-12-09T09:14:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-land-law-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-151",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached E from the stem before reading the key. Opened TOLATA 1996 ss 1, 14 and 15 on legislation.gov.uk. Section 1(1)(a) defines a trust of land as any trust of property consisting of or including land; s 14(1) gives standing to any trustee of land or person with an interest, and s 14(2) empowers the court to make any order it thinks fit, including an order for sale. Section 15(1)(a)-(d) requires regard to the creators' intentions, the purposes for which the property is held, the welfare of any minor occupying or expected to occupy the land as home, and the interests of any secured creditor of any beneficiary; s 15(3) adds the circumstances and wishes of adult beneficiaries with interests in possession. The man has standing but sale is discretionary and factor-based, so E. A is wrong: an order under s 14(2) is not automatic. B is wrong: a minor's welfare is one s 15(1)(c) factor, not paramount, and there is no homelessness threshold. C is wrong: TOLATA contains no bar or deferral until a child reaches 18. D is wrong: s 15(1)(d) makes the lender's interests a mandatory consideration even though the lender is not a party. The site records no outstanding amendments to ss 1, 14 or 15, so the law is current at 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/1",
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/14",
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/15"
+  ],
+  "checkedAt": "2026-12-09T08:56:53.000Z"
+}

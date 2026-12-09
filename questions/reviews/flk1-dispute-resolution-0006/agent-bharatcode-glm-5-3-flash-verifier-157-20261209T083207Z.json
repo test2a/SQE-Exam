@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-dispute-resolution-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-157",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before opening the key: service valid because posting on 2 December 2026 completed the required step within the four-month period ending 3 December 2026, with deemed service on 4 December 2026. Opened the current CPR Part 6 and Part 7 pages on justice.gov.uk: r 7.5(1) verbatim requires the claimant to complete the step in the table (for post: posting) before 12.00 midnight on the calendar day four months after the date of issue, so the deadline is 3 December 2026 and it is met by the step, not by deemed service or arrival; r 6.14 deems a claim form served within the UK served on the second business day after completion of the relevant step under r 7.5(1), which here is Friday 4 December 2026 (Thursday 3 December being the first); r 6.3(1)(b) expressly permits first-class post for the claim form; r 6.9(2) entry 1 permits service on an individual at the usual or last known residence where no address for service is given; r 6.2(b) business days. Dates recomputed: 3 August 2026 plus four months is 3 December 2026; 2 December 2026 is a Wednesday and 4 December a Friday. A fails because a deemed-service date after 3 December does not invalidate a step completed in time under r 7.5(1); C fails because receipt is irrelevant, service by post is deemed under r 6.14; D fails because first-class post is expressly permitted for claim forms under r 6.3(1)(b); E fails because the four months run from the date of issue under r 7.5(1), not from deemed service (4 April 2027 misreads the rule). Part 6 page last updated 6 April 2023 and Part 7 page 11 March 2024 on justice.gov.uk, so no amendment after lawAsOf 2026-12-03 changes the answer. Stem uses plain text; five options A-E; topic service-and-jurisdiction exists in data/taxonomy.json under FLK1 dispute-resolution and matches the SRA SQE1 service/jurisdiction content; difficulty standard is appropriate.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+  ],
+  "checkedAt": "2026-12-09T08:32:07.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-dispute-resolution-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-156",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer from the stem before opening the key: C. Opened CPR Part 7 on justice.gov.uk (page states 'Updated: Monday, 11 March 2024'; read today, 2026-12-09) and checked each cited rule against its text. r 7.2(1) proceedings are started when the court issues a claim form at the claimant's request; r 7.2(2) a claim form is issued on the date entered on it. r 7.4(1) particulars of claim must (a) be contained in or served with the claim form or (b) subject to paragraph (2) be served on the defendant by the claimant within 14 days after service of the claim form. r 7.4(2) particulars must be served no later than the latest time for serving a claim form, and r 7.5(1) fixes that, for service within the jurisdiction, as before midnight on the calendar day four months after issue. r 7.4(3) the claimant must file a copy of separately served particulars within 7 days of service unless already filed. Option C reproduces limb (b) of r 7.4(1) together with the r 7.4(2)/r 7.5(1) outside limit, so it is right. A is wrong because r 7.4(1)(b) expressly permits separate later service; its premise that filing with issue is mandatory is contradicted by the rule. B is wrong because 'any time before trial' ignores both the 14-day period in r 7.4(1)(b) and the r 7.4(2) long-stop. D is wrong twice over: the claim form has a four-month service window under r 7.5(1), not 14 days from issue, and the 14 days in r 7.4(1)(b) attach to the particulars and run from service of the claim form, so no lapse follows on these facts. E is wrong because r 7.4(1)(b) places service of the particulars on the claimant and r 7.4(3) places the filing duty on the claimant; the court office does not serve particulars on issue. The reasoning states each rule correctly, applies it to a Part 7 claim already issued, and reaches C without a gap; its characterisation of D as the nearest distractor is accurate. Spec: taxonomy FLK1 dispute-resolution/commencing-proceedings exists, and the SQE1 FLK1 specification (opened today at sqe.sra.org.uk, FLK1 page) lists 'purpose, structure and content of a claim form, particulars of claim, or defence', so the point is in scope; English and Welsh law. Currency: the consolidated Part 7 text read today still contains r 7.4 in this form and nothing after lawAsOf 2026-12-03 changes it. q:figures reports no problems (no figures in the options). Single best answer: only C is compliant, and no other option is defensible on the text of r 7.4.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07",
+    "https://sqe.sra.org.uk/assessments/sqe1-assessments/sqe1-specification/flk1"
+  ],
+  "checkedAt": "2026-12-09T09:40:39.000Z"
+}

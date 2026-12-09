@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0011",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "lease-covenants-and-breach"
+  ],
+  "stem": "A distributor held a ten-year lease of a warehouse subject to a full repairing covenant, but it carried out no repairs during the term, which ended two months ago. The landlord's surveyor has served a final schedule of dilapidations costing the outstanding repairs at £86,000. An independent valuation shows that the freehold reversion in its present state is worth £35,000 less than it would have been if the premises had been in the required state of repair, because buyers in the local market would modernise the building in any event and demand for industrial space is weak. The landlord insists on recovering the full £86,000 and asks what it can actually recover. Which statement best describes the measure of damages for the breach of the repairing covenant?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The landlord can recover £86,000, the cost of the works, because damages for breach of a repairing covenant are measured by the cost of carrying out the repairs."
+    },
+    {
+      "key": "B",
+      "text": "The landlord can recover nothing, because where the diminution in the value of the reversion is less than the cost of the repairs no damages at all are recoverable."
+    },
+    {
+      "key": "C",
+      "text": "The landlord can recover only nominal damages, because a claim under a schedule of dilapidations cannot be maintained once the tenancy has ended."
+    },
+    {
+      "key": "D",
+      "text": "The landlord can recover £86,000, because the premises were not going to be pulled down at the end of the term and so the statutory limit on damages does not apply."
+    },
+    {
+      "key": "E",
+      "text": "The landlord can recover £35,000, because damages are capped at the amount by which the value of the reversion is diminished owing to the breach."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 18(1) of the Landlord and Tenant Act 1927 provides that damages for a breach of a covenant to keep or put premises in repair during the currency of a lease, or to leave or put premises in repair at the termination of a lease, shall in no case exceed the amount by which the value of the reversion in the premises is diminished owing to the breach. Here the cost of the works is £86,000, but the independent valuation fixes the diminution in the value of the reversion owing to the breach at £35,000. The damages are therefore capped at £35,000, however large the schedule of dilapidations is. Option A is the close distractor: the cost of reinstatement is what the surveyor's schedule states, but it is not the statutory measure, and section 18(1) limits the recovery even though the tenant broke the covenant throughout the term. The demolition limb within section 18(1) would further reduce damages to what the land is worth as subject to the pulling down or alteration of the premises; its absence on these facts does not make the cost of the works the measure, because the general cap remains in force.",
+  "whyWrong": {
+    "A": "Section 18(1) of the 1927 Act caps damages at the amount by which the value of the reversion is diminished owing to the breach. The cost of the works is not the measure, whatever the surveyor's schedule states, and here the cap is £35,000.",
+    "B": "The cap limits damages to the diminution in the value of the reversion; it does not abolish the claim. The reversion is worth £35,000 less because of the breach, so damages of £35,000 are recoverable.",
+    "C": "The claim is not nominal. Section 18(1) applies to covenants to keep premises in repair during the currency of the lease and to leave or put them in repair at termination, and a real diminution of £35,000 remains recoverable after the tenancy has ended.",
+    "D": "The absence of the demolition limb of section 18(1) does not make the cost of the repairs the measure. It would only further limit damages where the premises would have been pulled down or structurally altered; the general cap at the diminution in the value of the reversion still applies, and here it is £35,000."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant Act 1927, s 18(1) (limit on damages for breach of covenant to repair)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/17-18/36/section/18"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Property Law and Practice — lease covenants, breach and dilapidations: the s 18 limit on damages for breach of a repairing covenant",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-36",
+  "createdAt": "2026-12-09T09:14:00.000Z"
+}

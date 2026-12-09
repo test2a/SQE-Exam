@@ -1,0 +1,26 @@
+{
+  "questionId": "flk1-legal-services-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-151",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached B from the stem before reading the key. Opened the SRA Standards and Regulations Glossary: 'undertaking' means a statement, given orally or in writing, whether or not it uses the word undertake or undertaking, to someone who reasonably places reliance on it, that you or a third party will do something or cause something to be done, or refrain from doing something. Opened Code of Conduct for Solicitors para 1.3 and Code of Conduct for Firms para 1.3 (both current, made 16 December 2024): each requires performance of all undertakings given, within an agreed timescale or a reasonable time. The email was sent in the course of practice from the firm's address over her own name, promised that the client would pay the other side's adjournment costs within 14 days, and the defendant's solicitors relied on it to agree the adjournment. That is her undertaking, and the client's later refusal does not release her, so B. A is wrong because a promise that a third party will act is still the giver's undertaking. C is wrong: no signed letter, letterhead or use of the word 'undertake' is required. D is wrong: reporting the refusal does not discharge the duty to perform. E is wrong: the Solicitors Code applies to her personally and the Introduction states she is personally accountable. Verified Harcus Sinclair LLP v Your Lawyers Ltd [2021] UKSC 32 (judgment opened): paras 94 and 149 confirm that solicitors' undertakings are enforceable under the court's inherent supervisory jurisdiction over solicitors as officers of the court, matching Solicitors Act 1974 s 50(1). The SRA undertakings guidance (published 9 August 2022) confirms breach is a conduct breach and may lead to disciplinary action against the solicitor, the firm, its members and/or directors. Nothing after lawAsOf changes the answer.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/",
+    "https://www.sra.org.uk/solicitors/guidance/undertakings-behalf-incorporated-practices/",
+    "https://supremecourt.uk/uploads/uksc_2019_0098_judgment_13929e187b.pdf",
+    "https://www.legislation.gov.uk/ukpga/1974/47/section/50"
+  ],
+  "checkedAt": "2026-12-09T08:56:53.000Z"
+}

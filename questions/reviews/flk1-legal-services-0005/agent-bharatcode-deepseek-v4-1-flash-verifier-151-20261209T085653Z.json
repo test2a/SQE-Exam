@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-legal-services-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-151",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached C from the stem before reading the key. Opened the SRA Principles (current version in effect from 11 April 2025): Principle 1 (rule of law and proper administration of justice), Principle 4 (honesty), Principle 7 (best interests of each client), and the Introduction's express precedence rule that principles safeguarding the wider public interest take precedence over an individual client's interests. Opened the Code of Conduct for Solicitors, RELs, RFLs and RSLs (made 16 December 2024): para 1.4 forbids misleading clients, the court or others by the solicitor's own acts or omissions or by allowing or being complicit in the acts or omissions of others, including the client; para 2.1 forbids misusing or tampering with evidence. The solicitor knows from her own file copy that the letter's date was altered, so putting it in the trial bundle, or knowingly allowing the client to do so, would mislead the court: C is correct. A is wrong because Principle 7 is expressly subordinate in the Introduction and cannot require presentation of a document known to be altered. B is wrong because independence is not the operative principle and ceasing to act does not cure a breach already engaged or threatened. D is wrong because the duty not to mislead does not depend on the alteration becoming public; the option's premise is false. E is wrong because the Code's Introduction states that conduct need not take place in a workplace to relate to practice. No amendment after lawAsOf (2026-12-03) changes the answer.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/principles/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-09T08:56:53.000Z"
+}

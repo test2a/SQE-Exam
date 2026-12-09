@@ -7,7 +7,7 @@
   "topics": [
     "service-and-jurisdiction"
   ],
-  "stem": "Your firm acts for a catering company which has issued a claim against a former client for unpaid invoices. The court issued the claim form on 3 August 2026. The defendant has instructed no solicitor and has given no address for service, so on Wednesday 2 December 2026 your firm posts the claim form and particulars of claim by first class post to his last known address. They arrive on Friday 4 December 2026. The supervising partner asks whether the claim has been served in time, given that the four-month period for serving the claim form has now expired. What is the best answer?",
+  "stem": "Your firm acts for a catering company which has issued a claim against a former client for unpaid invoices. The court issued the claim form on 3 August 2026. The defendant has instructed no solicitor and has given no address at which he may be served, so on Wednesday 2 December 2026 your firm posts the claim form and particulars of claim by first class post to his last known address. They arrive on Friday 4 December 2026. The supervising partner asks whether the claim has been served in time, given that the four-month period for serving the claim form has now expired. What is the best answer?",
   "options": [
     {
       "key": "A",
@@ -53,7 +53,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 Dispute Resolution — service and jurisdiction: methods of service and deemed service of the claim form (CPR Part 6; r 7.5)",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-30",
-  "createdAt": "2026-12-09T07:35:00.000Z"
+  "createdAt": "2026-12-09T07:35:00.000Z",
+  "verifiedAt": "2026-12-09T10:03:59.814Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-157",
+      "agent:bharatcode/glm-5.3-flash:verifier-158"
+    ],
+    "lawCheckedAt": "2026-12-09T08:47:39.000Z",
+    "disputesResolved": 0
+  }
 }

@@ -1,0 +1,26 @@
+{
+  "questionId": "flk1-dispute-resolution-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-158",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Derived the answer from the sources before settling on the key: CPR 7.5(1) (opened on justice.gov.uk today) makes the step for first class post the posting itself, to be completed before 12.00 midnight on the calendar day four months after issue. Issue 3 August 2026, so the deadline is midnight on 3 December 2026; posting on Wednesday 2 December completed the step in time. CPR 6.14 deems a claim form served within the UK on the second business day after completion of the r 7.5(1) step: 3 December (Thursday) is the first and 4 December (Friday) the second, so deemed service is 4 December 2026. That makes B correct and the reasoning's account of the rule exact, including that the deadline fixes the step and not the deemed date. Distractors: A fails because a deemed service date after the last day does not invalidate service completed by posting within the period; C fails because deemed service under r 6.14 operates whether or not the document is received; D fails because r 6.3(1)(b) expressly permits service of the claim form by first class post (personal service and court-authorised methods are alternatives); E fails because the four months run from the date of issue (r 7.5(1)), not from deemed service, and there is no 4 April 2027 extension. Law currency: opened CPR Part 6 and Part 7 pages (footers show the current consolidated text, including r 6.14 in its current single-paragraph form); checked the 2025 and 2026 amendment rules - Civil Procedure (Amendment) Rules 2025 (SI 2025/106, in force 6 April 2025) amends Parts 3, 4, 23, 25, 42, 44, 45, 49, 52, 58, 59, 65, 74, 82, and the 2026 SIs (2026/97 rules 1-2, 4-6, 8 in force 6 April 2026; 2026/817 in force 1 October 2026) amend other Parts (Part 31, Part 65 etc.) but not Parts 6 or 7, so nothing after lawAsOf 2026-12-03 changes the answer. SIs 2026/97 and 2026/817 rule 1 read via the r.jina.ai text proxy because legislation.gov.uk blocked direct fetch; SI 2025/106 and 2026/817 Part 31 text reviewed through the search-provided extract of the same legislation.gov.uk pages. In scope: FLK1 dispute-resolution topic service-and-jurisdiction exists in data/taxonomy.json and methods/deemed service of the claim form is squarely in the SRA SQE1 FLK1 specification; English and Welsh law only; standard difficulty.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07",
+    "https://www.legislation.gov.uk/uksi/2026/97/rule/1/made",
+    "https://www.legislation.gov.uk/uksi/2026/817/rule/1/made",
+    "https://www.legislation.gov.uk/uksi/2026/817/body/made",
+    "https://www.legislation.gov.uk/uksi/2025/106/made"
+  ],
+  "checkedAt": "2026-12-09T08:47:39.000Z"
+}

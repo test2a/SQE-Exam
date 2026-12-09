@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-156",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer from the stem before opening the key: A. Opened Edwards v Edwards [2007] EWHC 1119 (Ch) on Find Case Law and read Lewison J's summary at [47] in full: (i) in a testamentary disposition of assets, unlike a lifetime disposition, there is no presumption of undue influence; (ii) whether undue influence procured the will is a question of fact; (iii) the burden of proving it lies on the person who asserts it, and facts merely consistent with that hypothesis are not enough; (iv) undue influence means coercion, in the sense that the testator's will is overborne, or fraud; (v) coercion is pressure that overpowers the volition without convincing the judgment, distinct from mere persuasion and appeals to ties of affection, which are legitimate. At [55] the judge recorded that the beneficiary had 'every motive' and 'the opportunity', then asked 'Did he take that opportunity?' and answered it only on evidence of deliberately false accusations, before pronouncing against the will at [56]; so motive and opportunity alone are not treated as sufficient. At [41]-[42] the disputed will had been drafted and its execution attended by a solicitor (Mr Roberts of KTP), so D's claim of immunity is false; [1] also records that capacity and knowledge and approval were conceded, which shows capacity and undue influence are separate grounds and defeats E. Applying [47] to these facts: the daughter's shopping, bill-paying and daily visits are opportunity plus motive, the widow attended the solicitor alone and gave a rational reason, so the son must prove coercion or fraud. A states that accurately. B is wrong because the presumption it describes belongs to lifetime transactions, not wills ([47](i)). C is wrong because lawful persuasion and contact are not undue influence ([47](v)). D is wrong because Edwards itself was a solicitor-drawn will pronounced against. E is wrong because undue influence does not require incapacity. Banks v Goodfellow (1870) LR 5 QB 549 is the capacity test and remains good law: I confirmed the citation and its survival against the Mental Capacity Act 2005 in Clitheroe v Bond [2021] EWHC 1102 (Ch) at [25], [30] and [56], though the 1870 report itself is not on Find Case Law. Capacity is not in issue here on the doctor's evidence. Spec: taxonomy FLK2 wills-and-administration-of-estates/testamentary-capacity-and-undue-influence exists, and the FLK2 specification opened today lists testamentary capacity, duress and undue influence, and who bears the burden of proof when challenging validity. Currency: Edwards and Banks remain the governing statements and nothing after lawAsOf 2026-12-03 changes them. No figures, so nothing for the figure audit. Single best answer: only A is defensible.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2007/1119",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2021/1102",
+    "https://sqe.sra.org.uk/assessments/sqe1-assessments/sqe1-specification/flk2"
+  ],
+  "checkedAt": "2026-12-09T09:40:39.000Z"
+}

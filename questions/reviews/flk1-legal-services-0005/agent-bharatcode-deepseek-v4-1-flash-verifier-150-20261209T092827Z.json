@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-legal-services-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key. Opened the SRA Principles page (marked 'current version in effect from 11 April 2025'), which states in its Introduction: 'Should the Principles come into conflict, those which safeguard the wider public interest (such as the rule of law, and public confidence in a trustworthy solicitors' profession ...) take precedence over an individual client's interests', and sets out Principles 1 (rule of law/proper administration of justice), 2 (public trust), 3 (independence), 4 (honesty) and 7 (best interests of each client). Opened the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs: para 1.4 ('You do not mislead or attempt to mislead your clients, the court or others, either by your own acts or omissions or allowing or being complicit in the acts or omissions of others (including your client)') and para 2.1 ('You do not misuse or tamper with evidence or attempt to do so'), plus the introduction's sentence that conduct 'does not need to take place in a workplace in order to relate to your practice'. On those texts, knowingly putting an altered letter into the trial bundle breaches 1.4 and 2.1 whatever the client instructs, so C is right. A is wrong because Principle 7 is not an absolute trump and the Introduction expressly subordinates client interests to the public-interest Principles where they conflict, so 'best interests' cannot require presenting a document known to be false. B is wrong: Principle 3 is not the operative principle, and ceasing to act neither cures nor authorises the past or continuing involvement. D is wrong: Principle 2 is not contingent on publicity; the misleading act itself is the breach. E is wrong on the Code's express words that conduct need not occur in a workplace to relate to practice; bundle preparation is core practice. Reasoning states the correct rule and applies it to these facts; it correctly describes 1.4 and 2.1 and the precedence wording. Checked the SRA pages today; nothing since 2026-12-03 changes the answer. In scope: FLK1 Legal Services, topic sra-standards-and-regulations exists in data/taxonomy.json, and the SQE1 specification requires 'the purpose, scope and content of the SRA Principles' and of the Code of Conduct. Only C is defensible.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/principles/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-09T09:28:27.413Z"
+}

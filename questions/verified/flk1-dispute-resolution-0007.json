@@ -31,7 +31,7 @@
     }
   ],
   "answer": "D",
-  "reasoning": "CPR r 31.6 defines standard disclosure: the documents on which a party relies, the documents which adversely affect its own case, adversely affect another party's case or support another party's case, and documents required by a relevant practice direction. Rule 31.7 requires a reasonable search for the documents in the second group, and r 31.8 limits the duty to documents in the party's control, meaning physical possession, a right to possession or a right to inspect or take copies. The foreman's email records that weaker fixings were used, so it both adversely affects the company's own case and supports the hotel's case; it must be identified in the list even though the company would rather not disclose it. Confidentiality is not a ground for withholding a document: inspection may be withheld only where there is a right or duty to do so, such as legal professional privilege (r 31.3(1)(b), with the claim recorded under r 31.19 and r 31.10(4)(a)), and an internal operational email about the works is not privileged. The hotel's right to inspect the disclosed email is a separate matter governed by r 31.3.",
+  "reasoning": "CPR r 31.6 defines standard disclosure: the documents on which a party relies, the documents which adversely affect its own case, adversely affect another party's case or support another party's case, and documents required by a relevant practice direction. Rule 31.7 requires a reasonable search for documents falling within r 31.6(b) or (c), and r 31.8 limits the duty to documents in the party's control, meaning physical possession, a right to possession or a right to inspect or take copies. The foreman's email records that weaker fixings were used, so it both adversely affects the company's own case and supports the hotel's case; it must be identified in the list even though the company would rather not disclose it. Confidentiality is not a ground for withholding a document: inspection may be withheld only where there is a right or duty to do so, such as legal professional privilege (r 31.3(1)(b), with the claim recorded under r 31.19 and r 31.10(4)(a)), and an internal operational email about the works is not privileged. The hotel's right to inspect the disclosed email is a separate matter governed by r 31.3.",
   "whyWrong": {
     "A": "Standard disclosure is not limited to the issues the disclosing party has raised; r 31.6 requires a party to disclose documents that adversely affect another party's case and documents that support another party's case.",
     "B": "The duty is limited to the categories in r 31.6 and to documents in the party's control after a reasonable search under r 31.7; it is not a duty to disclose every document about the subject matter of the claim.",
@@ -48,7 +48,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 Dispute Resolution — disclosure and evidence: standard disclosure under CPR Part 31",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-30",
-  "createdAt": "2026-12-09T07:38:00.000Z"
+  "createdAt": "2026-12-09T07:38:00.000Z",
+  "verifiedAt": "2026-12-09T10:03:59.843Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-157",
+      "agent:bharatcode/glm-5.3-flash:verifier-158"
+    ],
+    "lawCheckedAt": "2026-12-09T08:47:39.000Z",
+    "disputesResolved": 0
+  }
 }

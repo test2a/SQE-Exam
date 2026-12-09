@@ -1,0 +1,29 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-151",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached C before reading the key; recomputed the tax. Death in January 2027 falls in tax year 2026/27. IHTA 1984 s 4(1) charges the death estate as a transfer of value at death. Section 18(1) exempts property becoming comprised in the surviving spouse's estate, so the £720,000 absolute residue to the wife is exempt; the s 18(2) cap does not apply because both spouses were long-term UK residents. The only chargeable transfer is the £40,000 legacy to the friend. Section 7 and Schedule 1 give nil per cent on the first £325,000 and 40 per cent above. Working: chargeable estate £40,000; nil band £325,000; £40,000 lies wholly within the band, so taxable amount = £40,000 - £40,000 = £0; tax = 40% x £0 = £0. Answer C. Distractor arithmetic: A 0.40 x £760,000 = £304,000 (ignores both the spouse exemption and the nil band); B £760,000 - £325,000 = £435,000 and 0.40 x £435,000 = £174,000 (ignores the exempt £720,000 residue); D 0.40 x £40,000 = £16,000 (ignores the nil band); E 0.20 x £40,000 = £8,000 (wrongly uses the s 7(2) lifetime half-rate, which does not apply to the s 4 death charge). Verified the £325,000 figure: IHTA 1984 Sch 1 as revised shows 0-£325,000 nil and 40 per cent above; FA 2021 s 86 (as amended by FA 2026 s 72, in force 18 March 2026) freezes indexation for 2021-22 to 2030-31, so £325,000 is the 2026/27 nil rate band and the FA 2026 citation is genuine. No RNRB: no qualifying residential interest and nothing to a direct descendant. Ran npm run q:figures -- --id flk2-wills-and-administration-of-estates-0008: no figure-audit problems. Law current at 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/1",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/4",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/7",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/18",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/8A",
+    "https://www.legislation.gov.uk/ukpga/1984/51/schedule/1",
+    "https://www.legislation.gov.uk/ukpga/2021/26/section/86",
+    "https://www.legislation.gov.uk/ukpga/2026/11/section/72",
+    "https://www.gov.uk/inheritance-tax/rates-and-thresholds"
+  ],
+  "checkedAt": "2026-12-09T08:56:53.000Z"
+}

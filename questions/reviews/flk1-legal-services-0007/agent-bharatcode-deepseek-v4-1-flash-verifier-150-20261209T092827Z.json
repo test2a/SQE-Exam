@@ -1,0 +1,26 @@
+{
+  "questionId": "flk1-legal-services-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Opened the SRA glossary and read the definition verbatim: 'undertaking means a statement, given orally or in writing, whether or not it includes the word \"undertake\" or \"undertaking\", to someone who reasonably places reliance on it, that you or a third party will do something or cause something to be done, or refrain from doing something'. That covers 'our client will pay your client's costs ... within 14 days', so the promise is her undertaking even though it is about a third party's act. Opened the Code of Conduct for Solicitors para 1.3 ('You perform all undertakings given by you, and do so within an agreed timescale or if no timescale has been agreed then within a reasonable amount of time') and the Code of Conduct for Firms para 1.3 (same words). Opened the SRA guidance 'Undertakings given by, or on behalf of, incorporated practices', which says breach of an undertaking by authorised individuals and firms 'would give rise to a breach of professional conduct and could result in disciplinary action being taken against the solicitor, the firm, its members and/or directors' and that 'Pursuant to section 50 of the Solicitors Act 1974, solicitors are officers of the court and so subject to the supervisory jurisdiction of the High Court. This means that undertakings given by solicitors can be enforced by the court.' Opened s 50 Solicitors Act 1974 (solicitor an officer of the Senior Courts; High Court jurisdiction preserved) and the Supreme Court judgment in Harcus Sinclair LLP v Your Lawyers Ltd [2021] UKSC 32, paras 2, 94 and 98-99, which describes the court's supervisory jurisdiction to enforce solicitors' undertakings as an aspect of its inherent jurisdiction over solicitors as officers of the court, preserved by s 50. A is wrong: the glossary makes a promise that a third party will act the giver's undertaking, and para 1.3 binds her whatever the client later says. C is wrong: oral undertakings count and the word 'undertake' is not required; form, signature and letterhead are irrelevant. D is wrong: reporting the client does not perform the undertaking, which continues until performed or released. E is wrong: the Code for Solicitors uses 'you' and applies to her personally as well as to the firm. Reasoning states the rule accurately, applies it to these facts and reaches B. Law current at 2026-12-03 and today; the 2021 judgment stands and the Code is the current 11 April 2025 version. In scope: topic undertakings-and-third-parties exists and Code compliance is within the SQE1 Legal Services/ethics content. Only B is defensible.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/",
+    "https://www.sra.org.uk/solicitors/guidance/undertakings-behalf-incorporated-practices/",
+    "https://www.legislation.gov.uk/ukpga/1974/47/section/50",
+    "https://supremecourt.uk/uploads/uksc_2019_0098_judgment_13929e187b.pdf"
+  ],
+  "checkedAt": "2026-12-09T09:28:27.413Z"
+}

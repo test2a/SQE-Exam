@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0010",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "commercial-leases"
+  ],
+  "stem": "A property developer is granting a five-year lease of a warehouse unit to a logistics company, and both parties want the tenant to have no right to renew at the end of the term. The parties agree the terms directly, with no earlier contract for the lease, and complete the lease on 1 March. On 19 February the landlord's solicitors serve on the tenant the notice in the form set out in Schedule 1 to the Regulatory Reform (Business Tenancies) (England and Wales) Order 2003. On 25 February the tenant's director signs and delivers to the landlord a declaration in the form set out in paragraph 7 of Schedule 2 to that Order; no statutory declaration is made. The completed lease contains the agreement to exclude sections 24 to 28 of the Landlord and Tenant Act 1954 and recites the notice and the declaration. Which statement best describes the tenant's security of tenure at the end of the five-year term?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The agreement to exclude is void, so sections 24 to 28 of the 1954 Act continue to apply and the tenant may apply for a new tenancy at the end of the term."
+    },
+    {
+      "key": "B",
+      "text": "The agreement to exclude is valid, because the landlord served the prescribed notice before the lease was completed and the tenant signed a declaration before that time."
+    },
+    {
+      "key": "C",
+      "text": "The agreement to exclude is valid, because what the 1954 Act requires is that the tenant understands the consequences of contracting out, which the tenant's director did."
+    },
+    {
+      "key": "D",
+      "text": "The agreement to exclude is void, and the lease itself is of no effect, so the parties must complete a fresh lease before the tenant can occupy under it."
+    },
+    {
+      "key": "E",
+      "text": "The defect can be cured after completion if the tenant makes a statutory declaration within fourteen days of the date of completion."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 38A(3) of the Landlord and Tenant Act 1954 makes an agreement to exclude sections 24 to 28 void unless the landlord has served the notice set out in Schedule 1 to the Regulatory Reform (Business Tenancies) (England and Wales) Order 2003 and the requirements in Schedule 2 to that Order are met. Paragraph 2 of Schedule 2 requires the notice to be served not less than fourteen days before the tenant enters into the tenancy or, if earlier, becomes contractually bound to do so; here it was served only ten days before completion, so paragraph 2 is not met. Paragraph 4 then applies: the notice must be served before the tenant enters into the tenancy, which it was, and the tenant must make a statutory declaration in the paragraph 8 form before that time. Only a paragraph 7 declaration was made, so the Schedule 2 requirements are not satisfied and the agreement to exclude is void by section 38A(3). The lease itself was validly granted; what fails is only the exclusion, so the tenancy has the protection of sections 24 to 28 and the tenant may apply for a new tenancy when the term ends. Option B is the close distractor: service before completion is not enough, because the fourteen-day minimum and the statutory declaration route both were missed.",
+  "whyWrong": {
+    "B": "Paragraph 2 of Schedule 2 to the 2003 Order requires the notice to be served not less than fourteen days before the tenant enters into the tenancy; with only ten days, paragraph 4 requires a statutory declaration before that time, and a paragraph 7 declaration does not satisfy it.",
+    "C": "The procedure is formal. Section 38A(3) and Schedule 2 prescribe the form of the notice, the fourteen-day minimum and the form of declaration or statutory declaration. There is no test of the tenant's understanding that can validate a defective procedure.",
+    "D": "Failure of the exclusion procedure does not affect the validity of the lease. The tenancy takes effect as granted, but it carries the protection of sections 24 to 28 instead of being excluded from it.",
+    "E": "Paragraphs 3 and 4 of Schedule 2 both require the declaration or statutory declaration to be made before the tenant enters into the tenancy or, if earlier, becomes contractually bound to do so, so a statutory declaration made after completion cannot cure the defect."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant Act 1954, s 38A (agreements to exclude provisions of Part 2)",
+      "url": "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/38A"
+    },
+    {
+      "type": "statute",
+      "cite": "The Regulatory Reform (Business Tenancies) (England and Wales) Order 2003, SI 2003/3096, Schedule 2 (requirements for a valid agreement to exclude)",
+      "url": "https://www.legislation.gov.uk/uksi/2003/3096/schedule/2/made"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Property Law and Practice — grant of commercial leases: contracting out of the Landlord and Tenant Act 1954 (s 38A and the 2003 Order)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-36",
+  "createdAt": "2026-12-09T09:14:00.000Z"
+}

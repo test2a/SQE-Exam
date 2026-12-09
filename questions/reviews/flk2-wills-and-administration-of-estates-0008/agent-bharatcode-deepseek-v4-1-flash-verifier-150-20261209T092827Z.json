@@ -1,0 +1,29 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Ran npm run q:figures -- --id flk2-wills-and-administration-of-estates-0008 first: no figure-audit problems; every option amount appears in the reasoning with working. Reached C myself before reading the key. Opened IHTA 1984 s 4(1) (death charge as if the deceased had made a transfer of value equal to his estate), s 1 (charge on chargeable transfers), s 18(1) (exempt transfer to the extent property becomes comprised in the spouse's estate) and s 18(2) (cap only where the transferor but not the spouse is a long-term UK resident - not the case here, both were born and always lived in England), s 7 (rates, with s 7(2) half-rate for transfers before death) and Schedule 1, which reads 0-325,000 nil and above 325,000 at 40 per cent. Checked the 2026/27 threshold: FA 2021 s 86 (heading now 'Rate bands etc for tax years 2021-22 to 2030-31', covering the September 2020 to 2029 CPI figures) as amended by FA 2026 s 72 (substituting ', 2028 or 2029' and '2030-31'), so the £325,000 band is unindexed for 2026/27. Also opened IHTA s 8A (transfer of unused nil-rate band). Arithmetic: estate £760,000; £720,000 residue to the wife is exempt under s 18(1) leaving £40,000 chargeable; £40,000 is below the £325,000 nil band, so tax = 40% x £0 = £0. Cross-checked every option: A 0.40 x 760,000 = 304,000 (ignores the spouse exemption and the band); B (760,000 - 325,000) = 435,000, 0.40 x 435,000 = 174,000 (ignores the exempt residue); D 0.40 x 40,000 = 16,000 (forgets the band absorbs the legacy); E 0.20 x 40,000 = 8,000 (s 7(2)'s half rate applies to chargeable transfers before death, not to the s 4 death charge). Tax year: death in January 2027 falls in 2026/27 (6 April 2026 to 5 April 2027), and the question names that year. The reasoning's side point is right too: unused band £325,000 - £40,000 = £285,000 transferable to the wife on a s 8A claim, and the residence nil rate band is not engaged because nothing passes to a direct descendant. Law current at 2026-12-03 and today: the FA 2026 amendment was in force from 18 March 2026, before lawAsOf. In scope: FLK2 Wills and the Administration of Estates, topic inheritance-tax-lifetime-and-death exists, and the SQE1 FLK2 specification lists 'transfers on death', 'exemptions and reliefs' and IHT in the taxation section for wills and administration. Only C is defensible.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/1",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/4",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/7",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/18",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/8A",
+    "https://www.legislation.gov.uk/ukpga/1984/51/schedule/1",
+    "https://www.legislation.gov.uk/ukpga/2021/26/section/86",
+    "https://www.legislation.gov.uk/ukpga/2026/11/section/72",
+    "https://www.gov.uk/inheritance-tax/rates-and-thresholds"
+  ],
+  "checkedAt": "2026-12-09T09:28:27.413Z"
+}

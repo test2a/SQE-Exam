@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-dispute-resolution-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-157",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before opening the key: the successful party may be deprived of some or all of its costs, or ordered to pay the supplier's, if its refusal to mediate was unreasonable, with strength of case one factor among several. Opened Halsey v Milton Keynes General NHS Trust [2004] EWCA Civ 576 on Find Case Law and read the cited paragraphs: [12] conduct under CPR 44.3(5) includes conduct before as well as during the proceedings; [13] a deprivation order is an exception to costs following the event and the burden lies on the unsuccessful party to show unreasonable refusal; [16] the six factors (nature of dispute, merits, other settlement attempts, cost, delay, reasonable prospect of success) and the statement that no single factor will be decisive in many cases; [18]-[19] reasonable belief in a strong case is relevant and a reasonably held watertight-case belief may justify refusal (the no-single-factor sentence sits at [16], which the reasoning also cites; the substance is correct in either place); [28] the unsuccessful party does not have to prove that a mediation would in fact have succeeded; [9]-[10] the compulsion and Article 6 passages. Opened Churchill v Merthyr Tydfil County Borough Council [2023] EWCA Civ 1416 on Find Case Law: at [20] Halsey [9]-[10] held obiter; at [50] and [58] the court can lawfully stay proceedings for or order the parties to engage in a non-court-based dispute resolution process, subject to proportionality. Opened the current CPR Part 1 page on justice.gov.uk (updated 1 October 2024): r 1.4(2)(e) now reads 'ordering or encouraging the parties to use, and facilitating the use of, alternative dispute resolution' and r 1.1(2)(f) includes promoting or using ADR, so the reasoning's account of the current rule is accurate and nothing after lawAsOf 2026-12-03 changes the answer. B fails because Halsey sanctions an unreasonable refusal without any prior court order, costs following the event being only the general rule; C fails per Halsey [28], which expressly rejects a requirement to prove actual settlement; D fails because the sanction is discretionary and indemnity costs are not mandatory; E fails because the refusal can be weighed on costs and, since Churchill and the amended r 1.4(2)(e), the court may even order ADR. Five options A-E, plain text; topic adr-and-mediation exists in data/taxonomy.json under FLK1 dispute-resolution and the costs consequences of refusing mediation are standard SQE1 dispute-resolution content; difficulty standard.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part01",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/576",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/1416"
+  ],
+  "checkedAt": "2026-12-09T08:32:07.000Z"
+}

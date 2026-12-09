@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0010",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "parties-to-offences"
+  ],
+  "stem": "Kane and Ravi agree to go at night to the house of a man who owes Ravi money, to frighten him by smashing the windows of his car. Kane stands lookout while Ravi smashes the windows. Ravi has brought a kitchen knife without Kane's knowledge, and when the householder comes out and shouts at them, Ravi stabs him in the thigh, causing really serious injury. Kane says he never wanted anyone hurt, but he admits that he saw the knife as Ravi drew it and realised that Ravi might use it. The prosecutor charges Kane jointly with Ravi with causing grievous bodily harm with intent, contrary to section 18 of the Offences against the Person Act 1861, alleging that Kane aided and abetted the attack. What must the prosecution prove before Kane can be convicted as a secondary party to that offence?",
+  "options": [
+    {
+      "key": "A",
+      "text": "It is enough that Kane foresaw that Ravi might use the knife, because foresight of such a risk is itself the mental element required for liability as a secondary party."
+    },
+    {
+      "key": "B",
+      "text": "Kane is automatically liable for whatever Ravi does in the course of the agreed venture, because secondary liability attaches without any separate mental element of Kane's own."
+    },
+    {
+      "key": "C",
+      "text": "Kane cannot be liable because he did not himself strike the blow; secondary liability requires the prosecution to prove that the secondary party performed the actus reus."
+    },
+    {
+      "key": "D",
+      "text": "The prosecution must prove that Kane intended to assist or encourage the attack, or some lesser violence within the scope of the venture; his foresight of the risk is evidence of intention but is not itself the mental element."
+    },
+    {
+      "key": "E",
+      "text": "Kane can be convicted only if the prosecution proves that the stabbing was the natural and probable consequence of the venture, without any need to establish Kane's own intention."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 8 of the Accessories and Abettors Act 1861 provides that a person who aids, abets, counsels or procures the commission of an indictable offence is liable to be tried, indicted and punished as a principal offender. The mental element was restated by the Supreme Court in R v Jogee [2016] UKSC 8: the accessory must intend to assist or encourage the commission of the offence, and where the offence requires a particular intent, he must intend, possibly conditionally, to assist the principal to act with that intent (paras 9, 10 and 90). The error of Chan Wing-Siu and Powell and English was to equate foresight with intent to assist as a matter of law; the correct approach is to treat foresight as evidence of intent, sometimes strong evidence (para 87). Here the prosecution rely on Kane's admitted realisation that Ravi might use the knife. That realisation alone is not the mental element: Kane is guilty of the section 18 offence only if the jury is sure that he intended to assist or encourage the attack, or a lesser offence within the scope of the venture, and his foresight and conduct are the evidence from which intention may, or may not, be inferred. Option A restates the displaced Chan Wing-Siu rule. Option B ignores the need for Kane's own mens rea. Option C contradicts section 8, which treats the accessory as punishable as a principal without performing the actus reus. Option E reinstates the objective probable-consequence test that Jogee rejected.",
+  "whyWrong": {
+    "A": "Foresight is evidence of intention, not a substitute for it; Jogee para 87 expressly corrected the Chan Wing-Siu approach that this option restates.",
+    "B": "There is no automatic or parasitic liability; the accessory must have his own intention to assist or encourage, per Jogee paras 9 and 10.",
+    "C": "Section 8 of the 1861 Act makes the aider, abettor, counsellor or procurer liable to be punished as a principal offender, so the secondary party need not perform the actus reus.",
+    "E": "The objective natural-and-probable-consequence test was rejected in Jogee; the question is always the secondary party's own intention, with foresight only as evidence."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Accessories and Abettors Act 1861, s 8",
+      "url": "https://www.legislation.gov.uk/ukpga/1861/94/section/8"
+    },
+    {
+      "type": "case",
+      "cite": "R v Jogee; Ruddock v The Queen [2016] UKSC 8; [2016] UKPC 7",
+      "url": "https://supremecourt.uk/uploads/uksc_2015_0015_judgment_e9dab4a097.pdf"
+    },
+    {
+      "type": "statute",
+      "cite": "Offences against the Person Act 1861, s 18",
+      "url": "https://www.legislation.gov.uk/ukpga/1861/100/section/18"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Criminal Liability and Criminal Law and Practice — parties to offences and joint enterprise",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-33",
+  "createdAt": "2026-12-09T09:19:01.000Z"
+}

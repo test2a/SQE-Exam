@@ -6,9 +6,18 @@ const REPO = 'https://github.com/test2a/SQE-Exam'
 
 export function About({ taxonomy, bank }: { taxonomy: Taxonomy; bank: QuestionBank }) {
   const subjects = allSubjects(taxonomy)
-  const covered = subjects.filter(({ flk, subject }) =>
-    bank.questions.some((q) => q.flk === flk.id && q.subject === subject.id),
-  ).length
+  const subjectCoverage = subjects.map(({ flk, subject }) => {
+    const subjectQuestions = bank.questions.filter(
+      (q) => q.flk === flk.id && q.subject === subject.id,
+    )
+    const covered = subject.topics.filter((topic) =>
+      subjectQuestions.some((q) => q.topics.includes(topic.id)),
+    ).length
+    return { flk, subject, covered, total: subject.topics.length }
+  })
+  const coveredSubjects = subjectCoverage.filter((row) => row.covered > 0).length
+  const coveredTopics = subjectCoverage.reduce((sum, row) => sum + row.covered, 0)
+  const totalTopics = subjectCoverage.reduce((sum, row) => sum + row.total, 0)
 
   return (
     <div className="stack page-narrow">
@@ -40,7 +49,13 @@ export function About({ taxonomy, bank }: { taxonomy: Taxonomy; bank: QuestionBa
           <div>
             <span className="stat-label">Subjects covered</span>
             <strong>
-              {covered}/{subjects.length}
+              {coveredSubjects}/{subjects.length}
+            </strong>
+          </div>
+          <div>
+            <span className="stat-label">Topics covered</span>
+            <strong>
+              {coveredTopics}/{totalTopics}
             </strong>
           </div>
           <div>
@@ -63,6 +78,50 @@ export function About({ taxonomy, bank }: { taxonomy: Taxonomy; bank: QuestionBa
       <section className="panel">
         <header className="panel-head">
           <span className="panel-number">02</span>
+          <div>
+            <h2>Coverage by subject</h2>
+            <p>Topics with at least one verified question, against the SRA SQE1 specification.</p>
+          </div>
+        </header>
+        <div className="coverage-grid">
+          {taxonomy.flks.map((flk) => (
+            <div className="coverage-group" key={flk.id}>
+              <h3 className="coverage-flk">{flk.name}</h3>
+              {flk.subjects.map((subject) => {
+                const row = subjectCoverage.find(
+                  (item) => item.flk.id === flk.id && item.subject.id === subject.id,
+                )
+                if (!row) return null
+                const pct = row.total > 0 ? Math.round((row.covered / row.total) * 100) : 0
+                return (
+                  <div className="coverage-row" key={subject.id}>
+                    <div className="coverage-meta">
+                      <span>{subject.name}</span>
+                      <span className="coverage-count">
+                        {row.covered}/{row.total} topics
+                      </span>
+                    </div>
+                    <div
+                      className="bar"
+                      role="progressbar"
+                      aria-label={`${subject.name} topic coverage`}
+                      aria-valuemin={0}
+                      aria-valuemax={row.total}
+                      aria-valuenow={row.covered}
+                    >
+                      <span className="bar-fill bar-good" style={{ width: `${pct}%` }} />
+                    </div>
+                  </div>
+                )
+              })}
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="panel">
+        <header className="panel-head">
+          <span className="panel-number">03</span>
           <div>
             <h2>How a question is verified</h2>
             <p>Author, review, dispute, promote. A file move is the gate.</p>
@@ -119,7 +178,7 @@ export function About({ taxonomy, bank }: { taxonomy: Taxonomy; bank: QuestionBa
 
       <section className="panel">
         <header className="panel-head">
-          <span className="panel-number">03</span>
+          <span className="panel-number">04</span>
           <div>
             <h2>What reviewers check the law against</h2>
             <p>Currency is a gate, not a footnote.</p>
@@ -153,7 +212,7 @@ export function About({ taxonomy, bank }: { taxonomy: Taxonomy; bank: QuestionBa
 
       <section className="panel">
         <header className="panel-head">
-          <span className="panel-number">04</span>
+          <span className="panel-number">05</span>
           <div>
             <h2>Add or verify a question with your own agent</h2>
             <p>Point an agent at the repository. The protocol lives in AGENTS.md.</p>
@@ -196,7 +255,7 @@ npm run build`}</code>
 
       <section className="panel">
         <header className="panel-head">
-          <span className="panel-number">05</span>
+          <span className="panel-number">06</span>
           <div>
             <h2>Honest limits</h2>
             <p>What this app is, and is not.</p>

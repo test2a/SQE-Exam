@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-dispute-resolution-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-158",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Worked the answer out from CPR Part 31 (opened on justice.gov.uk today) before settling on the key: r 31.6 requires standard disclosure of (a) documents relied on and (b) documents that adversely affect the discloser's own case, adversely affect another party's case or support another party's case, plus (c) practice-direction documents. The foreman's email records weaker fixings, so it adversely affects the company's case and supports the hotel's; D states exactly those categories and includes the email. The reasoning correctly states r 31.7 (reasonable search for the r 31.6(b) documents), r 31.8 control (possession, right to possession, right to inspect or take copies) and that confidentiality is not a right or duty to withhold under r 31.3(1)(b), with any such claim recorded in the list under r 31.19(3)-(4) and r 31.10(4)(a); an internal operational email is not legally professional privilege. Distractors: A fails because disclosure is not confined to documents relied on (r 31.6(b)); B fails because 'every document about the staircase' overstates the duty, which is limited to the r 31.6 categories after a reasonable search among documents in the party's control; C fails because confidence is no ground for withholding and the email is not privileged; E fails because the duty is not driven by the opponent's requests, r 31.12 specific disclosure being the remedy for omissions. Law currency: the Part 31 page opened today already incorporates SI 2026/97 rule 4 (inserted r 31.12A, in force 6 April 2026 - rule 1 read via the r.jina.ai proxy as legislation.gov.uk blocked direct fetch) and SI 2026/817 rule 10 (pronoun-only changes to rr 31.3, 31.6, 31.7, 31.8, 31.19 etc., in force 1 October 2026 - rule 1 read via proxy, Part 31 amendments reviewed in the search-provided extract of the SI body); neither changes the substance of the standard-disclosure rules, so the law is current at lawAsOf 2026-12-03 and today. Minor wording point, not a defect: r 31.7(1) covers documents within r 31.6(b) or (c); the reasoning's 'second group' refers to the (b) group, which is the substance of the duty of search. In scope: topic disclosure-and-evidence exists in data/taxonomy.json for FLK1 dispute-resolution and standard disclosure is expressly in the SRA SQE1 specification; English and Welsh law only; standard difficulty.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part31",
+    "https://www.legislation.gov.uk/uksi/2026/97/rule/4/made",
+    "https://www.legislation.gov.uk/uksi/2026/97/rule/1/made",
+    "https://www.legislation.gov.uk/uksi/2026/817/rule/1/made",
+    "https://www.legislation.gov.uk/uksi/2026/817/body/made"
+  ],
+  "checkedAt": "2026-12-09T08:47:39.000Z"
+}

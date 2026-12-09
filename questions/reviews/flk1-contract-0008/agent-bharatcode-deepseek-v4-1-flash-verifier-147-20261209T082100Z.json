@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-contract-0008",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Revision 2 review. I had already decided D myself from the stem before reading the key, and I re-checked revision 2 against the source rather than relying on my revision 1 note. Opened Collier v P & M J Wright (Holdings) Ltd [2007] EWCA Civ 1329 in full on Find Case Law. At [23] and [27](i) Arden LJ restates the rule in Pinnel's case as explained in Foakes v Beer: an agreement to pay part of an existing debt is not good consideration. At [33] she quotes Lord Denning MR in D & C Builders v Rees: where there is a true accord, the creditor voluntarily agrees to accept a lesser sum, and the debtor pays it on that accord and the creditor accepts, the creditor cannot afterwards insist on the balance. At [37] the effect of promissory estoppel is usually suspensory only; at [42] the estoppel extinguishes the right to the balance where the debtor pays the agreed lesser sum in full. Here two of the six instalments had been paid, so the accord was not fully performed and the balance is suspended, not extinguished: D. A is wrong because part payment of a debt is not consideration (Foakes v Beer; Re Selectmove confirms Williams v Roffey is not extended to this); B because estoppel is a shield not a sword (High Trees as described in Collier at [29]-[30]); C because it ignores the estoppel; E because the instalments discharged the debt pro tanto, so there is no total failure of consideration. The revision 2 reasoning now states the working, which I recomputed: 2 x 1,000 = 2,000 paid; 10,000 - 2,000 = 8,000 of the original debt outstanding; 6,000 - 2,000 = 4,000 of the agreed sum still to pay. npm run q:figures --id flk1-contract-0008 now passes with no problems, so the revision 1 objection is cured. Law current at 2026-12-03 and today (Collier is still the Court of Appeal authority and Foakes v Beer has not been overruled; the Supreme Court in Rock Advertising left the part-payment point open). Topic consideration-and-estoppel exists in data/taxonomy.json.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/1329"
+  ],
+  "checkedAt": "2026-12-09T08:21:00.000Z"
+}

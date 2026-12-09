@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-dispute-resolution-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-157",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before opening the key: the foreman's email adversely affects the company's own case and supports the hotel's, so it must be listed on standard disclosure, and internal confidentiality is not a ground for withholding. Opened the current CPR Part 31 page on justice.gov.uk (last updated 6 April 2024) and checked each cited rule against the live text: r 31.6 matches the reasoning verbatim (documents relied on; those adversely affecting own or another party's case or supporting another party's case; documents required by a relevant practice direction); r 31.7(1) requires a reasonable search for documents within r 31.6(b) or (c); r 31.8(2) defines control as physical possession, a right to possession, or a right to inspect or take copies; r 31.3(1)(b) makes a right or duty to withhold inspection the exception to the right to inspect; r 31.19(3)-(4) requires the right/duty claim and its grounds to be stated in writing in the list; r 31.10(4)(a) requires the list to indicate documents over which inspection is withheld. The current post-October-2022 numbering used by the question is correct, and no amendment after lawAsOf 2026-12-03 changes the answer. A fails because r 31.6(b) is not confined to the issues the disclosing party raises; B fails because the duty is the r 31.6 categories after a reasonable search, not every document held; C fails because mere confidence is neither legal professional privilege nor any right or duty to withhold under r 31.3(1)(b) (an internal operational email is not privileged) and it also omits the adverse-to-opponent and support-opponent categories; E fails because disclosure is not request-driven, r 31.6 applies whether or not the opponent asks, with specific disclosure under r 31.12 as the fallback. Five options A-E, plain text throughout; topic disclosure-and-evidence exists in data/taxonomy.json under FLK1 dispute-resolution and the standard disclosure rule is squarely within the SQE1 specification; difficulty standard.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part31"
+  ],
+  "checkedAt": "2026-12-09T08:32:07.000Z"
+}

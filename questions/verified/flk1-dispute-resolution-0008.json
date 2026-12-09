@@ -11,7 +11,7 @@
   "options": [
     {
       "key": "A",
-      "text": "The court may deprive the client of some or all of its costs, or order it to pay the supplier's, if the refusal was unreasonable; the strength of the case is relevant but not decisive."
+      "text": "The court may deprive the client of some or all of its costs, or order it to pay the supplier's costs, if the refusal was unreasonable; the strength of the case is relevant but not decisive."
     },
     {
       "key": "B",
@@ -31,7 +31,7 @@
     }
   ],
   "answer": "A",
-  "reasoning": "The court has a discretion over costs, and Halsey v Milton Keynes General NHS Trust establishes that a successful party may be deprived of some or all of its costs, or ordered to pay the other side's costs, where it unreasonably refused to agree to ADR. The burden lies on the unsuccessful party to show that the refusal was unreasonable, because such an order is an exception to the general rule that costs follow the event (Halsey at [13]), and the court's assessment of conduct extends to conduct before as well as during the proceedings (Halsey at [12]). The relevant factors include the nature of the dispute, the merits, other settlement attempts, the cost of mediation, any delay and whether mediation had a reasonable prospect of success (Halsey at [16]); a party's belief in a strong case is relevant but no single factor is decisive (Halsey at [18] to [19]). Here the supplier offered to bear the cost of mediation in a commercial dispute that was plainly suitable for it, and the client refused because it wanted judgment, so it faces a real risk of a costs sanction, although the outcome remains discretionary. CPR r 1.4(2)(e) now requires the court to order or encourage ADR, and Churchill v Merthyr Tydfil County Borough Council confirms that the court may lawfully order parties to engage in it, although the doubt expressed in Halsey at [9] to [10] about compulsion was held in Churchill to be obiter and is not followed.",
+  "reasoning": "The court has a discretion over costs, and Halsey v Milton Keynes General NHS Trust establishes that a successful party may be deprived of some or all of its costs, or ordered to pay the other side's costs, where it unreasonably refused to agree to ADR. The burden lies on the unsuccessful party to show that the refusal was unreasonable, because such an order is an exception to the general rule that costs follow the event (Halsey at [13]), and the court's assessment of conduct extends to conduct before as well as during the proceedings (Halsey at [12]). The relevant factors include the nature of the dispute, the merits, other settlement attempts, the cost of mediation, any delay and whether mediation had a reasonable prospect of success (Halsey at [16]); a party's belief in a strong case is relevant but no single factor is decisive (Halsey at [18] to [19]). Here the supplier offered to bear the cost of mediation in a commercial dispute that was plainly suitable for it, and the client refused because it wanted judgment, so it faces a real risk of a costs sanction, although the outcome remains discretionary. CPR r 1.4(2)(e) now includes ordering or encouraging the parties to use ADR among the court's active case management powers, and Churchill v Merthyr Tydfil County Borough Council confirms that the court may lawfully order parties to engage in it, although the doubt expressed in Halsey at [9] to [10] about compulsion was held in Churchill to be obiter and is not followed.",
   "whyWrong": {
     "B": "Costs follow the event only as the general rule, and Halsey shows that a refusal to mediate can be sanctioned without any court order, because the sanction addresses the party's conduct rather than disobedience to a direction.",
     "C": "Halsey treats whether ADR had a reasonable prospect of success as one factor among several, and the supplier does not have to prove that mediation would have settled the claim; the court does not investigate why a mediation would have failed.",
@@ -58,7 +58,17 @@
   "lawAsOf": "2026-12-03",
   "specRef": "FLK1 Dispute Resolution — alternative dispute resolution and mediation: the court's encouragement of ADR and the costs consequences of refusing to mediate (CPR r 1.4; Halsey)",
   "difficulty": "standard",
-  "status": "pending",
+  "status": "verified",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-30",
-  "createdAt": "2026-12-09T07:41:00.000Z"
+  "createdAt": "2026-12-09T07:41:00.000Z",
+  "verifiedAt": "2026-12-09T10:03:59.858Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-157",
+      "agent:bharatcode/glm-5.3-flash:verifier-158"
+    ],
+    "lawCheckedAt": "2026-12-09T08:47:39.000Z",
+    "disputesResolved": 0
+  }
 }

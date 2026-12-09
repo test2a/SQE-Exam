@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0009",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "actus-reus-and-mens-rea"
+  ],
+  "stem": "During a quarrel in a public house, a man takes off his belt and swings it at another customer he has been arguing with, intending to strike him. The blow glances off and the belt buckle cuts the cheek of a woman standing nearby, breaking both layers of her skin. The man says that he never aimed at the woman, did not see her, and did not intend her any harm. He is charged with unlawfully and maliciously wounding her, contrary to section 20 of the Offences against the Person Act 1861. Which statement best describes the position regarding his mens rea?",
+  "options": [
+    {
+      "key": "A",
+      "text": "He has no case to answer, because his mens rea was directed at the man he swung at and the law requires the mens rea to relate to the same person as the completed actus reus."
+    },
+    {
+      "key": "B",
+      "text": "His intention to apply unlawful force to the man transfers to the woman, so that he can be convicted of wounding her even though she was not the person he aimed at."
+    },
+    {
+      "key": "C",
+      "text": "The doctrine of transferred malice applies only in cases of homicide, so it cannot support a conviction for an offence under the Offences against the Person Act 1861."
+    },
+    {
+      "key": "D",
+      "text": "He can be convicted only if the prosecution proves that he intended to strike the woman, or foresaw a risk of striking her."
+    },
+    {
+      "key": "E",
+      "text": "Transferred malice operates only where the defendant intended damage to property, as in Pembliton, so it cannot apply where the aim was to strike a person."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Where a defendant acts with an unlawful and malicious intent against one person and, in carrying that intent out, injures a third person, the malice transfers to the person actually injured. That is the principle of R v Latimer (1886) 17 QBD 359, in which a man who swung a belt at another in a public house, the glancing blow of which cut a woman, was convicted of unlawfully and maliciously wounding her under section 20 of the Offences against the Person Act 1861. Lord Coleridge CJ held that a man who has an unlawful and malicious intent against another and, in attempting to carry it out, injures a third person is guilty of what the law deems malice against the person injured. The facts and the section 20 conviction are recited and discussed by the House of Lords in Attorney General's Reference (No 3 of 1994), and the doctrine remains part of the law of England and Wales (see R v Gnango [2011] UKSC 59, para 16). On these facts the man's admitted intention to strike the customer satisfies the mens rea and transfers to the woman, whose cut is the actus reus, so option B is correct. Option A asserts a victim-identity rule that Latimer rejects. Option C is wrong because Latimer was itself a section 20 conviction. Option D would demand mens rea directed at the actual victim, which transfer makes unnecessary. Option E inverts Pembliton, where an intent to injure persons could not transfer to a charge of malicious damage to property, because transfer operates between offences of the same kind, person to person, as Latimer shows.",
+  "whyWrong": {
+    "A": "Transferred malice is a settled doctrine: the mens rea need not relate to the same person as the actus reus, as Latimer itself decides.",
+    "C": "Latimer was a conviction for wounding under section 20 of the 1861 Act, so the doctrine is not confined to homicide.",
+    "D": "The prosecution need prove no mens rea directed at the actual victim; the admitted intention to strike the man suffices by transfer.",
+    "E": "Pembliton was the opposite case: an intent against persons could not transfer to a property offence, whereas person-to-person transfer is orthodox, as Latimer shows."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Offences against the Person Act 1861, s 20",
+      "url": "https://www.legislation.gov.uk/ukpga/1861/100/section/20"
+    },
+    {
+      "type": "case",
+      "cite": "R v Latimer (1886) 17 QBD 359"
+    },
+    {
+      "type": "case",
+      "cite": "Attorney General's Reference (No 3 of 1994) [1998] AC 245 (HL)",
+      "url": "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd970724/gneral03.htm"
+    },
+    {
+      "type": "case",
+      "cite": "R v Pembliton (1874) LR 2 CCR 119"
+    },
+    {
+      "type": "case",
+      "cite": "R v Gnango [2011] UKSC 59, para 16",
+      "url": "https://supremecourt.uk/uploads/uksc_2010_0165_judgment_d5afd1c5bb.pdf"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Criminal Liability and Criminal Law and Practice — actus reus and mens rea",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-33",
+  "createdAt": "2026-12-09T09:19:01.000Z"
+}

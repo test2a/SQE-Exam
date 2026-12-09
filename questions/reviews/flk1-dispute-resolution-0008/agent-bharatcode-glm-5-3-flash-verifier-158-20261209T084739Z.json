@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-dispute-resolution-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-158",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read the stem and settled my own view from the primary sources before relying on the key. Opened Halsey v Milton Keynes General NHS Trust [2004] EWCA Civ 576 on Find Case Law and checked every paragraph the reasoning cites: [13] confirms the burden is on the unsuccessful party to show the successful party acted unreasonably in refusing ADR, such an order being an exception to the general rule that costs follow the event; [12] confirms CPR conduct includes conduct before as well as during proceedings; [16] lists the factors ((a) nature of dispute, (b) merits, (c) other settlement attempts, (d) disproportionate cost, (e) delay, (f) reasonable prospect of success) and states no single factor is decisive in many cases; [18]-[19] confirm a reasonably held belief in a strong case is relevant; [28] confirms the supplier need not prove a mediation would in fact have succeeded; [9]-[10] contain the compulsion doubt. Answer A states the position exactly: discretionary deprivation of some or all of the costs or an order to pay the supplier's costs if the refusal was unreasonable, with the strength of the case relevant but not decisive - on these facts (commercial dispute, two pre-issue offers at the supplier's expense, refusal grounded only on wanting judgment) the client faces a real risk. Opened Churchill v Merthyr Tydfil CBC [2023] EWCA Civ 1416: [20] holds Halsey [9]-[10] obiter (not part of the ratio), and [58] confirms the court can lawfully stay proceedings for, or order, engagement in non-court-based dispute resolution, subject to essence/legitimate aim/proportionality. Opened CPR Part 1 on justice.gov.uk: r 1.4(2)(e) as currently in force reads 'ordering or encouraging the parties to use, and facilitating the use of, alternative dispute resolution' (page updated 1 October 2024), so the reasoning's 'now requires the court to order or encourage ADR' is accurate. Distractors: B fails because Halsey sanctions a refusal without any court order (para 50: no order encouraging mediation existed in Halsey itself); C fails because Halsey [28] places no burden to prove actual settlement ([14]: the court does not investigate why a mediation failed) and [16](f) makes prospects one factor among several; D fails because the sanction is discretionary and Halsey speaks of depriving costs or ordering payment, not a mandatory indemnity-basis order; E fails because refusal to mediate is precisely what Halsey takes into account and, since Churchill, compulsion is lawful. Law currency: no post-lawAsOf change - Civil Procedure (Amendment) Rules 2025 (SI 2025/106, in force 6 April 2025) and Amendment No 2 Rules 2026 (SI 2026/817, in force 1 October 2026, rule 1 read via the r.jina.ai proxy) amend other Parts (58/59 ADR cross-references, Part 31 etc.) but not CPR 1.4, and Halsey and Churchill stand. In scope: topic adr-and-mediation exists in data/taxonomy.json for FLK1 dispute-resolution; the court's encouragement of ADR and costs consequences of refusal are in the SRA SQE1 specification; English and Welsh law only; standard difficulty.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/576",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/1416",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part01",
+    "https://www.legislation.gov.uk/uksi/2025/106/made",
+    "https://www.legislation.gov.uk/uksi/2026/817/rule/1/made"
+  ],
+  "checkedAt": "2026-12-09T08:47:39.000Z"
+}

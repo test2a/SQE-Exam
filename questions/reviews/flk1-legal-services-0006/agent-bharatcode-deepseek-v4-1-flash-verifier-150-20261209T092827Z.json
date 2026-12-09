@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-legal-services-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached E myself from the stem before reading the key. Opened the Legal Ombudsman's 'Guidance: Scheme Rules' page, which quotes rule 4.2(a) (referral permitted after eight weeks if unresolved), rule 4.4(a)-(b) (a six-month limit from the authorised person's written response applies only if that response 'included prominently' the LeO explanation, full contact details and a warning that referral must be within six months) and rule 4.5 (ordinarily one year from the act/omission or one year from when the complainant should reasonably have known), with rule 4.7 permitting extension in exceptional circumstances. The stem's letter of 3 March 2026 contained all three 4.4(a) elements prominently, so 4.4(b) applies. Arithmetic: 3 March 2026 + six months = 3 September 2026. Checked the competing limits as well: one year from the October 2025 instruction would be October 2026, and one year from her January 2026 knowledge would be January 2027; both fall after 3 September 2026, so the six-month limit is the operative one and E's date is right. Opened SRA Code of Conduct for Solicitors paras 8.2-8.5: 8.2 (complaints procedure), 8.3 (inform at engagement), 8.4 (after eight weeks, inform in writing of the LeO right, time frame and contact details) and 8.5 (prompt, fair, free); the reasoning's description of 8.4 is accurate. A is wrong: the SRA does not adjudicate individual service or costs complaints. B is wrong: six years was the pre-1 April 2023 limit, not the current rule. C is wrong: LeO jurisdiction covers poor service including costs. D is wrong: eight weeks under 4.2(a) is the point from which referral is permitted, not a deadline; the real limits had not passed. Reasoning applies the rules to these facts without a gap. Law checked today against the current guidance; nothing after 2026-12-03 changes it. In scope: legal-services topic complaints-and-remedies exists in the taxonomy and complaints handling/the Code para 8 obligations fall within the SQE1 ethics and Legal Services content. Only E is defensible.",
+  "citations": [
+    "https://www.legalombudsman.org.uk/for-legal-service-providers/learning-resources/guidance-scheme-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-09T09:28:27.413Z"
+}

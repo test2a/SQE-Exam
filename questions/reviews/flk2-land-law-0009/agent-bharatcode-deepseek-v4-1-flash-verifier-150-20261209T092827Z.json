@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-land-law-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Worked the answer as E before reading the key. Opened TOLATA 1996 s 1 on legislation.gov.uk: s 1(1)(a) defines a trust of land as any trust of property consisting of or including land, and s 1(2)(a) covers any description of trust including a trust for sale and a bare trust, so the co-owned house is a trust of land. Opened s 14: s 14(1) gives standing to any person who is a trustee of land or has an interest in property subject to a trust of land (he is both), and s 14(2) lets the court make any order relating to the trustees' functions, including sale, 'as the court thinks fit' - so sale is discretionary, not automatic. Opened s 15: s 15(1)(a) intentions of the creators, (b) purposes of the trust, (c) welfare of any minor who occupies or might reasonably be expected to occupy the land as his home, (d) interests of any secured creditor of any beneficiary, with s 15(3) adding the adult beneficiaries' circumstances and wishes. E tracks those factors exactly. A is wrong: an equal beneficial interest gives standing but s 14(2) is discretionary and the s 15(1) factors must be weighed. B is wrong: s 15(1)(c) welfare is one factor among several, not paramount and not limited to homelessness. C is wrong: TOLATA contains no moratorium until a child turns 18; occupation is a factor, not a bar to jurisdiction or to an order. D is wrong: s 15(1)(d) makes the secured creditor's interests a mandatory consideration, and a repayment mortgage is on the facts. Reasoning cites the right subsections and applies them to these facts; its statement that s 15(3) adds the adults' wishes is accurate. Law current: the revised text on legislation.gov.uk is the version in force; nothing since 2026-12-03 changes it. In scope: FLK2 Land Law, topic trusts-of-land-tolata exists, and the SQE1 FLK2 specification expressly lists 'solving disagreements between co-owners by reference to sections 14 and 15 of Trusts of Land & Appointment of Trustees Act 1996'. Only E is defensible.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/1",
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/14",
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/15"
+  ],
+  "checkedAt": "2026-12-09T09:28:27.413Z"
+}

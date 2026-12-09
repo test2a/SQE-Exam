@@ -1,7 +1,7 @@
 {
-  "bankVersion": "e2e1aa6986c6",
-  "generatedAt": "2026-12-09T08:17:50.173Z",
-  "lastVerifiedAt": "2026-12-09T08:17:50.173Z",
+  "bankVersion": "08b4b1ca0b46",
+  "generatedAt": "2026-12-09T10:03:59.945Z",
+  "lastVerifiedAt": "2026-12-09T10:03:59.945Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -1743,13 +1743,14 @@
       "createdAt": "2026-12-09T05:59:01.000Z",
       "verifiedAt": "2026-12-09T08:17:50.132Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-156",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-149"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T07:57:00.000Z",
+        "lawCheckedAt": "2026-12-09T09:40:39.000Z",
         "disputesResolved": 0
       }
     },
@@ -1808,13 +1809,224 @@
       "createdAt": "2026-12-09T05:59:01.000Z",
       "verifiedAt": "2026-12-09T08:17:50.157Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-156",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-149"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T07:57:00.000Z",
+        "lawCheckedAt": "2026-12-09T09:40:39.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0006",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "service-and-jurisdiction"
+      ],
+      "stem": "Your firm acts for a catering company which has issued a claim against a former client for unpaid invoices. The court issued the claim form on 3 August 2026. The defendant has instructed no solicitor and has given no address at which he may be served, so on Wednesday 2 December 2026 your firm posts the claim form and particulars of claim by first class post to his last known address. They arrive on Friday 4 December 2026. The supervising partner asks whether the claim has been served in time, given that the four-month period for serving the claim form has now expired. What is the best answer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Service is invalid, because the claim form was not deemed served until 4 December 2026, which is after the four-month period for service expired on 3 December 2026."
+        },
+        {
+          "key": "B",
+          "text": "Service is valid, because posting the claim form on 2 December 2026 completed the required step within the four-month period, and the claim form is deemed served on 4 December 2026."
+        },
+        {
+          "key": "C",
+          "text": "Service is valid only if the defendant received the claim form before 3 December 2026, because service takes effect on receipt rather than on a deemed date."
+        },
+        {
+          "key": "D",
+          "text": "Service is invalid, because first class post may be used only for documents other than a claim form, which must be served personally or by a method the court has authorised."
+        },
+        {
+          "key": "E",
+          "text": "Service is valid, but the four-month period runs from deemed service rather than from issue, so the claimant in fact had until 4 April 2027 to serve the claim form."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "CPR Part 6 permits a claim form to be served by first class post (r 6.3) and provides that a claim form served within the jurisdiction is deemed to be served on the second business day after completion of the relevant step under r 7.5(1). Rule 7.5(1) requires the claimant to complete that step before midnight on the calendar day four months after the date of issue, which here is 3 December 2026; it does not require the claim form to be deemed served, or to arrive, by that date. Posting on Wednesday 2 December 2026 completed the step in time. The first business day after posting was Thursday 3 December and the second was Friday 4 December, so the claim form is deemed served on 4 December 2026. Option A is the closest distractor because a deemed service date after the deadline looks fatal, but the rule fixes the deadline by reference to the step, not by reference to the deemed date. Actual receipt is irrelevant to deemed service, and the period runs from issue, not from service.",
+      "whyWrong": {
+        "A": "Rule 7.5(1) sets the deadline by reference to completion of the step required for the chosen method of service, not by reference to the date of deemed service, so a deemed service date of 4 December does not make posting on 2 December late.",
+        "C": "Deemed service under Part 6 operates whether or not the claim form actually reaches the defendant; receipt affects when the defendant learns of the claim, not whether service was effected in time.",
+        "D": "First class post is an expressly permitted method of serving a claim form under CPR r 6.3(1)(b); personal service and court-authorised methods are alternatives, not the only permitted routes.",
+        "E": "The four months run from the date the claim form was issued, not from deemed service; reading the period from 4 December 2026 would extend the deadline to 4 April 2027, which the rule does not permit."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "CPR Part 6, Section II (methods of service and deemed service of the claim form)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06"
+        },
+        {
+          "type": "regulation",
+          "cite": "CPR r 7.5(1) (period for serving the claim form)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Dispute Resolution — service and jurisdiction: methods of service and deemed service of the claim form (CPR Part 6; r 7.5)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-30",
+      "createdAt": "2026-12-09T07:35:00.000Z",
+      "verifiedAt": "2026-12-09T10:03:59.814Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-158",
+          "agent:bharatcode/glm-5.3-flash:verifier-157"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T08:47:39.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0007",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "disclosure-and-evidence"
+      ],
+      "stem": "Your firm acts for a joinery company defending a claim brought by a hotel operator in the County Court. The hotel alleges that the staircase your client installed is unsafe and claims the cost of remedial works and lost bookings. At the first case management conference the court directed standard disclosure. The client's operations director asks what the company must put on its list of documents. He accepts that an internal email from the site foreman, recording that the fixings used were weaker than the specification required, would help the hotel, and he asks whether the email may be left out because it is an internal document written in confidence. What is the best advice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only the documents on which the company relies, because disclosure is confined to the issues that the company itself has raised in its defence."
+        },
+        {
+          "key": "B",
+          "text": "Every document about the staircase that the company holds, because standard disclosure requires disclosure of all documents within its control."
+        },
+        {
+          "key": "C",
+          "text": "The documents the company relies on and those that damage its own case, but the foreman's email may be withheld because it was written in confidence."
+        },
+        {
+          "key": "D",
+          "text": "The documents the company relies on, those that adversely affect either party's case, and those that support the hotel's case, including the foreman's email."
+        },
+        {
+          "key": "E",
+          "text": "The documents the company relies on and those that the hotel has asked for, because a party need not disclose a document its opponent has not requested."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "CPR r 31.6 defines standard disclosure: the documents on which a party relies, the documents which adversely affect its own case, adversely affect another party's case or support another party's case, and documents required by a relevant practice direction. Rule 31.7 requires a reasonable search for documents falling within r 31.6(b) or (c), and r 31.8 limits the duty to documents in the party's control, meaning physical possession, a right to possession or a right to inspect or take copies. The foreman's email records that weaker fixings were used, so it both adversely affects the company's own case and supports the hotel's case; it must be identified in the list even though the company would rather not disclose it. Confidentiality is not a ground for withholding a document: inspection may be withheld only where there is a right or duty to do so, such as legal professional privilege (r 31.3(1)(b), with the claim recorded under r 31.19 and r 31.10(4)(a)), and an internal operational email about the works is not privileged. The hotel's right to inspect the disclosed email is a separate matter governed by r 31.3.",
+      "whyWrong": {
+        "A": "Standard disclosure is not limited to the issues the disclosing party has raised; r 31.6 requires a party to disclose documents that adversely affect another party's case and documents that support another party's case.",
+        "B": "The duty is limited to the categories in r 31.6 and to documents in the party's control after a reasonable search under r 31.7; it is not a duty to disclose every document about the subject matter of the claim.",
+        "C": "Confidence is not a ground for withholding disclosure or inspection, and this email is not covered by legal professional privilege; because it harms the company's case and supports the hotel's, it must be disclosed.",
+        "E": "A party must disclose the categories in r 31.6 whether or not the opponent has asked for them; disclosure is not a response to a request, although a party may later apply for specific disclosure under r 31.12."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "CPR rr 31.3, 31.6, 31.7, 31.8, 31.10 and 31.19 (standard disclosure, reasonable search, control and withholding)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part31"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Dispute Resolution — disclosure and evidence: standard disclosure under CPR Part 31",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-30",
+      "createdAt": "2026-12-09T07:38:00.000Z",
+      "verifiedAt": "2026-12-09T10:03:59.843Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-158",
+          "agent:bharatcode/glm-5.3-flash:verifier-157"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T08:47:39.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0008",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "adr-and-mediation"
+      ],
+      "stem": "Your firm acts for a facilities company which claimed against a former supplier over a failed air-conditioning installation. Before proceedings were issued, the supplier's solicitors twice offered to refer the dispute to mediation at the supplier's expense. Your client refused both offers, saying that its case was strong and that it wanted a judgment it could enforce. The claim has now succeeded at trial, although the judge awarded less than the client had claimed, and the supplier argues that the client should be deprived of its costs because of the refusal. The client asks about its exposure. What is the best advice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court may deprive the client of some or all of its costs, or order it to pay the supplier's costs, if the refusal was unreasonable; the strength of the case is relevant but not decisive."
+        },
+        {
+          "key": "B",
+          "text": "The client's costs are secure because costs follow the event, and a refusal to mediate can affect costs only where the court had already ordered the parties to mediate."
+        },
+        {
+          "key": "C",
+          "text": "The refusal can affect costs only if the supplier proves that a mediation would in fact have settled the claim, because otherwise the refusal has caused no loss."
+        },
+        {
+          "key": "D",
+          "text": "The court must order the client to pay the supplier's costs on the indemnity basis, because refusing a reasonable offer to mediate is a breach of the overriding objective."
+        },
+        {
+          "key": "E",
+          "text": "The court cannot take the refusal into account at all, because a party cannot be compelled to mediate and any pressure to do so obstructs its right of access to a court."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The court has a discretion over costs, and Halsey v Milton Keynes General NHS Trust establishes that a successful party may be deprived of some or all of its costs, or ordered to pay the other side's costs, where it unreasonably refused to agree to ADR. The burden lies on the unsuccessful party to show that the refusal was unreasonable, because such an order is an exception to the general rule that costs follow the event (Halsey at [13]), and the court's assessment of conduct extends to conduct before as well as during the proceedings (Halsey at [12]). The relevant factors include the nature of the dispute, the merits, other settlement attempts, the cost of mediation, any delay and whether mediation had a reasonable prospect of success (Halsey at [16]); a party's belief in a strong case is relevant but no single factor is decisive (Halsey at [18] to [19]). Here the supplier offered to bear the cost of mediation in a commercial dispute that was plainly suitable for it, and the client refused because it wanted judgment, so it faces a real risk of a costs sanction, although the outcome remains discretionary. CPR r 1.4(2)(e) now includes ordering or encouraging the parties to use ADR among the court's active case management powers, and Churchill v Merthyr Tydfil County Borough Council confirms that the court may lawfully order parties to engage in it, although the doubt expressed in Halsey at [9] to [10] about compulsion was held in Churchill to be obiter and is not followed.",
+      "whyWrong": {
+        "B": "Costs follow the event only as the general rule, and Halsey shows that a refusal to mediate can be sanctioned without any court order, because the sanction addresses the party's conduct rather than disobedience to a direction.",
+        "C": "Halsey treats whether ADR had a reasonable prospect of success as one factor among several, and the supplier does not have to prove that mediation would have settled the claim; the court does not investigate why a mediation would have failed.",
+        "D": "A costs sanction for refusing mediation is discretionary, not mandatory, and an order on the indemnity basis is reserved for conduct outside the ordinary run of litigation; Halsey speaks of depriving a successful party of costs or ordering it to pay the other side's costs.",
+        "E": "The court may encourage and, since Churchill v Merthyr Tydfil County Borough Council, may order parties to engage in ADR under CPR r 1.4(2)(e); a refusal of a reasonable offer can therefore be taken into account when the court exercises its costs discretion."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "CPR r 1.4(2)(e) (active case management: ordering or encouraging ADR)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part01"
+        },
+        {
+          "type": "case",
+          "cite": "Halsey v Milton Keynes General NHS Trust [2004] EWCA Civ 576, [2004] 1 WLR 3002",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/576"
+        },
+        {
+          "type": "case",
+          "cite": "Churchill v Merthyr Tydfil County Borough Council [2023] EWCA Civ 1416",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/1416"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Dispute Resolution — alternative dispute resolution and mediation: the court's encouragement of ADR and the costs consequences of refusing to mediate (CPR r 1.4; Halsey)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-30",
+      "createdAt": "2026-12-09T07:41:00.000Z",
+      "verifiedAt": "2026-12-09T10:03:59.858Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-158",
+          "agent:bharatcode/glm-5.3-flash:verifier-157"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T08:47:39.000Z",
         "disputesResolved": 0
       }
     },
@@ -2103,6 +2315,231 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-09T05:29:26.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-services-0005",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-services",
+      "topics": [
+        "sra-standards-and-regulations"
+      ],
+      "stem": "A solicitor is acting for a company in a claim for payment under a supply contract, listed for trial next month. The client's managing director sends her a letter which, he says, proves the company chased the debt in time. Comparing it with her own file copy, the solicitor sees that the date of the letter has been altered from the previous year to the current one. She tells the managing director she cannot rely on it. He replies that she is paid to act in the company's best interests and insists that the letter is included in the trial bundle. What is the best statement of the solicitor's position under the SRA Principles?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Principle 7 requires the solicitor to act in the best interests of each client, so she must include the letter in the trial bundle and leave the tribunal to assess its reliability."
+        },
+        {
+          "key": "B",
+          "text": "Principle 3 requires the solicitor to act with independence, so she must cease to act and return the papers, after which she has no further obligations in the matter."
+        },
+        {
+          "key": "C",
+          "text": "The solicitor must not rely on the altered letter, because upholding the rule of law and the proper administration of justice, and acting with honesty, take precedence over the client's interests where the Principles conflict."
+        },
+        {
+          "key": "D",
+          "text": "Principle 2 is engaged only if the alteration becomes public, so the solicitor may keep the letter on file provided she does not refer to it in court."
+        },
+        {
+          "key": "E",
+          "text": "The Principles apply only to what a solicitor does in court, so nothing done while preparing the case in the office can breach them."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "The SRA Principles require a solicitor to act in a way that upholds the constitutional principle of the rule of law and the proper administration of justice (Principle 1) and with honesty (Principle 4), while Principle 7 requires acting in the best interests of each client. The introduction to the Principles resolves a conflict between them: those which safeguard the wider public interest, such as the rule of law and public confidence in a trustworthy solicitors' profession, take precedence over an individual client's interests, and the client should be informed where the duty to the court outweighs the duty to them. The solicitor knows from her own file copy that the letter's date has been altered. Putting it forward, or knowingly allowing the client to put it forward, would mislead the trial court: paragraph 1.4 of the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs prohibits misleading the court by a solicitor's own acts or omissions or allowing or being complicit in the acts or omissions of others, including the client, and paragraph 2.1 prohibits misusing or tampering with evidence. She must therefore refuse to rely on the letter, as option C states, whatever the client insists. The close distractor is A: Principle 7 is genuinely engaged, but it is expressly subordinate to the public interest principles when they conflict, so acting in the client's best interests cannot justify presenting a document known to be false.",
+      "whyWrong": {
+        "A": "Principle 7 is engaged, but the introduction to the Principles provides that where the Principles conflict, those which safeguard the wider public interest, such as the rule of law, take precedence over an individual client's interests, so best interests cannot require presenting a document the solicitor knows to be altered.",
+        "B": "Principle 3 (independence) is not the operative principle here, and ceasing to act would not cure the position: the duties not to mislead the court and not to tamper with evidence would still be breached if the altered letter were put forward, and withdrawal does not make earlier or continued involvement compliant.",
+        "D": "The breach does not wait for publicity. Presenting the altered letter, or knowingly allowing it into the trial bundle, would itself be misleading conduct and a misuse of evidence whether or not anyone outside the firm ever learns of the alteration.",
+        "E": "The Principles and the Code apply to conduct relating to practice wherever it happens; the Code of Conduct states that conduct does not need to take place in a workplace in order to relate to practice, and preparing a trial bundle is core practice."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Principles, Principle 1, Principle 4 and Principle 7 and the Introduction (current version in effect from 11 April 2025)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/principles/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, paras 1.4 and 2.1 (current version in effect from 11 April 2025)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Legal Services — SRA Standards and Regulations framework (SRA Principles and the hierarchy where Principles conflict)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-31",
+      "createdAt": "2026-12-09T06:12:00.000Z",
+      "verifiedAt": "2026-12-09T10:03:59.874Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T09:28:27.413Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-services-0006",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-services",
+      "topics": [
+        "complaints-and-remedies"
+      ],
+      "stem": "A client instructed a firm in October 2025 to obtain probate and administer her mother's estate. The administration has been slow and the firm's bill includes charges she says were never explained to her. She complained to the firm in January 2026. On 3 March 2026 the firm sent her a final written response rejecting the complaint. The letter prominently stated that the Legal Ombudsman was available if she remained dissatisfied, gave the Legal Ombudsman's full contact details, and warned that any complaint must be referred to the Legal Ombudsman within six months of the date of the written response. In June 2026 she has done nothing further and asks what she should do. What is the best advice about referring her complaint to the Legal Ombudsman?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She must first ask the SRA to review the firm's decision about the charges, because only the SRA can decide complaints about solicitors' bills."
+        },
+        {
+          "key": "B",
+          "text": "She can refer the complaint at any time within six years of the acts or omissions she complains of, so there is no urgency."
+        },
+        {
+          "key": "C",
+          "text": "The Legal Ombudsman cannot investigate the complaint, because disputes about the amount of a firm's charges can be decided only by a court."
+        },
+        {
+          "key": "D",
+          "text": "She needed to refer the complaint within eight weeks of the firm's final written response, and that period has passed, so the complaint can no longer be accepted."
+        },
+        {
+          "key": "E",
+          "text": "She should refer the complaint now, and in any event ordinarily within six months of the firm's final written response, that is by 3 September 2026."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "The Legal Ombudsman's scheme rules, in force since 1 April 2023, set the time limits for referring a complaint. Rule 4.4 applies a six-month limit from the authorised person's written response, but only if that response prominently included an explanation that the Legal Ombudsman was available if the complainant remained dissatisfied, the Legal Ombudsman's full contact details, and a warning that the complaint must be referred to the Legal Ombudsman within six months of the date of the response. Rule 4.5 ordinarily requires referral no later than one year from the act or omission complained about, or one year from when the complainant should reasonably have known there was cause for complaint. The firm's letter of 3 March 2026 contained all three elements prominently, so the six-month limit applies and runs to 3 September 2026. The one-year limits expire later: she knew of the cause for complaint when she complained in January 2026, giving a limit of January 2027, and the delay she complains of was a continuing omission up to the final response, so the six-month limit is the one that bites. In June 2026 she is still in time but should refer promptly; after the limit expires the complaint is ordinarily refused unless rule 4.7 makes an extension fair and reasonable in exceptional circumstances. Option A is the closest distractor: the SRA regulates the conduct of solicitors and firms but does not adjudicate individual service or costs complaints, so no SRA review is a precondition to the Legal Ombudsman's investigation; paragraph 8.4 of the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs merely obliges firms to tell clients about their right to complain to the Legal Ombudsman.",
+      "whyWrong": {
+        "A": "The SRA regulates solicitors' and firms' conduct and discipline; it does not adjudicate individual service or costs complaints, and nothing in the scheme rules makes an SRA review a precondition to the Legal Ombudsman's investigation.",
+        "B": "Six years from the act or omission was the time limit for complaints referred before 1 April 2023; complaints referred after that date are subject to the one-year rule in rule 4.5 and the six-month rule in rule 4.4, so in her case time was running short.",
+        "C": "The Legal Ombudsman's jurisdiction covers poor service, including complaints about charges and costs; a dispute about the amount of a bill is not reserved to the courts, and the ombudsman decides what is fair and reasonable in all the circumstances of the case.",
+        "D": "Eight weeks is the period after which a complainant may refer an unresolved complaint under rule 4.2(a); it is not a deadline for referral, and the real deadlines, six months from the final response and one year from the act, omission or knowledge, had not passed."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "Legal Ombudsman, Guidance: Scheme Rules (rules 4.2(a), 4.4, 4.5 and 4.7, current edition)",
+          "url": "https://www.legalombudsman.org.uk/for-legal-service-providers/learning-resources/guidance-scheme-rules/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, para 8.4 (current version in effect from 11 April 2025)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Legal Services — complaints and redress (SRA Code paras 8.2-8.5; Legal Ombudsman Scheme Rules 4.4, 4.5 and 4.7)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-31",
+      "createdAt": "2026-12-09T06:13:00.000Z",
+      "verifiedAt": "2026-12-09T10:03:59.890Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T09:28:27.413Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-services-0007",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-services",
+      "topics": [
+        "undertakings-and-third-parties"
+      ],
+      "stem": "A solicitor acts for a claimant in a professional negligence action. To secure an adjournment of a hearing, she sends an email to the defendant's solicitors stating that 'our client will pay your client's costs of the adjourned hearing within 14 days'. The defendant's solicitors rely on that statement and the hearing is adjourned. The email was sent from her firm's address and signed with her own name. The claimant then refuses to pay and instructs the solicitor to write confirming that the promise was made on the claimant's behalf alone and that the firm takes no responsibility for it. What is the best statement of the solicitor's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claimant's instruction is effective: an undertaking given on behalf of a client is the client's undertaking, so the solicitor has done nothing she needs to correct and the firm may send the confirmation."
+        },
+        {
+          "key": "B",
+          "text": "The solicitor must ensure the costs are paid: her undertaking is personal to her under paragraph 1.3 of the Code of Conduct, and the claimant's refusal to pay does not release her from performing it."
+        },
+        {
+          "key": "C",
+          "text": "The email created no binding obligation, because an undertaking is effective only if it is given in a signed letter on the firm's letterhead and expressly uses the word 'undertake'."
+        },
+        {
+          "key": "D",
+          "text": "The solicitor's only duty is to report the claimant's refusal to the SRA; once she has reported it she has no further obligation in respect of the promise she gave."
+        },
+        {
+          "key": "E",
+          "text": "The obligation is owed by the firm alone, because undertakings are governed only by the Code of Conduct for Firms, so the solicitor herself commits no breach of the Code of Conduct for Solicitors."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "An undertaking is defined in the SRA glossary as a statement, given orally or in writing, whether or not it includes the word 'undertake' or 'undertaking', to someone who reasonably places reliance on it, that you or a third party will do something or cause something to be done, or refrain from doing something. Paragraph 1.3 of the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs requires the solicitor to perform all undertakings given by her, within an agreed timescale or, if none is agreed, within a reasonable amount of time, and paragraph 1.3 of the SRA Code of Conduct for Firms imposes the same duty on the firm. Her email statement that the client would pay within 14 days was sent in the course of practice from the firm's address over her own name, and the defendant's solicitors reasonably relied on it in agreeing to the adjournment. It is therefore an undertaking given by her: an undertaking that a third party, here the client, will do something is still the solicitor's undertaking. The obligation is personal to her and to the firm, and the claimant's later refusal neither releases her nor converts the promise into a client-only commitment, so she must see that the costs are paid, if necessary by satisfying the obligation herself. SRA guidance confirms that breach of an undertaking gives rise to a breach of professional conduct and could result in disciplinary action against the solicitor, the firm, its members and/or directors, and that undertakings given by solicitors can be enforced through the court's supervisory jurisdiction because solicitors are officers of the court (s 50 of the Solicitors Act 1974; Harcus Sinclair LLP and another v Your Lawyers Ltd [2021] UKSC 32). Option E is the close distractor: the Code of Conduct for Solicitors applies to the solicitor individually and she is personally accountable for compliance with it.",
+      "whyWrong": {
+        "A": "Under the glossary definition an undertaking includes a statement that a third party will do something; given by a solicitor in the course of practice it is an undertaking given by her, so paragraph 1.3 binds her whatever the client later instructs, and sending the confirmation would compound the breach.",
+        "C": "An undertaking may be given orally or in writing and need not use the word 'undertake'; the definition turns on whether someone reasonably places reliance on the statement, not on its form, signature or letterhead.",
+        "D": "Reporting the client's refusal does not discharge paragraph 1.3: the duty to perform the undertaking continues until it is performed or released by the person to whom it was given, and a report to the SRA is no substitute for performance.",
+        "E": "The Code of Conduct for Solicitors applies to solicitors, RELs, RFLs and RSLs personally, its paragraph 1.3 uses 'you', and the solicitor is personally accountable for compliance with it, so an undertaking she gave engages her own obligations as well as the firm's."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, para 1.3 (current version in effect from 11 April 2025)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Firms, para 1.3 (current version in effect from 11 April 2025)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA Standards and Regulations Glossary, definition of 'undertaking'",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA guidance, Undertakings given by, or on behalf of, incorporated practices (published 9 August 2022)",
+          "url": "https://www.sra.org.uk/solicitors/guidance/undertakings-behalf-incorporated-practices/"
+        },
+        {
+          "type": "case",
+          "cite": "Harcus Sinclair LLP and another v Your Lawyers Ltd [2021] UKSC 32",
+          "url": "https://supremecourt.uk/uploads/uksc_2019_0098_judgment_13929e187b.pdf"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Legal Services — undertakings and dealing with third parties (Code of Conduct for Solicitors para 1.3; Code of Conduct for Firms para 1.3)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-31",
+      "createdAt": "2026-12-09T06:14:00.000Z",
+      "verifiedAt": "2026-12-09T10:03:59.906Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T09:28:27.413Z",
         "disputesResolved": 0
       }
     },
@@ -4129,6 +4566,81 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-09T05:35:42.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-land-law-0009",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "trusts-of-land-tolata"
+      ],
+      "stem": "A man and a woman, who were never married, bought a house together four years ago as joint legal owners and made equal contributions to the purchase price and to the instalments of a repayment mortgage. On separation the man moved out. The woman continues to live in the house with the couple's five-year-old daughter. The man wants to realise his half share now and has consulted solicitors about applying to the court under the Trusts of Land and Appointment of Trustees Act 1996 for an order that the house be sold. The woman says she will not agree to a sale while their daughter needs a home. Which statement best describes the man's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court has no choice but to order an immediate sale, because he is entitled to half the beneficial interest and the woman's consent is not required."
+        },
+        {
+          "key": "B",
+          "text": "The welfare of the daughter is the paramount consideration, so the court can order a sale only if the daughter would otherwise be left without a home."
+        },
+        {
+          "key": "C",
+          "text": "The court cannot order sale while the daughter occupies the house as her home, and must defer any application until she reaches the age of 18."
+        },
+        {
+          "key": "D",
+          "text": "The interests of the mortgage lender are irrelevant, because the application is made between the two beneficial co-owners and the lender is not a party to the trust dispute."
+        },
+        {
+          "key": "E",
+          "text": "He may apply to the court, which has a discretion whether to order sale, weighing the parties' intentions on purchase, the purpose of the trust, the daughter's welfare and the lender's interests."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Under Trusts of Land and Appointment of Trustees Act 1996, s 1(1)(a), the house, which consists of land, is held on a trust of land, whatever description of trust it is. Section 14(1) allows any person who is a trustee of land or has an interest in property subject to a trust of land to apply to the court for an order; the man is both a trustee of the legal estate and a beneficial co-owner, so he has standing. Section 14(2) then allows the court to make any order relating to the exercise by the trustees of their functions, including an order for sale, as the court thinks fit, so the order is discretionary. Section 15(1) requires the court to have regard to the intentions of the persons who created the trust, the purposes for which the property is held, the welfare of any minor who occupies or might reasonably be expected to occupy the land as his home, and the interests of any secured creditor of any beneficiary; s 15(3) adds the circumstances and wishes of the adult beneficiaries. Applying that, E correctly states both the right to apply and the discretionary, factor-based decision. The closest distractor is A: an equal beneficial interest gives standing but does not compel an immediate sale, since s 15(1) factors, notably the daughter's welfare and the lender's position, must be weighed.",
+      "whyWrong": {
+        "A": "An order under TOLATA 1996 s 14(2) is made as the court thinks fit; an equal beneficial interest gives standing to apply but does not compel sale, and the s 15(1) factors, including the child's welfare and the secured creditor, must be considered.",
+        "B": "Section 15(1)(c) makes the welfare of a minor occupying the land one of several matters the court must consider; it is not a paramount consideration and there is no rule limiting an order for sale to cases where the child would otherwise be homeless.",
+        "C": "TOLATA 1996 contains no moratorium preventing an order for sale while a minor occupies the property; the daughter's welfare is a s 15(1)(c) factor to be weighed, not a bar to the court's jurisdiction or to an order.",
+        "D": "Section 15(1)(d) requires the court to have regard to the interests of any secured creditor of any beneficiary, so the mortgage lender's interests are a mandatory consideration even though the application is between the co-owners."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Trusts of Land and Appointment of Trustees Act 1996, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/1996/47/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Trusts of Land and Appointment of Trustees Act 1996, s 14",
+          "url": "https://www.legislation.gov.uk/ukpga/1996/47/section/14"
+        },
+        {
+          "type": "statute",
+          "cite": "Trusts of Land and Appointment of Trustees Act 1996, s 15",
+          "url": "https://www.legislation.gov.uk/ukpga/1996/47/section/15"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Land Law — trusts of land and TOLATA 1996 (ss 1, 14 and 15)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-29",
+      "createdAt": "2026-12-09T06:09:20.000Z",
+      "verifiedAt": "2026-12-09T10:03:59.922Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T09:28:27.413Z",
         "disputesResolved": 0
       }
     },
@@ -6315,13 +6827,110 @@
       "createdAt": "2026-12-09T06:09:20.000Z",
       "verifiedAt": "2026-12-09T08:17:50.173Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-156",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-149"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T07:57:00.000Z",
+        "lawCheckedAt": "2026-12-09T09:40:39.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0008",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "inheritance-tax-lifetime-and-death"
+      ],
+      "stem": "A man died in January 2027. After payment of his debts and funeral expenses his estate is worth £760,000, consisting of bank deposits and quoted shares. He and his wife, both of whom were born in England and always lived there, made no gifts in the seven years before his death, and the estate includes no pension death benefits. By his will he left £40,000 absolutely to an old friend and the whole of the remainder, £720,000, absolutely to his wife, who survives him. How much inheritance tax is payable on his death estate for the 2026/27 tax year?",
+      "options": [
+        {
+          "key": "A",
+          "text": "£304,000, being 40 per cent of the whole estate of £760,000, no exemption applying."
+        },
+        {
+          "key": "B",
+          "text": "£174,000, being 40 per cent of £435,000 after deducting the £325,000 nil rate band from the estate."
+        },
+        {
+          "key": "C",
+          "text": "Nothing: the wife's residue is exempt under s 18 and the friend's £40,000 is covered by the £325,000 nil rate band."
+        },
+        {
+          "key": "D",
+          "text": "£16,000, being 40 per cent of the £40,000 legacy to the friend, the residue being exempt."
+        },
+        {
+          "key": "E",
+          "text": "£8,000, being 20 per cent of the £40,000 legacy to the friend under the lifetime rate."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 4(1) of the Inheritance Tax Act 1984 charges tax on death as if the deceased immediately before death had made a transfer of value equal to the value of his estate, and s 1 charges inheritance tax on the value transferred by a chargeable transfer. Section 18(1) exempts property which becomes comprised in the estate of the surviving spouse, so the £720,000 residue passing absolutely to the wife is wholly exempt; both spouses were long-term UK residents, so the cap in s 18(2) does not apply. The only chargeable element is the £40,000 legacy to the friend. Under s 7(1) and s 7(3) the rates are those in the Schedule 1 table: nil per cent on the first £325,000 and 40 per cent above it. The nil rate band maximum is £325,000 for 2026/27, frozen by s 86 of FA 2021 and extended by Finance Act 2026, s 72. Working: 40 per cent of £760,000 would be £304,000, but only £40,000 is chargeable; £40,000 is below the £325,000 band, so the tax on it is 40 per cent of £0, which is £0. Total inheritance tax for 2026/27: £nil. The other figures all fail for one reason: 40 per cent of £760,000 is £304,000, which ignores both the exemption and the band; 40 per cent of £435,000 is £174,000, which overlooks the exempt residue; 40 per cent of £40,000 is £16,000, which forgets the band; and 20 per cent of £40,000 is £8,000, wrongly using the lifetime rate equal to half the death rate under s 7(2), which applies to chargeable transfers before death and not to the s 4 charge on death. The unused £285,000 of band (£325,000 less £40,000) is transferable to the wife on a claim under s 8A on her later death. No lifetime transfers fall to be aggregated because none were made in the seven years before death, and the residence nil rate band is not engaged because nothing passes to a direct descendant.",
+      "whyWrong": {
+        "A": "£304,000 comes from taxing the whole £760,000 at 40 per cent (0.40 x £760,000); it ignores both the s 18 spouse exemption on the £720,000 residue and the £325,000 nil rate band for 2026/27.",
+        "B": "£174,000 comes from 40 per cent of £435,000 (£760,000 less £325,000); it applies the nil rate band but overlooks that the £720,000 residue to the wife is exempt under s 18, leaving only £40,000 chargeable.",
+        "D": "£16,000 comes from 40 per cent of the £40,000 legacy (0.40 x £40,000) and forgets that the £325,000 nil rate band for 2026/27 absorbs that legacy before any 40 per cent charge arises.",
+        "E": "£8,000 comes from applying 20 per cent, the lifetime rate equal to half the death rate under s 7(2), to the £40,000; that halving applies to chargeable transfers made before death, not to the death charge under s 4."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, s 4(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/4"
+        },
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, s 18(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/18"
+        },
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, s 7 and Schedule 1 (table of rates)",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/schedule/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, s 8A (transfer of unused nil-rate band)",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/8A"
+        },
+        {
+          "type": "statute",
+          "cite": "Finance Act 2026, s 72 (extension of nil rate band freeze to 2030-31)",
+          "url": "https://www.legislation.gov.uk/ukpga/2026/11/section/72"
+        },
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, How Inheritance Tax works: thresholds, rules and allowances (standard rate 40 per cent, £325,000 threshold)",
+          "url": "https://www.gov.uk/inheritance-tax/rates-and-thresholds"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Wills and the Administration of Estates — inheritance tax on lifetime transfers and death (charge on death, nil rate band, spouse exemption)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-29",
+      "createdAt": "2026-12-09T06:09:20.000Z",
+      "verifiedAt": "2026-12-09T10:03:59.945Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-156",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T09:40:39.000Z",
         "disputesResolved": 0
       }
     }
