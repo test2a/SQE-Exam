@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-legal-services-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E from the stem before reading the key. Opened the Legal Ombudsman Scheme Rules (1 April 2023 edition, expressed to apply to complaints referred from 1 April 2023) as a PDF through the r.jina.ai proxy: r 4.1 (must first use the firm's procedure), r 4.2(a) (may refer if unresolved within eight weeks), r 4.4(a) (the six-month limit applies only if the written response prominently contained the LeO explanation, full contact details and a six-month warning), r 4.4(b) ('must ordinarily refer ... within six months of the date of that written response'), r 4.5 (ordinarily one year from the act/omission, or one year from when the complainant should reasonably have known), r 4.7 (extension where fair and reasonable). The stem's letter of 3 March 2026 contained all three 4.4(a) elements prominently, so r 4.4(b) applies: 3 March 2026 plus six months is 3 September 2026. The one-year limbs run later (the delay was a continuing omission up to 3 March 2026, and she knew of the cause for complaint by January 2026, so not before January 2027), which makes r 4.4 the operative limit; in June 2026 she is in time. Opened the LeO 'Guidance: Scheme Rules' page, which quotes the same rules of 4.2(a), 4.4 and 4.5, and SRA Code of Conduct for Solicitors para 8.4 (after eight weeks or a final response, inform the client in writing of the LeO right, the time frame and contact details); the reasoning describes para 8.4 accurately. A fails: the SRA regulates conduct and does not adjudicate individual service or costs complaints, and no SRA review is a precondition to the ombudsman's investigation. B fails: six years was the limit under the pre-1 April 2023 rules. C fails: the ombudsman's remedies expressly include a direction 'to limit fees to a specified amount' (r 5.38(h)), with refund, remission or waiver (r 5.40), and r 5.7(e)-(g) only permit dismissal where a court or a costs assessment has already dealt with, or is dealing with, the same issue; costs disputes are not reserved to the courts. D fails: eight weeks is the earliest point at which an unresolved complaint may be referred under r 4.2(a), not a deadline, and the real limits had not passed. Nothing after lawAsOf (2026-12-03) changes the answer. Topic complaints-and-remedies exists in data/taxonomy.json (2026.09). Only E is defensible.",
+  "citations": [
+    "https://www.legalombudsman.org.uk/media/oughytel/scheme-rules-april-23-final.pdf",
+    "https://www.legalombudsman.org.uk/for-legal-service-providers/learning-resources/guidance-scheme-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-09T10:33:16.000Z"
+}

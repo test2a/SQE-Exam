@@ -1,7 +1,7 @@
 {
-  "bankVersion": "08b4b1ca0b46",
-  "generatedAt": "2026-12-09T10:03:59.945Z",
-  "lastVerifiedAt": "2026-12-09T10:03:59.945Z",
+  "bankVersion": "83e1722c08e6",
+  "generatedAt": "2026-12-09T11:13:36.827Z",
+  "lastVerifiedAt": "2026-12-09T11:13:36.822Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -1474,6 +1474,81 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-contract-0008",
+      "revision": 2,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "consideration-and-estoppel"
+      ],
+      "stem": "Your firm acts for a builder who owes a supplier 10,000 pounds for materials. The supplier agreed in writing to accept 6,000 pounds payable in monthly instalments of 1,000 pounds in full and final settlement of the debt, and the builder paid the first two instalments, which the supplier accepted. The builder would have been unable to keep trading if the supplier had pressed for the full amount, and he paid the instalments on the faith of the agreement. The supplier has now written demanding the remaining 8,000 pounds and threatening proceedings. The builder asks whether he can be made to pay. Which statement best describes the builder's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The written agreement is a binding variation of the contract, because the builder's payment of part of the debt and the supplier's acceptance of it provide good consideration for the promise to accept 6,000 pounds in full settlement."
+        },
+        {
+          "key": "B",
+          "text": "The builder can bring proceedings to enforce the supplier's promise and require the supplier to accept 6,000 pounds in full satisfaction, using promissory estoppel as a sword to extinguish the balance."
+        },
+        {
+          "key": "C",
+          "text": "Because there is no consideration for the supplier's promise, the builder has no defence of any kind and must pay the balance in full."
+        },
+        {
+          "key": "D",
+          "text": "Part payment of an existing debt is not consideration for the supplier's promise, but the builder may rely on promissory estoppel to defend a claim for the balance; the estoppel bars enforcement for so long as it would be inequitable, and suspends the debt rather than extinguishing it."
+        },
+        {
+          "key": "E",
+          "text": "The builder can reclaim the two instalments of 2,000 pounds as money paid on a failure of consideration, because an agreement to accept a lesser sum is void at common law."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "At common law, payment of a lesser sum cannot be satisfaction for a greater liquidated debt: that is the rule in Pinnel's case, as explained by the House of Lords in Foakes v Beer (1884) 9 App Cas 605, where payment of part of the judgment debt was held not to be consideration for the creditor's promise to forgo interest. The Court of Appeal restated the rule in Collier v P and M J Wright (Holdings) Ltd [2007] EWCA Civ 1329 at paragraph 23: an agreement to pay part of an existing debt is not sufficient to constitute consideration in law. The builder's instalments therefore bought him no new contract, and option A fails. Equity answers differently. In Central London Property Trust Ltd v High Trees House Ltd [1947] KB 130, Denning J held that a promise intended to create legal relations, known to be relied on and in fact relied on, prevents the promisor from acting inconsistently with it: the courts have not given a cause of action on such a promise, but they refuse to allow the promisor to go back on it. Here the supplier made a clear written promise, the builder paid on the faith of it and the supplier accepted those payments, so it would be inequitable for the supplier to insist on the balance: per D and C Builders v Rees, as quoted in Collier at paragraph 33, where there is a true accord and the debtor pays the lesser sum on that accord, the creditor may not afterwards insist on the balance. The estoppel operates as a shield for the builder, not as a sword. Its effect is suspensory: Collier at paragraph 37 states that the effect of promissory estoppel is usually suspensory only, and in High Trees itself the reduction bound the landlord only while the wartime conditions which gave rise to it continued, so once those conditions passed the full rent again became payable. The figures are these: the original debt was 10,000 pounds; two instalments of 1,000 pounds have been paid, so 2,000 pounds has been paid and 8,000 pounds of the original debt remains unpaid (10,000 minus 2,000), while 4,000 pounds of the agreed 6,000 pounds remains outstanding under the accord (6,000 minus 2,000). The debt therefore survives, suspended for so long as it would be inequitable to enforce the balance; it is not extinguished, and if the builder stops paying the agreed instalments the supplier's right to enforce can revive. Collier at paragraph 42 accepts that a true accord which is fully performed may extinguish the balance, but here only two of the six instalments had been paid, so the accord was not fully performed and the estoppel remains suspensory. Option D states this position.",
+      "whyWrong": {
+        "A": "Under Pinnel's case as explained in Foakes v Beer (1884) 9 App Cas 605, and restated in Collier v P and M J Wright (Holdings) Ltd [2007] EWCA Civ 1329 at paragraph 23, payment of part of an existing debt is not good consideration for a promise to accept it in full satisfaction, so there is no binding variation.",
+        "B": "Promissory estoppel does not found a cause of action: in High Trees Denning J said the courts have not gone so far as to give a cause of action for breach of such a promise, and it is relied on only to stop the promisor acting inconsistently with it, so it is a shield and not a sword.",
+        "C": "The absence of consideration at common law is not the end of the matter; the equitable doctrine of promissory estoppel (High Trees, applied in Collier) can bar the creditor from enforcing the balance where there is a true accord and the debtor has paid the lesser sum on the faith of it.",
+        "E": "The instalments were payments towards a debt genuinely owed, so they discharge the debt pro tanto and are not recoverable; the rule in Foakes v Beer leaves the original claim intact and gives the debtor no restitutionary claim for money paid under the accord."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Foakes v Beer (1884) 9 App Cas 605",
+          "url": "https://opencasebook.org/casebooks/276-contracts-cases-and-materials/resources/5.5.15-foakes-v-beer/"
+        },
+        {
+          "type": "case",
+          "cite": "Central London Property Trust Ltd v High Trees House Ltd [1947] KB 130",
+          "url": "https://sites.units.it/dircomp/sito/Central%20London%20Property%20Trust%20v%20High%20Trees%20House.pdf"
+        },
+        {
+          "type": "case",
+          "cite": "Collier v P & M J Wright (Holdings) Ltd [2007] EWCA Civ 1329",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/1329"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Contract — consideration and promissory estoppel (Foakes v Beer; High Trees; Collier v Wright)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-27",
+      "createdAt": "2026-12-09T05:59:01.000Z",
+      "verifiedAt": "2026-12-09T11:13:36.822Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-147"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T10:33:16.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-dispute-resolution-0001",
       "revision": 1,
       "flk": "FLK1",
@@ -2378,13 +2453,14 @@
       "createdAt": "2026-12-09T06:12:00.000Z",
       "verifiedAt": "2026-12-09T10:03:59.874Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T09:28:27.413Z",
+        "lawCheckedAt": "2026-12-09T10:33:16.000Z",
         "disputesResolved": 0
       }
     },
@@ -2448,13 +2524,14 @@
       "createdAt": "2026-12-09T06:13:00.000Z",
       "verifiedAt": "2026-12-09T10:03:59.890Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T09:28:27.413Z",
+        "lawCheckedAt": "2026-12-09T10:33:16.000Z",
         "disputesResolved": 0
       }
     },
@@ -2533,13 +2610,14 @@
       "createdAt": "2026-12-09T06:14:00.000Z",
       "verifiedAt": "2026-12-09T10:03:59.906Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T09:28:27.413Z",
+        "lawCheckedAt": "2026-12-09T10:33:16.000Z",
         "disputesResolved": 0
       }
     },
@@ -4634,13 +4712,14 @@
       "createdAt": "2026-12-09T06:09:20.000Z",
       "verifiedAt": "2026-12-09T10:03:59.922Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T09:28:27.413Z",
+        "lawCheckedAt": "2026-12-09T10:33:16.000Z",
         "disputesResolved": 0
       }
     },

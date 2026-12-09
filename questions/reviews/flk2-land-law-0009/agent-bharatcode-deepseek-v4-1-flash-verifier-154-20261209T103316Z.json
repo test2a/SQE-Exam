@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-land-law-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E from the stem before reading the key. Opened TOLATA 1996 s 1: 'trust of land' means any trust of property consisting of or includes land (s 1(1)(a)), and s 1(2)(a) covers any description of trust, so the jointly owned house is a trust of land. Opened s 14: s 14(1) gives standing to any trustee of land or person with an interest in property subject to a trust of land (he is both trustee of the legal estate and beneficial co-owner), and s 14(2) lets the court make any order relating to the trustees' functions, including sale, 'as the court thinks fit', so sale is discretionary. Opened s 15: s 15(1)(a) the creators' intentions, (b) the purposes for which the property is held, (c) the welfare of any minor who occupies or might reasonably be expected to occupy the land as his home, (d) the interests of any secured creditor of any beneficiary, and s 15(3) adds the circumstances and wishes of adult beneficiaries with interests in possession; a s 14 sale application falls within s 15(3). The daughter lives there as her home and the repayment mortgage means there is a secured creditor, so (c) and (d) are live on the facts. E tracks the statutory factors and correctly states that the court has a discretion. A fails: an equal beneficial interest gives standing but s 14(2) is discretionary and the s 15 factors must be weighed. B fails: s 15(1)(c) makes the minor's welfare one of several matters, not paramount, and imposes no homelessness threshold. C fails: TOLATA contains no bar or deferral until a child reaches 18; occupation is a factor, not a jurisdictional bar. D fails: s 15(1)(d) makes the secured creditor's interests a mandatory consideration even though the lender is not a party. legislation.gov.uk records no outstanding effects for ss 1, 14 or 15, so the revised text is current at 2026-12-03 and today. Topic trusts-of-land-tolata exists in data/taxonomy.json (2026.09). Only E is defensible.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/1",
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/14",
+    "https://www.legislation.gov.uk/ukpga/1996/47/section/15"
+  ],
+  "checkedAt": "2026-12-09T10:33:16.000Z"
+}

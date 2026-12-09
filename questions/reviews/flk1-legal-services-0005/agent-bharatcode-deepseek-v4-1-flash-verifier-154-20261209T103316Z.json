@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-legal-services-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C from the stem before reading the key. Opened the SRA Principles page, marked 'current version in effect from 11 April 2025' and made by the SRA Board on 16 December 2024: Principle 1 (rule of law and proper administration of justice), Principle 4 (honesty) and Principle 7 (best interests of each client), and read the Introduction's words that 'Should the Principles come into conflict, those which safeguard the wider public interest (such as the rule of law ...) take precedence over an individual client's interests', with the client to be told where the duty to the court outweighs the duty to them. Opened the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (same current version): para 1.4 forbids misleading the court 'either by your own acts or omissions or allowing or being complicit in the acts or omissions of others (including your client)', para 2.1 forbids misusing or tampering with evidence, and the Introduction states that conduct need not take place in a workplace to relate to practice. The solicitor knows from her own file copy that the date was altered, so putting the letter in the trial bundle, or knowingly allowing the client to do so, breaches para 1.4 (and para 2.1 on a misuse analysis). A fails: Principle 7 is engaged but the Introduction subordinates client interests to the public-interest Principles on a conflict, so best interests cannot require presenting a document known to be false. B fails: Principle 3 is not the operative principle, and ceasing to act neither cures an existing or threatened breach nor ends her obligations. D fails: the duty not to mislead does not depend on the alteration becoming public. E fails: the Code expressly covers conduct outside a workplace and trial bundle preparation is core practice. Recorded caveat, not a defect: the page says the Introduction 'does not form part of the SRA Principles', but it is the SRA's published resolution rule and para 1.4 independently determines the answer. Nothing after lawAsOf (2026-12-03) changes the answer. Topic sra-standards-and-regulations exists in data/taxonomy.json (2026.09). Only C is defensible.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/principles/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-09T10:33:16.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-contract-0008",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D from the stem before reading the key. Opened Collier v P & M J Wright (Holdings) Ltd [2007] EWCA Civ 1329 in full on Find Case Law: [23] holds that a promise to pay part of what is already owed 'is not good consideration: see the rule in Pinnel's case as explained in Foakes v Beer', repeated at [27](i); [33] quotes Lord Denning MR in D & C Builders v Rees on the true accord; [37] states that the effect of promissory estoppel 'is usually suspensory only' although the right may be extinguished where resiling is sufficiently inequitable; [42] makes extinction depend on the debtor paying 'that part of the amount he owes in full'. Opened High Trees [1947] KB 130 through the r.jina.ai text proxy on the PDF listed in the question's authorities: a promise intended to create legal relations which, to the promisor's knowledge, was going to be acted on and was in fact acted on binds the promisor, but 'the courts have not gone so far as to give a cause of action ... they have refused to allow the party making it to act inconsistently with it', and the reduction bound the landlord only while the wartime conditions continued. The reasoning's paraphrase of the High Trees requirement is faithful to that wording. I could not open Foakes v Beer itself: BAILII returned an Anubis challenge to both the direct and the proxied URL, and the opencasebook link is a casebook reprint rather than a law report; the rule and the instalment facts are set out in Collier at [2]-[3] and [23] (payment of a judgment debt by instalments was no consideration for the promise to forgo interest, and Re Selectmove confirms the point), which matches the reasoning. Arithmetic recomputed: accord 6 x 1,000 = 6,000; paid 2 x 1,000 = 2,000; outstanding original debt 10,000 - 2,000 = 8,000, the sum demanded; remaining under the accord 6,000 - 2,000 = 4,000; because only two of six instalments were paid, the [42] extinction condition is unmet and the estoppel suspends rather than extinguishes. npm run q:figures -- --id flk1-contract-0008 reports no figure-audit problems. A fails: part payment of an existing debt is no consideration (Collier [23], [27](i)). B fails: estoppel is a shield and not a sword (High Trees; Collier [29]-[30]). C fails: it ignores the equitable defence altogether. E fails: the 2,000 was paid towards a debt actually owed, so it discharged the debt pro tanto and there is no failure of consideration; Pinnel renders the promise unenforceable for want of consideration, not void. Law current: Foakes v Beer has not been overruled and Collier remains Court of Appeal authority; the Supreme Court in MWB v Rock Advertising left the part-payment point open. Topic consideration-and-estoppel exists in data/taxonomy.json (version 2026.09). English and Welsh law.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/1329",
+    "https://sites.units.it/dircomp/sito/Central%20London%20Property%20Trust%20v%20High%20Trees%20House.pdf"
+  ],
+  "checkedAt": "2026-12-09T10:33:16.000Z"
+}
