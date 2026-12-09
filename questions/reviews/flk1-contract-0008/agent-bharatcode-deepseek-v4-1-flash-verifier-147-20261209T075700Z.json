@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-contract-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided D myself before reading the key. Opened Collier v P & M J Wright (Holdings) Ltd [2007] EWCA Civ 1329 in full on Find Case Law and read [23] and [27](i): an agreement to pay part of an existing debt is not good consideration under the rule in Pinnel's case as explained in Foakes v Beer. At [33] Arden LJ quotes D & C Builders v Rees: where there is a true accord, the creditor voluntarily agrees to accept a lesser sum, and the debtor pays it on that accord and the creditor accepts, the creditor cannot afterwards insist on the balance. At [37] the effect of promissory estoppel is usually suspensory; at [42] the estoppel extinguishes the creditor's right to the balance only where the debtor 'pays that part of the amount he owes in full'. Here the builder had paid 2 of the 6 agreed instalments, so the debt of 10,000 pounds is suspended rather than extinguished and can revive if he stops paying: D states this and is the only defensible option. A is wrong because part payment of a debt is not consideration (Foakes v Beer, Re Selectmove); B is wrong because estoppel is a shield not a sword (High Trees as described in Collier at [29]-[30] and [33]); C is wrong because it ignores the estoppel; E is wrong because the 2,000 pounds discharged the debt pro tanto, so there is no total failure of consideration. Sums checked: 6 x 1,000 = 6,000 agreed; 2 x 1,000 = 2,000 paid; 10,000 - 2,000 = 8,000 demanded. The objection is not the law, which passes every gate. npm run q:figures --id flk1-contract-0008 fails with four flags: the option amounts 6,000 (A and B) and 2,000 (E) appear nowhere in the reasoning or whyWrong, and the reasoning contains only one amount. AGENTS.md non-negotiable 9 requires the audit to pass before a question goes to review, and this is the only question in the bank, pending or verified, that fails it. Please restate the sums where they are used (for example whyWrong A: the 6,000 promised is less than the 10,000 owed; whyWrong E: the 2,000 paid was applied to the debt) and resubmit for fresh reviews. Law current at 2026-12-03 and today; topic consideration-and-estoppel exists in data/taxonomy.json.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/1329"
+  ],
+  "checkedAt": "2026-12-09T07:57:00.000Z"
+}

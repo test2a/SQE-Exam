@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-dispute-resolution-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided C myself before reading the key. Opened CPR Part 7 on justice.gov.uk (Part page marked updated 11 March 2024) and checked rr 7.2, 7.4 and 7.5 against its text: r 7.2(1)-(2), proceedings start when the court issues the claim form, dated as entered on the form; r 7.4(1), particulars must be (a) contained in or served with the claim form or (b) served on the defendant by the claimant within 14 days after service of the claim form; r 7.4(2), no later than the latest time for serving a claim form, which r 7.5(1) fixes as midnight on the calendar day four months after issue within the jurisdiction; r 7.4(3), a copy filed within 7 days of separate service unless already filed. C reproduces both limbs of r 7.4(1) and the r 7.4(2) outside limit accurately. A is wrong because r 7.4(1)(b) expressly permits separate later service; B because 'at any time before trial' ignores the 14-day limit and r 7.4(2); D because the claim form's service window is four months under r 7.5(1), not 14 days, and the 14 days attach to the particulars and run from service of the claim form, not issue; E because r 7.4(1)(b) puts the service duty on the claimant and r 7.4(3) puts a filing duty on the claimant after separate service. No amendment to Part 7 after lawAsOf 2026-12-03 changes the answer. q:figures reports no problems (no figures in the options). Topic commencing-proceedings exists in data/taxonomy.json. Law current at 2026-12-03 and today.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+  ],
+  "checkedAt": "2026-12-09T07:57:00.000Z"
+}

@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-dispute-resolution-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided A myself before reading the key. Opened CPR Part 26 on justice.gov.uk (Part page marked updated 6 April 2024) and checked the current post-2023 numbering in its text: r 26.1(2) four tracks; r 26.9(4) small claims normal for a claim worth not more than 10,000 pounds; r 26.9(5)(b)(i) fast track normal for a monetary claim not more than 25,000 pounds; r 26.9(6) one-day trial and oral expert evidence limited to one expert per party in two fields; r 26.9(7)(a) intermediate track only where the claim is suitable for neither the small claims nor the fast track, with a 100,000 pound ceiling and one claimant against one or two defendants; r 26.9(12) multi-track as the residual track; r 26.13(1)(h) the parties' views as one factor; r 26.13(2) financial value disregarding interest and costs; r 26.14 the parties may agree a complexity band; r 26.15 Table 1 band 1(b) defended debt claims; r 26.7(1) allocation after all directions questionnaires; r 26.4(1) the court officer's provisional decision. On a 12,500 pound claim, one-day trial, no expert evidence, one claimant and one defendant, the fast track is the normal track, so A. B is wrong because exceeding 10,000 pounds does not make a claim multi-track; C because r 26.9(4) caps the small claims track at 10,000 pounds and the parties' corporate status is not an allocation criterion in r 26.13(1); D because r 26.9(7)(a) excludes the intermediate track where the fast track is the normal track; E because r 26.13(1)(h) makes the parties' views one factor only and r 26.14 lets them agree a complexity band, not the track. q:figures passes: 10,000, 25,000 and 12,500 are all accounted for and the sums are consistent. Topic case-management-and-tracks exists in data/taxonomy.json. Law current at 2026-12-03 and today.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part26"
+  ],
+  "checkedAt": "2026-12-09T07:57:00.000Z"
+}
