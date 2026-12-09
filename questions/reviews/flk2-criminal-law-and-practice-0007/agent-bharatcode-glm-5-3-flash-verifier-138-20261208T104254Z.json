@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-138",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached B independently before reading the key. Opened Criminal Damage Act 1971 ss 1 and 5 at legislation.gov.uk (latest revised text; 'no known outstanding effects'; the Act is unamended on the relevant points). Section 5(2)(a) treats a person as having lawful excuse if, at the time of the act, he believed that the person or persons whom he believed entitled to consent had consented, or would have consented if they had known of the destruction or damage and its circumstances, and s 5(3) provides it is immaterial whether a belief is justified or not if it is honestly held. The man's honest (if unreasonable, never-voiced) belief that the neighbour would consent to breaking the window in the dog emergency is therefore lawful excuse, and he is not guilty of the s 1(1) offence; this is the same reasoning as Jaggard v Dickinson, though the statutory text alone decides it. A is wrong because s 5(3) expressly makes reasonableness immaterial for an honestly held belief; C is wrong because belief that the owner consented is a belief about a fact, not a mistake of law, and s 5(2)(a) is engaged; D is wrong because the stem states the greenhouse belonged to the neighbour, so the ownership premise is false; E is wrong because no written licence is required - s 5(2)(a) turns on honest belief, not documents. Reasoning tracks s 1(1), s 5(2)(a) and s 5(3) accurately and applies them to these facts. lawAsOf 2026-12-03; unchanged since. In scope: FLK2 criminal-law-and-practice / criminal-damage.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1971/48/section/1",
+    "https://www.legislation.gov.uk/ukpga/1971/48/section/5"
+  ],
+  "checkedAt": "2026-12-08T10:42:54.000Z"
+}

@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-138",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached B independently before reading the key. Opened Wills Act 1837 s 20 on legislation.gov.uk (requested /ukpga/1837/26/section/20; page resolved to the Will4and1Vict citation; latest revised text, 'no known outstanding effects', last amendment 2005, long before lawAsOf). Section 20 permits revocation only by (i) another will or codicil executed as required, (ii) a writing declaring an intention to revoke, executed in the manner in which a will is required to be executed - that is, with s 9 attestation by two or more witnesses present at the same time - or (iii) burning, tearing or otherwise destroying by the testator or a person in his presence and by his direction with the intention of revoking. The typed note, signed but unwitnessed, is none of these, so the 2020 will stands. A is wrong because a clear intention to revoke without one of the statutory modes is ineffective; C is wrong because a signed writing must also be executed like a will, which requires attestation; D is wrong because delivery to an executor is not a statutory mode of revocation; E is wrong because s 20 exhaustively prescribes the modes and permits no informal revocation. Reasoning correctly sets out s 20 and the s 9 execution defect and applies it to these facts. lawAsOf 2026-12-03; no amendment since changes the answer. In scope: FLK2 wills-and-administration-of-estates / revocation-and-alteration.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/20"
+  ],
+  "checkedAt": "2026-12-08T10:42:54.000Z"
+}

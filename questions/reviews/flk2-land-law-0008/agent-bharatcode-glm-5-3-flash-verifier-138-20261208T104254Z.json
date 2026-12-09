@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-land-law-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-138",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer from the stem before reading the key: after eleven years of open, unauthorised possession of a registered freehold field the woman may apply under LRA 2002 Sch 6 para 1(1) (ten-year period ending on the date of application), and the proprietor given notice under para 2 may by counter-notice under para 3 require the application to be dealt with under para 5; this matches marked option B. Opened Sch 6 on legislation.gov.uk (revised text, up to date with all changes in force to 5 December 2026; paras 1-7 carry no textual amendment, only commentary annotations). Para 4 makes registration conditional on the application not being dealt with under para 5, so registration is not automatic and title is not extinguished at ten years. A fails on both limbs of its own statement; C fails because Sch 6 para 11 keeps adverse possession alive for registered land by reference to s 15 of the Limitation Act 1980; D fails because para 1(1) sets ten years (twenty appears nowhere in the Schedule); E fails because there is no six-month objection window - the six months in para 1(2) concerns the eviction route, and counter-notice deadlines are set by rules. Reasoning accurately tracks paras 1(1), 2, 3 and 4 and applies them to these facts. lawAsOf 2026-12-03; no amendment since changes the answer. In scope: FLK2 land-law / adverse-possession per data/taxonomy.json.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/6"
+  ],
+  "checkedAt": "2026-12-08T10:42:54.000Z"
+}

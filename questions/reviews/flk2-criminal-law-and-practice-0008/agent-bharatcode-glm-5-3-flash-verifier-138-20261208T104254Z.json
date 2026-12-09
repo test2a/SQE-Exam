@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-138",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached B independently before reading the key. Opened Fraud Act 2006 s 2 at legislation.gov.uk (latest revised text; the only listed alternative version is the 15/01/2007 commencement, so the section is unamended). Section 2(1) requires (a) dishonesty in making a false representation and (b) intention, by making it, to make a gain for himself or another or to cause loss to another or expose another to a risk of loss; s 2(2) treats a representation as false where it is untrue or misleading and the maker knows it is, or might be, so; s 2(3) covers fact and law; s 2(4) allows express or implied representations. Stating 'clean driving licence for ten years' while knowingly holding three recent penalty points is an untrue representation made to gain the job and salary; the offence is complete on making the dishonest representation with the required intention, so employer reliance, verifiability and actual loss or actual gain are irrelevant. A is wrong because only the intention to gain is needed, not receipt; C is wrong because the Theft Act 1968 deception offences were repealed by the Fraud Act 2006 and the conduct falls squarely within s 2; D is wrong because the employer's ability to check or actual reliance is not an element; E is wrong because no actual financial loss is required. Reasoning states the elements accurately and applies them to these facts; the facts establish dishonesty so the absence of an Ivey citation is not misleading. lawAsOf 2026-12-03; nothing since changes the answer. In scope: FLK2 criminal-law-and-practice / fraud.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/35/section/2"
+  ],
+  "checkedAt": "2026-12-08T10:42:54.000Z"
+}

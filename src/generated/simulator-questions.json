@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:11:15.350Z",
+  "generatedAt": "2026-12-09T04:59:21.188Z",
   "questions": [
     {
       "id": "flk1-business-law-and-practice-0001",
@@ -214,6 +214,42 @@
         "C": "This taxes all 3,000 pounds of interest at 20 per cent, which is 600 pounds, and ignores the 1,000 pound personal savings allowance, giving 4,086 pounds.",
         "D": "This adds Class 1 national insurance of 1,394.40 pounds to the income tax of 3,886 pounds, giving 5,280.40 pounds, but the question asks for income tax alone.",
         "E": "The 500 pound allowance applies where any income is taxed at the higher rate; on these facts she is a basic rate taxpayer, so the allowance is 1,000 pounds and the tax is 3,886 pounds, not 3,986 pounds."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0007",
+      "verified": false,
+      "stem": "Two solicitors practise in partnership as a design firm's legal advisers. Without consulting his partner, one partner orders GBP 15,000 of printing from a supplier in the firm's name. Printing is within the ordinary course of the firm's business. The partnership agreement requires both partners to approve any purchase over GBP 5,000, but the supplier has never seen the agreement and does not know of the restriction. The other partner refuses to pay, saying that the order was unauthorised and that the firm is not bound. Which statement best describes the firm's liability under the Partnership Act 1890?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The firm is not liable, because the partner acted without actual authority and the partnership agreement limits what he can do."
+        },
+        {
+          "key": "B",
+          "text": "The firm is liable: an act in the usual way of the firm's business binds it unless the supplier knew of the lack of authority or did not know the actor was a partner."
+        },
+        {
+          "key": "C",
+          "text": "The firm is liable only if the other partner later ratifies the order, because unauthorised acts do not bind a partnership until adopted."
+        },
+        {
+          "key": "D",
+          "text": "The firm is not liable, because a partnership has no separate legal personality and cannot be sued on a contract made by one partner."
+        },
+        {
+          "key": "E",
+          "text": "The firm is liable, because a partnership agreement can never affect a partner's authority as against a third party, even one who actually knows of the restriction."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 5 of the Partnership Act 1890 provides that every partner is an agent of the firm and of the other partners for the purpose of the business of the partnership. An act done by a partner for carrying on in the usual way business of the kind carried on by the firm binds the firm and the other partners, unless the partner had no actual authority in the particular matter and the person dealing with him either knew that he had no authority or did not know or believe him to be a partner. The printing order was in the ordinary course of the firm's business, and the supplier knew nothing of the internal restriction. The limitation in the partnership agreement is therefore not effective against the supplier, and the firm is bound. Option A is the closest distractor because it correctly identifies the absence of actual authority, but s 5 protects an outsider who does not know of that restriction.",
+      "whyWrong": {
+        "A": "Section 5 binds the firm where the act is in the usual way of its business and the outsider does not know of the lack of authority; an internal restriction does not by itself protect the firm.",
+        "C": "The firm is bound by the partner's act under s 5 without any need for ratification by the other partner.",
+        "D": "The partners are liable for the firm's obligations, and the firm may sue and be sued in its firm name; the absence of separate legal personality does not prevent liability.",
+        "E": "The section protects an outsider who does not know of the restriction, but it does not ignore a third party who knows that the partner had no authority."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -470,6 +506,42 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-contract-0007",
+      "verified": false,
+      "stem": "Brightline Ltd contracts with EventCo to provide lighting for a music festival. The written contract states that EventCo will pay GBP 12,000 to Northgate Security Ltd, whose guards will provide crowd control at the festival. Northgate is named in the contract but is not a party to it and has given no consideration to Brightline or EventCo. EventCo cancels the festival and refuses to pay Northgate, saying that only Brightline can sue because Northgate is a stranger to the contract. Northgate asks whether it can enforce the payment term. Which statement best describes Northgate's position under the Contracts (Rights of Third Parties) Act 1999?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Northgate cannot enforce the term, because the doctrine of privity of contract prevents a person who is not a party from suing on a contract in any circumstances."
+        },
+        {
+          "key": "B",
+          "text": "Northgate can enforce the term only if it shows that it provided consideration for the promise, because the 1999 Act preserves the requirement of consideration."
+        },
+        {
+          "key": "C",
+          "text": "Northgate can enforce the term because it is named in the contract and the term purports to benefit it, unless the parties did not intend the term to be enforceable by it."
+        },
+        {
+          "key": "D",
+          "text": "Northgate can enforce the term because the 1999 Act abolishes privity entirely, so anyone who benefits from a contract may sue on any of its terms."
+        },
+        {
+          "key": "E",
+          "text": "Northgate can enforce the term only if the contract is executed as a deed, because the 1999 Act applies only to contracts made by deed."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 1(1) of the Contracts (Rights of Third Parties) Act 1999 allows a third party to enforce a term in his own right where the contract expressly provides that he may (s 1(1)(a)) or where the term purports to confer a benefit on him (s 1(1)(b)). Section 1(3) requires the third party to be expressly identified by name, as a member of a class or as answering a particular description, and Northgate is named. The exception in s 1(2) applies where, on a proper construction, the parties did not intend the term to be enforceable by the third party; nothing in these facts suggests that. The Act gives the third party a direct right and does not require consideration from him, so the old privity objection and the consideration point both fail. Option A is the closest distractor because privity is the general rule, but s 1 creates a statutory exception, and the section is engaged here.",
+      "whyWrong": {
+        "A": "Privity is the general rule, but s 1 of the 1999 Act creates an exception where the third party is identified and the term purports to benefit him, so the objection is not absolute.",
+        "B": "The 1999 Act gives the third party a right to enforce the term in his own right; it does not require him to have provided consideration, and none of the statutory conditions depends on consideration.",
+        "D": "Section 1(1) is not a general abolition of privity: it requires an identified third party and a term that expressly or purportedly benefits him, and s 1(2) preserves the parties' contrary intention.",
+        "E": "The 1999 Act applies to contracts generally, not only to deeds, and s 1(3) expressly allows identification by name, class or description."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-dispute-resolution-0001",
       "verified": true,
       "stem": "Your firm is instructed by a warehouse operative who injured his back at work on 1 March 2024 when a forklift struck him. The employer's insurer admits that the forklift was driven carelessly but alleges that the client was partly to blame. The client consulted your firm only last week, and the parties have begun to exchange evidence under the Pre-Action Protocol for Personal Injury Claims. The client asks how long he has to bring his claim and whether following the protocol protects his position. What is the best advice to give him?",
@@ -681,6 +753,42 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-legal-services-0004",
+      "verified": false,
+      "stem": "A solicitor acts for a client on the purchase of a London flat. The client asks the solicitor to receive GBP 250,000 from an offshore company and to use it to complete the purchase. The solicitor suspects that the money may be the proceeds of crime but does not know, and the client says it is an inheritance. The solicitor completes the purchase and does not make any disclosure to a nominated officer or the National Crime Agency. Which statement best describes the solicitor's position under the Proceeds of Crime Act 2002?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The solicitor has committed an offence under section 330: he suspected money laundering in the course of regulated business and failed to disclose as soon as practicable."
+        },
+        {
+          "key": "B",
+          "text": "The solicitor has not committed an offence, because suspicion is not enough and only actual knowledge of criminal property counts."
+        },
+        {
+          "key": "C",
+          "text": "The solicitor has not committed an offence, because solicitors are exempt from the disclosure regime when acting on a property purchase for a client."
+        },
+        {
+          "key": "D",
+          "text": "The solicitor has committed an offence only if the client is later convicted of a criminal offence."
+        },
+        {
+          "key": "E",
+          "text": "The solicitor has committed an offence only if he received a personal benefit from the money."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 330 of the Proceeds of Crime Act 2002 makes it an offence to fail to disclose where four conditions are satisfied. The first is that the person knows or suspects, or has reasonable grounds for knowing or suspecting, that another person is engaged in money laundering. The second is that the information came to him in the course of a business in the regulated sector, which includes solicitors acting on property transactions. The third is that he can identify the other person or the whereabouts of the laundered property, or believes the information may assist in doing so. The fourth is that he does not make the required disclosure to a nominated officer or an authorised person as soon as practicable. The solicitor suspected money laundering and made no disclosure, so the offence is complete. Option B is the closest distractor because it fastens on the word suspicion, but the section expressly covers suspicion and reasonable grounds as alternatives to knowledge.",
+      "whyWrong": {
+        "B": "Section 330(2) is satisfied by knowledge or suspicion, or by reasonable grounds for knowing or suspecting; actual knowledge is not required.",
+        "C": "Solicitors are within the regulated sector, and the Act contains no general exemption for property purchases; any legal-privilege protection is narrow and does not apply on these facts.",
+        "D": "The offence is complete on failure to disclose; it does not depend on a later conviction of the client.",
+        "E": "The offence does not require the solicitor to have received any personal benefit from the money."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-legal-system-0001",
       "verified": true,
       "stem": "A solicitor acts in a negligence claim that turns on whether a property owner owed a duty of care to an unexpected visitor who entered through an unlocked side gate. The Court of Appeal has dismissed an appeal on this point. In the course of its judgment the Court of Appeal also remarked that it considered the position would have been the same if the gate had been locked and the visitor had climbed over a wall. The solicitor has now settled a materially different matter in the same area in which the claimant tripped on a broken step inside a shop to which the public were admitted. The defendant there relies on the Court of Appeal's remark about locked gates. The solicitor wants to know how far that remark binds the judge in the new matter. Which statement best describes the position?",
@@ -785,6 +893,42 @@
         "B": "The agreement shifts the risk of paying the solicitor, but the defendant remains liable for the base costs of a successful claim, and the client remains liable for the success fee and the premium under her own agreement.",
         "D": "Section 44 removed the success fee from costs orders and s 46 removed the insurance premium; it is not the case that only premiums ceased to be recoverable.",
         "E": "Both charges are lawful and enforceable in a personal injury claim when the statutory conditions are met; the effect of the 2012 Act is to make the client bear them, not to prohibit them."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-legal-system-0005",
+      "verified": false,
+      "stem": "A prisoner challenges a provision of an Act of Parliament that, he argues, prevents him from corresponding with his lawyer and breaches his right to respect for private life under Article 8 of the European Convention on Human Rights. The High Court agrees that the provision is incompatible with Article 8 but concludes that it cannot be read and given effect in a way that is compatible with the Convention. The prisoner asks what the court can do and what difference it will make. Which statement best describes the effect of a declaration of incompatibility under the Human Rights Act 1998?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court must strike down the provision, and it ceases to have effect from the date of the judgment, because the Act gives the courts power to invalidate incompatible statutes."
+        },
+        {
+          "key": "B",
+          "text": "The court may declare the provision incompatible; the declaration does not affect its validity or operation and is not binding, so Parliament decides whether to amend."
+        },
+        {
+          "key": "C",
+          "text": "The court must read the provision down under section 3 in every case, and a declaration of incompatibility can be made only by the European Court of Human Rights."
+        },
+        {
+          "key": "D",
+          "text": "A declaration of incompatibility automatically suspends the provision until Parliament repeals it, because the court's declaration has immediate legal effect."
+        },
+        {
+          "key": "E",
+          "text": "The court may make a declaration of incompatibility only with the Government's consent, because the Act preserves parliamentary sovereignty and ministerial responsibility."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 3 of the Human Rights Act 1998 requires primary legislation to be read and given effect in a way compatible with Convention rights so far as it is possible to do so. Where that is not possible, s 4(2) allows a court of the listed kind, including the High Court, to make a declaration that the provision is incompatible with a Convention right. Section 4(6) then provides that the declaration does not affect the validity, continuing operation or enforcement of the provision and is not binding on the parties to the proceedings. The declaration is therefore a signal to Parliament, which remains free to decide whether and how to amend the legislation; it is not a strike-down power and does not suspend the provision. Option A is the closest distractor because it captures the court's disapproval, but the Act deliberately stops short of invalidating primary legislation.",
+      "whyWrong": {
+        "A": "Section 4(6)(a) expressly preserves the validity, continuing operation and enforcement of the provision; the court has no power to strike down primary legislation.",
+        "C": "Section 3 applies only so far as it is possible to read the legislation compatibly; where it is not possible, s 4 allows the domestic court to declare incompatibility.",
+        "D": "Section 4(6)(a) preserves the provision's continuing operation; a declaration does not suspend it.",
+        "E": "The court may make a declaration under s 4 without the Government's consent; the declaration respects parliamentary sovereignty by leaving amendment to Parliament."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -991,6 +1135,42 @@
         "B": "There is no fixed fifty per cent rule; s 1(1) leaves the extent of the reduction to the court's judgment of what is just and equitable on the facts of the case.",
         "C": "The reconstruction shows that the missing lamp did contribute to the collision, so the driver's speeding and phone use were not the only effective causes and the cyclist's share must be reflected.",
         "E": "The court, not the insurer, fixes the reduction under s 1(1); a view taken by the driver's insurers in settlement negotiations has no effect on the apportionment the court makes."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-tort-0007",
+      "verified": false,
+      "stem": "On 3 February 2023 a warehouse employee injured her back when a defective hoist failed. She did not think the injury was serious and returned to work. In September 2026 a consultant told her that the accident had caused permanent nerve damage and that the hoist's brake had been defective for years. She wants to sue her employer in negligence for personal injury. The employer says that any claim is now barred because more than three years have passed since the accident. Which statement best describes the limitation position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claim is barred, because an action for personal injury must be brought within three years of the accident, and no later date is relevant."
+        },
+        {
+          "key": "B",
+          "text": "The claim is barred, because an action for personal injury must be brought within six years of the accident under the general tort limitation period."
+        },
+        {
+          "key": "C",
+          "text": "The claim may be brought at any time, because there is no limitation period for claims for personal injury."
+        },
+        {
+          "key": "D",
+          "text": "The claim is not necessarily barred: time runs from the date of knowledge under sections 11 and 14, and section 33 allows the court to extend it."
+        },
+        {
+          "key": "E",
+          "text": "The claim is barred unless it is brought within two years of the accident, because personal injury claims have a shorter period than other tort claims."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 11 of the Limitation Act 1980 applies to actions for damages for negligence where the damages include damages for personal injuries, and s 11(4) sets a period of three years from the date on which the cause of action accrued or, if later, the date of knowledge of the person injured. Section 14 defines the date of knowledge by reference to facts including that the injury was significant and attributable to the defendant's act. Here the employee knew of the injury in 2023 but only learned in September 2026 that it was permanent and attributable to the defective brake, so the later date of knowledge may start the three-year period. Section 33 also gives the court a discretion to disapply the limit where it would be equitable to do so. Option A is the closest distractor because three years is the right period, but it wrongly fixes the start at the accident and ignores the later date of knowledge and the s 33 discretion.",
+      "whyWrong": {
+        "A": "Three years is the period under s 11(4), but the period runs from the date of knowledge where that is later than the date the cause of action accrued, and s 33 permits extension.",
+        "B": "Six years is the general tort period under s 2; s 11 displaces it for actions including damages for personal injuries.",
+        "C": "Section 11 imposes a three-year limit for personal injury actions; there is no unlimited period.",
+        "E": "The period is three years, not two, and it may run from the date of knowledge rather than the accident."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -1210,6 +1390,78 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk2-criminal-law-and-practice-0007",
+      "verified": true,
+      "stem": "A man is charged with criminal damage after he broke a window in his neighbour's greenhouse to rescue his dog, which had become trapped inside. He says that he believed the neighbour had consented to him entering the greenhouse if the dog was in distress, although the neighbour had never said so and the man had never asked. The prosecution says that his belief was unreasonable and that he therefore had no lawful excuse. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is guilty, because a belief in consent is a lawful excuse only if it is reasonable, and his belief was not reasonable in the circumstances."
+        },
+        {
+          "key": "B",
+          "text": "He is not guilty: an honest belief in consent is a lawful excuse under section 5(2)(a), and section 5(3) makes reasonableness irrelevant."
+        },
+        {
+          "key": "C",
+          "text": "He is guilty, because a mistake about consent is a mistake of law and cannot excuse criminal damage."
+        },
+        {
+          "key": "D",
+          "text": "He is not guilty, because the greenhouse belonged to him and a person cannot damage his own property."
+        },
+        {
+          "key": "E",
+          "text": "He is guilty unless he can show that he had a written licence to enter the greenhouse."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 1(1) of the Criminal Damage Act 1971 requires the destruction or damage to be caused without lawful excuse, intending damage or being reckless as to it. Section 5(2)(a) treats a person as having a lawful excuse if, at the time of the act, he believed that the person or persons whom he believed to be entitled to consent had consented, or would have consented if they had known of the damage and its circumstances. Section 5(3) provides that it is immaterial whether the belief was justified or not, provided it was honestly held. The man's belief that the neighbour would consent in an emergency is therefore capable of being a lawful excuse even if it was unreasonable and even though the neighbour had never actually said so. Option A is the closest distractor because reasonableness feels intuitively relevant, but the statute expressly makes it irrelevant.",
+      "whyWrong": {
+        "A": "Section 5(3) makes the reasonableness of the belief irrelevant if it was honestly held; an unreasonable but honest belief can still found the excuse.",
+        "C": "A belief that the owner consented is a belief about a fact, not a mistake of law, and s 5(2)(a) is engaged.",
+        "D": "The greenhouse belonged to the neighbour, not to the man, so the ownership point is untrue.",
+        "E": "No written licence is required; s 5(2)(a) depends on an honest belief in consent, not on any document."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-criminal-law-and-practice-0008",
+      "verified": false,
+      "stem": "A man applies for a job as a delivery driver. On the application form he states that he has held a clean driving licence for ten years, knowing that he has three recent penalty points and that the employer may check. He is offered the job and starts work. Which statement best describes his liability under the Fraud Act 2006?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is not guilty of fraud, because he had not yet made any gain when he completed the form."
+        },
+        {
+          "key": "B",
+          "text": "He is guilty of fraud by false representation: he dishonestly made a false representation, knowing it might be untrue, intending to make a gain."
+        },
+        {
+          "key": "C",
+          "text": "He is guilty only of attempting to obtain property by deception under the Theft Act 1968."
+        },
+        {
+          "key": "D",
+          "text": "He is not guilty, because the employer could have checked his licence and so did not rely on the statement."
+        },
+        {
+          "key": "E",
+          "text": "He is guilty only if the employer suffered a financial loss as a result of the statement."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 2 of the Fraud Act 2006 provides that a person is in breach of the section if he dishonestly makes a false representation and intends, by making it, to make a gain for himself or another, or to cause loss to another or to expose another to a risk of loss. A representation is false if it is untrue or misleading and the person making it knows that it is, or might be, untrue or misleading. A representation may be express or implied and may relate to fact or law. The man stated that he had held a clean licence for ten years, knowing that this was untrue or misleading, and he intended to obtain the job and its salary. The offence is complete on the dishonest representation with the required intention, whether or not the employer checked, relied on it, or suffered loss. Option A is the closest distractor because it focuses on gain, but s 2 requires only an intention to make a gain, not its actual receipt.",
+      "whyWrong": {
+        "A": "The offence requires an intention to make a gain, not proof that a gain was actually made; starting work was not needed for the offence to be complete.",
+        "C": "The deception offences under the Theft Acts were replaced by the Fraud Act 2006, and the conduct falls within s 2.",
+        "D": "The employer's ability to check, or actual reliance, is not an element of fraud by false representation; the dishonest representation with intent is enough.",
+        "E": "Fraud by false representation does not require the employer to suffer a financial loss, only an intention to make a gain or cause loss or expose to a risk of loss."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk2-land-law-0001",
       "verified": true,
       "stem": "A brother and sister bought a flat in 2019 as beneficial joint tenants. The registered title shows them as joint proprietors with no restriction in the proprietorship register. The sister has now asked the brother whether she can leave her interest to her daughter in her will. The brother is keen to preserve the right of survivorship, so that the flat passes to him automatically if he outlives her. The sister has taken no step towards sale, has not given any notice to the brother, and has not transferred or mortgaged her interest to anyone else. The siblings paid equal shares of the purchase price, and there is no evidence of any agreement between them about how the beneficial ownership is to pass on death. What is the best advice to give the sister about her ability to sever the beneficial joint tenancy?",
@@ -1421,6 +1673,78 @@
         "B": "Detriment is a condition of the equity but not a ceiling on the remedy. Guest and another v Guest treats the aim as remedying the unconscionability of repudiating the promise, so the court is not confined to reimbursing the GBP 22,000 spent on the garage.",
         "D": "This reaches the right practical answer on a false premise. Section 116 of the Land Registration Act 2002 says an equity by estoppel is an interest capable of binding successors subject to the priority rules; it does not make the equity an overriding interest.",
         "E": "A prescriptive easement needs use as of right throughout the prescriptive period, without force, secrecy or permission. The neighbour's use was by express permission and had lasted only eighteen months, so it was neither as of right nor for the prescriptive period of twenty years at common law."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-land-law-0007",
+      "verified": true,
+      "stem": "For more than twenty years the owner of a farm has used a track across his neighbour's field to reach a public road. He has done so openly, continuously and without asking permission, and the neighbour has never objected. Nothing about the use was concealed or forced. The neighbour has now locked a gate across the track and says the farmer has no legal right to use it because there is nothing in the register of title. The farmer wants to know whether he has acquired an easement. Which statement best describes his position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The farmer has acquired an easement: twenty years' open, continuous use as of right can establish a right of way under section 2 of the Prescription Act 1832."
+        },
+        {
+          "key": "B",
+          "text": "The farmer has acquired no right, because an easement can be created only by deed or express grant, and long use cannot create one."
+        },
+        {
+          "key": "C",
+          "text": "The farmer has acquired an absolute right, because twenty years' continuous use makes the right indefeasible regardless of consent, interruption or the register."
+        },
+        {
+          "key": "D",
+          "text": "The farmer has acquired no right, because the prescriptive period for an easement is twelve years."
+        },
+        {
+          "key": "E",
+          "text": "The farmer has acquired an easement automatically on first use, because the track is the only practical access to the road."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 2 of the Prescription Act 1832 provides that a claim to a way or other easement which has been actually enjoyed by a person claiming right to it, without interruption, for the full period of twenty years, is not defeated merely by showing that the enjoyment began before that period. The section also provides that forty years' enjoyment makes the right absolute and indefeasible unless it was enjoyed by consent or agreement given by deed or writing. The farmer's use was open, continuous and without permission, so it was enjoyed as of right rather than by force, stealth or leave, and twenty years is the relevant period. The absence of any entry in the register does not prevent the easement arising; it may affect whether the right binds a purchaser, but the question is whether it has been acquired. Option C is the closest distractor because it severs the twenty-year route from the forty-year route: twenty years gives a right that can still be defeated in other ways, while only forty years is absolute under the section.",
+      "whyWrong": {
+        "B": "Prescription is a recognised mode of creating an easement; a right of way may arise from long use as of right without any deed or express grant.",
+        "C": "Twenty years' enjoyment is enough to establish the claim, but it is not indefeasible; the section makes only forty years' enjoyment absolute unless it was by consent in writing.",
+        "D": "The prescriptive period in s 2 is twenty years, not twelve.",
+        "E": "No easement arises on first use; the use must continue as of right for the prescriptive period."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-land-law-0008",
+      "verified": false,
+      "stem": "A woman has grazed her sheep for eleven years on a registered freehold field belonging to her neighbour. She has done so openly, without permission and without paying rent, and the neighbour has only just discovered it. The woman applies to the registrar to be registered as proprietor of the field. Which statement best describes her position under the Land Registration Act 2002?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She is entitled to be registered automatically, because ten years' adverse possession extinguishes the registered proprietor's title."
+        },
+        {
+          "key": "B",
+          "text": "She may apply under Schedule 6 after ten years' adverse possession, but the proprietor may require the application to be dealt with under paragraph 5."
+        },
+        {
+          "key": "C",
+          "text": "She cannot apply at all, because adverse possession no longer affects registered land."
+        },
+        {
+          "key": "D",
+          "text": "She may apply only after twenty years, because that is the period for registered land."
+        },
+        {
+          "key": "E",
+          "text": "She is entitled to be registered because the proprietor did not object within six months of the application."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Schedule 6 to the Land Registration Act 2002 sets out the registration of an adverse possessor. Paragraph 1(1) allows a person to apply to be registered as proprietor of a registered estate if he has been in adverse possession of the estate for the period of ten years ending on the date of the application. Paragraph 2 requires the registrar to notify the proprietor and other interested persons. Paragraph 3 allows a person given notice to require that the application be dealt with under paragraph 5, and paragraph 4 provides that, if the application is not so dealt with, the applicant is entitled to be entered as the new proprietor. The woman has eleven years of adverse possession, so she may apply, but registration is not automatic and the proprietor may invoke the paragraph 5 procedure. Option A is the closest distractor because ten years is the right period, but the Act replaced automatic extinguishment with an application regime.",
+      "whyWrong": {
+        "A": "Ten years is the qualifying period for an application under paragraph 1, but the registered proprietor's title is not extinguished automatically and the paragraph 5 procedure may be invoked.",
+        "C": "Adverse possession remains relevant to registered land; Schedule 6 provides the application procedure.",
+        "D": "The period in paragraph 1(1) is ten years, not twenty.",
+        "E": "There is no six-month objection rule; the proprietor may require the application to be dealt with under paragraph 5, and the procedural period is set by rules."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -2034,6 +2358,78 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk2-trusts-0004",
+      "verified": true,
+      "stem": "A trustee of a family trust transferred GBP 80,000 of trust money to his own company eight years ago and used it to buy a van for the company. The beneficiaries have only now discovered the transfer. The trustee says that any claim is barred because more than six years have passed since the breach. The beneficiaries ask whether the limitation period defeats their claim. Which statement best describes the position under the Limitation Act 1980?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claim is barred, because an action by a beneficiary for breach of trust must be brought within six years of the breach in every case, whatever the trustee's conduct or dishonesty."
+        },
+        {
+          "key": "B",
+          "text": "The claim is barred, because the beneficiaries' right of action accrued when the transfer was made and they could have inspected the accounts."
+        },
+        {
+          "key": "C",
+          "text": "The claim is not barred, because actions by beneficiaries against trustees are subject to a twelve-year period."
+        },
+        {
+          "key": "D",
+          "text": "The claim is not barred, because there is no limitation period for any claim by a beneficiary against a trustee."
+        },
+        {
+          "key": "E",
+          "text": "The claim is not barred: section 21(1) imposes no period where the trustee retained trust property or acted fraudulently, and section 21(3) covers only other breaches."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Section 21(1) of the Limitation Act 1980 provides that no period of limitation applies to an action by a beneficiary under a trust where the action is for fraud or a fraudulent breach of trust to which the trustee was a party or privy, or to recover trust property or the proceeds of trust property from the trustee, or property previously received by the trustee and converted to his use. Section 21(3) then imposes a six-year period for other actions by a beneficiary to recover trust property or in respect of breach of trust. The trustee deliberately transferred trust money to his own company and applied it for the company's benefit, which is a fraudulent breach and a conversion of trust property to his use, so the six-year period does not bar the claim. Option A is the closest distractor because six years is the ordinary period for breach of trust, but s 21(1) removes it on these facts.",
+      "whyWrong": {
+        "A": "Six years is the period under s 21(3) for ordinary breaches, but s 21(1) removes any limitation period where the trustee has acted fraudulently or retained or converted trust property.",
+        "B": "The accrual date does not rescue the trustee: s 21(1) applies whatever the date of accrual where the breach is fraudulent or the property is retained or converted.",
+        "C": "The Act prescribes six years for ordinary breach of trust, not twelve.",
+        "D": "Section 21(3) still imposes six years for other breaches, so it is not true that no period ever applies."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-trusts-0005",
+      "verified": false,
+      "stem": "A testator leaves GBP 500,000 'to promote the study of astronomy among young people in the north of England'. The trustees ask whether the gift is a valid charitable trust. Which statement best describes the position under the Charities Act 2011?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is not charitable, because a trust that benefits only young people in a particular region cannot satisfy the public benefit requirement."
+        },
+        {
+          "key": "B",
+          "text": "It is charitable: the advancement of education is a charitable purpose, and study of astronomy by young people falls within it; a regional limitation does not by itself defeat charity."
+        },
+        {
+          "key": "C",
+          "text": "It is not charitable, because astronomy is a personal hobby rather than a subject of education."
+        },
+        {
+          "key": "D",
+          "text": "It is charitable only if the trustees obtain a royal charter for the trust."
+        },
+        {
+          "key": "E",
+          "text": "It is charitable only if it also relieves poverty among the young people."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 3(1) of the Charities Act 2011 lists descriptions of purposes that are charitable, including the advancement of education in s 3(1)(b). A trust to promote the study of astronomy among young people is directed to education, and the fact that it is limited to a region does not by itself prevent the class from being a sufficient section of the public for public benefit purposes. The trust must be exclusively charitable, and education is a charitable purpose; it does not need to relieve poverty, and it does not need a royal charter. Registration with the Charity Commission may follow, but it is not the source of charitable status. Option A is the closest distractor because public benefit is a real requirement, but a regional limitation is not automatically fatal.",
+      "whyWrong": {
+        "A": "A regional limitation does not by itself defeat public benefit; a class defined by age and region may still be a sufficient section of the public.",
+        "C": "The study of astronomy is an educational purpose, not merely a personal hobby, and the trust is framed to promote study among young people.",
+        "D": "A royal charter is not required for a trust to be charitable; charitable status depends on the purposes and public benefit, with registration as a separate regulatory step.",
+        "E": "Relief of poverty is only one charitable purpose; an educational trust does not need to relieve poverty as well."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk2-wills-and-administration-of-estates-0001",
       "verified": true,
       "stem": "An elderly client attends your office to sign her will, which you have drafted. She has testamentary capacity and knows and approves its contents. In your presence she reads the will through, says she is content with it, and signs her full name at the foot of the last page. You and a trainee solicitor are both in the room and remain there throughout. Each of you watches her sign, and you then sign your own full names in the space provided at the foot of the same page. The will contains no attestation clause and neither of you writes anything other than your signature. The client later asks whether the document is a valid will, because a relative has told her that a will without a formal attestation wording is not effective. Which statement best describes the validity of this will?",
@@ -2209,6 +2605,42 @@
         "C": "Section 7(1) makes David the executor of the father, not merely the executor of Margaret. A grant de bonis non is needed only where the chain is broken and the original grant has run out, which has not happened here.",
         "D": "The chain of representation operates through David proving Margaret's will. Once he has done so he is executor of the father without a fresh grant of probate of the father's will.",
         "E": "The proviso to section 7(1) expressly excludes an executor who does not prove the will of his own testator. David had to obtain probate of Margaret's will, and he has done so."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-wills-and-administration-of-estates-0006",
+      "verified": false,
+      "stem": "A testator made a valid will in 2020 leaving everything to his sister. In 2024 he typed a note saying 'I revoke my will', signed it at the bottom and showed it to a friend, but neither the note nor its signature was witnessed. He has now died. Which statement best describes the effect of the note under the Wills Act 1837?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The note revoked the will, because it shows a clear and signed intention to revoke."
+        },
+        {
+          "key": "B",
+          "text": "The note did not revoke the will: section 20 requires a later will or codicil, a writing executed like a will, or destruction with intention, and an unwitnessed note is none of these."
+        },
+        {
+          "key": "C",
+          "text": "The note revoked the will, because a will may be revoked by any signed writing."
+        },
+        {
+          "key": "D",
+          "text": "The note revoked the will only if the testator delivered it to his executor before death."
+        },
+        {
+          "key": "E",
+          "text": "The note revoked the will, because a will can be revoked informally without complying with formalities."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 20 of the Wills Act 1837 provides that no will or codicil, or any part of one, is revoked otherwise than by a later will or codicil executed in the manner required for a will, by a writing declaring an intention to revoke which is executed in the manner in which a will is required to be executed, or by burning, tearing or otherwise destroying the will by the testator, or by someone in his presence and by his direction, with the intention of revoking it. The typed note is signed but not witnessed, so it was not executed in the manner required for a will under s 9, and it did not destroy the will. A clear intention to revoke is not enough without one of the statutory modes. Option A is the closest distractor because the note does express an intention to revoke, but s 20 requires the intention to be put into effect in a prescribed way.",
+      "whyWrong": {
+        "A": "An intention to revoke is necessary but not sufficient; s 20 requires a later will or codicil, a writing executed like a will, or destruction with intention.",
+        "C": "A signed writing is not enough unless it is executed in the manner required for a will, which includes attestation by two witnesses.",
+        "D": "Delivery to an executor is not one of the modes of revocation in s 20; the defect is the absence of the required formalities.",
+        "E": "Section 20 prescribes the modes of revocation and does not permit informal revocation."
       },
       "lawAsOf": "2026-12-03"
     }

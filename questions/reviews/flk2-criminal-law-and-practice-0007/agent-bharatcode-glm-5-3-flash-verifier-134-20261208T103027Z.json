@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-134",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer independently from the stem before looking at the key: s 5(2)(a) Criminal Damage Act 1971 treats an honest belief that the owner consented, or would have consented if he had known of the damage and its circumstances, as a lawful excuse, and s 5(3) makes justification immaterial if the belief is honestly held, so the defendant is not guilty and the prosecution's reasonableness argument fails - answer B. Opened ss 1 and 5 on legislation.gov.uk through r.jina.ai (revised text; pages show no outstanding effects for either section): s 1(1) requires damage to property belonging to another 'without lawful excuse' with intent or recklessness; s 5(2)(a) reads 'he believed that the person or persons whom he believed to be entitled to consent ... had so consented, or would have so consented to it if he or they had known of the destruction or damage and its circumstances'; s 5(3) reads 'it is immaterial whether a belief is justified or not if it is honestly held'. The question's reasoning quotes both accurately and applies them to the facts. Distractors: A is wrong because s 5(3) expressly makes reasonableness irrelevant for an honestly held belief (objectivity lives in s 5(2)(b), which is not in issue here); C is wrong because belief about consent is a belief about a matter of fact, not a mistake of law; D is wrong because the greenhouse belonged to the neighbour, so its ownership premise is false on the stem; E is wrong because no written licence is required - the excuse depends on honest belief. Law currency: the operative limbs of ss 1 and 5 are unamended and the sections are in force; lawAsOf 2026-12-03 is fresh and nothing after it changes the answer. Topic 'criminal-damage' verified in data/taxonomy.json (line 261); s 5 lawful excuse is core FLK2 Criminal Law. npm run q:figures passes.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1971/48/section/1",
+    "https://www.legislation.gov.uk/ukpga/1971/48/section/5"
+  ],
+  "checkedAt": "2026-12-08T10:30:27.000Z"
+}

@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-land-law-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-134",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer independently from the stem before looking at the key: more than twenty years' open, continuous use without permission and without objection is user as of right (nec vi, nec clam, nec precario) without interruption, so s 2 Prescription Act 1832 is engaged and the farmer has acquired a right of way - answer A. Opened s 2 on legislation.gov.uk through r.jina.ai (revised text; page shows no outstanding effects for the section): the 20-year limb says the claim 'shall be defeated or destroyed by showing only that such way ... was first enjoyed at any time prior to such period of twenty years, but nevertheless such claim may be defeated in any other way', and only where the way 'shall have been so enjoyed ... for the full period of forty years' is the right 'deemed absolute and indefeasible, unless ... enjoyed by some consent or agreement expressly given or made for that purpose by deed or writing'. The question's reasoning paraphrases both limbs faithfully, including the 20/40 distinction and the as-of-right requirement. Distractors: B is wrong because prescription is a recognised mode of creating an easement without deed or express grant; C is wrong because it merges the limbs - twenty years does not make the right indefeasible and s 2 expressly requires enjoyment 'without interruption'; D is wrong because the s 2 period is twenty years, not twelve (twelve years is the Limitation Act 1980 s 15 land-recovery period, not the prescriptive period); E is wrong because no easement arises on first use and the only-practical-access point cannot create one. Law currency: the section is unamended in its operative limbs (the alternative-version dates shown are editorial); lawAsOf 2026-12-03 is fresh and nothing after it changes the answer. Topic 'easements-and-profits' verified in data/taxonomy.json (line 219); prescription of easements is core FLK2 Land Law. npm run q:figures passes (no numeric options).",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Will4/2-3/71/section/2"
+  ],
+  "checkedAt": "2026-12-08T10:30:27.000Z"
+}

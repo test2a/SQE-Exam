@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-business-law-and-practice-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-136",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B independently: s 5 PA 1890 (opened verbatim on legislation.gov.uk via the r.jina.ai proxy, latest revised, unamended) binds the firm where the act is for carrying on in the usual way business of the kind carried on by the firm, unless the partner had no actual authority AND the person dealing with him either knew of the lack of authority or did not know or believe him to be a partner. The stem stipulates ordinary course and an ignorant supplier, so the internal GBP 5,000 restriction does not protect the firm. A fails because an internal restriction alone does not defeat s 5; C fails because no ratification is needed; D fails because partners are jointly liable for the firm's debts (s 9) and proceedings may be brought in the firm name, so the absence of separate legal personality does not prevent liability; E fails because s 5 does protect the firm against a third party who actually knows of the restriction, so 'can never' overstates. Reasoning matches the section. Law current at 2026-12-08.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/5"
+  ],
+  "checkedAt": "2026-12-08T10:49:44.000Z"
+}

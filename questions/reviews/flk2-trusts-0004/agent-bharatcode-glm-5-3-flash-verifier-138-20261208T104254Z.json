@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-trusts-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-138",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached E independently before reading the key. Opened Limitation Act 1980 s 21 at legislation.gov.uk (latest revised text, up to date with all changes in force to 5 December 2026) and also the 21/04/2021 point-in-time version: s 21(1)(a) and (b) and s 21(3) are identical in both, so the operative limbs are unchanged. Section 21(1) removes limitation for an action in respect of fraud or fraudulent breach of trust to which the trustee was a party or privy, and for recovery of trust property in the trustee's possession or previously received by him and converted to his use; s 21(3), subject to those, imposes six years for other breach-of-trust actions. A trustee who deliberately transfers GBP 80,000 of trust money to his own company and buys a van with it commits a fraudulent breach and a conversion to his own use, so the eight-year delay does not bar the claim; the marked answer states exactly this. A is wrong because s 21(1) displaces the six-year rule on these facts; B is wrong because the accrual date and any opportunity to inspect accounts are irrelevant where s 21(1) applies; C is wrong because the Act prescribes no twelve-year period for trust claims; D is wrong because s 21(3) still imposes six years for ordinary breaches, so no-period-for-anything is untrue. E states the statutory scheme accurately. Ran npm run q:figures: no figure-audit problems (the GBP 80,000 is narrative, no arithmetic). In scope: FLK2 trusts / breach-of-trust-and-remedies.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/21",
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/21/2021-04-21"
+  ],
+  "checkedAt": "2026-12-08T10:42:54.000Z"
+}

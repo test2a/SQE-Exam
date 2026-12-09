@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-tort-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-136",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D independently: s 11(4) LA 1980 runs three years from accrual or, if later, the date of knowledge, and s 33 gives a discretionary extension, so the claim is not necessarily barred. Opened ss 11, 14 and 33 on legislation.gov.uk via the r.jina.ai proxy (marked up to date with changes in force on or before 06 December 2026): s 11(1)-(2) applies to negligence actions including PI damages and displaces the s 2 six-year period; s 14(1)(a)-(b) and s 14(2) make the September 2026 diagnosis of permanence the earliest arguable date of knowledge (she did not think the injury serious), with s 14(3) constructive knowledge noted; s 33(1) and (3) confirm the discretion. A fails because it fixes the start at the accident and ignores s 11(4)(b) and s 33; B fails because s 11(2) displaces the six-year s 2 period; C fails because s 11 imposes a limit; E fails because the period is three years, not two. Reasoning tracks s 11(4) and s 14 accurately and hedges correctly with 'may'. Law current at 2026-12-08.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/11",
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/14",
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/33"
+  ],
+  "checkedAt": "2026-12-08T10:49:44.000Z"
+}

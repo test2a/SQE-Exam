@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-trusts-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-134",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer independently from the stem before looking at the key: a trustee who deliberately transfers trust money to his own company and applies it for the company's benefit has converted trust property to his use and committed a fraudulent breach of trust, so s 21(1) Limitation Act 1980 applies and no limitation period bars the claim - answer E. Opened s 21 on legislation.gov.uk through r.jina.ai (revised text; page states the section is up to date with changes in force on or before 05 December 2026): s 21(1) provides that no limitation period applies to a beneficiary's action '(a) in respect of any fraud or fraudulent breach of trust to which the trustee was a party or privy; or (b) to recover from the trustee trust property or the proceeds of trust property in the possession of the trustee, or previously received by the trustee and converted to his use', and s 21(3) is the six-year period 'subject to the preceding provisions of this section'. The question's reasoning states both subsections accurately and applies them to the facts. Distractors: A is wrong because s 21(1) removes the six-year bar on these facts; B is wrong because s 21(1) applies whatever the accrual date (the inspection-of-accounts point does not rescue the trustee); C is wrong because the ordinary period under s 21(3) is six years, not twelve; D is wrong because s 21(3) still imposes six years for other breaches. The only change noted on the page is 'Act applied by 2024 c. 13, s 234(4)', an application of the Act rather than an amendment to s 21, so it does not affect the answer. Topic 'breach-of-trust-and-remedies' verified in data/taxonomy.json (line 241); limitation of trustee liability under s 21 is core FLK2 Trusts. npm run q:figures passes (options are statements of law, not figures).",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/21"
+  ],
+  "checkedAt": "2026-12-08T10:30:27.000Z"
+}

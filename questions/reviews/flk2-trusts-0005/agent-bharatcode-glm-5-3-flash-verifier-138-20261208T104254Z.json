@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-trusts-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-138",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Reached B independently before reading the key. Opened Charities Act 2011 ss 2, 3 and 4 at legislation.gov.uk (current revised text, 'no known outstanding effects'). Section 2(1) makes a purpose charitable only if it falls within s 3(1) and is for the public benefit (s 4); s 3(1)(b) includes the advancement of education. Promoting the study of astronomy among young people is squarely educational, and a regional limitation on the class does not of itself defeat public benefit: geography plus age is not the personal-nexus difficulty that made Oppenheim non-charitable, and s 4(2) merely removes the presumption without reversing the position for such a class. So a competent candidate could not defensibly choose A - it asserts wrong law, not merely a less good answer. C fails because scientific study is educational, not a private hobby, on the face of the gift; D fails because charitable status depends on ss 2-4, with registration a separate regulatory step (the reasoning says this expressly); E fails because education stands alone and relief of poverty is a distinct s 3(1)(a) description. Reasoning states s 3(1)(b), the exclusively-charitable point and the sufficient-section-of-the-public point correctly. Checked the 28/04/2022 annotation to s 3 (application of s 3(1)(b) by the PCSC Act 2022 amendment to 2010 c.32 s 12) - it does not alter the list of descriptions. lawAsOf 2026-12-03; nothing since changes the answer. Ran npm run q:figures: no figure-audit problems. In scope: FLK2 trusts / charitable-trusts.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2011/25/section/3",
+    "https://www.legislation.gov.uk/ukpga/2011/25/section/2",
+    "https://www.legislation.gov.uk/ukpga/2011/25/section/4"
+  ],
+  "checkedAt": "2026-12-08T10:42:54.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-contract-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-136",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C independently before comparing: s 1(1)(b) C(RTP)A 1999 is engaged because the payment term purports to confer a benefit on Northgate, who is named (s 1(3)), and no contrary intention appears (s 1(2)); the third party needs no consideration. Opened s 1 and s 6 on legislation.gov.uk via the r.jina.ai text proxy (latest revised version, no outstanding effects; the s 6 exceptions - negotiable instruments, company constitution, employment contracts - are inapplicable). A fails because s 1 is a statutory exception to absolute privity; B fails because the Act imposes no consideration requirement on the third party; D fails because s 1(1) requires an identified third party and a benefit-purporting term and s 1(2) preserves a contrary intention; E fails because the Act applies to contracts generally, not only deeds. Reasoning states s 1(1), 1(2) and 1(3) accurately and applies them to these facts. Law current at 2026-12-08.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1999/31/section/1",
+    "https://www.legislation.gov.uk/ukpga/1999/31/section/6"
+  ],
+  "checkedAt": "2026-12-08T10:49:44.000Z"
+}

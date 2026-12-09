@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-land-law-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-136",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A independently: s 2 Prescription Act 1832 (opened verbatim on legislation.gov.uk via the r.jina.ai proxy, latest revised, unamended) provides that a claim to a way enjoyed by a person claiming right thereto without interruption for the full period of twenty years is not defeated merely by showing that the enjoyment began before that period, though it may be defeated in any other available way, and that forty years' enjoyment makes the right absolute and indefeasible unless it was enjoyed by some consent or agreement expressly given or made for that purpose by deed or writing. The facts give over twenty years' open, continuous, unobjectioned use without permission, so a prescriptive right of way is established; the register affects whether the right binds a purchaser, not whether it has been acquired. B fails because prescription is a recognised mode of creation; C fails because the twenty-year right is not indefeasible - only the forty-year limb, and even that yields to deed or writing consent, and interruption matters; D fails because the period is twenty years, not twelve; E fails because nothing arises on first use. Reasoning quotes the section's structure accurately. Law current at 2026-12-08.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Will4/2-3/71/section/2"
+  ],
+  "checkedAt": "2026-12-08T10:49:44.000Z"
+}

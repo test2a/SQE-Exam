@@ -1,7 +1,7 @@
 {
-  "bankVersion": "3df0d39be40b",
-  "generatedAt": "2026-12-08T08:11:15.350Z",
-  "lastVerifiedAt": "2026-12-08T08:11:15.350Z",
+  "bankVersion": "13f4fed60a5d",
+  "generatedAt": "2026-12-09T04:59:21.188Z",
+  "lastVerifiedAt": "2026-12-09T04:59:21.187Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -1020,13 +1020,14 @@
       "createdAt": "2026-12-08T06:38:52.000Z",
       "verifiedAt": "2026-12-08T08:11:15.307Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:opencode/subq-savant-1.4-free:verifier-129",
           "agent:bharatcode/glm-5.3-flash:verifier-128",
           "agent:opencode/tinsel-alpha-free:verifier-127"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T08:12:00.000Z",
+        "lawCheckedAt": "2026-12-08T08:13:29.000Z",
         "disputesResolved": 0
       }
     },
@@ -2024,13 +2025,14 @@
       "createdAt": "2026-12-08T06:38:52.000Z",
       "verifiedAt": "2026-12-08T08:11:15.330Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:opencode/subq-savant-1.4-free:verifier-129",
           "agent:bharatcode/glm-5.3-flash:verifier-128",
           "agent:opencode/tinsel-alpha-free:verifier-127"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T08:12:00.000Z",
+        "lawCheckedAt": "2026-12-08T08:13:29.000Z",
         "disputesResolved": 0
       }
     },
@@ -2094,13 +2096,14 @@
       "createdAt": "2026-12-08T06:38:52.000Z",
       "verifiedAt": "2026-12-08T08:11:15.350Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:opencode/subq-savant-1.4-free:verifier-129",
           "agent:bharatcode/glm-5.3-flash:verifier-128",
           "agent:opencode/tinsel-alpha-free:verifier-127"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T08:12:00.000Z",
+        "lawCheckedAt": "2026-12-08T08:13:29.000Z",
         "disputesResolved": 0
       }
     },
@@ -2168,13 +2171,14 @@
       "createdAt": "2026-12-03T06:01:15.482Z",
       "verifiedAt": "2026-12-08T07:59:08.662Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:opencode/subq-savant-1.4-free:verifier-130",
           "agent:opencode/tinsel-alpha-free:verifier-125",
           "agent:opencode/tinsel-alpha-free:verifier-109"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T07:57:01.000Z",
+        "lawCheckedAt": "2026-12-08T08:19:08.000Z",
         "disputesResolved": 0
       }
     },
@@ -2593,6 +2597,76 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-08T05:48:30.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0007",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "criminal-damage"
+      ],
+      "stem": "A man is charged with criminal damage after he broke a window in his neighbour's greenhouse to rescue his dog, which had become trapped inside. He says that he believed the neighbour had consented to him entering the greenhouse if the dog was in distress, although the neighbour had never said so and the man had never asked. The prosecution says that his belief was unreasonable and that he therefore had no lawful excuse. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is guilty, because a belief in consent is a lawful excuse only if it is reasonable, and his belief was not reasonable in the circumstances."
+        },
+        {
+          "key": "B",
+          "text": "He is not guilty: an honest belief in consent is a lawful excuse under section 5(2)(a), and section 5(3) makes reasonableness irrelevant."
+        },
+        {
+          "key": "C",
+          "text": "He is guilty, because a mistake about consent is a mistake of law and cannot excuse criminal damage."
+        },
+        {
+          "key": "D",
+          "text": "He is not guilty, because the greenhouse belonged to him and a person cannot damage his own property."
+        },
+        {
+          "key": "E",
+          "text": "He is guilty unless he can show that he had a written licence to enter the greenhouse."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 1(1) of the Criminal Damage Act 1971 requires the destruction or damage to be caused without lawful excuse, intending damage or being reckless as to it. Section 5(2)(a) treats a person as having a lawful excuse if, at the time of the act, he believed that the person or persons whom he believed to be entitled to consent had consented, or would have consented if they had known of the damage and its circumstances. Section 5(3) provides that it is immaterial whether the belief was justified or not, provided it was honestly held. The man's belief that the neighbour would consent in an emergency is therefore capable of being a lawful excuse even if it was unreasonable and even though the neighbour had never actually said so. Option A is the closest distractor because reasonableness feels intuitively relevant, but the statute expressly makes it irrelevant.",
+      "whyWrong": {
+        "A": "Section 5(3) makes the reasonableness of the belief irrelevant if it was honestly held; an unreasonable but honest belief can still found the excuse.",
+        "C": "A belief that the owner consented is a belief about a fact, not a mistake of law, and s 5(2)(a) is engaged.",
+        "D": "The greenhouse belonged to the neighbour, not to the man, so the ownership point is untrue.",
+        "E": "No written licence is required; s 5(2)(a) depends on an honest belief in consent, not on any document."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Criminal Damage Act 1971, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/1971/48/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Criminal Damage Act 1971, s 5 (without lawful excuse)",
+          "url": "https://www.legislation.gov.uk/ukpga/1971/48/section/5"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Criminal Law and Practice — criminal damage (Criminal Damage Act 1971, ss 1 and 5)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-25",
+      "createdAt": "2026-12-08T08:45:00.000Z",
+      "verifiedAt": "2026-12-09T04:59:21.116Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-138",
+          "agent:bharatcode/glm-5.3-flash:verifier-134"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T10:42:54.000Z",
         "disputesResolved": 0
       }
     },
@@ -3084,6 +3158,71 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-land-law-0007",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "easements-and-profits"
+      ],
+      "stem": "For more than twenty years the owner of a farm has used a track across his neighbour's field to reach a public road. He has done so openly, continuously and without asking permission, and the neighbour has never objected. Nothing about the use was concealed or forced. The neighbour has now locked a gate across the track and says the farmer has no legal right to use it because there is nothing in the register of title. The farmer wants to know whether he has acquired an easement. Which statement best describes his position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The farmer has acquired an easement: twenty years' open, continuous use as of right can establish a right of way under section 2 of the Prescription Act 1832."
+        },
+        {
+          "key": "B",
+          "text": "The farmer has acquired no right, because an easement can be created only by deed or express grant, and long use cannot create one."
+        },
+        {
+          "key": "C",
+          "text": "The farmer has acquired an absolute right, because twenty years' continuous use makes the right indefeasible regardless of consent, interruption or the register."
+        },
+        {
+          "key": "D",
+          "text": "The farmer has acquired no right, because the prescriptive period for an easement is twelve years."
+        },
+        {
+          "key": "E",
+          "text": "The farmer has acquired an easement automatically on first use, because the track is the only practical access to the road."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 2 of the Prescription Act 1832 provides that a claim to a way or other easement which has been actually enjoyed by a person claiming right to it, without interruption, for the full period of twenty years, is not defeated merely by showing that the enjoyment began before that period. The section also provides that forty years' enjoyment makes the right absolute and indefeasible unless it was enjoyed by consent or agreement given by deed or writing. The farmer's use was open, continuous and without permission, so it was enjoyed as of right rather than by force, stealth or leave, and twenty years is the relevant period. The absence of any entry in the register does not prevent the easement arising; it may affect whether the right binds a purchaser, but the question is whether it has been acquired. Option C is the closest distractor because it severs the twenty-year route from the forty-year route: twenty years gives a right that can still be defeated in other ways, while only forty years is absolute under the section.",
+      "whyWrong": {
+        "B": "Prescription is a recognised mode of creating an easement; a right of way may arise from long use as of right without any deed or express grant.",
+        "C": "Twenty years' enjoyment is enough to establish the claim, but it is not indefeasible; the section makes only forty years' enjoyment absolute unless it was by consent in writing.",
+        "D": "The prescriptive period in s 2 is twenty years, not twelve.",
+        "E": "No easement arises on first use; the use must continue as of right for the prescriptive period."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Prescription Act 1832, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/Will4/2-3/71/section/2"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Land Law — easements and profits (Prescription Act 1832, s 2)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-25",
+      "createdAt": "2026-12-08T08:45:00.000Z",
+      "verifiedAt": "2026-12-09T04:59:21.174Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-136",
+          "agent:bharatcode/glm-5.3-flash:verifier-134"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T10:49:44.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-property-practice-0001",
       "revision": 3,
       "flk": "FLK2",
@@ -3502,13 +3641,14 @@
       "createdAt": "2026-12-03T06:00:34.000Z",
       "verifiedAt": "2026-12-08T07:59:08.667Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:opencode/subq-savant-1.4-free:verifier-130",
           "agent:opencode/tinsel-alpha-free:verifier-125",
           "agent:opencode/tinsel-alpha-free:verifier-111"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T07:57:02.000Z",
+        "lawCheckedAt": "2026-12-08T08:19:08.000Z",
         "disputesResolved": 0
       }
     },
@@ -4164,13 +4304,14 @@
       "createdAt": "2026-12-03T06:01:15.482Z",
       "verifiedAt": "2026-12-08T07:59:08.668Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:opencode/subq-savant-1.4-free:verifier-130",
           "agent:opencode/tinsel-alpha-free:verifier-125",
           "agent:opencode/tinsel-alpha-free:verifier-111"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T07:57:03.000Z",
+        "lawCheckedAt": "2026-12-08T08:19:08.000Z",
         "disputesResolved": 0
       }
     },
@@ -4330,6 +4471,71 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-08T05:43:57.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0004",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "breach-of-trust-and-remedies"
+      ],
+      "stem": "A trustee of a family trust transferred GBP 80,000 of trust money to his own company eight years ago and used it to buy a van for the company. The beneficiaries have only now discovered the transfer. The trustee says that any claim is barred because more than six years have passed since the breach. The beneficiaries ask whether the limitation period defeats their claim. Which statement best describes the position under the Limitation Act 1980?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claim is barred, because an action by a beneficiary for breach of trust must be brought within six years of the breach in every case, whatever the trustee's conduct or dishonesty."
+        },
+        {
+          "key": "B",
+          "text": "The claim is barred, because the beneficiaries' right of action accrued when the transfer was made and they could have inspected the accounts."
+        },
+        {
+          "key": "C",
+          "text": "The claim is not barred, because actions by beneficiaries against trustees are subject to a twelve-year period."
+        },
+        {
+          "key": "D",
+          "text": "The claim is not barred, because there is no limitation period for any claim by a beneficiary against a trustee."
+        },
+        {
+          "key": "E",
+          "text": "The claim is not barred: section 21(1) imposes no period where the trustee retained trust property or acted fraudulently, and section 21(3) covers only other breaches."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Section 21(1) of the Limitation Act 1980 provides that no period of limitation applies to an action by a beneficiary under a trust where the action is for fraud or a fraudulent breach of trust to which the trustee was a party or privy, or to recover trust property or the proceeds of trust property from the trustee, or property previously received by the trustee and converted to his use. Section 21(3) then imposes a six-year period for other actions by a beneficiary to recover trust property or in respect of breach of trust. The trustee deliberately transferred trust money to his own company and applied it for the company's benefit, which is a fraudulent breach and a conversion of trust property to his use, so the six-year period does not bar the claim. Option A is the closest distractor because six years is the ordinary period for breach of trust, but s 21(1) removes it on these facts.",
+      "whyWrong": {
+        "A": "Six years is the period under s 21(3) for ordinary breaches, but s 21(1) removes any limitation period where the trustee has acted fraudulently or retained or converted trust property.",
+        "B": "The accrual date does not rescue the trustee: s 21(1) applies whatever the date of accrual where the breach is fraudulent or the property is retained or converted.",
+        "C": "The Act prescribes six years for ordinary breach of trust, not twelve.",
+        "D": "Section 21(3) still imposes six years for other breaches, so it is not true that no period ever applies."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Limitation Act 1980, s 21",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/21"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Trusts — breach of trust and remedies (Limitation Act 1980, s 21)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-25",
+      "createdAt": "2026-12-08T08:45:00.000Z",
+      "verifiedAt": "2026-12-09T04:59:21.187Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-138",
+          "agent:bharatcode/glm-5.3-flash:verifier-134"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-08T10:42:54.000Z",
         "disputesResolved": 0
       }
     },
