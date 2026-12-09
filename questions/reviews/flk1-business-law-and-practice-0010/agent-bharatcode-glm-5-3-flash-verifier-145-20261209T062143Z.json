@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-business-law-and-practice-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-145",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently before reading the key: sole trader has unlimited liability; an ordinary partner is jointly liable for firm debts under Partnership Act 1890 s 9; an LLP is a body corporate separate from its members (LLP Act 2000 s 1(2), members' contribution confined by s 1(4)); a member of a company limited by shares with fully paid shares loses nothing beyond the investment (CA 2006 s 3(2)); so answer B. Opened PA 1890 s 9, LLP Act 2000 s 1 and CA 2006 s 3 on legislation.gov.uk (latest revised, no outstanding effects) and the GOV.UK sole trader page: it states verbatim that sole trader businesses have unlimited liability and owners are personally responsible for all of the business's debts, matching the reasoning's use of it. s 9 verbatim ('liable jointly with the other partners ... for all debts and obligations of the firm incurred while he is a partner') supports the reasoning and the disposal of C: an internal agreement cannot cut down creditors' statutory right against every partner, and liability is not capped at agreed capital. A fails because a partnership is not a separate legal person (s 9 applies). D fails because a director is not personally liable for trade debts by virtue of office and s 3(2) limits member liability to amounts unpaid on shares, nil here on fully paid shares. E fails because s 1(3) unlimited capacity governs the LLP itself, while s 1(4) confines members' liability to what the Act provides, exactly as whyWrong states. Law current at 2026-12-03 and today; PA 1890 and LLP Act 2000 unamended on the relevant points. Topic business-vehicles is in data/taxonomy.json and squarely in the SRA FLK1 spec; plain text; five options; no second defensible answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/9",
+    "https://www.legislation.gov.uk/ukpga/2000/12/section/1",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/3",
+    "https://www.gov.uk/become-sole-trader"
+  ],
+  "checkedAt": "2026-12-09T06:21:43.000Z"
+}

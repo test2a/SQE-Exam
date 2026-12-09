@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-business-law-and-practice-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-145",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided independently before reading the key: s 168(1) CA 2006 removes a director by ordinary resolution AT A MEETING notwithstanding anything in any agreement, with special notice required by s 168(2); answer A. Opened ss 168, 288, 312 and 283 on legislation.gov.uk (latest revised, no outstanding effects) and Schedule 1 to SI 2008/3229. s 168(1) verbatim supports 'notwithstanding any agreement'; s 168(2) special notice; s 168(5)(a) preserves compensation/damages exactly as the reasoning states; s 288(2)(a) verbatim bars a s 168 removal resolution as a written resolution, so C fails; s 312(1) verbatim requires notice of intention to move the resolution to the company at least 28 days before the meeting, as the reasoning describes; s 283(1) fixes 75% for special resolutions, so B fails; D fails because s 168 vests the power in members and model articles Sch 1 SI 2008/3229 art 17 provides only for APPOINTMENT (ordinary resolution or board decision) and art 18 termination grounds include no removal power. Arithmetic: Hale 60% plus Sen 15% = 75% of votes against Okoro's 25%, a simple majority even on a poll. Service agreement cannot block removal (s 168(1)), so E fails; s 168(5)(a) preserves his compensation claim as the reasoning says. Law current at 2026-12-03 and today (ss 288/312 in force 1.10.2007; no post-lawAsOf amendments). Topic board-and-shareholder-decisions is in data/taxonomy.json and in the SRA FLK1 spec; plain text; five options; exactly one best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/168",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/288",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/312",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/283",
+    "https://www.legislation.gov.uk/uksi/2008/3229/schedule/1"
+  ],
+  "checkedAt": "2026-12-09T06:21:43.000Z"
+}

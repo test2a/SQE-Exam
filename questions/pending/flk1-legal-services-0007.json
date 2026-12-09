@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0007",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "undertakings-and-third-parties"
+  ],
+  "stem": "A solicitor acts for a claimant in a professional negligence action. To secure an adjournment of a hearing, she sends an email to the defendant's solicitors stating that 'our client will pay your client's costs of the adjourned hearing within 14 days'. The defendant's solicitors rely on that statement and the hearing is adjourned. The email was sent from her firm's address and signed with her own name. The claimant then refuses to pay and instructs the solicitor to write confirming that the promise was made on the claimant's behalf alone and that the firm takes no responsibility for it. What is the best statement of the solicitor's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claimant's instruction is effective: an undertaking given on behalf of a client is the client's undertaking, so the solicitor has done nothing she needs to correct and the firm may send the confirmation."
+    },
+    {
+      "key": "B",
+      "text": "The solicitor must ensure the costs are paid: her undertaking is personal to her under paragraph 1.3 of the Code of Conduct, and the claimant's refusal to pay does not release her from performing it."
+    },
+    {
+      "key": "C",
+      "text": "The email created no binding obligation, because an undertaking is effective only if it is given in a signed letter on the firm's letterhead and expressly uses the word 'undertake'."
+    },
+    {
+      "key": "D",
+      "text": "The solicitor's only duty is to report the claimant's refusal to the SRA; once she has reported it she has no further obligation in respect of the promise she gave."
+    },
+    {
+      "key": "E",
+      "text": "The obligation is owed by the firm alone, because undertakings are governed only by the Code of Conduct for Firms, so the solicitor herself commits no breach of the Code of Conduct for Solicitors."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "An undertaking is defined in the SRA glossary as a statement, given orally or in writing, whether or not it includes the word 'undertake' or 'undertaking', to someone who reasonably places reliance on it, that you or a third party will do something or cause something to be done, or refrain from doing something. Paragraph 1.3 of the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs requires the solicitor to perform all undertakings given by her, within an agreed timescale or, if none is agreed, within a reasonable amount of time, and paragraph 1.3 of the SRA Code of Conduct for Firms imposes the same duty on the firm. Her email statement that the client would pay within 14 days was sent in the course of practice from the firm's address over her own name, and the defendant's solicitors reasonably relied on it in agreeing to the adjournment. It is therefore an undertaking given by her: an undertaking that a third party, here the client, will do something is still the solicitor's undertaking. The obligation is personal to her and to the firm, and the claimant's later refusal neither releases her nor converts the promise into a client-only commitment, so she must see that the costs are paid, if necessary by satisfying the obligation herself. SRA guidance confirms that breach of an undertaking gives rise to a breach of professional conduct and could result in disciplinary action against the solicitor, the firm, its members and/or directors, and that undertakings given by solicitors can be enforced through the court's supervisory jurisdiction because solicitors are officers of the court (s 50 of the Solicitors Act 1974; Harcus Sinclair LLP and another v Your Lawyers Ltd [2021] UKSC 32). Option E is the close distractor: the Code of Conduct for Solicitors applies to the solicitor individually and she is personally accountable for compliance with it.",
+  "whyWrong": {
+    "A": "Under the glossary definition an undertaking includes a statement that a third party will do something; given by a solicitor in the course of practice it is an undertaking given by her, so paragraph 1.3 binds her whatever the client later instructs, and sending the confirmation would compound the breach.",
+    "C": "An undertaking may be given orally or in writing and need not use the word 'undertake'; the definition turns on whether someone reasonably places reliance on the statement, not on its form, signature or letterhead.",
+    "D": "Reporting the client's refusal does not discharge paragraph 1.3: the duty to perform the undertaking continues until it is performed or released by the person to whom it was given, and a report to the SRA is no substitute for performance.",
+    "E": "The Code of Conduct for Solicitors applies to solicitors, RELs, RFLs and RSLs personally, its paragraph 1.3 uses 'you', and the solicitor is personally accountable for compliance with it, so an undertaking she gave engages her own obligations as well as the firm's."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, para 1.3 (current version in effect from 11 April 2025)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Firms, para 1.3 (current version in effect from 11 April 2025)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA Standards and Regulations Glossary, definition of 'undertaking'",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA guidance, Undertakings given by, or on behalf of, incorporated practices (published 9 August 2022)",
+      "url": "https://www.sra.org.uk/solicitors/guidance/undertakings-behalf-incorporated-practices/"
+    },
+    {
+      "type": "case",
+      "cite": "Harcus Sinclair LLP and another v Your Lawyers Ltd [2021] UKSC 32",
+      "url": "https://supremecourt.uk/uploads/uksc_2019_0098_judgment_13929e187b.pdf"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Legal Services — undertakings and dealing with third parties (Code of Conduct for Solicitors para 1.3; Code of Conduct for Firms para 1.3)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-31",
+  "createdAt": "2026-12-09T06:14:00.000Z"
+}
