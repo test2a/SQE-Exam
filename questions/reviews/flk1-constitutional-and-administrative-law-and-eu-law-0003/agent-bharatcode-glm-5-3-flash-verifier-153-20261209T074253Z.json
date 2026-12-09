@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-153",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key: I chose B, matching the key. Opened Scotland Act 1998 s 28 (latest revised version) via the r.jina.ai text proxy of legislation.gov.uk and confirmed the title and text: s 28(7) 'This section does not affect the power of the Parliament of the United Kingdom to make laws for Scotland'; s 28(8) (added by Scotland Act 2016 ss 2, 72(7), in force 23.5.2016) 'it is recognised that the Parliament of the United Kingdom will not normally legislate with regard to devolved matters without the consent of the Scottish Parliament'. The reasoning quotes both subsections accurately and correctly characterises s 28(8) as a statutory recognition of the Sewel convention, politically enforceable only; a UK Act passed without a legislative consent motion is still law. Disposals: A is wrong because s 28(7) expressly preserves the UK Parliament's power, so devolved competence is not exclusive; C is wrong because an LCM is a convention-based political step, not a legal condition and it does not give a UK Act force in Scotland; D is wrong because there is no automatic voidness rule for devolved Acts, and implied repeal operates by ordinary principles; E is wrong because the Scottish courts do not certify or consent to UK legislation. Law currency: page states there are no known outstanding effects on s 28; s 28(8) has been in force since 23.5.2016, so nothing changed between lawAsOf 2026-12-03 and today (2026-12-09). Scope: 'devolution' is a topic under FLK1 constitutional-and-administrative-law-and-eu-law in data/taxonomy.json and matches the specRef; English law; standard difficulty appropriate for SQE1. Single best answer: only B is defensible; A contradicts s 28(7) and C, D and E state rules that do not exist.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1998/46/section/28",
+    "https://www.legislation.gov.uk/ukpga/2016/11/section/2"
+  ],
+  "checkedAt": "2026-12-09T07:42:53.000Z"
+}

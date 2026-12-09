@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:28:50.609Z",
+  "generatedAt": "2026-12-09T07:48:47.507Z",
   "questions": [
     {
       "id": "flk1-business-law-and-practice-0001",
@@ -435,7 +435,7 @@
     },
     {
       "id": "flk1-constitutional-and-administrative-law-and-eu-law-0003",
-      "verified": false,
+      "verified": true,
       "stem": "The Scottish Parliament passes an Act regulating the licensing of short-term lets in Scotland. A UK government minister believes the Act harms the UK single market and wants to legislate on the same subject for the whole of the United Kingdom. The Scottish Government says that the UK Parliament cannot legislate on a devolved matter without Scotland's consent. Which statement best describes the constitutional position?",
       "options": [
         {
@@ -893,6 +893,114 @@
         "C": "Rule 26.9(4) makes the small claims track the normal track only for claims valued at not more than 10,000 pounds, and the parties' status as limited companies is not one of the allocation criteria in rule 26.13(1); at 12,500 pounds this claim is above the small claims limit.",
         "D": "Rule 26.9(7)(a) makes the intermediate track the normal track only where the claim is suitable for neither the small claims track nor the fast track; a one-day document claim needing no expert evidence is suitable for the fast track, whatever the intermediate track's monetary ceiling.",
         "E": "The track is decided by the court after the directions questionnaires are filed under rule 26.7(1); under rule 26.13(1)(h) the parties' views are only one factor in the allocation decision, and rule 26.14 allows the parties to agree a complexity band within a track, not the track itself."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-dispute-resolution-0006",
+      "verified": false,
+      "stem": "Your firm acts for a catering company which has issued a claim against a former client for unpaid invoices. The court issued the claim form on 3 August 2026. The defendant has instructed no solicitor and has given no address for service, so on Wednesday 2 December 2026 your firm posts the claim form and particulars of claim by first class post to his last known address. They arrive on Friday 4 December 2026. The supervising partner asks whether the claim has been served in time, given that the four-month period for serving the claim form has now expired. What is the best answer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Service is invalid, because the claim form was not deemed served until 4 December 2026, which is after the four-month period for service expired on 3 December 2026."
+        },
+        {
+          "key": "B",
+          "text": "Service is valid, because posting the claim form on 2 December 2026 completed the required step within the four-month period, and the claim form is deemed served on 4 December 2026."
+        },
+        {
+          "key": "C",
+          "text": "Service is valid only if the defendant received the claim form before 3 December 2026, because service takes effect on receipt rather than on a deemed date."
+        },
+        {
+          "key": "D",
+          "text": "Service is invalid, because first class post may be used only for documents other than a claim form, which must be served personally or by a method the court has authorised."
+        },
+        {
+          "key": "E",
+          "text": "Service is valid, but the four-month period runs from deemed service rather than from issue, so the claimant in fact had until 4 April 2027 to serve the claim form."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "CPR Part 6 permits a claim form to be served by first class post (r 6.3) and provides that a claim form served within the jurisdiction is deemed to be served on the second business day after completion of the relevant step under r 7.5(1). Rule 7.5(1) requires the claimant to complete that step before midnight on the calendar day four months after the date of issue, which here is 3 December 2026; it does not require the claim form to be deemed served, or to arrive, by that date. Posting on Wednesday 2 December 2026 completed the step in time. The first business day after posting was Thursday 3 December and the second was Friday 4 December, so the claim form is deemed served on 4 December 2026. Option A is the closest distractor because a deemed service date after the deadline looks fatal, but the rule fixes the deadline by reference to the step, not by reference to the deemed date. Actual receipt is irrelevant to deemed service, and the period runs from issue, not from service.",
+      "whyWrong": {
+        "A": "Rule 7.5(1) sets the deadline by reference to completion of the step required for the chosen method of service, not by reference to the date of deemed service, so a deemed service date of 4 December does not make posting on 2 December late.",
+        "C": "Deemed service under Part 6 operates whether or not the claim form actually reaches the defendant; receipt affects when the defendant learns of the claim, not whether service was effected in time.",
+        "D": "First class post is an expressly permitted method of serving a claim form under CPR r 6.3(1)(b); personal service and court-authorised methods are alternatives, not the only permitted routes.",
+        "E": "The four months run from the date the claim form was issued, not from deemed service; reading the period from 4 December 2026 would extend the deadline to 4 April 2027, which the rule does not permit."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-dispute-resolution-0007",
+      "verified": false,
+      "stem": "Your firm acts for a joinery company defending a claim brought by a hotel operator in the County Court. The hotel alleges that the staircase your client installed is unsafe and claims the cost of remedial works and lost bookings. At the first case management conference the court directed standard disclosure. The client's operations director asks what the company must put on its list of documents. He accepts that an internal email from the site foreman, recording that the fixings used were weaker than the specification required, would help the hotel, and he asks whether the email may be left out because it is an internal document written in confidence. What is the best advice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only the documents on which the company relies, because disclosure is confined to the issues that the company itself has raised in its defence."
+        },
+        {
+          "key": "B",
+          "text": "Every document about the staircase that the company holds, because standard disclosure requires disclosure of all documents within its control."
+        },
+        {
+          "key": "C",
+          "text": "The documents the company relies on and those that damage its own case, but the foreman's email may be withheld because it was written in confidence."
+        },
+        {
+          "key": "D",
+          "text": "The documents the company relies on, those that adversely affect either party's case, and those that support the hotel's case, including the foreman's email."
+        },
+        {
+          "key": "E",
+          "text": "The documents the company relies on and those that the hotel has asked for, because a party need not disclose a document its opponent has not requested."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "CPR r 31.6 defines standard disclosure: the documents on which a party relies, the documents which adversely affect its own case, adversely affect another party's case or support another party's case, and documents required by a relevant practice direction. Rule 31.7 requires a reasonable search for the documents in the second group, and r 31.8 limits the duty to documents in the party's control, meaning physical possession, a right to possession or a right to inspect or take copies. The foreman's email records that weaker fixings were used, so it both adversely affects the company's own case and supports the hotel's case; it must be identified in the list even though the company would rather not disclose it. Confidentiality is not a ground for withholding a document: r 31.19 allows withholding only where there is a right or duty to do so, such as legal professional privilege, and an internal operational email about the works is not privileged. The hotel's right to inspect the disclosed email is a separate matter governed by r 31.3.",
+      "whyWrong": {
+        "A": "Standard disclosure is not limited to the issues the disclosing party has raised; r 31.6 requires a party to disclose documents that adversely affect another party's case and documents that support another party's case.",
+        "B": "The duty is limited to the categories in r 31.6 and to documents in the party's control after a reasonable search under r 31.7; it is not a duty to disclose every document about the subject matter of the claim.",
+        "C": "Confidence is not a ground for withholding disclosure or inspection, and this email is not covered by legal professional privilege; because it harms the company's case and supports the hotel's, it must be disclosed.",
+        "E": "A party must disclose the categories in r 31.6 whether or not the opponent has asked for them; disclosure is not a response to a request, although a party may later apply for specific disclosure under r 31.12."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-dispute-resolution-0008",
+      "verified": false,
+      "stem": "Your firm acts for a facilities company which claimed against a former supplier over a failed air-conditioning installation. Before proceedings were issued, the supplier's solicitors twice offered to refer the dispute to mediation at the supplier's expense. Your client refused both offers, saying that its case was strong and that it wanted a judgment it could enforce. The claim has now succeeded at trial, although the judge awarded less than the client had claimed, and the supplier argues that the client should be deprived of its costs because of the refusal. The client asks about its exposure. What is the best advice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court may deprive the client of some or all of its costs, or order it to pay the supplier's costs, if the refusal was unreasonable, and the strength of the case is relevant but not decisive."
+        },
+        {
+          "key": "B",
+          "text": "The client's costs are secure because costs follow the event, and a refusal to mediate can affect costs only where the court had already ordered the parties to mediate."
+        },
+        {
+          "key": "C",
+          "text": "The refusal can affect costs only if the supplier proves that a mediation would in fact have settled the claim, because otherwise the refusal has caused no loss."
+        },
+        {
+          "key": "D",
+          "text": "The court must order the client to pay the supplier's costs on the indemnity basis, because refusing a reasonable offer to mediate is a breach of the overriding objective."
+        },
+        {
+          "key": "E",
+          "text": "The court cannot take the refusal into account at all, because a party cannot be compelled to mediate and any pressure to do so obstructs its right of access to a court."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The court has a discretion over costs, and Halsey v Milton Keynes General NHS Trust establishes that a successful party may be deprived of some or all of its costs, or ordered to pay the other side's costs, where it unreasonably refused to agree to ADR. The burden lies on the unsuccessful party to show that the refusal was unreasonable, because such an order is an exception to the general rule that costs follow the event (Halsey at [13]). The relevant factors include the nature of the dispute, the merits, other settlement attempts, the cost of mediation, any delay and whether mediation had a reasonable prospect of success (Halsey at [16]); a party's belief in a strong case is relevant but no single factor is decisive (Halsey at [18] to [19]). Here the supplier offered to bear the cost of mediation in a commercial dispute that was plainly suitable for it, and the client refused because it wanted judgment, so it faces a real risk of a costs sanction, although the outcome remains discretionary. CPR r 1.4(2)(e) now requires the court to order or encourage ADR, and Churchill v Merthyr Tydfil County Borough Council confirms that the court may lawfully order parties to engage in it, so Halsey at [9] to [10] on compulsion is no longer followed.",
+      "whyWrong": {
+        "B": "Costs follow the event only as the general rule, and Halsey shows that a refusal to mediate can be sanctioned without any court order, because the sanction addresses the party's conduct rather than disobedience to a direction.",
+        "C": "Halsey treats whether ADR had a reasonable prospect of success as one factor among several, and the supplier does not have to prove that mediation would have settled the claim; the court does not investigate why a mediation would have failed.",
+        "D": "A costs sanction for refusing mediation is discretionary, not mandatory, and an order on the indemnity basis is reserved for conduct outside the ordinary run of litigation; Halsey speaks of depriving a successful party of costs or ordering it to pay the other side's costs.",
+        "E": "The court may encourage and, since Churchill v Merthyr Tydfil County Borough Council, may order parties to engage in ADR under CPR r 1.4(2)(e); a refusal of a reasonable offer can therefore be taken into account when the court exercises its costs discretion."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -2433,7 +2541,7 @@
     },
     {
       "id": "flk2-property-practice-0009",
-      "verified": false,
+      "verified": true,
       "stem": "A landlord grants a tenant a three-year lease of a shop. The lease contains no break clause and no contracting-out notice. The tenant trades from the shop throughout the term. Near the end of the term the landlord wants the tenant out so that it can redevelop the site. The landlord serves a notice under section 25 of the Landlord and Tenant Act 1954 stating that it will oppose a new tenancy on the ground that it intends to demolish or reconstruct the premises. The tenant says the lease will simply expire at the end of the term. Which statement best describes the position?",
       "options": [
         {
@@ -2971,7 +3079,7 @@
     },
     {
       "id": "flk2-trusts-0006",
-      "verified": false,
+      "verified": true,
       "stem": "A family trust gives the trustees discretion to pay income to the settlor's three children, aged 17, 19 and 21. The settlor wants to vary the trust to exclude the 17-year-old and to extend the trust period. The two adult children consent. The 17-year-old, acting through her guardian, refuses. The trustees ask whether the court can approve the variation on her behalf. Which statement best describes the position under the Variation of Trusts Act 1958?",
       "options": [
         {

@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-trusts-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-152",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "My answer before reading the key: the court may approve the variation on behalf of the 17-year-old (an infant, incapable of assenting by reason of infancy) if the arrangement is for her benefit, i.e. D. Opened Variation of Trusts Act 1958 s 1 (Latest available (Revised)) via the r.jina.ai text proxy; title and URL confirmed. Verified s 1(1)(a): persons 'having, directly or indirectly, an interest, whether vested or contingent, under the trusts who by reason of infancy or other incapacity is incapable of assenting', and the proviso that 'the court shall not approve an arrangement on behalf of any person unless the carrying out thereof would be for the benefit of that person' (except under para (d)). The reasoning's statement of s 1(1)(a) and s 1(1)(b) matches the statutory text, and the benefit condition in option D mirrors the proviso. Page shows 'no known outstanding effects'; amendments of 01/02/1991 and 01/10/2007 (Mental Capacity Act 2005, affecting s 1(3)) are pre-lawAsOf and reflected in the displayed text; nothing after 2026-12-03 or as at today changes the answer. Distractors: A is wrong because the power is confined to persons incapable of assenting (infants or mentally incapacitated), not any refusing beneficiary; B is wrong because a minor's refusal, even through a guardian, does not bind the court under s 1(1)(a); C is wrong because unanimity is not required where the court can consent for a s 1(1) person; E is wrong because infancy is expressly a ground. Topic 'variation-of-trusts' exists in taxonomy for FLK2 trusts; in scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Eliz2/6-7/53/section/1"
+  ],
+  "checkedAt": "2026-12-09T07:42:27.000Z"
+}

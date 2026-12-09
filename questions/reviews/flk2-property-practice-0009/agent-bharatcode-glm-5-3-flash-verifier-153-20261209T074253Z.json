@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-property-practice-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-153",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key: I chose B, matching the key. Opened LTA 1954 ss 23, 24, 25, 30 and 38A (latest revised versions) via the r.jina.ai text proxy of legislation.gov.uk and confirmed the titles and text. s 24(1) verbatim: 'A tenancy to which this Part of this Act applies shall not come to an end unless terminated in accordance with the provisions of this Part of this Act; and ... either the tenant or the landlord under such a tenancy may apply to the court for an order for the grant of a new tenancy (a) if the landlord has given notice under section 25 ...'. s 25(1)-(2) confirm the notice specifies a termination date and is effective only if given not more than 12 nor less than 6 months before it, so it does not terminate the tenancy immediately; s 25(6)-(7) require the notice to state opposition and specify a s 30(1) ground. s 30(1)(f) verbatim covers the landlord's intention to demolish or reconstruct the premises or a substantial part and that it could not reasonably do so without obtaining possession, so the court decides whether that ground is made out. s 23(1) confirms Part II applies to premises occupied for the purposes of a business (the 3-year shop term exceeds 6 months, so the short-term exclusion in s 24/23 does not bite), and s 38A confirms contracting out requires a warning notice under the 2003 Order procedure, which the stem says was not served, so the tenant has security of tenure. The reasoning states all of this accurately. Disposals: A is wrong because s 24(1) prevents a protected business tenancy from simply expiring at the end of the fixed term; C is wrong because continuation is not an automatic further three-year term but continues under the Act until terminated per the statutory procedure; D is wrong because a s 25 notice starts the process and specifies a termination date at least 6 months ahead, it does not terminate immediately; E is wrong because Part II protects business tenancies (residential protection lies elsewhere) and no renewal premium exists. Law currency: the legislation.gov.uk pages state ss 23-25, 30 and 38A are up to date with all changes known to be in force on or before 6-8 December 2026; the only outstanding change (insertion of s 63(2A)-(2C) by the Leasehold and Freehold Reform Act 2024 s 65) is not yet in force and does not touch ss 24, 25 or 30, so nothing between lawAsOf 2026-12-03 and today changes the answer. Scope: 'security-of-tenure-lta-1954' is a topic under FLK2 property-practice in data/taxonomy.json and matches the specRef; English and Welsh law; standard difficulty. Single best answer: B; A, C, D and E each contradict ss 24, 25 or 30 as read.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/23",
+    "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/24",
+    "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/25",
+    "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/30",
+    "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/38A"
+  ],
+  "checkedAt": "2026-12-09T07:42:53.000Z"
+}

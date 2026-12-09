@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0003",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-152",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided the answer before reading the key: the UK Parliament retains power to legislate for Scotland on devolved matters, subject only to the Sewel/LCM convention, so B. Opened Scotland Act 1998 s 28 (Latest available (Revised)) via the r.jina.ai text proxy; URL and title confirmed as the Scotland Act 1998 s 28 page. Verified s 28(7): 'This section does not affect the power of the Parliament of the United Kingdom to make laws for Scotland' and s 28(8) (added 23.5.2016 by Scotland Act 2016 s 2): the UK Parliament 'will not normally legislate with regard to devolved matters without the consent of the Scottish Parliament'. The reasoning quotes both subsections accurately and correctly frames the consent rule as a convention, not a legal limit. Distractors: A fails because s 28(7) expressly preserves UK power, so competence is not exclusive; C fails because a legislative consent motion is political, not a legal condition for validity; D fails because there is no automatic voidness of devolved legislation where Westminster legislates; E fails because courts neither certify nor consent to UK Acts. Checked the textual-amendment list on the page: only s 28(8) was added, in 2016; nothing after lawAsOf 2026-12-03 and nothing as at today (2026-12-09) changes the answer. In scope for FLK1 constitutional law, topic 'devolution' in data/taxonomy.json; difficulty appropriate.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1998/46/section/28",
+    "https://www.legislation.gov.uk/ukpga/2016/11/section/2"
+  ],
+  "checkedAt": "2026-12-09T07:42:27.000Z"
+}

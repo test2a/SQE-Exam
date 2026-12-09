@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-149",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the key: A. Opened Edwards v Edwards [2007] EWHC 1119 (Ch) on Find Case Law and read Lewison J at [47](i)-(ix): in a testamentary disposition of assets, unlike a lifetime disposition, there is no presumption of undue influence; whether it procured the will is a question of fact and the burden lies on the person asserting it, and it is not enough that the facts are consistent with the hypothesis; undue influence means coercion, in the sense that the testator's will is overborne, or fraud; coercion is pressure that overpowers the volition without convincing the judgment, distinct from mere persuasion and appeals to ties of affection, which are legitimate. At [55] the judge records that Terry had every motive and the opportunity, but does not treat those as decisive: he asks whether the opportunity was taken, finds that it was on the fabricated accusations, and at [56] pronounces against the will. So [55] supports the proposition that motive and opportunity alone do not invalidate a will; they must be acted on. A states the burden, the insufficiency of opportunity and motive, and the coercion/persuasion distinction for the allegation the son actually makes. Distractors: B is wrong because [47](i) negatives any presumption in testamentary cases; the presumption it describes belongs to lifetime transactions. C is wrong because [47](v) treats persuasion and appeals to affection as legitimate, so daily contact is not itself fatal. D is wrong because a solicitor-drawn will is not immune: in Edwards itself the will was drawn and executed through KTP Solicitors and was pronounced against at [56]. E is wrong because capacity and undue influence are separate grounds and the son need not prove incapacity first. Banks v Goodfellow (1870) LR 5 QB 549 is the capacity test, confirmed as still the governing test in Key v Key [2010] EWHC 408 (Ch) at [93], and capacity is not in issue on these facts because the doctor confirms the widow is lucid and knows the extent of her property. Spec: taxonomy FLK2 wills-and-administration-of-estates/testamentary-capacity-and-undue-influence; the SQE1 FLK2 specification lists testamentary capacity, knowledge and approval, duress and undue influence, and who has the burden of proof when challenging validity. English and Welsh law. Law current: Edwards and Banks v Goodfellow remain the governing statements read today, and nothing after lawAsOf 2026-12-03 changes them. Single best answer: only A is defensible, and the nearest distractor D is answered by Edwards itself rather than by any fact outside the stem.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2007/1119",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2010/408",
+    "https://sqe.sra.org.uk/assessments/sqe1-assessments/sqe1-specification/flk2"
+  ],
+  "checkedAt": "2026-12-09T07:39:51.039Z"
+}

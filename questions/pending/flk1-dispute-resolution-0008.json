@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0008",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "adr-and-mediation"
+  ],
+  "stem": "Your firm acts for a facilities company which claimed against a former supplier over a failed air-conditioning installation. Before proceedings were issued, the supplier's solicitors twice offered to refer the dispute to mediation at the supplier's expense. Your client refused both offers, saying that its case was strong and that it wanted a judgment it could enforce. The claim has now succeeded at trial, although the judge awarded less than the client had claimed, and the supplier argues that the client should be deprived of its costs because of the refusal. The client asks about its exposure. What is the best advice?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The court may deprive the client of some or all of its costs, or order it to pay the supplier's costs, if the refusal was unreasonable, and the strength of the case is relevant but not decisive."
+    },
+    {
+      "key": "B",
+      "text": "The client's costs are secure because costs follow the event, and a refusal to mediate can affect costs only where the court had already ordered the parties to mediate."
+    },
+    {
+      "key": "C",
+      "text": "The refusal can affect costs only if the supplier proves that a mediation would in fact have settled the claim, because otherwise the refusal has caused no loss."
+    },
+    {
+      "key": "D",
+      "text": "The court must order the client to pay the supplier's costs on the indemnity basis, because refusing a reasonable offer to mediate is a breach of the overriding objective."
+    },
+    {
+      "key": "E",
+      "text": "The court cannot take the refusal into account at all, because a party cannot be compelled to mediate and any pressure to do so obstructs its right of access to a court."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The court has a discretion over costs, and Halsey v Milton Keynes General NHS Trust establishes that a successful party may be deprived of some or all of its costs, or ordered to pay the other side's costs, where it unreasonably refused to agree to ADR. The burden lies on the unsuccessful party to show that the refusal was unreasonable, because such an order is an exception to the general rule that costs follow the event (Halsey at [13]). The relevant factors include the nature of the dispute, the merits, other settlement attempts, the cost of mediation, any delay and whether mediation had a reasonable prospect of success (Halsey at [16]); a party's belief in a strong case is relevant but no single factor is decisive (Halsey at [18] to [19]). Here the supplier offered to bear the cost of mediation in a commercial dispute that was plainly suitable for it, and the client refused because it wanted judgment, so it faces a real risk of a costs sanction, although the outcome remains discretionary. CPR r 1.4(2)(e) now requires the court to order or encourage ADR, and Churchill v Merthyr Tydfil County Borough Council confirms that the court may lawfully order parties to engage in it, so Halsey at [9] to [10] on compulsion is no longer followed.",
+  "whyWrong": {
+    "B": "Costs follow the event only as the general rule, and Halsey shows that a refusal to mediate can be sanctioned without any court order, because the sanction addresses the party's conduct rather than disobedience to a direction.",
+    "C": "Halsey treats whether ADR had a reasonable prospect of success as one factor among several, and the supplier does not have to prove that mediation would have settled the claim; the court does not investigate why a mediation would have failed.",
+    "D": "A costs sanction for refusing mediation is discretionary, not mandatory, and an order on the indemnity basis is reserved for conduct outside the ordinary run of litigation; Halsey speaks of depriving a successful party of costs or ordering it to pay the other side's costs.",
+    "E": "The court may encourage and, since Churchill v Merthyr Tydfil County Borough Council, may order parties to engage in ADR under CPR r 1.4(2)(e); a refusal of a reasonable offer can therefore be taken into account when the court exercises its costs discretion."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "CPR r 1.4(2)(e) (active case management: ordering or encouraging ADR)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part01"
+    },
+    {
+      "type": "case",
+      "cite": "Halsey v Milton Keynes General NHS Trust [2004] EWCA Civ 576, [2004] 1 WLR 3002",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/576"
+    },
+    {
+      "type": "case",
+      "cite": "Churchill v Merthyr Tydfil County Borough Council [2023] EWCA Civ 1416",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/1416"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Dispute Resolution — alternative dispute resolution and mediation: the court's encouragement of ADR and the costs consequences of refusing to mediate (CPR r 1.4; Halsey)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-30",
+  "createdAt": "2026-12-09T07:41:00.000Z"
+}

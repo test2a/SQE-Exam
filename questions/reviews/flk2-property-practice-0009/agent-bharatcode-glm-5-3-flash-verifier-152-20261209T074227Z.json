@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-property-practice-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-152",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "My answer before reading the key: B, because s 24(1) keeps the business tenancy in existence until terminated in accordance with Part II, and the s 25 notice merely starts that process. Opened LTA 1954 ss 24, 25 and 30 (Latest available (Revised)) via the r.jina.ai text proxy; titles and URLs confirmed. Verified s 24(1): 'A tenancy to which this Part of this Act applies shall not come to an end unless terminated in accordance with the provisions of this Part of this Act', with either party able to apply for a new tenancy after a s 25 notice or s 26 request. Verified s 25(1)-(2), (4) and (6): the notice specifies a date of termination, must be given not more than twelve nor less than six months before it, not earlier than contractual effluxion (s 25(4)), and must state opposition; it does not terminate immediately. Verified s 30(1)(f): landlord intending to demolish or reconstruct the premises or a substantial part, and unable reasonably to do so without possession - the ground stated in the stem. The reasoning states ss 24, 25, 30 correctly and correctly notes the shop qualifies under s 23 and no s 38A contracting-out was made. Page text is current; no amendment after lawAsOf 2026-12-03, and none as at today, alters the answer. Distractors: A is wrong because s 24(1) prevents simple effluxion; C is wrong because there is no automatic fresh three-year term, only continuation until the statutory process concludes; D is wrong because a s 25 notice does not terminate immediately; E is wrong because Part II protects business tenancies and involves no renewal premium. Topic 'security-of-tenure-lta-1954' exists in taxonomy for FLK2 property practice; in scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/24",
+    "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/25",
+    "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/30"
+  ],
+  "checkedAt": "2026-12-09T07:42:27.000Z"
+}

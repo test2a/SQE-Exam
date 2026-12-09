@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-dispute-resolution-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-149",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the key: C. Opened CPR Part 7 at justice.gov.uk (page marked 'Updated: Monday, 11 March 2024', read today 2026-12-09) and read the rules verbatim. r 7.2(1): proceedings are started when the court issues a claim form at the claimant's request, and a claim form is issued on the date entered on it. r 7.4(1): particulars of claim must be contained in or served with the claim form, or, subject to paragraph (2), be served on the defendant by the claimant within 14 days after service of the claim form. r 7.4(2): they must be served no later than the latest time for serving a claim form. r 7.4(3): a copy must be filed within 7 days of service unless already filed. r 7.5(1): where the claim form is served within the jurisdiction, the claimant must complete the step required by the table before midnight on the calendar day four months after issue. Option C reproduces r 7.4(1)(b) and r 7.4(2) with the r 7.5(1) outside limit. Distractors: A is contradicted by r 7.4(1)(b), which expressly permits separate later service; B is contradicted by the 14-day limit and the r 7.4(2) outside limit; D moves the 14 days to the claim form and to the date of issue, whereas r 7.5(1) allows four months for service of the claim form and the 14 days attaches to the particulars and runs from service of the claim form, so no lapse follows; E is contradicted by r 7.4(1)(b), which places service of the particulars on the claimant, and by r 7.4(3), which places the filing duty on the claimant after separate service, the court office not serving them on issue. The reasoning states each rule accurately, applies it to the facts without a gap, and correctly identifies D as the nearest distractor. Spec: taxonomy dispute-resolution/commencing-proceedings; the SQE1 FLK1 specification lists issuing a claim form, service of a claim form within the jurisdiction, and the purpose, structure and content of a claim form and particulars of claim, so this is in scope. English and Welsh law. Law current: the consolidated text opened today still contains r 7.4 in this form, and nothing after lawAsOf 2026-12-03 changes it. Single best answer: only C is compliant; a competent candidate could not defend any other option.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07",
+    "https://sqe.sra.org.uk/assessments/sqe1-assessments/sqe1-specification/flk1"
+  ],
+  "checkedAt": "2026-12-09T07:39:51.039Z"
+}

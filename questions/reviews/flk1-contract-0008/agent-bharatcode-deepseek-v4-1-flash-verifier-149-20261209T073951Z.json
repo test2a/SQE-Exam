@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-contract-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-149",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the key: D. Opened Foakes v Beer (1884) 9 App Cas 605 in full through the r.jina.ai text proxy on the opencasebook report printed in the question's authorities; the report is headed 'JOHN WESTON FOAKES, APPELLANT v. JULIA BEER, RESPONDENT, HOUSE OF LORDS, 16 May 1884', and Lord Selborne LC holds that a promise to relinquish interest on a judgment debt is not supported by the debtor's payment of part of the sum already due, so part payment is not consideration. Opened Collier v P & M J Wright (Holdings) Ltd [2007] EWCA Civ 1329 on Find Case Law: at [23] Arden LJ says a promise to pay part of what is already owed 'is not good consideration: see the rule in Pinnel's case as explained in Foakes v Beer'; at [33] she quotes Lord Denning MR in D & C Builders v Rees on the true accord; at [37] she says the effect of promissory estoppel 'is usually suspensory only' but that the right to recover may be extinguished if resiling is sufficiently inequitable. Opened High Trees [1947] KB 130 as a PDF ([1947] KB 130, KBD, Denning J): a promise intended to create legal relations, known to be relied on and in fact relied on, binds the promisor so that he cannot act inconsistently with it, and the rent reduction bound the landlord only while the wartime conditions giving rise to it continued. Distractors: A fails because part payment of a liquidated debt is no consideration, so there is no binding variation; B fails because estoppel is a shield, High Trees expressly declining to give a cause of action on the promise; C fails because the equitable bar means the builder is not without a defence; E fails because the instalments discharged the debt pro tanto, so there is no total failure of consideration and no restitutionary claim. Law current: Foakes v Beer has not been overruled and Collier restates it in 2007; nothing after lawAsOf 2026-12-03 changes the answer. Spec: taxonomy contract/consideration-and-estoppel; consideration is in the SQE1 FLK1 formation list. English and Welsh law.\n\nWhy changes-requested rather than approve. (1) npm run q:figures -- --id flk1-contract-0008 fails with four problems: options A and B carry 6,000 pounds, E carries 2,000 pounds, and the reasoning mentions only 10,000 pounds once, so no option figure is accounted for and the stem's arithmetic is never shown. AGENTS.md 9 requires the working in the reasoning and a passing figure audit before review; the reasoning should state that the debt is 10,000, the accord was to take 6,000 payable as six instalments of 1,000, the builder has paid 2,000, and the supplier now claims 8,000 (10,000 - 2,000). (2) The reasoning cites Collier [37] but never confronts [42], where Arden LJ says that where the debtor offers part, the creditor voluntarily accepts, and the debtor pays that part in full on the accord, the estoppel extinguishes the right to the balance. Because the builder has paid only 2,000 of the 6,000, extinction has not arisen and suspension is correct here, but the reasoning should say why rather than assert flatly that the effect 'is suspensory'. (3) The stem should state that the builder has kept to the instalment accord and that no instalment is in arrears; as drafted it does not say so, and the estoppel depends on the debtor honouring the agreement (Collier [32], quoting Chitty: it is not inequitable where the debtor has failed to perform the promise to pay the smaller amount). On the natural reading D is the best answer and the other five gates pass; the figure audit failure and the [37]/[42] gap are why reasoningSound fails.",
+  "citations": [
+    "https://opencasebook.org/casebooks/276-contracts-cases-and-materials/resources/5.5.15-foakes-v-beer/",
+    "https://sites.units.it/dircomp/sito/Central%20London%20Property%20Trust%20v%20High%20Trees%20House.pdf",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/1329",
+    "https://sqe.sra.org.uk/assessments/sqe1-assessments/sqe1-specification/flk1"
+  ],
+  "checkedAt": "2026-12-09T07:39:51.039Z"
+}

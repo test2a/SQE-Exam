@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0007",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "disclosure-and-evidence"
+  ],
+  "stem": "Your firm acts for a joinery company defending a claim brought by a hotel operator in the County Court. The hotel alleges that the staircase your client installed is unsafe and claims the cost of remedial works and lost bookings. At the first case management conference the court directed standard disclosure. The client's operations director asks what the company must put on its list of documents. He accepts that an internal email from the site foreman, recording that the fixings used were weaker than the specification required, would help the hotel, and he asks whether the email may be left out because it is an internal document written in confidence. What is the best advice?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Only the documents on which the company relies, because disclosure is confined to the issues that the company itself has raised in its defence."
+    },
+    {
+      "key": "B",
+      "text": "Every document about the staircase that the company holds, because standard disclosure requires disclosure of all documents within its control."
+    },
+    {
+      "key": "C",
+      "text": "The documents the company relies on and those that damage its own case, but the foreman's email may be withheld because it was written in confidence."
+    },
+    {
+      "key": "D",
+      "text": "The documents the company relies on, those that adversely affect either party's case, and those that support the hotel's case, including the foreman's email."
+    },
+    {
+      "key": "E",
+      "text": "The documents the company relies on and those that the hotel has asked for, because a party need not disclose a document its opponent has not requested."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "CPR r 31.6 defines standard disclosure: the documents on which a party relies, the documents which adversely affect its own case, adversely affect another party's case or support another party's case, and documents required by a relevant practice direction. Rule 31.7 requires a reasonable search for the documents in the second group, and r 31.8 limits the duty to documents in the party's control, meaning physical possession, a right to possession or a right to inspect or take copies. The foreman's email records that weaker fixings were used, so it both adversely affects the company's own case and supports the hotel's case; it must be identified in the list even though the company would rather not disclose it. Confidentiality is not a ground for withholding a document: r 31.19 allows withholding only where there is a right or duty to do so, such as legal professional privilege, and an internal operational email about the works is not privileged. The hotel's right to inspect the disclosed email is a separate matter governed by r 31.3.",
+  "whyWrong": {
+    "A": "Standard disclosure is not limited to the issues the disclosing party has raised; r 31.6 requires a party to disclose documents that adversely affect another party's case and documents that support another party's case.",
+    "B": "The duty is limited to the categories in r 31.6 and to documents in the party's control after a reasonable search under r 31.7; it is not a duty to disclose every document about the subject matter of the claim.",
+    "C": "Confidence is not a ground for withholding disclosure or inspection, and this email is not covered by legal professional privilege; because it harms the company's case and supports the hotel's, it must be disclosed.",
+    "E": "A party must disclose the categories in r 31.6 whether or not the opponent has asked for them; disclosure is not a response to a request, although a party may later apply for specific disclosure under r 31.12."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "CPR rr 31.6, 31.7, 31.8 and 31.19 (standard disclosure, duty of search, control and withholding)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part31"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Dispute Resolution — disclosure and evidence: standard disclosure under CPR Part 31",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-30",
+  "createdAt": "2026-12-09T07:38:00.000Z"
+}

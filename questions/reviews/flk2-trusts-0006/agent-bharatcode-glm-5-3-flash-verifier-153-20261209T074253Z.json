@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-trusts-0006",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-153",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided the answer myself before reading the key: I chose D, matching the key. Opened the Variation of Trusts Act 1958 s 1 (latest revised version) via the r.jina.ai text proxy of legislation.gov.uk and confirmed the title and text. s 1(1)(a) reads 'any person having, directly or indirectly, an interest, whether vested or contingent, under the trusts who by reason of infancy or other incapacity is incapable of assenting', and s 1(1)(b) covers persons who may become entitled at a future date or on the happening of a future event as a person of a specified description or member of a specified class; the proviso requires that the arrangement be for the benefit of that person (except under limb (d), protective trusts). The reasoning's description of ss 1(1)(a) and 1(1)(b) matches the statutory text, and D's conditional statement (court can approve on her behalf if the arrangement is for her benefit, because she is incapable of assenting by reason of infancy) is exactly the statutory position for a 17-year-old with an interest under the trust. Disposals: A is wrong because s 1(1)(a) is confined to persons incapable of assenting by reason of infancy or other incapacity and the benefit proviso applies; an adult of full capacity who refuses is outside the Act. B is wrong because a minor's refusal (by guardian or otherwise) does not bind the court, which may approve for the minor's benefit. C is wrong because the Act imposes no consent precondition: s 1(1) applies to 'any arrangement (by whomsoever proposed, and whether or not there is any other person beneficially interested who is capable of assenting thereto)'. E is wrong because infancy is expressly a ground under s 1(1)(a); mental incapacity is an 'other incapacity', not the only one (and s 1(3) as substituted by the Mental Capacity Act 2005 concerns only the Court of Protection's role for persons lacking capacity). Law currency: the page states there are no known outstanding effects on s 1; the last amendments were in 1991 and on 1.10.2007 (MCA 2005 Sch 6 para 9, concerning s 1(3) only), so nothing changed between lawAsOf 2026-12-03 and today (2026-12-09). Scope: 'variation-of-trusts' is a topic under FLK2 trusts in data/taxonomy.json and matches the specRef; English and Welsh law; standard difficulty. Single best answer: D; A overstates the power, B denies it, C invents a consent requirement, E substitutes the wrong ground.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Eliz2/6-7/53/section/1",
+    "https://www.legislation.gov.uk/ukpga/2005/9/section/68"
+  ],
+  "checkedAt": "2026-12-09T07:42:53.000Z"
+}

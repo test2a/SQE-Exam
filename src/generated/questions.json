@@ -1,7 +1,7 @@
 {
-  "bankVersion": "0ea411c204b4",
-  "generatedAt": "2026-12-09T07:28:50.609Z",
-  "lastVerifiedAt": "2026-12-09T07:28:50.609Z",
+  "bankVersion": "a3959c56c25e",
+  "generatedAt": "2026-12-09T07:48:47.507Z",
+  "lastVerifiedAt": "2026-12-09T07:48:47.507Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -957,6 +957,71 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-07T05:51:40.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0003",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "constitutional-and-administrative-law-and-eu-law",
+      "topics": [
+        "devolution"
+      ],
+      "stem": "The Scottish Parliament passes an Act regulating the licensing of short-term lets in Scotland. A UK government minister believes the Act harms the UK single market and wants to legislate on the same subject for the whole of the United Kingdom. The Scottish Government says that the UK Parliament cannot legislate on a devolved matter without Scotland's consent. Which statement best describes the constitutional position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The UK Parliament cannot legislate for Scotland on a devolved matter, because devolution has transferred legislative competence exclusively to the Scottish Parliament."
+        },
+        {
+          "key": "B",
+          "text": "The UK Parliament retains the power to make laws for Scotland, although by constitutional convention it will not normally legislate on devolved matters without the Scottish Parliament's consent."
+        },
+        {
+          "key": "C",
+          "text": "The UK Parliament may legislate for Scotland only if the Scottish Parliament first passes a legislative consent motion, which gives the UK Act legal force in Scotland."
+        },
+        {
+          "key": "D",
+          "text": "The Scottish Parliament's Act is automatically void if the UK Parliament legislates on the same subject, because UK legislation always impliedly repeals devolved legislation."
+        },
+        {
+          "key": "E",
+          "text": "The UK Parliament may legislate for Scotland only with the consent of the Scottish courts, which must certify that the Act is within the UK's reserved powers."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 28 of the Scotland Act 1998 gives the Scottish Parliament power to make laws, but s 28(7) provides expressly that the section does not affect the power of the Parliament of the United Kingdom to make laws for Scotland. Section 28(8) recognises that the UK Parliament will not normally legislate with regard to devolved matters without the consent of the Scottish Parliament. That is a constitutional convention, not a legal limit on the UK Parliament's sovereignty: the convention is politically enforceable, but a UK Act made without a legislative consent motion is still law. Devolution therefore transfers legislative competence to the Scottish Parliament while leaving the UK Parliament's ultimate power intact. Option A is the closest distractor because it states the practical effect of the convention, but it mistakes a political convention for a legal incapacity.",
+      "whyWrong": {
+        "A": "Section 28(7) preserves the UK Parliament's power to make laws for Scotland; devolution does not transfer sovereignty or make Scottish competence exclusive.",
+        "C": "A legislative consent motion is a convention-based political step, not a legal condition that gives a UK Act force; a UK Act applies in Scotland whether or not consent is given.",
+        "D": "There is no rule of automatic voidness; the UK Parliament may legislate for Scotland, and the doctrine of implied repeal operates according to ordinary principles rather than automatically voiding devolved Acts.",
+        "E": "The Scottish courts do not certify or consent to UK legislation; the courts may interpret and apply the Scotland Act, but they do not authorise UK Acts."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Scotland Act 1998, s 28 (Acts of the Scottish Parliament), especially s 28(7) and s 28(8)",
+          "url": "https://www.legislation.gov.uk/ukpga/1998/46/section/28"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Constitutional and Administrative Law and EU Law — devolution (Scotland Act 1998, s 28)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-32",
+      "createdAt": "2026-12-09T07:20:00.000Z",
+      "verifiedAt": "2026-12-09T07:48:47.471Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-153",
+          "agent:bharatcode/glm-5.3-flash:verifier-152"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T07:42:53.000Z",
         "disputesResolved": 0
       }
     },
@@ -4535,6 +4600,81 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-property-practice-0009",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "security-of-tenure-lta-1954"
+      ],
+      "stem": "A landlord grants a tenant a three-year lease of a shop. The lease contains no break clause and no contracting-out notice. The tenant trades from the shop throughout the term. Near the end of the term the landlord wants the tenant out so that it can redevelop the site. The landlord serves a notice under section 25 of the Landlord and Tenant Act 1954 stating that it will oppose a new tenancy on the ground that it intends to demolish or reconstruct the premises. The tenant says the lease will simply expire at the end of the term. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The lease will expire at the end of the term, because a fixed-term lease cannot be continued without the tenant's agreement."
+        },
+        {
+          "key": "B",
+          "text": "The lease continues after the term under section 24 until terminated in accordance with the 1954 Act, and the tenant may apply for a new tenancy; the section 25 notice starts that process, and the court will decide whether the redevelopment ground is made out."
+        },
+        {
+          "key": "C",
+          "text": "The lease continues automatically for a further three years on the same terms, so the landlord must wait before redeveloping."
+        },
+        {
+          "key": "D",
+          "text": "The lease ends at the term because the landlord has served a section 25 notice, which terminates the tenancy immediately."
+        },
+        {
+          "key": "E",
+          "text": "The lease continues only if the tenant pays a renewal premium, because the 1954 Act protects residential tenants only."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 24(1) of the Landlord and Tenant Act 1954 provides that a tenancy to which Part II applies shall not come to an end unless terminated in accordance with the Act, and that either the tenant or the landlord may apply to the court for a new tenancy after a section 25 notice or a section 26 request. Part II applies to business tenancies where the tenant occupies the premises for business purposes, and the shop qualifies. Because the lease contains no break clause and no contracting-out notice under s 38A, the tenant has security of tenure: the tenancy continues after the contractual term until the statutory process is completed. The landlord's section 25 notice does not terminate the lease immediately; it begins the process, and the court decides whether a ground of opposition under s 30, including redevelopment, is established. Option A is the closest distractor because a fixed term does end, but s 24 prevents it from doing so without the statutory procedure.",
+      "whyWrong": {
+        "A": "Section 24(1) prevents a business tenancy from coming to an end unless terminated in accordance with the 1954 Act, so the fixed term does not simply expire.",
+        "C": "The tenancy is not automatically renewed for a further fixed term; it continues under the Act until the statutory process is completed, and the court decides whether to grant a new tenancy.",
+        "D": "A section 25 notice starts the procedure; it does not terminate the tenancy immediately.",
+        "E": "Part II of the 1954 Act protects business tenancies, not residential tenancies, and no renewal premium is required."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Landlord and Tenant Act 1954, s 24 (continuation of tenancies to which Part II applies and grant of new tenancies)",
+          "url": "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/24"
+        },
+        {
+          "type": "statute",
+          "cite": "Landlord and Tenant Act 1954, s 25 (termination by landlord's notice)",
+          "url": "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/25"
+        },
+        {
+          "type": "statute",
+          "cite": "Landlord and Tenant Act 1954, s 30 (opposition by landlord)",
+          "url": "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/30"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice — security of tenure under the Landlord and Tenant Act 1954 (ss 24, 25 and 30)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-32",
+      "createdAt": "2026-12-09T07:20:00.000Z",
+      "verifiedAt": "2026-12-09T07:48:47.495Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-153",
+          "agent:bharatcode/glm-5.3-flash:verifier-152"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T07:42:53.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-solicitors-accounts-0001",
       "revision": 3,
       "flk": "FLK2",
@@ -5557,6 +5697,71 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-09T05:35:42.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0006",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "variation-of-trusts"
+      ],
+      "stem": "A family trust gives the trustees discretion to pay income to the settlor's three children, aged 17, 19 and 21. The settlor wants to vary the trust to exclude the 17-year-old and to extend the trust period. The two adult children consent. The 17-year-old, acting through her guardian, refuses. The trustees ask whether the court can approve the variation on her behalf. Which statement best describes the position under the Variation of Trusts Act 1958?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court can approve the variation on behalf of the 17-year-old because the Act allows the court to consent for any beneficiary who refuses, whatever their age or capacity."
+        },
+        {
+          "key": "B",
+          "text": "The court cannot approve the variation, because the 17-year-old's refusal, made through her guardian, is binding."
+        },
+        {
+          "key": "C",
+          "text": "The court can approve the variation only if all three children consent, so the refusal is fatal."
+        },
+        {
+          "key": "D",
+          "text": "The court can approve the variation on behalf of the 17-year-old if the arrangement is for her benefit, because the Act allows the court to consent for a person who is incapable of assenting by reason of infancy."
+        },
+        {
+          "key": "E",
+          "text": "The court can approve the variation only if the 17-year-old lacks mental capacity, because infancy is not a ground under the Act."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 1(1) of the Variation of Trusts Act 1958 allows the court, if it thinks fit, to approve an arrangement on behalf of persons who cannot consent for themselves. Section 1(1)(a) covers a person who has a vested or contingent interest and is incapable of assenting by reason of infancy or other incapacity; s 1(1)(b) covers persons who may become entitled at a future date or on a future event as members of a class. The 17-year-old is an infant and cannot assent, so the court may approve the variation on her behalf if the arrangement is for her benefit. The adult children's consent deals with their own interests. Option A is the closest distractor because it states the court's power broadly, but the Act does not allow the court to consent for an adult of full capacity who refuses.",
+      "whyWrong": {
+        "A": "The court's power under s 1(1)(a) is confined to persons incapable of assenting by reason of infancy or other incapacity; it does not extend to any beneficiary who happens to refuse.",
+        "B": "A refusal by or on behalf of a minor does not bind the court, which may approve an arrangement for the minor's benefit under s 1(1)(a).",
+        "C": "The consent of every beneficiary is not required where the court can consent on behalf of a person within s 1(1).",
+        "E": "Infancy is expressly a ground in s 1(1)(a); mental incapacity is an additional form of incapacity, not the only one."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Variation of Trusts Act 1958, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/Eliz2/6-7/53/section/1"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Trusts — variation of trusts (Variation of Trusts Act 1958, s 1)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-32",
+      "createdAt": "2026-12-09T07:20:00.000Z",
+      "verifiedAt": "2026-12-09T07:48:47.507Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-153",
+          "agent:bharatcode/glm-5.3-flash:verifier-152"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T07:42:53.000Z",
         "disputesResolved": 0
       }
     },

@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-dispute-resolution-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-149",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the key: A. Opened CPR Part 26 at justice.gov.uk (page marked 'Updated: Saturday, 6 April 2024', read today 2026-12-09) and checked every rule cited. r 26.1(2) establishes four tracks: small claims, fast, intermediate and multi. r 26.9(4) makes the small claims track the normal track for any claim of a value of not more than 10,000 pounds. r 26.9(5) makes the fast track normal for a claim for which the small claims track is not normal and which is a claim for monetary relief of not more than 25,000 pounds. r 26.9(6) requires the court to consider that the trial will last no longer than one day and that oral expert evidence is limited to one expert per party in any field and two fields in all. r 26.9(7)(a)-(d) allows the intermediate track only where the claim is suitable for neither the small claims nor the fast track, the monetary value is not more than 100,000 pounds, the trial will not last longer than three days and experts are limited to two per party. r 26.9(12) makes the multi-track normal only where none of the other tracks is normal. r 26.13(2)(b) and (c) require interest and costs to be disregarded in assessing value. r 26.7(1) allocates after all parties have filed their directions questionnaires, and r 26.4(1) has a court officer provisionally decide the track when the defence is filed. r 26.15 with Table 1 band 1(b) normally assigns defended debt claims to fast track complexity band 1, and r 26.14(4) lets the parties agree a complexity band, not the track. Applied: 12,500 pounds excluding interest and costs, a one-day document trial with no expert evidence, and one claimant against one defendant, so the fast track is the normal track and A is right. B is wrong because exceeding 10,000 pounds does not send a claim to the multi-track (r 26.9(5) and (12)). C is wrong because 12,500 pounds is above the small claims limit in r 26.9(4), and the parties' corporate status is not an allocation criterion in r 26.13(1). D is wrong because the intermediate track needs a claim unsuitable for the fast track under r 26.9(7)(a), whatever its 100,000 pound ceiling. E is wrong because the court decides the track under r 26.7(1), the parties' views are only one factor under r 26.13(1)(h), and r 26.14(4) permits agreement on a complexity band only. Spec: taxonomy dispute-resolution/case-management-and-tracks; the current SQE1 FLK1 specification lists track allocation and case management directions for cases proceeding on the fast, intermediate or multi-tracks, so the intermediate track distractor is in scope and current. English and Welsh law. Law current: the Part 26 text opened today includes the intermediate track (in force 1 October 2023) and the 10,000 and 25,000 pound thresholds, and nothing after lawAsOf 2026-12-03 changes them. Single best answer: only A is defensible.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part26",
+    "https://sqe.sra.org.uk/assessments/sqe1-assessments/sqe1-specification/flk1"
+  ],
+  "checkedAt": "2026-12-09T07:39:51.039Z"
+}

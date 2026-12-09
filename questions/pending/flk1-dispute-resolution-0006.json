@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0006",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "service-and-jurisdiction"
+  ],
+  "stem": "Your firm acts for a catering company which has issued a claim against a former client for unpaid invoices. The court issued the claim form on 3 August 2026. The defendant has instructed no solicitor and has given no address for service, so on Wednesday 2 December 2026 your firm posts the claim form and particulars of claim by first class post to his last known address. They arrive on Friday 4 December 2026. The supervising partner asks whether the claim has been served in time, given that the four-month period for serving the claim form has now expired. What is the best answer?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Service is invalid, because the claim form was not deemed served until 4 December 2026, which is after the four-month period for service expired on 3 December 2026."
+    },
+    {
+      "key": "B",
+      "text": "Service is valid, because posting the claim form on 2 December 2026 completed the required step within the four-month period, and the claim form is deemed served on 4 December 2026."
+    },
+    {
+      "key": "C",
+      "text": "Service is valid only if the defendant received the claim form before 3 December 2026, because service takes effect on receipt rather than on a deemed date."
+    },
+    {
+      "key": "D",
+      "text": "Service is invalid, because first class post may be used only for documents other than a claim form, which must be served personally or by a method the court has authorised."
+    },
+    {
+      "key": "E",
+      "text": "Service is valid, but the four-month period runs from deemed service rather than from issue, so the claimant in fact had until 4 April 2027 to serve the claim form."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "CPR Part 6 permits a claim form to be served by first class post (r 6.3) and provides that a claim form served within the jurisdiction is deemed to be served on the second business day after completion of the relevant step under r 7.5(1). Rule 7.5(1) requires the claimant to complete that step before midnight on the calendar day four months after the date of issue, which here is 3 December 2026; it does not require the claim form to be deemed served, or to arrive, by that date. Posting on Wednesday 2 December 2026 completed the step in time. The first business day after posting was Thursday 3 December and the second was Friday 4 December, so the claim form is deemed served on 4 December 2026. Option A is the closest distractor because a deemed service date after the deadline looks fatal, but the rule fixes the deadline by reference to the step, not by reference to the deemed date. Actual receipt is irrelevant to deemed service, and the period runs from issue, not from service.",
+  "whyWrong": {
+    "A": "Rule 7.5(1) sets the deadline by reference to completion of the step required for the chosen method of service, not by reference to the date of deemed service, so a deemed service date of 4 December does not make posting on 2 December late.",
+    "C": "Deemed service under Part 6 operates whether or not the claim form actually reaches the defendant; receipt affects when the defendant learns of the claim, not whether service was effected in time.",
+    "D": "First class post is an expressly permitted method of serving a claim form under CPR r 6.3(1)(b); personal service and court-authorised methods are alternatives, not the only permitted routes.",
+    "E": "The four months run from the date the claim form was issued, not from deemed service; reading the period from 4 December 2026 would extend the deadline to 4 April 2027, which the rule does not permit."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "CPR Part 6, Section II (methods of service and deemed service of the claim form)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 7.5(1) (period for serving the claim form)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Dispute Resolution — service and jurisdiction: methods of service and deemed service of the claim form (CPR Part 6; r 7.5)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-30",
+  "createdAt": "2026-12-09T07:35:00.000Z"
+}
