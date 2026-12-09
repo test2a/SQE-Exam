@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0011",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "ledgers-and-bookkeeping"
+  ],
+  "stem": "An accounts manager who joined a three-partner firm last month reviews the firm's books. She finds that receipts and payments of client money are entered in client ledgers identified by client name and matter, and that the firm keeps a list of client ledger balances with a running total. However, the firm records receipts and payments through its client bank accounts on loose deposit slips kept in a box, and does not produce any single record showing a running total of transactions through those accounts. One partner says this has always been the practice and asks whether anything needs to change. Which statement best describes the firm's position under the SRA Accounts Rules 2019?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm's position is compliant, because the ledger balances list with a running total is the only record the rules require."
+    },
+    {
+      "key": "B",
+      "text": "The firm's position is compliant, provided the missing record is prepared in time for the next accountant's report."
+    },
+    {
+      "key": "C",
+      "text": "The firm is in breach, because it should be keeping a separate bank account for each client rather than separate ledger accounts."
+    },
+    {
+      "key": "D",
+      "text": "The firm is in breach, because rule 8.1(c) requires a cash book showing a running total of all transactions through its client bank accounts."
+    },
+    {
+      "key": "E",
+      "text": "The firm is in breach, because client ledgers must be identified only by matter reference and must not name the client."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Rule 8.1 of the SRA Accounts Rules 2019 requires you to keep and maintain accurate, contemporaneous and chronological records in order to: record in client ledgers identified by the client's name and an appropriate description of the matter all receipts and payments which are client money on the client side, and all receipts and payments which are not client money and bills of costs on the business side (rule 8.1(a)); maintain a list of all the balances shown by the client ledger accounts with a running total (rule 8.1(b)); and provide a cash book showing a running total of all transactions through client accounts held or operated by you (rule 8.1(c)). The firm complies with rule 8.1(a) and (b), but keeping deposit slips in a box is not a cash book showing a running total, so rule 8.1(c) is not met. The breach is current and is not cured by preparing the record later for the accountant's report. The remedy is to maintain a proper cash book, and separately to store all accounting records securely and retain them for at least six years under rule 13.1. Option D correctly identifies the missing record and the provision that requires it.",
+  "whyWrong": {
+    "A": "Rule 8.1 requires three distinct records; the balances list with a running total satisfies rule 8.1(b) only and does not replace the cash book required by rule 8.1(c).",
+    "B": "Rule 8.1 requires the records to be kept and maintained accurately and contemporaneously, and rule 8.3 requires reconciliation every five weeks, so a record produced later for the accountant's report does not cure the breach.",
+    "C": "The rules require client money to be kept separate from the firm's money (rule 4.1), not a separate bank account for each client; separate client ledgers, which the firm does keep, are the rule 8.1(a) requirement.",
+    "E": "Rule 8.1(a) expressly requires client ledgers to be identified by the client's name and an appropriate description of the matter, so identifying them by client name is correct and not the defect."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 8.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 8.3 (five-weekly reconciliation) and rule 13.1 (retention of accounting records for at least six years)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 4.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts — ledgers, cash books and double-entry bookkeeping (SRA Accounts Rules 2019, r 8)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-38",
+  "createdAt": "2026-12-09T10:05:00.000Z"
+}

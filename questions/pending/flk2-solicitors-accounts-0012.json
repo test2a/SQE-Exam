@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0012",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "breaches-and-remedies"
+  ],
+  "stem": "A cashier at a solicitors' firm pays a bill for the firm's own professional costs out of the client account of a client whose matter is continuing, without giving the client any bill or written notification of the costs. The firm is not holding enough money for that particular client to cover the payment, so other clients' money is used to make up the shortfall. The managing partner discovers the payment two days later and takes no steps at all, telling the cashier that things will be put right when the matter finishes. The firm has a COFA. Which statement best describes what the firm must do now?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Correct the breach promptly by replacing the money in the client account immediately, and record the breach so it can be reported to the SRA as required."
+    },
+    {
+      "key": "B",
+      "text": "Wait until the client's matter is completed and then deduct the sum from the money held, so that no correction is needed."
+    },
+    {
+      "key": "C",
+      "text": "Notify the client of the error and, if the client has no objection, take no further action because the client is the only person affected."
+    },
+    {
+      "key": "D",
+      "text": "Leave the money in place and report the payment in the next accountant's report covering the accounting period."
+    },
+    {
+      "key": "E",
+      "text": "Apply to the SRA for prior written authorisation to regularise the withdrawal, and then report the matter to the firm's COLP."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Rule 6.1 of the SRA Accounts Rules 2019 requires you to correct any breach of the rules promptly upon discovery, and any money improperly withheld or withdrawn from a client account must be immediately paid into the account or replaced as appropriate. Rule 5.3 also prohibits withdrawal where insufficient funds are held for that specific client or third party, and rule 4.3 requires a bill or written notification of costs before client money is transferred to pay the firm's costs. The payment therefore breached rules 4.3, 5.3 and 6.1, and because it draws on other clients' money the shortage must be made good at once, not at the end of the matter. The breach must also be recorded so that it can be reported: the COFA must take all reasonable steps to ensure compliance with the Accounts Rules and to ensure a prompt report to the SRA of facts capable of amounting to a serious breach (Code of Conduct for Firms, paragraph 9.2(a) and (b)), and the SRA's warning notice on money missing from client account requires a shortage to be replaced in full immediately. Option A states the duty to correct and the reporting route.",
+  "whyWrong": {
+    "B": "Rule 6.1 requires a breach to be corrected promptly upon discovery and any improperly withdrawn money to be replaced immediately; waiting for the matter to finish leaves a live shortage funded by other clients in the meantime.",
+    "C": "The client's consent cannot cure a breach of rule 6.1, and the shortfall is met from other clients' money, so the client is not the only person affected.",
+    "D": "Rule 6.1 requires immediate correction, not disclosure in the accountant's report; the accountant's report is no substitute for replacing the money and reporting a serious breach.",
+    "E": "Rule 5.1(c) allows SRA authorisation for certain withdrawals, but it is not a means of retrospectively curing an unauthorised withdrawal, and rule 6.1 requires the money to be replaced at once rather than an application to regularise it."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 6.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rules 4.3, 5.1(c) and 5.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Firms, paragraphs 9.2(a) and 9.2(b)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA warning notice, Money missing from client account (published 21 June 2024)",
+      "url": "https://www.sra.org.uk/solicitors/guidance/money-missing-client-account/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts — breaches of the Accounts Rules and remedies (SRA Accounts Rules 2019, r 6)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-38",
+  "createdAt": "2026-12-09T10:10:00.000Z"
+}

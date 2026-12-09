@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0008",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "constructive-trusts"
+  ],
+  "stem": "A property company instructs an individual to act as its agent in negotiating the purchase of a substantial commercial building. The agent is paid a fixed fee and the company gives him no authority to receive any payment from the seller. The seller separately agrees to pay the agent a commission of 200,000 pounds if the sale completes, and the agent does not tell the company about that agreement. The sale completes and the seller pays the commission. The company then discovers the payment. The company has suffered no measurable loss from the transaction, and the building has performed in line with the projections the agent prepared. The agent has since been declared bankrupt, and his trustee in bankruptcy says the 200,000 pounds forms part of his estate and must be shared among his creditors. Which statement best describes the position in law?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The company ranks as an ordinary unsecured creditor for 200,000 pounds, because the sum was received from the seller and never became trust property."
+    },
+    {
+      "key": "B",
+      "text": "The company may recover the 200,000 pounds only to the extent that it can show it suffered loss greater than that sum from the transaction."
+    },
+    {
+      "key": "C",
+      "text": "The company has a proprietary claim to the 200,000 pounds because the agent was a trustee of the property from the outset, having agreed to act for it."
+    },
+    {
+      "key": "D",
+      "text": "The company may recover the 200,000 pounds from the seller as money had and received, since the seller should not have paid a commission to a party acting for the buyer."
+    },
+    {
+      "key": "E",
+      "text": "The 200,000 pounds is held on constructive trust for the company, which has a proprietary claim in the agent's bankruptcy that outranks his other creditors."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "An agent who receives a secret commission in connection with his agency holds it on constructive trust for his principal. In FHR European Ventures LLP v Cedar Capital Partners LLC [2014] UKSC 45 the Supreme Court held that a bribe or secret commission accepted by an agent is held on trust for the principal, resolving the conflict between Lister and Attorney General for Hong Kong v Reid, and overruling the earlier domestic authorities to the contrary. The Court stressed the practical consequence: because the principal has a proprietary rather than merely personal claim, the money is unavailable to the agent's creditors if he becomes insolvent. That is the reverse of the position that would follow from an account of profits alone. In Boardman v Phipps [1967] 2 AC 46 the House of Lords applied the same no-profit rule to an agent who had profited from an opportunity arising from his fiduciary position, and held that he had to account for the gain. The absence of loss is irrelevant: liability to account does not depend on the principal having suffered a loss. Here the agent took an undisclosed commission from the seller, so the sum is held on constructive trust for the company.",
+  "whyWrong": {
+    "A": "This is the position that FHR European Ventures rejected. Because the secret commission is held on constructive trust from receipt, the company has a proprietary claim and does not rank with unsecured creditors.",
+    "B": "The liability to account for an unauthorised profit is not measured by the principal's loss; the fiduciary must account for the gain, and the principal can elect between the proprietary and personal remedies.",
+    "C": "The agent was an agent, not a trustee, of the building or of the company's property generally. The constructive trust arises over the secret commission itself, not over everything he holds.",
+    "D": "The claim is against the agent who took the money, not the payer. The Supreme Court in FHR treated the payer's liability as separate, and a claim against the seller would not give the company priority in the agent's bankruptcy."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "FHR European Ventures LLP v Cedar Capital Partners LLC [2014] UKSC 45; [2015] AC 250",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2014/45"
+    },
+    {
+      "type": "case",
+      "cite": "Boardman v Phipps [1967] 2 AC 46"
+    },
+    {
+      "type": "case",
+      "cite": "Rukhadze v Recovery Partners GP Ltd [2025] UKSC 10",
+      "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0062"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Trusts — constructive trusts and fiduciary dealing",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-34",
+  "createdAt": "2026-12-09T10:40:41.000Z"
+}

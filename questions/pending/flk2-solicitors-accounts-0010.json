@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0010",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "client-and-business-accounts"
+  ],
+  "stem": "A two-partner firm in Cardiff has just been authorised by the SRA. On taking client money for the first time the partners agree that the cheapest option is to open a client account with a bank branch in Bristol, which is close to their largest client and offers free banking, and they dismiss a suggestion to use the firm's existing business account held at a branch in Swansea. The firm's proposed account name is 'Harlow & Rees Client Account'. There is no suggestion that the firm intends to offer banking facilities to any client. Which statement best describes the firm's compliance with the SRA Accounts Rules 2019 in relation to this arrangement?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The arrangement complies, because the bank used is authorised in the United Kingdom and the account name includes both the firm's name and the word 'client'."
+    },
+    {
+      "key": "B",
+      "text": "The arrangement breaches the rules, because a client account may only be maintained at a branch or the head office of a bank or building society in England and Wales."
+    },
+    {
+      "key": "C",
+      "text": "The arrangement breaches the rules, because a client account must be held at the same institution and branch as the firm's business account."
+    },
+    {
+      "key": "D",
+      "text": "The arrangement breaches the rules, because the account name should use the word 'trust' rather than the word 'client'."
+    },
+    {
+      "key": "E",
+      "text": "The arrangement is permitted, provided the firm records the reason for using the Bristol branch and reviews the arrangement every five weeks."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Rule 3.1 of the SRA Accounts Rules 2019 provides that you only maintain a client account at a branch (or the head office) of a bank or a building society in England and Wales. Rule 3.2 requires the account name to include the name of the authorised body and the word 'client'; rule 3.3 forbids the use of a client account to provide banking facilities. The firm's proposed name satisfies rule 3.2, and nothing suggests a banking facility is being offered under rule 3.3. The defect is the location of the account. Bristol is in England, so a Bristol branch of a bank or building society is an eligible location, and the fact that the firm would prefer to bank near its largest client is irrelevant. The rule does not require the client account to be at the same institution as the business account, and nothing in it requires a decision record or five-week review of the bank chosen. Option B is the correct statement, and the firm must open its client account at a branch or head office in England and Wales.",
+  "whyWrong": {
+    "A": "Rule 3.1 is a location rule, not an authorisation rule; the fact that a bank is authorised in the United Kingdom does not make its branches eligible, and only an England and Wales branch or head office may be used.",
+    "C": "Nothing in rule 3.1 or elsewhere in the Accounts Rules requires the client account to be held at the same institution or branch as the firm's business account, so this is not the defect.",
+    "D": "Rule 3.2(b) requires the word 'client' to distinguish the account from others held by the authorised body; there is no requirement to use 'trust', so the proposed name is compliant.",
+    "E": "Rule 3.1 admits no exception, record or periodic review that cures an ineligible branch; the five-week requirement in rule 8.3 concerns reconciliations, not the choice of bank."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 3.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rules 3.2 and 3.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts — client account and business account (SRA Accounts Rules 2019, r 3)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-38",
+  "createdAt": "2026-12-09T10:00:00.000Z"
+}

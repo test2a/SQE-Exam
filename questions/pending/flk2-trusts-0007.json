@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0007",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "resulting-trusts"
+  ],
+  "stem": "A father pays the whole of the purchase price of a house that is transferred into the sole name of his adult daughter. The transfer contains no declaration of the beneficial interests. The father has since died. His daughter says that he intended the house to be a gift to her, and she wants to support that account with evidence of statements he made to relatives before and after the purchase, and with the fact that he paid the legal costs and the stamp duty on the transfer. Some of the daughter's siblings, who are the other beneficiaries of the father's estate, say the house belongs to the estate. There is no allegation that the transfer was made to put the house beyond the reach of creditors, a spouse or the family court. Which statement best describes the position in law?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The presumption of a resulting trust is conclusive where the whole price was paid, and the daughter's evidence cannot displace it."
+    },
+    {
+      "key": "B",
+      "text": "The house belongs in equity to the father's estate because there is no signed declaration of trust in the daughter's favour."
+    },
+    {
+      "key": "C",
+      "text": "A resulting trust is presumed in the estate's favour, but the daughter may rebut it with evidence of the father's intention at the time of the purchase."
+    },
+    {
+      "key": "D",
+      "text": "The house belongs to the daughter because a voluntary transfer of property is presumed to be a gift, which is why the presumption favours her."
+    },
+    {
+      "key": "E",
+      "text": "The estate holds a resulting trust for life only, after which the daughter becomes absolutely entitled to the house."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Where one person pays the purchase price and the property is conveyed into another's name, equity presumes that the payer did not intend to give the beneficial interest away. The beneficial interest is held on a resulting trust for the payer, and the presumption is said to be of the ordinary state of mind of a purchaser of property, namely that he does not part with value for nothing (Dyer v Dyer (1788) 2 Cox Eq Cas 92, per Eyre CB). That presumption is rebuttable: it yields to evidence of the actual intention of the payer at the time of the purchase, so the legal owner may show that a gift of the beneficial interest was intended. Tinsley v Milligan [1994] 1 AC 340 shows both steps working. The House of Lords held that where two people had bought a house in one name but the purchase had been made for their joint benefit, the other was entitled to a half share by virtue of a resulting trust, notwithstanding that the legal title stood in one name only; and the case confirms that the parties' true common intention, once established, fixes the beneficial ownership. Here the father paid the whole price, so a resulting trust in his estate's favour is presumed; the daughter is not bound, but must prove an intention to give. Option E is the nearest miss, and it fails because a resulting trust has no automatic termination of that kind.",
+  "whyWrong": {
+    "A": "The presumption is a presumption of intention, not a rule of law. It is rebuttable by evidence of what the payer actually intended, as Tinsley v Milligan and Dyer v Dyer both accept, so it is not conclusive.",
+    "B": "Law of Property Act 1925 s 53(1)(b) requires a declaration of trust of land to be evidenced in writing, but s 53(2) expressly preserves resulting, implied and constructive trusts, which arise by operation of law and need no writing.",
+    "D": "The law draws no general presumption of gift from a voluntary transfer to a stranger. The relevant presumption is the reverse: a purchase in another's name raises a resulting trust for the payer, and any advancement presumption is traditionally confined to close family relationships.",
+    "E": "A resulting trust is a fixed beneficial interest in the payer and it carries no life interest with automatic reversion to the legal owner; the estate either has the beneficial interest or it does not."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Dyer v Dyer (1788) 2 Cox Eq Cas 92; 30 ER 42"
+    },
+    {
+      "type": "case",
+      "cite": "Tinsley v Milligan [1994] 1 AC 340"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 53(1)(b) and (2)",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/20/section/53"
+    },
+    {
+      "type": "case",
+      "cite": "Jones v Kernott [2011] UKSC 53",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2011/53"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Trusts — resulting trusts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-34",
+  "createdAt": "2026-12-09T10:40:41.000Z"
+}

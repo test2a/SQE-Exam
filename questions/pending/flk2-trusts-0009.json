@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0009",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "trustees-appointment-and-removal"
+  ],
+  "stem": "A family trust of personal investments was set up by a deed twenty years ago. The deed names three original trustees and reserves no power of appointing or removing trustees to the settlor or to anyone else, and the settlor is now dead. One of the three trustees, who has served since the trust began, wishes to retire because of ill health. She wants to retire without any replacement being appointed, leaving the other two in office. The two continuing trustees agree that she should be allowed to go, and they are content to carry on as trustees of the fund. The beneficiaries are all adults and are absolutely entitled to the whole fund between them, and they consent to the arrangement. What is the most appropriate way for the retirement to be carried into effect?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She may retire by giving one month's written notice to the continuing trustees, since a trustee always has a unilateral right to resign."
+    },
+    {
+      "key": "B",
+      "text": "She may retire by deed declaring her wish to be discharged, provided her co-trustees consent by deed, because at least two trustees will remain."
+    },
+    {
+      "key": "C",
+      "text": "She cannot retire at all, because a trustee may only leave office where a replacement is appointed in her place."
+    },
+    {
+      "key": "D",
+      "text": "She may retire only with the leave of the court, because the trust deed contains no express power of removal."
+    },
+    {
+      "key": "E",
+      "text": "She may retire automatically because the beneficiaries are all adults and absolutely entitled, and their consent operates as a variation of the trust."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Trustee Act 1925 s 39 allows a trustee to retire without a new trustee being appointed in her place, provided that after her discharge there will be either a trust corporation or at least two persons acting as trustees. The retiring trustee must declare by deed that she is desirous of being discharged, and her co-trustees, and any other person empowered to appoint trustees, must by deed consent to the discharge and to the vesting of the trust property in the co-trustees alone. On these facts two trustees will remain, so the two-person condition is met, the deed contains no restriction, and both remaining trustees are willing to consent, so a deed of retirement on those lines is the correct route. Section 39 is a distinct provision from s 36, which deals with appointing a trustee in the place of one who has died, retired, refused, become unfit or incapable or is an infant. Option A is the nearest miss, and it fails because no trustee has any general power to resign on notice alone.",
+  "whyWrong": {
+    "A": "There is no general unilateral right of resignation. Retirement without replacement depends on the statutory conditions in Trustee Act 1925 s 39, or on an express power in the trust deed, and a bare notice to co-trustees is neither.",
+    "C": "This ignores s 39, which exists precisely so that a trustee can retire where no new trustee is appointed, as long as a trust corporation or at least two trustees remain in office.",
+    "D": "The court's power to appoint or replace trustees is a fallback where there is no other route to a workable trusteeship; nothing in s 39 requires the court's leave for a retirement that meets its conditions.",
+    "E": "A unanimous request by absolutely entitled adult beneficiaries may be able to compel a retirement, but it does not itself operate as a retirement, and the statute still requires the deed and the co-trustees' consent."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Trustee Act 1925, s 39",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/section/39"
+    },
+    {
+      "type": "statute",
+      "cite": "Trustee Act 1925, s 36",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/section/36"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Trusts — appointment and removal of trustees",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-34",
+  "createdAt": "2026-12-09T10:40:41.000Z"
+}
