@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided A myself before reading the key. Opened Edwards v Edwards [2007] EWHC 1119 (Ch) on Find Case Law and read Lewison J at [47]: in a testamentary disposition, unlike a lifetime disposition, there is no presumption of undue influence ([47](i)); whether it procured the will is a question of fact, with the burden on the person asserting it ([47](ii)-(iii)); undue influence means coercion, in the sense that the testator's will is overborne, or fraud ([47](iv)); coercion is pressure that overpowers the volition without convincing the judgment, distinct from mere persuasion and appeals to ties of affection ([47](v)). At [55] the judge found both motive and opportunity in the beneficiary and then found that the opportunity was taken, on evidence of deliberately false accusations; motive and opportunity alone were plainly not treated as sufficient. The disputed will there had been drawn and executed through KTP Solicitors, and was pronounced against at [56], so D's claim of immunity is false. B fails because the lifetime presumption does not apply to wills; C because lawful daily contact and persuasion are not undue influence; E because capacity and undue influence are separate grounds and a capable testator's will can still be set aside. A is the only defensible option. Testamentary capacity: Banks v Goodfellow (1870) LR 5 QB 549 remains the governing test and the MCA 2005 has not displaced it, as confirmed in Clitheroe v Bond [2021] EWHC 1102 (Ch) at [30] and [56], which quotes the citation and the test; capacity is not in issue on the doctor's evidence. I could not open an official report of Banks itself (1870, not on Find Case Law), but the citation and test are confirmed by that High Court quotation. Law current at 2026-12-03 and today; topic testamentary-capacity-and-undue-influence exists in data/taxonomy.json. No figures in the question, so there is nothing for the figure audit.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2007/1119",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2021/1102"
+  ],
+  "checkedAt": "2026-12-09T07:57:00.000Z"
+}

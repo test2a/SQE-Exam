@@ -1,7 +1,7 @@
 {
-  "bankVersion": "a3959c56c25e",
-  "generatedAt": "2026-12-09T07:48:47.507Z",
-  "lastVerifiedAt": "2026-12-09T07:48:47.507Z",
+  "bankVersion": "e2e1aa6986c6",
+  "generatedAt": "2026-12-09T08:17:50.173Z",
+  "lastVerifiedAt": "2026-12-09T08:17:50.173Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -1685,6 +1685,136 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-07T10:30:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0004",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "commencing-proceedings"
+      ],
+      "stem": "Your firm acts for a manufacturer that is owed 15,000 pounds by a distributor which has refused to pay for goods delivered and, through its solicitors, has indicated that it will defend any claim. The solicitor prepares a claim form under CPR Part 7 and the court issues it. The manufacturer's finance director telephones. He has read that a claim form can go to the defendant before the full details of the claim are provided, and he asks when the distributor will receive the particulars of claim, because he wants the debt pursued as quickly as possible. The solicitor turns to CPR Part 7. Which statement best describes what CPR Part 7 requires with respect to the particulars of claim?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The particulars of claim must be contained in the claim form and filed with it when the claim form is issued; separate service of the particulars afterwards is not permitted under Part 7."
+        },
+        {
+          "key": "B",
+          "text": "The solicitor may serve the particulars of claim at any time before the trial, provided the claim form has been served on the defendant first."
+        },
+        {
+          "key": "C",
+          "text": "The solicitor may serve the particulars of claim with the claim form or, failing that, within 14 days after the claim form is served, and in any event no later than the latest time for serving the claim form."
+        },
+        {
+          "key": "D",
+          "text": "The solicitor must serve the claim form on the defendant within 14 days of issue, together with the particulars of claim, or the claim will lapse."
+        },
+        {
+          "key": "E",
+          "text": "The court office serves the particulars of claim on the defendant at the same time as it issues the claim form, so the solicitor need take no further step."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Proceedings are started when the court issues a claim form at the request of the claimant, and a claim form is issued on the date entered on the form by the court (rule 7.2), so the claim is already on foot and only the particulars remain to be dealt with. Rule 7.4(1) of the Civil Procedure Rules gives the claimant two routes: the particulars of claim must either be contained in or served with the claim form, or be served on the defendant by the claimant within 14 days after service of the claim form. Rule 7.4(2) adds an outside limit: particulars served separately must be served no later than the latest time for serving the claim form, which under rule 7.5(1) is 12.00 midnight on the calendar day four months after the date of issue. On these facts the solicitor may lawfully serve the particulars with the claim form to press the distributor quickly, but Part 7 does not require that: serving them within 14 days after the claim form is served is equally compliant. If the particulars are served separately, rule 7.4(3) requires a copy to be filed within 7 days of service unless one has already been filed. Option C states this position accurately. Option D is the closest distractor because it moves the 14-day period to the wrong document and the wrong event: the 14 days in rule 7.4(1)(b) attaches to the particulars and runs from service of the claim form, not from issue, and the claim form itself has a four-month service window under rule 7.5(1).",
+      "whyWrong": {
+        "A": "Rule 7.4(1)(a) and (b) permit the particulars to be contained in or served with the claim form or served within 14 days after service of the claim form, so separate later service is expressly permitted.",
+        "B": "Rule 7.4(1)(b) requires particulars served separately to be served within 14 days after service of the claim form, and rule 7.4(2) bars service later than the latest time for serving the claim form, so service at any time before trial is not allowed.",
+        "D": "Rule 7.5(1) allows four months after issue for serving the claim form within the jurisdiction; the 14-day period in rule 7.4(1)(b) relates to the particulars of claim and runs from service of the claim form, not from issue.",
+        "E": "Rule 7.4(1)(b) requires the claimant to serve the particulars on the defendant; the court office does not serve them on issue, and rule 7.4(3) places a filing duty on the claimant after separate service."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "CPR Part 7, rr 7.2, 7.4 and 7.5",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Dispute Resolution — commencing proceedings: claim forms and particulars of claim (CPR Part 7)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-27",
+      "createdAt": "2026-12-09T05:59:01.000Z",
+      "verifiedAt": "2026-12-09T08:17:50.132Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-149"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T07:57:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0005",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "case-management-and-tracks"
+      ],
+      "stem": "Your firm acts for a wholesale supplier of plumbing materials which has issued proceedings against a builders merchant, also a limited company, for goods sold and delivered under monthly invoices. The claim is for 12,500 pounds, excluding interest and costs. The builders merchant filed a defence disputing the amount owed, and the parties have now returned their directions questionnaires. The claim is a straightforward commercial debt: liability turns on documents, the trial is expected to last no more than a day, no oral expert evidence will be needed, and one claimant sues one defendant. At the allocation stage, to which track should the court normally allocate the claim?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The fast track, because the claim has a financial value of more than 10,000 pounds but not more than 25,000 pounds and the small claims track is not the normal track for it."
+        },
+        {
+          "key": "B",
+          "text": "The multi-track, because the claim exceeds the 10,000 pound small claims limit and the defendant genuinely disputes the amount owed."
+        },
+        {
+          "key": "C",
+          "text": "The small claims track, because the sum is modest, the trial will be short, and both parties are limited companies of comparable size."
+        },
+        {
+          "key": "D",
+          "text": "The intermediate track, because the claim exceeds the 10,000 pound small claims limit and its financial value is well within the intermediate track's ceiling."
+        },
+        {
+          "key": "E",
+          "text": "Whichever track the parties indicate they prefer on their directions questionnaires, because their agreement fixes the track for the court."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Rule 26.1(2) of the Civil Procedure Rules establishes four tracks: small claims, fast track, intermediate and multi-track. Rule 26.9(4) makes the small claims track the normal track for any claim with a value of not more than 10,000 pounds. Rule 26.9(5) makes the fast track the normal track for monetary claims which are not small claims track claims and whose value is not more than 25,000 pounds, and rule 26.9(6) qualifies this by requiring the court to consider that the trial is likely to last no longer than one day and that oral expert evidence will be limited to one expert per party in any field and two fields in all. Rule 26.9(7)(a) confines the intermediate track to claims suitable for neither the small claims track nor the fast track, and rule 26.9(12) sends a claim to the multi-track only when none of the other tracks is its normal track. Under rule 26.13(2) the financial value is assessed disregarding interest and costs. Applied here, the claim is worth 12,500 pounds, will take no more than a day and needs no expert evidence, so it falls squarely within the fast track; rule 26.15 in any event assigns defended debt claims to fast track complexity band 1. Allocation follows the filing of the directions questionnaires under rule 26.7(1), after the court officer's provisional decision when the defence was filed under rule 26.4(1).",
+      "whyWrong": {
+        "B": "Exceeding the 10,000 pound small claims limit does not send a claim to the multi-track; rule 26.9(5) makes the fast track the normal track for monetary claims of more than 10,000 pounds and not more than 25,000 pounds, and rule 26.9(12) keeps the multi-track for claims for which no other track is normal.",
+        "C": "Rule 26.9(4) makes the small claims track the normal track only for claims valued at not more than 10,000 pounds, and the parties' status as limited companies is not one of the allocation criteria in rule 26.13(1); at 12,500 pounds this claim is above the small claims limit.",
+        "D": "Rule 26.9(7)(a) makes the intermediate track the normal track only where the claim is suitable for neither the small claims track nor the fast track; a one-day document claim needing no expert evidence is suitable for the fast track, whatever the intermediate track's monetary ceiling.",
+        "E": "The track is decided by the court after the directions questionnaires are filed under rule 26.7(1); under rule 26.13(1)(h) the parties' views are only one factor in the allocation decision, and rule 26.14 allows the parties to agree a complexity band within a track, not the track itself."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "CPR Part 26, rr 26.1, 26.4, 26.7, 26.9, 26.13 and 26.15",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part26"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Dispute Resolution — case management, allocation and track directions (CPR Part 26)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-27",
+      "createdAt": "2026-12-09T05:59:01.000Z",
+      "verifiedAt": "2026-12-09T08:17:50.157Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-149"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T07:57:00.000Z",
         "disputesResolved": 0
       }
     },
@@ -6123,6 +6253,75 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-09T05:35:42.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0007",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "testamentary-capacity-and-undue-influence"
+      ],
+      "stem": "An 84-year-old widow sold her house after her husband died and moved into a rented flat close to her daughter. The daughter does her shopping and manages her bills, and sees her most days. Her son visits occasionally and has argued with his mother about money. The widow, whose doctor confirms she is lucid and knows the value of what she owns, instructs a solicitor at an appointment she attends alone and makes a new will leaving everything to the daughter and nothing to the son. She tells the solicitor that the son rarely visits and that the daughter cares for her daily. After her death the son challenges the will, saying the daughter took over his mother's life and must have pressured her into making the will. Which statement best describes the son's challenge?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The burden of proving undue influence rests on the son, and the daughter's opportunity and motive are not enough; only pressure that overbears the widow's will, not lawful persuasion, invalidates the will."
+        },
+        {
+          "key": "B",
+          "text": "A presumption of undue influence arises from the daughter's close involvement in the widow's affairs and daily contact, and the will stands only if the daughter can disprove that presumption."
+        },
+        {
+          "key": "C",
+          "text": "The will is invalid because a beneficiary who has daily contact with an elderly testator exercises influence which the law forbids, whatever the testator's own wishes."
+        },
+        {
+          "key": "D",
+          "text": "The will is protected from challenge because it was drafted and executed through a solicitor, and a will prepared by a solicitor cannot be set aside for undue influence."
+        },
+        {
+          "key": "E",
+          "text": "The son must first prove that the widow lacked testamentary capacity, because undue influence is actionable against a will only where the testator was also mentally incapable."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The governing principles are those restated by Lewison J in Edwards v Edwards [2007] EWHC 1119 (Ch) at [47]. In a case of testamentary disposition, unlike a lifetime disposition, there is no presumption of undue influence; the burden lies on the person who asserts it, and it is not enough to show facts consistent with the hypothesis of undue influence; undue influence means coercion, in the sense that the testator's will is overborne, or fraud, while mere persuasion and appeals to ties of affection are legitimate. Capacity is governed by Banks v Goodfellow (1870) LR 5 QB 549, but on these facts capacity is not in issue, since the doctor confirms the widow is lucid and knows the extent of her property. Applying the rule, the daughter's shopping and bill management show only opportunity and motive, which Edwards v Edwards at [55] treats as insufficient; the widow instructed the solicitor alone and gave rational reasons for the dispositions, so the son must prove actual overbearing of her will, which A correctly states. The closest distractor is D: solicitor involvement weighs against undue influence but is not conclusive, and in Edwards v Edwards itself the disputed will was drawn by a solicitor and was still pronounced against.",
+      "whyWrong": {
+        "B": "Edwards v Edwards [2007] EWHC 1119 (Ch) at [47](i) holds that in testamentary dispositions, unlike lifetime dispositions, there is no presumption of undue influence; the allegation is a question of fact to be proved by the person asserting it.",
+        "C": "Mere persuasion and appeals to ties of affection are legitimate, per Edwards v Edwards at [47](v); only pressure that overpowers the volition without convincing the judgment, or fraud, invalidates a will, so lawful daily contact by a beneficiary is not itself fatal.",
+        "D": "A solicitor-drafted will is not immune: in Edwards v Edwards itself the disputed will had been drawn and executed through a solicitor and was nevertheless pronounced against for undue influence and fraudulent calumny.",
+        "E": "Testamentary capacity under Banks v Goodfellow (1870) LR 5 QB 549 and undue influence are separate grounds for challenge; the son need not first defeat the presumption of capacity, and a fully capable testator's will can still be set aside for coercion or fraud."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Banks v Goodfellow (1870) LR 5 QB 549"
+        },
+        {
+          "type": "case",
+          "cite": "Edwards v Edwards [2007] EWHC 1119 (Ch)",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2007/1119"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Wills and the Administration of Estates — testamentary capacity, knowledge and approval, undue influence and fraud",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-29",
+      "createdAt": "2026-12-09T06:09:20.000Z",
+      "verifiedAt": "2026-12-09T08:17:50.173Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-149"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-09T07:57:00.000Z",
         "disputesResolved": 0
       }
     }
