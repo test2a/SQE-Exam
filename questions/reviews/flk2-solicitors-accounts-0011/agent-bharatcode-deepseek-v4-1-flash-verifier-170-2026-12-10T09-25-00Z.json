@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0011",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-170",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the key: the firm keeps client ledgers identified by client name and matter (r 8.1(a)) and a list of balances with a running total (r 8.1(b)) but has no single record showing a running total of transactions through its client bank accounts, only loose deposit slips in a box. Opened the SRA Accounts Rules 2019 on sra.org.uk and confirmed r 8.1 wording: 8.1(a) client ledgers 'identified by the client's name and an appropriate description of the matter', recording client-money and non-client-money receipts and payments and bills of costs on the client and business sides; 8.1(b) 'a list of all the balances shown by the client ledger accounts ... with a running total of the balances'; 8.1(c) 'a cash book showing a running total of all transactions through client accounts held or operated by you'. Deposit slips are not a cash book with a running total, so r 8.1(c) is not met and D is right, citing the correct provision. Distractors: A confines r 8.1 to one record when it requires all three sub-paragraphs; B would let a late record cure a present breach, contrary to the 'accurate, contemporaneous and chronological' requirement in r 8.1 and to r 8.3 (five-weekly reconciliation, which needs the cash book balance); C confuses r 4.1 (separate client money from the firm's money) with a per-client bank account, which the rules never require, and the firm does keep separate ledgers as r 8.1(a) requires; E is the reverse of r 8.1(a), which requires identification by the client's name. The reasoning's closing reference to r 13.1 (store securely and retain at least six years) is correct: the r 13 heading did not render in the page capture I first opened, so I confirmed r 13.1 through the SRA's own guidance page on joint accounts and record keeping, which states records 'should be kept securely and retained for at least six years - see rule 13.1'. Rule 8.3 five-weekly reconciliation also confirmed in the same Accounts Rules page. Only D is defensible.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/guidance/joint-accounts-record-keeping/"
+  ],
+  "checkedAt": "2026-12-10T09:25:00.000Z"
+}

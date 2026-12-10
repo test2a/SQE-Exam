@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0013",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "remedies-damages"
+  ],
+  "stem": "A catering company hires a refrigerated van from a hire firm for a week to transport prepared meals to a wedding. The hire firm knows the van is for food deliveries and that the catering company is busy in its peak summer season, but is told nothing more. The van's refrigeration unit fails through the hire firm's breach of contract and the meals are spoiled, so the catering company loses the profit on that wedding booking and, unknown to the hire firm, also forfeits a much larger fee under a separate contract to supply a film crew shooting nearby. The catering company claims damages for both losses, and it is accepted that each loss was caused by the breach and that the catering company has taken reasonable steps to avoid further loss. Which statement best describes the damages recoverable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Both losses are recoverable, because the hire firm knew that the van was hired for the catering company's business and a breach of a commercial contract makes the contract-breaker liable for all loss that in fact follows."
+    },
+    {
+      "key": "B",
+      "text": "The wedding profit is recoverable, but the film fee is not, because the hire firm had no knowledge of the film contract and that loss was not within the contemplation of the parties when the contract was made."
+    },
+    {
+      "key": "C",
+      "text": "Neither loss is recoverable, because a contract-breaker in the hire firm's position is liable only for the physical replacement of the spoiled meals and is never answerable for the loss of profit that follows."
+    },
+    {
+      "key": "D",
+      "text": "The film fee is recoverable, but the wedding profit is not, because the wedding loss depended on too many contingencies to be proved while the film fee was a fixed sum stated in a written contract."
+    },
+    {
+      "key": "E",
+      "text": "Only nominal damages are recoverable, because the catering company can recover its losses only from the catering staff who loaded the van and not from the company that supplied it."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Remoteness in contract is governed by Hadley v Baxendale (1854) 9 Ex 341, where Alderson B held that recoverable loss must fairly and reasonably be considered either as arising naturally, that is according to the usual course of things, from the breach itself, or as may reasonably be supposed to have been in the contemplation of both parties at the time they made the contract as the probable result of the breach. The first limb imputes knowledge of the ordinary course of things; the second requires actual knowledge of the special circumstances. Victoria Laundry (Windsor) Ltd v Newman Industries Ltd [1949] 2 KB 528 applies both limbs: a supplier who knew it was supplying business plant promptly could foresee ordinary loss of business, but was not liable for the loss of exceptionally lucrative dyeing contracts of which it had not been told. Here the hire firm knew the van was for food deliveries to customers in the peak season, so an ordinary loss of profit on the wedding is within the first limb. The film contract was unknown to it, so that loss falls outside both limbs and is too remote. Option B applies both limbs correctly; option D inverts them, treating fixed sums as recoverable and trading loss as speculative, which is not the Hadley test.",
+  "whyWrong": {
+    "A": "This omits the second element of liability. Hadley v Baxendale limits recovery on the first limb to the ordinary course of things and on the second to what the parties contemplated at the time of contracting, so knowledge of the general business use does not make every consequential loss recoverable.",
+    "C": "Hadley v Baxendale and Victoria Laundry (Windsor) Ltd v Newman Industries Ltd [1949] 2 KB 528 both allow loss of profit where it arises in the ordinary course of things or was known to the contract-breaker, so a claim for lost business is not barred merely because the subject matter was a chattel.",
+    "D": "This reverses the two limbs. Ordinary loss of business was within the hire firm's assumed knowledge and so is recoverable, while the film fee depended on special circumstances which were never communicated and so is not.",
+    "E": "Nominal damages are available where the claimant proves breach but no loss. Here the spoilage and the wedding cancellation are losses caused by the breach, and the hire firm, not the loading staff, is the party in breach of the hire contract."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Hadley v Baxendale (1854) 9 Ex 341",
+      "url": "https://lawlibrarycollections.umn.edu/classic-cases-contract-hadley-v-baxendale"
+    },
+    {
+      "type": "case",
+      "cite": "Victoria Laundry (Windsor) Ltd v Newman Industries Ltd [1949] 2 KB 528",
+      "url": "https://opencasebook.org/casebooks/303-contracts/resources/4.1.3.3.4-victoria-laundry-windsor-ld-v-newman-industries-ld"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract — remedies: damages, causation, remoteness, mitigation and measure (Hadley v Baxendale; Victoria Laundry v Newman Industries)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-40",
+  "createdAt": "2026-12-10T10:36:59.000Z"
+}

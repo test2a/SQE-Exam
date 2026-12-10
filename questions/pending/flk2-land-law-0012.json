@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0012",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "unregistered-land-and-land-charges"
+  ],
+  "stem": "A developer contracts to buy an unregistered freehold field from an owner. The contract is a written contract for the sale of the freehold at a fixed price, signed by both parties, granting the developer an option to complete at any time within the next two years. The developer's solicitor does not register anything against the owner. Six months later the owner sells and conveys the field to a buyer who pays full value and completes without knowing of the contract, and the buyer then applies for first registration. The developer now wants to enforce the option against the buyer. What is the best advice?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The option binds the buyer, because a contract for the sale of land creates an equitable interest which follows the land into any later buyer's hands."
+    },
+    {
+      "key": "B",
+      "text": "The option is void against a buyer who had no notice of it, because a purchaser for value of the legal estate takes free of every secret interest."
+    },
+    {
+      "key": "C",
+      "text": "The option is void against the buyer, because the developer failed to register it as a Class C(iv) estate contract before the buyer completed."
+    },
+    {
+      "key": "D",
+      "text": "The option binds the buyer, because an option to purchase is an overriding interest which does not need registration of any kind."
+    },
+    {
+      "key": "E",
+      "text": "The option binds the buyer only if the buyer's first registration of the field has not yet been completed by the registrar."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 2(4)(iv) of the Land Charges Act 1972 makes an estate contract a Class C land charge, and defines an estate contract to include a contract conferring expressly a valid option to purchase. Section 4(6) provides that an estate contract entered into on or after 1 January 1926 is void as against a purchaser for money or money's worth of a legal estate in the land charged with it unless the land charge is registered in the appropriate register before the completion of the purchase. The developer holds exactly such an estate contract and did not register it. The buyer paid money and took the legal estate, so the statutory words are satisfied. The developer's only asset is therefore a personal claim against the owner for breach of contract, in which damages are the normal remedy. The later application for first registration does not revive the option: the section 4(6) voidness attached on completion, before any question of first registration arose.",
+  "whyWrong": {
+    "A": "A contract for the sale of land does create an equitable interest, but in unregistered conveyancing section 4(6) of the Land Charges Act 1972 makes an unregistered estate contract void against a purchaser for money or money's worth of the legal estate. The equitable interest does not follow the land here.",
+    "B": "The doctrine that a purchaser of the legal estate takes free of equities is not unqualified, and the question is not notice but registration. Under section 4(6) the contracted option is void against a purchaser for money or money's worth regardless of notice, and the buyer had no notice in any event.",
+    "D": "The overriding interests in Schedule 3 of the Land Registration Act 2002 apply to dispositions of registered land. Until the buyer's first registration is completed the land is unregistered, and an estate contract is a registrable land charge, not an interest that overrides.",
+    "E": "The voidness under section 4(6) bites at the completion of the purchase, which has already happened. Whether the registrar has since completed first registration is irrelevant to a priority already determined."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Charges Act 1972, s 2(4)(iv) (Class C land charge: estate contract, including a contract conferring a valid option to purchase)",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/2"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Charges Act 1972, s 4(6) (estate contract void against a purchaser for money or money's worth of a legal estate unless registered before completion of the purchase)",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/4"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Charges Act 1972, s 1(1) (the registers kept by the registrar, including the register of land charges)",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Land Law — unregistered land and land charges: registration of a Class C(iv) estate contract",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-42",
+  "createdAt": "2026-12-10T09:10:00.000Z"
+}

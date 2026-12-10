@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T11:36:20.259Z",
+  "generatedAt": "2026-12-10T09:57:55.848Z",
   "counts": {
-    "accepted": 16,
-    "pending": 5
+    "accepted": 18,
+    "pending": 3
   },
   "rules": [
     {
@@ -39,7 +39,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T09:17:20.000Z",
-      "ageDays": 5,
+      "ageDays": 6,
       "deniedBy": [],
       "confirmations": [
         {
@@ -98,7 +98,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T09:17:20.000Z",
-      "ageDays": 5,
+      "ageDays": 6,
       "deniedBy": [],
       "confirmations": [
         {
@@ -155,7 +155,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -267,7 +267,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T07:51:22.000Z",
-      "ageDays": 5,
+      "ageDays": 6,
       "deniedBy": [],
       "confirmations": [
         {
@@ -369,7 +369,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-03T12:20:00.000Z",
-      "ageDays": 5,
+      "ageDays": 6,
       "deniedBy": [],
       "confirmations": [
         {
@@ -430,7 +430,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T08:04:24.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -545,7 +545,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -682,15 +682,16 @@
       "evidence": [
         "flk1-tort-0002"
       ],
-      "status": "pending",
-      "reviewerCount": 4,
-      "independentCount": 0,
-      "citingCount": 4,
+      "status": "accepted",
+      "reviewerCount": 5,
+      "independentCount": 1,
+      "citingCount": 5,
       "families": [
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
       ],
-      "lastConfirmedAt": "2026-12-05T09:00:18.000Z",
-      "ageDays": 4,
+      "lastConfirmedAt": "2026-12-10T05:13:55.818Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -734,6 +735,17 @@
           "citedAuthority": true,
           "checkedAt": "2026-12-05T09:00:18.000Z",
           "source": "review"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-168",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-tort-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-10T05:13:55.818Z",
+          "source": "review"
         }
       ]
     },
@@ -769,7 +781,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -848,15 +860,16 @@
       "evidence": [
         "flk1-dispute-resolution-0002"
       ],
-      "status": "pending",
-      "reviewerCount": 4,
-      "independentCount": 0,
-      "citingCount": 4,
+      "status": "accepted",
+      "reviewerCount": 5,
+      "independentCount": 1,
+      "citingCount": 5,
       "families": [
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
       ],
-      "lastConfirmedAt": "2026-12-08T12:30:00.000Z",
-      "ageDays": 0,
+      "lastConfirmedAt": "2026-12-10T10:30:00.000Z",
+      "ageDays": -1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -900,6 +913,17 @@
           "citedAuthority": true,
           "checkedAt": "2026-12-08T12:30:00.000Z",
           "source": "review"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-165",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-10T10:30:00.000Z",
+          "source": "review"
         }
       ]
     },
@@ -937,7 +961,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-03T12:20:00.000Z",
-      "ageDays": 5,
+      "ageDays": 6,
       "deniedBy": [],
       "confirmations": [
         {
@@ -993,7 +1017,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T07:25:15.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1091,7 +1115,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T07:25:15.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1193,7 +1217,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-07T05:26:11.000Z",
-      "ageDays": 2,
+      "ageDays": 3,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1263,7 +1287,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T09:19:40.000Z",
-      "ageDays": 5,
+      "ageDays": 6,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1325,7 +1349,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1419,7 +1443,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T07:51:22.000Z",
-      "ageDays": 5,
+      "ageDays": 6,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1488,7 +1512,7 @@
         "glm-5.3-flash"
       ],
       "lastConfirmedAt": "2026-12-04T05:19:10.182Z",
-      "ageDays": 5,
+      "ageDays": 6,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1549,7 +1573,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T07:57:21.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {

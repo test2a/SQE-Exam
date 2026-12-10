@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-170",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the key: post-Jogee the prosecution must prove Kane intended to assist or encourage the attack (or a lesser violence within the scope of the venture that he did intend), with his sight of the knife and realisation it might be used being evidence of that intention, not the mental element. That is D. Checked Jogee [2016] UKSC 8 on BAILII: para 8 (conduct element: encouragement or assistance), para 9 (mental element is an intention to assist or encourage, with knowledge of facts giving the conduct its criminal character), para 10 (where the crime requires a particular intent D2 must intend to assist D1 to act with that intent, possibly conditionally), para 87 ('the error was to equate foresight with intent to assist, as a matter of law; the correct approach is to treat it as evidence of intent'), para 90 (D2 must intend, it may be conditionally, to assist D1 to act with the required intent). The reasoning's paragraph citations are accurate. Accessories and Abettors Act 1861 s 8 confirmed on legislation.gov.uk (also quoted at Jogee para 4) and OAPA s 18 confirmed. Distractors: A restates Chan Wing-Siu as displaced by Jogee; B denies any separate mental element, contrary to paras 7-10; C contradicts s 8, which makes the aider punishable as a principal without performing the actus reus; E reinstates the objective probable-consequence test rejected at Jogee para 21 and by the post-1830 line. Only D is defensible: A and E describe the law as it was before Jogee, not as it stands at lawAsOf or today. The stem's admission that Kane 'saw the knife ... and realised that Ravi might use it' is squarely the foresight-as-evidence situation Jogee para 87 resolves, so the question is not a trick.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKSC/2016/8.html",
+    "https://supremecourt.uk/uploads/uksc_2015_0015_judgment_e9dab4a097.pdf",
+    "https://www.legislation.gov.uk/ukpga/1861/94/section/8",
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/18"
+  ],
+  "checkedAt": "2026-12-10T09:20:00.000Z"
+}

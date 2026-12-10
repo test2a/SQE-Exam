@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-dispute-resolution-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-172",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided before reading the key: the question asks which statement best describes the test the court must apply before giving summary judgment, and only option C states both limbs of CPR r 24.3 conjunctively ('no real prospect of succeeding AND there is no other compelling reason why the case should be disposed of at a trial'). I opened Part 24 at justice.gov.uk: r 24.3 reads 'if (a) it considers that the party has no real prospect of succeeding on the claim, defence or issue; and (b) there is no other compelling reason why the case or issue should be disposed of at a trial' - the two conditions are conjunctive as C says. A fails: 'no reasonable grounds' is the r 3.4(2)(a) strike-out ground, a different power (confirmed against Part 3). B is the true closest distractor - it is an accurate quotation of r 24.3(a) but stops at the first limb, so it does not describe the test the court must apply; it cannot be the best answer against C. D substitutes a balance-of-probabilities prediction, which is not the 'no real prospect of success' standard (realistic as opposed to fanciful), and additionally says a trial would still be needed, which is self-defeating. E misstates r 24.2, which I read in full: summary judgment is available against a claimant in any type of proceedings and against a defendant in any type except the listed residential possession claims; the list is of exceptions, not a closed list of permitted claim types, so 'only in the types listed' and 'never against a claimant' are both wrong. Reasoning is accurate, picks out B as the nearest miss and explains why incompleteness defeats it, and does not overstate the site-manager note either way. Law current: Part 24 page carries 'Updated: Sunday, 1 October 2023' and no amendment since; lawAsOf 2026-12-03 is safe. Scope: taxonomy topic summary-judgment-and-strike-out under FLK1 dispute-resolution, squarely within the specification. One minor, non-answering comment for the author only: the reasoning's use of the site manager's late note as a possible 'compelling reason' is a permissible illustration, but the court's usual answer on a genuinely weak set-off supported only by uncorroborated recollection is that lack of real prospect is made out; the phrasing 'will ask ... such as' is conditional enough that it does not misstate the law. Arithmetic: not a figures question, nothing to recompute.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part24",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part03"
+  ],
+  "checkedAt": "2026-12-10T10:14:47.190Z"
+}

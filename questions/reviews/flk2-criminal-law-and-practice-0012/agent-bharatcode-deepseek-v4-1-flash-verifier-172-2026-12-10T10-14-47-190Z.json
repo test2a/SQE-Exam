@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0012",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-172",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided before reading the key: a deliberate, unconsented hard two-handed shove that knocks a man over a kerb onto his head, causing death, with no intent at all as to injury, is the paradigm unlawful act manslaughter case, so the answer must be that the shove is a dangerous unlawful act causing death and no foresight is required. B. Authorities checked. R v Church [1966] 1 QB 59 at 70 (extracted in the judgment of the Court of Appeal in R v Nica [2021] EWCA Crim 1790 at [25]): the unlawful act must be 'such as all sober and reasonable people would inevitably recognise must subject the other person to, at least, the risk of some harm resulting therefrom, albeit not serious harm', and Nica at [25]-[26] records that the formulation 'holds good today'. DPP v Newbury and Jones [1977] AC 500, per Lord Salmon: 'it is unnecessary to prove that the accused knew that the act was unlawful or dangerous ... The test is still the objective test.' I checked this against the BAILII-identified judgment as reproduced, and against the Chief Coroner's Law Sheet No 1 (1 September 2021), which lists as element (2) an objective standpoint test by a sober, reasonable person of the perpetrator's age and gender, and as element (3) that the act causes death though death or harm is not intended, citing Newbury - and at para 17 gives the author's exact example, 'a one-punch killing, where the victim is struck or pushed and falls and strikes his head'. So the reasoning's use of that Law Sheet is accurate, not invented. R v Adomako [1995] 1 AC 171 as summarised in R v Rudling [2016] EWCA Crim 741 at [18] and CPS guidance requires a breach of an existing duty of care causing death with a reasonably foreseeable serious and obvious risk of death and exceptionally bad conduct; here the death flows from a deliberate battery, so E is not the appropriate charge and its wholesale assertion that gross negligence is 'the appropriate charge where a push causes an unintended death' is wrong. A is wrong: murder needs intent to kill or cause really serious harm, expressly excluded on these facts, and reasonable-person foresight is not that mens rea. C is wrong: absence of foresight of death is no defence, per Newbury. D is the true nearest miss but is the very point Newbury decides against - dangerousness is objective, his own foresight is irrelevant. Single best answer: B is the only complete accurate statement; D is its mirror image and clearly false on authority. One drafting observation for the author, not affecting the answer or the gate: the reasoning's reference to a '34-year-old man' is not used to do any work, yet the Chief Coroner formulation attributes age and gender to the reasonable person, so the question could have made that factual hook explicit by testing a manifestly dependent victim; as drafted it is harmless. Law current: the common law of unlawful act manslaughter has not changed since Newbury/Church and Nica (2021) confirms the Church formulation; lawAsOf 2026-12-03 is safe. Scope: taxonomy topic involuntary-manslaughter under FLK2 criminal-law-and-practice. Arithmetic: none.",
+  "citations": [
+    "https://bailii.org/uk/cases/UKHL/1976/3.html",
+    "https://www.judiciary.uk/wp-content/uploads/2021/09/Law-Sheet-No.1-Unlawful-Killing.pdf",
+    "https://www.judiciary.uk/wp-content/uploads/2022/07/R.-v-Nica-Gheorghe-2021-EWCA-Crim-1790.pdf",
+    "https://www.cps.gov.uk/prosecution-guidance/gross-negligence-manslaughter"
+  ],
+  "checkedAt": "2026-12-10T10:14:47.190Z"
+}

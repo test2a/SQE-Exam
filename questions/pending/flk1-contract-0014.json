@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0014",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "agency"
+  ],
+  "stem": "A company's board appoints one of its directors as head of property but resolves privately that he is not to commit the company to building contracts worth more than 50,000 pounds without board approval. No limit appears in his job title or in the company's dealings with the trade, and the board has for two years allowed him to sign contracts of 200,000 pounds without objection, telling suppliers nothing. A builder who has dealt with him before on that basis signs a building contract for 180,000 pounds, signed by the director for and on behalf of the company. The company, learning of this, refuses to pay and denies that he bound it, pointing to the private resolution. Which statement best describes the company's liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The company is not bound, because the director's actual authority was limited by the board's private resolution and an agent can never bind his principal outside the limits that the principal has set for him."
+    },
+    {
+      "key": "B",
+      "text": "The company is not bound, because a company can be bound by an agent only where a decision to authorise the transaction has been taken by the board and recorded in a minuted resolution before the contract is made."
+    },
+    {
+      "key": "C",
+      "text": "The company is bound, because the director acted as its chief executive in practice and a person in that office has unlimited authority to bind the company in any contract connected with its business, whatever the board intends."
+    },
+    {
+      "key": "D",
+      "text": "The company is bound, because the board's conduct held the director out as having the usual authority of his office, the builder relied on that, and the private limit is not one the builder knew of or was put on inquiry about."
+    },
+    {
+      "key": "E",
+      "text": "The company is not bound, because the director is personally liable on the contract as the person who signed it, and the builder's only remedy is against him as the party who put his name to the document."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Agency authority is of two kinds. Actual authority may be express or implied, and an agent acting within it binds the principal, but a principal may limit it. Apparent or ostensible authority is different: it is a relationship between the principal and the third party created by a representation by the principal that the agent has authority, which operates as an estoppel. In Freeman & Lockyer v Buckhurst Park Properties (Mangal) Ltd [1964] 2 QB 480 Diplock LJ explained that the commonest form of representation is conduct, such as permitting the agent to act in the conduct of the principal's business, and Hely-Hutchinson v Brayhead Ltd [1968] 1 QB 549 gives the illustration now applied generally: where a board appoints a managing director but limits his authority, his actual authority is limited, but his ostensible authority includes the usual authority of the office, and the company is bound in dealings with those who do not know of the limitation. The Court of Appeal restated these principles in Ukraine v The Law Debenture Trust Corporation plc [2018] EWCA Civ 2026 at paragraph 79, and the Supreme Court in The Law Debenture Trust Corporation plc v Ukraine [2023] UKSC 11 at paragraphs 38 to 42. Here the builder knew nothing of the private resolution, and the facts do not put him on inquiry. Option D is correct. Option A is the closest distractor because it is right about actual authority but ignores the separate estoppel-based doctrine.",
+  "whyWrong": {
+    "A": "This is correct only as to actual authority. The limit does restrict the director's actual authority, but apparent authority is independent of it and binds the company where the principal has represented that the agent has the usual authority of his office.",
+    "B": "There is no requirement of a minuted board resolution. A company may be bound by an agent with actual authority conferred expressly or impliedly, or by apparent authority created when the board holds the agent out by conduct",
+    "C": "No office carries unlimited authority. Usual authority extends only to what a person in that position ordinarily has power to do, and the board may limit actual authority while ostensible authority runs only to the usual scope of the office.",
+    "E": "An agent who contracts for a disclosed principal is not personally liable, and the principal is bound where the agent acted within actual or apparent authority. The builder may enforce the contract against the company."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Freeman & Lockyer v Buckhurst Park Properties (Mangal) Ltd [1964] 2 QB 480"
+    },
+    {
+      "type": "case",
+      "cite": "Hely-Hutchinson v Brayhead Ltd [1968] 1 QB 549"
+    },
+    {
+      "type": "case",
+      "cite": "Ukraine v The Law Debenture Trust Corporation plc [2018] EWCA Civ 2026",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/2026"
+    },
+    {
+      "type": "case",
+      "cite": "The Law Debenture Trust Corporation plc v Ukraine [2023] UKSC 11",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2023/11"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract — agency: creation, authority and termination (Freeman & Lockyer; Hely-Hutchinson v Brayhead; Law Debenture v Ukraine)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-40",
+  "createdAt": "2026-12-10T10:36:59.000Z"
+}

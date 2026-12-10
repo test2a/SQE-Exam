@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-dispute-resolution-0011",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-172",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided before reading the key: the facts are a County Court trial judgment, no permission sought at hand-down and no direction, appeal to the High Court, so the answer must combine permission being required, the appellant's notice to the appeal court within 21 days, and the first-appeal test (real prospect of success OR some other compelling reason). Only E does all three. I opened Part 52 at justice.gov.uk and checked each limb. r 52.3(1)(a) requires permission for an appeal from a decision of a judge in the County Court, with listed exceptions (committal, habeas corpus, secure accommodation) that do not apply, and r 52.3(2)(a)-(b) gives the two routes - lower court at the hearing, or appeal court in an appeal notice - so on these facts the application must come in the notice. r 52.12(2)(b): where the court makes no direction, the notice must be filed '21 days after the date of the decision of the lower court'. r 52.6(1): permission may be given where 'the court considers that the appeal would have a real prospect of success; or there is some other compelling reason', the limbs being alternatives. A fails on r 52.3(1)(a). B states the r 52.7(2) second-appeal test cumulatively; I read r 52.7(1) and it applies only where the decision appealed was itself made on appeal, which a trial judgment is not, so B is the true nearest miss and is wrong only for this case. C is wrong twice: the filing period is 21 days under r 52.12(2)(b), the 14 days in r 52.12(3)(b) being the period for serving the sealed notice after sealing; and while r 52.15(2) does bar the parties agreeing an extension, that does not make the 14-day filing period correct, which is the operative error. D fails r 52.21(1) and (2): an appeal is a review unless a practice direction provides otherwise or a rehearing is in the interests of justice, and oral evidence or fresh evidence is excluded unless the court orders otherwise, so 'will proceed as a complete rehearing' and 'may give fresh oral evidence' as of right is wrong. Route check: PD 52A para 4.4 (Appeals from the County Court to the High Court) confirms an appeal from a County Court trial goes to the High Court and that permission applications are heard by a Group A judge there, so the stem's premise that the appeal is to the High Court is correct and does not create a factually impossible scenario; PD 52C, as I confirmed from PD 52A para 1.1, governs appeals to the Court of Appeal only. Reasoning's substantive point - that a reversed burden of proof is an error going to whether the decision was 'wrong' under r 52.21(3) - is sound. Single best answer: E is a complete, accurate statement and no other option survives; B is technically true law in the abstract but false of a first appeal, which the question asks about. Scope: taxonomy topic appeals under FLK1 dispute-resolution. Law current: Part 52 text checked today reflects r 52.3, 52.6, 52.12, 52.15, 52.21 in their current numbering (the post-2016 renumbering, not the old r 52.3(6) and r 52.4 style); lawAsOf 2026-12-03 is safe. Arithmetic: the 21-day and 14-day periods are verified against the text above, no other figure.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52/pd_part52"
+  ],
+  "checkedAt": "2026-12-10T10:14:47.190Z"
+}

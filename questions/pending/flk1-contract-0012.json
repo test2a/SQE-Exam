@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0012",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "mistake"
+  ],
+  "stem": "A gallery agrees to sell a painting to a collector for 40,000 pounds. Both parties believe the painting is by a named eighteenth-century artist and the price reflects that belief. After completion the collector discovers that it is a modern copy of modest value. The seller had bought the painting in good faith from a dealer and made no statement about its authorship or quality in the contract, which contains no term as to provenance. Neither party knew the truth and neither was at fault. The collector wants to recover the price, arguing that the sale should be treated as never having taken effect because both parties were mistaken about the identity of the artist. Which statement best describes the collector's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The contract is voidable in equity, because both parties shared a fundamental mistake about the painting and the court therefore has a discretion to set the sale aside on such terms as it thinks fair."
+    },
+    {
+      "key": "B",
+      "text": "The contract is void from the outset, because a mistake about the nature or authorship of the subject matter always prevents a contract from coming into existence, whatever the parties may have agreed about it."
+    },
+    {
+      "key": "C",
+      "text": "The collector is entitled to rescind for innocent misrepresentation, because the seller's belief that the painting was genuine was communicated to him before the sale and he relied on it in agreeing the price."
+    },
+    {
+      "key": "D",
+      "text": "The contract is unenforceable until the mistake is rectified, and the collector may require the price to be adjusted by the court to reflect the difference between a genuine work and a copy."
+    },
+    {
+      "key": "E",
+      "text": "The contract stands, because a shared mistake about the quality of the subject matter avoids a contract only where it renders the subject matter essentially different from what the parties believed it to be."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A common mistake avoids a contract at common law only where the parties share a fundamental assumption and its falsity makes the subject matter essentially different from the thing the parties believed they were buying: Lord Atkin's test in Bell v Lever Brothers Ltd [1932] AC 161, of a mistake as to a quality which makes the thing without the quality essentially different from the thing as it was believed to be. In Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407 the Court of Appeal restated that test and identified what must be shown, including that the non-existence of the assumed state of affairs renders performance of the contract impossible. The facts here are close to Lord Atkin's own example of the picture bought by both parties in the belief that it was an old master which turns out to be a modern copy: the buyer has no remedy so long as the seller made no representation and gave no warranty. The collector received the painting he contracted for, and its authorship was a matter of value and quality rather than of identity or existence. Option E states that narrow test correctly. Option A is the closest distractor, because it reflects the older equitable view that a fundamental mistake makes a contract voidable, but Great Peace held that there is no equitable jurisdiction to rescind a contract, valid at law, on the ground of common mistake, so that route is closed. The contract therefore stands.",
+  "whyWrong": {
+    "A": "This states the position associated with Solle v Butcher, which Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407 held cannot stand with Bell v Lever Brothers Ltd; there is no equitable jurisdiction to rescind a contract, valid and enforceable at law, for common mistake.",
+    "B": "A mistake about the quality or identity of the subject matter does not automatically prevent a contract arising. Under Bell v Lever Brothers Ltd the mistake must render the subject matter essentially different from what the parties believed it to be, and a contract for the very painting sold is performed by delivery of that painting.",
+    "C": "Rescission for misrepresentation requires a false statement of fact by the seller that induced the contract. On these facts neither party knew the truth and the seller made no statement about authorship, and a shared but uncommunicated belief is not a representation.",
+    "D": "Rectification corrects the written record so that it matches the agreement the parties actually made. It cannot rewrite a price or supply a provenance term the parties never agreed, and it does not remedy a shared mistake about the quality of the subject matter."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Bell v Lever Brothers Ltd [1932] AC 161"
+    },
+    {
+      "type": "case",
+      "cite": "Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2002/1407.html"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract — mistake at common law and in equity (Bell v Lever Brothers; Great Peace; Solle v Butcher not followed)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-40",
+  "createdAt": "2026-12-10T10:36:59.000Z"
+}

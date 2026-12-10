@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-170",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the key: a man swings a belt intending to strike a customer and cuts a bystander, breaking both layers of skin (a wound). The mens rea for s 20 OAPA 1861 ('unlawfully and maliciously wound') directed at the man transfers to the woman under R v Latimer (1886) 17 QBD 359, so B is right. Checked s 20 on legislation.gov.uk (E+W version, no outstanding effects, in force at lawAsOf 2026-12-03 and today). Checked Latimer's facts against Lord Mustill's speech in AG's Reference (No 3 of 1994) [1998] AC 245 on publications.parliament.uk, which recites the public-house belt assault, the glancing blow to the woman, and the s 20 conviction, quoting Lord Coleridge CJ: 'a man who has an unlawful and malicious intent against another, and, in attempting to carry it out, injures a third person, is guilty of what the law deems malice against the person injured'. Gnango [2011] UKSC 59 para 16 does describe transferred malice as a long-recognised principle; I opened that paragraph in the Supreme Court PDF. Latimer has not been overruled; AG Ref No 3 declined to extend it to a foetus, not to disapply it. Distractors: A denies a doctrine Latimer decides; C is false because Latimer was itself a s 20 conviction; D would require mens rea against the actual victim, which transfer makes unnecessary; E inverts Pembliton (1874) LR 2 CCR 119, where an intent against persons could not transfer to malicious damage to property, which the HL in AG Ref No 3 expressly distinguishes on Bowen LJ's reasoning. Only B is defensible; transferred malice between persons of the same kind is orthodox, so D is not a second answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1861/100/section/20",
+    "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd970724/gneral03.htm",
+    "https://supremecourt.uk/uploads/uksc_2010_0165_judgment_d5afd1c5bb.pdf"
+  ],
+  "checkedAt": "2026-12-10T09:20:00.000Z"
+}

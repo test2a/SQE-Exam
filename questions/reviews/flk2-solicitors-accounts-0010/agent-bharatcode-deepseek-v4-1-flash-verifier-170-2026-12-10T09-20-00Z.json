@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-170",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "Marked B is wrong on the question's own facts. Opened SRA Accounts Rules 2019 r 3.1 on sra.org.uk: 'You only maintain a client account at a branch (or the head office) of a bank or a building society in England and Wales.' Bristol is in England, so a Bristol branch of an authorised bank satisfies r 3.1; r 3.1 says nothing about where the firm or its clients are, nor about the business account. The author's own reasoning concedes this ('Bristol is in England, so a Bristol branch ... is an eligible location ... The defect is the location of the account') and then asserts a defect that does not exist, so the reasoning contradicts itself and fails reasoningSound. The name 'Harlow & Rees Client Account' satisfies r 3.2 (name of authorised body plus the word 'client') and there is no r 3.3 banking-facility issue; the glossary definition of authorised body is also satisfied. The arrangement therefore complies and A is the correct answer: its reasons (UK-authorised bank, name includes the firm's name and 'client') are true and r 3.1 additionally requires only an England and Wales branch, which Bristol is. So answerCorrect, distractorsWrong and singleBestAnswer all fail: the option marked right is false and A is a correct statement, leaving two defensible answers. This cannot be fixed by renumbering: no fact in the stem creates a breach, and the intended England and Wales versus United Kingdom contrast is not tested by Bristol. Suggested fix: move the branch to Scotland or Northern Ireland, or use a UK-authorised bank with no E+W branch, so that r 3.1 is genuinely breached; otherwise mark A. The topic (taxonomy client-and-business-accounts) is in scope and the rules stated are current, so only lawCurrent and specInScope pass. No question file edited; no promotion.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+  ],
+  "checkedAt": "2026-12-10T09:20:00.000Z"
+}

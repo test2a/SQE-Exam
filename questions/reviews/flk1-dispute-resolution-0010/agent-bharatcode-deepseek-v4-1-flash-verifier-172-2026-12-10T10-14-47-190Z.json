@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-dispute-resolution-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-172",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided before reading the key: the question asks how the judge should approach costs where the agency won the main claim but lost an exaggerated additional claim, and only A correctly describes a discretion in which the general rule (loser pays) is subject to the court making a different order after considering all the circumstances, including failure on part of a case. I opened Part 44 at justice.gov.uk and read r 44.2 in full: r 44.2(1) gives discretion over whether, how much and when; r 44.2(2)(a) is 'the general rule ... the unsuccessful party will be ordered to pay the costs of the successful party' and r 44.2(2)(b) 'the court may make a different order'; r 44.2(4)(b) requires regard to 'whether a party has succeeded on part of its case'; r 44.2(5)(d) requires regard to 'whether a claimant who has succeeded in the claim, in whole or in part, exaggerated its claim'; r 44.2(6)(a) and (c) permit an order for a proportion of costs or costs from or until a certain date only. Every element of A and of the reasoning maps onto those provisions. B is wrong because r 44.2(2)(a) is expressly a general rule and (2)(b) preserves the discretion; an automatic 'must' order for the whole of both claims and the trial cannot be right where r 44.2(4)(b) and (5)(d) are engaged. C is wrong because partial success is a factor, not a rule displacing r 44.2(2)(a), and r 44.2(6)(a) offers the proportion route instead. D is wrong on basis: on my read of r 44.3, paragraph (4) provides that where the order does not indicate a basis the costs are assessed on the standard basis, and indemnity is the exceptional basis under r 44.3(1)(b) and (3), so success at trial alone does not justify it. E is wrong: r 44.6(1) lets the court make a summary assessment, give directions for one later, or order detailed assessment, and r 44.7(1)(a) contemplates compliance within 14 days where the order states the amount; detailed assessment is not a precondition to making the order. Single best answer: A is complete and correct on all three limbs (discretion, general rule, mandatory consideration); no other option is defensible. Law current: Part 44 as published includes the ECCTA 2023 SLAPP provisions at r 44.2(9)-(10), which post-date the older text of the rule and show the page is current; nothing in the 2013 proportionality amendments or later changes alters r 44.2(1)-(6), so lawAsOf 2026-12-03 is safe. Scope: taxonomy topic costs-and-enforcement under FLK1 dispute-resolution. Arithmetic: figures given (85,000, 20,000, five days) are narrative only and are not used in any computation, so no sum to recompute.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part-44-general-rules-about-costs"
+  ],
+  "checkedAt": "2026-12-10T10:14:47.190Z"
+}

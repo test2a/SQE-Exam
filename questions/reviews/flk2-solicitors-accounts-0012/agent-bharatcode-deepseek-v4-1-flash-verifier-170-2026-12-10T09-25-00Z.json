@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-solicitors-accounts-0012",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-170",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem before reading the key: the firm has (i) transferred its own costs out of client account with no bill or written notification (breach of r 4.3), (ii) paid using other clients' money because insufficient funds were held for that client (breach of r 5.3), and (iii) being now discovered, must correct promptly and replace the money immediately (r 6.1), with the shortage being a serious breach requiring a prompt report under Code of Conduct for Firms para 9.2(b). A states exactly that. Opened the SRA Accounts Rules 2019 on sra.org.uk: r 4.3(a)-(c) (bill or written notification of costs, given before the transfer, for the specific sum and covered by the amount held for that particular client or third party); r 5.1 (withdrawals only for the purpose held, on client instruction, or on SRA prior written authorisation/prescribed circumstances); r 5.3 (only if sufficient funds are held for that specific client or third party); r 6.1 ('You correct any breaches of these rules promptly upon discovery. Any money improperly withheld or withdrawn from a client account must be immediately paid into the account or replaced as appropriate'). Opened the Code of Conduct for Firms: para 9.2(a) COFA to ensure compliance with the Accounts Rules and 9.2(b) to ensure a prompt report to the SRA of facts capable of amounting to a serious breach. Opened the SRA warning notice 'Money missing from client account' (21 June 2024): 'Any deficiency on client account exposes clients and others to a risk of financial loss ... Missing money must be replaced with extreme urgency.' Distractors: B defers correction to the end of the matter, contrary to 'promptly upon discovery' and 'immediately'; C relies on client consent, which cannot cure a r 6.1 breach, and the shortfall is met from other clients' money so the client is not the only person affected; D substitutes the accountant's report (r 12) for immediate replacement, and r 12 is a reporting mechanism, not a remedy; E inverts r 5.1(c), which permits a withdrawal only on SRA prior written authorisation in advance, not retrospectively, and r 6.1 still requires replacement at once. Only A is defensible. Note on fact pattern: the stem's managing partner taking no steps makes the report duty plain rather than arguable, and the presence of a COFA points to para 9.2 without needing the COLP.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/",
+    "https://www.sra.org.uk/solicitors/guidance/money-missing-client-account/"
+  ],
+  "checkedAt": "2026-12-10T09:25:00.000Z"
+}
