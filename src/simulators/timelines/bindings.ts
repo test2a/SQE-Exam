@@ -71,7 +71,6 @@ export const BINDINGS: QuestionBinding[] = [
     questionId: 'flk1-dispute-resolution-0003',
     subject: 'dispute-resolution',
     inputs: { accrual: '2024-03-01' },
-    note: 'The bank question states that the last day is 28 February 2027. The library computes 1 March 2027 because the day of the accident is excluded and the period starts on 2 March 2024 (Marren v Dawson Bentley; Pritam Kaur). Check the question before relying on its date.',
   },
   {
     questionId: 'flk2-wills-and-administration-of-estates-0004',

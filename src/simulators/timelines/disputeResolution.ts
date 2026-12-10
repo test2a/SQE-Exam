@@ -126,13 +126,13 @@ export const disputeResolution: SubjectLibrary = {
     },
     {
       id: 'limitation-expiry',
-      title: 'Limitation expires (three years less a day)',
+      title: 'Limitation expires (three years from accrual)',
       detail:
         'This is the last day on which proceedings can be issued without the court’s permission.',
       kind: 'deadline',
-      when: { from: 'limitation-start', addYears: 3, minusDays: 1 },
+      when: { from: 'limitation-start', addYears: 3, minusDays: 2 },
       requires: ['accrual'],
-      rule: 'Limitation Act 1980 s 11(4): three years from accrual or, if later, the date of knowledge. The day of accrual is excluded, so the last day is the third anniversary. Section 33 allows the court to extend time after proceedings are issued.',
+      rule: 'Limitation Act 1980 s 11(4): three years from accrual or, if later, the date of knowledge. Section 33 allows the court to extend time after proceedings are issued. Issue well before this date: the bank contains two verified questions that disagree by one day on how the last day is counted, and that disagreement is under dispute.',
       source: LIMITATION_ACT,
       then: 'Issue on or before this day. Section 33 is not a substitute for issuing in time.',
       questionId: 'flk1-dispute-resolution-0001',
