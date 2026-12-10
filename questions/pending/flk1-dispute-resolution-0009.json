@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0009",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "summary-judgment-and-strike-out"
+  ],
+  "stem": "Your firm acts for a building contractor being sued by a firm of architects for £46,000 of unpaid professional fees. The architects' solicitors have warned that they will apply for summary judgment, arguing that the contractor's defence, a set-off for allegedly defective drawings, is supported by no documentary evidence and is a delaying tactic. The contractor's file contains only a short handwritten note about the defects, prepared by its site manager from memory a year after the work was done. Your supervisor asks you to explain how the court will approach the application. Which statement best describes the test the court must apply before giving summary judgment?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The court may give summary judgment on a claim or issue only where the party against whom it is sought has disclosed no reasonable grounds for bringing or defending that claim or issue."
+    },
+    {
+      "key": "B",
+      "text": "The court may give summary judgment on a claim or issue where the party against whom it is sought has no real prospect of succeeding on the claim, defence or issue."
+    },
+    {
+      "key": "C",
+      "text": "The court may give summary judgment on a claim or issue only where the party against whom it is sought has no real prospect of succeeding and there is no other compelling reason why the case should be disposed of at a trial."
+    },
+    {
+      "key": "D",
+      "text": "The court may give summary judgment on a claim or issue where it considers that the party against whom it is sought is more likely than not to lose at trial, even if a trial would still be needed to resolve the dispute."
+    },
+    {
+      "key": "E",
+      "text": "The court may give summary judgment on a claim or issue only in the types of proceedings listed in Part 24, and only against a defendant, never against a claimant."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "CPR r 24.3 provides that the court may give summary judgment against a claimant or defendant on the whole of a claim or on an issue if (a) it considers that the party has no real prospect of succeeding on the claim, defence or issue, and (b) there is no other compelling reason why the case or issue should be disposed of at a trial. The two conditions are conjunctive, so option C states the test in full. Applied here, the court will ask first whether the contractor's set-off defence has any real prospect of success, assessing the quality of the evidence before it without conducting a mini-trial, and second whether anything else, such as a need to test the site manager's late note in cross-examination, is a compelling reason for trial. Option B is the closest distractor but it is incomplete: it states only the first limb of r 24.3 and omits the compelling-reason condition, so it does not describe the test the court must apply. Option A restates the strike-out ground in CPR r 3.4(2)(a), a statement of case disclosing no reasonable grounds, which is a different power with a different threshold. Option D substitutes a prediction that the party would probably lose; no real prospect of success means no realistic as opposed to fanciful prospect, which is not the balance of probabilities. Option E contradicts r 24.2, under which summary judgment is available against a claimant in any type of proceedings and against a defendant in any type except specified residential possession claims, so it is the exceptions that are listed.",
+  "whyWrong": {
+    "A": "This restates the strike-out ground in CPR r 3.4(2)(a), where a statement of case discloses no reasonable grounds for bringing or defending the claim; the summary judgment test under r 24.3 is no real prospect of success plus no other compelling reason for a trial.",
+    "B": "Incomplete: r 24.3 is conjunctive, so before giving summary judgment the court must also be satisfied that there is no other compelling reason why the case or issue should be disposed of at a trial, and B omits that second condition.",
+    "D": "The test is not a prediction that the party would probably lose at trial; no real prospect of success means no realistic as opposed to fanciful prospect, and a case with some real prospect must go to trial even if defeat looks more likely than not.",
+    "E": "Rule 24.2 makes summary judgment available against a claimant in any type of proceedings, and against a defendant in any type of proceedings except specified residential possession claims; Part 24 lists exceptions to availability, not a closed list of permitted claim types."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "CPR r 24.3 (grounds for summary judgment: no real prospect of succeeding and no other compelling reason for trial)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part24"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 24.2 (types of proceedings in which summary judgment is available)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part24"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 3.4(2)(a) (strike out where statement of case discloses no reasonable grounds)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part03"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Dispute Resolution — summary judgment and strike out: the Part 24 test for summary judgment (no real prospect of success and no other compelling reason for trial)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-41",
+  "createdAt": "2026-12-10T08:52:59.000Z"
+}

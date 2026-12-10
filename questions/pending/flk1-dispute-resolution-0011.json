@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0011",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "appeals"
+  ],
+  "stem": "Your client's claim against a builder was dismissed after trial by a judge of the County Court. Reading the judgment, you consider that the judge reversed the burden of proof on a decisive issue, but you can identify no other error and the factual findings were otherwise open to her. No application for permission to appeal was made when judgment was handed down, and the judge gave no direction about any appeal. The client wants to appeal to the High Court and asks what he must do. Which statement best describes the position on bringing the appeal?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No permission to appeal is required for a first appeal from the County Court to the High Court; the client need only file an appellant's notice within the time allowed, and the appeal will then be listed."
+    },
+    {
+      "key": "B",
+      "text": "Permission is required, and it will be given only where the appeal has a real prospect of success and also raises an important point of principle or practice on which the court's guidance is needed."
+    },
+    {
+      "key": "C",
+      "text": "Permission is required, and the appellant's notice seeking it must be filed at the High Court within 14 days of the date of the County Court's decision, because the parties cannot agree to extend any appeal time limit themselves."
+    },
+    {
+      "key": "D",
+      "text": "Permission is required, but once the High Court grants it the appeal will proceed as a complete rehearing of the claim, at which the client may give fresh oral evidence about the works and the unpaid sum."
+    },
+    {
+      "key": "E",
+      "text": "Permission is required and must be sought from the High Court in an appellant's notice filed within 21 days of the decision, and will be given only if the appeal has a real prospect of success or there is some other compelling reason."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "CPR r 52.3(1)(a) requires permission to appeal where the appeal is from a decision of a judge in the County Court or the High Court, and r 52.3(2) provides that the application may be made to the lower court at the hearing at which the decision was made or to the appeal court in an appeal notice. Since no application was made when judgment was handed down, the client must now apply to the appeal court in an appellant's notice. Under r 52.12(2)(b), where the lower court has given no direction, the appellant's notice must be filed within 21 days after the date of the decision of the lower court. Under r 52.6(1), the test for permission on this first appeal is that the appeal would have a real prospect of success, or that there is some other compelling reason for it to be heard; the two limbs are alternatives. The burden-of-proof point, if arguable, is the kind of error that can show a real prospect, since under r 52.21(3) the appeal court will allow an appeal where the lower court's decision was wrong or unjust because of a serious procedural or other irregularity. Option B is the closest distractor: it states the second-appeal test in r 52.7(2), where the two conditions are cumulative, but that applies only where the decision appealed was itself made on appeal; this is a first appeal from a trial decision, so r 52.6 applies with 'or' between the limbs. The 14-day period in option C is the deadline for serving the sealed appellant's notice under r 52.12(3)(b), not for filing it, and r 52.15(1) allows an application to the appeal court to vary time.",
+  "whyWrong": {
+    "A": "Rule 52.3(1)(a) requires permission to appeal from a decision of a judge in the County Court or the High Court, so there is no automatic right to bring a first appeal by simply filing an appellant's notice.",
+    "B": "That is the second-appeal test in r 52.7(2), which applies where the decision appealed was itself made on appeal and requires the real-prospect and important-point conditions cumulatively; for this first appeal r 52.6(1) applies, with the conditions in the alternative.",
+    "C": "The filing deadline is 21 days after the date of the decision in the absence of a lower-court direction (r 52.12(2)(b)); 14 days is the period for serving the sealed appellant's notice (r 52.12(3)(b)), and the appeal court may vary time on application under r 52.15(1).",
+    "D": "Rule 52.21(1) limits every appeal to a review of the decision of the lower court unless a practice direction provides otherwise or the court considers a rehearing to be in the interests of justice, and r 52.21(2) excludes oral evidence and evidence not before the lower court unless the court orders otherwise."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "CPR r 52.3(1)(a) and (2) (permission to appeal required for appeals from County Court and High Court judges; routes of application)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 52.6(1) (permission to appeal test for first appeals: real prospect of success or some other compelling reason)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 52.12(2)(b) and (3) (appellant's notice to be filed within 21 days of the decision; served within 14 days of sealing)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 52.21(1) to (3) (appeal limited to review of the lower court's decision; when the appeal court will allow an appeal)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Dispute Resolution — appeals: permission to appeal from the County Court to the High Court, the 21-day time limit for the appellant's notice, and the real-prospect test under CPR Part 52",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-41",
+  "createdAt": "2026-12-10T08:52:59.000Z"
+}

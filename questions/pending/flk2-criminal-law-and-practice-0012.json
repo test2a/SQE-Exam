@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0012",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "involuntary-manslaughter"
+  ],
+  "stem": "Late one evening in a pub garden, a customer accidentally knocked over the defendant's pint. The defendant, a 34-year-old man, was angry and shoved him hard in the chest with both hands. The man staggered backwards over a low kerb, fell onto the pavement and struck his head; he died in hospital two days later from that head injury. The defendant says he only meant to push the man away and never thought he might be hurt, and the prosecution accepts that he intended no injury. He has now been charged in relation to the death. Which statement best describes the defendant's criminal liability for the killing?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The defendant is guilty of murder, because a reasonable person would realise that shoving a man so that he falls onto the pavement may cause his death."
+    },
+    {
+      "key": "B",
+      "text": "The defendant is guilty of unlawful act manslaughter: the intentional shove was a dangerous unlawful act which caused the death, and no foresight of harm or death is required."
+    },
+    {
+      "key": "C",
+      "text": "The defendant is guilty of no homicide offence, because he neither intended nor foresaw that the shove might kill."
+    },
+    {
+      "key": "D",
+      "text": "The defendant is guilty of unlawful act manslaughter only if he himself foresaw that the shove might cause some harm."
+    },
+    {
+      "key": "E",
+      "text": "The defendant is guilty of gross negligence manslaughter, which is the appropriate charge where a push causes an unintended death."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Unlawful act manslaughter at common law is made out where the defendant intentionally commits an unlawful act, here a battery, which is dangerous in that all sober and reasonable people would inevitably realise that it must subject the victim to at least the risk of some harm, albeit not serious harm, and that act causes the death: R v Church [1966] 1 QB 59; CPS Homicide guidance. The prosecution need not prove that the defendant foresaw harm or death, or knew the act was dangerous; only the mens rea of the underlying offence is required: DPP v Newbury and Jones [1977] AC 500; Chief Coroner's Law Sheet No 1, which lists as a standard example a push causing a fall and a head injury. A hard two-handed shove of a man standing on a kerb is such an act, and the fall caused the death. Gross negligence manslaughter is not the route, because that offence requires a negligent breach of a duty of care creating a serious and obvious risk of death (R v Adomako [1995] 1 AC 171), whereas the death here flowed from a deliberate unlawful act. Option D is the closest distractor but fails because the dangerousness test is objective: what the defendant personally foresaw is irrelevant, so his liability does not depend on his own appreciation of risk.",
+  "whyWrong": {
+    "A": "Murder requires an intention to kill or to cause really serious bodily harm; foresight that a shove might cause death, or of a mere risk of harm, is not such an intention, and the prosecution accepts he intended no injury.",
+    "C": "Absence of foresight of death is no defence to unlawful act manslaughter; DPP v Newbury and Jones [1977] AC 500 holds that no mens rea as to the death is needed, so he remains liable for manslaughter.",
+    "D": "The dangerousness of the act is judged objectively by what a sober and reasonable person would inevitably realise, not by the defendant's own foresight; his liability does not depend on his appreciation of the risk.",
+    "E": "Gross negligence manslaughter requires a negligent breach of an existing duty of care giving rise to a serious and obvious risk of death; where death results from a deliberate unlawful act such as a battery, the route to liability is unlawful act manslaughter."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "DPP v Newbury and Jones [1977] AC 500"
+    },
+    {
+      "type": "case",
+      "cite": "R v Church [1966] 1 QB 59"
+    },
+    {
+      "type": "case",
+      "cite": "R v Adomako [1995] 1 AC 171 (HL)"
+    },
+    {
+      "type": "guidance",
+      "cite": "CPS, Homicide: Murder, manslaughter, infanticide and causing or allowing the death or serious injury of a child or vulnerable adult (updated 10 March 2026)",
+      "url": "https://www.cps.gov.uk/legal-guidance/homicide-murder-manslaughter-infanticide-and-causing-or-allowing-death-or-serious"
+    },
+    {
+      "type": "guidance",
+      "cite": "Chief Coroner's Law Sheet No.1: Unlawful killing (1 September 2021)",
+      "url": "https://www.judiciary.uk/guidance-and-resources/chief-coroners-law-sheet-no-1/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Criminal Law and Practice — involuntary manslaughter (unlawful act manslaughter)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-43",
+  "createdAt": "2026-12-10T08:56:00.000Z"
+}

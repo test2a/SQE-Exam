@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0010",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "costs-and-enforcement"
+  ],
+  "stem": "Your client, a marketing agency, has just won a five-day trial against a former client, recovering £85,000 of unpaid fees plus interest. However, the judge dismissed the agency's additional claim for £20,000 of wasted management time, finding that part of that head of loss had been exaggerated and that the agency had unreasonably pursued it. At the end of the judgment the judge invites submissions on costs before deciding what order to make. The client's commercial director says that, as the overall winner, the agency must receive every penny of its costs. Which statement best describes how the judge should approach costs?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The judge has a discretion; the general rule is that the unsuccessful party pays the successful party's costs, but the judge may order otherwise, and must consider all circumstances, including the agency's failure on part of its case."
+    },
+    {
+      "key": "B",
+      "text": "Costs automatically follow the event, so the judge must order the former client to pay the whole of the agency's costs of the claim, the additional claim and the trial."
+    },
+    {
+      "key": "C",
+      "text": "Because neither party was wholly successful, the judge should normally make no order as to costs, leaving each side to bear its own costs of the trial and the additional claim."
+    },
+    {
+      "key": "D",
+      "text": "The judge should order the former client to pay the agency's costs on the indemnity basis, because the agency succeeded at trial and the defence to the unpaid fees had no realistic prospect of success."
+    },
+    {
+      "key": "E",
+      "text": "The judge cannot make a final order for costs until a costs officer has carried out a detailed assessment of the amount, so the only decision now open is to reserve the question of costs."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "CPR r 44.2(1) gives the court a discretion as to whether costs are payable by one party to another, the amount, and when they are to be paid. Under r 44.2(2), if the court decides to make an order about costs, the general rule is that the unsuccessful party will be ordered to pay the costs of the successful party, but the court may make a different order. In deciding what order to make, r 44.2(4) requires the court to have regard to all the circumstances, including whether a party has succeeded on part of its case even if not wholly successful, and r 44.2(5)(d) includes whether a successful claimant exaggerated its claim. Here the agency succeeded on the main claim, so the general rule points to the former client paying the agency's costs, but the agency lost the additional claim and exaggerated part of it, so the judge may depart from the general rule, for example by ordering the client to pay only a proportion of the agency's costs under r 44.2(6)(a) or costs from a certain date only. Option B is the closest distractor and fails because the rule is a general rule within a discretion, not an automatic consequence: r 44.2(2)(b) expressly allows a different order, and the partial failure here makes that discretion live. The choice of basis of assessment is a separate question under r 44.3, where the standard basis is the default and the indemnity basis is exceptional, and r 44.6(1) allows the trial judge to deal with costs by summary assessment rather than waiting for detailed assessment.",
+  "whyWrong": {
+    "B": "Rule 44.2(2)(a) states a general rule, not an automatic consequence: r 44.2(1) and (2)(b) give the judge a discretion to make a different order, and r 44.2(4)(b) makes the agency's failure to succeed on part of its case a mandatory consideration.",
+    "C": "Partial success is a factor the court must consider under r 44.2(4)(b); it does not displace the general rule in r 44.2(2)(a), and the judge may instead order a proportion of costs under r 44.2(6)(a).",
+    "D": "Winning at trial does not fix the basis of assessment: where the order is silent, costs are assessed on the standard basis under r 44.3(4), and the indemnity basis is reserved for cases taken out of the ordinary run, not for ordinary success.",
+    "E": "The judge decides who should pay under r 44.2 and may make a summary assessment of the amount under r 44.6(1); detailed assessment is an alternative procedure for quantifying costs, not a precondition to making a costs order."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "CPR r 44.2 (court's discretion as to costs; general rule that the unsuccessful party pays the successful party's costs; factors including partial success and conduct)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part-44-general-rules-about-costs"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 44.3(4) (costs assessed on the standard basis where the order does not indicate a basis)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part-44-general-rules-about-costs"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 44.6(1) (summary assessment or detailed assessment of costs)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part-44-general-rules-about-costs"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Dispute Resolution — costs: the court's discretion under CPR r 44.2, the general rule that the unsuccessful party pays the successful party's costs, and the factors the court must consider",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-41",
+  "createdAt": "2026-12-10T08:52:59.000Z"
+}
