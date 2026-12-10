@@ -155,6 +155,21 @@ if (inFlight.length > 0) {
     console.log(
       `  · ${entry.question.id} rev ${entry.question.revision} — ${result.approvals.length} approval(s), ${result.blocking.length} blocking (${gates})`,
     )
+    const families = [
+      ...new Set(
+        result.approvals.map(
+          (review) =>
+            String(review.model || review.reviewer)
+              .replace(/^agent:/, '')
+              .split(/[/:]/)
+              .filter(Boolean)
+              .slice(-1)[0] || '?',
+        ),
+      ),
+    ]
+    if (result.approvals.length >= 2 && families.length < 2) {
+      console.log(`    ! all approvals come from the ${families[0]} family; two families are required`)
+    }
   }
   console.log('')
 }

@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-property-practice-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-161",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided before reading the key: on these dates the exclusion procedure fails, so the agreement is void under s 38A(3) LTA 1954 and ss 24-28 apply — answer A. Opened s 38A on legislation.gov.uk (up to date with all changes in force on or before 08 December 2026; s 38A(3) requires the Schedule 1 notice plus the Schedule 2 requirements). Opened SI 2003/3096 Schedule 2 (original as made, article 22(2)): para 2 requires service at least 14 days before the tenant enters into the tenancy or becomes contractually bound; service on 19 February for completion on 1 March gives 10 clear days (20 to 29 February in a leap year), or 11 days counting the day of service, so it falls short of the 14 days para 2 requires and para 2 is not met. On the facts no earlier contract, so the tenant became bound on completion. Para 4 then applies: notice before that time (satisfied) AND a statutory declaration in the para 8 form before that time (not satisfied — only a para 7 declaration, which is the para 3 route). Para 2 is therefore not met, so s 38A(3)(b) fails and the agreement is void; the lease itself is valid and the tenancy retains ss 24-28 protection. Distractors: B is wrong because it ignores the 14-day minimum and the statutory declaration requirement of para 4; C is wrong because the regime is purely formal, not a substantive understanding test; D is wrong because failure of the exclusion does not invalidate the lease; E is wrong because paras 3 and 4 require the declaration before completion, so post-completion cure is impossible (no statutory cure period exists). Spec: FLK2 Property Law and Practice, topic commercial-leases in data/taxonomy.json; the point is expressly in the SQE1 specification for grant of commercial leases. No change after 2026-12-03 affects the answer; the 2003 Order is still the operative instrument referenced by s 38A(3).",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1954/56/section/38A",
+    "https://www.legislation.gov.uk/uksi/2003/3096/contents",
+    "https://www.legislation.gov.uk/uksi/2003/3096/schedule/2/made"
+  ],
+  "checkedAt": "2026-12-09T11:38:00.000Z"
+}

@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-property-practice-0011",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-161",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided before reading the key: s 18(1) LTA 1927 caps damages for breach of a repairing covenant at the diminution in value of the reversion, so the cap is £35,000 — answer E. Opened s 18 on legislation.gov.uk (revised, no known outstanding effects; last amendment 01/02/1991). Text checked: damages 'shall in no case exceed the amount (if any) by which the value of the reversion ... is diminished owing to the breach'. Both limbs applied to these facts: the covenant to keep in repair during the term (no repairs during the ten-year term) and the covenant to leave in repair at termination are each within s 18(1). Arithmetic: cost of works £86,000; diminution in reversion value £35,000; s 18(1) makes the recoverable sum the lesser of the two = £35,000, i.e. £86,000 - £51,000 of irrecoverable cost = £35,000 recoverable. Let me verify: 86,000 > 35,000, so cap binds at £35,000. Recomputed independently, matches the stated reasoning. Ran npm run q:figures -- --id flk2-property-practice-0011; passed with no figure-audit problems; option figures £86,000 and £35,000 both traced to the stem and explained in the reasoning. Distractors: A is wrong because it states the common-law measure absorbed by s 18(1) and ignores the statutory cap; B is wrong because s 18 caps recovery, it does not extinguish the claim — s 18(1) says 'the amount (if any)', and here the amount is £35,000; C is wrong because the claim survives termination — s 18(1) expressly covers a covenant to leave or put premises in repair at the termination of a lease; D is wrong because it conflates the demolition limb with the general cap — the demolition limb is an additional bar, its absence does not displace the 'shall in no case exceed' cap. Spec: FLK2 Property Law and Practice, topic lease-covenants-and-breach in data/taxonomy.json; the dilapidations limit is on the SQE1 specification for breach of lease covenants. No change after 2026-12-03 affects the answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/17-18/36/section/18"
+  ],
+  "checkedAt": "2026-12-09T11:38:00.000Z"
+}

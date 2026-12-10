@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0009",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "intention-and-certainty"
+  ],
+  "stem": "A married couple have lived together for twelve years and are on good terms. The husband is posted abroad for two years and the wife stays in England to look after their children and her elderly mother. Before he leaves he promises to pay her a fixed monthly allowance, and she agrees to meet the household bills and her own expenses out of it rather than drawing on his account. He pays the allowance for a year and then stops without explanation. Nothing was written down, and the couple never discussed what would happen if he did not pay. The wife asks whether she can recover the arrears from him. Which statement best describes her position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The promise is enforceable, because the wife provided consideration by agreeing to meet the household and her own expenses out of the allowance instead of drawing on the husband's account."
+    },
+    {
+      "key": "B",
+      "text": "The promise is not enforceable, because in this domestic setting the parties did not intend to create legal relations, and that presumption is not displaced by the wife's agreement to manage on the allowance."
+    },
+    {
+      "key": "C",
+      "text": "The promise is not enforceable, because an agreement of this kind between spouses must be made by deed or in writing before either of them can sue on it."
+    },
+    {
+      "key": "D",
+      "text": "The promise is not enforceable, because a promise by one spouse to pay an allowance to the other is void as being contrary to public policy."
+    },
+    {
+      "key": "E",
+      "text": "The promise is enforceable if the wife can show that she relied on it to her detriment, because detrimental reliance is what makes such a promise binding."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "An agreement is a contract only if the parties intend it to have legal consequences. In Balfour v Balfour [1919] 2 KB 571 the Court of Appeal held that a husband's promise of a monthly allowance to his wife, made while the spouses were living in amity, was not a contract at all. Atkin LJ said that arrangements of that kind are not contracts even though there may be what, as between strangers, would be consideration, because the parties did not intend that they should be attended by legal consequences, and he treated the onus of showing a contract as resting on the claimant. The requirement is applied objectively today: in Blue v Ashley [2017] EWHC 1928 (Comm) at paragraph 55 Leggatt J held that intention to create legal rights and obligations is a separate requirement, not satisfied merely because there is consideration and certain terms, and at paragraph 56 he identified a social setting and informal language as matters pointing against it. Here the promise was made between spouses living together in amity, was never written down, and was never discussed in terms of legal obligation, so the domestic presumption applies and is not rebutted. Merritt v Merritt [1970] 1 WLR 1211 is distinguishable, because there the spouses had separated and recorded their bargain in writing. Consideration in form existed, since the wife agreed to meet the expenses out of the allowance, but consideration cannot supply an intention the parties did not have. She therefore cannot recover the arrears.",
+  "whyWrong": {
+    "A": "Consideration is necessary but not sufficient. Balfour v Balfour shows that a domestic arrangement may be supported by consideration in form and still not be a contract, because the parties did not intend legal consequences, so the presence of consideration does not answer the question.",
+    "C": "There is no formality requirement for a contract of this kind. The absence of writing matters only as evidence of what the parties intended when the arrangement was made, and a deed would not create an intention that was never there.",
+    "D": "English law has no rule making a promise of an allowance between spouses void on grounds of public policy. Such a promise fails, if at all, because the parties did not intend to create legal relations, not because the promise itself is unlawful.",
+    "E": "Reliance is not the test of contractual intention, and promissory estoppel gives the promisee no cause of action of its own. The question is whether the promise was intended to be legally binding when it was made, not whether the wife later acted on it."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Balfour v Balfour [1919] 2 KB 571",
+      "url": "https://www.uni-trier.de/fileadmin/fb5/FFA/KURSUNTERLAGEN/Anglo-Amerikanisches_Recht/Contract_Law/Siry_WS_2015_16/contract_p1_balfour_v_balfour.pdf"
+    },
+    {
+      "type": "case",
+      "cite": "Blue v Ashley [2017] EWHC 1928 (Comm)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2017/1928"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract - intention to create legal relations (Balfour v Balfour; Blue v Ashley; Merritt v Merritt distinguished)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-35",
+  "createdAt": "2026-12-09T11:03:22.000Z"
+}

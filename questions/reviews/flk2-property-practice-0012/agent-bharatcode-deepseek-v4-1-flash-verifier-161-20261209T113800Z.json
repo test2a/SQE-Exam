@@ -1,0 +1,25 @@
+{
+  "questionId": "flk2-property-practice-0012",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-161",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided before reading the key: the investor's unregistered charge takes effect only in equity, its priority is unprotected, and the bank's registered charge for valuable consideration is postponed over it by s 29(1) — answer B. Opened LRA 2002 s 27 on legislation.gov.uk (revised, no outstanding effects for s 29; s 27(1) — a disposition required to be completed by registration does not operate at law until the registration requirements are met; s 27(2)(f) — the grant of a legal charge). Opened s 29 (s 29(1) postpones to the interest under the disposition any interest whose priority is not protected at the time of registration; s 29(2)(a) — protected only if a registered charge, the subject of a notice, within Schedule 3, or excepted from the effect of registration). Opened s 28 (priority not affected by disposition except as provided by ss 29 and 30). Opened Schedule 3 on legislation.gov.uk: an unregistered charge is not within any listed paragraph (paras 1-7 cover short leases, social housing, actual occupation, easements/profits, customary rights, local land charges, mines and minerals) — and the investor is not a person in actual occupation. Opened Swift 1st Ltd v Chief Land Registrar [2015] EWCA Civ 330 on Find Case Law; paragraph 7 states: 'The grant of a legal charge is a disposition which requires to be completed by registration and does not operate at law until the relevant registration requirements are met: see s.27(1), (2).' That is exactly the proposition the reasoning attributes to it, so the citation says what it claims. Note for the author (not a reason to fail): Swift's holding is about forged-charge indemnity (Schedule 8), not priority between competing charges; the reasoning uses it only for the non-operativeness point, which it does decide. Distractors: A is wrong because s 28 gives priority by order of time only as a default, expressly subject to ss 29 and 30, and s 29(1) extinguished the investor's earlier priority on registration; C is wrong because under s 27(1) and (2)(f) a legal charge over a registered estate does not operate at law until registered, so registration is mandatory, not optional; D is wrong because s 29(2) defines protection by register entry or Schedule 3 status only — there is no 'actual notice postpones the lender' rule, and such a rule would invert the purpose of the priority rules; E is wrong because an unregistered charge is a registrable disposition under s 27(2)(f), not a Schedule 3 interest, so it was never overriding. No change after 2026-12-03 affects the answer. Spec: FLK2 Property Law and Practice, topic mortgages-and-lenders in data/taxonomy.json; priority of charges on registered land is on the SQE1 specification for mortgages and lenders.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/27",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/28",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29",
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/330"
+  ],
+  "checkedAt": "2026-12-09T11:38:00.000Z"
+}

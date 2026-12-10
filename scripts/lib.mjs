@@ -331,6 +331,18 @@ export function approvalIsIndependent(question, review) {
   return author !== reviewer
 }
 
+/**
+ * Strict rule (AGENTS.md non-negotiable 5): the two approvals must come from two different model
+ * families, and neither may be the author's. One family grading the same question twice — even under
+ * two identities — is one check, not two.
+ */
+export function approvalsSpanFamilies(approvals) {
+  const families = new Set(
+    approvals.map((review) => familyOf(review?.model) ?? familyOf(review?.reviewer)).filter(Boolean),
+  )
+  return families.size >= 2
+}
+
 export function validateReview(review, context) {
   const errors = []
   const warnings = []
@@ -421,7 +433,11 @@ export function assessQuestion(question, allReviews, allDisputes) {
   )
 
   const eligible =
-    approvals.length >= 2 && blocking.length === 0 && openDisputes.length === 0 && amendPending.length === 0
+    approvals.length >= 2 &&
+    approvalsSpanFamilies(approvals) &&
+    blocking.length === 0 &&
+    openDisputes.length === 0 &&
+    amendPending.length === 0
 
   return { reviews, approvals, selfFamily, blocking, disputes, openDisputes, amendPending, eligible }
 }
