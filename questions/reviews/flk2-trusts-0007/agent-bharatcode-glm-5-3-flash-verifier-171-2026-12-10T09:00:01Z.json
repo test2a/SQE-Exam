@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-trusts-0007",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-171",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "I reached a different answer from the marked C, and the marked answer is wrong. On these facts a father pays the whole price for a house transferred into his adult daughter's name; that raises, not a resulting trust in the father's estate, but the presumption of advancement, i.e. a presumed gift to the child. Opened Dyer v Dyer [1788] EWHC Exch J8 on BAILII, the very case the reasoning cites: Eyre CB says the resulting trust 'may be rebutted by circumstances in evidence' and that 'the circumstance of one or more of the nominees, being a child or children of the purchaser, is to operate by rebutting the resulting trust', so on a father purchasing in his son's name the son 'takes it beneficially as an advancement from his father' and the bill was dismissed. The reasoning quotes only the first half of that judgment (the general presumption) and omits the part that decides father-child cases the opposite way. Advanced age of the child does not remove the presumption: it applies to adult children (Pump Court Chambers paper citing Shephard v Cartwright [1955] AC 431; Dentons note on parent purchasing in adult daughter's name). Opened Equality Act 2010 s 199 on legislation.gov.uk: it abolishes the presumption of advancement but the page is marked 'prospective', so it has never been brought into force and it cannot be relied on at lawAsOf 2026-12-03 or today (Professor Robert Chambers, UCL Laws blog, 20 February 2018: s 199 'is not yet in force' and 'provides no assistance whatsoever when applying the law to a problem question'). So the estate must first displace advancement and show a resulting trust; the facts given (evidence of statements before and after purchase, father paying legal costs and stamp duty) are the kind of evidence used to rebut advancement or support a resulting trust, and the question should turn on that, not on a resulting trust that is presumed from the start. The reasoning's paragraph on Tinsley v Milligan is inaccurate too: that case concerned a purchase by two people in one name for joint benefit; the House of Lords displaced the presumption of resulting trust on the facts (joint names intended, common intention to share) and it is not authority for 'the resulting trust is presumed, then rebutted by gift evidence' as a general mechanism. Option D is also misdescribed: the statement that the presumption favours the daughter is, on these facts, essentially the correct outcome, so it is not demonstrably wrong as drafted; the whyWrong for D objects only that the presumption is confined to 'close family relationships', but the payer is her father, which is the paradigm case. Option C as drafted is false, and no option correctly states both the rule (advancement presumed, rebuttable by evidence of the father's intention) and its effect. Recommended fix: rebuild the options so one states that a gift to the adult daughter is presumed but may be rebutted by evidence showing the father did not intend a gift, with the resulting trust arising if that evidence is accepted; correct the Dyer v Dyer quote to include the child-rebates-resulting-trust passage; remove or properly footnote s 199 EA 2010 as not in force. Topic and specification mapping are in order (trusts / resulting-trusts), so only that gate passes.",
+  "citations": [
+    "https://knyvet.bailii.org/ew/cases/EWHC/Exch/1788/J8.html",
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/199",
+    "https://lawsblog.london.ac.uk/2018/02/20/common-errors-about-resulting-trusts",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/53"
+  ],
+  "checkedAt": "2026-12-10T09:00:01.000Z"
+}

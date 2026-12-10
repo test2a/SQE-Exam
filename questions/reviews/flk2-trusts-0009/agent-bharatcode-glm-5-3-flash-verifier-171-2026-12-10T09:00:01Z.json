@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-trusts-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-171",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B from the stem before reading the key: one of three trustees wants to retire without a replacement, the deed has no power of appointment, two trustees remain, and all co-trustees consent. Opened Trustee Act 1925 s 39 on legislation.gov.uk (text as amended by TOLATA 1996 on 1 January 1997; no outstanding effects). Section 39(1) requires that after discharge there will be a trust corporation or at least two other persons to act, that the retiring trustee by deed declare he is desirous of being discharged, and that his co-trustees and any person empowered to appoint trustees by deed consent to the discharge and to vesting in the co-trustees alone. All three conditions are met: two remain, and the two continuing trustees agree. This matches option B. Also opened s 36 to test the reasoning's contrast: s 36(1) covers a trustee who is dead, out of the UK over 12 months, desirous of being discharged, refusing, unfit, incapable, or an infant, and empowers the appointor or continuing trustees to appoint in his place by writing; s 36 does not require the departing trustee's deed or consent, and it is not a necessary route when s 39 can be used. The reasoning's description is accurate on both sections. Distractors: A invents a unilateral right to resign on one month's notice - no general right exists, retirement without replacement depends on s 39 or an express deed power; C wrongly says replacement is required, which ignores s 39; D wrongly requires the court's leave, which s 39 does not; E treats adult absolutely entitled beneficiaries' consent as itself effecting retirement or a variation - the rule in Saunders v Vautier could allow them to direct the trustees, but their consent does not make a retirement by itself, and the statutory deed and co-trustee consent are still needed. All four are demonstrably wrong and none is merely less good than B, because each misstates the legal mechanism. Single best answer: B is the only option stating the s 39 mechanism and the two-trustee condition; E is arguably the nearest miss but its premise (consent operates as a variation and retires the trustee automatically) is wrong. In scope: FLK2 Trusts - appointment and removal of trustees. Law current at 2026-12-03 and today; s 39 has no pending amendments affecting this answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/section/39",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/section/36"
+  ],
+  "checkedAt": "2026-12-10T09:00:01.000Z"
+}

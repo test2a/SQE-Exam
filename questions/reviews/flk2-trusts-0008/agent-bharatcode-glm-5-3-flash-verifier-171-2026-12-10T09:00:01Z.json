@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-trusts-0008",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-171",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E from the stem before reading the key: an agent for the buyer takes an undisclosed 200,000 pound commission from the seller, the principal wants a remedy in the agent's bankruptcy, and the absence of loss is irrelevant. Opened FHR European Ventures LLP v Cedar Capital Partners LLC [2014] UKSC 45 on Find Case Law. Lord Neuberger at para 1 frames the issue exactly as this question does (proprietary claim gives priority over the agent's unsecured creditors). Para 46: 'a bribe or secret commission accepted by an agent is held on trust for his principal'. Para 50 treats Heiron, Lister, Powell & Thomas and Sinclair as overruled, and para 51 dismisses Cedar's appeal, so the holding is the ratio. Para 6 quotes Regal (Hastings): liability 'in no way depends on ... whether the plaintiff has in fact been damaged', which covers the no-loss point. The reasoning's account of Boardman v Phipps and the no-profit rule is accurate as far as it goes. Opened Rukhadze v Recovery Partners GP Ltd [2025] UKSC 10 on the Supreme Court site: para 22 reaffirms that the constructive trust of profits is institutional, arising on receipt, and cites FHR; so the law is unchanged after lawAsOf and FHR has not been qualified. Distractors: A states the Lister position, which FHR overruled; B makes liability depend on loss, contrary to Regal/Lister passage quoted in FHR para 6 and to the general no-profit rule; C mischaracterises the agent as a trustee of the building from the outset - he was an agent, and the constructive trust arises only over the secret commission; D claims against the seller as money had and received, which is not the basis of the principal's proprietary claim in the agent's bankruptcy (FHR para 18 notes Whaley Bridge treated the contract as made for the principal, but the remedy sought here is against the agent's estate, and the option adds no bankruptcy priority). All four are demonstrably wrong. Single best answer: E is the only option that states both the constructive trust and the bankruptcy priority; no other option is defensible. In scope: FLK2 Trusts - constructive trusts and fiduciary dealing, and the concept of the fiduciary no-profit rule and proprietary remedy is standard SQE1 material. Nothing after 2026-12-03 changes the answer.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2014/45",
+    "https://supremecourt.uk/cases/judgments/uksc-2023-0062"
+  ],
+  "checkedAt": "2026-12-10T09:00:01.000Z"
+}

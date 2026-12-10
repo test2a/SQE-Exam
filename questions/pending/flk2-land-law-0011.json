@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0011",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "registration-formalities-and-overriding-interests"
+  ],
+  "stem": "A landlord owns a registered freehold flat and let it to a tenant for a term of five years at a market rent, taking no premium. The tenant moved in and has occupied the flat continuously ever since. Nothing about the lease was ever entered in the register. The landlord now transfers the flat to a buyer for a full market price, and the buyer asks you whether the tenant's lease will bind it. The buyer had not inspected the flat and did not know the tenant was there. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The lease overrides the transfer under paragraph 1 of Schedule 3 to the Land Registration Act 2002, so the buyer takes subject to it."
+    },
+    {
+      "key": "B",
+      "text": "The lease is void against the buyer, because a lease of more than three years must be completed by registration to bind anyone."
+    },
+    {
+      "key": "C",
+      "text": "The lease overrides the transfer only because the tenant is in actual occupation, paragraph 1 having no application to a five-year term."
+    },
+    {
+      "key": "D",
+      "text": "The lease does not bind the buyer, because the buyer gave valuable consideration and had no actual knowledge of the lease."
+    },
+    {
+      "key": "E",
+      "text": "The lease binds the buyer only if the tenant entered a notice against the landlord's title before the transfer was registered."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 29(1) of the Land Registration Act 2002 postpones to a registrable disposition for valuable consideration any interest whose priority is not protected at the time of registration, and section 29(2)(a)(ii) treats an interest as protected if it falls within any paragraph of Schedule 3. Paragraph 1 of Schedule 3 covers a leasehold estate granted for a term not exceeding seven years from the date of the grant, subject to three exceptions: a lease within section 4(1)(d), (e) or (f); a lease whose grant is itself a registrable disposition; and, by the cross-heading, short terms generally. This grant is five years at a market rent with no premium, which takes it outside section 4(1)(d) and (e), and it is a lease for seven years or less, so it is not a registrable disposition either. It therefore falls squarely within paragraph 1 and overrides the transfer. Paragraph 2 is not the operative provision: although the tenant is also in actual occupation, paragraph 1 protects the short lease whether or not the buyer inspected or knew of it.",
+  "whyWrong": {
+    "B": "Under section 4(1)(c)(i) of the Land Registration Act 2002, only the grant of a term of more than seven years is a registrable disposition. A five-year lease does not need to be completed by registration, and paragraph 1 of Schedule 3 makes it an overriding interest instead.",
+    "C": "Paragraph 1 does apply to a five-year term: it covers terms not exceeding seven years from the date of the grant, and none of its three exceptions is satisfied here. The lease is protected by paragraph 1 independently of the tenant's occupation, so the reason given in this option is wrong even though the outcome is right.",
+    "D": "Actual knowledge is a condition only under paragraph 2(c), for interests of a person in actual occupation whose occupation is not obvious. Paragraph 1 protects a short lease without any requirement of knowledge or inspection.",
+    "E": "A notice in the register is one route to protection under section 29(2)(a)(i), but an interest falling within Schedule 3 is protected without one under section 29(2)(a)(ii). The lease is overriding, so the absence of a notice does not defeat it."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 29(1) and (2) (registered dispositions for valuable consideration and the meaning of protected priority)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, Sch 3 para 1 (unregistered interests which override: leasehold estate granted for a term not exceeding seven years)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, Sch 3 para 2 (unregistered interests which override: interests of persons in actual occupation)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 4(1)(c)(i) (requirement of registration for the grant of a term of more than seven years)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Land Law — overriding interests: LRA 2002 Sch 3 paras 1 and 2",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-42",
+  "createdAt": "2026-12-10T09:05:00.000Z"
+}

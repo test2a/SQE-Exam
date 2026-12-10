@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0010",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "mortgages"
+  ],
+  "stem": "A borrower owns a registered freehold house. On 2 February the borrower grants a legal charge by deed to a first lender, who registers the charge at HM Land Registry on 20 February. The borrower has already missed two monthly payments on that loan. On 5 March the borrower grants a second legal charge over the same house to a different lender, who registers its charge on 18 March. By 1 September the borrower is in arrears on both loans. The first lender now wants to sell the house to recover its money, but has not served any notice on the borrower and the mortgage deed contains no special provisions. Which statement best describes the first lender's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "It must give the borrower a written notice demanding repayment and wait until three months have passed without payment before selling."
+    },
+    {
+      "key": "B",
+      "text": "It may sell at once, because the power of sale arises as soon as the mortgage money falls due and needs no prior step."
+    },
+    {
+      "key": "C",
+      "text": "It may sell because its charge ranks ahead of the second lender's charge and a charge with priority carries a right to sell."
+    },
+    {
+      "key": "D",
+      "text": "It may sell, applying the proceeds first to its own debt, because two months' interest under its charge is in arrears and unpaid."
+    },
+    {
+      "key": "E",
+      "text": "It must obtain a court order for possession or sale, because a lender may not sell a dwellinghouse without a court."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 101(1)(i) of the Law of Property Act 1925 gives a mortgagee by deed a power of sale once the mortgage money has become due. Having the power is not enough: section 103 restricts its exercise unless and until one of three events occurs, and it operates unless the mortgage deed provides otherwise (section 101(4)). The second limb of section 103 is satisfied here, because interest under the first charge is in arrears and unpaid for two months after becoming due, the payments having been missed before 5 March and still unpaid by 1 September. The first lender may therefore sell without giving notice, and section 48 of the Land Registration Act 2002 confirms that its registered charge ranks ahead of the second lender's in the order shown in the register, so the sale can be made free of the later charge. The first limb of section 103 is not available, but it is a route to the same restriction, not an extra precondition, so the first lender need not serve notice and wait.",
+  "whyWrong": {
+    "A": "That is the first limb of section 103, which requires a notice demanding payment followed by three months' default. It is only one of three alternative routes, and the two-month interest arrears in the second limb already open the way to a sale, so the notice is unnecessary.",
+    "B": "Section 101(1)(i) makes the power arise when the money falls due, but section 103 then provides that a mortgagee shall not exercise the power of sale unless and until one of its three events has occurred. Arrears of interest do exist here, but the option states the wrong reason.",
+    "C": "Priority between registered charges under section 48 of the Land Registration Act 2002 decides which lender is repaid first, not whether either lender may sell. The right to sell comes from sections 101 and 103 of the Law of Property Act 1925.",
+    "E": "A court order is needed to recover possession of a dwellinghouse within the Protection from Eviction Act 1977, but the power of sale under section 101 is exercised out of court. Once the section 103 condition is met the mortgagee may sell by private contract or auction without any court order."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 101(1)(i) (power of sale when the mortgage money has become due)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/101"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 103 (regulation of exercise of power of sale: notice and three months, two months' interest arrears, or breach of other provision)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/103"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 48(1) (registered charges rank as between themselves in the order shown in the register)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/48"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Land Law — mortgages and the mortgagee's remedies: power of sale and the LPA 1925 s 103 conditions",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-42",
+  "createdAt": "2026-12-10T09:00:00.000Z"
+}

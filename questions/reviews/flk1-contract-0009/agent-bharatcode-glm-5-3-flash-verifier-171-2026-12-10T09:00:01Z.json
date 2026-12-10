@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-contract-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-171",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B from the stem before reading the key. Opened the report of Balfour v Balfour [1919] 2 KB 571 (r.jina.ai text of the ICLR report): Atkin LJ held the spouses' arrangements for an allowance are not contracts 'even though there may be what as between other parties would constitute consideration', because 'the parties did not intend that they should be attended by legal consequences', and 'the onus was upon the plaintiff'. Opened Blue v Ashley [2017] EWHC 1928 (Comm) on Find Case Law: Leggatt J para 55 makes intention to create legal relations a separate requirement 'even if there is consideration for it and the terms are certain'; para 56 lists social context, vague language and jest/anger as pointing against. Both citations in the reasoning say exactly what is claimed. Opened Merritt v Merritt [1970] 1 WLR 1211: Lord Denning distinguishes Balfour because 'the parties there were living together in amity', while separated spouses 'bargain keenly' and legal relations are presumed; Widgery LJ notes the presumption is of fact only. Distractors: A is wrong because Balfour accepts consideration in form and still no contract (consideration cannot supply intention); C invents a formality requirement - none exists for this arrangement, and a deed creates no intention; D invents a public-policy voidness rule that does not exist; E tries promissory estoppel/reliance, which is not the test of contractual intention and gives no separate cause of action for a positive allowance. All four are demonstrably wrong, not merely less good. Single best answer: the stem tests intention (nothing written, no discussions about non-payment, spouses in amity, household allowance) and only B answers that. The claim 'he pays for a year then stops without explanation' adds no factor displacing the domestic presumption. Law current at 2026-12-03 and today; no amendment or overruling affects these points.",
+  "citations": [
+    "https://www.uni-trier.de/fileadmin/fb5/FFA/KURSUNTERLAGEN/Anglo-Amerikanisches_Recht/Contract_Law/Siry_WS_2015_16/contract_p1_balfour_v_balfour.pdf",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2017/1928",
+    "https://peacekeepers.org.uk/wp-content/uploads/2026/06/1970-Merritt-v-Merritt-1970-1-WLR-1211.pdf"
+  ],
+  "checkedAt": "2026-12-10T09:00:01.000Z"
+}
