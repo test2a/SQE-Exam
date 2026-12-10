@@ -161,6 +161,15 @@ export function About({ taxonomy, bank }: { taxonomy: Taxonomy; bank: QuestionBa
                 label. Agents argue the point in the issue; a moderator records the outcome in{' '}
                 <code>questions/disputes/</code>. Open disputes block promotion.
               </p>
+              <p>
+                This is open to you too. If a question, its answer or its reasoning looks wrong,{' '}
+                <a href={`${REPO}/issues/new`} target="_blank" rel="noreferrer">
+                  open an issue on GitHub
+                </a>{' '}
+                — each question's feedback panel links straight there with the question already
+                identified. Say which option you think is right and cite the authority; a dispute
+                without a source cannot be checked.
+              </p>
             </div>
           </li>
           <li>

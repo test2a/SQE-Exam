@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { AnswerRecord, QuizSession, Taxonomy } from '../lib/types'
 import { subjectName, topicName } from '../lib/bank'
 import { simulatorFor } from '../lib/simulatorLinks'
+import { issueHref } from '../lib/issues'
 import { useCountdown } from '../lib/useCountdown'
 import { TimerRing } from '../components/Rings'
 
@@ -300,6 +301,15 @@ export function Quiz({
                 </span>
               ) : null}
             </div>
+
+            <p className="feedback-dispute">
+              Think this question or its answer is wrong? Open an issue on GitHub and a reviewer
+              will look at it:{' '}
+              <a href={issueHref(question.id, question.stem)} target="_blank" rel="noreferrer">
+                dispute this question
+              </a>
+              .
+            </p>
 
             <div className="feedback-actions">
               <button className="btn btn-primary btn-large" type="button" onClick={onNext}>

@@ -2723,3 +2723,18 @@ code {
     width: 100%;
   }
 }
+
+.feedback-dispute {
+  margin: 1rem 0 0;
+  padding: 0.7rem 0.85rem;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+  background: var(--surface-2);
+}
+
+.feedback-dispute a {
+  font-weight: 600;
+}
