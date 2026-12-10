@@ -120,13 +120,16 @@ function shortQuestionLabel(
   question: SimulatorQuestion | undefined,
   id: string,
 ): { title: string; meta: string } {
-  if (!question) return { title: id, meta: 'question not in this build' }
+  if (!question) return { title: 'Question not available', meta: id }
   const clean = question.stem.replace(/\s+/g, ' ').trim()
-  const title =
-    clean.length > 96 ? `${clean.slice(0, 93).trimEnd()}…` : clean
+  // A stem is a scenario, so its opening clause usually names the situation. Cut at a sensible
+  // boundary rather than mid-word, and never show a bare id as the title.
+  const cut = clean.slice(0, 110)
+  const boundary = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('; '))
+  const title = boundary > 40 ? cut.slice(0, boundary + 1) : `${cut.trimEnd()}…`
   return {
     title,
-    meta: `${id} · ${question.verified ? 'verified' : 'in review'}`,
+    meta: question.verified ? 'Verified' : 'In review',
   }
 }
 
@@ -204,9 +207,9 @@ export function TimelineSim() {
   if (!binding || !timeline) {
     return (
       <section className="sim-card">
-        <h2>No question bindings</h2>
+        <h2>Timelines are not available</h2>
         <p className="sim-note">
-          Add a binding in src/simulators/timelines/bindings.ts.
+          No timeline goes with this question yet. Choose another from the list above.
         </p>
       </section>
     )
@@ -468,9 +471,8 @@ export function TimelineSim() {
         <section className="sim-card">
           <h2>No events apply</h2>
           <p className="sim-note">
-            This binding supplies no dates that any event in the {library.title}{' '}
-            library needs. Add the dates from the question to its binding in
-            src/simulators/timelines/bindings.ts.
+            This question does not supply enough dates for the {library.title} timeline. Choose
+            another question above.
           </p>
         </section>
       ) : (
@@ -714,8 +716,7 @@ export function TimelineSim() {
           </>
         ) : (
           <p className="sim-note">
-            The linked question {questionId} is not in this build. Run the data
-            build and reload.
+            The linked question is not available in this version of the app.
           </p>
         )}
       </section>

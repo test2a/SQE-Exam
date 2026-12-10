@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { AnswerRecord, QuizSession, Taxonomy } from '../lib/types'
 import { subjectName, topicName } from '../lib/bank'
+import { simulatorFor } from '../lib/simulatorLinks'
 import { useCountdown } from '../lib/useCountdown'
 import { TimerRing } from '../components/Rings'
 
@@ -306,6 +307,19 @@ export function Quiz({
               </button>
               {!isLast ? <span className="hint">or press Enter</span> : null}
             </div>
+
+            {!record?.correct ? (
+              <div className="feedback-sim">
+                {(() => {
+                  const sim = simulatorFor(question.id)
+                  return sim ? (
+                    <a className="btn btn-ghost" href={sim.href}>
+                      {sim.label}
+                    </a>
+                  ) : null
+                })()}
+              </div>
+            ) : null}
           </div>
         )}
       </div>

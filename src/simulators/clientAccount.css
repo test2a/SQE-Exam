@@ -131,7 +131,7 @@
 
 .ca-seg {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
   gap: 0.4rem;
 }
 
@@ -446,5 +446,15 @@
   .ca-seg button,
   .sim-button {
     transition: none;
+  }
+}
+
+.ca-seg-gloss {
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 560px) {
+  .ca-seg-gloss {
+    display: none;
   }
 }

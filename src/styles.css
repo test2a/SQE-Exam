@@ -1220,7 +1220,7 @@ code {
 
 .start-bar {
   position: sticky;
-  bottom: 1rem;
+  bottom: calc(1rem + env(safe-area-inset-bottom));
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -2410,7 +2410,6 @@ code {
   .brand-sub {
     display: none;
   }
-
   .brand-name {
     font-size: 1rem;
   }
@@ -2472,19 +2471,41 @@ code {
   .quiz-actions {
     flex-direction: column-reverse;
     align-items: stretch;
+    position: sticky;
+    bottom: calc(0.5rem + env(safe-area-inset-bottom));
+    z-index: 15;
+    margin-top: 1rem;
+    padding: 0.75rem 0.75rem calc(0.75rem + env(safe-area-inset-bottom));
+    margin-inline: -0.75rem;
+    border-top: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: color-mix(in srgb, var(--surface) 96%, transparent);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 -8px 24px -18px rgba(23, 26, 22, 0.5);
   }
 
   .quiz-actions .btn {
     width: 100%;
+    min-height: 3rem;
   }
 
   .feedback-actions {
     flex-direction: column;
     align-items: stretch;
+    position: sticky;
+    bottom: calc(0.5rem + env(safe-area-inset-bottom));
+    z-index: 15;
+    margin-inline: -0.75rem;
+    padding: 0.75rem 0.75rem calc(0.75rem + env(safe-area-inset-bottom));
+    border-radius: var(--radius-sm);
+    background: color-mix(in srgb, var(--surface) 96%, transparent);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 -8px 24px -18px rgba(23, 26, 22, 0.5);
   }
 
   .feedback-actions .btn {
     width: 100%;
+    min-height: 3rem;
   }
 
   .feedback-actions .hint {
@@ -2532,4 +2553,76 @@ code {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* ============================================================
+   Touch devices: no keyboard instructions, larger tap targets
+   ============================================================ */
+@media (hover: none) and (pointer: coarse) {
+  .hint {
+    display: none;
+  }
+
+  .nav-link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .icon-button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .segment,
+  .count-chip {
+    min-height: 44px;
+  }
+
+  .subject-row {
+    min-height: 48px;
+  }
+
+  .sim-button,
+  .ca-seg button,
+  .sim-field input,
+  .sim-field select,
+  .tl-event-question {
+    min-height: 44px;
+  }
+
+  .tl-question summary,
+  .link-button {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Long topic names matter on a phone: wrap instead of truncating. */
+  .meta-topic {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+}
+
+/* Standalone PWA on a notched phone: keep the header below the status bar. */
+@supports (padding: env(safe-area-inset-top)) {
+  .site-header {
+    padding-top: env(safe-area-inset-top);
+  }
+}
+
+.feedback-sim {
+  margin-top: 0.9rem;
+}
+
+.feedback-sim .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+.feedback-sim .btn::after {
+  content: '→';
+  margin-left: 0.4rem;
 }

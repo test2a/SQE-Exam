@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { simulatorQuestion } from '../lib/simulatorQuestions'
+import { requestedScene } from '../lib/simulatorLinks'
 import './clientAccount.css'
 
 const RULE_URL = 'https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/'
@@ -846,7 +847,10 @@ const OFFICE_NAMES: Record<OfficeId, string> = {
 const OFFICE_IDS: OfficeId[] = ['profit-costs', 'vat-input', 'vat-output', 'suspense', 'opening']
 
 export function ClientAccountSim() {
-  const [scenarioId, setScenarioId] = useState('q0001')
+  const [scenarioId, setScenarioId] = useState(() => {
+    const asked = requestedScene(SCENARIOS.map((item) => item.id))
+    return asked ?? SCENARIOS[0].id
+  })
   const scenario = SCENARIOS.find((item) => item.id === scenarioId) ?? SCENARIOS[0]
   const [state, setState] = useState<SimState>(() => createState(scenario))
   const [draft, setDraft] = useState<Draft>(() => defaultDraft(scenario))
@@ -1140,9 +1144,15 @@ export function ClientAccountSim() {
           <div>
             <h2>Entry</h2>
             <p className="sim-note">Every entry is a balanced journal. Classify the money yourself; the simulator does not infer it. Money is stored in integer pence.</p>
+            <p className="sim-note ca-seg-gloss">
+              Receipt puts client money in; Payment takes client money out; Client to business moves
+              the firm’s own fees out of the client account; Business to client moves office money in;
+              Client to client moves money between two clients; Bill records a delivered bill.
+            </p>
             <div className="ca-seg" role="group" aria-label="Entry type">
               {ENTRY_TYPES.map((item) => (
                 <button key={item.id} type="button" aria-pressed={entryType === item.id}
+                  title={item.label}
                   onClick={() => { setEntryType(item.id); setPendingPost(null); setFormError('') }}>
                   {item.label}
                 </button>

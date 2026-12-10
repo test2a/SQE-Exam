@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { simulatorQuestion } from '../lib/simulatorQuestions'
+import { requestedScene } from '../lib/simulatorLinks'
 import './incomeTax.css'
 
 type Pence = number
@@ -595,6 +596,7 @@ function MoneyField({ id, label, hint, why, value, error, onChange, onBlur }: Mo
 
 function BandBar({ calc }: { calc: Calc }) {
   const total = calc.personalAllowance + calc.taxableIncome
+  const [pinned, setPinned] = useState<string | null>(null)
   const bands: Band[] = ['basic', 'higher', 'additional']
   if (total <= 0) {
     return <p className="sim-note">Enter income to see the basic, higher and additional bands.</p>
@@ -603,7 +605,12 @@ function BandBar({ calc }: { calc: Calc }) {
     <div className="it-bar-wrap">
       <div className="it-bar" role="img" aria-label={`Income stacked across the personal allowance and the basic, higher and additional bands. Total ${formatPence(total)}.`}>
         {calc.personalAllowance > 0 && (
-          <div className="it-bar-pa" style={{ width: `${(calc.personalAllowance / total) * 100}%` }} title={`Personal allowance ${formatPence(calc.personalAllowance)}: not taxed`}>
+          <div
+            className="it-bar-pa"
+            style={{ width: `${(calc.personalAllowance / total) * 100}%` }}
+            title={`Personal allowance ${formatPence(calc.personalAllowance)}: not taxed`}
+            onClick={() => setPinned(pinned === 'pa' ? null : `Personal allowance ${formatPence(calc.personalAllowance)}: not taxed`)}
+          >
             {calc.personalAllowance / total > 0.1 && <span>PA {formatPence(calc.personalAllowance)}</span>}
           </div>
         )}
@@ -613,19 +620,26 @@ function BandBar({ calc }: { calc: Calc }) {
           if (bandAmount === 0) return null
           return (
             <div key={band} className={`it-band it-band-${band}`} style={{ width: `${(bandAmount / total) * 100}%` }} title={`${band} band: ${formatPence(bandAmount)}`}>
-              {slices.map((slice, index) => (
-                <div
-                  key={`${slice.incomeType}-${slice.from}-${index}`}
-                  className={`it-slice it-slice-${slice.incomeType}`}
-                  style={{ width: `${(slice.amount / bandAmount) * 100}%` }}
-                  title={`${sliceLabel(slice)}: ${formatPence(slice.amount)} at ${formatBp(slice.rateBp)} = ${formatPence(slice.tax)}`}
-                />
-              ))}
+              {slices.map((slice, index) => {
+                const text = `${sliceLabel(slice)}: ${formatPence(slice.amount)} at ${formatBp(slice.rateBp)} = ${formatPence(slice.tax)}`
+                return (
+                  <div
+                    key={`${slice.incomeType}-${slice.from}-${index}`}
+                    className={`it-slice it-slice-${slice.incomeType}`}
+                    style={{ width: `${(slice.amount / bandAmount) * 100}%` }}
+                    title={text}
+                    onClick={() => setPinned(pinned === text ? null : text)}
+                  />
+                )
+              })}
               {bandAmount / total > 0.08 && <span className="it-band-label">{band} {formatPence(bandAmount)}</span>}
             </div>
           )
         })}
       </div>
+      <p className="it-bar-readout" aria-live="polite">
+        {pinned ?? <span className="sim-note">Tap a slice to see its rate and tax.</span>}
+      </p>
       <div className="it-legend" aria-hidden="true">
         <span><i className="it-key it-key-pa" /> Personal allowance (not taxed)</span>
         <span><i className="it-key it-key-ns" /> Non-savings</span>
@@ -667,7 +681,7 @@ const FIELD_META: Array<{ key: FieldKey; label: string; hint: string; why: strin
 
 export function IncomeTaxSim() {
   const [inputs, setInputs] = useState<InputStrings>(BLANK_INPUTS)
-  const [scenarioId, setScenarioId] = useState<ScenarioId>('blank')
+  const [scenarioId, setScenarioId] = useState<ScenarioId>(() => requestedScene(['a', 'b', 'c', 'd', 'e'] as const) ?? 'blank')
   const [showExpected, setShowExpected] = useState(false)
   const [answerChoice, setAnswerChoice] = useState('')
   const [answerChecked, setAnswerChecked] = useState(false)
@@ -851,7 +865,13 @@ export function IncomeTaxSim() {
 
             {errorCount > 0 && <p className="it-error" role="alert">Fix the highlighted amounts. The calculation treats an invalid amount as zero until it is corrected.</p>}
             <div className="sim-actions">
-              <button type="button" className="sim-button primary" onClick={() => loadScenario('blank')}>Reset (discard this attempt)</button>
+              <button type="button" className="sim-button" onClick={() => {
+                if (FIELD_META.some((meta) => inputs[meta.key] !== '')) {
+                  const ok = window.confirm('Discard this attempt and clear every amount? Nothing is saved.')
+                  if (!ok) return
+                }
+                loadScenario('blank')
+              }}>Reset (clear amounts)</button>
             </div>
             <p className="sim-cite">Nothing is stored or sent. The calculation runs in this page.</p>
           </section>

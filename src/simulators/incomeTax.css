@@ -52,7 +52,7 @@
 @media (min-width: 1024px) {
   .it-inputs {
     position: sticky;
-    top: 1rem;
+    top: calc(var(--header-h) + 1rem);
   }
 }
 
@@ -702,4 +702,15 @@
   .it-sources-table {
     min-width: 0;
   }
+}
+
+.it-bar-readout {
+  margin: 0.5rem 0 0;
+  font-size: 0.82rem;
+  min-height: 1.4rem;
+}
+
+.it-bar-pa,
+.it-slice {
+  cursor: pointer;
 }
