@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-business-law-and-practice-0004",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-164",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Salary 45,000 + dividends 40,000 = 85,000 total. ANI < 100,000 so full PA 12,570. Taxable 72,430. Salary first: 32,430 at 20% = 6,486. Basic band left 5,270. Dividend allowance 500 at 0% uses 500 of band, leaving 4,770 at dividend ordinary rate 10.75% = 512.78. Remaining dividends 34,730 at dividend upper rate 35.75% = 12,415.98. Total 19,414.76. Option B (19,468.51) omits 500 nil-rate allowance. Option C (20,786) taxes all dividends at upper rate. Option D (21,432) taxes dividends as non-savings. Option E (22,009.16) adds Class 1 NI. 2026/27 dividend rates 10.75%/35.75% confirmed current at lawAsOf via GOV.UK.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/8",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.gov.uk/tax-on-dividends"
+  ],
+  "checkedAt": "2026-12-10T00:00:00Z"
+}

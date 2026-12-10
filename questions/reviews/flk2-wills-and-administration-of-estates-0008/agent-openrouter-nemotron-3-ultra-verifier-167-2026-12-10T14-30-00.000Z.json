@@ -1,0 +1,27 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0008",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-167",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Arithmetic verified: Estate 760,000; spouse exemption s 18(1) covers 720,000 residue to wife (both UK domiciled, s 18(2) cap inapplicable). Chargeable estate = 40,000 legacy to friend. Nil rate band for 2026/27 = 325,000 (frozen by FA 2021 s 86, extended by FA 2026 s 72 to 2030/31). 40,000 < 325,000 so taxable amount = 0; tax = 40% x 0 = 0. Option C correctly states nil tax. Option A (304,000) taxes whole estate at 40% ignoring spouse exemption and nil band. Option B (174,000) applies nil band to whole estate but ignores spouse exemption. Option D (16,000) charges 40% on 40,000 forgetting nil band absorbs it. Option E (8,000) wrongly applies lifetime half-rate (s 7(2)) to death charge under s 4. Unused nil band (285,000) transferable to wife under s 8A. No lifetime gifts in 7 years, no RNRB engaged (no direct descendant). Law current at lawAsOf 2026-12-03; death Jan 2027 falls in 2026/27 tax year.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/1 (IHTA 1984 s 1)",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/4 (IHTA 1984 s 4(1))",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/18 (IHTA 1984 s 18(1))",
+    "https://www.legislation.gov.uk/ukpga/1984/51/schedule/1 (IHTA 1984 s 7 & Schedule 1 rates table)",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/8A (IHTA 1984 s 8A transferable nil band)",
+    "https://www.legislation.gov.uk/ukpga/2026/11/section/72 (FA 2026 s 72 nil band freeze extension)",
+    "https://www.gov.uk/inheritance-tax/rates-and-thresholds (GOV.UK confirmation of 325,000 threshold and 40% rate)"
+  ],
+  "checkedAt": "2026-12-10T14:30:00.000Z"
+}

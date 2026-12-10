@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-property-practice-0004",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-166",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Redid arithmetic: completion Friday 15 January 2027. Finance Act 2003 s 76 requires land transaction return and tax payment within 14 calendar days after effective date (completion). 15 Jan + 14 calendar days = Friday 29 January 2027 (counting 16 Jan as day 1, 29 Jan as day 14). Late filing penalty per Schedule 10 para 3(2): GBP 100 if within 3 months of filing date, GBP 200 if later. Option A states the correct deadline and penalty regime. Distractors are wrong: B uses old 30-day period; C counts 14 working days instead of calendar days; D confuses with self-assessment 31 January date; E wrongly assigns liability to seller. Law current at lawAsOf 2026-12-03; Finance Act 2003 s 76 and 14-day period (from 1 March 2019) unchanged. In scope per FLK2 property practice completion/post-completion SDLT topic. Single best answer confirmed.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/76"
+  ],
+  "checkedAt": "2026-12-10T10:32:00.000Z"
+}

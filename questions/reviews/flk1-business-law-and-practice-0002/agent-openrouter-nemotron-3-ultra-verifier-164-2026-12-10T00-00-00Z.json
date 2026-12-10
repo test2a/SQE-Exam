@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-business-law-and-practice-0002",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-164",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Trading profit 84,000 - 24,000 = 60,000. ANI 60,000 < 100,000 so full PA 12,570. Taxable 47,430. Basic band 37,700 at 20% = 7,540. Remainder 9,730 at 40% = 3,892. Total 11,432. Option C (13,888.60) adds Class 4 NI: 37,700×6% + 9,730×2% = 2,262 + 194.60 = 2,456.60; 11,432 + 2,456.60 = 13,888.60. All distractors correctly explained. 2026/27 rates (PA 12,570, basic limit 37,700) current at lawAsOf 2026-12-03 per ITA 2007 ss 10, 35 and GOV.UK.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.gov.uk/income-tax-rates"
+  ],
+  "checkedAt": "2026-12-10T00:00:00Z"
+}

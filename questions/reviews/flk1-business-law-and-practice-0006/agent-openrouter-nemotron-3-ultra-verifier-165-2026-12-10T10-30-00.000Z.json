@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-business-law-and-practice-0006",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-165",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Recalculated from stem for 2026/27. Salary £30,000; savings interest £3,000. Personal allowance £12,570. Non-savings taxable £30,000 − £12,570 = £17,430 × 20% = £3,486. Basic rate band remaining £37,700 − £17,430 = £20,270. Personal savings allowance (s.12B ITA 2007) for basic rate taxpayer = £1,000 at 0%. Remaining savings £2,000 × 20% = £400. Total income tax = £3,486 + £400 = £3,886. Option E uses £500 PSA (higher rate rate). Option B treats all £3,000 as covered. Option C ignores PSA. Option D adds Class 1 NI. All six gates satisfied. Law current at lawAsOf 2026-12-03 per ITA 2007 ss 10, 35, 12B and GOV.UK 2026/27 rates.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/12B",
+    "https://www.gov.uk/income-tax-rates"
+  ],
+  "checkedAt": "2026-12-10T10:30:00.000Z"
+}

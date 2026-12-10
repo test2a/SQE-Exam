@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0003",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-166",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Redid arithmetic: client paid GBP 25,000 on 2 Oct. Work done GBP 9,000 + VAT 20% = GBP 10,800. Balance GBP 14,200 transferred to vendor solicitor. Under SRA Accounts Rules rule 2.1(d), the GBP 25,000 received before any bill is client money. Rule 4.3 requires a bill or written notification before transferring client money for the firm's costs; the general written authority to take fees as earned does not satisfy this. The GBP 10,800 transfer therefore breaches rule 4.3. The GBP 14,200 completion payment is a withdrawal for the purpose for which the money was held (rule 5.1(a)), so it is proper. Option E correctly identifies both points. All distractors are demonstrably wrong: A substitutes authority for bill; B wrongly requires instructions for purpose-withdrawal; C treats whole sum as costs payment; D invents SRA authorisation requirement for ordinary completion payment. Law current at lawAsOf 2026-12-03 per SRA Accounts Rules 2019. In scope per FLK2 solicitors accounts transfers/withdrawals topic. Single best answer confirmed.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-10T10:30:00.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "questionId": "flk1-business-law-and-practice-0005",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-165",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Redid the arithmetic from the stem for 2026/27. Gift Aid net £2,000 grossed up to £2,500 (×100/80). Adjusted net income £110,000 − £2,500 = £107,500. Personal allowance taper: £107,500 − £100,000 = £7,500 excess → reduction £3,750; allowance £12,570 − £3,750 = £8,820. Taxable income £110,000 − £8,820 = £101,180. Basic rate limit extended by £2,500 per s.414 ITA 2007 to £40,200. Tax: £40,200 × 20% = £8,040; £60,980 × 40% = £24,392; total £32,432. Option E (£32,632) fails to gross up (uses £2,000 not £2,500). Option B leaves bands unextended. Option C ignores donation. Option D adds Class 4 NI. All six gates satisfied. Law current at lawAsOf 2026-12-03 per ITA 2007 ss 10, 35, 414, 12B and GOV.UK 2026/27 rates.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/414",
+    "https://www.gov.uk/income-tax-rates"
+  ],
+  "checkedAt": "2026-12-10T10:30:00.000Z"
+}

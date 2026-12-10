@@ -1,0 +1,21 @@
+{
+  "questionId": "flk2-solicitors-accounts-0007",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-166",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Redid analysis: client cheque GBP 6,000 split GBP 3,500 (payment of delivered bill) and GBP 2,500 (advance for court fee). GBP 3,500 paying a delivered bill is the firm's own money; GBP 2,500 for an unpaid disbursement is client money under rule 2.1(d). This is a mixed payment. Rule 4.1 requires client money kept separate from firm's money; rule 4.2 requires prompt allocation to correct accounts. Paying whole cheque into business account and recording all on office ledger breaches both rules. Option D correctly states the bookkeeping was wrong and the firm must allocate GBP 2,500 to client account and GBP 3,500 to business account. Distractors are wrong: A/B treat whole sum as firm's choice or firm's money; C wrongly sends firm's GBP 3,500 to client account; E wrongly sends whole sum to client account. Law current at lawAsOf 2026-12-03 per SRA Accounts Rules 2019. In scope per FLK2 solicitors accounts receipts/payments mixed payments topic. Single best answer confirmed.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-10T10:31:00.000Z"
+}

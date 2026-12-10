@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0009",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-167",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Rule 4.3(c) permits payment of costs from client money only after a bill is delivered and only for the specific sum covered by the amount held for that particular client. Rule 5.3 prohibits withdrawing client money unless sufficient funds are held on behalf of that specific client. Client A held 5,000; the bill was 7,200. The 5,000 from A's ledger was proper; the 2,200 taken from B's money breaches rule 5.3. The firm must correct promptly under rule 6.1 by replacing the shortfall from its own funds. Option A ignores the 5.3 client-specific limit. Option C wrongly looks at the aggregate client account balance. Option D misreads rule 5.1(c) — SRA authorisation is an alternative route in prescribed circumstances, not a requirement for ordinary delivered costs under 5.1(a). Option E is wrong because costs may be taken once a bill is delivered, regardless of completion; the defect is the 2,200 shortfall. All SRA Accounts Rules 2019 citations current at lawAsOf 2026-12-03.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/ (rules 4.3, 5.1, 5.3, 6.1)",
+    "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+  ],
+  "checkedAt": "2026-12-10T14:30:00.000Z"
+}

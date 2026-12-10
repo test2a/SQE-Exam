@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-solicitors-accounts-0008",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-167",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Arithmetic verified: 40,000 x 0.02 x 90/365 = 197.26. Option A matches exactly. SRA Accounts Rules 2019 rule 7.1 requires a fair sum of interest on client money; rule 7.2 permits a written arrangement with informed consent — the firm's 2% policy after 30 days disclosed at outset qualifies. The 30 days is a threshold before interest becomes due, not the period for which it runs (contra D). Option C applies the annual rate as if for the whole period (800), overstating fourfold. Option B is wrong because rule 7.1 is not limited to bank interest actually earned. Option E is wrong because interest belongs to the client/third party, not the SRA. All citations to SRA Accounts Rules 2019 current as at lawAsOf 2026-12-03.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/ (rules 4.3, 5.3, 6.1, 7.1, 7.2)",
+    "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+  ],
+  "checkedAt": "2026-12-10T14:30:00.000Z"
+}

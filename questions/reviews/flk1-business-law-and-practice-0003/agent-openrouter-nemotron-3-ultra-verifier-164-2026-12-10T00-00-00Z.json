@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-business-law-and-practice-0003",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-164",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Profit 110,000 = ANI. Excess over 100,000 = 10,000; PA reduced by 5,000 to 7,570. Taxable 102,430. Basic 37,700 at 20% = 7,540. Higher 64,730 at 40% = 25,892. Total 33,432. Option A (31,432) uses untapered PA 12,570. Option C (36,888.60) adds Class 4 NI: 37,700×6% + 59,730×2% = 2,262 + 1,194.60 = 3,456.60. Option D (38,972) charges 40% on 97,430. Option E (36,460) charges bands with no PA. All correct. 2026/27 rates current at lawAsOf.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/10",
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/35",
+    "https://www.gov.uk/income-tax-rates"
+  ],
+  "checkedAt": "2026-12-10T00:00:00Z"
+}

@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0002",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-169",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "The correct ground is legitimate expectation (B). The council's published concession for nine years without qualification created a procedural legitimate expectation that Ena would be consulted before withdrawal. Nadarajah [2005] EWCA Civ 1363 para 68 and Coughlan [2001] QB 213 confirm that where a public authority departs from an established practice affecting a particular person, the person is entitled to make representations. Option A fails because the stem states the council had power to waive. Option C fails the Wednesbury threshold — economy is a rational reason. Option D overstates the protection — no free-standing right to an oral hearing before a committee. Option E is wrong because detrimental reliance is not a universal requirement for legitimate expectation claims. All authorities are current and binding as at lawAsOf 2026-12-03.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2005/1363",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/14"
+  ],
+  "checkedAt": "2026-12-10T10:30:00.000Z"
+}

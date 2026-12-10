@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-tort-0002",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-168",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "The claimant had no permission to be on the site, so he is not a visitor under OLA 1957 s1(2); the 1957 Act does not apply (A wrong). OLA 1984 s1(3) governs: duty arises where occupier is aware of danger, knows person may be in vicinity, and risk is one against which reasonable to offer protection. All three limbs satisfied: manager knew container unstable, knew people used the track, and an unstable container overhanging a path is a risk against which a reasonable occupier would offer protection. s1(4) imposes reasonable care, not an absolute duty to make safe (C wrong). s1(5) permits discharge by reasonable warning or discouraging entry; a bare 'keep out' sign does not identify the container danger nor make the claimant reasonably safe from it, so the reasonableness question remains live (B correct). D wrong because s1(3) expressly covers risks from the state of premises or things done/omitted on them; the unstable container placed on land falls within this. s1(6) voluntary assumption of risk applies to climbing the container, not walking the track past it. Previous dispute resolved; current revision 2 stands on its own terms. Authorities verified against legislation.gov.uk. Law current at lawAsOf 2026-12-03. Within FLK1 Tort specification on occupiers' liability. B is the only defensible answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/3/section/1",
+    "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+  ],
+  "checkedAt": "2026-12-10T05:13:55.818Z"
+}

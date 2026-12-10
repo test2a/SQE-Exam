@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-contract-0008",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-168",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "The rule in Pinnel's Case and Foakes v Beer (1884) 9 App Cas 605 is correctly applied: part payment of a liquidated debt is not consideration for a promise to accept less. Collier v P & M J Wright (Holdings) Ltd [2007] EWCA Civ 1329 at [23] restates this. Option A fails. Promissory estoppel (Central London Property Trust v High Trees [1947] KB 130) operates as a shield not a sword, so B fails. C fails because equity supplies a defence despite absent consideration. E fails because payments discharge the debt pro tanto and no restitutionary claim arises. D correctly states the suspensory effect of promissory estoppel where the accord is not fully performed (Collier at [37], [42]). All citations verified against primary sources. Law current at lawAsOf 2026-12-03. Within FLK1 Contract specification on consideration and promissory estoppel. D is the only defensible answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/14",
+    "https://opencasebook.org/casebooks/276-contracts-cases-and-materials/resources/5.5.15-foakes-v-beer/",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2007/1329"
+  ],
+  "checkedAt": "2026-12-10T05:13:55.818Z"
+}
