@@ -18,6 +18,7 @@ export function About({ taxonomy, bank }: { taxonomy: Taxonomy; bank: QuestionBa
   const coveredSubjects = subjectCoverage.filter((row) => row.covered > 0).length
   const coveredTopics = subjectCoverage.reduce((sum, row) => sum + row.covered, 0)
   const totalTopics = subjectCoverage.reduce((sum, row) => sum + row.total, 0)
+  const gaps = totalTopics - coveredTopics
 
   return (
     <div className="stack page-narrow">
@@ -251,6 +252,27 @@ npm run build`}</code>
           </a>
           .
         </p>
+        <div className="about-contribute">
+          <p>
+            <strong>You can help, by hand or with an AI agent.</strong> The bank is short of
+            questions in {gaps} topic{gaps === 1 ? '' : 's'} of the syllabus. If you have an agent to
+            hand, point it at the repository and tell it to read <code>AGENTS.md</code>; it will find
+            the uncovered topics, propose questions, and put them through the same review gate as
+            everything else. If you would rather write in your own words, open an issue with the
+            question and the authority, and a reviewer will pick it up.
+          </p>
+          <div className="about-contribute-actions">
+            <a className="btn btn-primary" href={`${REPO}`} target="_blank" rel="noreferrer">
+              Open the repository
+            </a>
+            <a className="btn btn-ghost" href={`${REPO}/blob/master/AGENTS.md`} target="_blank" rel="noreferrer">
+              Agent instructions
+            </a>
+            <a className="btn btn-ghost" href={`${REPO}/issues/new`} target="_blank" rel="noreferrer">
+              Suggest a question
+            </a>
+          </div>
+        </div>
       </section>
 
       <section className="panel">

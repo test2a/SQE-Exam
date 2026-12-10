@@ -758,6 +758,114 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-contract-0012",
+      "verified": false,
+      "stem": "A gallery agrees to sell a painting to a collector for 40,000 pounds. Both parties believe the painting is by a named eighteenth-century artist and the price reflects that belief. After completion the collector discovers that it is a modern copy of modest value. The seller had bought the painting in good faith from a dealer and made no statement about its authorship or quality in the contract, which contains no term as to provenance. Neither party knew the truth and neither was at fault. The collector wants to recover the price, arguing that the sale should be treated as never having taken effect because both parties were mistaken about the identity of the artist. Which statement best describes the collector's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The contract is voidable in equity, because both parties shared a fundamental mistake about the painting and the court therefore has a discretion to set the sale aside on such terms as it thinks fair."
+        },
+        {
+          "key": "B",
+          "text": "The contract is void from the outset, because a mistake about the nature or authorship of the subject matter always prevents a contract from coming into existence, whatever the parties may have agreed about it."
+        },
+        {
+          "key": "C",
+          "text": "The collector is entitled to rescind for innocent misrepresentation, because the seller's belief that the painting was genuine was communicated to him before the sale and he relied on it in agreeing the price."
+        },
+        {
+          "key": "D",
+          "text": "The contract is unenforceable until the mistake is rectified, and the collector may require the price to be adjusted by the court to reflect the difference between a genuine work and a copy."
+        },
+        {
+          "key": "E",
+          "text": "The contract stands, because a shared mistake about the quality of the subject matter avoids a contract only where it renders the subject matter essentially different from what the parties believed it to be."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "A common mistake avoids a contract at common law only where the parties share a fundamental assumption and its falsity makes the subject matter essentially different from the thing the parties believed they were buying: Lord Atkin's test in Bell v Lever Brothers Ltd [1932] AC 161, of a mistake as to a quality which makes the thing without the quality essentially different from the thing as it was believed to be. In Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407 the Court of Appeal restated that test and identified what must be shown, including that the non-existence of the assumed state of affairs renders performance of the contract impossible. The facts here are close to Lord Atkin's own example of the picture bought by both parties in the belief that it was an old master which turns out to be a modern copy: the buyer has no remedy so long as the seller made no representation and gave no warranty. The collector received the painting he contracted for, and its authorship was a matter of value and quality rather than of identity or existence. Option E states that narrow test correctly. Option A is the closest distractor, because it reflects the older equitable view that a fundamental mistake makes a contract voidable, but Great Peace held that there is no equitable jurisdiction to rescind a contract, valid at law, on the ground of common mistake, so that route is closed. The contract therefore stands.",
+      "whyWrong": {
+        "A": "This states the position associated with Solle v Butcher, which Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407 held cannot stand with Bell v Lever Brothers Ltd; there is no equitable jurisdiction to rescind a contract, valid and enforceable at law, for common mistake.",
+        "B": "A mistake about the quality or identity of the subject matter does not automatically prevent a contract arising. Under Bell v Lever Brothers Ltd the mistake must render the subject matter essentially different from what the parties believed it to be, and a contract for the very painting sold is performed by delivery of that painting.",
+        "C": "Rescission for misrepresentation requires a false statement of fact by the seller that induced the contract. On these facts neither party knew the truth and the seller made no statement about authorship, and a shared but uncommunicated belief is not a representation.",
+        "D": "Rectification corrects the written record so that it matches the agreement the parties actually made. It cannot rewrite a price or supply a provenance term the parties never agreed, and it does not remedy a shared mistake about the quality of the subject matter."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-contract-0013",
+      "verified": false,
+      "stem": "A catering company hires a refrigerated van from a hire firm for a week to transport prepared meals to a wedding. The hire firm knows the van is for food deliveries and that the catering company is busy in its peak summer season, but is told nothing more. The van's refrigeration unit fails through the hire firm's breach of contract and the meals are spoiled, so the catering company loses the profit on that wedding booking and, unknown to the hire firm, also forfeits a much larger fee under a separate contract to supply a film crew shooting nearby. The catering company claims damages for both losses, and it is accepted that each loss was caused by the breach and that the catering company has taken reasonable steps to avoid further loss. Which statement best describes the damages recoverable?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both losses are recoverable, because the hire firm knew that the van was hired for the catering company's business and a breach of a commercial contract makes the contract-breaker liable for all loss that in fact follows, whether or not it was foreseen."
+        },
+        {
+          "key": "B",
+          "text": "The wedding profit is recoverable, but the film fee is not, because the hire firm had no knowledge of the film contract and that loss was not within the contemplation of the parties when the contract was made."
+        },
+        {
+          "key": "C",
+          "text": "Neither loss is recoverable, because a contract-breaker in the hire firm's position is liable only for the physical replacement of the spoiled meals and is never answerable for the loss of profit that follows."
+        },
+        {
+          "key": "D",
+          "text": "The film fee is recoverable, but the wedding profit is not, because the wedding loss depended on too many contingencies to be proved while the film fee was a fixed sum stated in a written contract between the parties to the claim."
+        },
+        {
+          "key": "E",
+          "text": "Only nominal damages are recoverable, because the catering company can recover its losses only from the catering staff who loaded the van and not from the company that supplied it."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Remoteness in contract is governed by Hadley v Baxendale (1854) 9 Ex 341, where Alderson B held that recoverable loss must fairly and reasonably be considered either as arising naturally, that is according to the usual course of things, from the breach itself, or as may reasonably be supposed to have been in the contemplation of both parties at the time they made the contract as the probable result of the breach. The first limb imputes knowledge of the ordinary course of things; the second requires actual knowledge of the special circumstances. Victoria Laundry (Windsor) Ltd v Newman Industries Ltd [1949] 2 KB 528 applies both limbs: a supplier who knew it was supplying business plant promptly could foresee ordinary loss of business, but was not liable for the loss of exceptionally lucrative dyeing contracts of which it had not been told. Here the hire firm knew the van was for food deliveries to customers in the peak season, so an ordinary loss of profit on the wedding is within the first limb. The film contract was unknown to it, so that loss falls outside both limbs and is too remote. Option B applies both limbs correctly; option D inverts them, treating fixed sums as recoverable and trading loss as speculative, which is not the Hadley test.",
+      "whyWrong": {
+        "A": "This omits the second element of liability. Hadley v Baxendale limits recovery on the first limb to the ordinary course of things and on the second to what the parties contemplated at the time of contracting, so knowledge of the general business use does not make every consequential loss recoverable.",
+        "C": "Hadley v Baxendale and Victoria Laundry (Windsor) Ltd v Newman Industries Ltd [1949] 2 KB 528 both allow loss of profit where it arises in the ordinary course of things or was known to the contract-breaker, so a claim for lost business is not barred merely because the subject matter was a chattel.",
+        "D": "This reverses the two limbs. Ordinary loss of business was within the hire firm's assumed knowledge and so is recoverable, while the film fee depended on special circumstances which were never communicated and so is not.",
+        "E": "Nominal damages are available where the claimant proves breach but no loss. Here the spoilage and the wedding cancellation are losses caused by the breach, and the hire firm, not the loading staff, is the party in breach of the hire contract."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-contract-0014",
+      "verified": false,
+      "stem": "A company's board appoints one of its directors as head of property but resolves privately that he is not to commit the company to building contracts worth more than 50,000 pounds without board approval. No limit appears in his job title or in the company's dealings with the trade, and the board has for two years allowed him to sign contracts of 200,000 pounds without objection, telling suppliers nothing. A builder who has dealt with him before on that basis signs a building contract for 180,000 pounds, signed by the director for and on behalf of the company. The company, learning of this, refuses to pay and denies that he bound it, pointing to the private resolution. Which statement best describes the company's liability?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The company is not bound, because the director's actual authority was limited by the board's private resolution and an agent can never bind his principal outside the limits that the principal has set for him."
+        },
+        {
+          "key": "B",
+          "text": "The company is not bound, because a company can be bound by an agent only where a decision to authorise the transaction has been taken by the board and recorded in a minuted resolution passed before the contract is made and circulated to the trade."
+        },
+        {
+          "key": "C",
+          "text": "The company is bound, because the director acted as its chief executive in practice and a person in that office has unlimited authority to bind the company in any contract connected with its business, whatever the board intends."
+        },
+        {
+          "key": "D",
+          "text": "The company is bound, because the board's conduct held the director out as having the usual authority of his office, the builder relied on that, and the private limit is not one the builder knew of or was put on inquiry about."
+        },
+        {
+          "key": "E",
+          "text": "The company is not bound, because the director is personally liable on the contract as the person who signed it, and the builder's only remedy is against him as the party who put his name to the document."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Agency authority is of two kinds. Actual authority may be express or implied, and an agent acting within it binds the principal, but a principal may limit it. Apparent or ostensible authority is different: it is a relationship between the principal and the third party created by a representation by the principal that the agent has authority, which operates as an estoppel. In Freeman & Lockyer v Buckhurst Park Properties (Mangal) Ltd [1964] 2 QB 480 Diplock LJ explained that the commonest form of representation is conduct, such as permitting the agent to act in the conduct of the principal's business, and Hely-Hutchinson v Brayhead Ltd [1968] 1 QB 549 gives the illustration now applied generally: where a board appoints a managing director but limits his authority, his actual authority is limited, but his ostensible authority includes the usual authority of the office, and the company is bound in dealings with those who do not know of the limitation. The Court of Appeal restated these principles in Ukraine v The Law Debenture Trust Corporation plc [2018] EWCA Civ 2026 at paragraph 79, and the Supreme Court in The Law Debenture Trust Corporation plc v Ukraine [2023] UKSC 11 at paragraphs 38 to 42. Here the builder knew nothing of the private resolution, and the facts do not put him on inquiry. Option D is correct. Option A is the closest distractor because it is right about actual authority but ignores the separate estoppel-based doctrine.",
+      "whyWrong": {
+        "A": "This is correct only as to actual authority. The limit does restrict the director's actual authority, but apparent authority is independent of it and binds the company where the principal has represented that the agent has the usual authority of his office.",
+        "B": "There is no requirement of a minuted board resolution. A company may be bound by an agent with actual authority conferred expressly or impliedly, or by apparent authority created when the board holds the agent out by conduct",
+        "C": "No office carries unlimited authority. Usual authority extends only to what a person in that position ordinarily has power to do, and the board may limit actual authority while ostensible authority runs only to the usual scope of the office.",
+        "E": "An agent who contracts for a disclosed principal is not personally liable, and the principal is bound where the agent acted within actual or apparent authority. The builder may enforce the contract against the company."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-dispute-resolution-0001",
       "verified": true,
       "stem": "Your firm is instructed by a warehouse operative who injured his back at work on 1 March 2024 when a forklift struck him. The employer's insurer admits that the forklift was driven carelessly but alleges that the client was partly to blame. The client consulted your firm only last week, and the parties have begun to exchange evidence under the Pre-Action Protocol for Personal Injury Claims. The client asks how long he has to bring his claim and whether following the protocol protects his position. What is the best advice to give him?",
@@ -1037,6 +1145,114 @@
         "C": "Halsey treats whether ADR had a reasonable prospect of success as one factor among several, and the supplier does not have to prove that mediation would have settled the claim; the court does not investigate why a mediation would have failed.",
         "D": "A costs sanction for refusing mediation is discretionary, not mandatory, and an order on the indemnity basis is reserved for conduct outside the ordinary run of litigation; Halsey speaks of depriving a successful party of costs or ordering it to pay the other side's costs.",
         "E": "The court may encourage and, since Churchill v Merthyr Tydfil County Borough Council, may order parties to engage in ADR under CPR r 1.4(2)(e); a refusal of a reasonable offer can therefore be taken into account when the court exercises its costs discretion."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-dispute-resolution-0009",
+      "verified": false,
+      "stem": "Your firm acts for a building contractor being sued by a firm of architects for £46,000 of unpaid professional fees. The architects' solicitors have warned that they will apply for summary judgment, arguing that the contractor's defence, a set-off for allegedly defective drawings, is supported by no documentary evidence and is a delaying tactic. The contractor's file contains only a short handwritten note about the defects, prepared by its site manager from memory a year after the work was done. Your supervisor asks you to explain how the court will approach the application. Which statement best describes the test the court must apply before giving summary judgment?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court may give summary judgment on a claim or issue only where the party against whom it is sought has disclosed no reasonable grounds for bringing or defending that claim or issue."
+        },
+        {
+          "key": "B",
+          "text": "The court may give summary judgment on a claim or issue where the party against whom it is sought has no real prospect of succeeding on the claim, defence or issue."
+        },
+        {
+          "key": "C",
+          "text": "The court may give summary judgment on a claim or issue only where the party against whom it is sought has no real prospect of succeeding and there is no other compelling reason why the case should be disposed of at a trial."
+        },
+        {
+          "key": "D",
+          "text": "The court may give summary judgment on a claim or issue where it considers that the party against whom it is sought is more likely than not to lose at trial, even if a trial would still be needed to resolve the dispute."
+        },
+        {
+          "key": "E",
+          "text": "The court may give summary judgment on a claim or issue only in the types of proceedings listed in Part 24, and only against a defendant, never against a claimant."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "CPR r 24.3 provides that the court may give summary judgment against a claimant or defendant on the whole of a claim or on an issue if (a) it considers that the party has no real prospect of succeeding on the claim, defence or issue, and (b) there is no other compelling reason why the case or issue should be disposed of at a trial. The two conditions are conjunctive, so option C states the test in full. Applied here, the court will ask first whether the contractor's set-off defence has any real prospect of success, assessing the quality of the evidence before it without conducting a mini-trial, and second whether anything else, such as a need to test the site manager's late note in cross-examination, is a compelling reason for trial. Option B is the closest distractor but it is incomplete: it states only the first limb of r 24.3 and omits the compelling-reason condition, so it does not describe the test the court must apply. Option A restates the strike-out ground in CPR r 3.4(2)(a), a statement of case disclosing no reasonable grounds, which is a different power with a different threshold. Option D substitutes a prediction that the party would probably lose; no real prospect of success means no realistic as opposed to fanciful prospect, which is not the balance of probabilities. Option E contradicts r 24.2, under which summary judgment is available against a claimant in any type of proceedings and against a defendant in any type except specified residential possession claims, so it is the exceptions that are listed.",
+      "whyWrong": {
+        "A": "This restates the strike-out ground in CPR r 3.4(2)(a), where a statement of case discloses no reasonable grounds for bringing or defending the claim; the summary judgment test under r 24.3 is no real prospect of success plus no other compelling reason for a trial.",
+        "B": "Incomplete: r 24.3 is conjunctive, so before giving summary judgment the court must also be satisfied that there is no other compelling reason why the case or issue should be disposed of at a trial, and B omits that second condition.",
+        "D": "The test is not a prediction that the party would probably lose at trial; no real prospect of success means no realistic as opposed to fanciful prospect, and a case with some real prospect must go to trial even if defeat looks more likely than not.",
+        "E": "Rule 24.2 makes summary judgment available against a claimant in any type of proceedings, and against a defendant in any type of proceedings except specified residential possession claims; Part 24 lists exceptions to availability, not a closed list of permitted claim types."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-dispute-resolution-0010",
+      "verified": false,
+      "stem": "Your client, a marketing agency, has just won a five-day trial against a former client, recovering £85,000 of unpaid fees plus interest. However, the judge dismissed the agency's additional claim for £20,000 of wasted management time, finding that part of that head of loss had been exaggerated and that the agency had unreasonably pursued it. At the end of the judgment the judge invites submissions on costs before deciding what order to make. The client's commercial director says that, as the overall winner, the agency must receive every penny of its costs. Which statement best describes how the judge should approach costs?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The judge has a discretion; the general rule is that the unsuccessful party pays the successful party's costs, but the judge may order otherwise, and must consider all circumstances, including the agency's failure on part of its case."
+        },
+        {
+          "key": "B",
+          "text": "Costs automatically follow the event, so the judge must order the former client to pay the whole of the agency's costs of the claim, the additional claim and the trial."
+        },
+        {
+          "key": "C",
+          "text": "Because neither party was wholly successful, the judge should normally make no order as to costs, leaving each side to bear its own costs of the trial and the additional claim."
+        },
+        {
+          "key": "D",
+          "text": "The judge should order the former client to pay the agency's costs on the indemnity basis, because the agency succeeded at trial and the defence to the unpaid fees had no realistic prospect of success."
+        },
+        {
+          "key": "E",
+          "text": "The judge cannot make a final order for costs until a costs officer has carried out a detailed assessment of the amount, so the only decision now open is to reserve the question of costs."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "CPR r 44.2(1) gives the court a discretion as to whether costs are payable by one party to another, the amount, and when they are to be paid. Under r 44.2(2), if the court decides to make an order about costs, the general rule is that the unsuccessful party will be ordered to pay the costs of the successful party, but the court may make a different order. In deciding what order to make, r 44.2(4) requires the court to have regard to all the circumstances, including whether a party has succeeded on part of its case even if not wholly successful, and r 44.2(5)(d) includes whether a successful claimant exaggerated its claim. Here the agency succeeded on the main claim, so the general rule points to the former client paying the agency's costs, but the agency lost the additional claim and exaggerated part of it, so the judge may depart from the general rule, for example by ordering the client to pay only a proportion of the agency's costs under r 44.2(6)(a) or costs from a certain date only. Option B is the closest distractor and fails because the rule is a general rule within a discretion, not an automatic consequence: r 44.2(2)(b) expressly allows a different order, and the partial failure here makes that discretion live. The choice of basis of assessment is a separate question under r 44.3, where the standard basis is the default and the indemnity basis is exceptional, and r 44.6(1) allows the trial judge to deal with costs by summary assessment rather than waiting for detailed assessment.",
+      "whyWrong": {
+        "B": "Rule 44.2(2)(a) states a general rule, not an automatic consequence: r 44.2(1) and (2)(b) give the judge a discretion to make a different order, and r 44.2(4)(b) makes the agency's failure to succeed on part of its case a mandatory consideration.",
+        "C": "Partial success is a factor the court must consider under r 44.2(4)(b); it does not displace the general rule in r 44.2(2)(a), and the judge may instead order a proportion of costs under r 44.2(6)(a).",
+        "D": "Winning at trial does not fix the basis of assessment: where the order is silent, costs are assessed on the standard basis under r 44.3(4), and the indemnity basis is reserved for cases taken out of the ordinary run, not for ordinary success.",
+        "E": "The judge decides who should pay under r 44.2 and may make a summary assessment of the amount under r 44.6(1); detailed assessment is an alternative procedure for quantifying costs, not a precondition to making a costs order."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-dispute-resolution-0011",
+      "verified": false,
+      "stem": "Your client's claim against a builder was dismissed after trial by a judge of the County Court. Reading the judgment, you consider that the judge reversed the burden of proof on a decisive issue, but you can identify no other error and the factual findings were otherwise open to her. No application for permission to appeal was made when judgment was handed down, and the judge gave no direction about any appeal. The client wants to appeal to the High Court and asks what he must do. Which statement best describes the position on bringing the appeal?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No permission to appeal is required for a first appeal from the County Court to the High Court; the client need only file an appellant's notice within the time allowed, and the appeal will then be listed."
+        },
+        {
+          "key": "B",
+          "text": "Permission is required, and it will be given only where the appeal has a real prospect of success and also raises an important point of principle or practice on which the court's guidance is needed."
+        },
+        {
+          "key": "C",
+          "text": "Permission is required, and the appellant's notice seeking it must be filed at the High Court within 14 days of the date of the County Court's decision, because the parties cannot agree to extend any appeal time limit themselves."
+        },
+        {
+          "key": "D",
+          "text": "Permission is required, but once the High Court grants it the appeal will proceed as a complete rehearing of the claim, at which the client may give fresh oral evidence about the works and the unpaid sum."
+        },
+        {
+          "key": "E",
+          "text": "Permission is required and must be sought from the High Court in an appellant's notice filed within 21 days of the decision, and will be given only if the appeal has a real prospect of success or there is some other compelling reason."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "CPR r 52.3(1)(a) requires permission to appeal where the appeal is from a decision of a judge in the County Court or the High Court, and r 52.3(2) provides that the application may be made to the lower court at the hearing at which the decision was made or to the appeal court in an appeal notice. Since no application was made when judgment was handed down, the client must now apply to the appeal court in an appellant's notice. Under r 52.12(2)(b), where the lower court has given no direction, the appellant's notice must be filed within 21 days after the date of the decision of the lower court. Under r 52.6(1), the test for permission on this first appeal is that the appeal would have a real prospect of success, or that there is some other compelling reason for it to be heard; the two limbs are alternatives. The burden-of-proof point, if arguable, is the kind of error that can show a real prospect, since under r 52.21(3) the appeal court will allow an appeal where the lower court's decision was wrong or unjust because of a serious procedural or other irregularity. Option B is the closest distractor: it states the second-appeal test in r 52.7(2), where the two conditions are cumulative, but that applies only where the decision appealed was itself made on appeal; this is a first appeal from a trial decision, so r 52.6 applies with 'or' between the limbs. The 14-day period in option C is the deadline for serving the sealed appellant's notice under r 52.12(3)(b), not for filing it, and r 52.15(1) allows an application to the appeal court to vary time.",
+      "whyWrong": {
+        "A": "Rule 52.3(1)(a) requires permission to appeal from a decision of a judge in the County Court or the High Court, so there is no automatic right to bring a first appeal by simply filing an appellant's notice.",
+        "B": "That is the second-appeal test in r 52.7(2), which applies where the decision appealed was itself made on appeal and requires the real-prospect and important-point conditions cumulatively; for this first appeal r 52.6(1) applies, with the conditions in the alternative.",
+        "C": "The filing deadline is 21 days after the date of the decision in the absence of a lower-court direction (r 52.12(2)(b)); 14 days is the period for serving the sealed appellant's notice (r 52.12(3)(b)), and the appeal court may vary time on application under r 52.15(1).",
+        "D": "Rule 52.21(1) limits every appeal to a review of the decision of the lower court unless a practice direction provides otherwise or the court considers a rehearing to be in the interests of justice, and r 52.21(2) excludes oral evidence and evidence not before the lower court unless the court orders otherwise."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -2074,6 +2290,114 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk2-criminal-law-and-practice-0012",
+      "verified": false,
+      "stem": "Late one evening in a pub garden, a customer accidentally knocked over the defendant's pint. The defendant, a 34-year-old man, was angry and shoved him hard in the chest with both hands. The man staggered backwards over a low kerb, fell onto the pavement and struck his head; he died in hospital two days later from that head injury. The defendant says he only meant to push the man away and never thought he might be hurt, and the prosecution accepts that he intended no injury. He has now been charged in relation to the death. Which statement best describes the defendant's criminal liability for the killing?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defendant is guilty of murder, because a reasonable person would realise that shoving a man so that he falls onto the pavement may cause his death."
+        },
+        {
+          "key": "B",
+          "text": "The defendant is guilty of unlawful act manslaughter: the intentional shove was a dangerous unlawful act which caused the death, and no foresight of harm or death is required."
+        },
+        {
+          "key": "C",
+          "text": "The defendant is guilty of no homicide offence, because he neither intended nor foresaw that the shove might kill."
+        },
+        {
+          "key": "D",
+          "text": "The defendant is guilty of unlawful act manslaughter only if he himself foresaw that the shove might cause some harm."
+        },
+        {
+          "key": "E",
+          "text": "The defendant is guilty of gross negligence manslaughter, which is the appropriate charge where a push causes an unintended death."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Unlawful act manslaughter at common law is made out where the defendant intentionally commits an unlawful act, here a battery, which is dangerous in that all sober and reasonable people would inevitably realise that it must subject the victim to at least the risk of some harm, albeit not serious harm, and that act causes the death: R v Church [1966] 1 QB 59; CPS Homicide guidance. The prosecution need not prove that the defendant foresaw harm or death, or knew the act was dangerous; only the mens rea of the underlying offence is required: DPP v Newbury and Jones [1977] AC 500; Chief Coroner's Law Sheet No 1, which lists as a standard example a push causing a fall and a head injury. A hard two-handed shove of a man standing on a kerb is such an act, and the fall caused the death. Gross negligence manslaughter is not the route, because that offence requires a negligent breach of a duty of care creating a serious and obvious risk of death (R v Adomako [1995] 1 AC 171), whereas the death here flowed from a deliberate unlawful act. Option D is the closest distractor but fails because the dangerousness test is objective: what the defendant personally foresaw is irrelevant, so his liability does not depend on his own appreciation of risk.",
+      "whyWrong": {
+        "A": "Murder requires an intention to kill or to cause really serious bodily harm; foresight that a shove might cause death, or of a mere risk of harm, is not such an intention, and the prosecution accepts he intended no injury.",
+        "C": "Absence of foresight of death is no defence to unlawful act manslaughter; DPP v Newbury and Jones [1977] AC 500 holds that no mens rea as to the death is needed, so he remains liable for manslaughter.",
+        "D": "The dangerousness of the act is judged objectively by what a sober and reasonable person would inevitably realise, not by the defendant's own foresight; his liability does not depend on his appreciation of the risk.",
+        "E": "Gross negligence manslaughter requires a negligent breach of an existing duty of care giving rise to a serious and obvious risk of death; where death results from a deliberate unlawful act such as a battery, the route to liability is unlawful act manslaughter."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-criminal-law-and-practice-0013",
+      "verified": false,
+      "stem": "One evening a man knocked at the complainant's front door and said that he was her boyfriend Ben. She has lived with Ben for two years and knows him personally; the man at the door was in fact the defendant, a stranger who had learned Ben's name from her social media. In the dim hallway the complainant let him in and willingly agreed to have sexual intercourse with him, believing him to be Ben. The defendant had deliberately posed as Ben in order to bring this about. The complainant later complained to the police, and the defendant is now charged with rape. Which statement best describes the defendant's position on that charge?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rape is not made out because the complainant agreed by choice to the intercourse and had the freedom and capacity to make that choice."
+        },
+        {
+          "key": "B",
+          "text": "Rape is made out only if the prosecution disproves that the defendant honestly believed the complainant was consenting."
+        },
+        {
+          "key": "C",
+          "text": "The conclusive presumptions in section 76 cannot arise because the deception was about the defendant's identity rather than the nature or purpose of the act."
+        },
+        {
+          "key": "D",
+          "text": "The presumptions that the complainant did not consent and that the defendant did not believe she consented are evidential only and can be rebutted by evidence."
+        },
+        {
+          "key": "E",
+          "text": "Because the defendant intentionally induced her consent by impersonating a person known personally to her, it is conclusively presumed that she did not consent and that he did not believe she consented."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Section 1(1) of the Sexual Offences Act 2003 requires intentional penetration, absence of consent and absence of reasonable belief in consent, and by s 1(3) the presumptions in ss 75 and 76 apply to rape. Under s 76(1), where it is proved that the defendant did the relevant act and that he intentionally induced the complainant to consent to it by impersonating a person known personally to her, it is conclusively presumed both that she did not consent and that the defendant did not believe she consented (s 76(2)(b)). Ben, her boyfriend of two years, is plainly a person known personally to the complainant, so the conclusive presumptions apply and the rape offence is made out; the defendant's actual state of mind is irrelevant, and because the presumptions are conclusive the reasonable belief inquiry in s 1(2) is never reached. The closest distractor is option C: although the deception concerned identity rather than the nature or purpose of the act, s 76(2)(b) is an independent limb from s 76(2)(a), so impersonation alone triggers the presumptions. Option A fails because s 76 displaces the general definition of consent in s 74 on these proved facts.",
+      "whyWrong": {
+        "A": "Although under s 74 the complainant agreed by choice with freedom and capacity, s 76(1) conclusively presumes that she did not consent where the impersonation is proved, so the offence is made out despite her actual agreement.",
+        "B": "Under s 76(1)(b) the defendant is conclusively presumed not to have believed the complainant consented; the prosecution need not disprove his belief, and s 1(1)(c) in any event requires a reasonable belief, not merely an honest one.",
+        "C": "Deception as to identity is dealt with by s 76(2)(b) as a separate limb; the deception need not also concern the nature or purpose of the act under s 76(2)(a) for the conclusive presumptions to apply.",
+        "D": "That describes s 75, which creates evidential presumptions; s 76 creates conclusive presumptions that no evidence can displace once the impersonation is proved."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-criminal-law-and-practice-0014",
+      "verified": false,
+      "stem": "A 34-year-old man has been convicted after a trial in the Crown Court of theft from his employer. At the sentencing hearing the prosecutor urges the judge to pass a sentence that will deter other employees who might steal, the employer asks for compensation for its loss, and defence counsel points to the defendant's steady work record and his willingness to repay what he took. The parties disagree about what the judge is required to take into account. Which statement best describes the court's statutory duty when sentencing this adult offender?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court must treat the punishment of offenders as the principal statutory purpose and take the reduction of crime, rehabilitation, protection of the public and reparation into account only so far as they are consistent with punishment."
+        },
+        {
+          "key": "B",
+          "text": "The court must have regard to the statutory purposes of sentencing only if it is considering a custodial sentence or some other sentence that restricts the offender's liberty."
+        },
+        {
+          "key": "C",
+          "text": "The court must have regard to the punishment of offenders, the reduction of crime including its reduction by deterrence, the reform and rehabilitation of offenders, the protection of the public, and the making of reparation by offenders."
+        },
+        {
+          "key": "D",
+          "text": "The court must have regard to the seriousness of the offence as one of the statutory purposes of sentencing, alongside punishment and deterrence."
+        },
+        {
+          "key": "E",
+          "text": "There is no statutory list of purposes; the judge may take into account whatever purposes she considers appropriate in the circumstances of the case."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 57 of the Sentencing Act 2020 applies where a court is dealing with an offender for an offence and the offender is aged 18 or over when convicted (s 57(1)); the carve-outs in s 57(3), for offences attracting a mandatory sentence requirement and for hospital and related orders under the Mental Health Act 1983, are not engaged on these facts. By s 57(2) the court must have regard to five purposes: the punishment of offenders; the reduction of crime (including its reduction by deterrence); the reform and rehabilitation of offenders; the protection of the public (including victims of crime, wording inserted with effect from 22 March 2026 by Sentencing Act 2026, s 4); and the making of reparation by offenders to persons affected by their offences. Option C states that duty. The closest distractor is option D: seriousness is central, since s 63 requires the court to consider the offender's culpability and the harm caused, intended or foreseeable, but seriousness calibrates how severely each purpose is pursued; it is not itself a purpose listed in s 57(2). Option A adds a statutory hierarchy that does not exist; option B wrongly confines the duty to custodial sentences; option E wrongly denies that there is a mandatory statutory list.",
+      "whyWrong": {
+        "A": "Section 57(2) gives no purpose priority; the court must have regard to all five purposes and weigh them in the circumstances of the case, and nothing in the section subordinates them to punishment.",
+        "B": "The duty in s 57 applies whenever the court is dealing with an offender aged 18 or over when convicted, whether the sentence under consideration is custodial or not.",
+        "D": "Seriousness, assessed under s 63 by reference to the offender's culpability and the harm the offence caused, intended or might foreseeably have caused, determines the severity of the punishment; it is not one of the purposes listed in s 57(2).",
+        "E": "Section 57(2) imposes a mandatory list of purposes which the court must have regard to; the judge has no discretion to ignore the statutory list."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk2-land-law-0001",
       "verified": true,
       "stem": "A brother and sister bought a flat in 2019 as beneficial joint tenants. The registered title shows them as joint proprietors with no restriction in the proprietorship register. The sister has now asked the brother whether she can leave her interest to her daughter in her will. The brother is keen to preserve the right of survivorship, so that the flat passes to him automatically if he outlives her. The sister has taken no step towards sale, has not given any notice to the brother, and has not transferred or mortgaged her interest to anyone else. The siblings paid equal shares of the purchase price, and there is no evidence of any agreement between them about how the beneficial ownership is to pass on death. What is the best advice to give the sister about her ability to sever the beneficial joint tenancy?",
@@ -2393,6 +2717,114 @@
         "B": "Section 15(1)(c) makes the welfare of a minor occupying the land one of several matters the court must consider; it is not a paramount consideration and there is no rule limiting an order for sale to cases where the child would otherwise be homeless.",
         "C": "TOLATA 1996 contains no moratorium preventing an order for sale while a minor occupies the property; the daughter's welfare is a s 15(1)(c) factor to be weighed, not a bar to the court's jurisdiction or to an order.",
         "D": "Section 15(1)(d) requires the court to have regard to the interests of any secured creditor of any beneficiary, so the mortgage lender's interests are a mandatory consideration even though the application is between the co-owners."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-land-law-0010",
+      "verified": false,
+      "stem": "A borrower owns a registered freehold house. On 2 February the borrower grants a legal charge by deed to a first lender, who registers the charge at HM Land Registry on 20 February. The borrower has already missed two monthly payments on that loan. On 5 March the borrower grants a second legal charge over the same house to a different lender, who registers its charge on 18 March. By 1 September the borrower is in arrears on both loans. The first lender now wants to sell the house to recover its money, but has not served any notice on the borrower and the mortgage deed contains no special provisions. Which statement best describes the first lender's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It must give the borrower a written notice demanding repayment and wait until three months have passed without payment before selling."
+        },
+        {
+          "key": "B",
+          "text": "It may sell at once, because the power of sale arises as soon as the mortgage money falls due and needs no prior step."
+        },
+        {
+          "key": "C",
+          "text": "It may sell because its charge ranks ahead of the second lender's charge and a charge with priority carries a right to sell."
+        },
+        {
+          "key": "D",
+          "text": "It may sell, applying the proceeds first to its own debt, because two months' interest under its charge is in arrears and unpaid."
+        },
+        {
+          "key": "E",
+          "text": "It must obtain a court order for possession or sale, because a lender may not sell a dwellinghouse without a court."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 101(1)(i) of the Law of Property Act 1925 gives a mortgagee by deed a power of sale once the mortgage money has become due. Having the power is not enough: section 103 restricts its exercise unless and until one of three events occurs, and it operates unless the mortgage deed provides otherwise (section 101(4)). The second limb of section 103 is satisfied here, because interest under the first charge is in arrears and unpaid for two months after becoming due, the payments having been missed before 5 March and still unpaid by 1 September. The first lender may therefore sell without giving notice, and section 48 of the Land Registration Act 2002 confirms that its registered charge ranks ahead of the second lender's in the order shown in the register, so the sale can be made free of the later charge. The first limb of section 103 is not available, but it is a route to the same restriction, not an extra precondition, so the first lender need not serve notice and wait.",
+      "whyWrong": {
+        "A": "That is the first limb of section 103, which requires a notice demanding payment followed by three months' default. It is only one of three alternative routes, and the two-month interest arrears in the second limb already open the way to a sale, so the notice is unnecessary.",
+        "B": "Section 101(1)(i) makes the power arise when the money falls due, but section 103 then provides that a mortgagee shall not exercise the power of sale unless and until one of its three events has occurred. Arrears of interest do exist here, but the option states the wrong reason.",
+        "C": "Priority between registered charges under section 48 of the Land Registration Act 2002 decides which lender is repaid first, not whether either lender may sell. The right to sell comes from sections 101 and 103 of the Law of Property Act 1925.",
+        "E": "A court order is needed to recover possession of a dwellinghouse within the Protection from Eviction Act 1977, but the power of sale under section 101 is exercised out of court. Once the section 103 condition is met the mortgagee may sell by private contract or auction without any court order."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-land-law-0011",
+      "verified": false,
+      "stem": "A landlord owns a registered freehold flat and let it to a tenant for a term of five years at a market rent, taking no premium. The tenant moved in and has occupied the flat continuously ever since. Nothing about the lease was ever entered in the register. The landlord now transfers the flat to a buyer for a full market price, and the buyer asks you whether the tenant's lease will bind it. The buyer had not inspected the flat and did not know the tenant was there. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The lease overrides the transfer under paragraph 1 of Schedule 3 to the Land Registration Act 2002, so the buyer takes subject to it."
+        },
+        {
+          "key": "B",
+          "text": "The lease is void against the buyer, because a lease of more than three years must be completed by registration to bind anyone."
+        },
+        {
+          "key": "C",
+          "text": "The lease overrides the transfer only because the tenant is in actual occupation, paragraph 1 having no application to a five-year term."
+        },
+        {
+          "key": "D",
+          "text": "The lease does not bind the buyer, because the buyer gave valuable consideration and had no actual knowledge of the lease."
+        },
+        {
+          "key": "E",
+          "text": "The lease binds the buyer only if the tenant entered a notice against the landlord's title before the transfer was registered."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 29(1) of the Land Registration Act 2002 postpones to a registrable disposition for valuable consideration any interest whose priority is not protected at the time of registration, and section 29(2)(a)(ii) treats an interest as protected if it falls within any paragraph of Schedule 3. Paragraph 1 of Schedule 3 covers a leasehold estate granted for a term not exceeding seven years from the date of the grant, except a lease whose grant falls within section 4(1)(d), (e) or (f) and a lease whose grant constitutes a registrable disposition. This grant is five years at a market rent with no premium, so it falls outside the section 4(1)(d) and (e) exceptions, which concern terms of more than seven years, and a term of five years is not a registrable disposition under section 4(1)(c)(i). It therefore falls squarely within paragraph 1 and overrides the transfer. Paragraph 2 is not the operative provision: although the tenant is also in actual occupation, paragraph 1 protects the short lease whether or not the buyer inspected or knew of it.",
+      "whyWrong": {
+        "B": "Under section 4(1)(c)(i) of the Land Registration Act 2002, only the grant of a term of more than seven years is a registrable disposition. A five-year lease does not need to be completed by registration, and paragraph 1 of Schedule 3 makes it an overriding interest instead.",
+        "C": "Paragraph 1 does apply to a five-year term: it covers terms not exceeding seven years from the date of the grant, and neither of its two exceptions is satisfied here. The lease is protected by paragraph 1 independently of the tenant's occupation, so the reason given in this option is wrong even though the outcome is right.",
+        "D": "Actual knowledge is a condition only under paragraph 2(c), for interests of a person in actual occupation whose occupation is not obvious. Paragraph 1 protects a short lease without any requirement of knowledge or inspection.",
+        "E": "A notice in the register is one route to protection under section 29(2)(a)(i), but an interest falling within Schedule 3 is protected without one under section 29(2)(a)(ii). The lease is overriding, so the absence of a notice does not defeat it."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-land-law-0012",
+      "verified": false,
+      "stem": "A developer contracts to buy an unregistered freehold field from an owner. The contract is a written contract for the sale of the freehold at a fixed price, signed by both parties, granting the developer an option to complete at any time within the next two years. The developer's solicitor does not register anything against the owner. Six months later the owner sells and conveys the field to a buyer who pays full value and completes without knowing of the contract, and the buyer then applies for first registration. The developer now wants to enforce the option against the buyer. What is the best advice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The option binds the buyer, because a contract for the sale of land creates an equitable interest which follows the land into any later buyer's hands."
+        },
+        {
+          "key": "B",
+          "text": "The option is void against a buyer who had no notice of it, because a purchaser for value of the legal estate takes free of every secret interest."
+        },
+        {
+          "key": "C",
+          "text": "The option is void against the buyer, because the developer failed to register it as a Class C(iv) estate contract before the buyer completed."
+        },
+        {
+          "key": "D",
+          "text": "The option binds the buyer, because an option to purchase is an overriding interest which does not need registration of any kind."
+        },
+        {
+          "key": "E",
+          "text": "The option binds the buyer only if the buyer's first registration of the field has not yet been completed by the registrar."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 2(4)(iv) of the Land Charges Act 1972 makes an estate contract a Class C land charge, and defines an estate contract to include a contract conferring expressly a valid option to purchase. Section 4(6) provides that an estate contract entered into on or after 1 January 1926 is void as against a purchaser for money or money's worth of a legal estate in the land charged with it unless the land charge is registered in the appropriate register before the completion of the purchase. The developer holds exactly such an estate contract and did not register it. The buyer paid money and took the legal estate, so the statutory words are satisfied. The developer's only asset is therefore a personal claim against the owner for breach of contract, in which damages are the normal remedy. The later application for first registration does not revive the option: the section 4(6) voidness attached on completion, before any question of first registration arose.",
+      "whyWrong": {
+        "A": "A contract for the sale of land does create an equitable interest, but in unregistered conveyancing section 4(6) of the Land Charges Act 1972 makes an unregistered estate contract void against a purchaser for money or money's worth of the legal estate. The equitable interest does not follow the land here.",
+        "B": "The doctrine that a purchaser of the legal estate takes free of equities is not unqualified, and the question is not notice but registration. Under section 4(6) the contracted option is void against a purchaser for money or money's worth regardless of notice, and the buyer had no notice in any event.",
+        "D": "The overriding interests in Schedule 3 of the Land Registration Act 2002 apply to dispositions of registered land. Until the buyer's first registration is completed the land is unregistered, and an estate contract is a registrable land charge, not an interest that overrides.",
+        "E": "The voidness under section 4(6) bites at the completion of the purchase, which has already happened. Whether the registrar has since completed first registration is irrelevant to a priority already determined."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -3153,15 +3585,15 @@
     {
       "id": "flk2-solicitors-accounts-0010",
       "verified": false,
-      "stem": "A two-partner firm in Cardiff has just been authorised by the SRA. On taking client money for the first time the partners agree that the cheapest option is to open a client account with a bank branch in Bristol, which is close to their largest client and offers free banking, and they dismiss a suggestion to use the firm's existing business account held at a branch in Swansea. The firm's proposed account name is 'Harlow & Rees Client Account'. There is no suggestion that the firm intends to offer banking facilities to any client. Which statement best describes the firm's compliance with the SRA Accounts Rules 2019 in relation to this arrangement?",
+      "stem": "A new two-partner firm in Cardiff has just been authorised by the SRA. Taking client money for the first time, the partners want a client account at a bank that offers free banking to smaller firms. Their chosen bank has one branch for personal clients in Cardiff and a commercial centre in Edinburgh, and the Edinburgh centre offers the free banking. The firm's existing business account is at a different bank in Swansea. The partners propose to open the client account at the Edinburgh commercial centre, named 'Harlow & Rees Client Account'. There is no suggestion that the firm intends to offer banking facilities to any client. Which statement best describes the firm's compliance with the SRA Accounts Rules 2019?",
       "options": [
         {
           "key": "A",
-          "text": "The arrangement complies, because the bank used is authorised in the United Kingdom and the account name includes both the firm's name and the word 'client'."
+          "text": "The arrangement complies, because the bank is authorised in the United Kingdom and the account name includes both the firm's name and the word 'client'."
         },
         {
           "key": "B",
-          "text": "The arrangement breaches the rules, because a client account may only be maintained at a branch or the head office of a bank or building society in England and Wales."
+          "text": "The arrangement breaches the rules, because a client account may only be maintained at a branch or the head office of a bank or building society in England and Wales, and the Edinburgh centre is in Scotland."
         },
         {
           "key": "C",
@@ -3173,16 +3605,16 @@
         },
         {
           "key": "E",
-          "text": "The arrangement is permitted, provided the firm records the reason for using the Bristol branch and reviews the arrangement every five weeks."
+          "text": "The arrangement is permitted, provided the firm records the reason for using the Edinburgh centre and reviews the arrangement every five weeks."
         }
       ],
       "answer": "B",
-      "reasoning": "Rule 3.1 of the SRA Accounts Rules 2019 provides that you only maintain a client account at a branch (or the head office) of a bank or a building society in England and Wales. Rule 3.2 requires the account name to include the name of the authorised body and the word 'client'; rule 3.3 forbids the use of a client account to provide banking facilities. The firm's proposed name satisfies rule 3.2, and nothing suggests a banking facility is being offered under rule 3.3. The defect is the location of the account. Bristol is in England, so a Bristol branch of a bank or building society is an eligible location, and the fact that the firm would prefer to bank near its largest client is irrelevant. The rule does not require the client account to be at the same institution as the business account, and nothing in it requires a decision record or five-week review of the bank chosen. Option B is the correct statement, and the firm must open its client account at a branch or head office in England and Wales.",
+      "reasoning": "Rule 3.1 of the SRA Accounts Rules 2019 permits a client account to be maintained only at a branch or head office of a bank or building society in England and Wales. Scotland is not within that description, so an account at the Edinburgh commercial centre would breach rule 3.1 however favourable its terms. Rule 3.2 requires the account name to include the name of the authorised body and the word 'client', which 'Harlow & Rees Client Account' does, and rule 3.3 forbids using a client account to provide banking facilities, which is not proposed. Those points are therefore not the problem. Nothing in the rules requires a client account to be at the same bank or branch as the business account, and no rule requires the choice of bank to be recorded or reviewed every five weeks. Option A is the closest distractor: an authorised UK bank and a compliant name are necessary, but they do not cure a location outside England and Wales.",
       "whyWrong": {
-        "A": "Rule 3.1 is a location rule, not an authorisation rule; the fact that a bank is authorised in the United Kingdom does not make its branches eligible, and only an England and Wales branch or head office may be used.",
-        "C": "Nothing in rule 3.1 or elsewhere in the Accounts Rules requires the client account to be held at the same institution or branch as the firm's business account, so this is not the defect.",
-        "D": "Rule 3.2(b) requires the word 'client' to distinguish the account from others held by the authorised body; there is no requirement to use 'trust', so the proposed name is compliant.",
-        "E": "Rule 3.1 admits no exception, record or periodic review that cures an ineligible branch; the five-week requirement in rule 8.3 concerns reconciliations, not the choice of bank."
+        "A": "A UK authorisation and a compliant name are not enough: rule 3.1 also requires the branch or head office to be in England and Wales, and Edinburgh is in Scotland.",
+        "C": "There is no rule requiring the client account to be held at the same institution or branch as the business account; each account has its own purpose.",
+        "D": "Rule 3.2 requires the word 'client' in the account name; 'trust' is not the prescribed word.",
+        "E": "No rule requires the choice of bank to be recorded or reviewed every five weeks; that is not a condition of compliance."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -3476,36 +3908,36 @@
     {
       "id": "flk2-trusts-0007",
       "verified": false,
-      "stem": "A father pays the whole of the purchase price of a house that is transferred into the sole name of his adult daughter. The transfer contains no declaration of the beneficial interests. The father has since died. His daughter says that he intended the house to be a gift to her, and she wants to support that account with evidence of statements he made to relatives before and after the purchase, and with the fact that he paid the legal costs and the stamp duty on the transfer. Some of the daughter's siblings, who are the other beneficiaries of the father's estate, say the house belongs to the estate. There is no allegation that the transfer was made to put the house beyond the reach of creditors, a spouse or the family court. Which statement best describes the position in law?",
+      "stem": "Two friends, neither related to the other, agree to buy a flat together but put the legal title in one name only, to simplify the mortgage. They take no declaration of trust. Each paid half the purchase price from savings held in her own name. Years later they fall out, and the friend whose name is not on the title claims a half share. The registered owner says the price came from her friend with no strings attached, so the whole flat is hers. Which statement best describes the position in law?",
       "options": [
         {
           "key": "A",
-          "text": "The presumption of a resulting trust is conclusive where the whole price was paid, and the daughter's evidence cannot displace it."
+          "text": "The registered owner keeps the whole flat, because a person who pays the price but takes no interest in the title has no claim on it at all."
         },
         {
           "key": "B",
-          "text": "The house belongs in equity to the father's estate because there is no signed declaration of trust in the daughter's favour."
+          "text": "The registered owner keeps the whole flat, because a gift of the price is presumed between friends and can be rebutted only by a signed declaration of trust."
         },
         {
           "key": "C",
-          "text": "A resulting trust is presumed in the estate's favour, but the daughter may rebut it with evidence of the father's intention at the time of the purchase."
+          "text": "A resulting trust is presumed in the payer's favour in proportion to her contribution, and the registered owner may rebut it by showing the payer intended a gift at the time of the purchase."
         },
         {
           "key": "D",
-          "text": "The house belongs to the daughter because a voluntary transfer of property is presumed to be a gift, which is why the presumption favours her."
+          "text": "The payer takes a half share automatically, because a contribution to the purchase price vests a beneficial interest in her and the presumption cannot be rebutted once the price is paid."
         },
         {
           "key": "E",
-          "text": "The estate holds a resulting trust for life only, after which the daughter becomes absolutely entitled to the house."
+          "text": "The court will divide the flat according to the parties' conduct over the years of occupation, because the parties are not married and no presumption operates."
         }
       ],
       "answer": "C",
-      "reasoning": "Where one person pays the purchase price and the property is conveyed into another's name, equity presumes that the payer did not intend to give the beneficial interest away. The beneficial interest is held on a resulting trust for the payer, and the presumption is said to be of the ordinary state of mind of a purchaser of property, namely that he does not part with value for nothing (Dyer v Dyer (1788) 2 Cox Eq Cas 92, per Eyre CB). That presumption is rebuttable: it yields to evidence of the actual intention of the payer at the time of the purchase, so the legal owner may show that a gift of the beneficial interest was intended. Tinsley v Milligan [1994] 1 AC 340 shows both steps working. The House of Lords held that where two people had bought a house in one name but the purchase had been made for their joint benefit, the other was entitled to a half share by virtue of a resulting trust, notwithstanding that the legal title stood in one name only; and the case confirms that the parties' true common intention, once established, fixes the beneficial ownership. Here the father paid the whole price, so a resulting trust in his estate's favour is presumed; the daughter is not bound, but must prove an intention to give. Option E is the nearest miss, and it fails because a resulting trust has no automatic termination of that kind.",
+      "reasoning": "Where one person pays the purchase price and the property is conveyed into another's name, equity presumes that the payer did not intend to give the beneficial interest away. The interest is held on a resulting trust for the payer, and where two people contribute the presumption is that they take in proportion to their contributions: Dyer v Dyer (1788) 2 Cox Eq Cas 92, where Eyre CB described the trust as following from the ordinary state of mind of a purchaser, that he does not part with value for nothing. The presumption is rebuttable by evidence of the payer's actual intention at the time of purchase. The exception that matters here is absent: the presumption of advancement, which presumes a gift, applies to certain relationships such as a parent buying in a child's name, and these friends are unrelated. Tinsley v Milligan [1994] 1 AC 340 shows the resulting trust doing exactly this work as between joint contributors whose names were not both on the title. Option D is the closest distractor: it gives the right result but calls the presumption irrebuttable, and it can be displaced by proof of a genuine intention to give.",
       "whyWrong": {
-        "A": "The presumption is a presumption of intention, not a rule of law. It is rebuttable by evidence of what the payer actually intended, as Tinsley v Milligan and Dyer v Dyer both accept, so it is not conclusive.",
-        "B": "Law of Property Act 1925 s 53(1)(b) requires a declaration of trust of land to be evidenced in writing, but s 53(2) expressly preserves resulting, implied and constructive trusts, which arise by operation of law and need no writing.",
-        "D": "The law draws no general presumption of gift from a voluntary transfer to a stranger. The relevant presumption is the reverse: a purchase in another's name raises a resulting trust for the payer, and any advancement presumption is traditionally confined to close family relationships.",
-        "E": "A resulting trust is a fixed beneficial interest in the payer and it carries no life interest with automatic reversion to the legal owner; the estate either has the beneficial interest or it does not."
+        "A": "A resulting trust follows the money: the payer of part of the price can claim a beneficial interest even though she took no legal title.",
+        "B": "Between unrelated friends there is no presumption of advancement; a gift may be shown by evidence of intention and does not require a signed declaration of trust.",
+        "D": "The resulting trust is a presumption, not a rule of law, and it yields to evidence that the payer intended to make a gift at the time of purchase.",
+        "E": "The claim is a proprietary one determined by the contributions and the payer's intention at the time of purchase, not a discretionary division based on the years of occupation."
       },
       "lawAsOf": "2026-12-03"
     },

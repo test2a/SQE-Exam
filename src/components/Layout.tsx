@@ -173,9 +173,27 @@ export function Layout({
             Independent study aid. Not affiliated with the SRA or Kaplan. Practice only — not legal
             advice.
           </p>
+          <div className="footer-contribute">
+            <p>
+              <strong>Help improve this app.</strong> Add questions, fix a citation or improve the
+              interface — by hand, or by pointing your own AI agent at the repository. Every question
+              needs two independent reviews, so there is a clear place to start.
+            </p>
+            <div className="footer-cta">
+              <a className="btn btn-small btn-primary" href={`${REPO_URL}#readme`} target="_blank" rel="noreferrer">
+                Contribute on GitHub
+              </a>
+              <a className="btn btn-small btn-ghost" href={`${REPO_URL}/blob/master/AGENTS.md`} target="_blank" rel="noreferrer">
+                Brief your AI agent
+              </a>
+            </div>
+          </div>
           <div className="footer-links">
             <a href={REPO_URL} target="_blank" rel="noreferrer">
               Source &amp; question bank
+            </a>
+            <a href={`${REPO_URL}/issues`} target="_blank" rel="noreferrer">
+              Report a problem
             </a>
             <button
               className="link-button"
