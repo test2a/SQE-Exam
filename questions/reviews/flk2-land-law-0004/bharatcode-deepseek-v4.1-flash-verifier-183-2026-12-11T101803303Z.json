@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Opened LPA 1925 s 1 (only fee simple absolute in possession and terms of years subsist at law; everything else is equitable under s 1(3)), s 2(1)(ii) (a conveyance by trustees of land overreaches where the s 27 capital-money requirements are met) and s 27(2) (capital money shall not be paid to fewer than two trustees 'except where the trustee is a trust corporation'). Stem makes the company a trust corporation, so payment of the full independently valued price to it satisfied s 27(2) and the mother's interest was overreached; she has only a claim against the proceeds, now with a company in liquidation. Closest distractor C fails because s 27 looks to payment to the trustees, not to the beneficiary. A fails because registration does not make a trustee beneficial owner and does not destroy beneficial interests; D fails because a s 1(3) beneficial interest is an interest in land capable of being overreached, which is what s 2(1A) presupposes; E fails because register protection under LRA 2002 s 29 governs priority of an interest that was not overreached and cannot save one that was. Law current at 2026-12-03 and today; s 27 amendments are those of 1991 and 1997, already in force.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/1",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/2/1",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/27"
+  ],
+  "checkedAt": "2026-12-11T10:18:03.303Z"
+}

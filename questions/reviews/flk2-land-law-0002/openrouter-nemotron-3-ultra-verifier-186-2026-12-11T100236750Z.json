@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0002",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-186",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "LRA 2002 s 29: registrable disposition for value completed by registration postpones prior unprotected interests. Woman's interest not in register, not overriding (Sch 3 para 2 requires actual occupation — she never occupied). s 29 defeats interest regardless of overreaching failure (payment to sole trustee). Closest distractor B correctly states overreaching failed but wrongly concludes interest survives.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+  ],
+  "checkedAt": "2026-12-11T10:02:36.751Z"
+}

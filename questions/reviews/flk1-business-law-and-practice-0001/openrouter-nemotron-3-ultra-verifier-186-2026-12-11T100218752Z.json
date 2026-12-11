@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0001",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-186",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "s 175(3) excludes transaction conflicts from s 175; s 177 declaration duty applies; breach makes hire voidable; ratification under s 239 with Arun's votes disregarded (s 239(4)). Closest distractor B wrongly invokes s 175 authorisation.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/177"
+  ],
+  "checkedAt": "2026-12-11T10:02:18.752Z"
+}

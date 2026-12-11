@@ -1,7 +1,7 @@
 {
-  "bankVersion": "83e1722c08e6",
-  "generatedAt": "2026-12-09T11:13:36.827Z",
-  "lastVerifiedAt": "2026-12-09T11:13:36.822Z",
+  "bankVersion": "311e06ebfe53",
+  "generatedAt": "2026-12-11T07:21:30.445Z",
+  "lastVerifiedAt": "2026-12-11T07:21:30.445Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -88,13 +88,14 @@
       "createdAt": "2026-12-03T08:05:00.000Z",
       "verifiedAt": "2026-12-04T09:30:26.374Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-186",
           "agent:bharatcode/glm-5.3-flash:verifier-23",
           "agent:bharatcode/glm-5.3-flash:verifier-12"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-04T09:17:20.000Z",
+        "lawCheckedAt": "2026-12-11T10:02:18.752Z",
         "disputesResolved": 0
       }
     },
@@ -889,13 +890,14 @@
       "createdAt": "2026-12-03T08:06:40.000Z",
       "verifiedAt": "2026-12-04T08:04:00.794Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-178",
           "agent:bharatcode/glm-5.3-flash:verifier-20",
           "agent:bharatcode/glm-5.3-flash:verifier-14"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-04T07:51:22.000Z",
+        "lawCheckedAt": "2026-12-11T05:57:09.000Z",
         "disputesResolved": 0
       }
     },
@@ -1091,13 +1093,14 @@
       "createdAt": "2026-12-03T08:05:00.000Z",
       "verifiedAt": "2026-12-04T09:30:26.384Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-186",
           "agent:bharatcode/glm-5.3-flash:verifier-23",
           "agent:bharatcode/glm-5.3-flash:verifier-12"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-04T09:19:40.000Z",
+        "lawCheckedAt": "2026-12-11T10:02:23.617Z",
         "disputesResolved": 0
       }
     },
@@ -1556,6 +1559,223 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-contract-0012",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "mistake"
+      ],
+      "stem": "A gallery agrees to sell a painting to a collector for 40,000 pounds. Both parties believe the painting is by a named eighteenth-century artist and the price reflects that belief. After completion the collector discovers that it is a modern copy of modest value. The seller had bought the painting in good faith from a dealer and made no statement about its authorship or quality in the contract, which contains no term as to provenance. Neither party knew the truth and neither was at fault. The collector wants to recover the price, arguing that the sale should be treated as never having taken effect because both parties were mistaken about the identity of the artist. Which statement best describes the collector's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The contract is voidable in equity, because both parties shared a fundamental mistake about the painting and the court therefore has a discretion to set the sale aside on such terms as it thinks fair."
+        },
+        {
+          "key": "B",
+          "text": "The contract is void from the outset, because a mistake about the nature or authorship of the subject matter always prevents a contract from coming into existence, whatever the parties may have agreed about it."
+        },
+        {
+          "key": "C",
+          "text": "The collector is entitled to rescind for innocent misrepresentation, because the seller's belief that the painting was genuine was communicated to him before the sale and he relied on it in agreeing the price."
+        },
+        {
+          "key": "D",
+          "text": "The contract is unenforceable until the mistake is rectified, and the collector may require the price to be adjusted by the court to reflect the difference between a genuine work and a copy."
+        },
+        {
+          "key": "E",
+          "text": "The contract stands, because a shared mistake about the quality of the subject matter avoids a contract only where it renders the subject matter essentially different from what the parties believed it to be."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "A common mistake avoids a contract at common law only where the parties share a fundamental assumption and its falsity makes the subject matter essentially different from the thing the parties believed they were buying: Lord Atkin's test in Bell v Lever Brothers Ltd [1932] AC 161, of a mistake as to a quality which makes the thing without the quality essentially different from the thing as it was believed to be. In Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407 the Court of Appeal restated that test and identified what must be shown, including that the non-existence of the assumed state of affairs renders performance of the contract impossible. The facts here are close to Lord Atkin's own example of the picture bought by both parties in the belief that it was an old master which turns out to be a modern copy: the buyer has no remedy so long as the seller made no representation and gave no warranty. The collector received the painting he contracted for, and its authorship was a matter of value and quality rather than of identity or existence. Option E states that narrow test correctly. Option A is the closest distractor, because it reflects the older equitable view that a fundamental mistake makes a contract voidable, but Great Peace held that there is no equitable jurisdiction to rescind a contract, valid at law, on the ground of common mistake, so that route is closed. The contract therefore stands.",
+      "whyWrong": {
+        "A": "This states the position associated with Solle v Butcher, which Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407 held cannot stand with Bell v Lever Brothers Ltd; there is no equitable jurisdiction to rescind a contract, valid and enforceable at law, for common mistake.",
+        "B": "A mistake about the quality or identity of the subject matter does not automatically prevent a contract arising. Under Bell v Lever Brothers Ltd the mistake must render the subject matter essentially different from what the parties believed it to be, and a contract for the very painting sold is performed by delivery of that painting.",
+        "C": "Rescission for misrepresentation requires a false statement of fact by the seller that induced the contract. On these facts neither party knew the truth and the seller made no statement about authorship, and a shared but uncommunicated belief is not a representation.",
+        "D": "Rectification corrects the written record so that it matches the agreement the parties actually made. It cannot rewrite a price or supply a provenance term the parties never agreed, and it does not remedy a shared mistake about the quality of the subject matter."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Bell v Lever Brothers Ltd [1932] AC 161"
+        },
+        {
+          "type": "case",
+          "cite": "Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407",
+          "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2002/1407.html"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Contract — mistake at common law and in equity (Bell v Lever Brothers; Great Peace; Solle v Butcher not followed)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-40",
+      "createdAt": "2026-12-10T10:36:59.000Z",
+      "verifiedAt": "2026-12-11T07:21:30.361Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-180",
+          "agent:openrouter/nemotron-3-ultra:verifier-173"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-11T07:19:08.783Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0013",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "remedies-damages"
+      ],
+      "stem": "A catering company hires a refrigerated van from a hire firm for a week to transport prepared meals to a wedding. The hire firm knows the van is for food deliveries and that the catering company is busy in its peak summer season, but is told nothing more. The van's refrigeration unit fails through the hire firm's breach of contract and the meals are spoiled, so the catering company loses the profit on that wedding booking and, unknown to the hire firm, also forfeits a much larger fee under a separate contract to supply a film crew shooting nearby. The catering company claims damages for both losses, and it is accepted that each loss was caused by the breach and that the catering company has taken reasonable steps to avoid further loss. Which statement best describes the damages recoverable?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both losses are recoverable, because the hire firm knew that the van was hired for the catering company's business and a breach of a commercial contract makes the contract-breaker liable for all loss that in fact follows, whether or not it was foreseen."
+        },
+        {
+          "key": "B",
+          "text": "The wedding profit is recoverable, but the film fee is not, because the hire firm had no knowledge of the film contract and that loss was not within the contemplation of the parties when the contract was made."
+        },
+        {
+          "key": "C",
+          "text": "Neither loss is recoverable, because a contract-breaker in the hire firm's position is liable only for the physical replacement of the spoiled meals and is never answerable for the loss of profit that follows."
+        },
+        {
+          "key": "D",
+          "text": "The film fee is recoverable, but the wedding profit is not, because the wedding loss depended on too many contingencies to be proved while the film fee was a fixed sum stated in a written contract between the parties to the claim."
+        },
+        {
+          "key": "E",
+          "text": "Only nominal damages are recoverable, because the catering company can recover its losses only from the catering staff who loaded the van and not from the company that supplied it."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Remoteness in contract is governed by Hadley v Baxendale (1854) 9 Ex 341, where Alderson B held that recoverable loss must fairly and reasonably be considered either as arising naturally, that is according to the usual course of things, from the breach itself, or as may reasonably be supposed to have been in the contemplation of both parties at the time they made the contract as the probable result of the breach. The first limb imputes knowledge of the ordinary course of things; the second requires actual knowledge of the special circumstances. Victoria Laundry (Windsor) Ltd v Newman Industries Ltd [1949] 2 KB 528 applies both limbs: a supplier who knew it was supplying business plant promptly could foresee ordinary loss of business, but was not liable for the loss of exceptionally lucrative dyeing contracts of which it had not been told. Here the hire firm knew the van was for food deliveries to customers in the peak season, so an ordinary loss of profit on the wedding is within the first limb. The film contract was unknown to it, so that loss falls outside both limbs and is too remote. Option B applies both limbs correctly; option D inverts them, treating fixed sums as recoverable and trading loss as speculative, which is not the Hadley test.",
+      "whyWrong": {
+        "A": "This omits the second element of liability. Hadley v Baxendale limits recovery on the first limb to the ordinary course of things and on the second to what the parties contemplated at the time of contracting, so knowledge of the general business use does not make every consequential loss recoverable.",
+        "C": "Hadley v Baxendale and Victoria Laundry (Windsor) Ltd v Newman Industries Ltd [1949] 2 KB 528 both allow loss of profit where it arises in the ordinary course of things or was known to the contract-breaker, so a claim for lost business is not barred merely because the subject matter was a chattel.",
+        "D": "This reverses the two limbs. Ordinary loss of business was within the hire firm's assumed knowledge and so is recoverable, while the film fee depended on special circumstances which were never communicated and so is not.",
+        "E": "Nominal damages are available where the claimant proves breach but no loss. Here the spoilage and the wedding cancellation are losses caused by the breach, and the hire firm, not the loading staff, is the party in breach of the hire contract."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Hadley v Baxendale (1854) 9 Ex 341",
+          "url": "https://lawlibrarycollections.umn.edu/classic-cases-contract-hadley-v-baxendale"
+        },
+        {
+          "type": "case",
+          "cite": "Victoria Laundry (Windsor) Ltd v Newman Industries Ltd [1949] 2 KB 528",
+          "url": "https://opencasebook.org/casebooks/303-contracts/resources/4.1.3.3.4-victoria-laundry-windsor-ld-v-newman-industries-ld"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Contract — remedies: damages, causation, remoteness, mitigation and measure (Hadley v Baxendale; Victoria Laundry v Newman Industries)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-40",
+      "createdAt": "2026-12-10T10:36:59.000Z",
+      "verifiedAt": "2026-12-11T07:21:30.393Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-180",
+          "agent:openrouter/nemotron-3-ultra:verifier-173"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-11T07:19:08.934Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0014",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "agency"
+      ],
+      "stem": "A company's board appoints one of its directors as head of property but resolves privately that he is not to commit the company to building contracts worth more than 50,000 pounds without board approval. No limit appears in his job title or in the company's dealings with the trade, and the board has for two years allowed him to sign contracts of 200,000 pounds without objection, telling suppliers nothing. A builder who has dealt with him before on that basis signs a building contract for 180,000 pounds, signed by the director for and on behalf of the company. The company, learning of this, refuses to pay and denies that he bound it, pointing to the private resolution. Which statement best describes the company's liability?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The company is not bound, because the director's actual authority was limited by the board's private resolution and an agent can never bind his principal outside the limits that the principal has set for him."
+        },
+        {
+          "key": "B",
+          "text": "The company is not bound, because a company can be bound by an agent only where a decision to authorise the transaction has been taken by the board and recorded in a minuted resolution passed before the contract is made and circulated to the trade."
+        },
+        {
+          "key": "C",
+          "text": "The company is bound, because the director acted as its chief executive in practice and a person in that office has unlimited authority to bind the company in any contract connected with its business, whatever the board intends."
+        },
+        {
+          "key": "D",
+          "text": "The company is bound, because the board's conduct held the director out as having the usual authority of his office, the builder relied on that, and the private limit is not one the builder knew of or was put on inquiry about."
+        },
+        {
+          "key": "E",
+          "text": "The company is not bound, because the director is personally liable on the contract as the person who signed it, and the builder's only remedy is against him as the party who put his name to the document."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Agency authority is of two kinds. Actual authority may be express or implied, and an agent acting within it binds the principal, but a principal may limit it. Apparent or ostensible authority is different: it is a relationship between the principal and the third party created by a representation by the principal that the agent has authority, which operates as an estoppel. In Freeman & Lockyer v Buckhurst Park Properties (Mangal) Ltd [1964] 2 QB 480 Diplock LJ explained that the commonest form of representation is conduct, such as permitting the agent to act in the conduct of the principal's business, and Hely-Hutchinson v Brayhead Ltd [1968] 1 QB 549 gives the illustration now applied generally: where a board appoints a managing director but limits his authority, his actual authority is limited, but his ostensible authority includes the usual authority of the office, and the company is bound in dealings with those who do not know of the limitation. The Court of Appeal restated these principles in Ukraine v The Law Debenture Trust Corporation plc [2018] EWCA Civ 2026 at paragraph 79, and the Supreme Court in The Law Debenture Trust Corporation plc v Ukraine [2023] UKSC 11 at paragraphs 38 to 42. Here the builder knew nothing of the private resolution, and the facts do not put him on inquiry. Option D is correct. Option A is the closest distractor because it is right about actual authority but ignores the separate estoppel-based doctrine.",
+      "whyWrong": {
+        "A": "This is correct only as to actual authority. The limit does restrict the director's actual authority, but apparent authority is independent of it and binds the company where the principal has represented that the agent has the usual authority of his office.",
+        "B": "There is no requirement of a minuted board resolution. A company may be bound by an agent with actual authority conferred expressly or impliedly, or by apparent authority created when the board holds the agent out by conduct",
+        "C": "No office carries unlimited authority. Usual authority extends only to what a person in that position ordinarily has power to do, and the board may limit actual authority while ostensible authority runs only to the usual scope of the office.",
+        "E": "An agent who contracts for a disclosed principal is not personally liable, and the principal is bound where the agent acted within actual or apparent authority. The builder may enforce the contract against the company."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Freeman & Lockyer v Buckhurst Park Properties (Mangal) Ltd [1964] 2 QB 480"
+        },
+        {
+          "type": "case",
+          "cite": "Hely-Hutchinson v Brayhead Ltd [1968] 1 QB 549"
+        },
+        {
+          "type": "case",
+          "cite": "Ukraine v The Law Debenture Trust Corporation plc [2018] EWCA Civ 2026",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/2026"
+        },
+        {
+          "type": "case",
+          "cite": "The Law Debenture Trust Corporation plc v Ukraine [2023] UKSC 11",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2023/11"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Contract — agency: creation, authority and termination (Freeman & Lockyer; Hely-Hutchinson v Brayhead; Law Debenture v Ukraine)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-40",
+      "createdAt": "2026-12-10T10:36:59.000Z",
+      "verifiedAt": "2026-12-11T07:21:30.411Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-180",
+          "agent:openrouter/nemotron-3-ultra:verifier-173"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-11T07:19:09.112Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-dispute-resolution-0001",
       "revision": 1,
       "flk": "FLK1",
@@ -1614,13 +1834,14 @@
       "createdAt": "2026-12-03T08:05:00.000Z",
       "verifiedAt": "2026-12-03T11:32:07.516Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-178",
           "agent:bharatcode/glm-5.3-flash:verifier-9",
           "agent:bharatcode/glm-5.3-flash:verifier-4"
         ],
         "crossModelApprovals": null,
-        "lawCheckedAt": "2026-12-03T12:20:00.000Z",
+        "lawCheckedAt": "2026-12-11T05:57:09.000Z",
         "disputesResolved": 0
       },
       "optionsStandard": 4
@@ -2174,14 +2395,15 @@
       "createdAt": "2026-12-03T08:06:40.000Z",
       "verifiedAt": "2026-12-04T08:04:00.831Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-178",
           "agent:bharatcode/glm-5.3-flash:verifier-20",
           "agent:bharatcode/glm-5.3-flash:verifier-19",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-15"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-04T07:51:22.000Z",
+        "lawCheckedAt": "2026-12-11T05:57:09.000Z",
         "disputesResolved": 0
       }
     },
@@ -2250,14 +2472,15 @@
       "createdAt": "2026-12-04T11:28:21.000Z",
       "verifiedAt": "2026-12-07T05:52:58.423Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-179",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-60",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-58",
           "agent:bharatcode/glm-5.3-flash:verifier-33"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-07T05:50:54.000Z",
+        "lawCheckedAt": "2026-12-11T06:06:48.000Z",
         "disputesResolved": 0
       }
     },
@@ -2326,15 +2549,16 @@
       "createdAt": "2026-12-04T11:28:21.000Z",
       "verifiedAt": "2026-12-07T05:52:58.429Z",
       "verification": {
-        "approvals": 4,
+        "approvals": 5,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-179",
           "agent:openrouter/nemotron-3-ultra:verifier-168",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-60",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-58",
           "agent:bharatcode/glm-5.3-flash:verifier-33"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-10T05:13:55.818Z",
+        "lawCheckedAt": "2026-12-11T06:06:48.000Z",
         "disputesResolved": 0
       }
     },
@@ -2696,13 +2920,14 @@
       "createdAt": "2026-12-03T08:06:40.000Z",
       "verifiedAt": "2026-12-05T09:41:20.101Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-186",
           "agent:bharatcode/glm-5.3-flash:verifier-40",
           "agent:bharatcode/glm-5.3-flash:verifier-12"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-05T09:33:17.000Z",
+        "lawCheckedAt": "2026-12-11T10:02:29.809Z",
         "disputesResolved": 0
       }
     },
@@ -2983,13 +3208,14 @@
       "createdAt": "2026-12-03T08:05:00.000Z",
       "verifiedAt": "2026-12-03T11:32:07.527Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-178",
           "agent:bharatcode/glm-5.3-flash:verifier-9",
           "agent:bharatcode/glm-5.3-flash:verifier-4"
         ],
         "crossModelApprovals": null,
-        "lawCheckedAt": "2026-12-03T12:20:00.000Z",
+        "lawCheckedAt": "2026-12-11T05:57:09.000Z",
         "disputesResolved": 0
       },
       "optionsStandard": 4
@@ -3116,13 +3342,14 @@
       "createdAt": "2026-12-07T08:57:39.000Z",
       "verifiedAt": "2026-12-07T09:26:36.002Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-179",
           "agent:bharatcode/glm-5.3-flash:verifier-84",
           "agent:bharatcode/glm-5.3-flash:verifier-83"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-07T09:24:31.256Z",
+        "lawCheckedAt": "2026-12-11T06:06:48.000Z",
         "disputesResolved": 0
       }
     },
@@ -3478,14 +3705,16 @@
       "createdAt": "2026-12-03T06:01:15.482Z",
       "verifiedAt": "2026-12-08T07:59:08.662Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 5,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-187",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
           "agent:opencode/subq-savant-1.4-free:verifier-130",
           "agent:opencode/tinsel-alpha-free:verifier-125",
           "agent:opencode/tinsel-alpha-free:verifier-109"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T08:19:08.000Z",
+        "lawCheckedAt": "2026-12-11T10:25:03.564Z",
         "disputesResolved": 0
       }
     },
@@ -3584,13 +3813,14 @@
       "createdAt": "2026-12-03T12:00:00.000Z",
       "verifiedAt": "2026-12-04T05:39:14.863Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-178",
           "agent:bharatcode/glm-5.3-flash:verifier-17",
           "agent:bharatcode/glm-5.3-flash:verifier-14"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-04T05:19:10.182Z",
+        "lawCheckedAt": "2026-12-11T05:57:09.000Z",
         "disputesResolved": 0
       }
     },
@@ -4192,13 +4422,14 @@
       "createdAt": "2026-12-03T12:00:00.000Z",
       "verifiedAt": "2026-12-05T12:24:38.249Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-186",
           "agent:bharatcode/glm-5.3-flash:verifier-43",
           "agent:bharatcode/glm-5.3-flash:verifier-40"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-05T10:11:33.000Z",
+        "lawCheckedAt": "2026-12-11T10:02:36.751Z",
         "disputesResolved": 0
       }
     },
@@ -4353,13 +4584,15 @@
       "createdAt": "2026-12-08T06:05:00.000Z",
       "verifiedAt": "2026-12-08T07:57:57.202Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 4,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-187",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
           "agent:opencode/subq-savant-1.4-free:verifier-124",
           "agent:opencode/tinsel-alpha-free:verifier-112"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T07:56:58.000Z",
+        "lawCheckedAt": "2026-12-11T10:23:44.852Z",
         "disputesResolved": 0
       }
     },
@@ -4438,13 +4671,15 @@
       "createdAt": "2026-12-08T06:10:00.000Z",
       "verifiedAt": "2026-12-08T07:57:57.220Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 4,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-187",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
           "agent:opencode/tinsel-alpha-free:verifier-126",
           "agent:opencode/tinsel-alpha-free:verifier-113"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T07:57:22.000Z",
+        "lawCheckedAt": "2026-12-11T10:23:45.019Z",
         "disputesResolved": 0
       }
     },
@@ -4518,13 +4753,15 @@
       "createdAt": "2026-12-08T06:15:00.000Z",
       "verifiedAt": "2026-12-08T07:57:57.232Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 4,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-187",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
           "agent:opencode/tinsel-alpha-free:verifier-125",
           "agent:opencode/tinsel-alpha-free:verifier-122"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T07:57:00.000Z",
+        "lawCheckedAt": "2026-12-11T10:25:03.408Z",
         "disputesResolved": 0
       }
     },
@@ -4731,6 +4968,156 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-09T10:33:16.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-land-law-0010",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "mortgages"
+      ],
+      "stem": "A borrower owns a registered freehold house. On 2 February the borrower grants a legal charge by deed to a first lender, who registers the charge at HM Land Registry on 20 February. The borrower has already missed two monthly payments on that loan. On 5 March the borrower grants a second legal charge over the same house to a different lender, who registers its charge on 18 March. By 1 September the borrower is in arrears on both loans. The first lender now wants to sell the house to recover its money, but has not served any notice on the borrower and the mortgage deed contains no special provisions. Which statement best describes the first lender's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It must give the borrower a written notice demanding repayment and wait until three months have passed without payment before selling."
+        },
+        {
+          "key": "B",
+          "text": "It may sell at once, because the power of sale arises as soon as the mortgage money falls due and needs no prior step."
+        },
+        {
+          "key": "C",
+          "text": "It may sell because its charge ranks ahead of the second lender's charge and a charge with priority carries a right to sell."
+        },
+        {
+          "key": "D",
+          "text": "It may sell, applying the proceeds first to its own debt, because two months' interest under its charge is in arrears and unpaid."
+        },
+        {
+          "key": "E",
+          "text": "It must obtain a court order for possession or sale, because a lender may not sell a dwellinghouse without a court."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 101(1)(i) of the Law of Property Act 1925 gives a mortgagee by deed a power of sale once the mortgage money has become due. Having the power is not enough: section 103 restricts its exercise unless and until one of three events occurs, and it operates unless the mortgage deed provides otherwise (section 101(4)). The second limb of section 103 is satisfied here, because interest under the first charge is in arrears and unpaid for two months after becoming due, the payments having been missed before 5 March and still unpaid by 1 September. The first lender may therefore sell without giving notice, and section 48 of the Land Registration Act 2002 confirms that its registered charge ranks ahead of the second lender's in the order shown in the register, so the sale can be made free of the later charge. The first limb of section 103 is not available, but it is a route to the same restriction, not an extra precondition, so the first lender need not serve notice and wait.",
+      "whyWrong": {
+        "A": "That is the first limb of section 103, which requires a notice demanding payment followed by three months' default. It is only one of three alternative routes, and the two-month interest arrears in the second limb already open the way to a sale, so the notice is unnecessary.",
+        "B": "Section 101(1)(i) makes the power arise when the money falls due, but section 103 then provides that a mortgagee shall not exercise the power of sale unless and until one of its three events has occurred. Arrears of interest do exist here, but the option states the wrong reason.",
+        "C": "Priority between registered charges under section 48 of the Land Registration Act 2002 decides which lender is repaid first, not whether either lender may sell. The right to sell comes from sections 101 and 103 of the Law of Property Act 1925.",
+        "E": "A court order is needed to recover possession of a dwellinghouse within the Protection from Eviction Act 1977, but the power of sale under section 101 is exercised out of court. Once the section 103 condition is met the mortgagee may sell by private contract or auction without any court order."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 101(1)(i) (power of sale when the mortgage money has become due)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/101"
+        },
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 103 (regulation of exercise of power of sale: notice and three months, two months' interest arrears, or breach of other provision)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/103"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 48(1) (registered charges rank as between themselves in the order shown in the register)",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/48"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Land Law — mortgages and the mortgagee's remedies: power of sale and the LPA 1925 s 103 conditions",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-42",
+      "createdAt": "2026-12-10T09:00:00.000Z",
+      "verifiedAt": "2026-12-11T07:21:30.429Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-174",
+          "agent:bharatcode/glm-5.3-flash:verifier-180"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-11T10:30:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-land-law-0012",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "unregistered-land-and-land-charges"
+      ],
+      "stem": "A developer contracts to buy an unregistered freehold field from an owner. The contract is a written contract for the sale of the freehold at a fixed price, signed by both parties, granting the developer an option to complete at any time within the next two years. The developer's solicitor does not register anything against the owner. Six months later the owner sells and conveys the field to a buyer who pays full value and completes without knowing of the contract, and the buyer then applies for first registration. The developer now wants to enforce the option against the buyer. What is the best advice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The option binds the buyer, because a contract for the sale of land creates an equitable interest which follows the land into any later buyer's hands."
+        },
+        {
+          "key": "B",
+          "text": "The option is void against a buyer who had no notice of it, because a purchaser for value of the legal estate takes free of every secret interest."
+        },
+        {
+          "key": "C",
+          "text": "The option is void against the buyer, because the developer failed to register it as a Class C(iv) estate contract before the buyer completed."
+        },
+        {
+          "key": "D",
+          "text": "The option binds the buyer, because an option to purchase is an overriding interest which does not need registration of any kind."
+        },
+        {
+          "key": "E",
+          "text": "The option binds the buyer only if the buyer's first registration of the field has not yet been completed by the registrar."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 2(4)(iv) of the Land Charges Act 1972 makes an estate contract a Class C land charge, and defines an estate contract to include a contract conferring expressly a valid option to purchase. Section 4(6) provides that an estate contract entered into on or after 1 January 1926 is void as against a purchaser for money or money's worth of a legal estate in the land charged with it unless the land charge is registered in the appropriate register before the completion of the purchase. The developer holds exactly such an estate contract and did not register it. The buyer paid money and took the legal estate, so the statutory words are satisfied. The developer's only asset is therefore a personal claim against the owner for breach of contract, in which damages are the normal remedy. The later application for first registration does not revive the option: the section 4(6) voidness attached on completion, before any question of first registration arose.",
+      "whyWrong": {
+        "A": "A contract for the sale of land does create an equitable interest, but in unregistered conveyancing section 4(6) of the Land Charges Act 1972 makes an unregistered estate contract void against a purchaser for money or money's worth of the legal estate. The equitable interest does not follow the land here.",
+        "B": "The doctrine that a purchaser of the legal estate takes free of equities is not unqualified, and the question is not notice but registration. Under section 4(6) the contracted option is void against a purchaser for money or money's worth regardless of notice, and the buyer had no notice in any event.",
+        "D": "The overriding interests in Schedule 3 of the Land Registration Act 2002 apply to dispositions of registered land. Until the buyer's first registration is completed the land is unregistered, and an estate contract is a registrable land charge, not an interest that overrides.",
+        "E": "The voidness under section 4(6) bites at the completion of the purchase, which has already happened. Whether the registrar has since completed first registration is irrelevant to a priority already determined."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Land Charges Act 1972, s 2(4)(iv) (Class C land charge: estate contract, including a contract conferring a valid option to purchase)",
+          "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/2"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Charges Act 1972, s 4(6) (estate contract void against a purchaser for money or money's worth of a legal estate unless registered before completion of the purchase)",
+          "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/4"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Charges Act 1972, s 1(1) (the registers kept by the registrar, including the register of land charges)",
+          "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/1"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Land Law — unregistered land and land charges: registration of a Class C(iv) estate contract",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-42",
+      "createdAt": "2026-12-10T09:10:00.000Z",
+      "verifiedAt": "2026-12-11T07:21:30.445Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-174",
+          "agent:bharatcode/glm-5.3-flash:verifier-180"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-11T10:32:00.000Z",
         "disputesResolved": 0
       }
     },
@@ -5470,14 +5857,15 @@
       "createdAt": "2026-12-03T06:00:34.000Z",
       "verifiedAt": "2026-12-08T07:59:08.667Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
           "agent:opencode/subq-savant-1.4-free:verifier-130",
           "agent:opencode/tinsel-alpha-free:verifier-125",
           "agent:opencode/tinsel-alpha-free:verifier-111"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T08:19:08.000Z",
+        "lawCheckedAt": "2026-12-11T10:19:24.765Z",
         "disputesResolved": 0
       }
     },
@@ -6137,14 +6525,15 @@
       "createdAt": "2026-12-03T06:01:15.482Z",
       "verifiedAt": "2026-12-08T07:59:08.668Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
           "agent:opencode/subq-savant-1.4-free:verifier-130",
           "agent:opencode/tinsel-alpha-free:verifier-125",
           "agent:opencode/tinsel-alpha-free:verifier-111"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T08:19:08.000Z",
+        "lawCheckedAt": "2026-12-11T10:20:39.375Z",
         "disputesResolved": 0
       }
     },
@@ -6561,13 +6950,14 @@
       "createdAt": "2026-12-03T06:00:34.000Z",
       "verifiedAt": "2026-12-08T07:59:08.668Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-179",
           "agent:opencode/tinsel-alpha-free:verifier-126",
           "agent:opencode/tinsel-alpha-free:verifier-112"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-08T07:57:21.000Z",
+        "lawCheckedAt": "2026-12-11T06:06:48.000Z",
         "disputesResolved": 0
       }
     },
@@ -6641,14 +7031,15 @@
       "createdAt": "2026-12-03T12:00:00.000Z",
       "verifiedAt": "2026-12-05T12:24:38.280Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-179",
           "agent:bharatcode/glm-5.3-flash:verifier-49",
           "agent:bharatcode/glm-5.3-flash:verifier-43",
           "agent:bharatcode/glm-5.3-flash:verifier-40"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-05T10:58:46.000Z",
+        "lawCheckedAt": "2026-12-11T06:06:48.000Z",
         "disputesResolved": 0
       }
     },
@@ -6717,13 +7108,14 @@
       "createdAt": "2026-12-04T11:58:40.000Z",
       "verifiedAt": "2026-12-05T12:24:38.291Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-186",
           "agent:bharatcode/glm-5.3-flash:verifier-47",
           "agent:bharatcode/glm-5.3-flash:verifier-41"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-05T10:47:55.000Z",
+        "lawCheckedAt": "2026-12-11T10:02:44.276Z",
         "disputesResolved": 0
       }
     },

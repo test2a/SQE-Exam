@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0006",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key. Assurance, reliance and GBP 22,000 detriment are made out on Thorner v Major [2008] EWCA Civ 732 para 29 (three elements) and Wills v Sowray [2020] EWHC 939 (Ch) para 64, the assurance being clear enough on these facts. Opened LRA 2002 s 116 (an equity by estoppel has effect as an interest capable of binding successors in title, subject to the rules about the effect of dispositions on priority), s 28 (priority of an interest is not affected by a disposition except as provided by ss 29-30) and s 29(1) (s 29 applies only to a registrable disposition made for valuable consideration). Because the son took the house as a gift, he is a volunteer, s 29 does not apply, and the equity binds without any entry on the register: C is right. Closest distractor D reaches the same practical outcome but on a false premise, since s 116 expressly subjects the equity to the priority rules and does not make it overriding. A fails for want of a signed contract complying with s 2 LP(MP)A 1989; B fails because Guest v Guest [2022] UKSC 27 (paras 24, 36, 45) makes detriment a condition of the equity and a proportionality cross-check on the remedy, not a ceiling. E fails: use was by permission, not as of right, and 18 months is far short of 20 years. Note this is revision 2, which fixes the rev 1 objection raised by tinsel verifier-113 about protection against a buyer; the volunteer status now carries the analysis. Law current at 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/116",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/28",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2022/27",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2008/732",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2020/939"
+  ],
+  "checkedAt": "2026-12-11T10:19:24.602Z"
+}

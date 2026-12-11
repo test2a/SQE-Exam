@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0001",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-186",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Ratio decidendi binds lower courts; obiter dicta (statements beyond facts necessary for decision) are persuasive only. CoA remark on locked gate/climbing wall was not necessary to decide unlocked gate case, so obiter. Practice Statement [1966] only allows Supreme Court to depart from its own decisions. Closest distractor B misapplies binding precedent rule to obiter.",
+  "citations": [
+    "https://www.uniset.ca/other/cs2/19661WLR1234.html"
+  ],
+  "checkedAt": "2026-12-11T10:02:29.809Z"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0001",
+  "revision": 3,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key. Opened the SRA Accounts Rules 2019 rule 2: 2.1(d) makes fees and unpaid disbursements received before delivery of a bill client money, 2.1(b) covers money held on behalf of a third party in relation to regulated services (expressly including money held as stakeholder), 2.2 applies only where the ONLY client money held falls within 2.1(d) and the further conditions are met, and 2.3 requires prompt payment into a client account unless an alternative arrangement is agreed in writing with the client or third party (2.3(c)); rule 3.1 requires any client account to be at a branch or head office of a bank or building society in England and Wales, and rule 4.1 requires client money to be kept separate. Opened SRA guidance 'Do I need to operate a client account?' Q2 and Q11: if you start to receive other types of client money the Rules apply in their entirety and the money must go into a client account or an alternative arrangement be made. So the 3,000 (fees plus a court fee for which the firm is liable) would have qualified alone under 2.2, but the brother's 175 stakeholder money defeats the only-client-money condition for both sums, and both must go into a client account unless a written alternative is agreed: C. Closest distractor A states rule 2.2 accurately but fails the conjunction; B misreads 2.1(d) and 2.1(b); D ignores rules 2.3 and 4.1; E misstates 2.1(d) and wrongly treats third-party stakeholder money as exempt. The arithmetic (3,000 + 175; 3,000 against future costs plus the court fee) is consistent on the stem and figures audit reports no problems. Law current at 2026-12-03 and today (2019 Rules, guidance updated 2023).",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/guidance/operate-client-account"
+  ],
+  "checkedAt": "2026-12-11T10:19:24.765Z"
+}

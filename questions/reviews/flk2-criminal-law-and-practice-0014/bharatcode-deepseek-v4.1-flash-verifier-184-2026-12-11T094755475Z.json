@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0014",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-184",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read s 57(2) of the Sentencing Act 2020 on legislation.gov.uk; it lists five purposes of sentencing, including the reform and rehabilitation of offenders (s 57(2)(c)) and protection of the public, now with the inserted words '(including victims of crime)' from 22 March 2026 (Sentencing Act 2026 c. 2 s 4(1), Sch 49(4)). Option C reproduces those five purposes accurately. The closest distractor is D: seriousness under s 63 calibrates severity and is not a listed purpose; A adds a nonexistent hierarchy, B confines a general duty to custodial sentences, E denies the mandatory list. All four distractors are independently wrong and only C is defensible, so the answer is correct and law is current at 2026-12-03. No questions file edited; no promotion.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2020/17/section/57",
+    "https://www.legislation.gov.uk/ukpga/2020/17/section/63",
+    "https://www.legislation.gov.uk/ukpga/2026/2/section/4/1"
+  ],
+  "checkedAt": "2026-12-11T09:47:55.476Z"
+}

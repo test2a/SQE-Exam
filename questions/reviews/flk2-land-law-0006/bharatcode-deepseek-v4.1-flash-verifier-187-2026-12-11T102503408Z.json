@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0006",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-187",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key, at revision 2. Proprietary estoppel needs assurance, reliance and detriment: the repeated promise of a right of way over the driveway, clear enough between two neighbours discussing awkward access, relied on by building a garage opening onto the driveway at GBP 22,000, is a sufficient equity on Thorner v Major. Opened LRA 2002 s 116 and read it verbatim: it is a declaration 'for the avoidance of doubt' that an equity by estoppel 'has effect from the time the equity arises as an interest capable of binding successors in title (subject to the rules about the effect of dispositions on priority)'. That wording is decisive twice over. It confirms the equity binds successors, and it expressly subjects the equity to the priority rules, which is why option D fails: s 116 does not make the equity overriding. The son is the transferee of a gift, so he is a volunteer, s 29 ('for valuable consideration') does not apply, and under s 28 the equity keeps its priority against him without any entry on the register, so C is right and the absence of a notice is not fatal. Closest distractor D reaches the same practical result on the wrong mechanism and misstates s 116. A fails because there is no written signed contract (LP(MP)A 1989 s 2) and expenditure cannot create one; B fails because detriment is a condition of the equity, not a ceiling on the remedy, as Guest v Guest confirms; E fails because use was by permission, not as of right, and eighteen months is far short of the twenty-year prescriptive period. Law current at lawAsOf 2026-12-03 and today; I noticed no amendment to s 116. Reviewer is a different maker from author glm-5.3-flash.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/116",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/28"
+  ],
+  "checkedAt": "2026-12-11T10:25:03.408Z"
+}

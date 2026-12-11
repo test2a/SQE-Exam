@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0011",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-185",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided from the stem first: a five-year lease out of a registered freehold overrides under Sch 3 para 1, whose two exceptions (grant within s 4(1)(d), (e) or (f); grant a registrable disposition) cannot bite, so answer A is right and the buyer takes subject to it without occupation or notice. Closest distractor C: right outcome, wrong reason, since para 1 does apply to a five-year term; B is wrong because s 27(2)(b) makes no limb of this grant registrable; D and E confuse para 1 with para 2(c) and the s 29(2)(a) notice route. Opened current revised text of s 4, s 27 and Sch 3 via r.jina.ai: s 4(1)(d) is possession deferred beyond three months and (e) is right to buy out of an unregistered estate, as the reasoning now states. Note: s 27(2)(b) also has limb (v) (grant within s 171A Housing Act 1985), unmentioned but inapplicable on these facts, so the four-limb enumeration is a harmless simplification.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/4",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/27",
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3"
+  ],
+  "checkedAt": "2026-12-11T10:03:14.105Z"
+}

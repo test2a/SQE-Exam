@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0004",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-187",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Opened LPA 1925 s 2 as revised on legislation.gov.uk and read s 2(1)(ii) verbatim: a conveyance by trustees of land overreaches an equitable interest where it is capable of being overreached under s 2(2) and 'the requirements of section 27 of this Act respecting the payment of capital money arising on such a conveyance' are complied with. Opened s 27(2), whose heading is 'Purchaser not to be concerned with the trusts of the proceeds of sale which are to be paid to two or more trustees or to a trust corporation', and confirmed the carve-out 'except where the trustee is a trust corporation'. The trustee company is a trust corporation, so the single trustee received the capital money validly and s 27(2) was satisfied; the sale at an independent valuation is consideration, so s 2 applies and the mother's s 1(3) beneficial interest is detached from the land into the proceeds, which sit with a company in liquidation. Closest distractor C fails because s 27 looks to payment to the trustees, not to the beneficiary. A fails: registration as sole proprietor does not make a trustee beneficial owner and cannot destroy a beneficial interest. D fails: a beneficial interest under a trust of land is an interest in land until overreached, which is what s 2(1A) presupposes. E fails: LRA 2002 s 29 protection governs priority only after overreaching has been tested; an overreached interest binds nobody, registered or not, and the buyer's knowledge is irrelevant under s 2(1) ('whether or not he has notice thereof'). Law current at lawAsOf 2026-12-03 and today; the s 27 amendments in force are those of 1991 and 1997. Reviewer bharatcode/deepseek-v4.1-flash is a different maker from author bharatcode/glm-5.3-flash, so this approval counts toward the gate.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/2",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/27"
+  ],
+  "checkedAt": "2026-12-11T10:23:44.852Z"
+}

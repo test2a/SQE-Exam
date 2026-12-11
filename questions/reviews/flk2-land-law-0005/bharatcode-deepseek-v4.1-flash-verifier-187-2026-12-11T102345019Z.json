@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-187",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E before reading the key. Opened LPA 1925 s 78(1) and read it verbatim: a covenant relating to land of the covenantee is deemed made with the covenantee and his successors in title, and for restrictive covenants successors in title are the owners and occupiers of 'the land of the covenantee intended to be benefited'. That closing phrase is the hook for Crest Nicholson v McAllister [2004] EWCA Civ 410, which I opened: it holds there is no annexation where the instrument does not identify the land of the covenantee to be benefited, and it records that annexation may be readily inferred where the covenant is unqualified. Opened 89 Holland Park v Hicks [2013] EWHC 391 (Ch), which restates the s 78 condition as a covenant that touches and concerns the land of the covenantee and repeats the requirement of easily ascertainable benefited land. Here the 2009 transfer identifies the retained southern part only as land retained; the covenant is unqualified so annexation may be inferred, but the stem turns on the absence of any express assignment and on the answer resting on annexation, which is exactly what option E states and what the question tells the candidate is not established. Closest distractor A fails: s 56(1) is in terms limited to taking an immediate interest or the benefit of a covenant although not named a party, and I opened PW & Co v Milton Gate [2003] EWHC 1994 (Ch) at paras 100-103, where the court records the submission that applying s 56 to a later successor would be a 'revolutionary proposition' inconsistent with Re Distributors and Warehousing (the third party must be in existence and identifiable) and holds s 56 'cannot assist' a party claiming as a successor. B overstates s 78, which requires ascertainable benefited land; C treats succession alone as carrying the benefit, contrary to the annexation/assignment dichotomy; D wrongly makes a no-building covenant positive, when a restriction on user is negative in substance and the burden can run in equity under Tulk v Moxhay. Law current at lawAsOf 2026-12-03 and today; s 78 is unamended in material terms. Reviewer is a different maker from author glm-5.3-flash.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/78",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/56",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/410",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/391",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2003/1994"
+  ],
+  "checkedAt": "2026-12-11T10:23:45.019Z"
+}

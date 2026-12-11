@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0005",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E before reading the key. Opened LPA 1925 s 78(1) (covenant deemed made with the covenantee's successors in title, who for restrictive covenants are the owners and occupiers of 'the land of the covenantee intended to be benefited') and s 56(1). Opened Crest Nicholson [2004] EWCA Civ 410: s 78 effects annexation only where the land intended to be benefited is defined in the instrument so as to be easily ascertainable (para 185, adopting Marquess of Zetland v Driver), and the first Roberts and Arthur conveyances failed because nothing in them identified land of the covenantee intended to be benefited. Opened 89 Holland Park v Hicks [2013] EWHC 391 (Ch): annexation is readily inferred where the land is sufficiently indicated and the covenant is made with the covenantee as owner (paras 48, 51-52). The 2009 transfer here says nothing identifying the retained southern part as the land intended to be benefited, so annexation is not established and no express assignment is held; the covenant against building is negative in substance so the burden may run in equity under Tulk v Moxhay. Closest distractor A fails: opened PW & Co v Milton Gate [2003] EWHC 1994 (Ch) at para 100, recognising that s 56 needs a person in existence and identifiable at the date of the deed and cannot be relied on by a later successor in title (citing Re Distributors and Warehousing). B overstates s 78; C wrongly treats succession alone as carrying the benefit; D wrongly treats a non-build covenant as positive. Law current at 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/78",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/56",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/410",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/391",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2003/1994"
+  ],
+  "checkedAt": "2026-12-11T10:18:03.481Z"
+}

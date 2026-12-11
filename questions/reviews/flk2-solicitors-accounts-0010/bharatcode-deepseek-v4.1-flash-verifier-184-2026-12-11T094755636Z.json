@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0010",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-184",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read Rule 3 of the SRA Accounts Rules 2019 on sra.org.uk. Rule 3.1 permits a client account only at a branch or head office of a bank/building society in England and Wales; the Edinburgh commercial centre is in Scotland, so opening there breaches r 3.1. Verified r 3.2 (name must include the authorised body name and the word 'client') and r 3.3 (no banking facilities), both satisfied on the facts. This revision 2 fixes the v1 defect where the account was in Bristol (England and Wales), making the breach fictitious; at rev 2 it is real. The closest distractor is A: a UK-authorised bank with a compliant name are necessary but do not cure an out-of-jurisdiction branch. C, D and E each rest on a rule that does not exist (same branch as business account; 'trust' in place of 'client'; five-weekly review of bank choice). Law current; point within SQE1 FLK2 scope. No questions file edited; no promotion.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-11T09:47:55.637Z"
+}

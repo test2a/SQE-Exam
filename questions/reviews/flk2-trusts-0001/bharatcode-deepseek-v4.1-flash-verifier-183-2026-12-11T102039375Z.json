@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0001",
+  "revision": 3,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Opened the report of Palmer v Simmonds (1854) 2 Drew 221; 61 ER 704. The will gave the residue to Harrison absolutely 'as I have full confidence in him that if he should die without lawful issue he will ... leave the bulk of my said residuary estate' to four named persons equally. Kindersley V-C held the words of full confidence 'sufficient to create a trust', so intention is not the defect, and then held the subject uncertain: 'bulk' is not a legal term and in its popular sense means not the whole but the greater part, so it does not designate a definite, clear, certain part of the estate; no trust was created and Harrison took absolutely. That is exactly this stem: the executors concede a binding obligation was intended, the three nieces are living and identified, and 'the bulk of what remains' fixes no part of the known residue. B is right and the brother's estate keeps the whole. Closest distractor D fails because a known total cannot supply an unknown fraction; A fails because intention is conceded and Palmer treated confidence as capable of creating a trust; C fails because the objects are identified, and certainty of objects is a separate limb that is satisfied; E overstates Palmer, which makes 'full confidence' sufficient to create a trust in intention only, not sufficient whenever the subject matter is known in amount. Implication for the sibling 175/observation in the stem is consistent. Law current at 2026-12-03 and today: the three certainties are unchanged.",
+  "citations": [
+    "https://trusts.it/admincp/UploadedPDF/201012061140220.jEngPalmer.pdf"
+  ],
+  "checkedAt": "2026-12-11T10:20:39.375Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0004",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-186",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Inheritance Act 1975 s 1(1)(c): child of deceased may apply — client is adult son, qualifies. s 1(1A) cohabitant requires living as if married for 2 years — parent/son relationship doesn't qualify. s 1(1)(e) maintained person requires substantial contributions by deceased — client contributed to household. s 4: 6 months from grant (12 Nov 2026) = 12 May 2027; court may extend. Grandchildren not children under s 1(1)(c). Closest distractor B gives right deadline but wrong category.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1975/63/section/1"
+  ],
+  "checkedAt": "2026-12-11T10:02:44.276Z"
+}
