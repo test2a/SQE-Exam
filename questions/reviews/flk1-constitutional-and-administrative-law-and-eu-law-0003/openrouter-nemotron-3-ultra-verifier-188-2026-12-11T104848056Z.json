@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0003",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-188",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "s28 Scotland Act 1998: s28(7) preserves UK Parliament's power to make laws for Scotland; s28(8) recognises convention that UK Parliament will not normally legislate on devolved matters without Scottish Parliament's consent. Convention is political, not legal limit. Answer B correct. Closest distractor A mistakes convention for legal incapacity.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1998/46/section/28"
+  ],
+  "checkedAt": "2026-12-11T10:48:48.057Z"
+}

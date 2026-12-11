@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0016",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "duress-undue-influence-and-illegality"
+  ],
+  "stem": "A small clothing wholesaler has a written contract under which a national carrier delivers its cartons to a major retailer under a fixed weekly schedule. The carrier later tells the wholesaler its agreed rate is uneconomic and demands a minimum charge per trailer load. The wholesaler refuses. The carrier then sends a driver who loads the trailer, confirms the wholesaler has no alternative carrier willing to collect that week, and says he will drive away empty unless the wholesaler signs a new agreement at the higher rate that morning. The wholesaler protests but signs, because missing the retailer's delivery slots would end its contract and ruin it. The carrier now sues for the higher charge, and the wholesaler seeks to avoid the variation. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The variation is binding, because the wholesaler could have claimed damages later and the carrier made no threat to do anything unlawful."
+    },
+    {
+      "key": "B",
+      "text": "The variation is binding, because a carrier may renegotiate an unprofitable rate before making a delivery and the wholesaler signed voluntarily."
+    },
+    {
+      "key": "C",
+      "text": "The variation is void, so neither party is bound by it, and the wholesaler may recover every payment it made to the carrier."
+    },
+    {
+      "key": "D",
+      "text": "The variation is voidable for economic duress, because the carrier's illegitimate pressure left the wholesaler no practical choice but to agree."
+    },
+    {
+      "key": "E",
+      "text": "The variation is voidable, but only because the carrier gave no consideration for the wholesaler's promise to pay the higher rate."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Duress makes a contract or variation voidable, not void. In DSND Subsea Ltd v Petroleum Geo-Services ASA [2000] BLR 530 Dyson J held at paragraph 131 that the ingredients are pressure whose practical effect is compulsion on, or a lack of practical choice for, the victim, which is illegitimate and a significant cause of the agreement; illegitimacy is judged by factors including whether a breach of contract is threatened, good faith, any realistic practical alternative, protest and later affirmation. The Supreme Court restated the elements in Pakistan International Airline Corporation v Times Travel (UK) Ltd [2021] UKSC 40, where Lord Burrows at paragraphs 78 to 79 identified an illegitimate threat or pressure, causation, and that the victim had no reasonable alternative. Applying that here, the carrier threatened to withhold carriage it was contractually bound to provide, to extract a higher price it was not entitled to, named a deadline and confirmed no substitute carrier existed that week. Under Atlas Express Ltd v Kafco [1989] QB 833, Tucker J held such conduct to be a classic case of economic duress. The wholesaler's protest points to duress rather than a free renegotiation, and no affirmation appears. Option E is the closest distractor.",
+  "whyWrong": {
+    "A": "The unlawful act threatened is a breach of the existing carriage contract, which DSND Subsea treats as quintessentially illegitimate, and in Times Travel a lawful threat did not prevent illegitimacy being assessed. A theoretical later claim for damages is not a realistic practical alternative when the retailer's slots would be lost at once.",
+    "B": "A carrier may of course seek a renegotiation, but this was not a negotiation. The carrier refused to perform an existing obligation unless paid more, on the day of collection, having confirmed that no substitute carrier was available, so the signature was not voluntary in the relevant sense.",
+    "C": "The effect of duress is to make the agreement voidable at the instance of the party subject to the pressure, not void. The wholesaler may rescind the variation, and the carrier may still enforce the original rate and any accrued claims, so the sweeping consequences described do not follow.",
+    "E": "The absence of fresh consideration is a real but separate objection, which was independently sufficient in Atlas Express v Kafco because the carrier was merely doing what it had already promised. On these facts the pleaded ground is the pressure, and consideration is not the only reason the variation is vulnerable."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "DSND Subsea Ltd (formerly DSND Oceantech Ltd) v Petroleum Geo-Services ASA [2000] BLR 530",
+      "url": "https://www.bailii.org/ew/cases/EWHC/TCC/2000/185.html"
+    },
+    {
+      "type": "case",
+      "cite": "Pakistan International Airline Corporation v Times Travel (UK) Ltd [2021] UKSC 40",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/40"
+    },
+    {
+      "type": "case",
+      "cite": "Atlas Express Ltd v Kafco (Importers and Distributors) Ltd [1989] QB 833"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract — vitiating factors: duress and undue influence (economic duress; illegitimate pressure and absence of practical choice: DSND Subsea; Times Travel; Atlas Express v Kafco)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-54",
+  "createdAt": "2026-12-11T16:50:00.000Z"
+}

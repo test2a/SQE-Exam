@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0023",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "A small employer operates a standard monthly PAYE scheme with six employees. A cash-flow problem means it pays one month's wages two weeks after the usual payday, and it sends the full payment submission for that pay run after the payment date instead of on or before it. The PAYE tax and National Insurance for the month are also paid late. The employer has received a late filing notice from HMRC and asks what penalties can follow. Which statement best describes how the real time information penalty framework treats the late FPS?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No late filing penalty can arise on these facts, because a late filing penalty can only be charged where PAYE tax and National Insurance remain unpaid after the due date."
+    },
+    {
+      "key": "B",
+      "text": "A penalty of 100 pounds is charged for each of the six employees, automatically, for every month or part month that the FPS is late."
+    },
+    {
+      "key": "C",
+      "text": "A monthly penalty starting at 100 pounds for 1 to 9 employees can be charged, but not for the first failure in the tax year to report on time."
+    },
+    {
+      "key": "D",
+      "text": "The penalty is 1 per cent of the PAYE tax and National Insurance underpaid for the month, rising if the same failure is repeated in later months of the tax year."
+    },
+    {
+      "key": "E",
+      "text": "The employer has 30 days from the payment date to send the FPS before any penalty can be charged."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Under the real time information rules an employer must send a full payment submission on or before each payday, and HMRC can charge a late filing penalty if an FPS is late or the expected number of FPSs is not sent. The monthly penalty is scaled to the number of employees: 100 pounds for 1 to 9 employees, 200 pounds for 10 to 49, 300 pounds for 50 to 249 and 400 pounds for 250 or more. It is charged per PAYE scheme per tax month and HMRC sends penalty notices quarterly, which can be appealed on the ground of reasonable excuse. No penalty is charged where all reported payments are within 3 days of payday, for a new employer's first FPS sent within 30 days of paying an employee, or for the first failure in the tax year to send a report on time. With six employees the employer is in the 100 pounds band, so option C is correct. Option A is wrong because the filing penalty does not depend on PAYE remaining unpaid; the late payment of the tax attracts interest and separate late payment penalties, which is a different regime. Option B is wrong because the 100 pounds is per scheme per month, not per employee, and penalties are not automatic. Option D is wrong because the filing penalty is a fixed sum set by headcount, not 1 per cent of the tax underpaid; a percentage-based charge relates to the separate late payment penalties regime. Option E is wrong because the FPS was due on or before payday; the 30-day allowance applies only to a new employer's first FPS, and the 3-day concession does not cover wages paid two weeks late.",
+  "whyWrong": {
+    "A": "A late filing penalty under the real time information framework is charged for a late or missing FPS whether or not any PAYE tax or National Insurance remains unpaid; payment of the tax due is a separate obligation under a separate penalties regime.",
+    "B": "The penalty is charged per PAYE scheme per tax month and scaled to the number of employees, from 100 pounds for 1 to 9 employees to 400 pounds for 250 or more; it is not 100 pounds per employee and it is not automatic, because penalty notices are issued quarterly and can be appealed.",
+    "D": "A late filing penalty for a late FPS is a fixed monthly sum set by the number of employees, not a percentage of the tax underpaid; percentage-based charges belong to the separate late payment penalties regime.",
+    "E": "An FPS must be sent on or before the employees' payday; the only 30-day allowance is for a new employer's first FPS, and the concession for reporting late does not extend to payments made two weeks after payday."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, What happens if you do not report payroll information on time (late filing penalties: headcount bands 100 to 400 pounds per month; no penalty for first failure in the tax year, payments within 3 days of payday, or a new employer's first FPS within 30 days; quarterly notices and appeals)",
+      "url": "https://www.gov.uk/guidance/what-happens-if-you-dont-report-payroll-information-on-time"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Running payroll: Reporting to HMRC: FPS (send the FPS on or before your employees' payday)",
+      "url": "https://www.gov.uk/running-payroll/reporting-to-hmrc"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — business taxation and PAYE: real time information reporting and late filing penalties for a late FPS (2026/27)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-58",
+  "createdAt": "2026-12-11T10:00:00.000Z"
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0015",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "consumer-contracts"
+  ],
+  "stem": "A woman buys a new electric hob from a retailer for 899 pounds for use in her own home. Before the contract is made the retailer shows her the hob on its website and she does not inspect it in person. The instruction booklet says the hob must be installed by a qualified electrician. A qualified electrician installs it exactly as the manufacturer's instructions direct. When first used, the hob's casing becomes live and gives her a severe electric shock. She telephones the retailer the next day saying she rejects the hob and wants her money back. The contract also contains a term stating that the retailer has no responsibility for the safety or quality of any goods once they have been delivered. Which statement best describes her position under the Consumer Rights Act 2015?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She can reject the hob for breach of the satisfactory quality term, and the exclusion term is ineffective."
+    },
+    {
+      "key": "B",
+      "text": "The retailer is not liable, because the electrician who installed the hob was never the retailer's agent."
+    },
+    {
+      "key": "C",
+      "text": "The retailer is liable, but her only remedy is damages for the cost of making the hob reasonably safe."
+    },
+    {
+      "key": "D",
+      "text": "The exclusion term is unfair under section 62, so her remedy is a reduction in the price she paid."
+    },
+    {
+      "key": "E",
+      "text": "She must let the retailer repair or replace the hob before she can reject it for this fault."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The buyer is a consumer under section 2(3) of the Consumer Rights Act 2015 and the retailer is a trader under section 2(2), so Part 1 applies (section 1). Section 9(1) treats the contract as including a term that the goods are of satisfactory quality, and section 9(3) makes safety an aspect of quality. A hob whose casing becomes live when correctly installed and used is not safe, so it fails that term; the section 9(4) exclusions do not apply, because nothing was drawn to the buyer's attention, the fault would not have been revealed by any examination, and there was no sale by sample. Under section 19(3)(a) breach of the section 9 term gives the short-term right to reject under section 20, which she exercised by a clear indication the next day, well inside the 30 days allowed by section 22(3). The trader's exclusion term cannot save it: section 31(1)(a) and (2)(a) provide that a term excluding or restricting liability under section 9, or a remedy for it, is not binding on the consumer. Option A states that result. The closest distractor is option C, which is right that liability exists but wrong on remedy.",
+  "whyWrong": {
+    "B": "Whether the electrician was the retailer's agent is irrelevant. Section 9 judges the goods by the standard a reasonable person would consider satisfactory, and the section 9(4) exclusions are not made out, so a competent installation cannot transfer the retailer's liability for unsafe goods to the installer.",
+    "C": "Damages are an additional remedy open to a consumer under section 19(9) and (11)(a), not an exclusive one. Section 19(3)(a) and (c) give the short-term right to reject and the right to a price reduction as of right, so her remedy is not limited to the cost of repairs.",
+    "D": "The exclusion is not tested only for fairness under section 62. Section 31(1)(a) and (2)(a) make it not binding to the extent that it excludes liability under section 9 or restricts the remedy, so the term fails as a matter of law, and the buyer can claim a refund rather than a mere reduction.",
+    "E": "Section 19(3) makes the short-term right to reject available immediately on breach of the section 9 term. Repair or replacement under section 23 is a separate right the consumer may choose, and the sequence suggested here governs only the final right to reject and price reduction under section 24(5)."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, s 9",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/9"
+    },
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, s 19",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19"
+    },
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, s 20",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/20"
+    },
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, s 22",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22"
+    },
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, s 31",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/31"
+    },
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, s 62",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/62"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract — consumer contracts and the Consumer Rights Act 2015: satisfactory quality (s 9), the short-term right to reject (ss 19 to 22) and the prohibition on excluding liability for the statutory rights (s 31)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-54",
+  "createdAt": "2026-12-11T16:50:00.000Z"
+}

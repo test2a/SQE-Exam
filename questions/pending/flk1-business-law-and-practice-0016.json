@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0016",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "Elin is the sole director and an employee of a trading company. In 2026/27 she is paid a salary of 45,000 pounds and receives dividends of 25,000 pounds from the company. She has no other income, makes no pension contributions and no Gift Aid donations, and her adjusted net income is well below 100,000 pounds. She asks for her income tax liability for the year, leaving national insurance out of account. Which figure is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "15,423.50 pounds, because the dividend upper rate applies to the whole of the dividends once the salary has used up the personal allowance."
+    },
+    {
+      "key": "B",
+      "text": "13,927.26 pounds, because the salary fills part of the basic band and the dividends above the 500 pound allowance are split between the dividend basic rate and the dividend upper rate."
+    },
+    {
+      "key": "C",
+      "text": "11,486 pounds, because all of the income is taxed at 20 per cent after the personal allowance, dividends being treated as ordinary income."
+    },
+    {
+      "key": "D",
+      "text": "12,061.25 pounds, because the salary is taxed at the basic rate and every pound of dividend is charged at the 10.75 per cent dividend basic rate."
+    },
+    {
+      "key": "E",
+      "text": "17,976.75 pounds, because the dividends are taxed before the salary and Class 1 national insurance is added to the income tax."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The salary is taxed first. Taxable salary is 45,000 minus the 12,570 pound personal allowance, which is 32,430 pounds, all within the basic rate band that runs from 12,570 to 50,270 pounds. Income tax on the salary is 32,430 times 20 per cent, which is 6,486 pounds. That leaves 50,270 minus 45,000, which is 5,270 pounds of the basic band unused above the salary. Dividends are taxed as the top slice, after the dividend allowance of 500 pounds, leaving 24,500 pounds chargeable. The first 5,270 pounds of that fills the unused basic band at the dividend basic rate of 10.75 per cent, which is 566.53 pounds. The remaining 19,230 pounds falls into the higher band at 35.75 per cent, which is 6,874.73 pounds. Dividend tax is 7,441.26 pounds, and 6,486 plus 7,441.26 is 13,927.26 pounds. Option A is the closest distractor because it uses the correct rates but charges every pound of dividend at the upper rate: 25,000 times 35.75 per cent is 8,937.50 pounds, and 6,486 plus 8,937.50 is 15,423.50 pounds. Option C taxes all the income at 20 per cent after the allowance, giving 57,430 pounds at 20 per cent, which is 11,486 pounds. Option D charges only the basic dividend rate throughout, giving 6,486 plus 2,687.50 pounds of dividend tax, which is 9,173.50 pounds, and its stated 12,061.25 pounds results from ignoring the higher rate on 19,230 pounds of dividends. Option E adds Class 1 at 8 per cent on earnings between 12,570 and 50,270 pounds, which is 32,430 pounds at 8 per cent or 2,594.40 pounds, and also taxes the dividends first, producing 17,976.75 pounds.",
+  "whyWrong": {
+    "A": "The dividends are not all charged at the upper rate: 5,270 pounds of the dividend income still falls within the basic rate band that the salary has not used, and is taxed at 10.75 per cent.",
+    "C": "Dividends are taxed at the dividend rates and not as ordinary income at 20 per cent, and only the dividend income above 500 pounds is chargeable.",
+    "D": "Only 5,270 pounds of dividend income falls within the basic band; the remaining 19,230 pounds is charged at 35.75 per cent, so 12,061.25 pounds understates the liability.",
+    "E": "National insurance is excluded by the question, and dividends are always taxed after non-dividend income as the top slice."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and Personal Allowances (2026/27: personal allowance 12,570; basic band to 50,270 at 20%)",
+      "url": "https://www.gov.uk/income-tax-rates"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Tax on dividends (2026/27: allowance 500; rates 10.75%, 35.75% and 39.35%)",
+      "url": "https://www.gov.uk/tax-on-dividends"
+    },
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 13 and s 13A (dividend rates and allowance)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/13"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — business taxation: income tax on salary and dividends (2026/27)",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-56",
+  "createdAt": "2026-12-11T12:30:00.000Z"
+}

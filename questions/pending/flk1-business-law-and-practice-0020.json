@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0020",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "A client disposed of her entire holding in a trading company in November 2026 and made a chargeable gain of 30,000 pounds. Her taxable income for 2026/27, after the personal allowance and all reliefs, is 20,000 pounds, so she pays income tax at the basic rate. She has no allowable losses and has made no other disposals in the year, so her annual exempt amount for 2026/27 is unused. She does not have any relief that reduces the rate on the gain and asks how much capital gains tax she must pay for 2026/27. Which figure is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "4,860 pounds, because the whole chargeable gain falls within her unused basic rate band."
+    },
+    {
+      "key": "B",
+      "text": "5,418 pounds, because part of the gain is set against her unused basic rate band and the rest is taxed at the higher rate."
+    },
+    {
+      "key": "C",
+      "text": "6,462 pounds, because the annual exempt amount is not available once taxable income exceeds the personal allowance."
+    },
+    {
+      "key": "D",
+      "text": "6,480 pounds, because the annual exempt amount reduces the gain and the whole of the remainder is taxed at the higher rate."
+    },
+    {
+      "key": "E",
+      "text": "7,200 pounds, because the annual exempt amount is set against her income rather than against the gain."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "For 2026/27 the annual exempt amount is 3,000 pounds, so the client's chargeable gain of 30,000 pounds less 3,000 pounds is 27,000 pounds. A basic rate taxpayer pays 18 per cent on gains that fall within the unused part of the basic rate band of 37,700 pounds and 24 per cent on the rest. Her taxable income is 20,000 pounds, so 37,700 minus 20,000, which is 17,700 pounds of the band is free: 17,700 times 18 per cent is 3,186 pounds. The remaining 27,000 minus 17,700, which is 9,300 pounds, is charged at 24 per cent, which is 2,232 pounds. The tax is 3,186 plus 2,232, which is 5,418 pounds, so B is right. Option A is the closest distractor, because 18 per cent is the correct starting rate but only 17,700 pounds of gain fits inside the band.",
+  "whyWrong": {
+    "A": "This charges 18 per cent on the whole 27,000 pounds after the annual exempt amount, giving 4,860 pounds, but only 17,700 pounds of gain fits within the unused basic rate band and the other 9,300 pounds is charged at 24 per cent.",
+    "C": "The annual exempt amount of 3,000 pounds is available whatever the level of income, so 30,000 pounds taxed in full gives 17,700 at 18 per cent, which is 3,186 pounds, plus 12,300 at 24 per cent, which is 2,952 pounds, a total of 6,462 pounds.",
+    "D": "This taxes the whole 27,000 pounds at 24 per cent, giving 6,480 pounds, and overlooks that 17,700 pounds of the gain is still within the unused basic rate band at 18 per cent.",
+    "E": "This taxes the full 30,000 pound gain at 24 per cent, giving 7,200 pounds, so it both ignores the 3,000 pound annual exempt amount and overlooks that 17,700 pounds of the gain is within the unused basic rate band at 18 per cent."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Capital Gains Tax rates (18 per cent within the basic rate band and 24 per cent above, for gains from 6 April 2026; basic rate band for 2026/27 is 37,700)",
+      "url": "https://www.gov.uk/capital-gains-tax/rates"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Capital Gains Tax allowances (annual exempt amount 3,000 for 2026/27)",
+      "url": "https://www.gov.uk/capital-gains-tax/allowances"
+    },
+    {
+      "type": "statute",
+      "cite": "Taxation of Chargeable Gains Act 1992, s 1H and s 3 (rates of capital gains tax and annual exempt amount)",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/12/section/1H"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — business taxation: capital gains tax rates, the annual exempt amount and the basic rate band",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-57",
+  "createdAt": "2026-12-11T13:20:00.000Z"
+}

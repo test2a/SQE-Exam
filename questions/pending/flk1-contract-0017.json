@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "id": "flk1-contract-0017",
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "remedies-equitable-and-restituion"
+  ],
+  "stem": "A manufacturer agrees in writing to sell a single site with a purpose-built factory to a buyer for two million pounds, completion to take place eight weeks after the contract. The site is unique: it is the only freehold site in the town zoned for the buyer's process and suitable for its custom plant, and no comparable premises are available to let or buy. The buyer has already spent 200,000 pounds on bespoke machinery and planning work that will be wasted if it does not complete. The manufacturer then refuses to complete, because it has received a higher offer, and the buyer's retail business is already earning healthy profits at its existing premises. The manufacturer remains the registered owner and can transfer the site without any third party's consent. Which remedy should the buyer be advised to seek?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Specific performance, because damages would not give the buyer what it bargained for."
+    },
+    {
+      "key": "B",
+      "text": "Rescission, which will set aside the contract and restore the 200,000 pounds that the buyer spent."
+    },
+    {
+      "key": "C",
+      "text": "Restitution of the 200,000 pounds, because the consideration for that payment has totally failed."
+    },
+    {
+      "key": "D",
+      "text": "Specific performance, because the court must enforce a written contract for the sale of land."
+    },
+    {
+      "key": "E",
+      "text": "Damages for wasted expenditure, plus an account of profit on the manufacturer's higher sale."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Specific performance is a discretionary remedy available in equity because the common law remedy of damages is inadequate. In Co-operative Insurance Society Ltd v Argyll Stores (Holdings) Ltd [1998] AC 1 Lord Hoffmann explained that the power was part of the Chancery jurisdiction to do justice where the remedies available at common law were inadequate, and that as a general principle specific performance will not be ordered where damages are an adequate remedy. Land is the paradigm case, because no substitute can be bought with damages, and the equitable remedy has always been available for contracts for the sale of land. Here the site is unique, the manufacturer still owns it legally and can convey it without a third party's consent, and the buyer's wasted expenditure and custom plant show that an award of money would not give it what it bargained for, so the remedy would not be oppressive or require supervision. Option A follows. The closest distractor is option D: the principle that land attracts specific performance is exactly why the absurdity in D is wrong, because D treats a discretionary and conditional remedy as automatic.",
+  "whyWrong": {
+    "B": "Rescission undoes a transaction, typically for misrepresentation, mistake, duress or undue influence, and is not a remedy for a defendant's refusal to perform. Equity would also refuse rescission where the buyer has spent 200,000 pounds and the parties cannot be restored to their original positions.",
+    "C": "The 200,000 pounds was spent on the buyer's own machinery and planning, not paid to the manufacturer, so no payment under the contract has failed. Even a buyer's part payment of the price is normally recoverable under Dies v British and International Mining and Finance Corporation Ltd [1939] 1 KB 724, but that is a fallback, not the remedy for getting the site.",
+    "D": "The conclusion that specific performance is available for land does not mean the court must enforce every written contract for land. The remedy is discretionary, and the court weighs the inadequacy of damages, supervision, oppression and the conduct of the parties before granting it.",
+    "E": "Damages for wasted expenditure can be claimed, but an account of profits is a restitutionary remedy for a fiduciary or other wrong such as breach of fiduciary duty, not for simple breach of contract. The manufacturer's gain on its higher sale belongs to it, although its resale may support an order for specific performance."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Co-operative Insurance Society Ltd v Argyll Stores (Holdings) Ltd [1998] AC 1",
+      "url": "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd970521/coop01.htm"
+    },
+    {
+      "type": "case",
+      "cite": "Dies v British and International Mining and Finance Corporation Ltd [1939] 1 KB 724",
+      "url": "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd980226/stocz02.htm"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract — remedies: specific performance, the requirement that damages be inadequate, and basic principles of restitution on termination (Argyll Stores; Dies v British and International Mining)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-54",
+  "createdAt": "2026-12-11T16:50:00.000Z"
+}

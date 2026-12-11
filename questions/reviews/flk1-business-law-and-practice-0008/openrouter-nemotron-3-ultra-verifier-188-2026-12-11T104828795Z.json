@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0008",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-188",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "s33 CA 2006: constitution binds company and members as if covenants to observe. Employee became member on registration of transfer, so bound by and entitled to enforce articles. Answer C correct. Closest distractor B claims only subscribers bound, but s33 applies to all members.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/33"
+  ],
+  "checkedAt": "2026-12-11T10:48:28.796Z"
+}

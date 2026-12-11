@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0019",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "A client runs a joinery business as a sole trader, making only standard-rated supplies. On 15 October 2026 her taxable turnover for the previous twelve months first went over the VAT registration threshold. She had not registered before that date and does not expect an exception to be granted. She is uncertain what she must do and what VAT she must charge, and asks you about a standard-rated supply of 6,000 pounds, net of VAT, that she made on 20 December 2026. Which statement of her position is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She need not register, because registration is required only once a full year's turnover reaches the threshold, and she charges no VAT on the December supply."
+    },
+    {
+      "key": "B",
+      "text": "She must register by 30 November 2026, effective from 1 December 2026, and charges output tax of 1,000 pounds, being 6,000 pounds treated as though it already included VAT."
+    },
+    {
+      "key": "C",
+      "text": "She must register by 30 November 2026, effective from 1 December 2026, and accounts for input tax of 1,200 pounds on the December supply."
+    },
+    {
+      "key": "D",
+      "text": "She must register by 30 November 2026, effective from 1 December 2026, and charges output tax of 1,200 pounds, being 20 per cent on the 6,000 pounds."
+    },
+    {
+      "key": "E",
+      "text": "She must register by 14 November 2026, effective from 15 October 2026, and charges output tax of 1,200 pounds on the December supply."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "For 2026/27 a business must register for VAT where its taxable turnover for the last twelve months goes over 90,000 pounds. The client has to register within 30 days of the end of the month in which she went over the threshold, so by 30 November 2026, and her effective date of registration is the first day of the second month after that month, 1 December 2026 (Value Added Tax Act 1994 s 3 and Schedule 1). The December supply is therefore made in a taxable person's business. Output tax on a standard-rated supply is charged at the standard rate of 20 per cent: 6,000 pounds times 20 per cent is 1,200 pounds, so D is right. Option C is the closest distractor, because the same 1,200 pounds appears but on the wrong side of the account: input tax is what the client is charged on her own purchases, not what she charges her customers.",
+  "whyWrong": {
+    "A": "The test is taxable turnover over any twelve months, not a completed year, and once over the threshold the client had to register and to charge VAT on supplies from her effective date of 1 December 2026.",
+    "B": "1,000 pounds is arrived at by dividing 6,000 pounds by 1.2 and taking the difference, which treats the 6,000 pounds as VAT-inclusive; the stem states the supply is net of VAT, so the VAT is 20 per cent of 6,000 pounds, which is 1,200 pounds.",
+    "C": "1,200 pounds is the correct amount but it is output tax the client charges her customer, not input tax; input tax is VAT charged to her on business purchases.",
+    "E": "The 30 days runs from the end of the month in which the threshold was exceeded, so until 30 November 2026, and the effective date is 1 December 2026, not the date of the crossing."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Register for VAT: when to register (taxable turnover over 90,000 in the last twelve months; registration within 30 days of the end of that month; effective date the first day of the second month after)",
+      "url": "https://www.gov.uk/vat-registration"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, VAT rates (standard rate 20 per cent for 2026/27)",
+      "url": "https://www.gov.uk/vat-rates"
+    },
+    {
+      "type": "statute",
+      "cite": "Value Added Tax Act 1994, s 2 and s 3 (charge to VAT and registration)",
+      "url": "https://www.legislation.gov.uk/ukpga/1994/23/section/3"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — business taxation: VAT registration, the standard rate and output tax",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-57",
+  "createdAt": "2026-12-11T13:15:00.000Z"
+}

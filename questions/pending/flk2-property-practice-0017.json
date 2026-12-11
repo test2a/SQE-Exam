@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0017",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "pre-completion"
+  ],
+  "stem": "Your firm acts for the buyer of an unregistered freehold house in England. Contracts were exchanged last month on the Standard Conditions of Sale (Fifth Edition, 2018 Revision) without amendment, and completion is due next Friday. The buyer's lender has confirmed that its mortgage funds will be released on the morning of completion. You receive a letter from an adjoining owner raising a claim: a right of way over the buyer's driveway which she says has been used for many years, even though nothing appears in the title documents. The seller's solicitors say the matter is for the seller to defend and the buyer should not delay. What is the most appropriate pre-completion step for the buyer's solicitor to take?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Register the contract by a search for the contract against the seller's name in the Land Charges Register before completion date."
+    },
+    {
+      "key": "B",
+      "text": "Advise the buyer that the property is at the seller's risk until completion, so the adjoining owner has no claim against the buyer."
+    },
+    {
+      "key": "C",
+      "text": "Postpone completion date by giving the seller a notice to complete and waiting ten clear working days before moving to complete."
+    },
+    {
+      "key": "D",
+      "text": "Ask the lender to pay the buyer's mortgage advance directly to the seller, because a letter from the buyer is enough authority to release the funds."
+    },
+    {
+      "key": "E",
+      "text": "Ask the seller to confirm in writing that the buyer may deduct the mortgage advance from the purchase price, so the balance falls due."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Condition 5.1.1 of the Standard Conditions of Sale (Fifth Edition, 2018 Revision) puts the property at the buyer's risk from the date of the contract, so option B states the reverse of the rule. An estate contract is a Class C(iv) land charge under section 2(4) of the Land Charges Act 1972, and by section 4(6) it is void against a purchaser for money or money's worth of a legal estate unless it is registered in the appropriate register before the completion of the purchase. Section 198(1) of the Law of Property Act 1925 then makes registration actual notice to all persons and for all purposes connected with the land. Because this title is unregistered, the buyer's solicitor protects the contract by searching against the seller's name in the Land Charges Register before completion, which is what option A describes. Condition 6.1.1 makes completion due twenty working days after the date of the contract and time is not of the essence, yet a purchase completed without the protection in place takes the property still vulnerable, so protecting the contract is the step that must be taken. The adjoining owner's claimed right of way is not answered by a promise that the seller will defend the matter.",
+  "whyWrong": {
+    "B": "Condition 5.1.1 of the Standard Conditions of Sale (Fifth Edition, 2018 Revision) places the property at the buyer's risk from the date of the contract, not at the seller's. Ownership of the dispute is not the same as risk, and the buyer who ignores the claim may find the property bound by it.",
+    "C": "Condition 6.8.1 allows a party who is ready, able and willing to complete to serve a notice to complete after the time applicable under condition 6.1.2 on completion date, and condition 6.8.2 gives the other party ten working days from the notice. The buyer is not yet ready because the contract is unprotected, so a notice to complete is not the step to take.",
+    "D": "The standard conveyancing practice is for the lender's mortgage advance to be sent to the buyer's solicitor, who holds it and accounts for it on completion. What the lender requires is a matter of its mortgage instructions, and a buyer's letter does not displace those instructions.",
+    "E": "Deduction of the advance from the purchase price is not a pre-completion step known to the Standard Conditions of Sale. If the seller allows the buyer to retain part of the price, that has to be agreed in the contract by a special condition, and it does not protect the estate contract."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "Standard Conditions of Sale (Fifth Edition, 2018 Revision), conditions 5.1.1 (property at buyer's risk from the date of the contract) and 6.1.1 (completion date and time not of the essence), 6.8.1 and 6.8.2 (notice to complete)",
+      "url": "https://tls-sc104-prd-glo-fde-01-duatf0eka4hpcxe6.a03.azurefd.net/-/media/files/topics/property/specimen-standard-conditions-of-sale-residential-property-2018.pdf?rev=36b3e84aea024ecbbfedefc01ec9d129&hash=0C2390831E8BF689D8BD9FB43C9643BC"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 198(1) (registration of land charges as actual notice to all persons and for all purposes connected with the land)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/198"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Charges Act 1972, s 2(4) Class C(iv) (estate contracts) and s 4 (the register of land charges)",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Property Law and Practice — pre-completion steps: protection of an estate contract in unregistered land and timing to completion under the Standard Conditions of Sale",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-55",
+  "createdAt": "2026-12-11T00:00:00.000Z"
+}

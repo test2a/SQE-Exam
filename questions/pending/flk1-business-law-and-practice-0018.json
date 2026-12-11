@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0018",
+  "revision": 2,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "An employee is paid a salary of 60,000 pounds in 2026/27, paid in equal monthly instalments, by her employer, a trading company. She has no other income, makes no pension contributions and no Gift Aid donations, and her adjusted net income is well below 100,000 pounds. She is not a director. The primary threshold of 242 pounds a week and the upper earnings limit of 967 pounds a week apply to her Class 1 contributions. She asks what her income tax and her employee Class 1 national insurance come to for the year, with employer contributions left out of account. Which figure is right, treating each month as four and a third weeks?",
+  "options": [
+    {
+      "key": "A",
+      "text": "12,696.32 pounds, because income tax of 9,486 pounds is due on the salary less the personal allowance and Class 1 is 8 per cent between the weekly limits and 2 per cent above the upper earnings limit."
+    },
+    {
+      "key": "B",
+      "text": "13,280.40 pounds, because Class 1 is charged at 8 per cent on every pound of salary above the personal allowance, with no fall to 2 per cent above the upper earnings limit."
+    },
+    {
+      "key": "C",
+      "text": "12,274.80 pounds, because the personal allowance is deducted from the salary before Class 1 is calculated as well as before income tax."
+    },
+    {
+      "key": "D",
+      "text": "14,642.32 pounds, because income above 50,270 pounds is charged at the 40 per cent higher rate as well as the basic rate being charged below it."
+    },
+    {
+      "key": "E",
+      "text": "13,279.28 pounds, because Class 1 is charged at 8 per cent on the salary above the primary threshold, without reference to the personal allowance or the upper earnings limit."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Income tax: taxable pay is 60,000 minus the 12,570 pound personal allowance, which is 47,430 pounds, and the whole of that falls within the basic rate band that runs to 50,270 pounds, so tax is 47,430 times 20 per cent, which is 9,486 pounds. Class 1 is calculated week by week. The primary threshold of 242 pounds a week and the upper earnings limit of 967 pounds a week give annual equivalents of 12,584 pounds and 50,284 pounds. Category A contributions are 8 per cent between those limits and 2 per cent above. The band between the limits is 37,700 pounds, and 8 per cent of that is 3,016 pounds. The salary above the upper limit is 60,000 minus 50,284, which is 9,716 pounds, and 2 per cent of that is 194.32 pounds. Class 1 is 3,210.32 pounds, and 9,486 plus 3,210.32 is 12,696.32 pounds. Option B is the closest distractor: it applies 8 per cent to the whole 47,430 pounds above the allowance instead of using the primary threshold and the 2 per cent step, which gives 3,794.40 pounds of Class 1 and 13,280.40 pounds in total. Option C deducts the allowance from the salary twice, leaving 22,290 pounds on which 8 per cent is charged, so the total is 12,274.80 pounds. Option D applies the 40 per cent rate to income above 50,270 pounds, giving 6,054 pounds of income tax instead of 9,486 pounds, and the total is 14,642.32 pounds. Option E charges 8 per cent from the primary threshold to the top of the salary without the 2 per cent step, giving 13,279.28 pounds.",
+  "whyWrong": {
+    "B": "Class 1 falls to 2 per cent above the upper earnings limit and runs from the primary threshold rather than from the personal allowance, so charging 8 per cent on this amount overstates the contribution.",
+    "C": "The personal allowance belongs to income tax only; Class 1 starts at the primary threshold, so deducting the allowance twice understates the contribution.",
+    "D": "Taxable pay of 47,430 pounds is within the basic rate band, which reaches 50,270 pounds, so the higher rate does not apply on these facts.",
+    "E": "Class 1 runs from the primary threshold and stops attracting the 8 per cent rate at the upper earnings limit, so the figures and the explanation are both wrong."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and Personal Allowances, current year 2026/27 (personal allowance 12,570; basic rate 20 per cent to 50,270)",
+      "url": "https://www.gov.uk/income-tax-rates"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, National Insurance rates and categories (employee Class 1 primary contributions)",
+      "url": "https://www.gov.uk/national-insurance-rates-letters"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, National Insurance rates and categories (2026/27 category A: 8% from 242 to 967 a week, 2% above 967)",
+      "url": "https://www.gov.uk/national-insurance-rates-letters"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — business taxation: income tax and employee Class 1 national insurance (2026/27)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-57",
+  "createdAt": "2026-12-11T13:10:00.000Z"
+}

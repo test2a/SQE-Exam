@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0021",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "Nadia is the sole director and only shareholder of a design studio company, which has sufficient distributable profits either way. For 2026/27 she will take either a gross salary of 30,000 pounds, paid through the payroll in the normal way, or dividends of 30,000 pounds. She has no other income, makes no pension contributions or Gift Aid donations, and her adjusted net income is well below 100,000 pounds. She asks about income tax only, leaving national insurance and the company's own corporation tax out of account. Which statement is correct?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The salary is the cheaper route, because dividends above the allowance are taxed at the 35.75 per cent upper dividend rate for 2026/27."
+    },
+    {
+      "key": "B",
+      "text": "The dividends carry tax of 3,225 pounds, because every pound of dividend is charged at the 10.75 per cent dividend basic rate for 2026/27."
+    },
+    {
+      "key": "C",
+      "text": "The salary carries tax of 6,000 pounds, because tax is charged on the whole 30,000 pounds at the basic rate of 20 per cent for 2026/27."
+    },
+    {
+      "key": "D",
+      "text": "The two routes cost the same income tax, because both salary and dividends are taxed at 20 per cent in the basic rate band for 2026/27."
+    },
+    {
+      "key": "E",
+      "text": "The dividends carry tax of 3,171.25 pounds against 3,486 pounds on the salary, so the dividend route saves 314.75 pounds."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "For 2026/27 the personal allowance is 12,570 pounds and the basic rate band runs to 50,270 pounds at 20 per cent, while dividends are charged as the top slice after a dividend allowance of 500 pounds, at 10.75 per cent within the basic band. On the salary route, taxable pay is 30,000 minus 12,570, which is 17,430 pounds, all within the basic band, so the tax is 17,430 at 20 per cent, which is 3,486 pounds; option C's figure of 6,000 pounds taxes the whole 30,000 pounds and ignores the personal allowance. On the dividend route, the 500 pound allowance leaves 29,500 pounds chargeable; total income of 30,000 pounds is below 50,270 pounds, so all of it is within the basic band at 10.75 per cent, which is 3,171.25 pounds. The dividend route is cheaper by 3,486 minus 3,171.25, which is 314.75 pounds. Option B charges the 500 pound allowance as well: 30,000 at 10.75 per cent is 3,225 pounds. Option A uses the upper dividend rate, which would give 29,500 at 35.75 per cent, or 10,546.25 pounds, but that rate applies only to dividends falling above the higher rate threshold. Option D taxes the dividends at 20 per cent, which would give 29,500 at 20 per cent, or 5,900 pounds, but dividends carry the separate 10.75 per cent dividend basic rate in the basic band. This comparison is income tax only: the salary would also bear employee and employer Class 1 national insurance, which dividends do not, and the company's corporation tax position may differ, so the cash advantage of dividends is wider than the 314.75 pounds shown here.",
+  "whyWrong": {
+    "A": "The upper dividend rate of 35.75 per cent for 2026/27 applies only to dividends falling above the higher rate threshold; total income of 30,000 pounds keeps Nadia within the basic rate band, so the dividend basic rate of 10.75 per cent applies to the 29,500 pounds above the allowance.",
+    "B": "The first 500 pounds of dividend income falls within the dividend allowance and is taxed at nil, so the chargeable amount is 29,500 pounds, giving 3,171.25 pounds, not 30,000 pounds at 10.75 per cent, which is 3,225 pounds.",
+    "C": "The personal allowance of 12,570 pounds for 2026/27 reduces the salary to taxable pay of 17,430 pounds, so the tax at 20 per cent is 3,486 pounds.",
+    "D": "Dividends are charged at the separate dividend rates, not at 20 per cent: 29,500 pounds at 10.75 per cent is 3,171.25 pounds rather than 5,900 pounds. Even on a single-rate assumption the routes would not cost the same, because the 500 pound dividend allowance is smaller than the 12,570 pound personal allowance."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and Personal Allowances (current tax year 6 April 2026 to 5 April 2027: personal allowance 12,570 pounds, tapering above 100,000 pounds; basic rate 20 per cent to 50,270 pounds; higher 40 per cent to 125,140 pounds; additional 45 per cent)",
+      "url": "https://www.gov.uk/income-tax-rates"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Tax on dividends (rates from 6 April 2026 to 5 April 2027: dividend allowance 500 pounds; basic rate 10.75 per cent, higher rate 35.75 per cent, additional rate 39.35 per cent)",
+      "url": "https://www.gov.uk/tax-on-dividends"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — business taxation: income tax on salary and dividends, choosing the profit extraction route (2026/27)",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-58",
+  "createdAt": "2026-12-11T09:00:00.000Z"
+}

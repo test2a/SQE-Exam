@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0010",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "judiciary-and-legal-profession"
+  ],
+  "stem": "A vacancy has arisen in the office of Lord Chief Justice, and the Lord Chancellor has asked the Judicial Appointments Commission to select a person to be recommended for appointment. A client asks you to explain the process, having read that the Lord Chancellor is responsible for judicial appointments. The commission's selection panel, appointed under section 70 of the Constitutional Reform Act 2005, completes its work and selects one candidate. The Lord Chancellor tells a colleague that he will simply put whatever name he thinks best to the King, because the commission's choice is only an opinion, and that he may do so as many times as he likes if the panel keeps choosing the same person. Which statement best describes the Lord Chancellor's position at that point?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The Lord Chancellor must make a recommendation to fill the vacancy, but the selection must be accepted at some stage of the selection process."
+    },
+    {
+      "key": "B",
+      "text": "The Lord Chancellor may recommend any person he considers suitable, because judicial appointments are made on the recommendation of a Minister of the Crown."
+    },
+    {
+      "key": "C",
+      "text": "The Judicial Appointments Commission selects on merit, but the Lord Chancellor may reject or require reconsideration of the selection at every stage of the process."
+    },
+    {
+      "key": "D",
+      "text": "The King may appoint a judge directly on the address of both Houses of Parliament, without any selection by the Judicial Appointments Commission."
+    },
+    {
+      "key": "E",
+      "text": "The Judicial Appointments Commission selects the candidate, but the Lord Chancellor must accept that selection without any power to reject it."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The Constitutional Reform Act 2005 took appointments away from unchecked ministerial choice. Section 3 imposes on the Lord Chancellor a duty to uphold the continued independence of the judiciary and particular duties not to seek to influence judicial decisions through special access. Section 61 establishes the Judicial Appointments Commission; section 63 requires selection solely on merit and good character; section 70 requires a selection panel, on the Lord Chancellor's request, to make one selection. The Act also constrains the Lord Chancellor, because section 94C obliges him to make regulations securing that at some stage a selection must be accepted by or on behalf of the appropriate authority. Those regulations are the Judicial Appointments Regulations 2013. Regulation 8 sets three stages. At stage 1 the Lord Chancellor may accept, reject or require reconsideration. At stage 2 he may reject only a selection made after a reconsideration, and require reconsideration only of one made after a rejection. At stage 3 he must accept the selection. The commission's choice is therefore not merely an opinion, and he cannot keep passing over the same candidate indefinitely.",
+  "whyWrong": {
+    "B": "This describes the pre-2005 position and inverts the Act. Section 63 requires selection solely on merit by the Commission or a selection panel, and section 94C is designed to stop a Minister choosing whom he pleases. The Lord Chancellor cannot substitute his own preferred person for the panel's selection.",
+    "C": "The Lord Chancellor can reject or require reconsideration, but not at every stage. Regulation 8 of the Judicial Appointments Regulations 2013 allows rejection at stage 2 only where the selection followed a reconsideration, and at stage 3 requires acceptance.",
+    "D": "There is no such power to appoint a judge by address of Parliament. The Commission selects and the Lord Chancellor recommends; the appointment follows that process, and the Commission's role cannot be bypassed in the way described.",
+    "E": "The Lord Chancellor does have a power of rejection and reconsideration at stages 1 and 2. It is circumscribed rather than removed, and it is the statutory staging, not the absence of any power, that protects the independence of the process."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Constitutional Reform Act 2005, ss 61, 63, 69, 70 and 94C",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/63"
+    },
+    {
+      "type": "regulation",
+      "cite": "Judicial Appointments Regulations 2013 (S.I. 2013/2192), reg 8",
+      "url": "https://www.legislation.gov.uk/uksi/2013/2192/regulation/8"
+    },
+    {
+      "type": "statute",
+      "cite": "Constitutional Reform Act 2005, s 94C",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/94C"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Legal System of England and Wales - the judiciary: judicial appointments and the Judicial Appointments Commission under the Constitutional Reform Act 2005",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-53",
+  "createdAt": "2026-12-11T19:24:00.000Z"
+}

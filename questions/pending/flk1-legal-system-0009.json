@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0009",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "sources-of-law"
+  ],
+  "stem": "A client runs a small family business selling second-hand tools. A local authority has served him with a notice under health and safety regulations made in 2021 by the Secretary of State under powers in a 2019 Act. The notice was issued in 2024 and is said to impose a requirement that the 2019 Act does not authorise at all. There is also a long line of Court of Appeal authority, unaffected by the Act, holding that requirements of this kind are unlawful. The client adds that when the 2019 Act was being debated a minister promised the requirement would not be imposed, and the record of the debate shows that promise clearly, although nothing in the Act or the regulations deals with it. He asks which source of law governs whether the requirement binds him. Which statement of how those sources rank best describes English law?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Primary and secondary legislation have equal authority, so the Act and the regulations rank equally, and the later of them prevails."
+    },
+    {
+      "key": "B",
+      "text": "A statutory instrument that is not laid before Parliament in draft takes effect only on the date when a court first applies it."
+    },
+    {
+      "key": "C",
+      "text": "An Act prevails over the common law, and an instrument under it prevails over inconsistent common law if it is valid."
+    },
+    {
+      "key": "D",
+      "text": "The common law prevails over an Act of Parliament where the judges consider that applying the Act would produce an unjust result."
+    },
+    {
+      "key": "E",
+      "text": "An Act of Parliament prevails over any inconsistent earlier Act, while the common law prevails over any inconsistent statutory instrument."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "English law ranks its sources. An Act of Parliament comes first: British Railways Board v Pickin [1974] AC 765 held that the courts will not go behind an Act or inquire how it was obtained, the case being a challenge to an Act on the footing that Parliament had been misled when passing it. Statutory instruments come next, but they are not a free-standing law of equal standing: they exist only within the powers the parent Act confers, which is why they can be quashed in judicial review when a minister acts outside those powers. Below both sits the common law. Applied to the notice, the hierarchy cuts both ways. The 2019 Act defines what the 2021 regulations could authorise, so a requirement going beyond the Act is invalid however strong the common law authority on the point, because Pickin and the supremacy of statute prevent the courts from reading down the Act. But where a valid instrument does authorise the requirement, a Court of Appeal rule declaring such requirements unlawful cannot displace it. The minister's promise during the debate is not part of the enacted text and ranks as no source at all, so it cannot fill the gap.",
+  "whyWrong": {
+    "A": "The Act and the regulations are not of equal rank. Secondary legislation derives its authority from the parent Act, so the Act controls the instrument; a later instrument cannot override the Act that permits it to be made.",
+    "B": "That confuses commencement with judicial application. Under section 4 of the Interpretation Act 1978 an instrument comes into force on the day fixed for commencement, and judicial treatment of it afterwards is not what gives it effect.",
+    "D": "An Act is the highest source of law in the hierarchy, and the courts affirm that they have no power to refuse to apply a statute because they think it unjust. There is no common law power to disapply an Act.",
+    "E": "This reverses the ranking of the statutory instrument and the common law. Within the powers conferred by its parent Act, a statutory instrument prevails over an inconsistent common law rule; the common law prevails only where the instrument exceeds those powers."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "British Railways Board v Pickin [1974] AC 765",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1974/1.html"
+    },
+    {
+      "type": "statute",
+      "cite": "Interpretation Act 1978, s 4",
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Legal System of England and Wales - sources of law: the hierarchy of primary legislation, delegated legislation and the common law",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-53",
+  "createdAt": "2026-12-11T19:20:00.000Z"
+}

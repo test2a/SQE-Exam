@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0014",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "Marcus is a sole trader with accounts made up to 5 April. For the year to 5 April 2027 his taxable trading profit is 40,000 pounds. He has no other income, makes no pension contributions or Gift Aid donations, and claims no trading allowance because his actual expenses exceed 1,000 pounds. He asks what income tax and Class 4 national insurance he must pay for 2026/27. Which figure is right, national insurance being calculated for the year as a whole?",
+  "options": [
+    {
+      "key": "A",
+      "text": "5,486 pounds of income tax and 1,645.80 pounds of Class 4, a total of 7,131.80 pounds."
+    },
+    {
+      "key": "B",
+      "text": "5,486 pounds of income tax and 2,400 pounds of Class 4, a total of 7,886 pounds."
+    },
+    {
+      "key": "C",
+      "text": "8,000 pounds of income tax and 1,645.80 pounds of Class 4, a total of 9,645.80 pounds."
+    },
+    {
+      "key": "D",
+      "text": "5,486 pounds of income tax, 1,645.80 pounds of Class 4 and 189.80 pounds of Class 2, a total of 7,321.60 pounds."
+    },
+    {
+      "key": "E",
+      "text": "5,486 pounds of income tax and 548.60 pounds of Class 4, a total of 6,034.60 pounds, because Class 4 starts at the higher rate."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Income tax for 2026/27: the personal allowance is 12,570 pounds, so taxable income is 40,000 minus 12,570, which is 27,430 pounds. That falls wholly within the basic rate band, which runs to 50,270 pounds, so it is taxed at 20 per cent: 27,430 times 20 per cent is 5,486 pounds. Class 4 national insurance for 2026/27 is charged at 6 per cent on profits above 12,570 pounds up to 50,270 pounds: 40,000 minus 12,570 is 27,430, and 27,430 times 6 per cent is 1,645.80 pounds. The total is 5,486 plus 1,645.80, which is 7,131.80 pounds. Option B is the closest distractor: it applies 6 per cent to the whole 40,000 pounds, which gives 2,400 pounds of Class 4, and 5,486 plus 2,400 is 7,886 pounds. Option C charges income tax at 20 per cent on the whole profit rather than on taxable income, giving 8,000 pounds, and 8,000 plus 1,645.80 is 9,645.80 pounds. Option D adds 189.80 pounds of Class 2 at 3.65 pounds a week to make 7,321.60 pounds, but Class 2 is treated as paid where profits reach 7,105 pounds. Option E applies the 2 per cent rate to the whole profit above the lower limit, giving 548.60 pounds, and 5,486 plus 548.60 is 6,034.60 pounds.",
+  "whyWrong": {
+    "B": "Class 4 is charged only on profits above the lower profits limit of 12,570 pounds, so 6 per cent applies to 27,430 pounds and not to the whole 40,000 pounds.",
+    "C": "A taxable income of 27,430 pounds falls within the basic rate band, so income tax is charged at 20 per cent and not at the higher rate.",
+    "D": "Class 2 is treated as having been paid where profits reach 7,105 pounds, so no Class 2 contribution is added; the income tax and Class 4 figures are otherwise correct.",
+    "E": "Class 4 starts above the lower profits limit of 12,570 pounds, not at the higher rate, so the charge is 1,645.80 pounds and not 548.60 pounds."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and Personal Allowances (2026/27: personal allowance 12,570; basic rate to 50,270 at 20%)",
+      "url": "https://www.gov.uk/income-tax-rates"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Self-employed National Insurance rates (Class 4: 6% between 12,570 and 50,270; Class 2 treated as paid above 7,105)",
+      "url": "https://www.gov.uk/self-employed-national-insurance-rates"
+    },
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 35",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/35"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — business taxation: income tax and Class 4 national insurance for a sole trader (2026/27)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-56",
+  "createdAt": "2026-12-11T12:30:00.000Z"
+}
