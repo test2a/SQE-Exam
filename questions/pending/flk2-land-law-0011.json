@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-land-law-0011",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "land-law",
   "topics": [
@@ -31,9 +31,9 @@
     }
   ],
   "answer": "A",
-  "reasoning": "Section 29(1) of the Land Registration Act 2002 postpones to a registrable disposition for valuable consideration any interest whose priority is not protected at the time of registration, and section 29(2)(a)(ii) treats an interest as protected if it falls within any paragraph of Schedule 3. Paragraph 1 of Schedule 3 covers a leasehold estate granted for a term not exceeding seven years from the date of the grant, except a lease whose grant falls within section 4(1)(d), (e) or (f) and a lease whose grant constitutes a registrable disposition. This grant is five years at a market rent with no premium, so it falls outside the section 4(1)(d) and (e) exceptions, which concern terms of more than seven years, and a term of five years is not a registrable disposition under section 4(1)(c)(i). It therefore falls squarely within paragraph 1 and overrides the transfer. Paragraph 2 is not the operative provision: although the tenant is also in actual occupation, paragraph 1 protects the short lease whether or not the buyer inspected or knew of it.",
+  "reasoning": "Section 29(1) of the Land Registration Act 2002 postpones to a registrable disposition for valuable consideration any interest whose priority is not protected at the time of registration, and section 29(2)(a)(ii) treats an interest as protected if it falls within any paragraph of Schedule 3. Paragraph 1 of Schedule 3 covers a leasehold estate granted for a term not exceeding seven years from the date of the grant, except a lease whose grant falls within section 4(1)(d), (e) or (f) and a lease whose grant is a registrable disposition. This grant is five years at a market rent with no premium. The section 4(1)(d) and (e) exceptions do not apply to it: they concern a grant in which possession is deferred beyond three months and a grant in pursuance of the right to buy out of an unregistered estate, not the length of the term. The grant is also not a registrable disposition, because section 27(2)(b) requires registration of the grant of a term of years absolute out of a registered estate only where the term exceeds seven years, takes effect in possession more than three months after the grant, is discontinuous, or arises under the right to buy. A five-year term therefore falls squarely within paragraph 1 of Schedule 3 and overrides the transfer. Paragraph 2 is not the operative provision: although the tenant is also in actual occupation, paragraph 1 protects the short lease whether or not the buyer inspected or knew of it.",
   "whyWrong": {
-    "B": "Under section 4(1)(c)(i) of the Land Registration Act 2002, only the grant of a term of more than seven years is a registrable disposition. A five-year lease does not need to be completed by registration, and paragraph 1 of Schedule 3 makes it an overriding interest instead.",
+    "B": "A five-year grant out of a registered estate is not a registrable disposition, because section 27(2)(b) of the Land Registration Act 2002 requires registration only for a term of more than seven years, for possession deferred beyond three months, for a discontinuous term, or for a grant under the right to buy. Paragraph 1 of Schedule 3 accordingly makes the lease an overriding interest.",
     "C": "Paragraph 1 does apply to a five-year term: it covers terms not exceeding seven years from the date of the grant, and neither of its two exceptions is satisfied here. The lease is protected by paragraph 1 independently of the tenant's occupation, so the reason given in this option is wrong even though the outcome is right.",
     "D": "Actual knowledge is a condition only under paragraph 2(c), for interests of a person in actual occupation whose occupation is not obvious. Paragraph 1 protects a short lease without any requirement of knowledge or inspection.",
     "E": "A notice in the register is one route to protection under section 29(2)(a)(i), but an interest falling within Schedule 3 is protected without one under section 29(2)(a)(ii). The lease is overriding, so the absence of a notice does not defeat it."
@@ -56,8 +56,8 @@
     },
     {
       "type": "statute",
-      "cite": "Land Registration Act 2002, s 4(1)(c)(i) (requirement of registration for the grant of a term of more than seven years)",
-      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/4"
+      "cite": "Land Registration Act 2002, s 27 (dispositions required to be registered)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/27"
     }
   ],
   "lawAsOf": "2026-12-03",

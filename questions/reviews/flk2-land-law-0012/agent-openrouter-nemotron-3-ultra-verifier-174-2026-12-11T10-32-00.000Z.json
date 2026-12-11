@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-land-law-0012",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-174",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified LCA 1972 s 2(4)(iv): estate contract includes contract conferring expressly a valid option to purchase — Class C(iv) land charge. S 4(6): estate contract entered into on or after 1 Jan 1926 void against purchaser for money or money's worth of legal estate unless registered before completion of purchase. Developer's option is an estate contract; not registered; buyer paid full value and completed (took legal estate). Statutory voidness attaches at completion, before any first registration. Developer left with personal claim against owner. All distractors correctly explained: A wrong because unregistered equitable interest does not follow land in unregistered conveyancing — s 4(6) voids it; B wrong because test is registration not notice, and s 4(6) voids regardless of notice; D wrong because Sch 3 LRA 2002 overriding interests apply only to registered land; E wrong because voidness bites at completion of purchase, first registration later is irrelevant.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1972/61/section/2",
+    "https://www.legislation.gov.uk/ukpga/1972/61/section/4"
+  ],
+  "checkedAt": "2026-12-11T10:32:00.000Z"
+}

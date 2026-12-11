@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-contract-0013",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-173",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Hadley v Baxendale (1854) 9 Ex 341 two-limb test and Victoria Laundry [1949] 2 KB 528 application. First limb: loss arising naturally/ordinary course (imputed knowledge). Second limb: special circumstances actually known at contracting. Hire firm knew van for food deliveries in peak season — wedding profit loss is ordinary business loss within first limb. Film contract was unknown — falls outside both limbs. Option B correctly applies both limbs. Option A omits second limb. Option C wrongly bars all profit loss. Option D inverts the limbs (treats fixed sum as recoverable, trading loss as speculative). Option E misidentifies the contracting party in breach. All six gates satisfied.",
+  "citations": [
+    "https://lawlibrarycollections.umn.edu/classic-cases-contract-hadley-v-baxendale",
+    "https://opencasebook.org/casebooks/303-contracts/resources/4.1.3.3.4-victoria-laundry-windsor-ld-v-newman-industries-ld"
+  ],
+  "checkedAt": "2026-12-11T05:09:29.422Z"
+}

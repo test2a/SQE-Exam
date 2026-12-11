@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
+  "revision": 3,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-178",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified HRA 1998 s 3(1) binds courts to read primary and subordinate legislation compatibly with Convention rights; s 3(2)(a) applies whenever enacted. Five-year rule is subordinate legislation; minister can revoke/amend, so s 3(2)(c) bar on removal does not apply. Court must attempt compatible construction; if impossible, quashes regulation under Senior Courts Act 1981 s 31(1)(a). RR v SSWP [2019] UKSC 52 confirms quashing available. s 4 declaration only where parent Act prevents removal (s 4(4)(b)) and does not affect validity (s 4(6)(a)). Art 8 engaged per Carmichael [2016] UKSC 58. s 7 permits victim to rely in judicial review within one year. Option A correctly states the law. Option B misstates s 4 availability and effect. Option C wrong on Art 8 scope. Option D wrong: s 3 applies to subordinate legislation. Option E wrong: no exhaustion requirement.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1998/42/section/3",
+    "https://www.legislation.gov.uk/ukpga/1998/42/section/4",
+    "https://www.legislation.gov.uk/ukpga/1998/42/section/7",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2019/52",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2016/58"
+  ],
+  "checkedAt": "2026-12-11T05:57:09.000Z"
+}

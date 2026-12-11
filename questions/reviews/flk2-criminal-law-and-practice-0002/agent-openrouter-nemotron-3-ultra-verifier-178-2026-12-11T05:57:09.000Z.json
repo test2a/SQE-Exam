@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-criminal-law-and-practice-0002",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-178",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified Theft Act 1968 ss 1-6 and Ivey v Genting Casinos [2017] UKSC 67. Ticket is property (s 4), belongs to neighbour (s 5), appropriation by assuming owner's rights (s 3). Dishonesty per Ivey: knew neighbour would not agree, no s 2 belief. Intention to permanently deprive under s 6(1): intended to treat ticket as own to dispose of regardless of neighbour's rights; using it up leaves only exhausted stub, equivalent to outright taking per R v Lloyd [1985] QB 829. Option B correctly captures s 6(1) limb. Option A ignores s 6(1) first limb. Option C contradicts admitted knowledge. Option D wrong: ticket is tangible property and chose in action. Option E fails: no false representation made.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/1",
+    "https://www.legislation.gov.uk/ukpga/1968/60/section/6",
+    "https://www.bailii.org/uk/cases/UKSC/2017/67.html",
+    "https://www.bailii.org/ew/cases/EWCA/Crim/1985/1.html"
+  ],
+  "checkedAt": "2026-12-11T05:57:09.000Z"
+}

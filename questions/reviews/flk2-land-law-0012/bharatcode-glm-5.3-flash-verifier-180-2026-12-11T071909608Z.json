@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0012",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-180",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Land Charges Act 1972 ss 2 and 4 on legislation.gov.uk: s 2(4)(iv) defines an estate contract to include a contract conferring expressly a valid option to purchase, and s 4(6) makes an unregistered estate contract void as against a purchaser for money or money's worth of the legal estate unless registered before completion of the purchase - notice is irrelevant (Midland Bank v Green line, recalled with confidence), so the buyer takes free and the developer has only a personal claim. Closest distractor B revives the notice-based doctrine s 4(6) displaced; A, D and E fail for different reasons. Deepseek-authored, so this glm approval counts as a different maker.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1972/61/section/2",
+    "https://www.legislation.gov.uk/ukpga/1972/61/section/4"
+  ],
+  "checkedAt": "2026-12-11T07:19:09.609Z"
+}

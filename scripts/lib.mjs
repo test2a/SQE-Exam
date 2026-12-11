@@ -323,24 +323,52 @@ export function familyOf(identity) {
   return family || null
 }
 
+/**
+ * The maker behind a model, which is what independence actually turns on.
+ *
+ * One lab's models share training data, house style and blind spots, so Nemotron Ultra grading
+ * work that Nemotron Lightning already approved is one check, not two. `familyOf` returns the
+ * model id (which keeps identity distinct on disk); this maps it to the lab that made it.
+ */
+const VENDORS = [
+  [/nemotron|nvidia/i, 'nvidia'],
+  [/glm|chatglm/i, 'zhipu-glm'],
+  [/deepseek/i, 'deepseek'],
+  [/gemma|gemini|google/i, 'google'],
+  [/qwen|alibaba/i, 'qwen'],
+  [/flint|recursive/i, 'recursive'],
+  [/muse|ember|llama|meta\//i, 'meta'],
+  [/mixtral|mistral|codestral/i, 'mistral'],
+  [/claude|anthropic/i, 'anthropic'],
+  [/gpt|openai|o[134]-/i, 'openai'],
+  [/tinsel|seaglass|tidepool|big-pickle|pickle|mimo|subq|solar|upstage|stepfun/i, 'opencode-free'],
+]
+
+export function vendorOf(identity) {
+  const family = familyOf(identity)
+  if (!family) return null
+  for (const [pattern, vendor] of VENDORS) if (pattern.test(family)) return vendor
+  return family
+}
+
 /** An approval counts toward the two-review gate only if it comes from another model family. */
 export function approvalIsIndependent(question, review) {
-  const author = familyOf(question?.createdBy)
-  const reviewer = familyOf(review?.model) ?? familyOf(review?.reviewer)
+  const author = vendorOf(question?.createdBy)
+  const reviewer = vendorOf(review?.model ?? review?.reviewer)
   if (!author || !reviewer) return false
   return author !== reviewer
 }
 
 /**
- * Strict rule (AGENTS.md non-negotiable 5): the two approvals must come from two different model
- * families, and neither may be the author's. One family grading the same question twice — even under
- * two identities — is one check, not two.
+ * Strict rule (AGENTS.md non-negotiable 5): the two approvals must come from two different labs,
+ * and neither may be the author's. One lab grading the same question twice — Ultra and Lightning
+ * are both NVIDIA — is one check, not two.
  */
 export function approvalsSpanFamilies(approvals) {
-  const families = new Set(
-    approvals.map((review) => familyOf(review?.model) ?? familyOf(review?.reviewer)).filter(Boolean),
+  const vendors = new Set(
+    approvals.map((review) => vendorOf(review?.model ?? review?.reviewer)).filter(Boolean),
   )
-  return families.size >= 2
+  return vendors.size >= 2
 }
 
 export function validateReview(review, context) {

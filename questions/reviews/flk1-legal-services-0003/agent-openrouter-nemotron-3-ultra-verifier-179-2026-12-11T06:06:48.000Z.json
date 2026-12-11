@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-legal-services-0003",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-179",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Para 8.7 SRA Code of Conduct for Solicitors (Apr 2025) imposes a continuing duty: best possible information at engagement AND when appropriate as the matter progresses about likely overall cost and costs incurred. The £1,800 quote satisfied the engagement limb but the chain collapse and instructed negotiation made rising costs apparent; silence until the £4,300 bill breached the continuing duty. No 50% tolerance exists (A); engagement quote alone does not discharge the duty (B); the duty is informational not a cap on the bill (C); Transparency Rules are additional not a replacement (E). All citations verified.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
+  ],
+  "checkedAt": "2026-12-11T06:06:48.000Z"
+}

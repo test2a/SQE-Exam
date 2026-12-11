@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-contract-0012",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-173",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Bell v Lever Brothers [1932] AC 161 (Lord Atkin's test: mistake must render subject matter essentially different) and Great Peace Shipping [2002] EWCA Civ 1407 (no equitable rescission for common mistake; Solle v Butcher overruled). The facts mirror Lord Atkin's own picture example — a painting believed to be an old master turns out to be a copy. The collector received the painting contracted for; authorship is a quality/value issue, not identity. Option E correctly states the narrow test. Option A reflects the rejected equitable view. Option B overstates the law. Option C fails as no representation was made. Option D confuses rectification with mistake about quality. All six gates satisfied.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWCA/Civ/2002/1407.html",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/14"
+  ],
+  "checkedAt": "2026-12-11T05:09:29.422Z"
+}

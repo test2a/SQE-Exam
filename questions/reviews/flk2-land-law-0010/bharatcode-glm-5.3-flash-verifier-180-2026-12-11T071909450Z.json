@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-180",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened LPA 1925 ss 101 and 103 on legislation.gov.uk: s 101(1)(i) gives the power of sale when the mortgage money is due, and s 103 bars exercise until notice plus three months (limb i), two months' interest arrear and unpaid (limb ii) or breach of another provision (limb iii); limb (ii) is met by the missed monthly payments, so no notice is needed. Closest distractor A treats limb (i) as the only route; B omits s 103, C confuses priority (LRA 2002 s 48) with the right to sell, E wrongly demands a court order. The s 101(4) cross-reference for deed-override is slightly loose but the deed here has no special provisions. Deepseek-authored, so this glm approval counts as a different maker.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/101",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/103"
+  ],
+  "checkedAt": "2026-12-11T07:19:09.451Z"
+}

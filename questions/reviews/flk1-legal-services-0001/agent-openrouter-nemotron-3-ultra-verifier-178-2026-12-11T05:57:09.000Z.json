@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-legal-services-0001",
+  "revision": 3,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-178",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified SRA Code of Conduct paras 6.3, 6.4, 6.5 (current version effective 11 April 2025). Para 6.5 prohibits acting where current client's adverse interest conflicts with another current/former client for whom firm holds material confidential information, unless (a) effective measures = no real risk of disclosure, or (b) informed written consent. All elements present: owner is current client; rival's interest adverse; firm holds owner's April 2025 settlement disclosure, material to same underlying events; no effective measures (same partners, no segregation); owner refuses consent. Para 6.3 duty extends to former clients and is firm-wide. Para 6.4 duty to inform client does not override para 6.5 prohibition. Option D correctly states firm must decline. Option A misreads para 6.4 as gateway. Option B wrongly narrows confidentiality duty. Option C: writing to parties is not a para 6.5 exception. Option E: volunteering info to own solicitor creates confidentiality, does not remove it.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/guidance/confidentiality-client-information/"
+  ],
+  "checkedAt": "2026-12-11T05:57:09.000Z"
+}

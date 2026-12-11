@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-contract-0014",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-173",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Freeman & Lockyer [1964] 2 QB 480 (ostensible authority by conduct) and Hely-Hutchinson v Brayhead [1968] 1 QB 549 (managing director's usual authority binds company despite private limits). Also verified Ukraine v Law Debenture [2018] EWCA Civ 2026 and [2023] UKSC 11 restating these principles. The board permitted the director to sign £200k contracts for two years without objection, holding him out as having usual authority of his office. The builder relied without knowledge of the private £50k limit and was not put on inquiry. Option D correctly applies apparent/ostensible authority. Option A is correct only on actual authority but ignores estoppel-based apparent authority. Option B invents a minuted-resolution requirement. Option C claims unlimited authority (wrong — usual authority only). Option E misstates agent liability for disclosed principal. All six gates satisfied.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/2026",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2023/11"
+  ],
+  "checkedAt": "2026-12-11T05:09:29.422Z"
+}

@@ -1,0 +1,23 @@
+{
+  "questionId": "flk2-land-law-0011",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-174",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified LRA 2002 Sch 3 para 1: leasehold estate granted for term not exceeding 7 years overrides, except leases under s 4(1)(d),(e),(f) or registrable dispositions. 5-year lease at market rent, no premium, taking effect immediately falls within para 1 — not registrable under s 4(1)(c)(i) (>7 years) and no s 4(1)(d),(e),(f) exception applies. S 29(2)(a)(ii) protects it without notice or registration. Buyer's lack of inspection/knowledge irrelevant. All distractors correctly explained: B wrong because 5-year lease not registrable; C wrong because para 1 does apply (not only actual occupation); D wrong because knowledge only relevant under para 2(c); E wrong because para 1 interests protected without notice under s 29(2)(a)(ii).",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3/paragraph/1",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/29",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/4"
+  ],
+  "checkedAt": "2026-12-11T10:31:00.000Z"
+}

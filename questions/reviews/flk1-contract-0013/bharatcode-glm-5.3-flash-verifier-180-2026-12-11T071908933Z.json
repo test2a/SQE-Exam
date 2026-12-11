@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0013",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-180",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Rule: Hadley v Baxendale two limbs as applied in Victoria Laundry [1949] 2 KB 528 - loss of profit in the ordinary course of a known trade (catering deliveries in peak season) is recoverable, while loss under a separate contract whose special circumstances were never communicated (film fee) is too remote. Closest distractor A asserts liability for all loss in fact flowing from breach, which remoteness forbids; C, D and E each misstate the measure or the limbs. Settled doctrine recalled with confidence; no source opened. Deepseek-authored, so this glm approval counts as a different maker.",
+  "citations": [],
+  "checkedAt": "2026-12-11T07:19:08.934Z"
+}

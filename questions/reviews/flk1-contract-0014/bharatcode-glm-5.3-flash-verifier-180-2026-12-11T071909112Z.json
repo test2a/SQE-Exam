@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0014",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-180",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Rule: apparent authority under Freeman & Lockyer [1964] 2 QB 480 and Hely-Hutchinson [1968] 1 QB 549 - the board's two-year tolerance of large signings was a representation by conduct that the director had the usual authority of his office, and a private internal limit does not bind a third party without notice of it. Closest distractor A is right only as to actual authority and ignores the estoppel-based doctrine; B invents a minuted-resolution requirement, C overstates the office as unlimited, E wrongly makes the agent personally liable. Settled doctrine recalled with confidence; I did not verify the paragraph-level Law Debenture cites and the answer does not turn on them. Deepseek-authored, so this glm approval counts as a different maker.",
+  "citations": [],
+  "checkedAt": "2026-12-11T07:19:09.112Z"
+}

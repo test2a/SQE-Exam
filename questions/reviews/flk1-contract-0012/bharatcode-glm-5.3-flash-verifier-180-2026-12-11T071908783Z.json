@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0012",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-180",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Rule: Bell v Lever Bros as restated in Great Peace [2002] EWCA Civ 1407 - a shared mistake avoids a contract only where the subject matter is essentially different in nature or identity, and there is no equitable rescission for common mistake where the contract is valid at law; authorship of an identified painting is a matter of quality, so with no representation or warranty the contract stands. Closest distractor A is the Solle v Butcher equitable route Great Peace closed; B overstates ('always'), C fails because no statement of fact was made, D invents a rectification/price-adjustment remedy. Decided on settled doctrine recalled with confidence; the question's BAILII cite matches my knowledge, so I opened no source. Deepseek-authored, so this glm approval counts as a different maker.",
+  "citations": [],
+  "checkedAt": "2026-12-11T07:19:08.783Z"
+}

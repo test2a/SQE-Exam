@@ -1,0 +1,21 @@
+{
+  "questionId": "flk1-tort-0003",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-179",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Coventry v Lawrence [2014] UKSC 13 confirms coming to the nuisance is no defence where the claimant's property is used for the same purpose as before the complained-of activity began. Houses residential since 1960s; heavier plant only 18 months ago; residents' arrival 3 years ago does not reset the position. Unreasonableness judged by character of locality (residential), duration, intensity; reasonable care is not a defence to common law nuisance (statutory nuisance only). No prescriptive right: 20 years of actionable nuisance needed, new plant only 18 months. Option D correctly states the law; A misstates prescription; B confuses private and public nuisance; C misstates reasonable care as a defence; E wrongly invokes Rylands v Fletcher for noise/dust discomfort. Authority verified on UKSC caselaw.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2014/13"
+  ],
+  "checkedAt": "2026-12-11T06:06:48.000Z"
+}

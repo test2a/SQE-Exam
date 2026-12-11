@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0011",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-180",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Answer A is right and the distractors fail, but the reasoning misstates the Schedule 3 para 1 exceptions: I opened LRA 2002 s 4 and Sch 3 on legislation.gov.uk - s 4(1)(d) concerns leases taking effect in possession after three months and s 4(1)(e) concerns right-to-buy grants out of unregistered land, so neither 'concerns terms of more than seven years'; and the registrable-disposition rule for a lease grant out of a registered estate is s 27(2)(b), not s 4(1)(c)(i), which is a first-registration trigger for grants out of unregistered qualifying estates. Fix the exception descriptions and cite s 27(2)(b) for the registrable-disposition point.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/4"
+  ],
+  "checkedAt": "2026-12-11T07:19:09.280Z"
+}

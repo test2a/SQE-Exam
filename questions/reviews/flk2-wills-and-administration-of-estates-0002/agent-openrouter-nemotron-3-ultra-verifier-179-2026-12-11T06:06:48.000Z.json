@@ -1,0 +1,24 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0002",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-179",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Administration of Estates Act 1925 s 46(1)(i) Table case (2) applies: spouse takes personal chattels absolutely (s 55(1)(x) definition satisfied by car, furniture, tools, model railways), fixed net sum £322,000 (SI 2023/758 for deaths on/after 26 July 2023), then half of residue to spouse absolutely and half on statutory trusts for issue. Calculation: £30k chattels + £322k FNS + £135k (half of £592k - £322k = £270k) = £487k to widow; children share £135k equally. Widow survived 3 months > 28-day rule (s 46(2A)). Option C is arithmetically and legally correct; A ignores issue; B reflects pre-2014 life interest; D treats spouse and issue as equal; E charges FNS to wrong fund. All authorities verified current.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/55",
+    "https://www.legislation.gov.uk/uksi/2023/758/made",
+    "https://www.gov.uk/hmrc-internal-manuals/inheritance-tax-manual/ihtm12122"
+  ],
+  "checkedAt": "2026-12-11T06:06:48.000Z"
+}

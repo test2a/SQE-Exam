@@ -1,0 +1,23 @@
+{
+  "questionId": "flk1-legal-services-0002",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-179",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Para 6.2 SRA Code of Conduct for Solicitors (Apr 2025) sets three cumulative conditions: informed written consent, effective safeguards where appropriate, and firm's satisfaction that acting is reasonable. The friends' joint purchase on equal terms is a substantially common interest per the Glossary, so the exception applies. Option C correctly states all three conditions; D fails by omitting safeguards and reasonableness; A and B misstate the conflict test; E is contrary to para 6.2 which expressly permits acting for all clients. All citations verified against SRA website current version.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+  ],
+  "checkedAt": "2026-12-11T06:06:48.000Z"
+}

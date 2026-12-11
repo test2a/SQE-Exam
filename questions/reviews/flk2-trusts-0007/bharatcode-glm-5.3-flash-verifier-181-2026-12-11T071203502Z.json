@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0007",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-181",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Presumed resulting trust: the payer of the price where title is in another's name takes proportionately (Dyer v Dyer), rebuttable by evidence of the payer's intention at the time of purchase (Shephard v Cartwright); no presumption of advancement between unrelated friends, so C is correct. Decided C before reading the key. Closest distractor D gives the right result but wrongly makes the presumption irrebuttable. Opened legislation.gov.uk s 199 EA 2010 to confirm the advancement-abolition provision remains uncommenced (current to Nov 2026), so the presumptions operate unchanged; case cites are canonical and not opened.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/199"
+  ],
+  "checkedAt": "2026-12-11T07:12:03.503Z"
+}

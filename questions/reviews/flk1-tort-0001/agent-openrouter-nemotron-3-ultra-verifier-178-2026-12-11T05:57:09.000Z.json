@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-tort-0001",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-178",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified Robinson v Chief Constable of West Yorkshire [2018] UKSC 4 holds Caparo is not a universal test; established categories apply without re-weighing foreseeability, proximity, fairness. Electrician leaving circuit live and unearthed falls within established category of personal injury from positive act/omission creating foreseeable risk to those coming into contact with it. Duty owed to delivery driver irrespective of contract. Occupiers' Liability Act 1957 s 2 duty is additional, not exclusive. Option A correctly states established principles apply. Option B erroneously treats Caparo as mandatory re-weighing. Options C and D are legally incorrect on exclusivity and contract requirement.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2018/4",
+    "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+  ],
+  "checkedAt": "2026-12-11T05:57:09.000Z"
+}

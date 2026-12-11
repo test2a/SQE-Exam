@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-wills-and-administration-of-estates-0001",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-179",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Section 9 Wills Act 1837 (as substituted by Administration of Justice Act 1982 s 17) requires: writing, testator's signature with intent, signature made/acknowledged in presence of two witnesses present at same time, each witness attests/signs or acknowledges signature in testator's presence (not necessarily each other's). S 9 expressly states no form of attestation is necessary. The facts satisfy all formalities; trainee solicitor is a competent witness. Option B correctly states the law; A wrongly treats missing attestation clause as fatal; C adds a mutual acknowledgement requirement not in the statute; D reverses the required sequence; E incorrectly disqualifies a trainee. Authorities verified on legislation.gov.uk.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1837/26/section/9",
+    "https://www.legislation.gov.uk/ukpga/1982/53/section/17"
+  ],
+  "checkedAt": "2026-12-11T06:06:48.000Z"
+}

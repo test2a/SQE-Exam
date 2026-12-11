@@ -1,0 +1,22 @@
+{
+  "questionId": "flk2-land-law-0010",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-174",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified LPA 1925 s 103 three alternative conditions: (i) notice + 3 months default, (ii) interest in arrears for 2 months after becoming due, (iii) breach of other provision. Facts show two monthly payments missed before 5 March and still unpaid by 1 September — at least 6 months' interest arrears, satisfying limb (ii). First lender may exercise power of sale without serving notice. Priority under LRA 2002 s 48 confirmed. All distractors correctly explained: A describes only limb (i) which is an alternative not a requirement; B ignores s 103 restriction; C confuses priority with power to sell; E confuses power of sale (out of court) with possession proceedings.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/103",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/48"
+  ],
+  "checkedAt": "2026-12-11T10:30:00.000Z"
+}
