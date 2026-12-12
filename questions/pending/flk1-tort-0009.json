@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0009",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "rylands-v-fletcher"
+  ],
+  "stem": "A factory owner keeps a bulk tank of industrial solvent on a site next to a shop. The solvent was deliberately brought onto the land for the manufacturing process. The tank is inspected regularly and the factory has taken all reasonable care to prevent any escape, although it accepts that the solvent would cause serious damage if it did escape. During a gale, a sheet of corrugated iron peeling off the shop's own roof is blown against the tank and splits it, and the solvent runs into the shop and ruins its stock. The factory had no part in loosening the iron. The shop owner wants to recover the loss from the factory under the rule in Rylands v Fletcher. Which statement best describes the shop owner's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claim succeeds, because the solvent was a thing likely to do mischief if it escaped and was kept in a non-natural use of the land."
+    },
+    {
+      "key": "B",
+      "text": "The claim succeeds, because the factory owner is strictly liable in tort whenever property on its land escapes and damages a neighbour's goods."
+    },
+    {
+      "key": "C",
+      "text": "The claim fails, because the factory owner took all reasonable care and reasonable care is sufficient to answer the claim."
+    },
+    {
+      "key": "D",
+      "text": "The claim fails, because the rule in Rylands v Fletcher applies only where the claimant and the defendant are both occupiers of land."
+    },
+    {
+      "key": "E",
+      "text": "The claim fails, because the escape was caused by the act of a stranger, namely the iron from the shop's own roof, which is a defence."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "The rule in Rylands v Fletcher (1868) LR 3 HL 330, stated by Blackburn J and adopted by Lord Cairns, imposes strict liability where a person brings onto land something likely to do mischief if it escapes, keeps it there in a non-natural use of the land, and it escapes and causes damage. It is no answer that the occupier took reasonable care, so the factory's careful inspection does not defeat the shop owner once accumulation, non-natural use and escape are shown. Here the solvent was deliberately brought onto the land in bulk, which is a non-natural use (Cambridge Water Co v Eastern Counties Leather plc [1994] 2 AC 264 treats the storage of substantial quantities of chemicals on industrial premises as an almost classic case), and it escaped and damaged the stock. What defeats the claim is Blackburn J's own exception: the escape was caused by the act of a stranger, the iron from the shop's own roof, which the factory had no part in loosening. Option A is the closest distractor because it correctly states the elements, but it overlooks the defence raised by the facts.",
+  "whyWrong": {
+    "A": "The elements of the rule are made out on the face of the facts, but a complete statement must also deal with the escape being caused by the independent act of a stranger, which Blackburn J expressly allowed as an excuse.",
+    "B": "The rule is not a general strict liability for everything on a person's land; it requires a non-natural use of something likely to do mischief, and even then the Blackburn J exceptions apply.",
+    "C": "The rule is one of strict liability and is not defeated by the occupier having taken reasonable care; the claim fails for a different reason, the act of a stranger.",
+    "D": "The rule is not limited to disputes between two occupiers of land; a neighbour may claim for damage to property and, in principle, for personal injury, whatever their distinct interest in the land."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Rylands v Fletcher (1868) LR 3 HL 330",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1868/1.html"
+    },
+    {
+      "type": "case",
+      "cite": "Cambridge Water Co Ltd v Eastern Counties Leather plc [1994] 2 AC 264",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1993/12.html"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Tort — Rylands v Fletcher and strict liability: accumulation, likely to do mischief, escape, non-natural use and the defences (act of a stranger)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-63",
+  "createdAt": "2026-12-12T10:20:00.000Z"
+}
