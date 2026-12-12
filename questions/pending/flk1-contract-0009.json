@@ -1,57 +1,56 @@
 {
   "schemaVersion": 1,
   "id": "flk1-contract-0009",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "contract",
   "topics": [
     "intention-and-certainty"
   ],
-  "stem": "A married couple have lived together for twelve years and are on good terms. The husband is posted abroad for two years and the wife stays in England to look after their children and her elderly mother. Before he leaves he promises to pay her a fixed monthly allowance, and she agrees to meet the household bills and her own expenses out of it rather than drawing on his account. He pays the allowance for a year and then stops without explanation. Nothing was written down, and the couple never discussed what would happen if he did not pay. The wife asks whether she can recover the arrears from him. Which statement best describes her position?",
+  "stem": "Two friends share a flat in London. Before he leaves to work abroad for two years, one of them promises to send the other 200 pounds a month to help with the rent, and the other agrees happily. Nothing is written down, no money changes hands in advance, and neither friend changes their position in reliance on the promise, each keeping the tenancy as before. After four months the payments stop without explanation. The friend who stayed asks whether she can sue for the arrears. Which statement best describes her position?",
   "options": [
     {
       "key": "A",
-      "text": "The promise is enforceable, because the wife provided consideration by agreeing to meet the household and her own expenses out of the allowance instead of drawing on the husband's account."
+      "text": "The promise is enforceable, because two friends who are not married must be taken to intend that arrangements of this kind should be legally binding."
     },
     {
       "key": "B",
-      "text": "The promise is not enforceable, because in this domestic setting the parties did not intend to create legal relations, and that presumption is not displaced by the wife's agreement to manage on the allowance."
+      "text": "The promise is not enforceable, because the arrangement was made between friends in a social context, where there is a presumption against an intention to create legal relations that these facts do not displace."
     },
     {
       "key": "C",
-      "text": "The promise is not enforceable, because an agreement of this kind between spouses must be made by deed or in writing before either of them can sue on it."
+      "text": "The promise is enforceable, because a promise to pay a regular monthly sum is sufficiently certain and complete to amount to a contract whatever the parties intended."
     },
     {
       "key": "D",
-      "text": "The promise is not enforceable, because a promise by one spouse to pay an allowance to the other is void as being contrary to public policy."
+      "text": "The promise is not enforceable, because an agreement to pay money must be made by deed before it can bind the person making it."
     },
     {
       "key": "E",
-      "text": "The promise is enforceable if the wife can show that she relied on it to her detriment, because detrimental reliance is what makes such a promise binding."
+      "text": "The promise is enforceable only if the payment of four months was itself the consideration that makes the whole arrangement binding for the remaining twenty months."
     }
   ],
   "answer": "B",
-  "reasoning": "An agreement is a contract only if the parties intend it to have legal consequences. In Balfour v Balfour [1919] 2 KB 571 the Court of Appeal held that a husband's promise of a monthly allowance to his wife, made while the spouses were living in amity, was not a contract at all. Atkin LJ said that arrangements of that kind are not contracts even though there may be what, as between strangers, would be consideration, because the parties did not intend that they should be attended by legal consequences, and he treated the onus of showing a contract as resting on the claimant. The requirement is applied objectively today: in Blue v Ashley [2017] EWHC 1928 (Comm) at paragraph 55 Leggatt J held that intention to create legal rights and obligations is a separate requirement, not satisfied merely because there is consideration and certain terms, and at paragraph 56 he identified a social setting and informal language as matters pointing against it. Here the promise was made between spouses living together in amity, was never written down, and was never discussed in terms of legal obligation, so the domestic presumption applies and is not rebutted. Merritt v Merritt [1970] 1 WLR 1211 is distinguishable, because there the spouses had separated and recorded their bargain in writing. Consideration in form existed, since the wife agreed to meet the expenses out of the allowance, but consideration cannot supply an intention the parties did not have. She therefore cannot recover the arrears.",
+  "reasoning": "The question is whether the parties intended to create legal relations. In Balfour v Balfour [1919] 2 KB 571 the Court of Appeal held that an arrangement between spouses living together was not a contract, because agreements of that kind are not intended to have legal effect. The same approach applies to other social and domestic arrangements between friends: the presumption is that the parties did not intend to create legal relations, and it is for the person asserting a contract to displace it, for example by showing that the arrangement was commercial in character or that the parties acted on it in a way inconsistent with a merely social understanding. Here the friends made an informal arrangement in a social setting, nothing was written down, no consideration moved in advance and neither changed position. Nothing on these facts displaces the presumption, so the promise is not enforceable. Option A is the closest distractor because it states the correct legal test but applies the presumption backwards, assuming that a promise to pay money must be binding.",
   "whyWrong": {
-    "A": "Consideration is necessary but not sufficient. Balfour v Balfour shows that a domestic arrangement may be supported by consideration in form and still not be a contract, because the parties did not intend legal consequences, so the presence of consideration does not answer the question.",
-    "C": "There is no formality requirement for a contract of this kind. The absence of writing matters only as evidence of what the parties intended when the arrangement was made, and a deed would not create an intention that was never there.",
-    "D": "English law has no rule making a promise of an allowance between spouses void on grounds of public policy. Such a promise fails, if at all, because the parties did not intend to create legal relations, not because the promise itself is unlawful.",
-    "E": "Reliance is not the test of contractual intention, and promissory estoppel gives the promisee no cause of action of its own. The question is whether the promise was intended to be legally binding when it was made, not whether the wife later acted on it."
+    "A": "The presumption runs the other way: social arrangements between friends are presumed not to be intended to create legal relations, and the burden is on the person asserting a contract.",
+    "C": "Certainty of terms is necessary but not sufficient; without an intention to create legal relations there is no contract, however precisely the sum is stated.",
+    "D": "There is no rule that an agreement to pay money requires a deed; oral contracts are enforceable in the ordinary way, subject to the intention question.",
+    "E": "The four payments made are performance of the arrangement, not consideration that converts it into a contract for the remaining term, and past performance does not supply consideration for a fresh promise."
   },
   "authorities": [
     {
       "type": "case",
       "cite": "Balfour v Balfour [1919] 2 KB 571",
-      "url": "https://www.uni-trier.de/fileadmin/fb5/FFA/KURSUNTERLAGEN/Anglo-Amerikanisches_Recht/Contract_Law/Siry_WS_2015_16/contract_p1_balfour_v_balfour.pdf"
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1919/1.html"
     },
     {
       "type": "case",
-      "cite": "Blue v Ashley [2017] EWHC 1928 (Comm)",
-      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2017/1928"
+      "cite": "Esso Petroleum Co Ltd v Commissioners of Customs and Excise [1976] 1 WLR 1 (commercial context and intention)"
     }
   ],
   "lawAsOf": "2026-12-03",
-  "specRef": "FLK1 Contract - intention to create legal relations (Balfour v Balfour; Blue v Ashley; Merritt v Merritt distinguished)",
+  "specRef": "FLK1 Contract — intention to create legal relations (Balfour v Balfour)",
   "difficulty": "standard",
   "status": "pending",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-35",

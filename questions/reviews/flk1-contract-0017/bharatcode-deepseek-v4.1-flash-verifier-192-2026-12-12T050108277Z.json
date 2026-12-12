@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0017",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-192",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A from the stem, reasoning too: the site is the only suitable freehold in the town, the manufacturer still holds and can convey it, and the 200,000 pounds of bespoke plant shows damages would not give the bargain. Argyll Stores (opened on parliament.uk): specific performance is a discretionary remedy 'to do justice in cases in which the remedies available at common law were inadequate', and the general principle is that it will not be ordered where damages are adequate, so D's 'must enforce' is wrong. B confuses rescission (misrep, mistake, duress) with a remedy for refusal to perform; C is not a payment to the manufacturer, so no total failure of consideration as to it - the reasoning's Dies passage is accurate against the 1939 report and Stocznia, and it is a fallback, not the route to the site; E's account of profits is not a breach-of-contract remedy, and the reasoning does not overstate. Closest distractor D (right remedy, wrong reason). Fix needed but not graded, since it does not affect the answer: the Dies citation's URL is a Stocznia judgment on parliament.uk, not the Dies report, so it is a misdirected citation and should be replaced or dropped; the reasoning would also be stronger if it said in terms that the buyer's healthy profits at existing premises do not make damages adequate. Law current at 2026-12-03 and today; remedies and restitution are in the FLK1 specification.",
+  "citations": [
+    "https://legalguide.ie/quantum-meruit/2"
+  ],
+  "checkedAt": "2026-12-12T05:01:08.277Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0015",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-192",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A from the stem. Opened CRA 2015 s 19, s 20, s 22 and s 31 on legislation.gov.uk. s 19(3)(a) gives the short-term right to reject for breach of the s 9 term, s 20(5) makes rejection effective on a clear indication and s 22(3) allows 30 days from the first day after transfer of ownership, delivery and, where the trader must install, notification of installation; a live casing on a correctly installed hob is not safe under s 9(3), and the s 9(4) exclusions cannot bite because nothing was drawn to her attention and no examination or sample applies. s 31(1)(a) and (2)(a) make the exclusion not binding to the extent it excludes the s 9 liability or a remedy for it, so it is ineffective as a matter of law rather than merely unfair (D). C misstates s 19(9)-(11)(a), which add damages as an extra remedy while s 19(3)(a) and (c) give rejection and price reduction as of right. E inverts s 19(3); the repair-or-replace-first sequence belongs to the final right to reject under s 24(5). B is a red herring on agency. Closest distractor C. Law current at 2026-12-03 and today (only s 12(2A)/s 37(2A) changes are outstanding and irrelevant); consumer contracts are in the FLK1 specification.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/31"
+  ],
+  "checkedAt": "2026-12-12T05:01:08.207Z"
+}

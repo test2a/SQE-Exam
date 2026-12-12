@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-192",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "Independence first: the author of this question is deepseek-v4.1-flash (author-35), so this review is from the author's own lab and cannot count toward the two-approval gate; it records a defect but another maker must still supply the approvals. The defect is singleBestAnswer. Marked B and E are both defensible on the stem: the wife agrees to meet the household bills and her own expenses out of the allowance as part of the bargain, which is consideration moving from her, so option A's proposition can be accommodated within B's answer while B's words 'that presumption is not displaced by the wife's agreement to manage on the allowance' assert the opposite of the stronger reading; E ('enforceable if she can show detrimental reliance') is also defensible as an estoppel route if her expenditure is relied on, and a contemporaneous promise that is part of the arrangement is arguably intended to be binding under Blue v Ashley paras 55-56, which weigh conduct and context rather than a blanket domestic presumption. Nothing in the option set separates these readings. Fix: reword the options so only one states a proposition that is made out on the stem (for example remove the express consideration in the stem that cut against Balfour, or make B deny consideration as well as intention, and make E's wording exclude estoppel as a cause of action). The law itself is correct as at 2026-12-03 (Balfour, Merritt, Blue v Ashley), so answerCorrect and lawCurrent pass.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2017/1928"
+  ],
+  "checkedAt": "2026-12-12T05:03:07.132Z"
+}

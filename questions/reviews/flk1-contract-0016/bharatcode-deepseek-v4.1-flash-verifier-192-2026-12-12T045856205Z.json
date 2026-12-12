@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0016",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-192",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D from the stem. Opened the DSND Subsea judgment and confirmed Dyson J at para 131 verbatim: pressure whose practical effect is compulsion or a lack of practical choice, illegitimacy, and significant causation, with the factors the reasoning lists (threatened breach, good faith, realistic practical alternative, protest, affirmation). Opened Times Travel [2021] UKSC 40 on Find Case Law and the Supreme Court press summary: the court was Reed, Hodge, Lloyd-Jones, Kitchin and Burrows, elements at paras 78-79, no reasonable alternative, and Lord Hodge agreeing with Burrows at paras 78-80. The reasoning calls it a restatement of the elements, not a narrowing; the stem's threat is a threatened breach (carrier bound to carry), which Times Travel does not touch, so D holds. Consideration: the carrier promises only carriage it already owed, so B and E both fail; closest distractor is E, and the reasoning disposes of it because the ground is the pressure, and Atlas Express v Kafco turned on both defects, which is accurate. Mistakes noted but not gate failures: citation is [2021] UKSC 40 and the case name is Pakistan International Airlines Corporation (not 'Airline Corporation'); Atlas Express rest is correctly QB 833 but has no URL; the bailii link is client-blocked; the whyWrong for E leans on Atlas facts that the reasoning does not spell out. Law current at 2026-12-03 and today; duress is in the FLK1 specification.",
+  "citations": [
+    "https://swarb.co.uk/dsnd-subsea-ltd-v-petroleum-geo-services-asa-tcc-28-jul-2000"
+  ],
+  "checkedAt": "2026-12-12T04:58:56.205Z"
+}

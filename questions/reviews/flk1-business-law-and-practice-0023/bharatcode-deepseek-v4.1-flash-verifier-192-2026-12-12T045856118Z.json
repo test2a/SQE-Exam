@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0023",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-192",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C from the stem. Opened HMRC 'What happens if you do not report payroll information on time': the penalty is charged if the FPS was late, the band for 1 to 9 employees is 100 pounds a month, HMRC does not charge where it is the employer's first failure in the tax year, the 3-day easement covers all reported payments within 3 days of payday, a new employer's first FPS sent within 30 days is exempt, and notices are quarterly and appealable on reasonable excuse. All of that is what the reasoning says, with six employees putting the scheme in the 100 pound band; nothing in the page says the bands or the first-failure rule changed after the 11 July 2019 update, so it is the current framework. Arithmetic of each option: A implies no penalty regime for filing at all, contradicted by the guidance; B would be 6 x 100 = 600 pounds a month, but the charge is per scheme per month, not per employee; D is a percentage charge, which belongs to late payment, not the FPS; E invents a 30-day window. Closest distractor A, since the employer also paid late and the late payment regime is separate. Law current at 2026-12-03 and today; figures script clean; inside PAYE reporting, in scope for FLK1.",
+  "citations": [
+    "https://www.gov.uk/running-payroll/reporting-to-hmrc"
+  ],
+  "checkedAt": "2026-12-12T04:58:56.119Z"
+}
