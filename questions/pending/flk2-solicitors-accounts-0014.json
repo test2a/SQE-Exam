@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0014",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "ledgers-and-bookkeeping"
+  ],
+  "stem": "A three-partner firm operates one client bank account. Its COFA, a non-solicitor, takes a fresh bank statement at the end of each four-week period and compares it with balances already typed in the cash book and with the client ledger balances list he prepared last month. He records and signs off each exercise, and looks into any differences that show up. The managing partner says this is thorough enough and that taking statements every five weeks would only add cost, since client money rarely exceeds 40,000 pounds. Which statement best describes the firm's practice?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The practice complies, because the COFA is a manager of the firm and has signed off every reconciliation exercise."
+    },
+    {
+      "key": "B",
+      "text": "The practice complies, because the four-week cycle is more frequent than the interval the rules require."
+    },
+    {
+      "key": "C",
+      "text": "The practice breaches, because the rules require every client account to be reconciled with its ledger every day."
+    },
+    {
+      "key": "D",
+      "text": "The practice breaches, because the client ledger balances list must be prepared anew on each reconciliation date."
+    },
+    {
+      "key": "E",
+      "text": "The practice breaches, because no reconciliation has been made against the cash book and ledger totals."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Rule 8.2 requires statements to be obtained from banks for all client accounts and business accounts at least every five weeks, and rule 8.3 requires a reconciliation of the statement balance with the cash book balance and the client ledger total at least every five weeks, with a record signed off by the COFA or a manager and any differences promptly investigated and resolved. The statement obtained at the end of the four-week period is the artefact the reconciliation must use. This firm instead matches that statement against balances the COFA typed in earlier, not against the cash book and ledger totals as they stood, so the exercise is not the reconciliation the rules describe. Reconciling on the basis of statements obtained within the preceding five weeks complies with rule 8.3, because the rule does not require a statement to be newly obtained on the very day of the reconciliation. Sign-off by the COFA satisfies the second limb of rule 8.3. A firm of this size cannot rely on rule 12.2 to escape the controls in rule 8.",
+  "whyWrong": {
+    "A": "Sign-off by the COFA is the rule 8.3 requirement and is present here, but it does not make stale figures in the cash book and ledger list a valid basis for the reconciliation.",
+    "B": "Rule 8.3 sets a maximum interval, so a four-week cycle is frequent enough; the defect is that the comparison is not made against the cash book and client ledger totals.",
+    "C": "Rule 8.3 requires the reconciliation at least every five weeks, not daily, and rule 8.2 likewise requires statements at least every five weeks.",
+    "D": "Rule 8.1(b) requires a list of client ledger balances with a running total, and neither rule 8.2 nor rule 8.3 requires it to be re-prepared for each reconciliation; the list itself is not the defect."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 8.2",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 8.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 8.1(b) and rule 12.2",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA Glossary, definition of 'manager'",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts — rule 8.2 and 8.3 five-weekly bank statements and reconciliation signed off by the COFA or a manager",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-66",
+  "createdAt": "2026-12-12T10:32:48.000Z"
+}

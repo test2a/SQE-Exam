@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0015",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "client-and-business-accounts"
+  ],
+  "stem": "A firm has just completed a client's straightforward employment dispute and has returned the balance held in the client account. The client now asks the firm to hold 120,000 pounds of inherited money in the firm's client account for about a year, so that his business partner cannot easily reach it. The client owns a bakery, and no legal work of any kind is proposed, either now or later. His care letter already authorises the firm to hold money for him in this way, and the bank mandates have been signed. One of the partners asks whether the firm should take the money. Which statement best describes the firm's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm may hold the money as a stakeholder, because a client account is a permitted place to keep funds while no legal work is required."
+    },
+    {
+      "key": "B",
+      "text": "The firm must decline, because taking the money would use the client account to give the client banking facilities."
+    },
+    {
+      "key": "C",
+      "text": "The firm may hold the money, because the client's care letter authorises the arrangement and the bank mandates have been signed."
+    },
+    {
+      "key": "D",
+      "text": "The firm must decline unless it agrees a written alternative arrangement with the client under rule 2.3(c)."
+    },
+    {
+      "key": "E",
+      "text": "The firm may hold the money, provided the money is paid into the business account rather than the client account."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Rule 3.3 provides that a client account must not be used to provide banking facilities to clients or third parties, and that payments into, and transfers or withdrawals from, a client account must be in respect of the delivery of regulated services by the firm. The glossary defines regulated services as the legal and other professional services the firm provides that are regulated by the SRA. The firm has finished the employment matter, and no legal work is proposed now or later, so there is no regulated service to which this 120,000 pounds can attach. Holding it for a year, for the client's own family and business reasons, would be the firm lending the client its bank account, which is exactly what rule 3.3 forbids. The SRA's case studies make the point that a firm should refuse money where no regulated services are being provided, however willing the client is. The client's authority cannot cure a rule 3.3 breach, because the prohibition is not made subject to client consent.",
+  "whyWrong": {
+    "A": "Stakeholder money is client money only where it is held or received in relation to the delivery of regulated services (rule 2.1(b)); with no legal work being done, the money does not become client money at all.",
+    "C": "Rule 3.3 is not qualified by client consent, so client instructions and signed mandates cannot make lawful what the rule prohibits.",
+    "D": "Rule 2.3(c) allows a written arrangement for money that is otherwise client money to be held outside a client account; it cannot make unregulated money into client money, so it does not help here.",
+    "E": "Paying unregulated money into the business account does not answer rule 3.3 and would sidestep the protection the client appears to want, since the money would then simply belong to the firm."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 3.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rules 2.1(b) and 2.3(c)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA Glossary, definition of 'regulated services'",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA, Improper use of client account as a banking facility: case studies (updated 1 March 2023), 'Lack of availability of UK banking facilities'",
+      "url": "https://www.sra.org.uk/solicitors/guidance/improper-use-client-account-banking-facility/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Solicitors Accounts — rule 3.3 prohibition on using a client account to provide banking facilities",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-66",
+  "createdAt": "2026-12-12T10:32:48.000Z"
+}

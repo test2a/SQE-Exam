@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0028",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "A client is employed and, before any relief, has taxable income of 60,000 pounds for 2026/27 after deducting her personal allowance. During the year she makes a Gift Aid donation of 4,000 pounds to a registered charity, keeping the declaration the charity gave her. She has no other relief, no pension contributions and no other donations, and her adjusted net income is well below 100,000 pounds. She has read that a Gift Aid payment does not simply come off her taxable income and asks what it does to her basic rate band and to the point at which the higher rate begins for the year. Which description is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The grossed up 5,000 pounds widens the basic rate band to 42,700 pounds, so the higher rate begins at 55,270 pounds of taxable income."
+    },
+    {
+      "key": "B",
+      "text": "The grossed up 5,000 pounds widens the basic rate band to 42,700 pounds, so the higher rate begins at 50,270 pounds of taxable income."
+    },
+    {
+      "key": "C",
+      "text": "The taxable income falls to 55,000 pounds, and the basic rate band stays at 37,700 pounds, so the higher rate begins at 50,270 pounds."
+    },
+    {
+      "key": "D",
+      "text": "The 4,000 pounds given widens the basic rate band to 41,700 pounds, so the higher rate begins at 54,270 pounds of taxable income."
+    },
+    {
+      "key": "E",
+      "text": "The taxable income falls to 56,000 pounds, and the basic rate band stays at 37,700 pounds, so the higher rate begins at 50,270 pounds."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A Gift Aid payment is not deducted from taxable income. Income Tax Act 2007 s 414(2)(a) treats the gift as made after deduction of income tax at the basic rate, and s 414(2)(b) increases the basic rate limit and the higher rate limit by the grossed up amount of the gift. Section 415 defines the grossed up amount by reference to the basic rate, so with a basic rate of 20 per cent for 2026/27 the gift is grossed up by multiplying by 100 and dividing by 80. The gift of 4,000 pounds therefore grosses up to 5,000 pounds, the amount the charity reclaims 20 per cent of. The basic rate limit of 37,700 pounds for 2026/27 becomes 42,700 pounds. Because the personal allowance of 12,570 pounds has already been deducted and does not change, the higher rate begins at 42,700 pounds plus 12,570 pounds, which is 55,270 pounds. The 5,000 pounds that falls between 50,270 pounds and 55,270 pounds is then charged at 20 per cent instead of 40 per cent.",
+  "whyWrong": {
+    "B": "The widened band is right but the threshold is not: the band is measured in taxable income, and the personal allowance of 12,570 pounds must be added back, giving 42,700 pounds plus 12,570 pounds, which is 55,270 pounds, not the unchanged 50,270 pounds.",
+    "C": "This deducts the grossed up 5,000 pounds from taxable income, giving 55,000 pounds, which is the pension-contribution model and not what s 414(2)(b) does; the higher rate limit is also raised, so the threshold moves to 55,270 pounds.",
+    "D": "This widens the band by the 4,000 pounds actually handed over rather than by the grossed up 5,000 pounds, so it reaches 41,700 pounds and a threshold of 54,270 pounds; the charity reclaims 20 per cent of 5,000 pounds, and it is that 5,000 pounds which extends the limit.",
+    "E": "This deducts the grossed up 5,000 pounds from taxable income to get 56,000 pounds and leaves the band untouched; neither step happens, and the threshold rises to 55,270 pounds because the band widens."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 414(2) (Gift Aid: gift treated as made after deduction of basic rate tax; basic rate limit and higher rate limit increased by the grossed up amount)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/414"
+    },
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 415 (meaning of the grossed up amount: grossed up by reference to the basic rate)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/415"
+    },
+    {
+      "type": "statute",
+      "cite": "Income Tax Act 2007, s 10 (basic rate limit of 37,700 pounds and higher rate limit; s 10(6) records the s 414(2) increase)",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/10"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, HS342 Charitable giving (2026), section 1: higher rate relief given by increasing the basic rate band and higher rate band by the grossed up amount (gift multiplied by 100 and divided by 80)",
+      "url": "https://www.gov.uk/government/publications/charitable-giving-hs342-self-assessment-helpsheet/hs342-charitable-giving-2026"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Tax relief when you donate to a charity: Gift Aid (charity claims 25p for every 1 pound given)",
+      "url": "https://www.gov.uk/donating-to-charity/gift-aid"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 BLP - business taxation: income tax computation, Gift Aid relief and the extension of the basic rate band",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-67",
+  "createdAt": "2026-12-12T00:00:00.000Z"
+}
