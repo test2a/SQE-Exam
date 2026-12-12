@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0012",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "professional-indemnity"
+  ],
+  "stem": "A firm of solicitors authorised by the SRA as a recognised body has for years bought a standard professional indemnity policy from an insurance company authorised by the FCA. The company has never signed any agreement with the SRA, and a disclaimer on its quotation says the policy is offered on commercial terms that do not follow the SRA minimum terms. The policy is in force for the current indemnity period. The firm's COLP has now discovered this and asks the compliance manager to explain how matters stand under the SRA Indemnity Insurance Rules. Which statement best describes the firm's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The policy is not qualifying insurance, because it must be underwritten by a participating insurer that has agreed the minimum terms and conditions with the SRA."
+    },
+    {
+      "key": "B",
+      "text": "The policy is qualifying insurance, because any insurer authorised by the Financial Conduct Authority may issue it on whatever terms the firm and the insurer agree."
+    },
+    {
+      "key": "C",
+      "text": "The policy is acceptable if it reaches the minimum sum insured, because the minimum terms and conditions apply only to the level of cover and not to the insurer's identity."
+    },
+    {
+      "key": "D",
+      "text": "The policy is acceptable for the current indemnity period because the rules bite only at renewal, and the firm need only secure qualifying insurance when the policy next falls due."
+    },
+    {
+      "key": "E",
+      "text": "The policy is acceptable because the firm is a recognised body, and the duty to buy cover from a participating insurer applies only to licensed bodies."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Rule 2.1 of the SRA Indemnity Insurance Rules provides that an authorised body carrying on a practice during any indemnity period beginning on or after 25 November 2019 must take out and maintain qualifying insurance under the rules with a participating insurer. The Glossary defines qualifying insurance as a policy providing cover in accordance with the Minimum Terms and Conditions, but only to the extent required by them, and defines a participating insurer as an authorised insurer which has entered into a participating insurer's agreement with the SRA that remains in force for underwriting new business at the date the relevant contract is made. The firm's insurer is authorised by the FCA, but it has signed no agreement with the SRA and expressly does not follow the minimum terms. The policy is therefore neither qualifying insurance nor issued by a participating insurer, whatever its commercial merits, so the firm is in breach of rule 2.1 and must remedy the position. On the facts nothing turns on renewal timing or on the type of authorised body, because rule 2.1 applies to authorised bodies generally.",
+  "whyWrong": {
+    "B": "Being an authorised insurer under section 87 of the Solicitors Act 1974, and so subject to FCA regulation, only makes an insurer eligible to become a participating insurer. The Glossary requires also a participating insurer's agreement with the SRA, and qualifying insurance must comply with the minimum terms, so freedom of contract does not cure the defect.",
+    "C": "The minimum terms govern far more than the sum insured. Clause 4.1 of the minimum terms forbids the insurer from avoiding or repudiating the insurance on any grounds, clause 4.2 forbids reduction or denial of liability except by the permitted exclusions, and clause 2.1 sets the minimum sum insured. A policy may not simply buy a sufficient limit and drop the rest.",
+    "D": "Rule 2.1 binds the firm throughout any indemnity period, and rule 3.2 requires it to ensure that clients have the benefit of the required insurance. Rule 3.1 also requires adequate and appropriate cover for current or past practice. A firm cannot wait for renewal while it is practising without qualifying insurance at all.",
+    "E": "Rule 1.1 makes the rules apply to authorised bodies, which the Glossary defines to include recognised bodies and recognised sole practices as well as licensed bodies, and rule 2.1 applies to an authorised body without distinguishing between them. The two million pound and three million pound figures in clause 2.1 are limits of cover, not different classes of insurer."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Indemnity Insurance Rules, rules 1.1, 2.1 and 3, and Annex 1 (SRA Minimum Terms and Conditions of Professional Indemnity Insurance), clauses 2.1, 4.1 and 4.2",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/indemnity-insurance-rules/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA Glossary definitions of 'participating insurer', 'qualifying insurance' and 'MTC'",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA, Participating insurers (Appendix 1: What does it mean to be a Participating Insurer?)",
+      "url": "https://www.sra.org.uk/solicitors/resources/professional-indemnity/qualifying-insurers/"
+    },
+    {
+      "type": "statute",
+      "cite": "Solicitors Act 1974, s 37 (professional indemnity: power to make indemnity rules)",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/47/section/37"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Legal Services - professional indemnity insurance: the SRA Indemnity Insurance Rules, qualifying insurance on the minimum terms and conditions, and the role of the participating insurer",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-65",
+  "createdAt": "2026-12-12T08:45:00.000Z"
+}
