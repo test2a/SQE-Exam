@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0018",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-191",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided D before reading the key: a March 2009 conveyance on sale for value is a good root at common law and sits more than fifteen years before a 2026 contract, and an epitome must be chronological and indexed. I opened LPA 1925 s 44 on legislation.gov.uk: s 44(1) is fifteen years (as substituted by LPA 1969 ss 23 and 31(2) for contracts made after 1 January 1970), s 44(8) stops deemed notice of pre-period matters, s 44(11) makes it subject to contrary intention, s 44(12) excludes registered land. That disposes of A (forty years, pre-1925), B (thirty years is the original 1925 text, not current), C (no obligation to go back to first conveyance; s 45(1)(a) bars calling for earlier documents) and E (fifty years is not a statute period; first registration is not a status here). Closest distractor is B, which is the old thirty-year figure and is the trap I checked most carefully; it is out of date since 1970. The owner is the seller's predecessor in the 2009 conveyance and the property description is present, so the root qualifies. Small caveat: the question cites LPA 1969 s 31(2) for commencement and I did not open that section; the 1 January 1970 date is also recorded in the annotation to s 44(1) on the page I read, which corroborates it. Law current at lawAsOf and today. In scope: investigating unregistered title is FLK2 syllabus. Single best answer: yes.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/44",
+    "https://www.legislation.gov.uk/ukpga/1969/59/section/23",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/45"
+  ],
+  "checkedAt": "2026-12-12T04:37:53.050Z"
+}

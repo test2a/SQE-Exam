@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-191",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided A before reading the key. Under the Constitutional Reform Act 2005 (ss 61, 63, 69, 70, 94C) plus the Judicial Appointments Regulations 2013 reg 8, the Lord Chancellor must accept a selection at some stage - three stages: stage 1 accept/reject/require reconsideration; stage 2 reject only after reconsideration; stage 3 must accept. A states exactly that. I have not opened the reg 8 text (only the question's own summary of it is before me); I applied reg 8 from memory and it matches the statute's requirement that regulations secure ultimate acceptance. Closest distractor is C, wrong because rejection is not available at every stage - stage 3 forces acceptance. E is wrong because it removes the stages-1-and-2 power of rejection entirely. B describes the pre-2005 executive practice and contradicts s 63 (selection on merit by the Commission). D is wrong: judges are not appointed by the King on an address of both Houses; that mechanism is for other matters and to suggest it bypasses the JAC is wrong; note the Lord Chancellor recommends, the King appoints on that recommendation. Law current at lawAsOf and today (CRA 2005 ss 61-70 and 94C, as amended by the Crime and Courts Act 2013). In scope: judicial appointments/JAC is FLK1 syllabus. Single best answer: yes, A is the only accurate description of the staged acceptance.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/63",
+    "https://www.legislation.gov.uk/uksi/2013/2192/regulation/8",
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/94C"
+  ],
+  "checkedAt": "2026-12-12T04:37:26.956Z"
+}

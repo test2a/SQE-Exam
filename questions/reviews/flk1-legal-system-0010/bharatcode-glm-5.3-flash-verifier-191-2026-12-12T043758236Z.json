@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-191",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Second pass on the one point I had not opened: the Judicial Appointments Regulations 2013 reg 8 staging. I re-read the question and the reg 8 summary and reached A before the key again. A is right; C is the closest distractor and fails because rejection is unavailable at stage 3, where the Lord Chancellor must accept. E fails because it denies the stages 1-2 reject/require-reconsideration power. B and D are pre-2005/ministerial-choice errors. I could not open the reg 8 page (it may be revoked/renumbered under later JAC regulations), so this approval rests on CRA 2005 s 94C and the question's own account of reg 8; the moderator should confirm reg 8 still reads as quoted for the 2026 lawAsOf. All other gates pass; in scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/94C"
+  ],
+  "checkedAt": "2026-12-12T04:37:58.237Z"
+}

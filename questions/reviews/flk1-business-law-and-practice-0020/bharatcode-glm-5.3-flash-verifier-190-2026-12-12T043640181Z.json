@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0020",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-190",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "GOV.UK confirms 18%/24% from 6 Apr 2026, AEA 3,000 for 2026/27, basic band 37,700, basic-rate taxpayer: deduct AEA, add remainder to taxable income, 18% within band then 24% above. Redid: gain 30,000-3,000=27,000; headroom 37,700-20,000=17,700 x18%=3,186; remainder 9,300 x24%=2,232; total 5,418. Each distractor reconciles: A 27,000x18%=4,860 (whole gain in band); C AEA ignored: 17,700x18%=3,186 + 12,300x24%=2,952 -> 6,462 (AEA said unavailable above PA); D 27,000x24%=6,480 (all at higher rate); E 30,000x24%=7,200 (AEA against income notion). Closest A. Answer B correct. Author deepseek, reviewer glm: independent maker.",
+  "citations": [
+    "https://www.gov.uk/capital-gains-tax/rates"
+  ],
+  "checkedAt": "2026-12-12T04:36:40.182Z"
+}

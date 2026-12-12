@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0018",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-190",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Redid arithmetic. IT 60,000-12,570=47,430; 47,430x20%=9,486 (below 50,270 basic limit). Class 1 annual equivalents 242x52=12,584 and 967x52=50,284 (stated); 8% on 50,284-12,584=37,700 -> 3,016.00; 2% on 60,000-50,284=9,716 -> 194.32; total 3,210.32; grand total 12,696.32. GOV.UK 2026/27 category A confirmed 0/8/2 at 129-242/242.01-967/over 967. Each distractor reconciles: B 47,430x8%=3,794.40 +9,486=13,280.40 (no 2% step, starts at allowance); C 60,000-2x12,570=34,860 x8%=2,788.80 +9,486=12,274.80 (allowance deducted twice); D 50,270-12,570=37,700x20=7,540 +9,730x40%=3,892 -> 11,432, plus 3,210.32 Class 1 = 14,642.32 (higher rate charged within basic band); E 60,000-12,584=47,416x8%=3,793.28 +9,486=13,279.28 (no 2% step, ignores allowance). Closest B/E differ by 1.12. Law current at 2026-12-03. Author deepseek, reviewer glm: independent maker.",
+  "citations": [
+    "https://www.gov.uk/national-insurance-rates-letters"
+  ],
+  "checkedAt": "2026-12-12T04:36:39.889Z"
+}

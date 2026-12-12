@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0014",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-190",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Redid all arithmetic. Taxable income 40,000-12,570=27,430; IT 27,430x20%=5,486 (within basic band to 50,270). Class 4 6% on 12,570-50,270: 27,430x6%=1,645.80; total 7,131.80. Confirmed on GOV.UK: 2026/27 Class 4 6% over 12,570 to 50,270 and 2% above; Class 2 treated as paid at 7,105 or more; Class 2 rate 3.65/wk if paid. Each distractor reconciles: B 40,000x6%=2,400 plus 5,486=7,886 (taxes whole profit, ignores lower limit); C 40,000x20%=8,000 plus 1,645.80=9,645.80 (taxes profit not taxable income); D adds 3.65x52=189.80, total 7,321.60 (Class 2 not payable at 40,000 profit); E 27,430x2%=548.60, total 6,034.60 (upper-limit rate used from lower limit). Closest distractor D because both other components are right. Author deepseek-v4.1-flash, reviewer glm: independent maker.",
+  "citations": [
+    "https://www.gov.uk/self-employed-national-insurance-rates"
+  ],
+  "checkedAt": "2026-12-12T04:36:39.746Z"
+}

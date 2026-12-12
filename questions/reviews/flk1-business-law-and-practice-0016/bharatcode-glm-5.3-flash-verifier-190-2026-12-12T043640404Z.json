@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0016",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-190",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "GOV.UK confirms 500 allowance and 10.75%/35.75% rates for 6 Apr 2026-5 Apr 2027. Redid: salary 45,000; IT on 32,430x20%=6,486; dividend headroom 50,270-45,000=5,270; chargeable dividends 24,500; 5,270x10.75%=566.525; 19,230x35.75%=6,874.725; total dividends 7,441.25; grand total 13,927.25, stated as 13,927.26 (rounding fine). BUT distractor figures do not reconcile to their stated methods: A 6,486+8,937.50 (25,000x35.75%, i.e. upper rate on dividends including the 500 allowance, and headroom ignored)=15,423.50 — the method is 'upper rate on dividends after salary has used the PA', which on these figures should be 25,000x35.75% or 24,500x35.75%=8,758.75 (6,486+8,758.75=15,244.75), so the stated figure quietly drops the 500. C 57,430x20%=11,486 does not reconcile with the reason given either: 57,430 includes the 500 allowance already deducted? 45,000+25,000-12,570=57,430, and 57,430x20%=11,486 is at least arithmetically consistent, though the whyWrong says C 'taxes all income at 20%' and 11,486 is that — fine. D: 6,486+ (24,500x10.75%=2,633.75) = 9,119.75, NOT 12,061.25; the reasoning claims 2,687.50 (25,000x10.75%) and that 12,061.25 'results from ignoring the higher rate', none of which produces 12,061.25. E: dividends-first calculation gives 25,000-10,500=14,500, 14,500x35.75%=5,183.75, plus 10,500x10.75%? Adding IT 6486 (or 5,188.80?) plus Class 1 2,594.40 does not yield 17,976.75 under any stated method. At least D and E are unreconcilable figures; A's stated method also does not yield its figure. Key B is right; the distractors need rebuilding so each figure follows from its stated method. Author deepseek, reviewer glm: independent maker.",
+  "citations": [
+    "https://www.gov.uk/tax-on-dividends"
+  ],
+  "checkedAt": "2026-12-12T04:36:40.405Z"
+}

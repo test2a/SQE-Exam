@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-191",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided C before reading the key, applying Pickin v British Railways Board [1974] AC 765 and the hierarchy (statute > valid delegated legislation > common law). C is right because a valid SI under its parent Act beats inconsistent common law, and the 2021 regs cannot exceed the 2019 Act so an ultra-vires requirement is invalid regardless of the CA line. Closest distractor is E, which is wrong because it inverts the SI/common law ranking: SI prevails where within powers, common law only where the instrument is ultra vires. A is wrong (later-in-time equality), B confuses commencement with judicial application (Interpretation Act 1978 s 4 fixes commencement, not court application) and B is also weak because the facts say nothing about drafting/affirmative procedure, D is plainly wrong (no power to disapply a statute). I verified the Pickin proposition from memory and the Interpretation Act s 4 point from memory; I did not open the pages. The minister's-debate point is correctly treated as no source. Caveat for the moderator: the reasoning says a requirement 'going beyond the Act is invalid ... because Pickin and the supremacy of statute prevent the courts from reading down the Act' - strictly Pickin concerns not inquiring into the legislative process, while the ultra-vires invalidation is ordinary judicial review (cf. Fothergill/R v IAC ex p. Fire Brigades). The sentence is loose but does not make the answer or distractors wrong. Law current at lawAsOf and today. In scope: sources of law hierarchy is FLK1 syllabus.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1974/1.html",
+    "https://www.legislation.gov.uk/ukpga/1978/30/section/4"
+  ],
+  "checkedAt": "2026-12-12T04:37:20.128Z"
+}

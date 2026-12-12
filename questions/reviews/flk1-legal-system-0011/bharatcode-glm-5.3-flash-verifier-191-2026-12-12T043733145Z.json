@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0011",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-191",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided C before reading the key. The matter is within LASPO 2012 Sch 1 Pt 1 para 1 (Children Act 1989 Part 4 orders), so s 9 exceptional funding does not apply; s 11(1)(b) sends the Director to the Merits Criteria Regulations. I opened SI 2013/104 reg 5: 'good' = 60% or more but under 80%, so ~70% is good, and reg 43 makes very good/good/moderate sufficient for full representation - C is right. I also opened SI 2013/480 reg 8 and confirmed both figures: monthly disposable income not exceeding 733 pounds and disposable capital not exceeding 8,000 pounds (para 2), qualified by the 3,000 pounds immigration threshold (para 3); the question's B and D use these correctly. Closest distractor is B, which is wrong on two counts: reg 7's gross-income cap disqualifies but does not confer eligibility, and it states the reg 8 figures as if they were the test B applies; D is wrong because disposable capital is an eligibility ceiling not a fund to exhaust, and the missing evidence is not a ground to refuse a case that passes; A is wrong because universal credit passports the means test but s 11(1)(b) merits still apply; E is wrong because care/supervision is expressly in scope (Sch 1 Pt 1 para 1 and Part 3 advocacy). I could not render reg 43's body (the page returned only navigation), so reg 43's sufficiency list is from memory; reg 5 (the figure that decides the case) was read in full and is current to 7 Dec 2026. Law current at lawAsOf and today. In scope: legal aid/means and merits is FLK1 access to justice.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2013/104/regulation/5",
+    "https://www.legislation.gov.uk/uksi/2013/480/regulation/8",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/11"
+  ],
+  "checkedAt": "2026-12-12T04:37:33.146Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0015",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-190",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Key figure correct: 120,000x25%=30,000; MR 3/200 x (250,000-120,000) = 130,000x0.015=1,950; 30,000-1,950=28,050; effective 23.375%. Confirmed main 25%/small 19% and 50,000-250,000 band on GOV.UK, and 2026 FA rates unchanged (fiscal year rates are set annually; the file cites s 18A-18D CTA 2010/F(No2)A 2023, not FA 2021 s 6 as the authority string says). Stop first: distractors. A 120,000x19%=22,800 reconciles; B 120,000x25%=30,000 reconciles; C 28,050 reconciles; E 120,000x20%=24,000 reconciles. But D's stated figure 22,800 pounds equals A's, not D's own method: the method described in D (19% on 50,000 + 25% on 70,000) gives 9,500+17,500=27,000, not 22,800. So D is not a distinct figure and two options carry the same number — singleBestAnswer and distractorsWrong need rework. The option D text needs either the figure 27,000 or a different method. Also the reasoning's claim that 'no apportionment for a rate change is needed' is correct only because FY2026 and FY2025 main and small rates coincide; the file should assert this on the financial-year rate table, not leave it as an assertion. Author deepseek, reviewer glm: independent maker.",
+  "citations": [
+    "https://www.gov.uk/corporation-tax-rates"
+  ],
+  "checkedAt": "2026-12-12T04:36:40.274Z"
+}

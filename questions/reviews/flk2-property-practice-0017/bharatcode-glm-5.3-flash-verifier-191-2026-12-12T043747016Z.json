@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0017",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-191",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "DEFECT. The marked answer is A: register the contract by searching the Land Charges Register against the seller's name before completion. That is a category error. A purchaser's own estate contract does not need protecting; it is the BUYER'S OWN contract that is being protected for HER benefit against the seller's later dealings. Searching the register and finding nothing does not protect the buyer's estate contract - protecting it means the buyer's solicitors register the estate contract against the SELLER, and on unregistered land the relevant protection of an estate contract is Class C(iv) registration, but that is registration by the buyer of her own contract, i.e. the buyer registers her contract, not searches for it. The option as written describes a search for prior registrations, which protects the buyer against earlier third-party interests; it does not protect the buyer's own contract. Worse, the option is ambiguous: 'register the contract by a search for the contract' conflates searching and registering. Add to that that the question's own facts, and the real issue, is the unrecorded right of way claimed by the adjoining owner. The correct pre-completion step on these facts is to raise the claimed right of way with the seller before completion and seek an indemnity covenant / take out insurance, or ensure the claim is dealt with, not a land-charges search. On the Standard Conditions (Fifth Edition 2018) cond 5.1.1 risk passes at exchange, so B is indeed wrong; cond 6.8 notice to complete is not the step, so C is wrong; D and E are wrong as explained. But with A as the key, the question has no properly correct option for the actual dispute, and the key does not answer the stem's problem. Fix: rekey to a step that addresses the disputed right of way (enquiries/indemnity/insurance) or rewrite A to state plainly that the buyer's solicitor searches the Land Charges Register against the seller for prior estate contracts before completion, and make the right-of-way story consistent. The reasoning also asserts LPA 1925 s 198(1) makes registration notice 'for all purposes' - correct - but then relies on s 4(6) LCA 1972 void-against-purchaser rule, which protects a THIRD PARTY with an estate contract against the buyer, not the buyer's own position, so the reasoning does not connect to the fact pattern. Law currency of the quoted provisions is fine. Fails answerCorrect, singleBestAnswer, reasoningSound. Not re-reviewing for lawCurrent/specInScope defects because the framing needs rewriting first; in scope, pre-completion is FLK2 syllabus.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1972/61/section/4",
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/198"
+  ],
+  "checkedAt": "2026-12-12T04:37:47.017Z"
+}
