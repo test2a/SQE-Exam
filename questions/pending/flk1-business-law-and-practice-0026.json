@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0026",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "insolvency-and-restructuring"
+  ],
+  "stem": "A company manufactures garden furniture and has traded profitably for six years. In April 2026 its directors, who are also its only shareholders, learned that a major contract had been lost and that the company could not meet the redundancy costs that would follow. Both directors concluded in April 2026 that there was no reasonable prospect of avoiding insolvent liquidation. Hoping to save the business, they took no advice, continued trading for seven months, paid their own salaries in preference to trade creditors, and sold a delivery van to a connected company for about 40 per cent of its market value. The company entered insolvent administration in November 2026 and a liquidator was appointed in December 2026. The liquidator has threatened proceedings under section 214 of the Insolvency Act 1986. Which statement best describes the directors' exposure?",
+  "options": [
+    {
+      "key": "A",
+      "text": "They may have to contribute to the company's assets, because they cannot show they took every step to minimise loss to creditors."
+    },
+    {
+      "key": "B",
+      "text": "They face no section 214 liability, because the company entered administration rather than going into insolvent liquidation."
+    },
+    {
+      "key": "C",
+      "text": "They are safe from section 214 while they acted honestly, since liability depends on fraud and not on the standard of care."
+    },
+    {
+      "key": "D",
+      "text": "They face liability only if they are disqualified as directors, because section 214 follows a disqualification order."
+    },
+    {
+      "key": "E",
+      "text": "They are safe because section 214 applies only where the company is a creditor's voluntary winding up rather than a compulsory one."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 214(2) of the Insolvency Act 1986 applies where the company has gone into insolvent liquidation and a director knew or ought to have concluded, at some time before the commencement of the winding up, that there was no reasonable prospect that the company would avoid going into insolvent liquidation or entering insolvent administration, and was a director at that time. Section 214(6A) makes the administration limb available on these facts. The standard is objective and partly subjective under section 214(4): the knowledge, skill and experience reasonably expected of a person carrying out those functions, together with what that director actually has. A defence lies under section 214(3) only if, after the condition was first satisfied, the director took every step to minimise the potential loss to creditors that he ought to have taken. The directors concluded in April 2026 that insolvent liquidation could not be avoided, then traded for seven months, preferred their own salaries and sold a van at a large undervalue. That is the opposite of minimising loss, so the liquidator's application is likely to succeed and the court may order contribution to the assets. Separately, sections 238 and 240 would let the same office-holder attack the sale of the van as a transaction at an undervalue within two years of the onset of insolvency with a connected person, but that is a distinct claim and does not answer the section 214 question. The best answer is A. B misreads section 214(2)(b), which need not be satisfied through liquidation alone.",
+  "whyWrong": {
+    "B": "Section 214(2)(b) of the Insolvency Act 1986, as extended, applies where there was no reasonable prospect that the company would avoid going into insolvent liquidation or entering insolvent administration, and section 214(6A) defines insolvent administration, so the route through administration does not defeat the claim.",
+    "C": "Section 214 does not require dishonesty. Section 214(4) applies an objective standard of the reasonably diligent director with the functions and the actual director's knowledge and skill, so honest but careless trading after the point of no return is exactly what it catches.",
+    "D": "Section 214 is a freestanding remedy on the liquidator's application, independent of the Company Directors Disqualification Act 1986; a disqualification order is neither a precondition nor a consequence of a section 214 declaration.",
+    "E": "Section 214 refers to the winding up of the company generally and draws no line between creditors' voluntary and compulsory winding up; the bases of voluntary winding up in Chapter IV of Part IV are not a precondition."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Insolvency Act 1986, s 214 (wrongful trading)",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/214"
+    },
+    {
+      "type": "statute",
+      "cite": "Insolvency Act 1986, s 238 (transactions at an undervalue)",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/238"
+    },
+    {
+      "type": "statute",
+      "cite": "Insolvency Act 1986, s 240 (relevant time under ss 238 and 239)",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/240"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — insolvency and restructuring: administration, winding up and directors' liability, in particular wrongful trading under section 214 of the Insolvency Act 1986",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-64",
+  "createdAt": "2026-12-12T09:15:00.000Z"
+}

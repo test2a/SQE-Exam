@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0025",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "company-finance-and-charges"
+  ],
+  "stem": "A private company granted a fixed charge over its factory in favour of a bank to secure a term loan drawn down on 3 March 2026. The charge was created on that date. The company went into administration on 2 December 2026. The administrator has now discovered that neither the company nor the bank delivered a statement of particulars or a certified copy of the debenture to the registrar, and no extension of time was ever ordered by the court. The bank asks what its security is now worth in the administration. Which statement best describes the position between the bank and the administrator?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The charge remains fully effective in the administration, because failure to register is an offence by the company which does not affect the security itself."
+    },
+    {
+      "key": "B",
+      "text": "The charge is void against the administrator, and the loan is extinguished because the company obtains the money back from the bank."
+    },
+    {
+      "key": "C",
+      "text": "The charge is merely ineffective until registered, and registration at any time before the administration ends restores it with the priority it would have had."
+    },
+    {
+      "key": "D",
+      "text": "The charge is void against the administrator as security for the debt, but the company's obligation to repay the money secured by it remains in place."
+    },
+    {
+      "key": "E",
+      "text": "The charge is valid against the administrator but is void only in a liquidation, because the administrator must first consider a company voluntary arrangement."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 859A of the Companies Act 2006 requires the company or any person interested in the charge to deliver a section 859D statement of particulars, with a certified copy of the instrument where the charge is created or evidenced by one, within the period allowed for delivery. By section 859A(4) and section 859E that period is 21 days beginning with the day after the date of creation. The charge was created on 3 March 2026 and nothing was delivered, so the deadline expired around 24 March 2026. Section 859H(1) then applies, and section 859H(3) makes the charge void so far as any security on the company's property is conferred by it against a liquidator, an administrator and a creditor of the company. The company entered administration on 2 December 2026, so the charge confers no security against the administrator. Section 859H(4) is decisive on the loan: subsection (3) is without prejudice to any contract or obligation for repayment, and the money secured becomes immediately payable. The bank therefore becomes an unsecured creditor for the outstanding loan but cannot enforce the fixed charge over the factory. The best answer is D. E is close because section 859H(3) lists a liquidator first, but it expressly names an administrator too.",
+  "whyWrong": {
+    "A": "Registration is not merely a criminal matter: section 859H(3) of the Companies Act 2006 makes an unregistered charge void as security against an administrator, and section 859H(4) applies the same consequence when the company enters administration, not only liquidation.",
+    "B": "Section 859H(4) preserves the contract or obligation for repayment and makes the money secured immediately payable, so the debt survives; only the security over the factory is void against the administrator.",
+    "C": "The 21-day period allowed for delivery is a fixed window beginning the day after creation, and late delivery does not revive the charge; the only route to an extension is an order under section 859F, which was never made, so registration after the administration began cannot restore priority.",
+    "E": "Section 859H(3) expressly makes a late-registered charge void against an administrator as well as a liquidator and a creditor; an administrator's duty to consider a company voluntary arrangement does not postpone that consequence."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 859A (charges created by a company; 21-day period allowed for delivery)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/859A"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 859E (date of creation of charge)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/859E"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 859F (extension of period allowed for delivery)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/859F"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 859H (consequence of failure to deliver charges)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/859H"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — company finance: loan capital and the registration of charges under Part 25 of the Companies Act 2006",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-64",
+  "createdAt": "2026-12-12T09:10:00.000Z"
+}

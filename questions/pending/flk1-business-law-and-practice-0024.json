@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0024",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "shares-and-shareholders"
+  ],
+  "stem": "A private company limited by shares was incorporated in 2019 with a bespoke set of articles. Those articles neither grant the directors any authority to allot shares nor prohibit them from doing so. The company has only one class of shares, all ordinary. Its shareholders are the two founders and a seed investor. The company now wishes to issue 50,000 new ordinary shares to a new investor introduced by one founder. No shareholder resolution has yet been passed. An existing shareholder holds a side letter with the seed investor promising a right of first refusal over any new shares. The board asks whether it can simply proceed with the allotment at a board meeting. Which statement best describes the directors' position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The directors may allot the shares without further authority, but must then file a confirmation statement within 14 days of the allotment."
+    },
+    {
+      "key": "B",
+      "text": "The directors may allot the shares without authority from the shareholders under section 550 of the Companies Act 2006."
+    },
+    {
+      "key": "C",
+      "text": "The directors may not allot until the articles are amended by special resolution, after which no further shareholder step is required."
+    },
+    {
+      "key": "D",
+      "text": "The directors need authorisation by ordinary resolution, and the allotment must also be preceded by an offer to the existing holders."
+    },
+    {
+      "key": "E",
+      "text": "The directors need authorisation by ordinary resolution, which may be given for up to ten years at a time and removes any pre-emption."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 550 of the Companies Act 2006 provides that where a private company has only one class of shares, the directors may allot shares of that class except to the extent that they are prohibited from doing so by the articles. The company has one class, all ordinary, and the bespoke articles neither authorise nor prohibit allotments, so the section applies of its own force and there is no need for a section 551 authorisation by the members. Section 561 pre-emption does not stand in the way either: section 567(1) allows sections 561 and 562 to be excluded by provision in the articles of a private company, and section 567(3) treats an authorisation in the articles that is inconsistent with those sections as such an exclusion. Because the articles confer no pre-emption procedure at all, the exclusion operates. Once the shares are allotted, section 555 requires the return of allotment to be delivered to the registrar, which is what the confirmation statement cannot replace. The best answer is B. A is wrong because the filing duty is a return of allotment, not a confirmation statement. C is wrong because a special resolution is unnecessary. D and E correctly spot the alternative route of a section 551 authorisation but then attach a pre-emption requirement the article exclusion has removed.",
+  "whyWrong": {
+    "A": "The requirement after an allotment under section 555 of the Companies Act 2006 is to deliver a return of allotment to the registrar within one month, not to file a confirmation statement within 14 days; the confirmation statement is an annual document and does not record the allotment.",
+    "C": "An authorisation to allot may be given by ordinary resolution under section 551 of the Companies Act 2006 and need not appear in the articles at all, so there is no need for an amendment by special resolution.",
+    "D": "This correctly identifies the section 551 authorisation route but adds a pre-emption step: because the private company's articles contain no pre-emption provision, section 567(3) treats that silence as an exclusion of section 561, so no offer to existing holders is required.",
+    "E": "This correctly identifies the section 551 authorisation route but states the maximum period wrongly: section 551(3)(b) caps the authorisation at five years from the passing of the resolution, not ten years."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 550 (power of directors to allot shares: private company with only one class of shares)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/550"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 551 (authority to allot: maximum amount and five-year limit)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/551"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 561 and 567 (pre-emption and its exclusion by the articles of a private company)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/561"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 567",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/567"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 555 (return of allotment)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/555"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business Law and Practice — shares and shareholders: allotment of shares, directors' power to allot, authority to allot and statutory pre-emption",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-64",
+  "createdAt": "2026-12-12T09:05:00.000Z"
+}
