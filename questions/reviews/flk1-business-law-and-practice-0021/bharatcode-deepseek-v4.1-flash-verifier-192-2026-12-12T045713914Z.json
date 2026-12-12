@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0021",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-192",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E from the stem before reading the key, then recomputed every option with the 2026/27 figures checked on GOV.UK: PA 12,570, basic band to 50,270 at 20%, dividends 10.75/35.75/39.35 with a 500 allowance (Tax on dividends page shows the 6 Apr 2026 to 5 Apr 2027 table). A: 29,500 x 35.75% = 10,546.25 and the upper rate cannot bite at total income 30,000. B: 30,000 x 10.75% = 3,225, wrong because the 500 allowance is taxed at nil. C: 30,000 x 20% = 6,000, ignores the PA. D: 29,500 x 20% = 5,900, wrong rate. E: salary (30,000 - 12,570) = 17,430 x 20% = 3,486; dividends (30,000 - 500) = 29,500 x 10.75% = 3,171.25; difference 3,486 - 3,171.25 = 314.75. All of 29,500 falls in the basic band, so no higher-rate slice. Checked 3,171.25 x 1 = 3,171.25 to the penny and the subtraction to the penny. Closest distractor B (forgets the nil-rate allowance). Stated figures follow from the stated methods; figures script clean. Income tax only, NI and CT excluded in the stem as the reasoning says. Law current at 2026-12-03 and today; treated as within business taxation of FLK1.",
+  "citations": [
+    "https://www.gov.uk/income-tax-rates"
+  ],
+  "checkedAt": "2026-12-12T04:57:13.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0022",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-192",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B from the stem. Opened ITA 2007 s 64 on legislation.gov.uk: s 64(2) allows deduction for the loss-making year, the previous year or both, and s 64(5) requires the claim on or before the first anniversary of the normal self-assessment filing date for the loss-making year, i.e. 31 January 2029 for 2026/27 (filing date 31 January 2028 plus one year). Opened s 72: early trade losses relief is confined to the first 4 years, so it cannot help a trade begun in 2018; HS227 (2026) s 6 confirms the 4-year window and the instruction not to claim if the trade was first carried on before 6 April 2020, so A's three-year earliest-first carry back is not available and terminal relief (HS227 s 10) needs cessation. Opened TMA 1970 s 43(1): four years 'subject to any provision of the Taxes Acts prescribing a longer or shorter period', so E fails on s 64(5). C fails because relief is by claim; D fails on the words of s 64(2). Arithmetic: loss 20,000 is less than 2026/27 other income 45,000 and than 2025/26 total income 62,000, so it is fully relieved; the HS227 s 7 cap is the higher of 50,000 and 25% of adjusted total income, so no restriction. Closest distractor E. Law current at 2026-12-03 and today; figures script clean; PAYE is in business taxation of FLK1.",
+  "citations": [
+    "https://www.gov.uk/government/publications/losses-hs227-self-assessment-helpsheet/hs227-losses-2026"
+  ],
+  "checkedAt": "2026-12-12T04:57:13.983Z"
+}
