@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0010",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "investment-and-delegation"
+  ],
+  "stem": "A woman died last month leaving the residue of her estate on accumulation and maintenance trusts for her two grandchildren. The will contains no investment powers and refers to no statute. The two trustees are her brother, a retired teacher, and her nephew, a builder, and neither of them has ever managed a share portfolio. The estate holds £400,000 in cash and the trustees propose to spend £380,000 of it on a single holding of shares in the company the deceased's husband once ran. When the solicitors advise on the steps the trustees must take before investing the fund in that way, which requirement most accurately reflects their duties under the Trustee Act 2000?",
+  "options": [
+    {
+      "key": "A",
+      "text": "They need not consider diversification or suitability, because as an absolute owner could buy that holding the general power of investment is unlimited."
+    },
+    {
+      "key": "B",
+      "text": "They must obtain advice from a person qualified in financial matters, and that duty applies whatever they may conclude about its necessity."
+    },
+    {
+      "key": "C",
+      "text": "They must apply to the court for authority to invest before departing from a prudent spread of investments across the fund."
+    },
+    {
+      "key": "D",
+      "text": "They must weigh the holding's suitability and the trust's need for diversification, and obtain and consider proper advice on the investment."
+    },
+    {
+      "key": "E",
+      "text": "They must delegate the investment decision to a discretionary fund manager and review that appointment from time to time."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "The will confers no investment power, so the trustees rely on the general power of investment in Trustee Act 2000 s 3, and by s 4(1) they must have regard to the standard investment criteria: under s 4(3) the suitability to the trust of that kind of investment and of the particular holding, and the need for diversification so far as appropriate to the trust's circumstances. Section 4(2) also requires them to review the investments from time to time and consider whether they should be varied. Section 5(1) requires a trustee, before exercising a power of investment, to obtain and consider proper advice on how the power should be exercised in the light of those criteria. Proper advice is the advice of a person reasonably believed to be qualified by ability and practical experience in financial matters (s 5(4)). Two inexperienced trustees putting almost the whole fund into one private holding plainly engage both duties: suitability and diversification must be weighed, and the exception in s 5(3) for advice that is unnecessary or inappropriate can hardly apply to first-time lay trustees making a £380,000 purchase. Option B is the nearest miss, and it fails because it turns a qualified duty into an absolute one.",
+  "whyWrong": {
+    "A": "Section 3 confers a wide power, but s 4(1) imposes the separate duty to have regard to suitability and diversification whenever a power of investment is exercised, and an absolute owner is subject to no such duty.",
+    "B": "It is close, but the duty is not unqualified: s 5(3) excuses a trustee who reasonably concludes that in all the circumstances it is unnecessary or inappropriate to obtain advice, so the duty is not absolute.",
+    "C": "No court authority is needed to invest under the general power of investment. The statute governs how the power is exercised; it does not require prior judicial approval for a lower-risk portfolio.",
+    "E": "Delegation under s 11 is a power, not a duty, and it is confined to the delegable functions; the trustees may make the investment decision themselves if they comply with ss 4 and 5."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, s 4",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/4"
+    },
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, s 5",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/5"
+    },
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, s 3",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/3"
+    },
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, s 11",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/11"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Trusts — investment and delegation (Trustee Act 2000, ss 4 and 5); SQE1 specification, FLK2 Trusts: trustees' powers and duties",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-60",
+  "createdAt": "2026-12-12T07:46:20.659Z"
+}

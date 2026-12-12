@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0012",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "purpose-trusts-and-unincorporated-associations"
+  ],
+  "stem": "A woman who had been a founder member of a local amateur dramatics society for thirty years has died. By her will she left £50,000 to the society to be used for staging plays in the village hall. The society is an unincorporated association with no legal personality, a written constitution allowing rehearsals and performances, annual subscriptions and provision for dissolution with the proceeds divided among the members. It is also a registered charity. The executors ask for advice on whether the gift is effective and on what terms the money will be held, given that the society continues to perform each year. Which statement most accurately describes how the gift takes effect?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The gift takes effect as a purpose trust, and because its aim is charitable the purposes may be enforced by the Attorney General."
+    },
+    {
+      "key": "B",
+      "text": "The gift lapses, since the society has no legal personality and therefore cannot be a beneficiary under a will."
+    },
+    {
+      "key": "C",
+      "text": "The gift takes effect as a gift to the members for the time being, subject to the rules of the constitution, so no member may sever a share."
+    },
+    {
+      "key": "D",
+      "text": "The gift takes effect as a gift to the members living at the date of death, who hold the fund as joint tenants between them."
+    },
+    {
+      "key": "E",
+      "text": "The gift takes effect as an outright gift to the society itself, which takes a legal title subject to the charitable status it holds."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "A gift to an unincorporated association usually takes effect as a gift to its members at the time of the gift, subject to their contractual rights and liabilities towards one another under the constitution: Neville Estates v Madden [1962] Ch 832 at 849, where Cross J described the usual construction as a gift to the existing members, not as joint tenants, but subject to their contractual rights and liabilities towards one another. This analysis explains why the gift does not fail for perpetuity or uncertainty: under that construction a member cannot sever a share, and it accrues to the other members on death or resignation, including to those who joined after the gift. The Court of Appeal adopted the same analysis in Haque v Hussain [2024] EWCA Civ 806. Here the settlor was a member while she was alive, the constitution permits the society's activities and provides for division of the proceeds only on dissolution, and the money is held for the members for the time being, subject to that constitution. A purpose trust would arise only if the gift were construed differently and the association were charitable.",
+  "whyWrong": {
+    "A": "That is the alternative construction, available where a donor's intention is to benefit the purposes rather than the members, but it is not how such a gift is usually construed, so it cannot be the most accurate description.",
+    "B": "Lack of legal personality does not defeat the gift. The members as a body can take beneficially even though there is no separate legal entity to receive a legal title, as the usual construction shows.",
+    "D": "The members take as beneficial owners for the time being subject to the constitution, so membership changes do not cut off later joiners; describing them as joint tenants at the death ignores that limit.",
+    "E": "The society cannot itself take a legal title, having no legal personality, and the disposition of shares on dissolution matters because the fund belongs to the members rather than to the society."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Neville Estates Ltd v Madden [1962] Ch 832"
+    },
+    {
+      "type": "case",
+      "cite": "Haque v Hussain [2024] EWCA Civ 806",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/806"
+    },
+    {
+      "type": "case",
+      "cite": "Hanchett-Stamford v Attorney General [2008] EWHC 330 (Ch)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2008/330"
+    },
+    {
+      "type": "case",
+      "cite": "Re Recher's Will Trusts [1972] Ch 526"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Trusts — purpose trusts and unincorporated associations (Neville Estates v Madden and gifts to unincorporated associations)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-60",
+  "createdAt": "2026-12-12T07:46:21.135Z"
+}

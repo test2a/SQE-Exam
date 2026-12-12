@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0011",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "tracing-and-following"
+  ],
+  "stem": "A trustee of a family trust, who was also its bookkeeper, misappropriated £20,000 of trust money held solely for the trust and paid it into his own current account. That account already held £15,000 of his own money, and he then spent £12,000 of the mixed balance on his own living expenses. A week later he paid a further £30,000 of his own money into the account, and it now stands at £53,000. The trust has just discovered the misappropriation and the trustee still holds the account. The beneficiaries wish to trace their £20,000 into what remains of that mixed fund. What is the maximum sum they can recover from the account on the basis of the rule in Re Hallett's Estate and the lowest intermediate balance rule?",
+  "options": [
+    {
+      "key": "A",
+      "text": "£20,000, because the spent money is treated as his own until it ran out, and later payments of his own money do not replace the trust fund."
+    },
+    {
+      "key": "B",
+      "text": "£35,000, because the trust money is treated as the first money withdrawn and the whole later balance is held as a charge."
+    },
+    {
+      "key": "C",
+      "text": "£12,000, because the lowest balance after the trust money was paid in is the limit of the beneficiaries' claim."
+    },
+    {
+      "key": "D",
+      "text": "£53,000, because the trust has a charge over the whole of the mixed fund as it stands at the date of discovery."
+    },
+    {
+      "key": "E",
+      "text": "£23,000, because the beneficiaries share the remaining fund with the trustee in proportion to the sums paid in."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The money was paid in cash into the trustee's own account, so this is following the trust money rather than any substitution of it into an asset, which is the different question addressed in Re Oatway. Where a trustee mixes trust money with his own in a bank account and draws on the account, the trustee is presumed to have drawn out his own money first and to have kept the trust money in the account: In re Hallett's Estate (1880) 13 Ch D 696, where Jessel MR held that a trustee who spends money from a mixed fund must be taken to have spent his own. The lowest intermediate balance rule then limits the claim to the smallest balance the trust money reached after mixing. Here only £12,000 was spent, and the trustee's own £15,000 absorbed that outgoing in full, so the trust's £20,000 never diminished. The later £30,000 is his own and does not enlarge the claim, though it does not count against the trust either. The claim therefore remains £20,000 and no more.",
+  "whyWrong": {
+    "B": "This inverts Re Hallett's Estate and imports the first-in-first-out ordering of Clayton's Case, which the Court of Appeal refused to apply as between a trustee and the beneficiary of a mixed account.",
+    "C": "£12,000 is the amount withdrawn, not the lowest balance. The balance ran from £35,000 to £23,000, and that £23,000 still exceeded the £20,000 of trust money, so the trust fund was never depleted.",
+    "D": "The lowest intermediate balance rule caps the claim at the least sum the trust money reached; the trustee's own £30,000 paid in later does not become trust money, and is held to his own account.",
+    "E": "Proportionate sharing applies between rival beneficiaries with competing equitable claims on a deficient fund, not between a beneficiary and the defaulting trustee who mixed the money with his own."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "In re Hallett's Estate; Knatchbull v Hallett (1880) 13 Ch D 696"
+    },
+    {
+      "type": "case",
+      "cite": "Re Oatway; Hertslet v Oatway [1903] 2 Ch 356"
+    },
+    {
+      "type": "case",
+      "cite": "Lapome Ltd v Kemp [2023] EWHC 1564 (Ch)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2023/1564"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Trusts — tracing and following (following misapplied money into a mixed bank account; Re Hallett's Estate and the lowest intermediate balance rule)",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-60",
+  "createdAt": "2026-12-12T07:46:20.900Z"
+}

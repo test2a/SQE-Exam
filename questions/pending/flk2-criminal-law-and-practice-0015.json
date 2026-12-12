@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0015",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "causation"
+  ],
+  "stem": "The defendant stabbed the victim once in the abdomen, causing a wound that would ordinarily have healed without surgery. The wound was closed at hospital but became infected on the ward three days later. A consultant physician gives evidence that the correct antibiotic was prescribed and that, administered as directed, it would very probably have saved the victim, but that a nurse omitted the drug for two shifts, by which time the infection was irretrievable. The stabbing remains an operating cause of death. The defendant is charged with murder, and his counsel argues that the nursing omission broke the chain of causation. Which statement best describes the correct legal position on the defendant's liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The defendant must be acquitted of both murder and manslaughter, because the negligent treatment replaced his act as the cause of death."
+    },
+    {
+      "key": "B",
+      "text": "The defendant remains liable because his act was an operating and substantial cause of death; medical treatment breaks the chain only if it is so overwhelming and independent of his act as to make that act insignificant."
+    },
+    {
+      "key": "C",
+      "text": "The defendant remains liable, since no act or omission of a doctor or nurse can ever break the chain of causation."
+    },
+    {
+      "key": "D",
+      "text": "The defendant's liability depends only on whether the victim would have died but for the stabbed wound, the nursing omission being irrelevant."
+    },
+    {
+      "key": "E",
+      "text": "The defendant is liable only for manslaughter, since the intervening negligence reduces the culpability of his act."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Causation has two limbs. Factual causation is the 'but for' test: the defendant's conduct must be a sine qua non of the result, which on the agreed medical evidence it plainly is, since the victim would not have been stabbed and infected without it. Legal causation then asks whether the defendant's act was an operating and substantial cause of death at the moment of death, an approach confirmed in R v Smith [1959] 2 QB 35, where the Court of Appeal upheld a murder conviction although the victim was dropped twice on the way to the sick bay and was wrongly given a saline transfusion instead of blood, the court holding that only medical treatment so overwhelming and independent of the accused's act as to make that act insignificant would suffice to break the chain. R v Cheshire [1991] 1 WLR 844 restated the test in the same demanding terms and added that the court's own view of the surgeon's or nurse's conduct is largely irrelevant. Here the stabbing remains an operating cause and the omission to administer the correct antibiotic, although negligent and a cause of death in fact, is not so overwhelming as to make the defendant's act insignificant; the defendant remains liable for murder on the mens rea alleged. Option C overstates the rule, since gross medical negligence can in principle break the chain; option D stops at the 'but for' limb; option A reverses the outcome; option E has no basis, because the intervening negligence does not alter the mens rea charged or reduce murder to manslaughter.",
+  "whyWrong": {
+    "A": "Negligent or even grossly negligent medical treatment is not automatically a new cause of death. R v Smith and R v Cheshire establish that the treatment must be so overwhelming and independent that the defendant's act no longer counts, and a two-shift omission of a correct antibiotic does not reach that threshold.",
+    "C": "The chain can be broken by medical treatment which is so grossly negligent and independent that it makes the original injury insignificant, so the defendant's liability is not absolute; the rule is merely a demanding one rather than one that excludes the possibility altogether.",
+    "D": "The 'but for' test alone establishes factual causation only; legal causation also requires the defendant's act to remain an operating and substantial cause of death, so the consequences of the nursing omission must still be assessed.",
+    "E": "The intervening negligence does not downgrade the offence: if the defendant's act remains an operating cause of death, it remains an operating cause whether the charge is murder or manslaughter, and the partial defences alone reduce murder to manslaughter."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "R v Smith [1959] 2 QB 35"
+    },
+    {
+      "type": "case",
+      "cite": "R v Cheshire [1991] 1 WLR 844"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Criminal Law and Practice — causation in criminal law (factual causation and novus actus interveniens in medical treatment)",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-61",
+  "createdAt": "2026-12-12T09:10:00.000Z"
+}

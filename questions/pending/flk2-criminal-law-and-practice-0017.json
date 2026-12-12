@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0017",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "appeals-and-youth-justice"
+  ],
+  "stem": "An adult defendant was convicted of robbery after a Crown Court trial before a jury. He wants to challenge the conviction, relying on three matters: the judge's summing up of the identification evidence, which he says was unfair; a witness who says he was not in the area and who was found only after the verdict; and his belief that the jury reached their verdict too quickly. His solicitor advises on the test the Court of Appeal will apply on an appeal against conviction, the leave needed to appeal, and the outcome of a successful appeal. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The Court of Appeal may allow the appeal only if the judge's summing up amounted to an error of law, because questions of fact cannot be argued on an appeal against conviction."
+    },
+    {
+      "key": "B",
+      "text": "The Court of Appeal will quash the conviction whenever the trial judge has misstated the law, whatever the effect of the misstatement."
+    },
+    {
+      "key": "C",
+      "text": "The Court of Appeal must allow the appeal if it thinks the conviction unsafe and must dismiss it in any other case; leave is needed, notice must normally be given within 28 days of conviction, and if the appeal is allowed the conviction is quashed and a retrial may be ordered."
+    },
+    {
+      "key": "D",
+      "text": "The Court of Appeal must allow the appeal if it considers that the verdict of the jury is unreasonable or cannot be supported having regard to the evidence, and must otherwise dismiss it."
+    },
+    {
+      "key": "E",
+      "text": "An appeal against conviction requires no leave if it is based on a question of mixed law and fact, and the Court of Appeal must retry the case itself if it allows the appeal."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "By section 1(1) of the Criminal Appeal Act 1968 a person convicted on indictment may appeal to the Court of Appeal against conviction, and by s 1(2) such an appeal lies only with the leave of the Court of Appeal, or without leave if the trial judge grants a certificate that the case is fit for appeal within 28 days of conviction, so leave remains necessary here, because no certificate has been granted. Section 18(2) requires notice of appeal to be given within twenty-eight days from the date of conviction, which the Court may extend under s 18(3). The merits are governed by s 2(1), substituted with effect from 1 January 1996 by the Criminal Appeal Act 1995, s 2(1): the Court shall allow the appeal if it thinks the conviction is unsafe and shall dismiss it in any other case, so the single controlling question is whether the conviction is unsafe. If it allows the appeal, s 2(2) requires it to quash the conviction, and by s 7(1) it may order a retrial where the interests of justice so require. Each of the grounds the defendant raises goes to whether the jury's verdict is unsafe rather than to a separate legal test. Option A is wrong because questions of fact may be argued with leave; B and D substitute for s 2(1) the older law, and a test drawn from a different statutory context, respectively; E misstates both the need for leave and the consequence of a successful appeal.",
+  "whyWrong": {
+    "A": "An appeal may be brought on any ground, and s 1(2) makes any ground involving a question of fact, or mixed law and fact, arguable with the leave of the Court of Appeal; the unfairness of the summing up is itself a ground of appeal.",
+    "B": "Since 1 January 1996 s 2(1) contained no separate ground of a wrong decision on a question of law; the Court asks whether the conviction is unsafe, and a mere misdirection that has no bearing on the safety of the conviction does not require the conviction to be quashed.",
+    "D": "The phrase about a verdict that is unreasonable or cannot be supported having regard to the evidence belongs to the Scottish appeal provisions; in England and Wales s 2(1) of the Criminal Appeal Act 1968 requires the Court to allow an appeal where it thinks the conviction is unsafe.",
+    "E": "Section 1(2) provides that an appeal lies only with the leave of the Court of Appeal or, within 28 days, on a certificate of the trial judge, and the Court does not retry the case itself; it either orders a retrial under s 7 or declares a verdict of acquittal under s 2(3)."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Criminal Appeal Act 1968, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Criminal Appeal Act 1968, s 2",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/2"
+    },
+    {
+      "type": "statute",
+      "cite": "Criminal Appeal Act 1968, s 7",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/7"
+    },
+    {
+      "type": "statute",
+      "cite": "Criminal Appeal Act 1968, s 18",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/18"
+    },
+    {
+      "type": "statute",
+      "cite": "Criminal Appeal Act 1995, s 2",
+      "url": "https://www.legislation.gov.uk/ukpga/1995/35/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Criminal Law and Practice — appeals and youth justice (appeal against conviction to the Court of Appeal, Criminal Appeal Act 1968)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-61",
+  "createdAt": "2026-12-12T09:10:00.000Z"
+}

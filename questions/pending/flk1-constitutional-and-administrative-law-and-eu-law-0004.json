@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "id": "flk1-constitutional-and-administrative-law-and-eu-law-0004",
+  "flk": "FLK1",
+  "subject": "constitutional-and-administrative-law-and-eu-law",
+  "topics": [
+    "parliament-and-legislation"
+  ],
+  "stem": "A tradeswoman challenges a byelaw made by a district council, arguing that the byelaw penalises conduct authorised by an Act of Parliament passed several years earlier. Her case depends on her contention that Parliament, by passing the general words of a later Act, must be taken to have repealed those provisions of the earlier Act, even though the later Act says nothing about them. Her solicitor is preparing advice on how the court is likely to approach that contention. Which statement best describes how the court will approach her contention?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The court must strike down the later Act, because an Act passed by one Parliament cannot alter rights created by an earlier Parliament."
+    },
+    {
+      "key": "B",
+      "text": "Once the byelaw has been made, the court may apply it notwithstanding the terms of the earlier Act, because delegated legislation ranks above the statute that authorised it."
+    },
+    {
+      "key": "C",
+      "text": "The court will give effect to the byelaw unless the later Act shows an actual intention to repeal, because general words do not impliedly repeal constitutional provisions."
+    },
+    {
+      "key": "D",
+      "text": "The court will look only at the later Act when it is passed, because statutory drafters are presumed not to know of provisions in earlier Acts."
+    },
+    {
+      "key": "E",
+      "text": "Because the tradeswoman is a private individual and not a public authority, the court will not construe the two Acts against one another at all."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Parliamentary sovereignty means that a later Act can override an earlier one, but the courts identify an override by construing the two statutes together. For ordinary statutes the common law doctrine of implied repeal applies: where two Acts are irreconcilably inconsistent, the earlier is repealed pro tanto by the later. In Thoburn v Sunderland City Council Laws LJ distinguished ordinary from constitutional statutes. Ordinary statutes may be impliedly repealed; a constitutional statute may be repealed or significantly amended only by express words, or by words so specific that an actual intention to repeal is irresistible, because general words do not satisfy that test. It is for the courts to police that principle, and Parliament's sovereignty is preserved because it can always repeal a constitutional statute expressly. The provisions the tradeswoman relies on have that special status, so the byelaw does not yield simply because a later Act used general words. Option C therefore states the position. The closest distractor is A: it treats Parliament as unable to alter earlier legislation at all, which is the opposite error.",
+  "whyWrong": {
+    "A": "This reverses parliamentary sovereignty. A later Parliament can always alter or repeal the work of an earlier one, provided the intention to do so is expressed in the later Act; what it cannot do is bind or disable its successors.",
+    "B": "Delegated legislation cannot outrank its parent statute. A byelaw is subordinate to the Act that authorises it, and if it is inconsistent with that Act it is ultra vires and void, not overriding.",
+    "D": "The courts construe the whole statute book, not the later Act in isolation; that is exactly what the implied-repeal doctrine requires. A drafter's presumed ignorance of earlier Acts is not an interpretive starting point in English law.",
+    "E": "The court must construe the two Acts against one another whatever the status of the litigant. Judicial review is quite often brought by private individuals, and the same rule of construction applies in civil proceedings."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Thoburn v Sunderland City Council [2002] EWHC 195 (Admin); [2003] QB 151",
+      "url": "https://www.bailii.org/ew/cases/EWHC/Admin/2002/195.html"
+    },
+    {
+      "type": "statute",
+      "cite": "European Union (Withdrawal) Act 2018, s 1 (European Communities Act 1972 repealed on exit day)",
+      "url": "https://www.legislation.gov.uk/ukpga/2018/16/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Constitutional and Administrative Law and EU Law — Parliament, legislation and delegated legislation: parliamentary sovereignty, express and implied repeal, constitutional statutes (Thoburn)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-62",
+  "createdAt": "2026-12-12T10:30:00.000Z"
+}
