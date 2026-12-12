@@ -7,7 +7,7 @@
   "topics": [
     "business-taxation-income-and-corporation-tax"
   ],
-  "stem": "A client is an employee with a salary of 60,000 pounds for 2026/27. In the same year she receives 4,000 pounds of interest from a building society account, paid gross. She has no other income of any kind, makes no pension contributions and no Gift Aid donations, and her adjusted net income is well below 100,000 pounds. Her employer has not collected any tax on the interest. She asks how much income tax falls due on the 4,000 pounds of interest for the year, leaving the tax on her salary and all national insurance out of account. Which figure is right?",
+  "stem": "A client is an employee with a salary of 60,000 pounds for 2026/27. In the same year she receives 4,000 pounds of interest from a building society account, paid gross and with no tax stopped at source. She has no other income of any kind, makes no pension contributions and no Gift Aid donations, and her adjusted net income is below 100,000 pounds. She asks how much income tax falls due on the 4,000 pounds of interest for the year, leaving the tax on her salary and all national insurance aside. Which figure is right?",
   "options": [
     {
       "key": "A",
@@ -15,7 +15,7 @@
     },
     {
       "key": "B",
-      "text": "1,200 pounds, because the whole of the 500 pound personal savings allowance is charged at 20 per cent rather than at nil."
+      "text": "1,200 pounds, because her personal savings allowance is 1,000 pounds and the other 3,000 pounds is taxed at 40 per cent."
     },
     {
       "key": "C",
@@ -23,20 +23,20 @@
     },
     {
       "key": "D",
-      "text": "1,400 pounds, because her personal savings allowance is 500 pounds and the remaining 3,500 pounds is taxed at the higher rate."
+      "text": "1,400 pounds, because her allowance is 500 pounds and the 3,500 pounds left is taxed at 40 per cent."
     },
     {
       "key": "E",
-      "text": "1,260 pounds, because the interest is taxed at the savings higher rate of 36 per cent."
+      "text": "1,260 pounds, because the interest is taxed at a savings higher rate of 36 per cent."
     }
   ],
   "answer": "D",
-  "reasoning": "Savings income is taxed last, after non-savings income, and the band is fixed by adding all the interest to the other income. Her salary less the 12,570 pound personal allowance for 2026/27 leaves 47,430 pounds of taxable income, which is more than the 37,700 pound basic rate limit, so she is a higher rate taxpayer and every pound of the interest lies above the basic rate limit. Income Tax Act 2007 s 12B(3) gives a higher rate taxpayer who has no additional rate income a personal savings allowance of 500 pounds, which s 12A charges at the savings nil rate. So 500 pounds is taxed at nil, 3,500 pounds is left, and 3,500 pounds at the 40 per cent higher rate for 2026/27 is 1,400 pounds. Option C is the closest distractor: it uses the right allowance but the wrong rate.",
+  "reasoning": "Savings income is taxed last, after non-savings income, and the band is fixed by adding all the interest to the other income. Her salary less the 12,570 pound personal allowance for 2026/27 leaves 47,430 pounds of taxable income, which is more than the 37,700 pound basic rate limit, so she is a higher rate taxpayer and every pound of the interest lies above the basic rate limit. Income Tax Act 2007 s 12B(3) gives a higher rate taxpayer who has no additional rate income a personal savings allowance of 500 pounds, which s 12A charges at the savings nil rate of 0 per cent. That leaves 3,500 pounds, and 3,500 pounds at the 40 per cent higher rate for 2026/27 is 1,400 pounds. Option C is the closest distractor: it uses the right allowance but charges the 3,500 pounds at the basic rate of 20 per cent, giving 700 pounds, when the 40 per cent rate applies. Option E invents a 36 per cent savings higher rate; the savings rates for 2026/27 mirror the main rates, so it is 40 per cent.",
   "whyWrong": {
     "A": "This taxes all 4,000 pounds at 40 per cent, giving 1,600 pounds, and so gives her no personal savings allowance at all; that allowance is nil only for a taxpayer with additional rate income, which she does not have on these facts.",
-    "B": "This taxes 4,000 pounds at 40 per cent, giving 1,600 pounds, then taxes the 500 pound personal savings allowance itself at 20 per cent, which is 100 pounds, and deducts that to reach 1,200 pounds. The allowance is charged at the savings nil rate of 0 per cent under s 12A, not at 20 per cent, and 3,500 pounds at 40 per cent is 1,400 pounds.",
+    "B": "This gives her the 1,000 pound allowance that s 12B(4) reserves for a taxpayer with no higher rate income, then taxes the other 3,000 pounds at 40 per cent, which is 1,200 pounds. Her taxable income of 47,430 pounds exceeds the 37,700 pound basic rate limit, so s 12B(3) sets her allowance at 500 pounds, and 3,500 pounds at 40 per cent is 1,400 pounds.",
     "C": "This applies the basic rate of 20 per cent to the 3,500 pounds, which is 700 pounds, but the interest sits above the basic rate limit because her salary has already used it, so the higher rate of 40 per cent applies instead.",
-    "E": "There is no 36 per cent savings higher rate for 2026/27. The savings higher rate is 40 per cent, the same as the higher rate, and 4,000 pounds less the 500 pound allowance at that rate is 1,400 pounds."
+    "E": "There is no 36 per cent savings higher rate for 2026/27. The savings higher rate is 40 per cent, the same as the higher rate, so 36 per cent of the 3,500 pounds gives 1,260 pounds whereas 4,000 pounds less the 500 pound allowance at the correct 40 per cent rate is 1,400 pounds."
   },
   "authorities": [
     {
