@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0006",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-195",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Legal Ombudsman Scheme Rules (post-April 2023): Rule 4.4 six-month limit from final response IF response prominently includes LO availability, contact details, and 6-month warning. Firm's 3 March 2026 letter had all three → limit expires 3 September 2026. Rule 4.5 one-year limits (from act/omission or knowledge) expire later (Jan 2027). In June 2026 client still in time. A wrong: SRA doesn't adjudicate service/costs complaints. B wrong: 6-year limit was pre-2023; now 1-year/6-month rules. C wrong: LO jurisdiction covers charges/costs. D wrong: 8 weeks is when complainant MAY refer (Rule 4.2(a)), not a deadline.",
+  "citations": [
+    "https://www.legalombudsman.org.uk/for-legal-service-providers/learning-resources/guidance-scheme-rules/"
+  ],
+  "checkedAt": "2026-12-12T05:25:54.557Z"
+}

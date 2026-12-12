@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-business-law-and-practice-0020",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "business-law-and-practice",
   "topics": [
@@ -11,7 +11,7 @@
   "options": [
     {
       "key": "A",
-      "text": "4,860 pounds, because the whole chargeable gain falls within her unused basic rate band."
+      "text": "4,860 pounds, because the whole of the gain after the annual exempt amount falls within her unused basic rate band."
     },
     {
       "key": "B",
@@ -19,24 +19,24 @@
     },
     {
       "key": "C",
-      "text": "6,462 pounds, because the annual exempt amount is not available once taxable income exceeds the personal allowance."
+      "text": "6,138 pounds, because the annual exempt amount is not available once taxable income exceeds the personal allowance, so only the basic band split is applied."
     },
     {
       "key": "D",
-      "text": "6,480 pounds, because the annual exempt amount reduces the gain and the whole of the remainder is taxed at the higher rate."
+      "text": "6,480 pounds, because the annual exempt amount reduces the gain and the whole of the remainder is then taxed at the higher rate."
     },
     {
       "key": "E",
-      "text": "7,200 pounds, because the annual exempt amount is set against her income rather than against the gain."
+      "text": "5,958 pounds, because the annual exempt amount is set against her income rather than the gain, which enlarges the basic band available to the gain and taxes 20,700 pounds of it at 18 per cent."
     }
   ],
   "answer": "B",
-  "reasoning": "For 2026/27 the annual exempt amount is 3,000 pounds, so the client's chargeable gain of 30,000 pounds less 3,000 pounds is 27,000 pounds. A basic rate taxpayer pays 18 per cent on gains that fall within the unused part of the basic rate band of 37,700 pounds and 24 per cent on the rest. Her taxable income is 20,000 pounds, so 37,700 minus 20,000, which is 17,700 pounds of the band is free: 17,700 times 18 per cent is 3,186 pounds. The remaining 27,000 minus 17,700, which is 9,300 pounds, is charged at 24 per cent, which is 2,232 pounds. The tax is 3,186 plus 2,232, which is 5,418 pounds, so B is right. Option A is the closest distractor, because 18 per cent is the correct starting rate but only 17,700 pounds of gain fits inside the band.",
+  "reasoning": "For 2026/27 the annual exempt amount is 3,000 pounds, so the client's chargeable gain of 30,000 pounds less 3,000 pounds is 27,000 pounds. A basic rate taxpayer pays 18 per cent on gains that fall within the unused part of the basic rate band of 37,700 pounds and 24 per cent on the rest. Her taxable income is 20,000 pounds, so 37,700 minus 20,000, which is 17,700 pounds of the band is free: 17,700 times 18 per cent is 3,186 pounds. The remaining 27,000 minus 17,700, which is 9,300 pounds, is charged at 24 per cent, which is 2,232 pounds. The tax is 3,186 plus 2,232, which is 5,418 pounds, so B is right. Option A is the closest distractor because 18 per cent is the correct starting rate, but only 17,700 pounds of the gain fits inside the band after her taxable income: 27,000 times 18 per cent is 4,860 pounds. Option C omits the annual exempt amount and charges 17,700 pounds at 18 per cent (3,186 pounds) and 12,300 pounds at 24 per cent (2,952 pounds), which is 6,138 pounds. Option D applies the higher rate to the whole of the gain after the exemption, giving 27,000 times 24 per cent or 6,480 pounds. Option E takes the annual exempt amount off her income instead of the gain, so 37,700 minus 17,000 leaves 20,700 pounds of basic band for the gain: 20,700 pounds at 18 per cent is 3,726 pounds and the remaining 9,300 pounds at 24 per cent is 2,232 pounds, giving 5,958 pounds.",
   "whyWrong": {
-    "A": "This charges 18 per cent on the whole 27,000 pounds after the annual exempt amount, giving 4,860 pounds, but only 17,700 pounds of gain fits within the unused basic rate band and the other 9,300 pounds is charged at 24 per cent.",
-    "C": "The annual exempt amount of 3,000 pounds is available whatever the level of income, so 30,000 pounds taxed in full gives 17,700 at 18 per cent, which is 3,186 pounds, plus 12,300 at 24 per cent, which is 2,952 pounds, a total of 6,462 pounds.",
-    "D": "This taxes the whole 27,000 pounds at 24 per cent, giving 6,480 pounds, and overlooks that 17,700 pounds of the gain is still within the unused basic rate band at 18 per cent.",
-    "E": "This taxes the full 30,000 pound gain at 24 per cent, giving 7,200 pounds, so it both ignores the 3,000 pound annual exempt amount and overlooks that 17,700 pounds of the gain is within the unused basic rate band at 18 per cent."
+    "A": "The gain after the exemption is 27,000 pounds, which exceeds the 17,700 pounds of unused basic band, so part of it is charged at 24 per cent.",
+    "C": "The annual exempt amount is available and is set against the gain, not lost because taxable income exceeds the personal allowance.",
+    "D": "Only 17,700 pounds of the gain falls within the basic band, so charging 24 per cent on the whole of the gain after the exemption overstates the charge.",
+    "E": "The annual exempt amount is set against gains and not against income; using it against income enlarges the basic band and produces 5,958 pounds instead of 5,418 pounds."
   },
   "authorities": [
     {

@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-business-law-and-practice-0014",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-194",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Income tax: £40,000 - £12,570 = £27,430 × 20% = £5,486. Class 4: £27,430 × 6% = £1,645.80. Class 2 treated as paid above £7,105. Total £7,131.80. Option A correct. Closest distractor B applies 6% to whole £40,000 (£2,400). All arithmetic verified against GOV.UK 2026/27 rates.",
+  "citations": [
+    "https://www.gov.uk/income-tax-rates",
+    "https://www.gov.uk/self-employed-national-insurance-rates"
+  ],
+  "checkedAt": "2026-12-12T12:00:00.000Z"
+}

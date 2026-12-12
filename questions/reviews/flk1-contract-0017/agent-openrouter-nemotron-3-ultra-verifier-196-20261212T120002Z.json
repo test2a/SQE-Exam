@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-contract-0017",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-196",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "The answer (A) and reasoning are correct: specific performance is available because the site is unique, damages inadequate, and the manufacturer can convey. Option D is the closest distractor — it wrongly treats specific performance as automatic for land. However, the Dies citation URL (https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd980226/stocz02.htm) points to a 1998 House of Lords case (Stocznia Gdynia), not Dies v British and International Mining and Finance Corporation Ltd [1939] 1 KB 724. The reasoning cites Dies for the proposition that 'a buyer's part payment of the price is normally recoverable' — correct law, but the URL does not support it. This fails reasoningSound and lawCurrent gates because the cited authority is inaccessible/incorrect. Fix: replace the Dies URL with a valid source (e.g. Bailii or swarb.co.uk summary).",
+  "citations": [
+    "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd970521/coop01.htm",
+    "https://swarb.co.uk/dies-v-british-and-international-mining-and-finance-corporation-ltd-1939/"
+  ],
+  "checkedAt": "2026-12-12T12:00:02.000Z"
+}

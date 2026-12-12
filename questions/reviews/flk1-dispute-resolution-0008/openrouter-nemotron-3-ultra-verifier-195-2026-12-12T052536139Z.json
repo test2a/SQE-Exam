@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0008",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-195",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Halsey v Milton Keynes establishes court may deprive successful party of costs if refusal to mediate unreasonable; strength of case relevant but not decisive. Churchill v Merthyr Tydfil confirms court may order ADR. Option A correctly states the discretionary sanction. B wrong: no court order needed. C wrong: no need to prove mediation would have settled. D wrong: sanction not mandatory. E wrong: court can order ADR post-Churchill.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/576"
+  ],
+  "checkedAt": "2026-12-12T05:25:36.139Z"
+}

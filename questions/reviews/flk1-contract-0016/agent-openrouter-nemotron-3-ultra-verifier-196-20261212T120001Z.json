@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-contract-0016",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-196",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Economic duress makes a variation voidable, not void. DSND Subsea [2000] BLR 530 (Dyson J at [131]): pressure whose practical effect is compulsion / lack of practical choice, illegitimate, significant cause. Times Travel [2021] UKSC 40 (Lord Burrows at [78]-[79]): illegitimate threat or pressure, causation, no reasonable alternative. Here the carrier threatened to breach the existing carriage contract unless paid more, on the day of collection, with no substitute carrier available — classic economic duress per Atlas Express v Kafco [1989] QB 833. The wholesaler protested. Option C (void) is wrong: duress renders voidable. Option E (no consideration) is a separate ground but not the pleaded one; the variation is vulnerable primarily due to pressure. Verified authorities from search and case summaries.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWHC/TCC/2000/185.html",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2021/40"
+  ],
+  "checkedAt": "2026-12-12T12:00:01.000Z"
+}

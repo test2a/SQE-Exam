@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0002",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-193",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "SOGA 1979 s 15A qualifies the right to reject where breach is slight; service obligation is innominate per Hong Kong Fir, 8-day repair in 12-month contract leaves substantial benefit intact. Closest distractor A fails because no statute makes express servicing promise a condition; construction governs.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/15A"
+  ],
+  "checkedAt": "2026-12-12T05:22:59.870Z"
+}

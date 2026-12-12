@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0019",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-194",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "VAT threshold 90000. Exceeded 15 Oct 2026 -> register by 30 Nov 2026, effective 1 Dec 2026. Supply 20 Dec 2026 6000 net -> output tax 6000 x 20% = 1200. Option D correct. Closest distractor B treats 6000 as VAT-inclusive (1000). Distractor C mislabels as input tax. Distractor E has wrong registration date (14 Nov). All arithmetic and dates verified against GOV.UK VAT registration guidance.",
+  "citations": [
+    "https://www.gov.uk/vat-registration",
+    "https://www.gov.uk/vat-rates"
+  ],
+  "checkedAt": "2026-12-12T05:25:35.151Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0004",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-193",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "CPR r 7.4(1) permits particulars of claim to be served with claim form or within 14 days after service of claim form, and r 7.4(2) caps separate service at the latest time for serving the claim form (r 7.5(1): four months from issue). Closest distractor D fails by moving the 14-day period to run from issue rather than from service of the claim form.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+  ],
+  "checkedAt": "2026-12-12T05:23:12.932Z"
+}

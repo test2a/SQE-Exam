@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0007",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-193",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "CPR r 31.6 standard disclosure requires disclosure of documents on which a party relies, those adversely affecting its own case, those adversely affecting another party's case, and those supporting another party's case. The foreman's email both harms the company and supports the hotel; confidentiality is not a ground for withholding absent privilege. Closest distractor C fails because confidence does not justify withholding a non-privileged document that falls within r 31.6(b) and (c).",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part31"
+  ],
+  "checkedAt": "2026-12-12T05:23:24.390Z"
+}

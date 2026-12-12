@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0005",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-195",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "SRA Principles: Principle 1 (rule of law/proper administration of justice) and Principle 4 (honesty) take precedence over Principle 7 (client's best interests) when they conflict, per the Introduction to the Principles. Solicitor knows letter date altered; presenting it would mislead court, breaching Code para 1.4 (misleading court) and para 2.1 (misusing evidence). A wrong: Principle 7 subordinate to public interest principles. B wrong: Principle 3 not operative; ceasing to act doesn't cure. D wrong: breach doesn't await publicity. E wrong: Principles apply to all conduct relating to practice.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/principles/"
+  ],
+  "checkedAt": "2026-12-12T05:25:48.568Z"
+}

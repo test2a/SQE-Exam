@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0006",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-193",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "CPR r 7.5(1) requires completion of the service step within four months of issue; r 6.5 deems service on the second business day after that step. Posting on 2 Dec 2026 (Wed) completed the step within the deadline (3 Dec); deemed service on 4 Dec (Fri) is irrelevant to timeliness. Closest distractor A fails by treating the deemed service date as the deadline rather than the step-completion date.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06"
+  ],
+  "checkedAt": "2026-12-12T05:23:17.263Z"
+}

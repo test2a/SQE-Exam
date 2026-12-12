@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0016",
+  "revision": 3,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-194",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Salary 45000: taxable 32430 x 20% = 6486. Dividends 25000 - 500 allowance = 24500 chargeable. Unused basic band: 50270 - 45000 = 5270 at 10.75% = 566.53. Remainder 19230 at 35.75% = 6874.73. Dividend tax 7441.26. Total 13927.26. Option B correct. Closest distractor A charges all dividends at 35.75% (15244.75). Rounding basis stated and verified. All rates confirmed on GOV.UK.",
+  "citations": [
+    "https://www.gov.uk/income-tax-rates",
+    "https://www.gov.uk/tax-on-dividends"
+  ],
+  "checkedAt": "2026-12-12T05:25:25.063Z"
+}

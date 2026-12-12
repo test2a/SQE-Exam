@@ -1,0 +1,25 @@
+{
+  "questionId": "flk1-contract-0015",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-196",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "CRA 2015 s 9(1) and (3)(d): safety is an aspect of satisfactory quality. A hob whose casing becomes live when correctly installed and used fails the s 9 term. The buyer is a consumer (s 2(3)), the retailer a trader (s 2(2)). s 19(3)(a) and s 20 give the short-term right to reject within 30 days (s 22(3)), exercised by clear indication the next day. s 31(1)(a) and (2)(a) make any term excluding s 9 liability or restricting the remedy not binding on the consumer. Option C is the closest distractor: liability exists but the remedy is not limited to cost of repairs. Verified s 9, 19, 20, 22, 31 on legislation.gov.uk.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/9",
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/19",
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/20",
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/22",
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/31"
+  ],
+  "checkedAt": "2026-12-12T12:00:00.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "questionId": "flk1-business-law-and-practice-0020",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-194",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Correct answer B: Gain £30,000 - AEA £3,000 = £27,000. Taxable income £20,000, basic band £37,700, unused £17,700. £17,700 × 18% = £3,186. Remainder £9,300 × 24% = £2,232. Total £5,418. Option B correct. BUT Option C states £6,462 with reasoning '30,000 taxed in full gives 17,700 at 18% = 3,186 + 12,300 at 24% = 2,952 = 6,462'. Arithmetic error: 3,186 + 2,952 = 6,138, not 6,462. Both option text and reasoning contain wrong figure. Distractor must be demonstrably wrong for a different reason, not arithmetically inconsistent. Fix Option C figure to £6,138 or adjust reasoning.",
+  "citations": [
+    "https://www.gov.uk/capital-gains-tax/rates",
+    "https://www.gov.uk/capital-gains-tax/allowances"
+  ],
+  "checkedAt": "2026-12-12T12:05:00.000Z"
+}

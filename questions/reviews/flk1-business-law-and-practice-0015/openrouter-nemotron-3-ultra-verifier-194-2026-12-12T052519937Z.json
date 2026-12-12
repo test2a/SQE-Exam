@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0015",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-194",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Corporation tax: 120000 x 25% = 30000. Marginal relief: 3/200 x (250000 - 120000) = 3/200 x 130000 = 1950. Tax payable: 30000 - 1950 = 28050. Option C correct. Closest distractor B omits marginal relief entirely (30000). All arithmetic verified against GOV.UK rates and HMRC marginal relief guidance (standard fraction 3/200).",
+  "citations": [
+    "https://www.gov.uk/corporation-tax-rates",
+    "https://www.gov.uk/guidance/corporation-tax-marginal-relief"
+  ],
+  "checkedAt": "2026-12-12T05:25:19.937Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0004",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-195",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "POCA 2002 s330: offence where person knows/suspects/has reasonable grounds for suspicion of money laundering in course of regulated business, can identify person/property, and fails to disclose. Solicitors acting on property transactions are in regulated sector. Solicitor suspected money laundering, made no disclosure; offence complete. B wrong: s330(2) covers suspicion and reasonable grounds, not just knowledge. C wrong: no exemption for property purchases. D wrong: offence complete on failure to disclose, no conviction needed. E wrong: no personal benefit required.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/29/section/330"
+  ],
+  "checkedAt": "2026-12-12T05:25:43.882Z"
+}

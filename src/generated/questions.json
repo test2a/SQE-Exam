@@ -1,7 +1,7 @@
 {
-  "bankVersion": "311e06ebfe53",
-  "generatedAt": "2026-12-11T07:21:30.445Z",
-  "lastVerifiedAt": "2026-12-11T07:21:30.445Z",
+  "bankVersion": "f00fdeb80342",
+  "generatedAt": "2026-12-12T05:46:57.419Z",
+  "lastVerifiedAt": "2026-12-12T05:46:57.419Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -544,13 +544,14 @@
       "createdAt": "2026-12-08T09:05:00.000Z",
       "verifiedAt": "2026-12-09T05:48:44.977Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-188",
           "agent:bharatcode/glm-5.3-flash:verifier-142",
           "agent:bharatcode/glm-5.3-flash:verifier-136"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T05:29:26.000Z",
+        "lawCheckedAt": "2026-12-11T10:48:24.254Z",
         "disputesResolved": 0
       }
     },
@@ -624,15 +625,16 @@
       "createdAt": "2026-12-09T05:14:14.000Z",
       "verifiedAt": "2026-12-09T07:04:59.000Z",
       "verification": {
-        "approvals": 4,
+        "approvals": 5,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-188",
           "agent:bharatcode/glm-5.3-flash:verifier-146",
           "agent:bharatcode/glm-5.3-flash:verifier-148",
           "agent:bharatcode/glm-5.3-flash:verifier-144",
           "agent:bharatcode/glm-5.3-flash:verifier-145"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T07:10:17.000Z",
+        "lawCheckedAt": "2026-12-11T10:48:28.796Z",
         "disputesResolved": 0
       }
     },
@@ -706,15 +708,16 @@
       "createdAt": "2026-12-09T05:14:14.000Z",
       "verifiedAt": "2026-12-09T07:04:59.026Z",
       "verification": {
-        "approvals": 4,
+        "approvals": 5,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-188",
           "agent:bharatcode/glm-5.3-flash:verifier-146",
           "agent:bharatcode/glm-5.3-flash:verifier-148",
           "agent:bharatcode/glm-5.3-flash:verifier-144",
           "agent:bharatcode/glm-5.3-flash:verifier-145"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T07:10:17.000Z",
+        "lawCheckedAt": "2026-12-11T10:48:35.970Z",
         "disputesResolved": 0
       }
     },
@@ -788,15 +791,166 @@
       "createdAt": "2026-12-09T05:14:14.000Z",
       "verifiedAt": "2026-12-09T07:04:59.043Z",
       "verification": {
-        "approvals": 4,
+        "approvals": 5,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-188",
           "agent:bharatcode/glm-5.3-flash:verifier-146",
           "agent:bharatcode/glm-5.3-flash:verifier-148",
           "agent:bharatcode/glm-5.3-flash:verifier-144",
           "agent:bharatcode/glm-5.3-flash:verifier-145"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T07:10:17.000Z",
+        "lawCheckedAt": "2026-12-11T10:48:41.523Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0014",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "business-taxation-income-and-corporation-tax"
+      ],
+      "stem": "Marcus is a sole trader with accounts made up to 5 April. For the year to 5 April 2027 his taxable trading profit is 40,000 pounds. He has no other income, makes no pension contributions or Gift Aid donations, and claims no trading allowance because his actual expenses exceed 1,000 pounds. He asks what income tax and Class 4 national insurance he must pay for 2026/27. Which figure is right, national insurance being calculated for the year as a whole?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5,486 pounds of income tax and 1,645.80 pounds of Class 4, a total of 7,131.80 pounds."
+        },
+        {
+          "key": "B",
+          "text": "5,486 pounds of income tax and 2,400 pounds of Class 4, a total of 7,886 pounds."
+        },
+        {
+          "key": "C",
+          "text": "8,000 pounds of income tax and 1,645.80 pounds of Class 4, a total of 9,645.80 pounds."
+        },
+        {
+          "key": "D",
+          "text": "5,486 pounds of income tax, 1,645.80 pounds of Class 4 and 189.80 pounds of Class 2, a total of 7,321.60 pounds."
+        },
+        {
+          "key": "E",
+          "text": "5,486 pounds of income tax and 548.60 pounds of Class 4, a total of 6,034.60 pounds, because Class 4 starts at the higher rate."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Income tax for 2026/27: the personal allowance is 12,570 pounds, so taxable income is 40,000 minus 12,570, which is 27,430 pounds. That falls wholly within the basic rate band, which runs to 50,270 pounds, so it is taxed at 20 per cent: 27,430 times 20 per cent is 5,486 pounds. Class 4 national insurance for 2026/27 is charged at 6 per cent on profits above 12,570 pounds up to 50,270 pounds: 40,000 minus 12,570 is 27,430, and 27,430 times 6 per cent is 1,645.80 pounds. The total is 5,486 plus 1,645.80, which is 7,131.80 pounds. Option B is the closest distractor: it applies 6 per cent to the whole 40,000 pounds, which gives 2,400 pounds of Class 4, and 5,486 plus 2,400 is 7,886 pounds. Option C charges income tax at 20 per cent on the whole profit rather than on taxable income, giving 8,000 pounds, and 8,000 plus 1,645.80 is 9,645.80 pounds. Option D adds 189.80 pounds of Class 2 at 3.65 pounds a week to make 7,321.60 pounds, but Class 2 is treated as paid where profits reach 7,105 pounds. Option E applies the 2 per cent rate to the whole profit above the lower limit, giving 548.60 pounds, and 5,486 plus 548.60 is 6,034.60 pounds.",
+      "whyWrong": {
+        "B": "Class 4 is charged only on profits above the lower profits limit of 12,570 pounds, so 6 per cent applies to 27,430 pounds and not to the whole 40,000 pounds.",
+        "C": "A taxable income of 27,430 pounds falls within the basic rate band, so income tax is charged at 20 per cent and not at the higher rate.",
+        "D": "Class 2 is treated as having been paid where profits reach 7,105 pounds, so no Class 2 contribution is added; the income tax and Class 4 figures are otherwise correct.",
+        "E": "Class 4 starts above the lower profits limit of 12,570 pounds, not at the higher rate, so the charge is 1,645.80 pounds and not 548.60 pounds."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, Income Tax rates and Personal Allowances (2026/27: personal allowance 12,570; basic rate to 50,270 at 20%)",
+          "url": "https://www.gov.uk/income-tax-rates"
+        },
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, Self-employed National Insurance rates (Class 4: 6% between 12,570 and 50,270; Class 2 treated as paid above 7,105)",
+          "url": "https://www.gov.uk/self-employed-national-insurance-rates"
+        },
+        {
+          "type": "statute",
+          "cite": "Income Tax Act 2007, s 35",
+          "url": "https://www.legislation.gov.uk/ukpga/2007/3/section/35"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Business Law and Practice — business taxation: income tax and Class 4 national insurance for a sole trader (2026/27)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-56",
+      "createdAt": "2026-12-11T12:30:00.000Z",
+      "verifiedAt": "2026-12-12T05:46:57.377Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-194",
+          "agent:bharatcode/glm-5.3-flash:verifier-190"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-12T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0019",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "business-taxation-income-and-corporation-tax"
+      ],
+      "stem": "A client runs a joinery business as a sole trader, making only standard-rated supplies. On 15 October 2026 her taxable turnover for the previous twelve months first went over the VAT registration threshold. She had not registered before that date and does not expect an exception to be granted. She is uncertain what she must do and what VAT she must charge, and asks you about a standard-rated supply of 6,000 pounds, net of VAT, that she made on 20 December 2026. Which statement of her position is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She need not register, because registration is required only once a full year's turnover reaches the threshold, and she charges no VAT on the December supply."
+        },
+        {
+          "key": "B",
+          "text": "She must register by 30 November 2026, effective from 1 December 2026, and charges output tax of 1,000 pounds, being 6,000 pounds treated as though it already included VAT."
+        },
+        {
+          "key": "C",
+          "text": "She must register by 30 November 2026, effective from 1 December 2026, and accounts for input tax of 1,200 pounds on the December supply."
+        },
+        {
+          "key": "D",
+          "text": "She must register by 30 November 2026, effective from 1 December 2026, and charges output tax of 1,200 pounds, being 20 per cent on the 6,000 pounds."
+        },
+        {
+          "key": "E",
+          "text": "She must register by 14 November 2026, effective from 15 October 2026, and charges output tax of 1,200 pounds on the December supply."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "For 2026/27 a business must register for VAT where its taxable turnover for the last twelve months goes over 90,000 pounds. The client has to register within 30 days of the end of the month in which she went over the threshold, so by 30 November 2026, and her effective date of registration is the first day of the second month after that month, 1 December 2026 (Value Added Tax Act 1994 s 3 and Schedule 1). The December supply is therefore made in a taxable person's business. Output tax on a standard-rated supply is charged at the standard rate of 20 per cent: 6,000 pounds times 20 per cent is 1,200 pounds, so D is right. Option C is the closest distractor, because the same 1,200 pounds appears but on the wrong side of the account: input tax is what the client is charged on her own purchases, not what she charges her customers.",
+      "whyWrong": {
+        "A": "The test is taxable turnover over any twelve months, not a completed year, and once over the threshold the client had to register and to charge VAT on supplies from her effective date of 1 December 2026.",
+        "B": "1,000 pounds is arrived at by dividing 6,000 pounds by 1.2 and taking the difference, which treats the 6,000 pounds as VAT-inclusive; the stem states the supply is net of VAT, so the VAT is 20 per cent of 6,000 pounds, which is 1,200 pounds.",
+        "C": "1,200 pounds is the correct amount but it is output tax the client charges her customer, not input tax; input tax is VAT charged to her on business purchases.",
+        "E": "The 30 days runs from the end of the month in which the threshold was exceeded, so until 30 November 2026, and the effective date is 1 December 2026, not the date of the crossing."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, Register for VAT: when to register (taxable turnover over 90,000 in the last twelve months; registration within 30 days of the end of that month; effective date the first day of the second month after)",
+          "url": "https://www.gov.uk/vat-registration"
+        },
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, VAT rates (standard rate 20 per cent for 2026/27)",
+          "url": "https://www.gov.uk/vat-rates"
+        },
+        {
+          "type": "statute",
+          "cite": "Value Added Tax Act 1994, s 2 and s 3 (charge to VAT and registration)",
+          "url": "https://www.legislation.gov.uk/ukpga/1994/23/section/3"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Business Law and Practice — business taxation: VAT registration, the standard rate and output tax",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-57",
+      "createdAt": "2026-12-11T13:15:00.000Z",
+      "verifiedAt": "2026-12-12T05:46:57.419Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-194",
+          "agent:bharatcode/glm-5.3-flash:verifier-190"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-12T12:04:00.000Z",
         "disputesResolved": 0
       }
     },
@@ -1023,13 +1177,14 @@
       "createdAt": "2026-12-09T07:20:00.000Z",
       "verifiedAt": "2026-12-09T07:48:47.471Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-188",
           "agent:bharatcode/glm-5.3-flash:verifier-153",
           "agent:bharatcode/glm-5.3-flash:verifier-152"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T07:42:53.000Z",
+        "lawCheckedAt": "2026-12-11T10:48:48.057Z",
         "disputesResolved": 0
       }
     },
@@ -1174,14 +1329,15 @@
       "createdAt": "2026-12-03T07:35:46.000Z",
       "verifiedAt": "2026-12-07T05:32:00.250Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-193",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-56",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-18",
           "agent:bharatcode/glm-5.3-flash:verifier-12"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-07T05:26:11.000Z",
+        "lawCheckedAt": "2026-12-12T05:22:59.870Z",
         "disputesResolved": 0
       }
     },
@@ -1250,13 +1406,14 @@
       "createdAt": "2026-12-07T08:57:39.000Z",
       "verifiedAt": "2026-12-07T09:26:35.955Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-193",
           "agent:bharatcode/glm-5.3-flash:verifier-84",
           "agent:bharatcode/glm-5.3-flash:verifier-83"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-07T09:24:31.256Z",
+        "lawCheckedAt": "2026-12-12T05:23:05.148Z",
         "disputesResolved": 0
       }
     },
@@ -1471,13 +1628,14 @@
       "createdAt": "2026-12-08T08:45:00.000Z",
       "verifiedAt": "2026-12-09T05:48:44.997Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-193",
           "agent:bharatcode/glm-5.3-flash:verifier-142",
           "agent:bharatcode/glm-5.3-flash:verifier-136"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T05:29:26.000Z",
+        "lawCheckedAt": "2026-12-12T05:23:08.945Z",
         "disputesResolved": 0
       }
     },
@@ -2047,14 +2205,15 @@
       "createdAt": "2026-12-09T05:59:01.000Z",
       "verifiedAt": "2026-12-09T08:17:50.132Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-193",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-156",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-147",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-149"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T09:40:39.000Z",
+        "lawCheckedAt": "2026-12-12T05:23:12.932Z",
         "disputesResolved": 0
       }
     },
@@ -2185,13 +2344,14 @@
       "createdAt": "2026-12-09T07:35:00.000Z",
       "verifiedAt": "2026-12-09T10:03:59.814Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-193",
           "agent:bharatcode/glm-5.3-flash:verifier-158",
           "agent:bharatcode/glm-5.3-flash:verifier-157"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T08:47:39.000Z",
+        "lawCheckedAt": "2026-12-12T05:23:17.263Z",
         "disputesResolved": 0
       }
     },
@@ -2250,13 +2410,14 @@
       "createdAt": "2026-12-09T07:38:00.000Z",
       "verifiedAt": "2026-12-09T10:03:59.843Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-193",
           "agent:bharatcode/glm-5.3-flash:verifier-158",
           "agent:bharatcode/glm-5.3-flash:verifier-157"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T08:47:39.000Z",
+        "lawCheckedAt": "2026-12-12T05:23:24.390Z",
         "disputesResolved": 0
       }
     },
@@ -2325,13 +2486,14 @@
       "createdAt": "2026-12-09T07:41:00.000Z",
       "verifiedAt": "2026-12-09T10:03:59.858Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-195",
           "agent:bharatcode/glm-5.3-flash:verifier-158",
           "agent:bharatcode/glm-5.3-flash:verifier-157"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T08:47:39.000Z",
+        "lawCheckedAt": "2026-12-12T05:25:36.139Z",
         "disputesResolved": 0
       }
     },
@@ -2617,13 +2779,14 @@
       "createdAt": "2026-12-08T09:05:00.000Z",
       "verifiedAt": "2026-12-09T05:48:45.009Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-195",
           "agent:bharatcode/glm-5.3-flash:verifier-142",
           "agent:bharatcode/glm-5.3-flash:verifier-136"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T05:29:26.000Z",
+        "lawCheckedAt": "2026-12-12T05:25:43.882Z",
         "disputesResolved": 0
       }
     },
@@ -2687,14 +2850,15 @@
       "createdAt": "2026-12-09T06:12:00.000Z",
       "verifiedAt": "2026-12-09T10:03:59.874Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-195",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T10:33:16.000Z",
+        "lawCheckedAt": "2026-12-12T05:25:48.568Z",
         "disputesResolved": 0
       }
     },
@@ -2758,14 +2922,15 @@
       "createdAt": "2026-12-09T06:13:00.000Z",
       "verifiedAt": "2026-12-09T10:03:59.890Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-195",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T10:33:16.000Z",
+        "lawCheckedAt": "2026-12-12T05:25:54.557Z",
         "disputesResolved": 0
       }
     },
@@ -2844,14 +3009,15 @@
       "createdAt": "2026-12-09T06:14:00.000Z",
       "verifiedAt": "2026-12-09T10:03:59.906Z",
       "verification": {
-        "approvals": 3,
+        "approvals": 4,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-195",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-154",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-150",
           "agent:bharatcode/deepseek-v4.1-flash:verifier-151"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-09T10:33:16.000Z",
+        "lawCheckedAt": "2026-12-12T05:26:00.300Z",
         "disputesResolved": 0
       }
     },
@@ -2996,13 +3162,14 @@
       "createdAt": "2026-12-07T08:57:39.000Z",
       "verifiedAt": "2026-12-07T09:26:35.990Z",
       "verification": {
-        "approvals": 2,
+        "approvals": 3,
         "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-195",
           "agent:bharatcode/glm-5.3-flash:verifier-84",
           "agent:bharatcode/glm-5.3-flash:verifier-83"
         ],
         "crossModelApprovals": true,
-        "lawCheckedAt": "2026-12-07T09:24:31.256Z",
+        "lawCheckedAt": "2026-12-12T05:26:04.874Z",
         "disputesResolved": 0
       }
     },

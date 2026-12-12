@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0007",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-195",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "SRA Glossary: undertaking = statement (oral/writing, with/without 'undertake') to someone who reasonably relies on it, that you or third party will do something. Code para 1.3: solicitor must perform all undertakings given by her. Email from firm address over her name, defendant's solicitors reasonably relied → undertaking given by HER. Undertaking that client (third party) will pay is still solicitor's undertaking. Obligation personal to her and firm; client's refusal doesn't release her. A wrong: undertaking includes third-party statements; binding on solicitor. C wrong: no formality requirements (oral OK, no 'undertake' needed). D wrong: reporting doesn't discharge duty to perform. E wrong: Code of Conduct for Solicitors applies personally to solicitors; para 1.3 uses 'you'.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+  ],
+  "checkedAt": "2026-12-12T05:26:00.300Z"
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:21:30.445Z",
+  "generatedAt": "2026-12-12T05:46:57.419Z",
   "questions": [
     {
       "id": "flk1-business-law-and-practice-0001",
@@ -358,6 +358,330 @@
         "C": "An agreement between the partners cannot limit their liability to the firm's creditors; section 9 makes each partner liable for all the debts of the firm incurred while he is a partner, whatever the partnership agreement provides.",
         "D": "A director is not liable for the company's trade debts by virtue of office: the company contracts as a separate person, and by section 3(2) of the Companies Act 2006 a member's liability is limited to any amount unpaid on the shares.",
         "E": "Section 1(3) concerns the capacity of the LLP itself, not its members: section 1(2) makes the LLP a body corporate with legal personality separate from its members, whose liability to contribute is only that provided by the Act under section 1(4)."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0014",
+      "verified": true,
+      "stem": "Marcus is a sole trader with accounts made up to 5 April. For the year to 5 April 2027 his taxable trading profit is 40,000 pounds. He has no other income, makes no pension contributions or Gift Aid donations, and claims no trading allowance because his actual expenses exceed 1,000 pounds. He asks what income tax and Class 4 national insurance he must pay for 2026/27. Which figure is right, national insurance being calculated for the year as a whole?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5,486 pounds of income tax and 1,645.80 pounds of Class 4, a total of 7,131.80 pounds."
+        },
+        {
+          "key": "B",
+          "text": "5,486 pounds of income tax and 2,400 pounds of Class 4, a total of 7,886 pounds."
+        },
+        {
+          "key": "C",
+          "text": "8,000 pounds of income tax and 1,645.80 pounds of Class 4, a total of 9,645.80 pounds."
+        },
+        {
+          "key": "D",
+          "text": "5,486 pounds of income tax, 1,645.80 pounds of Class 4 and 189.80 pounds of Class 2, a total of 7,321.60 pounds."
+        },
+        {
+          "key": "E",
+          "text": "5,486 pounds of income tax and 548.60 pounds of Class 4, a total of 6,034.60 pounds, because Class 4 starts at the higher rate."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Income tax for 2026/27: the personal allowance is 12,570 pounds, so taxable income is 40,000 minus 12,570, which is 27,430 pounds. That falls wholly within the basic rate band, which runs to 50,270 pounds, so it is taxed at 20 per cent: 27,430 times 20 per cent is 5,486 pounds. Class 4 national insurance for 2026/27 is charged at 6 per cent on profits above 12,570 pounds up to 50,270 pounds: 40,000 minus 12,570 is 27,430, and 27,430 times 6 per cent is 1,645.80 pounds. The total is 5,486 plus 1,645.80, which is 7,131.80 pounds. Option B is the closest distractor: it applies 6 per cent to the whole 40,000 pounds, which gives 2,400 pounds of Class 4, and 5,486 plus 2,400 is 7,886 pounds. Option C charges income tax at 20 per cent on the whole profit rather than on taxable income, giving 8,000 pounds, and 8,000 plus 1,645.80 is 9,645.80 pounds. Option D adds 189.80 pounds of Class 2 at 3.65 pounds a week to make 7,321.60 pounds, but Class 2 is treated as paid where profits reach 7,105 pounds. Option E applies the 2 per cent rate to the whole profit above the lower limit, giving 548.60 pounds, and 5,486 plus 548.60 is 6,034.60 pounds.",
+      "whyWrong": {
+        "B": "Class 4 is charged only on profits above the lower profits limit of 12,570 pounds, so 6 per cent applies to 27,430 pounds and not to the whole 40,000 pounds.",
+        "C": "A taxable income of 27,430 pounds falls within the basic rate band, so income tax is charged at 20 per cent and not at the higher rate.",
+        "D": "Class 2 is treated as having been paid where profits reach 7,105 pounds, so no Class 2 contribution is added; the income tax and Class 4 figures are otherwise correct.",
+        "E": "Class 4 starts above the lower profits limit of 12,570 pounds, not at the higher rate, so the charge is 1,645.80 pounds and not 548.60 pounds."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0015",
+      "verified": false,
+      "stem": "Ashmere Ltd is a trading company with no associated companies. Its accounting period runs from 1 May 2026 to 30 April 2027 and its taxable total profits are 120,000 pounds, evenly spread across the period. The company asks what rate of corporation tax applies and how much tax is payable for the period. Which figure is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "22,800 pounds, because the small profits rate of 19 per cent applies to the whole 120,000 pounds."
+        },
+        {
+          "key": "B",
+          "text": "30,000 pounds, because the main rate of 25 per cent applies to the whole 120,000 pounds with no relief."
+        },
+        {
+          "key": "C",
+          "text": "28,050 pounds, because the main rate applies and marginal relief of 1,950 pounds reduces the charge."
+        },
+        {
+          "key": "D",
+          "text": "27,000 pounds, because 19 per cent applies to the first 50,000 pounds and 25 per cent to the remaining 70,000 pounds."
+        },
+        {
+          "key": "E",
+          "text": "24,000 pounds, because the effective rate between the two limits is a flat 20 per cent on the whole profit."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "From 1 April 2023 the corporation tax main rate is 25 per cent, with a small profits rate of 19 per cent where profits do not exceed 50,000 pounds and marginal relief where profits fall between 50,000 pounds and 250,000 pounds. Ashmere's profits of 120,000 pounds fall in the marginal band. The tax at the main rate would be 120,000 times 25 per cent, which is 30,000 pounds. Marginal relief is calculated by taking the standard fraction of three two-hundredths, multiplying it by the amount by which profits fall short of the 250,000 pound upper limit, which is 130,000 pounds: 130,000 times 3/200 is 1,950 pounds. The tax payable is therefore 30,000 minus 1,950, which is 28,050 pounds, an effective rate of about 23.38 per cent. The accounting period straddles 1 April but the relevant rate for the financial year 2026 does not change at that date, so no apportionment for a rate change is needed. Option B is the closest distractor because it computes the main rate correctly but overlooks marginal relief entirely, charging 30,000 pounds. Option A applies the small profits rate of 19 per cent to the whole profit, which is 22,800 pounds. Option D slices the profit as though the limits were tax bands, charging 50,000 pounds at 19 per cent (9,500 pounds) and 70,000 pounds at 25 per cent (17,500 pounds), which is 27,000 pounds and is not how marginal relief works. Option E takes a flat 20 per cent, which is 24,000 pounds.",
+      "whyWrong": {
+        "A": "The small profits rate of 19 per cent applies only where profits are 50,000 pounds or less, and Ashmere's profits are 120,000 pounds.",
+        "B": "Marginal relief applies to profits between 50,000 pounds and 250,000 pounds, and it reduces the 30,000 pound charge to 28,050 pounds.",
+        "D": "The rate is not applied in slices as though the limits were tax bands; marginal relief works by a formula that produces an effective rate of about 23.38 per cent.",
+        "E": "The effective rate under marginal relief is not a flat 20 per cent; on profits of 120,000 pounds it is about 23.38 per cent, giving 28,050 pounds."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0016",
+      "verified": false,
+      "stem": "Elin is the sole director and an employee of a trading company. In 2026/27 she is paid a salary of 45,000 pounds and receives dividends of 25,000 pounds from the company. She has no other income, makes no pension contributions and no Gift Aid donations, and her adjusted net income is well below 100,000 pounds. She asks for her income tax liability for the year, leaving national insurance out of account. Which figure is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "15,244.75 pounds, because the dividends above the 500 pound allowance are charged at the upper dividend rate only, once the salary has used the personal allowance."
+        },
+        {
+          "key": "B",
+          "text": "13,927.26 pounds, because the salary fills part of the basic band and the dividends above the 500 pound allowance are split between the dividend basic rate and the dividend upper rate."
+        },
+        {
+          "key": "C",
+          "text": "11,486 pounds, because all of the income is taxed at 20 per cent after the personal allowance, dividends being treated as ordinary income."
+        },
+        {
+          "key": "D",
+          "text": "9,119.75 pounds, because the salary is taxed at the basic rate and the dividends above the allowance are all charged at the 10.75 per cent dividend basic rate."
+        },
+        {
+          "key": "E",
+          "text": "17,976.75 pounds, because the dividends are taxed before the salary and Class 1 national insurance at 8 per cent is added to the income tax."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "The salary is taxed first. Taxable salary is 45,000 minus the 12,570 pound personal allowance, which is 32,430 pounds, all within the basic rate band that runs from 12,570 to 50,270 pounds. Income tax on the salary is 32,430 times 20 per cent, which is 6,486 pounds. That leaves 50,270 minus 45,000, which is 5,270 pounds of the basic band unused above the salary. Dividends are taxed as the top slice, after the dividend allowance of 500 pounds, leaving 24,500 pounds chargeable. The first 5,270 pounds of that fills the unused basic band at the dividend basic rate of 10.75 per cent, which is 566.525 pounds. The remaining 19,230 pounds falls into the higher band at 35.75 per cent, which is 6,874.725 pounds. Rounding each component to the nearest penny gives 566.53 and 6,874.73, so dividend tax is 7,441.26 pounds, and 6,486 plus 7,441.26 is 13,927.26 pounds. (The unrounded total is 13,927.25 pounds, so the answer is stated on the rounded-component basis and either figure differs by a penny.) Option A is the closest distractor because it uses the correct rates but charges every pound of dividend above the allowance at the upper rate: 24,500 times 35.75 per cent is 8,758.75 pounds, and 6,486 plus 8,758.75 is 15,244.75 pounds. Option C taxes all the income at 20 per cent after the allowance, giving 57,430 pounds at 20 per cent, which is 11,486 pounds. Option D charges the basic dividend rate throughout, giving 6,486 plus 2,633.75 pounds of dividend tax on 24,500 pounds, which is 9,119.75 pounds. Option E adds Class 1 at 8 per cent on 32,430 pounds of earnings, which is 2,594.40 pounds, and taxes the dividends first, producing 17,976.75 pounds.",
+      "whyWrong": {
+        "A": "The dividends are not all charged at the upper rate: 5,270 pounds of the dividend income still falls within the basic rate band the salary has not used and is taxed at 10.75 per cent.",
+        "C": "Dividends are taxed at the dividend rates and not as ordinary income at 20 per cent, and only dividend income above 500 pounds is chargeable.",
+        "D": "Only 5,270 pounds of dividend income falls within the basic band; the remaining 19,230 pounds is charged at 35.75 per cent, so this understates the liability.",
+        "E": "National insurance is excluded by the question, and dividends are always taxed after non-dividend income as the top slice."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0018",
+      "verified": false,
+      "stem": "An employee is paid a salary of 60,000 pounds in 2026/27, paid in equal monthly instalments, by her employer, a trading company. She has no other income, makes no pension contributions and no Gift Aid donations, and her adjusted net income is well below 100,000 pounds. She is not a director. The primary threshold of 242 pounds a week and the upper earnings limit of 967 pounds a week apply to her Class 1 contributions. She asks what her income tax and her employee Class 1 national insurance come to for the year, with employer contributions left out of account. Which figure is right, treating each month as four and a third weeks?",
+      "options": [
+        {
+          "key": "A",
+          "text": "12,696.32 pounds, because the whole of the taxable pay is charged at the basic rate and Class 1 is 8 per cent between the weekly limits and 2 per cent above the upper earnings limit."
+        },
+        {
+          "key": "B",
+          "text": "13,280.40 pounds, because the whole of the taxable pay is charged at the basic rate and Class 1 is charged at 8 per cent on every pound above the personal allowance."
+        },
+        {
+          "key": "C",
+          "text": "15,226.40 pounds, because income tax is charged correctly but Class 1 is charged at 8 per cent on every pound of salary above the personal allowance."
+        },
+        {
+          "key": "D",
+          "text": "14,642.32 pounds, because taxable pay of 47,430 pounds exceeds the 37,700 pound basic band so 9,730 pounds bears the 40 per cent higher rate, and Class 1 is 8 per cent between the weekly limits and 2 per cent above the upper earnings limit."
+        },
+        {
+          "key": "E",
+          "text": "15,225.28 pounds, because the 40 per cent higher rate is applied and Class 1 is charged at 8 per cent from the primary threshold to the top of the salary."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Income tax: taxable pay is 60,000 minus the 12,570 pound personal allowance, which is 47,430 pounds. The basic rate band is 37,700 pounds wide, so 37,700 pounds is charged at 20 per cent, which is 7,540 pounds, and the remaining 9,730 pounds exceeds the band and is charged at the 40 per cent higher rate, which is 3,892 pounds. Income tax is 7,540 plus 3,892, which is 11,432 pounds. Class 1 is calculated week by week. The primary threshold of 242 pounds a week and the upper earnings limit of 967 pounds a week give annual equivalents of 12,584 pounds and 50,284 pounds. Category A contributions are 8 per cent between those limits and 2 per cent above. The band between the limits is 37,700 pounds, and 8 per cent of that is 3,016 pounds. The salary above the upper limit is 9,716 pounds, and 2 per cent of that is 194.32 pounds, so Class 1 is 3,210.32 pounds. The total is 11,432 plus 3,210.32, which is 14,642.32 pounds. Option A is the closest distractor because it applies the basic rate to the whole taxable pay, which gives 9,486 pounds of income tax and 12,696.32 pounds in total; the 9,730 pounds above the basic band is overlooked. Option B keeps that basic-rate error and also charges 8 per cent on every pound above the allowance, which gives 13,280.40 pounds. Option C charges income tax correctly but applies 8 per cent to all 47,430 pounds, giving 3,794.40 pounds of Class 1 and 15,226.40 pounds. Option E applies the higher rate correctly but charges 8 per cent from the primary threshold to the top of the salary, which gives Class 1 of 3,793.28 pounds and 15,225.28 pounds in total.",
+      "whyWrong": {
+        "A": "Taxable pay of 47,430 pounds exceeds the 37,700 pound basic band, so 9,730 pounds bears the 40 per cent higher rate; charging the basic rate throughout understates the liability by 1,946 pounds.",
+        "B": "This compounds two errors: the basic rate is applied to pay that partly falls in the higher band, and Class 1 is charged at 8 per cent above the upper earnings limit where 2 per cent applies.",
+        "C": "Income tax is right, but Class 1 falls to 2 per cent above the upper earnings limit of 967 pounds a week, so 8 per cent on the whole 47,430 pounds overstates the contribution.",
+        "E": "Income tax is right, but Class 1 stops attracting 8 per cent at the upper earnings limit, so charging it to the top of the salary overstates the contribution."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0019",
+      "verified": true,
+      "stem": "A client runs a joinery business as a sole trader, making only standard-rated supplies. On 15 October 2026 her taxable turnover for the previous twelve months first went over the VAT registration threshold. She had not registered before that date and does not expect an exception to be granted. She is uncertain what she must do and what VAT she must charge, and asks you about a standard-rated supply of 6,000 pounds, net of VAT, that she made on 20 December 2026. Which statement of her position is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She need not register, because registration is required only once a full year's turnover reaches the threshold, and she charges no VAT on the December supply."
+        },
+        {
+          "key": "B",
+          "text": "She must register by 30 November 2026, effective from 1 December 2026, and charges output tax of 1,000 pounds, being 6,000 pounds treated as though it already included VAT."
+        },
+        {
+          "key": "C",
+          "text": "She must register by 30 November 2026, effective from 1 December 2026, and accounts for input tax of 1,200 pounds on the December supply."
+        },
+        {
+          "key": "D",
+          "text": "She must register by 30 November 2026, effective from 1 December 2026, and charges output tax of 1,200 pounds, being 20 per cent on the 6,000 pounds."
+        },
+        {
+          "key": "E",
+          "text": "She must register by 14 November 2026, effective from 15 October 2026, and charges output tax of 1,200 pounds on the December supply."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "For 2026/27 a business must register for VAT where its taxable turnover for the last twelve months goes over 90,000 pounds. The client has to register within 30 days of the end of the month in which she went over the threshold, so by 30 November 2026, and her effective date of registration is the first day of the second month after that month, 1 December 2026 (Value Added Tax Act 1994 s 3 and Schedule 1). The December supply is therefore made in a taxable person's business. Output tax on a standard-rated supply is charged at the standard rate of 20 per cent: 6,000 pounds times 20 per cent is 1,200 pounds, so D is right. Option C is the closest distractor, because the same 1,200 pounds appears but on the wrong side of the account: input tax is what the client is charged on her own purchases, not what she charges her customers.",
+      "whyWrong": {
+        "A": "The test is taxable turnover over any twelve months, not a completed year, and once over the threshold the client had to register and to charge VAT on supplies from her effective date of 1 December 2026.",
+        "B": "1,000 pounds is arrived at by dividing 6,000 pounds by 1.2 and taking the difference, which treats the 6,000 pounds as VAT-inclusive; the stem states the supply is net of VAT, so the VAT is 20 per cent of 6,000 pounds, which is 1,200 pounds.",
+        "C": "1,200 pounds is the correct amount but it is output tax the client charges her customer, not input tax; input tax is VAT charged to her on business purchases.",
+        "E": "The 30 days runs from the end of the month in which the threshold was exceeded, so until 30 November 2026, and the effective date is 1 December 2026, not the date of the crossing."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0020",
+      "verified": false,
+      "stem": "A client disposed of her entire holding in a trading company in November 2026 and made a chargeable gain of 30,000 pounds. Her taxable income for 2026/27, after the personal allowance and all reliefs, is 20,000 pounds, so she pays income tax at the basic rate. She has no allowable losses and has made no other disposals in the year, so her annual exempt amount for 2026/27 is unused. She does not have any relief that reduces the rate on the gain and asks how much capital gains tax she must pay for 2026/27. Which figure is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "4,860 pounds, because the whole of the gain after the annual exempt amount falls within her unused basic rate band."
+        },
+        {
+          "key": "B",
+          "text": "5,418 pounds, because part of the gain is set against her unused basic rate band and the rest is taxed at the higher rate."
+        },
+        {
+          "key": "C",
+          "text": "6,138 pounds, because the annual exempt amount is not available once taxable income exceeds the personal allowance, so only the basic band split is applied."
+        },
+        {
+          "key": "D",
+          "text": "6,480 pounds, because the annual exempt amount reduces the gain and the whole of the remainder is then taxed at the higher rate."
+        },
+        {
+          "key": "E",
+          "text": "5,958 pounds, because the annual exempt amount is set against her income rather than the gain, which enlarges the basic band available to the gain and taxes 20,700 pounds of it at 18 per cent."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "For 2026/27 the annual exempt amount is 3,000 pounds, so the client's chargeable gain of 30,000 pounds less 3,000 pounds is 27,000 pounds. A basic rate taxpayer pays 18 per cent on gains that fall within the unused part of the basic rate band of 37,700 pounds and 24 per cent on the rest. Her taxable income is 20,000 pounds, so 37,700 minus 20,000, which is 17,700 pounds of the band is free: 17,700 times 18 per cent is 3,186 pounds. The remaining 27,000 minus 17,700, which is 9,300 pounds, is charged at 24 per cent, which is 2,232 pounds. The tax is 3,186 plus 2,232, which is 5,418 pounds, so B is right. Option A is the closest distractor because 18 per cent is the correct starting rate, but only 17,700 pounds of the gain fits inside the band after her taxable income: 27,000 times 18 per cent is 4,860 pounds. Option C omits the annual exempt amount and charges 17,700 pounds at 18 per cent (3,186 pounds) and 12,300 pounds at 24 per cent (2,952 pounds), which is 6,138 pounds. Option D applies the higher rate to the whole of the gain after the exemption, giving 27,000 times 24 per cent or 6,480 pounds. Option E takes the annual exempt amount off her income instead of the gain, so 37,700 minus 17,000 leaves 20,700 pounds of basic band for the gain: 20,700 pounds at 18 per cent is 3,726 pounds and the remaining 9,300 pounds at 24 per cent is 2,232 pounds, giving 5,958 pounds.",
+      "whyWrong": {
+        "A": "The gain after the exemption is 27,000 pounds, which exceeds the 17,700 pounds of unused basic band, so part of it is charged at 24 per cent.",
+        "C": "The annual exempt amount is available and is set against the gain, not lost because taxable income exceeds the personal allowance.",
+        "D": "Only 17,700 pounds of the gain falls within the basic band, so charging 24 per cent on the whole of the gain after the exemption overstates the charge.",
+        "E": "The annual exempt amount is set against gains and not against income; using it against income enlarges the basic band and produces 5,958 pounds instead of 5,418 pounds."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0021",
+      "verified": false,
+      "stem": "Nadia is the sole director and only shareholder of a design studio company, which has sufficient distributable profits either way. For 2026/27 she will take either a gross salary of 30,000 pounds, paid through the payroll in the normal way, or dividends of 30,000 pounds. She has no other income, makes no pension contributions or Gift Aid donations, and her adjusted net income is well below 100,000 pounds. She asks about income tax only, leaving national insurance and the company's own corporation tax out of account. Which statement is correct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The salary is the cheaper route, because dividends above the allowance are taxed at the 35.75 per cent upper dividend rate for 2026/27."
+        },
+        {
+          "key": "B",
+          "text": "The dividends carry tax of 3,225 pounds, because every pound of dividend is charged at the 10.75 per cent dividend basic rate for 2026/27."
+        },
+        {
+          "key": "C",
+          "text": "The salary carries tax of 6,000 pounds, because tax is charged on the whole 30,000 pounds at the basic rate of 20 per cent for 2026/27."
+        },
+        {
+          "key": "D",
+          "text": "The two routes cost the same income tax, because both salary and dividends are taxed at 20 per cent in the basic rate band for 2026/27."
+        },
+        {
+          "key": "E",
+          "text": "The dividends carry tax of 3,171.25 pounds against 3,486 pounds on the salary, so the dividend route saves 314.75 pounds."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "For 2026/27 the personal allowance is 12,570 pounds and the basic rate band runs to 50,270 pounds at 20 per cent, while dividends are charged as the top slice after a dividend allowance of 500 pounds, at 10.75 per cent within the basic band. On the salary route, taxable pay is 30,000 minus 12,570, which is 17,430 pounds, all within the basic band, so the tax is 17,430 at 20 per cent, which is 3,486 pounds; option C's figure of 6,000 pounds taxes the whole 30,000 pounds and ignores the personal allowance. On the dividend route, the 500 pound allowance leaves 29,500 pounds chargeable; total income of 30,000 pounds is below 50,270 pounds, so all of it is within the basic band at 10.75 per cent, which is 3,171.25 pounds. The dividend route is cheaper by 3,486 minus 3,171.25, which is 314.75 pounds. Option B charges the 500 pound allowance as well: 30,000 at 10.75 per cent is 3,225 pounds. Option A uses the upper dividend rate, which would give 29,500 at 35.75 per cent, or 10,546.25 pounds, but that rate applies only to dividends falling above the higher rate threshold. Option D taxes the dividends at 20 per cent, which would give 29,500 at 20 per cent, or 5,900 pounds, but dividends carry the separate 10.75 per cent dividend basic rate in the basic band. This comparison is income tax only: the salary would also bear employee and employer Class 1 national insurance, which dividends do not, and the company's corporation tax position may differ, so the cash advantage of dividends is wider than the 314.75 pounds shown here.",
+      "whyWrong": {
+        "A": "The upper dividend rate of 35.75 per cent for 2026/27 applies only to dividends falling above the higher rate threshold; total income of 30,000 pounds keeps Nadia within the basic rate band, so the dividend basic rate of 10.75 per cent applies to the 29,500 pounds above the allowance.",
+        "B": "The first 500 pounds of dividend income falls within the dividend allowance and is taxed at nil, so the chargeable amount is 29,500 pounds, giving 3,171.25 pounds, not 30,000 pounds at 10.75 per cent, which is 3,225 pounds.",
+        "C": "The personal allowance of 12,570 pounds for 2026/27 reduces the salary to taxable pay of 17,430 pounds, so the tax at 20 per cent is 3,486 pounds.",
+        "D": "Dividends are charged at the separate dividend rates, not at 20 per cent: 29,500 pounds at 10.75 per cent is 3,171.25 pounds rather than 5,900 pounds. Even on a single-rate assumption the routes would not cost the same, because the 500 pound dividend allowance is smaller than the 12,570 pound personal allowance."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0022",
+      "verified": false,
+      "stem": "Bea has run a plant nursery as a sole trader since 2018 and the trade continues. The business is run commercially with a view to profit. For 2026/27 the trade makes a loss of 20,000 pounds. In the same tax year she also has 45,000 pounds of other income, and in 2025/26 her total income was 62,000 pounds. She makes no pension contributions or Gift Aid donations, and she has not yet made any claim for the loss. She asks her accountant what can be done with the 2026/27 loss. Which statement is correct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She may carry the loss back and deduct it from her income for the three tax years 2023/24 to 2025/26, using the earliest year first."
+        },
+        {
+          "key": "B",
+          "text": "She may claim under ITA 2007 s 64 to deduct the loss from her net income for 2025/26, provided the claim is made by 31 January 2029."
+        },
+        {
+          "key": "C",
+          "text": "The loss is deducted from her 2026/27 income automatically once the return is filed; no claim is needed and no deadline applies."
+        },
+        {
+          "key": "D",
+          "text": "She must carry the loss forward against future profits of the trade, because a continuing sole trader may not set a trading loss against other income."
+        },
+        {
+          "key": "E",
+          "text": "She can make the carry-back claim at any time before 5 April 2031, because claims generally may be made within four years of the end of the tax year."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Under ITA 2007 s 64 a person who carries on a trade and makes a loss in it may claim for the loss to be deducted in calculating net income for the loss-making year, the previous tax year, or both (s 64(2)). The claim must be made on or before the first anniversary of the normal self-assessment filing date for the loss-making year (s 64(5)): the filing date for 2026/27 is 31 January 2028, so the deadline is 31 January 2029. Option B states this correctly. The loss of 20,000 pounds is fully usable: it is less than her 2026/27 other income of 45,000 pounds and less than her 2025/26 total income of 62,000 pounds, and it is below the limit on reliefs from total income of the higher of 50,000 pounds and 25 per cent of adjusted total income, so no restriction bites. Option A is wrong because the three-year carry back is early trade losses relief under s 72, confined to losses made in the first four tax years of a trade, and HMRC guidance says it is not available where the trade was first carried on before 6 April 2020; Bea has traded since 2018 and the trade continues, so neither that relief nor terminal loss relief applies. Option C is wrong because s 64 relief is given only on a claim, subject to the s 64(5) deadline. Option D is wrong because s 64(2) expressly allows a continuing sole trader to deduct a trading loss from net income of the loss-making year and the previous year; carry forward is only what happens to any unused balance she does not claim. Option E is wrong because TMA 1970 s 43(1), although it sets a four-year outer limit, is expressly subject to shorter periods prescribed for particular reliefs, and s 64(5) prescribes 31 January 2029 for a 2026/27 loss.",
+      "whyWrong": {
+        "A": "A three-year carry back is early trade losses relief under ITA 2007 s 72, available only for a loss made in the first four tax years of a trade, and not where the trade was first carried on before 6 April 2020; the other three-year carry back, terminal loss relief, requires the trade to have ceased. Bea has traded since 2018 and the trade continues.",
+        "C": "Relief under ITA 2007 s 64 is given only on a claim; nothing happens automatically, and the claim is subject to the s 64(5) deadline of 31 January 2029 for a 2026/27 loss.",
+        "D": "ITA 2007 s 64(2) expressly allows a continuing sole trader to deduct a trading loss from net income for the loss-making year and the previous year; Bea's 20,000 pound loss is less than her 45,000 pounds of 2026/27 other income, so it is fully usable against other income.",
+        "E": "TMA 1970 s 43(1) is expressly subject to shorter periods prescribed for particular reliefs; ITA 2007 s 64(5) fixes the deadline at the first anniversary of the normal self-assessment filing date, which is 31 January 2029 for a 2026/27 loss, not 5 April 2031."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0023",
+      "verified": false,
+      "stem": "A small employer operates a standard monthly PAYE scheme with six employees. A cash-flow problem means it pays one month's wages two weeks after the usual payday, and it sends the full payment submission for that pay run after the payment date instead of on or before it. The PAYE tax and National Insurance for the month are also paid late. The employer has received a late filing notice from HMRC and asks what penalties can follow. Which statement best describes how the real time information penalty framework treats the late FPS?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No late filing penalty can arise on these facts, because a late filing penalty can only be charged where PAYE tax and National Insurance remain unpaid after the due date."
+        },
+        {
+          "key": "B",
+          "text": "A penalty of 100 pounds is charged for each of the six employees, automatically, for every month or part month that the FPS is late."
+        },
+        {
+          "key": "C",
+          "text": "A monthly penalty starting at 100 pounds for 1 to 9 employees can be charged, but not for the first failure in the tax year to report on time."
+        },
+        {
+          "key": "D",
+          "text": "The penalty is 1 per cent of the PAYE tax and National Insurance underpaid for the month, rising if the same failure is repeated in later months of the tax year."
+        },
+        {
+          "key": "E",
+          "text": "The employer has 30 days from the payment date to send the FPS before any penalty can be charged."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Under the real time information rules an employer must send a full payment submission on or before each payday, and HMRC can charge a late filing penalty if an FPS is late or the expected number of FPSs is not sent. The monthly penalty is scaled to the number of employees: 100 pounds for 1 to 9 employees, 200 pounds for 10 to 49, 300 pounds for 50 to 249 and 400 pounds for 250 or more. It is charged per PAYE scheme per tax month and HMRC sends penalty notices quarterly, which can be appealed on the ground of reasonable excuse. No penalty is charged where all reported payments are within 3 days of payday, for a new employer's first FPS sent within 30 days of paying an employee, or for the first failure in the tax year to send a report on time. With six employees the employer is in the 100 pounds band, so option C is correct. Option A is wrong because the filing penalty does not depend on PAYE remaining unpaid; the late payment of the tax attracts interest and separate late payment penalties, which is a different regime. Option B is wrong because the 100 pounds is per scheme per month, not per employee, and penalties are not automatic. Option D is wrong because the filing penalty is a fixed sum set by headcount, not 1 per cent of the tax underpaid; a percentage-based charge relates to the separate late payment penalties regime. Option E is wrong because the FPS was due on or before payday; the 30-day allowance applies only to a new employer's first FPS, and the 3-day concession does not cover wages paid two weeks late.",
+      "whyWrong": {
+        "A": "A late filing penalty under the real time information framework is charged for a late or missing FPS whether or not any PAYE tax or National Insurance remains unpaid; payment of the tax due is a separate obligation under a separate penalties regime.",
+        "B": "The penalty is charged per PAYE scheme per tax month and scaled to the number of employees, from 100 pounds for 1 to 9 employees to 400 pounds for 250 or more; it is not 100 pounds per employee and it is not automatic, because penalty notices are issued quarterly and can be appealed.",
+        "D": "A late filing penalty for a late FPS is a fixed monthly sum set by the number of employees, not a percentage of the tax underpaid; percentage-based charges belong to the separate late payment penalties regime.",
+        "E": "An FPS must be sent on or before the employees' payday; the only 30-day allowance is for a new employer's first FPS, and the concession for reporting late does not extend to payments made two weeks after payday."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -724,36 +1048,36 @@
     {
       "id": "flk1-contract-0009",
       "verified": false,
-      "stem": "A married couple have lived together for twelve years and are on good terms. The husband is posted abroad for two years and the wife stays in England to look after their children and her elderly mother. Before he leaves he promises to pay her a fixed monthly allowance, and she agrees to meet the household bills and her own expenses out of it rather than drawing on his account. He pays the allowance for a year and then stops without explanation. Nothing was written down, and the couple never discussed what would happen if he did not pay. The wife asks whether she can recover the arrears from him. Which statement best describes her position?",
+      "stem": "Two friends share a flat in London. Before he leaves to work abroad for two years, one of them promises to send the other 200 pounds a month to help with the rent, and the other agrees happily. Nothing is written down, no money changes hands in advance, and neither friend changes their position in reliance on the promise, each keeping the tenancy as before. After four months the payments stop without explanation. The friend who stayed asks whether she can sue for the arrears. Which statement best describes her position?",
       "options": [
         {
           "key": "A",
-          "text": "The promise is enforceable, because the wife provided consideration by agreeing to meet the household and her own expenses out of the allowance instead of drawing on the husband's account."
+          "text": "The promise is enforceable, because two friends who are not married must be taken to intend that arrangements of this kind should be legally binding."
         },
         {
           "key": "B",
-          "text": "The promise is not enforceable, because in this domestic setting the parties did not intend to create legal relations, and that presumption is not displaced by the wife's agreement to manage on the allowance."
+          "text": "The promise is not enforceable, because the arrangement was made between friends in a social context, where there is a presumption against an intention to create legal relations that these facts do not displace."
         },
         {
           "key": "C",
-          "text": "The promise is not enforceable, because an agreement of this kind between spouses must be made by deed or in writing before either of them can sue on it."
+          "text": "The promise is enforceable, because a promise to pay a regular monthly sum is sufficiently certain and complete to amount to a contract whatever the parties intended."
         },
         {
           "key": "D",
-          "text": "The promise is not enforceable, because a promise by one spouse to pay an allowance to the other is void as being contrary to public policy."
+          "text": "The promise is not enforceable, because an agreement to pay money must be made by deed before it can bind the person making it."
         },
         {
           "key": "E",
-          "text": "The promise is enforceable if the wife can show that she relied on it to her detriment, because detrimental reliance is what makes such a promise binding."
+          "text": "The promise is enforceable only if the payment of four months was itself the consideration that makes the whole arrangement binding for the remaining twenty months."
         }
       ],
       "answer": "B",
-      "reasoning": "An agreement is a contract only if the parties intend it to have legal consequences. In Balfour v Balfour [1919] 2 KB 571 the Court of Appeal held that a husband's promise of a monthly allowance to his wife, made while the spouses were living in amity, was not a contract at all. Atkin LJ said that arrangements of that kind are not contracts even though there may be what, as between strangers, would be consideration, because the parties did not intend that they should be attended by legal consequences, and he treated the onus of showing a contract as resting on the claimant. The requirement is applied objectively today: in Blue v Ashley [2017] EWHC 1928 (Comm) at paragraph 55 Leggatt J held that intention to create legal rights and obligations is a separate requirement, not satisfied merely because there is consideration and certain terms, and at paragraph 56 he identified a social setting and informal language as matters pointing against it. Here the promise was made between spouses living together in amity, was never written down, and was never discussed in terms of legal obligation, so the domestic presumption applies and is not rebutted. Merritt v Merritt [1970] 1 WLR 1211 is distinguishable, because there the spouses had separated and recorded their bargain in writing. Consideration in form existed, since the wife agreed to meet the expenses out of the allowance, but consideration cannot supply an intention the parties did not have. She therefore cannot recover the arrears.",
+      "reasoning": "The question is whether the parties intended to create legal relations. In Balfour v Balfour [1919] 2 KB 571 the Court of Appeal held that an arrangement between spouses living together was not a contract, because agreements of that kind are not intended to have legal effect. The same approach applies to other social and domestic arrangements between friends: the presumption is that the parties did not intend to create legal relations, and it is for the person asserting a contract to displace it, for example by showing that the arrangement was commercial in character or that the parties acted on it in a way inconsistent with a merely social understanding. Here the friends made an informal arrangement in a social setting, nothing was written down, no consideration moved in advance and neither changed position. Nothing on these facts displaces the presumption, so the promise is not enforceable. Option A is the closest distractor because it states the correct legal test but applies the presumption backwards, assuming that a promise to pay money must be binding.",
       "whyWrong": {
-        "A": "Consideration is necessary but not sufficient. Balfour v Balfour shows that a domestic arrangement may be supported by consideration in form and still not be a contract, because the parties did not intend legal consequences, so the presence of consideration does not answer the question.",
-        "C": "There is no formality requirement for a contract of this kind. The absence of writing matters only as evidence of what the parties intended when the arrangement was made, and a deed would not create an intention that was never there.",
-        "D": "English law has no rule making a promise of an allowance between spouses void on grounds of public policy. Such a promise fails, if at all, because the parties did not intend to create legal relations, not because the promise itself is unlawful.",
-        "E": "Reliance is not the test of contractual intention, and promissory estoppel gives the promisee no cause of action of its own. The question is whether the promise was intended to be legally binding when it was made, not whether the wife later acted on it."
+        "A": "The presumption runs the other way: social arrangements between friends are presumed not to be intended to create legal relations, and the burden is on the person asserting a contract.",
+        "C": "Certainty of terms is necessary but not sufficient; without an intention to create legal relations there is no contract, however precisely the sum is stated.",
+        "D": "There is no rule that an agreement to pay money requires a deed; oral contracts are enforceable in the ordinary way, subject to the intention question.",
+        "E": "The four payments made are performance of the arrangement, not consideration that converts it into a contract for the remaining term, and past performance does not supply consideration for a fresh promise."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -862,6 +1186,114 @@
         "B": "There is no requirement of a minuted board resolution. A company may be bound by an agent with actual authority conferred expressly or impliedly, or by apparent authority created when the board holds the agent out by conduct",
         "C": "No office carries unlimited authority. Usual authority extends only to what a person in that position ordinarily has power to do, and the board may limit actual authority while ostensible authority runs only to the usual scope of the office.",
         "E": "An agent who contracts for a disclosed principal is not personally liable, and the principal is bound where the agent acted within actual or apparent authority. The builder may enforce the contract against the company."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-contract-0015",
+      "verified": false,
+      "stem": "A woman buys a new electric hob from a retailer for 899 pounds for use in her own home. Before the contract is made the retailer shows her the hob on its website and she does not inspect it in person. The instruction booklet says the hob must be installed by a qualified electrician. A qualified electrician installs it exactly as the manufacturer's instructions direct. When first used, the hob's casing becomes live and gives her a severe electric shock. She telephones the retailer the next day saying she rejects the hob and wants her money back. The contract also contains a term stating that the retailer has no responsibility for the safety or quality of any goods once they have been delivered. Which statement best describes her position under the Consumer Rights Act 2015?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She can reject the hob for breach of the satisfactory quality term, and the exclusion term is ineffective."
+        },
+        {
+          "key": "B",
+          "text": "The retailer is not liable, because the electrician who installed the hob was never the retailer's agent."
+        },
+        {
+          "key": "C",
+          "text": "The retailer is liable, but her only remedy is damages for the cost of making the hob reasonably safe."
+        },
+        {
+          "key": "D",
+          "text": "The exclusion term is unfair under section 62, so her remedy is a reduction in the price she paid."
+        },
+        {
+          "key": "E",
+          "text": "She must let the retailer repair or replace the hob before she can reject it for this fault."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The buyer is a consumer under section 2(3) of the Consumer Rights Act 2015 and the retailer is a trader under section 2(2), so Part 1 applies (section 1). Section 9(1) treats the contract as including a term that the goods are of satisfactory quality, and section 9(3) makes safety an aspect of quality. A hob whose casing becomes live when correctly installed and used is not safe, so it fails that term; the section 9(4) exclusions do not apply, because nothing was drawn to the buyer's attention, the fault would not have been revealed by any examination, and there was no sale by sample. Under section 19(3)(a) breach of the section 9 term gives the short-term right to reject under section 20, which she exercised by a clear indication the next day, well inside the 30 days allowed by section 22(3). The trader's exclusion term cannot save it: section 31(1)(a) and (2)(a) provide that a term excluding or restricting liability under section 9, or a remedy for it, is not binding on the consumer. Option A states that result. The closest distractor is option C, which is right that liability exists but wrong on remedy.",
+      "whyWrong": {
+        "B": "Whether the electrician was the retailer's agent is irrelevant. Section 9 judges the goods by the standard a reasonable person would consider satisfactory, and the section 9(4) exclusions are not made out, so a competent installation cannot transfer the retailer's liability for unsafe goods to the installer.",
+        "C": "Damages are an additional remedy open to a consumer under section 19(9) and (11)(a), not an exclusive one. Section 19(3)(a) and (c) give the short-term right to reject and the right to a price reduction as of right, so her remedy is not limited to the cost of repairs.",
+        "D": "The exclusion is not tested only for fairness under section 62. Section 31(1)(a) and (2)(a) make it not binding to the extent that it excludes liability under section 9 or restricts the remedy, so the term fails as a matter of law, and the buyer can claim a refund rather than a mere reduction.",
+        "E": "Section 19(3) makes the short-term right to reject available immediately on breach of the section 9 term. Repair or replacement under section 23 is a separate right the consumer may choose, and the sequence suggested here governs only the final right to reject and price reduction under section 24(5)."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-contract-0016",
+      "verified": false,
+      "stem": "A small clothing wholesaler has a written contract under which a national carrier delivers its cartons to a major retailer under a fixed weekly schedule. The carrier later tells the wholesaler its agreed rate is uneconomic and demands a minimum charge per trailer load. The wholesaler refuses. The carrier then sends a driver who loads the trailer, confirms the wholesaler has no alternative carrier willing to collect that week, and says he will drive away empty unless the wholesaler signs a new agreement at the higher rate that morning. The wholesaler protests but signs, because missing the retailer's delivery slots would end its contract and ruin it. The carrier now sues for the higher charge, and the wholesaler seeks to avoid the variation. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The variation is binding, because the wholesaler could have claimed damages later and the carrier made no threat to do anything unlawful."
+        },
+        {
+          "key": "B",
+          "text": "The variation is binding, because a carrier may renegotiate an unprofitable rate before making a delivery and the wholesaler signed voluntarily."
+        },
+        {
+          "key": "C",
+          "text": "The variation is void, so neither party is bound by it, and the wholesaler may recover every payment it made to the carrier."
+        },
+        {
+          "key": "D",
+          "text": "The variation is voidable for economic duress, because the carrier's illegitimate pressure left the wholesaler no practical choice but to agree."
+        },
+        {
+          "key": "E",
+          "text": "The variation is voidable, but only because the carrier gave no consideration for the wholesaler's promise to pay the higher rate."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Duress makes a contract or variation voidable, not void. In DSND Subsea Ltd v Petroleum Geo-Services ASA [2000] BLR 530 Dyson J held at paragraph 131 that the ingredients are pressure whose practical effect is compulsion on, or a lack of practical choice for, the victim, which is illegitimate and a significant cause of the agreement; illegitimacy is judged by factors including whether a breach of contract is threatened, good faith, any realistic practical alternative, protest and later affirmation. The Supreme Court restated the elements in Pakistan International Airline Corporation v Times Travel (UK) Ltd [2021] UKSC 40, where Lord Burrows at paragraphs 78 to 79 identified an illegitimate threat or pressure, causation, and that the victim had no reasonable alternative. Applying that here, the carrier threatened to withhold carriage it was contractually bound to provide, to extract a higher price it was not entitled to, named a deadline and confirmed no substitute carrier existed that week. Under Atlas Express Ltd v Kafco [1989] QB 833, Tucker J held such conduct to be a classic case of economic duress. The wholesaler's protest points to duress rather than a free renegotiation, and no affirmation appears. Option E is the closest distractor.",
+      "whyWrong": {
+        "A": "The unlawful act threatened is a breach of the existing carriage contract, which DSND Subsea treats as quintessentially illegitimate, and in Times Travel a lawful threat did not prevent illegitimacy being assessed. A theoretical later claim for damages is not a realistic practical alternative when the retailer's slots would be lost at once.",
+        "B": "A carrier may of course seek a renegotiation, but this was not a negotiation. The carrier refused to perform an existing obligation unless paid more, on the day of collection, having confirmed that no substitute carrier was available, so the signature was not voluntary in the relevant sense.",
+        "C": "The effect of duress is to make the agreement voidable at the instance of the party subject to the pressure, not void. The wholesaler may rescind the variation, and the carrier may still enforce the original rate and any accrued claims, so the sweeping consequences described do not follow.",
+        "E": "The absence of fresh consideration is a real but separate objection, which was independently sufficient in Atlas Express v Kafco because the carrier was merely doing what it had already promised. On these facts the pleaded ground is the pressure, and consideration is not the only reason the variation is vulnerable."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-contract-0017",
+      "verified": false,
+      "stem": "A manufacturer agrees in writing to sell a single site with a purpose-built factory to a buyer for two million pounds, completion to take place eight weeks after the contract. The site is unique: it is the only freehold site in the town zoned for the buyer's process and suitable for its custom plant, and no comparable premises are available to let or buy. The buyer has already spent 200,000 pounds on bespoke machinery and planning work that will be wasted if it does not complete. The manufacturer then refuses to complete, because it has received a higher offer, and the buyer's retail business is already earning healthy profits at its existing premises. The manufacturer remains the registered owner and can transfer the site without any third party's consent. Which remedy should the buyer be advised to seek?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Specific performance, because damages would not give the buyer what it bargained for."
+        },
+        {
+          "key": "B",
+          "text": "Rescission, which will set aside the contract and restore the 200,000 pounds that the buyer spent."
+        },
+        {
+          "key": "C",
+          "text": "Restitution of the 200,000 pounds, because the consideration for that payment has totally failed."
+        },
+        {
+          "key": "D",
+          "text": "Specific performance, because the court must enforce a written contract for the sale of land."
+        },
+        {
+          "key": "E",
+          "text": "Damages for wasted expenditure, plus an account of profit on the manufacturer's higher sale."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Specific performance is a discretionary remedy available in equity because the common law remedy of damages is inadequate. In Co-operative Insurance Society Ltd v Argyll Stores (Holdings) Ltd [1998] AC 1 Lord Hoffmann explained that the power was part of the Chancery jurisdiction to do justice where the remedies available at common law were inadequate, and that as a general principle specific performance will not be ordered where damages are an adequate remedy. Land is the paradigm case, because no substitute can be bought with damages, and the equitable remedy has always been available for contracts for the sale of land. Here the site is unique, the manufacturer still owns it legally and can convey it without a third party's consent, and the buyer's wasted expenditure and custom plant show that an award of money would not give it what it bargained for, so the remedy would not be oppressive or require supervision. Option A follows. The closest distractor is option D: the principle that land attracts specific performance is exactly why the absurdity in D is wrong, because D treats a discretionary and conditional remedy as automatic.",
+      "whyWrong": {
+        "B": "Rescission undoes a transaction, typically for misrepresentation, mistake, duress or undue influence, and is not a remedy for a defendant's refusal to perform. Equity would also refuse rescission where the buyer has spent 200,000 pounds and the parties cannot be restored to their original positions.",
+        "C": "The 200,000 pounds was spent on the buyer's own machinery and planning, not paid to the manufacturer, so no payment under the contract has failed. Even a buyer's part payment of the price is normally recoverable under Dies v British and International Mining and Finance Corporation Ltd [1939] 1 KB 724, but that is a fallback, not the remedy for getting the site.",
+        "D": "The conclusion that specific performance is available for land does not mean the court must enforce every written contract for land. The remedy is discretionary, and the court weighs the inadequacy of damages, supervision, oppression and the conduct of the parties before granting it.",
+        "E": "Damages for wasted expenditure can be claimed, but an account of profits is a restitutionary remedy for a fiduciary or other wrong such as breach of fiduciary duty, not for simple breach of contract. The manufacturer's gain on its higher sale belongs to it, although its resale may support an order for specific performance."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -1649,6 +2081,114 @@
         "C": "Section 3 applies only so far as it is possible to read the legislation compatibly; where it is not possible, s 4 allows the domestic court to declare incompatibility.",
         "D": "Section 4(6)(a) preserves the provision's continuing operation; a declaration does not suspend it.",
         "E": "The court may make a declaration under s 4 without the Government's consent; the declaration respects parliamentary sovereignty by leaving amendment to Parliament."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-legal-system-0009",
+      "verified": false,
+      "stem": "A client runs a small family business selling second-hand tools. A local authority has served him with a notice under health and safety regulations made in 2021 by the Secretary of State under powers in a 2019 Act. The notice was issued in 2024 and is said to impose a requirement that the 2019 Act does not authorise at all. There is also a long line of Court of Appeal authority, unaffected by the Act, holding that requirements of this kind are unlawful. The client adds that when the 2019 Act was being debated a minister promised the requirement would not be imposed, and the record of the debate shows that promise clearly, although nothing in the Act or the regulations deals with it. He asks which source of law governs whether the requirement binds him. Which statement of how those sources rank best describes English law?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Primary and secondary legislation have equal authority, so the Act and the regulations rank equally, and the later of them prevails."
+        },
+        {
+          "key": "B",
+          "text": "A statutory instrument that is not laid before Parliament in draft takes effect only on the date when a court first applies it."
+        },
+        {
+          "key": "C",
+          "text": "An Act prevails over the common law, and an instrument under it prevails over inconsistent common law if it is valid."
+        },
+        {
+          "key": "D",
+          "text": "The common law prevails over an Act of Parliament where the judges consider that applying the Act would produce an unjust result."
+        },
+        {
+          "key": "E",
+          "text": "An Act of Parliament prevails over any inconsistent earlier Act, while the common law prevails over any inconsistent statutory instrument."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "English law ranks its sources. An Act of Parliament comes first: British Railways Board v Pickin [1974] AC 765 held that the courts will not go behind an Act or inquire how it was obtained, the case being a challenge to an Act on the footing that Parliament had been misled when passing it. Statutory instruments come next, but they are not a free-standing law of equal standing: they exist only within the powers the parent Act confers, which is why they can be quashed in judicial review when a minister acts outside those powers. Below both sits the common law. Applied to the notice, the hierarchy cuts both ways. The 2019 Act defines what the 2021 regulations could authorise, so a requirement going beyond the Act is invalid however strong the common law authority on the point, because Pickin and the supremacy of statute prevent the courts from reading down the Act. But where a valid instrument does authorise the requirement, a Court of Appeal rule declaring such requirements unlawful cannot displace it. The minister's promise during the debate is not part of the enacted text and ranks as no source at all, so it cannot fill the gap.",
+      "whyWrong": {
+        "A": "The Act and the regulations are not of equal rank. Secondary legislation derives its authority from the parent Act, so the Act controls the instrument; a later instrument cannot override the Act that permits it to be made.",
+        "B": "That confuses commencement with judicial application. Under section 4 of the Interpretation Act 1978 an instrument comes into force on the day fixed for commencement, and judicial treatment of it afterwards is not what gives it effect.",
+        "D": "An Act is the highest source of law in the hierarchy, and the courts affirm that they have no power to refuse to apply a statute because they think it unjust. There is no common law power to disapply an Act.",
+        "E": "This reverses the ranking of the statutory instrument and the common law. Within the powers conferred by its parent Act, a statutory instrument prevails over an inconsistent common law rule; the common law prevails only where the instrument exceeds those powers."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-legal-system-0010",
+      "verified": false,
+      "stem": "A vacancy has arisen in the office of Lord Chief Justice, and the Lord Chancellor has asked the Judicial Appointments Commission to select a person to be recommended for appointment. A client asks you to explain the process, having read that the Lord Chancellor is responsible for judicial appointments. The commission's selection panel, appointed under section 70 of the Constitutional Reform Act 2005, completes its work and selects one candidate. The Lord Chancellor tells a colleague that he will simply put whatever name he thinks best to the King, because the commission's choice is only an opinion, and that he may do so as many times as he likes if the panel keeps choosing the same person. Which statement best describes the Lord Chancellor's position at that point?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Lord Chancellor must make a recommendation to fill the vacancy, but the selection must be accepted at some stage of the selection process."
+        },
+        {
+          "key": "B",
+          "text": "The Lord Chancellor may recommend any person he considers suitable, because judicial appointments are made on the recommendation of a Minister of the Crown."
+        },
+        {
+          "key": "C",
+          "text": "The Judicial Appointments Commission selects on merit, but the Lord Chancellor may reject or require reconsideration of the selection at every stage of the process."
+        },
+        {
+          "key": "D",
+          "text": "The King may appoint a judge directly on the address of both Houses of Parliament, without any selection by the Judicial Appointments Commission."
+        },
+        {
+          "key": "E",
+          "text": "The Judicial Appointments Commission selects the candidate, but the Lord Chancellor must accept that selection without any power to reject it."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The Constitutional Reform Act 2005 took appointments away from unchecked ministerial choice. Section 3 imposes on the Lord Chancellor a duty to uphold the continued independence of the judiciary and particular duties not to seek to influence judicial decisions through special access. Section 61 establishes the Judicial Appointments Commission; section 63 requires selection solely on merit and good character; section 70 requires a selection panel, on the Lord Chancellor's request, to make one selection. The Act also constrains the Lord Chancellor, because section 94C obliges him to make regulations securing that at some stage a selection must be accepted by or on behalf of the appropriate authority. Those regulations are the Judicial Appointments Regulations 2013. Regulation 8 sets three stages. At stage 1 the Lord Chancellor may accept, reject or require reconsideration. At stage 2 he may reject only a selection made after a reconsideration, and require reconsideration only of one made after a rejection. At stage 3 he must accept the selection. The commission's choice is therefore not merely an opinion, and he cannot keep passing over the same candidate indefinitely.",
+      "whyWrong": {
+        "B": "This describes the pre-2005 position and inverts the Act. Section 63 requires selection solely on merit by the Commission or a selection panel, and section 94C is designed to stop a Minister choosing whom he pleases. The Lord Chancellor cannot substitute his own preferred person for the panel's selection.",
+        "C": "The Lord Chancellor can reject or require reconsideration, but not at every stage. Regulation 8 of the Judicial Appointments Regulations 2013 allows rejection at stage 2 only where the selection followed a reconsideration, and at stage 3 requires acceptance.",
+        "D": "There is no such power to appoint a judge by address of Parliament. The Commission selects and the Lord Chancellor recommends; the appointment follows that process, and the Commission's role cannot be bypassed in the way described.",
+        "E": "The Lord Chancellor does have a power of rejection and reconsideration at stages 1 and 2. It is circumscribed rather than removed, and it is the statutory staging, not the absence of any power, that protects the independence of the process."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-legal-system-0011",
+      "verified": false,
+      "stem": "A local authority has started proceedings to remove a child from her mother and place the child for adoption. The mother has consulted a solicitor about contesting the application. She receives universal credit and has no savings; the solicitor has assessed the merits, on the papers and the initial statements, at about seventy per cent. She has already been given legal help to contest the interim care plan, but she now needs a representation order for the contested final hearing before the family court. Assuming that assessment is right, and that this is a matter for which civil legal services are available, which statement best describes what the Director of Legal Aid Casework should grant?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Leave and representation, because universal credit means she need not show either qualifying financial resources or merits and is assessed on the interests of justice alone."
+        },
+        {
+          "key": "B",
+          "text": "Leave and representation, provided her gross monthly income is under the limit and her prospects are not classified as poor or marginal."
+        },
+        {
+          "key": "C",
+          "text": "Leave and representation, because her prospects of achieving a successful outcome are assessed at about seventy per cent."
+        },
+        {
+          "key": "D",
+          "text": "No further funded help, because she first has to exhaust her disposable capital and give the figures in support of the application."
+        },
+        {
+          "key": "E",
+          "text": "No further funded help, because removing the child from the home falls outside the services that civil legal aid funds."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Civil legal aid has four layers. First, the matter must be within the descriptions in Part 1 of Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012: paragraph 1 covers civil legal services about orders under Part 4 of the Children Act 1989 for care and supervision, which includes the application to remove the child. Because it is within Part 1, section 9 does not require an exceptional case determination. Second, the applicability of the financial test is fixed by section 21 and, by section 11(1)(a), the Director must apply the Civil Legal Aid (Financial Resources and Payment for Services) Regulations 2013, so some means test always applies. Third, section 11(1)(b) requires the Director to apply the merits criteria in the Civil Legal Aid (Merits Criteria) Regulations 2013. Regulation 5(1)(b) classifies prospects of sixty per cent or more, but under eighty per cent, as good, and regulation 43 makes very good, good or moderate prospects sufficient for full representation. At seventy per cent the case is good and so clears the merits test. The financial position is not yet evidenced, but the question asks about merits and funding. She therefore gets representation for the final hearing.",
+      "whyWrong": {
+        "A": "Universal credit passports a person through the financial test, but it does not remove the merits test. Section 11(1)(b) still requires the Director to apply the criteria, and the interests of justice test applies to criminal proceedings and to advice in custody, not to civil legal aid of this kind.",
+        "B": "The gross income test in regulation 7 of the Civil Legal Aid (Financial Resources and Payment for Services) Regulations 2013 is a cap that disqualifies a high earner; it does not make a case eligible. Regulation 8 requires disposable income not exceeding £733 a month and disposable capital not exceeding £8,000, and regulation 43 requires very good, good or moderate prospects, so this option states neither test correctly.",
+        "D": "The order of events is wrong, and it misreads the means test. Disposable capital is a ceiling on eligibility, not a fund that must first be spent, and she has none. The missing figures are a gap in the evidence to be supplied, not a reason to refuse a case that passes the means and merits criteria.",
+        "E": "Care and supervision proceedings are expressly within the funded services. Paragraph 1 of Part 1 of Schedule 1 includes civil legal services about orders under Part 4 of the Children Act 1989, and the advocacy is within Part 3, so removal proceedings are not excluded."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -3256,6 +3796,114 @@
         "C": "Under section 27(1) and (2)(f) the grant of a legal charge over a registered estate does not operate at law until the registration requirements are met, so the investor's January deed never became a legal charge at law and registration was not optional.",
         "D": "Section 29(2) protects priority only where the interest is a registered charge, the subject of a notice, within Schedule 3, or appears from the register to be excepted from the effect of registration. There is no postponement for actual notice of an unprotected interest, so the letter to the bank's solicitors does not help the investor.",
         "E": "An unregistered charge is a registrable disposition under section 27(2)(f), not an interest within Schedule 3. It was neither a registered charge nor the subject of a notice, so it was not an overriding interest and did not bind the bank's registered disposition."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-property-practice-0016",
+      "verified": false,
+      "stem": "Your firm has been instructed to act on the purchase of a house in England for a limited company. On the telephone, one of the two directors tells you that the other director will be paying from a personal account in her own name, that she is buying the house for her son to live in, and that the company will not be on the transfer. Before you order any searches, the first director says the price is confidential and asks you to act on that basis without sending anything further, because the second director has already seen the title papers. Which course of action best reflects your obligations on taking instructions and client care under the SRA Code of Conduct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Accept the instruction, because on these facts the retainer arises the moment a client requests work and the contract of retainer is a matter of implied agreement."
+        },
+        {
+          "key": "B",
+          "text": "Rely on the second director having seen the title papers, since a client is taken to know the terms of the retainer once papers are supplied."
+        },
+        {
+          "key": "C",
+          "text": "Confirm in writing who the client is, and give the client the best information about pricing and likely overall cost before work proceeds."
+        },
+        {
+          "key": "D",
+          "text": "Decline the instruction, because a company cannot be a client of a solicitor unless every director has signed the retainer."
+        },
+        {
+          "key": "E",
+          "text": "Ask only for a signed estimate of fees, since the identified issues about identity and beneficial ownership are matters for the client."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Paragraph 8.1 of the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs requires you to identify who you are acting for in relation to any matter, and paragraph 8.7 requires you to ensure that clients receive the best possible information about how their matter will be priced and, both at the time of engagement and when appropriate as their matter progresses, about the likely overall cost of the matter and any costs incurred. Both apply from the outset, before searches are ordered. The facts give real reason to doubt who the client is: a company is named as purchaser, yet a director is paying personally in her own name, the property is for her son, and the company will not take the transfer. The SRA guidance on client care letters and on costs confirms that costs information must be clear at the outset and as the matter progresses, and that the client is not made aware merely by receiving title papers or a bare figure. The best advice is therefore to record the identity of the client in writing and to give clear costs information before the work proceeds.",
+      "whyWrong": {
+        "A": "A retainer is a contract, and likening it to a matter of implied agreement does not answer the point. The obligation in paragraph 8.7 to give the best possible information about pricing and likely overall cost arises on engagement and continues as the matter progresses; it is not displaced once work has begun.",
+        "B": "Title papers tell the client nothing about who the solicitor acts for or what the matter will cost. Paragraph 8.1 requires you to identify the client, and paragraph 8.7 requires costs information to be given; supplying documents is not a substitute for either.",
+        "D": "A company can instruct a solicitor; a client is not made a client only by every director signing the retainer. Declining the instruction is not required by the Code, and would not resolve the doubt about who the purchaser is.",
+        "E": "An estimate of fees does not discharge paragraph 8.1. Who the client is, and the fact that a director is buying personally for a relative with the company off the transfer, are matters the solicitor must clarify and record rather than leaving to the client."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-property-practice-0017",
+      "verified": false,
+      "stem": "Your firm acts for the buyer of an unregistered freehold house in England. Contracts were exchanged last month on the Standard Conditions of Sale (Fifth Edition, 2018 Revision) without amendment, and completion is due next Friday. The buyer's lender has confirmed that its mortgage funds will be released on the morning of completion. You receive a letter from an adjoining owner raising a claim: a right of way over the buyer's driveway which she says has been used for many years, even though nothing appears in the title documents. The seller's solicitors say the matter is for the seller to defend and the buyer should not delay. What is the most appropriate pre-completion step for the buyer's solicitor to take?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Register the contract by a search for the contract against the seller's name in the Land Charges Register before completion date."
+        },
+        {
+          "key": "B",
+          "text": "Advise the buyer that the property is at the seller's risk until completion, so the adjoining owner has no claim against the buyer."
+        },
+        {
+          "key": "C",
+          "text": "Postpone completion date by giving the seller a notice to complete and waiting ten clear working days before moving to complete."
+        },
+        {
+          "key": "D",
+          "text": "Ask the lender to pay the buyer's mortgage advance directly to the seller, because a letter from the buyer is enough authority to release the funds."
+        },
+        {
+          "key": "E",
+          "text": "Ask the seller to confirm in writing that the buyer may deduct the mortgage advance from the purchase price, so the balance falls due."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Condition 5.1.1 of the Standard Conditions of Sale (Fifth Edition, 2018 Revision) puts the property at the buyer's risk from the date of the contract, so option B states the reverse of the rule. An estate contract is a Class C(iv) land charge under section 2(4) of the Land Charges Act 1972, and by section 4(6) it is void against a purchaser for money or money's worth of a legal estate unless it is registered in the appropriate register before the completion of the purchase. Section 198(1) of the Law of Property Act 1925 then makes registration actual notice to all persons and for all purposes connected with the land. Because this title is unregistered, the buyer's solicitor protects the contract by searching against the seller's name in the Land Charges Register before completion, which is what option A describes. Condition 6.1.1 makes completion due twenty working days after the date of the contract and time is not of the essence, yet a purchase completed without the protection in place takes the property still vulnerable, so protecting the contract is the step that must be taken. The adjoining owner's claimed right of way is not answered by a promise that the seller will defend the matter.",
+      "whyWrong": {
+        "B": "Condition 5.1.1 of the Standard Conditions of Sale (Fifth Edition, 2018 Revision) places the property at the buyer's risk from the date of the contract, not at the seller's. Ownership of the dispute is not the same as risk, and the buyer who ignores the claim may find the property bound by it.",
+        "C": "Condition 6.8.1 allows a party who is ready, able and willing to complete to serve a notice to complete after the time applicable under condition 6.1.2 on completion date, and condition 6.8.2 gives the other party ten working days from the notice. The buyer is not yet ready because the contract is unprotected, so a notice to complete is not the step to take.",
+        "D": "The standard conveyancing practice is for the lender's mortgage advance to be sent to the buyer's solicitor, who holds it and accounts for it on completion. What the lender requires is a matter of its mortgage instructions, and a buyer's letter does not displace those instructions.",
+        "E": "Deduction of the advance from the purchase price is not a pre-completion step known to the Standard Conditions of Sale. If the seller allows the buyer to retain part of the price, that has to be agreed in the contract by a special condition, and it does not protect the estate contract."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-property-practice-0018",
+      "verified": false,
+      "stem": "Your firm acts for the buyer of a freehold farmhouse in England whose title is not registered, and the contract is made in 2026 on the Standard Conditions of Sale with nothing said about the period of title. The seller's solicitors send a bundle containing an abstract of the deeds, beginning with a conveyance of the freehold dated 2 March 2009 in which the seller's predecessor was the purchaser for value, and running through to a transfer to the seller dated 2021. Older deeds are held by a family trust and are not offered. The bundle is not indexed, not chronological and has no covering schedule. The buyer's lender requires an unqualified report on title. Which statement best describes the buyer's position on the period of title and the form of the bundle supplied?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The buyer can require the seller to deduce a title beginning with a conveyance not less than forty years old, because that is the statutory period."
+        },
+        {
+          "key": "B",
+          "text": "The buyer can require the seller to deduce a title beginning with a conveyance not less than thirty years old, because that period was fixed in 1925."
+        },
+        {
+          "key": "C",
+          "text": "The buyer can require the seller to deduce a title going back to the first conveyance of the freehold, since the seller's title is not registered."
+        },
+        {
+          "key": "D",
+          "text": "The March 2009 conveyance is a good root of title, and the buyer may require the bundle to be arranged chronologically and indexed."
+        },
+        {
+          "key": "E",
+          "text": "The buyer can require the seller to deduce a title beginning with a conveyance not less than fifty years old, because the seller holds no first registration."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "An unregistered title is deduced by an epitome of title: an abstract, or a bundle of copy documents, that begins with a good root of title. A good root is a document that deals with the whole legal and equitable interest, contains a description of the property, shows the vendor as owner, and does not cast doubt on the title, such as a conveyance on sale for value. The conveyance of 2 March 2009 is of that character. Section 44(1) of the Law of Property Act 1925, as amended by section 23 of the Law of Property Act 1969, fixes the statutory period of commencement of title at fifteen years for contracts made after 1 January 1970 where the contract expresses no contrary intention, so a conveyance made in 2009 lies more than fifteen years before a 2026 contract and is a good root at common law. What the buyer's solicitor should insist on is presentation: the authorities require the documents to be abstracted in chronological order, and an unindexed bundle out of sequence is not a proper epitome. The older deeds need not be produced, and the seller's title does not have to go back further than the root.",
+      "whyWrong": {
+        "A": "Forty years was the period of commencement of title before the Law of Property Act 1925; section 44(1) of the 1925 Act replaced it with thirty years, reduced to fifteen by section 23 of the Law of Property Act 1969. No forty-year period applies to this contract.",
+        "B": "Thirty years is the penal figure that appeared in the original text of section 44(1) of the 1925 Act. Section 23 of the Law of Property Act 1969 substituted fifteen years for contracts made after its commencement on 1 January 1970, so the thirty-year point is out of date.",
+        "C": "The statutory period of commencement of title is a floor, not an obligation to trace back to the earliest conveyance. Section 45(1)(a) of the 1925 Act, reinforced by section 44(8), means the buyer may not call for documents dated before the period of commencement of title, and is not concerned with matters before that date.",
+        "E": "Fifty years has never been the statutory period of commencement of title. First registration is irrelevant here: the statutory period applies to contracts for the sale of unregistered land, and section 44(12) of the 1925 Act excludes only registered land."
       },
       "lawAsOf": "2026-12-03"
     },

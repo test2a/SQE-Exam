@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0018",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-194",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "FUNDAMENTAL ERROR: Income tax calculation is wrong. Taxable income 60000 - 12570 = 47430. Basic rate band for TAXABLE income is 37700 (50270 - 12570). 9730 falls into higher rate. Correct income tax: 37700 x 20% = 7540 + 9730 x 40% = 3892 = 11432. Question claims 9486 (47430 x 20%). Class 1 calculation correct at 3210.32. Correct total = 14642.32 (Option D), not 12696.32 (Option A). Answer key marks wrong option. Option D's explanation is actually correct. Must fix income tax calculation and answer key.",
+  "citations": [
+    "https://www.gov.uk/income-tax-rates",
+    "https://www.gov.uk/national-insurance-rates-letters"
+  ],
+  "checkedAt": "2026-12-12T05:25:31.200Z"
+}
