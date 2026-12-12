@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0009",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "post-death-variations"
+  ],
+  "stem": "Your client's father died on 10 January 2026. Under his will, his residuary estate passes to trustees to hold on trust for your client's mother for life, with remainder to your client and her brother in equal shares. The residue is ample to meet all debts, funeral and testamentary expenses and any inheritance tax arising on the death. The executors have taken no step to complete the administration. The mother has now inherited a much larger sum under a sister's will, and on 20 November 2026 the mother, your client and the brother tell you they all wish the mother's life interest to be surrendered so that the children take the capital immediately, without any payment passing between them. Probate was granted on 1 March 2026. What is the most appropriate way to carry their wishes into effect with the inheritance tax consequences they intend?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A deed of variation executed by the mother alone, since she is the only person whose interest is reduced by the change."
+    },
+    {
+      "key": "B",
+      "text": "A written instrument made by the mother and both children, with a statement by all three that section 142 is intended to apply."
+    },
+    {
+      "key": "C",
+      "text": "A written instrument made by the three beneficiaries and the executors, in which all four state that section 142 is intended to apply."
+    },
+    {
+      "key": "D",
+      "text": "A claim to rectify the will in the High Court, since the will no longer reflects what the family wishes to happen."
+    },
+    {
+      "key": "E",
+      "text": "A deed of variation executed by the executors, since legal title to the residue still vests in them."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Inheritance Tax Act 1984 s 142(1) permits the dispositions taking effect on death to be varied by an instrument in writing made within two years after the death by the persons, or any of the persons, who benefit or would benefit under those dispositions; the estate is then taxed as if the deceased had made the variation. The death was on 10 January 2026 and the instrument is to be made on 20 November 2026, well inside the two-year window, which expires on 10 January 2028. By s 142(2) and (2A) the instrument must contain a statement, made by all the relevant persons, that they intend s 142 to apply. The relevant persons are the persons making the instrument and, where the variation results in additional tax being payable, the personal representatives. On these facts the residue is ample for every liability, so no additional tax falls on the estate and the executors are not relevant persons. Section 142(3) also requires that the mother's surrender is not given for consideration in money or money's worth, which the facts exclude. The mother and both children should therefore join in the instrument and make the s 142(2) statement.",
+  "whyWrong": {
+    "A": "The mother alone is a person who benefits, but the two children also benefit under the dispositions being varied, and the section 142(2) statement must be made by all the relevant persons, which includes them.",
+    "C": "The executors are relevant persons only where the variation results in additional tax being payable. Here the residue covers every liability, so there is no additional tax and their joinder is unnecessary.",
+    "D": "Rectification corrects a will that fails to record the testator's actual intentions; it cannot be used to re-write a will because the family has since changed its mind, and it would not attract the section 142 treatment.",
+    "E": "A variation is made by the persons who benefit or would benefit under the dispositions, not by the personal representatives, whose role under section 142(2A) is limited to joining in the statement on additional tax."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 142(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/142"
+    },
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 142(2) and (2A)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/142"
+    },
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 142(3)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/142"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Wills and the Administration of Estates — post-death variations and disclaimers",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-59",
+  "createdAt": "2026-12-12T10:20:00.000Z"
+}

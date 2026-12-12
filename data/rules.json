@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T12:17:53.427Z",
+  "generatedAt": "2026-12-12T06:14:55.180Z",
   "counts": {
-    "accepted": 18,
-    "pending": 3
+    "accepted": 19,
+    "pending": 2
   },
   "rules": [
     {
@@ -32,14 +32,15 @@
         "flk1-business-law-and-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 2,
-      "independentCount": 2,
-      "citingCount": 2,
+      "reviewerCount": 3,
+      "independentCount": 3,
+      "citingCount": 3,
       "families": [
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
       ],
-      "lastConfirmedAt": "2026-12-04T09:17:20.000Z",
-      "ageDays": 6,
+      "lastConfirmedAt": "2026-12-11T10:02:18.752Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -61,6 +62,17 @@
           "questionId": "flk1-business-law-and-practice-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-04T09:17:20.000Z"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-186",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-business-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T10:02:18.752Z",
+          "source": "review"
         }
       ]
     },
@@ -91,14 +103,15 @@
         "flk1-business-law-and-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 2,
-      "independentCount": 2,
+      "reviewerCount": 3,
+      "independentCount": 3,
       "citingCount": 2,
       "families": [
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
       ],
-      "lastConfirmedAt": "2026-12-04T09:17:20.000Z",
-      "ageDays": 6,
+      "lastConfirmedAt": "2026-12-11T10:02:18.752Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -120,6 +133,17 @@
           "questionId": "flk1-business-law-and-practice-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-04T09:17:20.000Z"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-186",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-business-law-and-practice-0001",
+          "citedAuthority": false,
+          "checkedAt": "2026-12-11T10:02:18.752Z",
+          "source": "review"
         }
       ]
     },
@@ -145,17 +169,17 @@
         "flk2-criminal-law-and-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 6,
-      "independentCount": 4,
-      "citingCount": 5,
+      "reviewerCount": 8,
+      "independentCount": 6,
+      "citingCount": 7,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
         "subq-savant-1.4-free",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
-      "ageDays": 2,
+      "lastConfirmedAt": "2026-12-11T10:25:03.564Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -230,6 +254,28 @@
           "citedAuthority": false,
           "checkedAt": "2026-12-08T08:19:08.000Z",
           "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T10:16:38.943Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-187",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T10:25:03.564Z",
+          "source": "review"
         }
       ]
     },
@@ -259,15 +305,16 @@
       "evidence": [
         "flk1-constitutional-and-administrative-law-and-eu-law-0001"
       ],
-      "status": "pending",
-      "reviewerCount": 2,
-      "independentCount": 0,
-      "citingCount": 2,
+      "status": "accepted",
+      "reviewerCount": 3,
+      "independentCount": 1,
+      "citingCount": 3,
       "families": [
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
       ],
-      "lastConfirmedAt": "2026-12-04T07:51:22.000Z",
-      "ageDays": 6,
+      "lastConfirmedAt": "2026-12-11T05:57:09.000Z",
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -289,6 +336,17 @@
           "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-04T07:51:22.000Z"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-178",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T05:57:09.000Z",
+          "source": "review"
         }
       ]
     },
@@ -362,14 +420,15 @@
         "flk1-dispute-resolution-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 2,
-      "independentCount": 2,
-      "citingCount": 2,
+      "reviewerCount": 3,
+      "independentCount": 3,
+      "citingCount": 3,
       "families": [
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
       ],
-      "lastConfirmedAt": "2026-12-03T12:20:00.000Z",
-      "ageDays": 6,
+      "lastConfirmedAt": "2026-12-11T05:57:09.000Z",
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -391,6 +450,17 @@
           "questionId": "flk1-dispute-resolution-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T12:20:00.000Z"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-178",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T05:57:09.000Z",
+          "source": "review"
         }
       ]
     },
@@ -430,7 +500,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T08:04:24.000Z",
-      "ageDays": 2,
+      "ageDays": 3,
       "deniedBy": [],
       "confirmations": [
         {
@@ -535,17 +605,17 @@
         "flk2-criminal-law-and-practice-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 6,
-      "independentCount": 4,
-      "citingCount": 6,
+      "reviewerCount": 8,
+      "independentCount": 6,
+      "citingCount": 8,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
         "subq-savant-1.4-free",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
-      "ageDays": 2,
+      "lastConfirmedAt": "2026-12-11T10:25:03.564Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -620,6 +690,28 @@
           "citedAuthority": true,
           "checkedAt": "2026-12-08T08:19:08.000Z",
           "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T10:16:38.943Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-187",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T10:25:03.564Z",
+          "source": "review"
         }
       ]
     },
@@ -691,7 +783,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-10T05:13:55.818Z",
-      "ageDays": 0,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -771,17 +863,17 @@
         "flk2-trusts-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 5,
+      "reviewerCount": 6,
       "independentCount": 4,
-      "citingCount": 5,
+      "citingCount": 6,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
         "subq-savant-1.4-free",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
-      "ageDays": 2,
+      "lastConfirmedAt": "2026-12-11T10:20:39.375Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -836,6 +928,17 @@
           "citedAuthority": true,
           "checkedAt": "2026-12-08T08:19:08.000Z",
           "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-trusts-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T10:20:39.375Z",
+          "source": "review"
         }
       ]
     },
@@ -869,7 +972,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-10T10:30:00.000Z",
-      "ageDays": 0,
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -954,14 +1057,15 @@
         "flk1-tort-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 2,
-      "independentCount": 2,
-      "citingCount": 2,
+      "reviewerCount": 3,
+      "independentCount": 3,
+      "citingCount": 3,
       "families": [
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
       ],
-      "lastConfirmedAt": "2026-12-03T12:20:00.000Z",
-      "ageDays": 6,
+      "lastConfirmedAt": "2026-12-11T05:57:09.000Z",
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -983,6 +1087,17 @@
           "questionId": "flk1-tort-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-03T12:20:00.000Z"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-178",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-tort-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T05:57:09.000Z",
+          "source": "review"
         }
       ]
     },
@@ -1017,7 +1132,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T07:25:15.000Z",
-      "ageDays": 2,
+      "ageDays": 3,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1115,7 +1230,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T07:25:15.000Z",
-      "ageDays": 2,
+      "ageDays": 3,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1209,15 +1324,16 @@
         "flk1-contract-0002"
       ],
       "status": "accepted",
-      "reviewerCount": 3,
-      "independentCount": 2,
-      "citingCount": 3,
+      "reviewerCount": 4,
+      "independentCount": 3,
+      "citingCount": 4,
       "families": [
         "deepseek-v4.1-flash",
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
       ],
-      "lastConfirmedAt": "2026-12-07T05:26:11.000Z",
-      "ageDays": 3,
+      "lastConfirmedAt": "2026-12-12T05:22:59.870Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1250,6 +1366,17 @@
           "citedAuthority": true,
           "checkedAt": "2026-12-07T05:26:11.000Z",
           "source": "review"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-193",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-contract-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-12T05:22:59.870Z",
+          "source": "review"
         }
       ]
     },
@@ -1280,14 +1407,15 @@
         "flk1-contract-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 2,
-      "independentCount": 2,
-      "citingCount": 2,
+      "reviewerCount": 3,
+      "independentCount": 3,
+      "citingCount": 3,
       "families": [
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
       ],
-      "lastConfirmedAt": "2026-12-04T09:19:40.000Z",
-      "ageDays": 6,
+      "lastConfirmedAt": "2026-12-11T10:02:23.617Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1309,6 +1437,17 @@
           "questionId": "flk1-contract-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-04T09:19:40.000Z"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-186",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-contract-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T10:02:23.617Z",
+          "source": "review"
         }
       ]
     },
@@ -1339,17 +1478,17 @@
         "flk2-solicitors-accounts-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 5,
+      "reviewerCount": 6,
       "independentCount": 4,
-      "citingCount": 5,
+      "citingCount": 6,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
         "subq-savant-1.4-free",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T08:19:08.000Z",
-      "ageDays": 2,
+      "lastConfirmedAt": "2026-12-11T10:19:24.765Z",
+      "ageDays": 0,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1404,6 +1543,17 @@
           "citedAuthority": true,
           "checkedAt": "2026-12-08T08:19:08.000Z",
           "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/deepseek-v4.1-flash:verifier-183",
+          "model": "bharatcode/deepseek-v4.1-flash",
+          "family": "deepseek-v4.1-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-solicitors-accounts-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T10:19:24.765Z",
+          "source": "review"
         }
       ]
     },
@@ -1435,15 +1585,16 @@
         "flk1-legal-services-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 3,
-      "independentCount": 1,
-      "citingCount": 3,
+      "reviewerCount": 4,
+      "independentCount": 2,
+      "citingCount": 4,
       "families": [
         "deepseek-v4.1-flash",
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
       ],
-      "lastConfirmedAt": "2026-12-04T07:51:22.000Z",
-      "ageDays": 6,
+      "lastConfirmedAt": "2026-12-11T05:57:09.000Z",
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1475,6 +1626,17 @@
           "questionId": "flk1-legal-services-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-04T07:51:22.000Z"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-178",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-legal-services-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T05:57:09.000Z",
+          "source": "review"
         }
       ]
     },
@@ -1505,14 +1667,15 @@
         "flk2-criminal-law-and-practice-0002"
       ],
       "status": "accepted",
-      "reviewerCount": 2,
-      "independentCount": 2,
-      "citingCount": 2,
+      "reviewerCount": 3,
+      "independentCount": 3,
+      "citingCount": 3,
       "families": [
-        "glm-5.3-flash"
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
       ],
-      "lastConfirmedAt": "2026-12-04T05:19:10.182Z",
-      "ageDays": 6,
+      "lastConfirmedAt": "2026-12-11T05:57:09.000Z",
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1534,6 +1697,17 @@
           "questionId": "flk2-criminal-law-and-practice-0002",
           "citedAuthority": true,
           "checkedAt": "2026-12-04T05:19:10.182Z"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-178",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-criminal-law-and-practice-0002",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T05:57:09.000Z",
+          "source": "review"
         }
       ]
     },
@@ -1564,16 +1738,17 @@
         "flk2-wills-and-administration-of-estates-0001"
       ],
       "status": "accepted",
-      "reviewerCount": 4,
-      "independentCount": 3,
-      "citingCount": 4,
+      "reviewerCount": 5,
+      "independentCount": 4,
+      "citingCount": 5,
       "families": [
         "deepseek-v4.1-flash",
         "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b",
         "tinsel-alpha-free"
       ],
-      "lastConfirmedAt": "2026-12-08T07:57:21.000Z",
-      "ageDays": 2,
+      "lastConfirmedAt": "2026-12-11T06:06:48.000Z",
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1616,6 +1791,17 @@
           "questionId": "flk2-wills-and-administration-of-estates-0001",
           "citedAuthority": true,
           "checkedAt": "2026-12-08T07:57:21.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-179",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk2-wills-and-administration-of-estates-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T06:06:48.000Z",
           "source": "review"
         }
       ]

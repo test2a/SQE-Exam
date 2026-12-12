@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0011",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "administration-of-estates"
+  ],
+  "stem": "Your client's mother died last month leaving a valid will. The estate is solvent and the will contains no direction altering the statutory order in which assets are applied. The assets available after payment of the funeral, testamentary and administration expenses are: a portfolio of quoted shares specifically bequeathed to the client's sister; a holding of quoted shares that falls into the residue, which passes to the client; and a sum of cash retained out of the residue to meet a pecuniary legacy of £20,000 given to a charity. The estate still owes an unsecured debt of £12,000 to a supplier, together with the charity's pecuniary legacy. The executors ask you whether they may pay the trade debt out of the specifically bequeathed shares, since those shares are readily realisable. What is the best advice to give them?",
+  "options": [
+    {
+      "key": "A",
+      "text": "They must pay the supplier's debt out of the residuary shares, because specifically bequeathed property is applied to debts only after property included in the residue."
+    },
+    {
+      "key": "B",
+      "text": "They may pay the supplier's debt out of the specifically bequeathed shares, because they are the most readily realisable asset in the estate."
+    },
+    {
+      "key": "C",
+      "text": "They must pay the supplier's debt out of the cash retained for the charity's legacy, because pecuniary legacies abate before any other asset."
+    },
+    {
+      "key": "D",
+      "text": "They may pay the supplier's debt and the charity's legacy out of any asset they choose, because the statutory order binds only an administrator on intestacy."
+    },
+    {
+      "key": "E",
+      "text": "They must sell the specifically bequeathed shares and pay the supplier's debt, because specific gifts bear the debts of the estate rateably according to value."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Administration of Estates Act 1925 s 34(3) provides that where the estate of a deceased person is solvent, the funeral, testamentary and administration expenses, debts and liabilities are payable out of the real and personal estate in the order set out in Part II of the First Schedule to the Act, subject to any contrary provision in the will. Part II ranks property undisposed of by will first, then property included in a residuary gift, then property appropriated or devised for the payment of debts, then property charged with debts, then the fund retained to meet pecuniary legacies, then property specifically devised or bequeathed rateably according to value, and last property appointed under a general power. The estate is solvent and the will gives no direction, so the statutory order applies. The supplier's debt of £12,000 must therefore be met first from the residuary shares, which pass to the client and are ample to cover it, and only the shortfall, if any, would reach the specific gift. The charity's pecuniary legacy is met out of the retained fund, which is not touched until the earlier classes are exhausted.",
+  "whyWrong": {
+    "B": "Realising an asset easily is not a ground for departing from the statutory order; the question is which class of property the statute directs to be applied, and specific gifts rank near the end.",
+    "C": "Pecuniary legacies rank below property comprised in the residue in Part II of the First Schedule. The retained fund is reached only after the residuary shares, so it is not the first source for the trade debt.",
+    "D": "Administration of Estates Act 1925 s 34(3) applies to the estate of any deceased person whose estate is solvent, whether or not there is a will; a will may vary the order but cannot displace it by silence.",
+    "E": "Specific property bears debts rateably according to value only after all earlier classes in Part II are exhausted, and it is not sold for a debt that the residuary property can discharge."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, s 34(3)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/34"
+    },
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, First Schedule, Part II (order of application of assets where the estate is solvent)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/schedules"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Wills and the Administration of Estates — administration: collecting assets, paying debts and distribution",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-59",
+  "createdAt": "2026-12-12T10:45:00.000Z"
+}
