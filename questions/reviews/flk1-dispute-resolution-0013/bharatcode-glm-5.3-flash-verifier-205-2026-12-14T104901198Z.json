@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0013",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-205",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Own view before reading the key: D. Opened CPR Part 25 on justice.gov.uk (title PART 25 INTERIM REMEDIES AND SECURITY FOR COSTS). r 25.1(1)(a) confirmed: interim remedies include an interim injunction. r 25.3(1) confirmed: an application for an interim remedy must be supported by evidence unless the court directs otherwise. r 25.9(3)(a) confirmed and read verbatim: unless the court orders otherwise, an interim injunction order must contain 'subject to paragraph (6), an undertaking by the applicant to the court to pay any damages which the respondent sustains and which the court considers the applicant should pay' - so the cross-undertaking is a general requirement, not something confined to freezing orders, which disposes of E. r 25.9(5) confirmed: the court must consider an undertaking in favour of a non-respondent. Opened the cited Court of Appeal judgment on Find Case Law (Isabel Dos Santos v Unitel S.A. [2024] EWCA Civ 1109). Popplewell LJ at [124] does say exactly what the reasoning attributes to him: the American Cyanamid merits test in interim injunction applications other than freezing orders bears the same meaning as on summary judgment, 'namely whether the claim has a real prospect of success', quoting Cyanamid at p 408A-B. I read [122]-[131] in full and note the CA there declined to move the freezing-order gateway test away from Niedersachsen; that is irrelevant here because this is a non-freezing interim injunction, so the reasoning's use of Cyanamid for a positive injunction is sound. One drafting qualification I record rather than fail: D states a freestanding 'real prospect of success' gateway, whereas Cyanamid additionally builds in the same merits question in the other direction (whether damages would be an adequate remedy for the claimant if the injunction were refused), so the balance of convenience may still fall to be weighed on the facts given; but D is framed as the sequence the court goes through and the reasoning correctly reaches consideration of the balance, and no other option is defensibly better, so singleBestAnswer passes. Each wrong option fails for its own reason: A invents an injunction as of right for licensees (the power is discretionary); B is the 'probably succeed at trial' test the CA expressly rejects; C invents a bar on restraining breaches of contract; E combines a false limitation on the undertaking with a false limitation of the comparison the court makes. Scope: topic interim-applications for FLK1 dispute-resolution is in data/taxonomy.json; English and Welsh law; the law as at 2026-12-03 is the current law, r 25.9 and r 25.1 being unamended since the pages were published (Part 25 last updated 8 December 2023, text checked above).",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25",
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1109"
+  ],
+  "checkedAt": "2026-12-14T10:49:01.198Z"
+}

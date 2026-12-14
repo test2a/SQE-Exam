@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0016",
+  "revision": 3,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-204",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "Marked answer B understates the liability by 125 pounds. ITA 2007 s 13A Rule 1A (opened on legislation.gov.uk) charges the dividend nil rate on the first 500 pounds of D, where D is dividend income that would be charged at the dividend ordinary rate, that is dividend income within the basic rate band, so the allowance consumes 500 pounds of the unused band. Correct computation: taxable income 70,000 minus 12,570 = 57,430; salary 32,430 x 20% = 6,486; dividend income within basic band 37,700 minus 32,430 = 5,270, first 500 at nil, 4,770 x 10.75% = 512.78; 19,730 x 35.75% = 7,053.48; total 6,486 + 7,566.25 = 14,052.25 (14,052.26 with per-component rounding). The question charges 5,270 at 10.75% and 19,230 at 35.75% giving 13,927.25, which treats the allowance as outside the band; the GOV.UK 2026/27 example confirms the ordering (wages, then the 500 allowance at nil, then chargeable dividends). Rates and allowances are themselves current for 2026/27 (PA 12,570, allowance 500, dividend rates 10.75/35.75/39.35 per FA 2026 s 4), so lawCurrent passes; the four non-marked options are each wrong for a different reason and none is arithmetically right, so distractorsWrong passes; but answerCorrect, reasoningSound and singleBestAnswer fail because no option offers 14,052.25. The reasoning also mis-describes option E: 15,244.75 + 2,594.40 = 17,839.15, not 17,976.75. Fix: recompute the marked option with the allowance consuming 500 of the unused basic band (4,770 at 10.75%, 19,730 at 35.75%) and bump the revision.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/3/section/13A"
+  ],
+  "checkedAt": "2026-12-14T10:43:34.418Z"
+}

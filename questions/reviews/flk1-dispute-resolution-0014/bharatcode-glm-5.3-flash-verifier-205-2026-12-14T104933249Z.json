@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0014",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-205",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Own view before reading the key: A. Wrong options each fail for a different reason (B: discretion to second-guess the tribunal; C: acknowledging service is not a step to answer the substantive claim; D: questions of law are arbitrable; E: a stay does not remove ss 67-69). The Arbitration Act 2025 point is the one that matters for currency, so I checked it properly. I read the 1996 Act through the r.jina.ai proxy: s 9 (title 'Arbitration Act 1996') and s 1 and s 69 verbatim. I checked s 9 at the point in time 03/12/2026 as well (https://www.legislation.gov.uk/ukpga/1996/23/section/9/2026-12-03): it shows no amendment after 31/01/1997 and its text is identical - s 9(1) party may apply to stay, s 9(3) bar before the appropriate procedural step to acknowledge and after taking a step to answer the substantive claim, s 9(4) 'shall grant a stay unless ... null and void, inoperative, or incapable of being performed'. s 1(b) and (c) read as the reasoning cites them. s 69 checked both currently and at 03/12/2026: the only amendments are 31/01/1997 and 27/09/2012, so s 69 still gives an appeal on a point of law with leave, and the reasoning's 'unless the parties have otherwise agreed' and 'obviously wrong' are accurate (s 69(1) and s 69(3)(c)(i)). I then checked what the 2025 Act actually changed: its contents list has no provision on s 9 or s 69; s 10 amended s 67(1)(b) and s 67(3) (further remedies, with 67(3A)); s 11 inserted s 67(3B)-(3D); s 12 amended s 70(3) only, adding the 'applicable date' definition; s 13 amended SCA 1981 s 18(1)(g) and the NI equivalent; s 15 repealed ss 85-88 (the never-in-force domestic arbitration provisions). None of s 9, s 1 or s 69 was touched, so the reasoning's statement that 'a stay is not itself a bar on challenging the award under ss 67 or 68' remains true post-1 August 2025. On the citation in the question's authorities: the direct legislation.gov.uk URL for S.I. 2025/905/regulation/2 returns 202, an AWS WAF challenge, to curl, and 'Page Not Found' through the proxy - it is a soft-404, not a missing instrument. I verified the instrument another way: the legislation.gov.uk 'Commencement Information' note on Arbitration Act 2025 s 15 and s 10 records 'in force at 1.8.2025 by S.I. 2025/905, reg. 2', the SI PDF itself (uksi_20250905_en.pdf) reads '2. The Arbitration Act 2025 comes into force on 1st August 2025 to the extent that it is not already in force', and the instrument is 2025 No. 905 (C. 41). So the content the citation is used for is right; the URL alone would need fixing before it is relied on as a link. I also read 2025 Act s 17: the amendments do not apply to arbitral proceedings commenced before 1 August 2025 or to court proceedings commenced before that date, which is the trap this question does not fall into because the proceedings here are current. Substance: the clause is a written London-seated arbitration agreement, the dispute is one 'under the agreement' (whether an implied term allocates loading risk), and a belief that the tribunal will get the law wrong is not one of the s 9(4) grounds; acknowledging service is the procedural step s 9(3) contemplates and is expressly not a step to answer the substantive claim, whereas filing a defence would be. Option B is the closest distractor and fails because s 9(4) is mandatory and s 1(c) confines intervention. Scope: topic arbitration for FLK1 dispute-resolution is in data/taxonomy.json; English and Welsh law (the clause here is not a domestic arbitration agreement within ss 85-87, and those sections are in any event repealed and were never in force).",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1996/23/section/9",
+    "https://www.legislation.gov.uk/ukpga/1996/23/section/1",
+    "https://www.legislation.gov.uk/ukpga/1996/23/section/69",
+    "https://www.legislation.gov.uk/ukpga/1996/23/section/67",
+    "https://www.legislation.gov.uk/ukpga/2025/4/contents",
+    "https://www.legislation.gov.uk/ukpga/2025/4/section/12",
+    "https://www.legislation.gov.uk/ukpga/2025/4/section/15",
+    "https://www.legislation.gov.uk/ukpga/2025/4/section/17",
+    "https://www.legislation.gov.uk/uksi/2025/905/pdfs/uksi_20250905_en.pdf"
+  ],
+  "checkedAt": "2026-12-14T10:49:33.249Z"
+}

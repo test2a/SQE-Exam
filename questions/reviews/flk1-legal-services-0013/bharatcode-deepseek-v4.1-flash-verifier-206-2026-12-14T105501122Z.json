@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0013",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-206",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened the current SRA Code for Solicitors (in effect from 11 April 2025) and read paras 6.1 and 6.2 verbatim, plus the Glossary. Para 6.2 bars acting where there is a conflict of interest unless the clients have a substantially common interest OR are competing for the same objective, and then only if all of (I) all clients have given informed consent in writing, (II) effective safeguards protect confidential information where appropriate, and (III) the solicitor is satisfied it is reasonable to act for all clients. Glossary 'competing for the same objective' expressly covers an asset sought by an auction or tender process or a bid or offer, so two sealed bidders for the same warehouse meet the gateway; A states exactly the gateway plus all three conditions. I decided A before reading the key and it matched. Para 6.3-6.5 (confidentiality) is not a separate bar: keeping the bids confidential is precisely what condition (II) is for, and option E's own-interest theory is a distraction because the two duties ran to separate clients. Closest distractor was E, because it states para 6.1 correctly (own interest conflicts cannot be cured by consent) but applies it to the wrong conflict: the Glossary defines own interest conflict as a conflict between the client's best interests and YOUR interests, and no fee interest is in play here, so 6.1 is not engaged. B fails by treating written consent as the only requirement and ignoring the gateway (and the other two conditions); C fails because 6.2 expressly permits acting for competing clients; D fails because safeguards are one condition only and cannot open a gateway. Four different failure modes. Paras 6.1/6.2 are the current numbering, not the pre-2019 Handbook O(3)/O(4).",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+  ],
+  "checkedAt": "2026-12-14T10:55:01.122Z"
+}

@@ -1,7 +1,7 @@
 {
-  "bankVersion": "29cc67e409bc",
-  "generatedAt": "2026-12-14T04:41:28.465Z",
-  "lastVerifiedAt": "2026-12-14T04:41:28.461Z",
+  "bankVersion": "5b1b5e90406f",
+  "generatedAt": "2026-12-14T11:19:03.856Z",
+  "lastVerifiedAt": "2026-12-14T11:19:03.853Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -876,6 +876,81 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-12T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0015",
+      "revision": 2,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "business-taxation-income-and-corporation-tax"
+      ],
+      "stem": "Ashmere Ltd is a trading company with no associated companies. Its accounting period runs from 1 May 2026 to 30 April 2027 and its taxable total profits are 120,000 pounds, evenly spread across the period. The company asks what rate of corporation tax applies and how much tax is payable for the period. Which figure is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "22,800 pounds, because the small profits rate of 19 per cent applies to the whole 120,000 pounds."
+        },
+        {
+          "key": "B",
+          "text": "30,000 pounds, because the main rate of 25 per cent applies to the whole 120,000 pounds with no relief."
+        },
+        {
+          "key": "C",
+          "text": "28,050 pounds, because the main rate applies and marginal relief of 1,950 pounds reduces the charge."
+        },
+        {
+          "key": "D",
+          "text": "27,000 pounds, because 19 per cent applies to the first 50,000 pounds and 25 per cent to the remaining 70,000 pounds."
+        },
+        {
+          "key": "E",
+          "text": "24,000 pounds, because the effective rate between the two limits is a flat 20 per cent on the whole profit."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "From 1 April 2023 the corporation tax main rate is 25 per cent, with a small profits rate of 19 per cent where profits do not exceed 50,000 pounds and marginal relief where profits fall between 50,000 pounds and 250,000 pounds. Ashmere's profits of 120,000 pounds fall in the marginal band. The tax at the main rate would be 120,000 times 25 per cent, which is 30,000 pounds. Marginal relief is calculated by taking the standard fraction of three two-hundredths, multiplying it by the amount by which profits fall short of the 250,000 pound upper limit, which is 130,000 pounds: 130,000 times 3/200 is 1,950 pounds. The tax payable is therefore 30,000 minus 1,950, which is 28,050 pounds, an effective rate of about 23.38 per cent. The accounting period straddles 1 April but the relevant rate for the financial year 2026 does not change at that date, so no apportionment for a rate change is needed. Option B is the closest distractor because it computes the main rate correctly but overlooks marginal relief entirely, charging 30,000 pounds. Option A applies the small profits rate of 19 per cent to the whole profit, which is 22,800 pounds. Option D slices the profit as though the limits were tax bands, charging 50,000 pounds at 19 per cent (9,500 pounds) and 70,000 pounds at 25 per cent (17,500 pounds), which is 27,000 pounds and is not how marginal relief works. Option E takes a flat 20 per cent, which is 24,000 pounds.",
+      "whyWrong": {
+        "A": "The small profits rate of 19 per cent applies only where profits are 50,000 pounds or less, and Ashmere's profits are 120,000 pounds.",
+        "B": "Marginal relief applies to profits between 50,000 pounds and 250,000 pounds, and it reduces the 30,000 pound charge to 28,050 pounds.",
+        "D": "The rate is not applied in slices as though the limits were tax bands; marginal relief works by a formula that produces an effective rate of about 23.38 per cent.",
+        "E": "The effective rate under marginal relief is not a flat 20 per cent; on profits of 120,000 pounds it is about 23.38 per cent, giving 28,050 pounds."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "GOV.UK, Corporation Tax rates, expenses and reliefs (main rate 25%, small profits rate 19%, limits £50,000 and £250,000)",
+          "url": "https://www.gov.uk/corporation-tax-rates"
+        },
+        {
+          "type": "guidance",
+          "cite": "HMRC, Marginal Relief for Corporation Tax (standard fraction 3/200)",
+          "url": "https://www.gov.uk/guidance/corporation-tax-marginal-relief"
+        },
+        {
+          "type": "statute",
+          "cite": "Corporation Tax Act 2010, ss 18A to 18D (marginal relief), as inserted by Finance Act 2023",
+          "url": "https://www.legislation.gov.uk/ukpga/2010/4/section/18A"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Business Law and Practice — business taxation: corporation tax rates and marginal relief",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-56",
+      "createdAt": "2026-12-11T12:30:00.000Z",
+      "verifiedAt": "2026-12-14T11:19:03.853Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-204",
+          "agent:openrouter/nemotron-3-ultra:verifier-194"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T10:41:27.131Z",
         "disputesResolved": 0
       }
     },

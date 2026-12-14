@@ -8,7 +8,7 @@ type Pence = number
 type IncomeType = 'non-savings' | 'savings' | 'dividend'
 type Band = 'basic' | 'higher' | 'additional'
 type NilKind = 'starting' | 'psa' | 'dividend'
-type ScenarioId = 'blank' | 'a' | 'b' | 'c' | 'd' | 'e'
+type ScenarioId = 'blank' | 'a' | 'b' | 'c' | 'd' | 'e' | 'f'
 type FieldKey = keyof InputStrings
 
 interface InputStrings {
@@ -546,6 +546,25 @@ const SCENARIOS: Scenario[] = [
     expected: { totalIncome: 11000000, personalAllowance: 882000, taxableIncome: 10118000, incomeTax: 3243200, class1: 0, class4: 345660, total: 3588860 },
     questionId: 'flk1-business-law-and-practice-0005',
   },
+  // Salary of £60,000 in 2026/27, worked through calculate() above.
+  // Total income £60,000. Adjusted net income is below £100,000, so no taper:
+  // personal allowance £12,570, taxable income £60,000 − £12,570 = £47,430.
+  // Bands: basic limit £37,700, so £37,700 at 20% = £7,540; the remaining
+  // £47,430 − £37,700 = £9,730 is above the basic limit and below the £125,140
+  // higher rate limit, so it is at 40% = £3,892. Income tax £7,540 + £3,892 = £11,432.
+  // Class 1: primary threshold £12,570, upper earnings limit £50,270.
+  // Main band £50,270 − £12,570 = £37,700 at 8% = £3,016.
+  // Upper band £60,000 − £50,270 = £9,730 at 2% = £194.60. Class 1 = £3,210.60.
+  // Class 4: no trading profit. Total £11,432 + £3,210.60 = £14,642.60.
+  {
+    id: 'f',
+    title: 'Scenario F — salary and employee national insurance',
+    facts:
+      'Fiona is a director and employee of a trading company. She is paid a salary of £60,000 in 2026/27. She has no other income, no savings income, no dividends, no pension contributions and makes no Gift Aid donations. The salary is employment income and is charged to employee Class 1 NIC, whose bands run from the primary threshold of £12,570 to the upper earnings limit of £50,270, at 8% between those limits and 2% above the upper earnings limit. The personal allowance of £12,570 applies in full, the basic band runs to £37,700 of taxable income, and the salary above that sits in the higher band. England and Wales, 2026/27.',
+    inputs: { ...BLANK_INPUTS, employment: '60000' },
+    expected: { totalIncome: 6000000, personalAllowance: 1257000, taxableIncome: 4743000, incomeTax: 1143200, class1: 321060, class4: 0, total: 1464260 },
+    questionId: 'flk1-business-law-and-practice-0018',
+  },
 ]
 
 interface MoneyFieldProps {
@@ -676,7 +695,7 @@ const FIELD_META: Array<{ key: FieldKey; label: string; hint: string; why: strin
 
 export function IncomeTaxSim() {
   const [inputs, setInputs] = useState<InputStrings>(BLANK_INPUTS)
-  const [scenarioId, setScenarioId] = useState<ScenarioId>(() => requestedScene(['a', 'b', 'c', 'd', 'e'] as const) ?? 'blank')
+  const [scenarioId, setScenarioId] = useState<ScenarioId>(() => requestedScene(['a', 'b', 'c', 'd', 'e', 'f'] as const) ?? 'blank')
   const [showExpected, setShowExpected] = useState(false)
 
   const parsed = useMemo(() => {

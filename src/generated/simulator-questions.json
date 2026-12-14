@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:41:28.465Z",
+  "generatedAt": "2026-12-14T11:19:03.856Z",
   "questions": [
     {
       "id": "flk1-business-law-and-practice-0001",
@@ -399,7 +399,7 @@
     },
     {
       "id": "flk1-business-law-and-practice-0015",
-      "verified": false,
+      "verified": true,
       "stem": "Ashmere Ltd is a trading company with no associated companies. Its accounting period runs from 1 May 2026 to 30 April 2027 and its taxable total profits are 120,000 pounds, evenly spread across the period. The company asks what rate of corporation tax applies and how much tax is payable for the period. Which figure is right?",
       "options": [
         {
@@ -440,7 +440,7 @@
       "options": [
         {
           "key": "A",
-          "text": "15,244.75 pounds, because the dividends above the 500 pound allowance are charged at the upper dividend rate only, once the salary has used the personal allowance."
+          "text": "15,244.75 pounds, because the dividends above the 500 pound allowance are all charged at the upper dividend rate, once the salary has used the personal allowance."
         },
         {
           "key": "B",
@@ -456,16 +456,16 @@
         },
         {
           "key": "E",
-          "text": "17,976.75 pounds, because the dividends are taxed before the salary and Class 1 national insurance at 8 per cent is added to the income tax."
+          "text": "17,839.15 pounds, because the dividends are taxed first and Class 1 national insurance is charged at 8 per cent and added to the income tax."
         }
       ],
       "answer": "B",
-      "reasoning": "The salary is taxed first. Taxable salary is 45,000 minus the 12,570 pound personal allowance, which is 32,430 pounds, all within the basic rate band that runs from 12,570 to 50,270 pounds. Income tax on the salary is 32,430 times 20 per cent, which is 6,486 pounds. That leaves 50,270 minus 45,000, which is 5,270 pounds of the basic band unused above the salary. Dividends are taxed as the top slice, after the dividend allowance of 500 pounds, leaving 24,500 pounds chargeable. The first 5,270 pounds of that fills the unused basic band at the dividend basic rate of 10.75 per cent, which is 566.525 pounds. The remaining 19,230 pounds falls into the higher band at 35.75 per cent, which is 6,874.725 pounds. Rounding each component to the nearest penny gives 566.53 and 6,874.73, so dividend tax is 7,441.26 pounds, and 6,486 plus 7,441.26 is 13,927.26 pounds. (The unrounded total is 13,927.25 pounds, so the answer is stated on the rounded-component basis and either figure differs by a penny.) Option A is the closest distractor because it uses the correct rates but charges every pound of dividend above the allowance at the upper rate: 24,500 times 35.75 per cent is 8,758.75 pounds, and 6,486 plus 8,758.75 is 15,244.75 pounds. Option C taxes all the income at 20 per cent after the allowance, giving 57,430 pounds at 20 per cent, which is 11,486 pounds. Option D charges the basic dividend rate throughout, giving 6,486 plus 2,633.75 pounds of dividend tax on 24,500 pounds, which is 9,119.75 pounds. Option E adds Class 1 at 8 per cent on 32,430 pounds of earnings, which is 2,594.40 pounds, and taxes the dividends first, producing 17,976.75 pounds.",
+      "reasoning": "The salary is taxed first. Taxable salary is 45,000 minus the 12,570 pound personal allowance, which is 32,430 pounds, all within the basic rate band that runs from 12,570 to 50,270 pounds. Income tax on the salary is 32,430 times 20 per cent, which is 6,486 pounds. That leaves 50,270 minus 45,000, which is 5,270 pounds of the basic band unused above the salary. Dividends are taxed as the top slice, after the dividend allowance of 500 pounds, leaving 24,500 pounds chargeable. The first 5,270 pounds of that fills the unused basic band at the dividend basic rate of 10.75 per cent, which is 566.525 pounds. The remaining 19,230 pounds falls into the higher band at 35.75 per cent, which is 6,874.725 pounds. Rounding each component to the nearest penny gives 566.53 and 6,874.73, so dividend tax is 7,441.26 pounds, and 6,486 plus 7,441.26 is 13,927.26 pounds. (The unrounded total is 13,927.25 pounds, so the answer is stated on the rounded-component basis and either figure differs by a penny.) Option A is the closest distractor because it uses the correct rates but charges every pound of dividend above the allowance at the upper rate: 24,500 times 35.75 per cent is 8,758.75 pounds, and 6,486 plus 8,758.75 is 15,244.75 pounds. Option C taxes all the income at 20 per cent after the allowance, giving 57,430 pounds at 20 per cent, which is 11,486 pounds. Option D charges the basic dividend rate throughout, giving 6,486 plus 2,633.75 pounds of dividend tax on 24,500 pounds, which is 9,119.75 pounds. Option E adds Class 1 at 8 per cent on 32,430 pounds of earnings, which is 2,594.40 pounds, and taxes the dividends first, producing 17,839.15 pounds.",
       "whyWrong": {
-        "A": "The dividends are not all charged at the upper rate: 5,270 pounds of the dividend income still falls within the basic rate band the salary has not used and is taxed at 10.75 per cent.",
+        "A": "The dividends are not all charged at the upper rate: 5,270 pounds of them still falls within the basic rate band the salary has not used, so this overstates the tax.",
         "C": "Dividends are taxed at the dividend rates and not as ordinary income at 20 per cent, and only dividend income above 500 pounds is chargeable.",
         "D": "Only 5,270 pounds of dividend income falls within the basic band; the remaining 19,230 pounds is charged at 35.75 per cent, so this understates the liability.",
-        "E": "National insurance is excluded by the question, and dividends are always taxed after non-dividend income as the top slice."
+        "E": "National insurance is excluded by the question, dividends are taxed after the salary rather than before it, and the figure is the sum 15,244.75 plus 2,594.40, which is 17,839.15."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -866,6 +866,78 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-business-law-and-practice-0029",
+      "verified": false,
+      "stem": "Two accountants who have traded for years as an ordinary partnership are forming a limited liability partnership, and the incorporation document has been delivered to the registrar with the required statement. Before they move the existing clients across, they ask what the new body will actually be. They are worried that a member who signs a separate office lease, if that member later becomes insolvent, will expose the other member personally. They also want to know whether having two members prevents the body from being a separate entity. Which statement best describes the effect of incorporation under the Limited Liability Partnerships Act 2000?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The members of the new body become jointly and severally liable, alongside it, for every debt it incurs in its business."
+        },
+        {
+          "key": "B",
+          "text": "The body remains an unincorporated association, and the liability of its members is governed by the general law of partnership."
+        },
+        {
+          "key": "C",
+          "text": "A body corporate with legal personality separate from its members, whose members are liable only as the Act provides."
+        },
+        {
+          "key": "D",
+          "text": "The body has a legal personality separate from its members only once the registrar has registered its first annual accounts."
+        },
+        {
+          "key": "E",
+          "text": "A body corporate in which every member is liable, in equal shares, for a debt unless the creditor was told that the body exists."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 1(2) of the Limited Liability Partnerships Act 2000 provides that an LLP is a body corporate, with legal personality separate from that of its members, which is formed by being incorporated under the Act. That separation arises on incorporation by registration, not on the delivery of accounts later, so D misstates when the personality begins. Section 2(1) supplies the three steps: two or more persons associated for carrying on a lawful business with a view to profit must subscribe their names to an incorporation document, that document or a copy must be delivered to the registrar, and a statement of compliance must be delivered by a solicitor engaged in the formation or by a subscriber. Section 4(2) then confirms that any other person may become a member by agreement with the existing members, so a body with only two members is an ordinary LLP. On liability, s 1(4) provides only that the members have such liability to contribute to the assets of the LLP on winding up as the Act provides, and s 1(5) disapplies the general law of partnership except so far as the Act or another enactment provides. Option C states both limbs correctly: separate personality, and liability confined to what the Act provides.",
+      "whyWrong": {
+        "A": "Joint and several liability of the members for the LLP's debts is the position of an ordinary partnership; s 1(4) limits the members' liability to contribute to the LLP's assets on winding up to what the Act provides, and s 1(5) disapplies the general law of partnership.",
+        "B": "Section 1(2) makes incorporation create a body corporate with legal personality separate from its members, and s 1(5) provides that, except so far as the Act or another enactment provides, the law relating to partnerships does not apply to an LLP.",
+        "D": "Section 1(2) attaches separate legal personality to the body corporate formed by being incorporated under the Act, and s 3(4) makes the registrar's certificate conclusive evidence of incorporation; no later registration of accounts is required.",
+        "E": "Section 1(2) creates separation from incorporation and s 8 governs designated members; nothing in the Act makes members liable for the LLP's debts in equal shares or makes liability turn on notice to the registrar."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0030",
+      "verified": false,
+      "stem": "A private company limited by shares trades as a vintage furniture restorer. Its director ordered a thousand letterheads showing the registered name and nothing else, and the company's website now carries the registered name alone. The company has also just put new signage above the door of its registered office and at the workshop it uses to carry on business. The accountant handling the year-end asks whether the stationery is compliant. The company is not dormant, has no liquidator, administrator or administrative receiver, and is not exempt from using the word limited. Which statement best describes what the Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015 require of this company?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Disclosing the registered name on business letters is the only duty imposed by the Regulations, so a website and a workshop are outside them."
+        },
+        {
+          "key": "B",
+          "text": "It commits an offence unless it also prints every director's name on its letterheads and displays those names at the workshop."
+        },
+        {
+          "key": "C",
+          "text": "Registered numbers and registered office addresses belong on the public register, so leaving them off letters is no breach."
+        },
+        {
+          "key": "D",
+          "text": "Every trading disclosure duty is suspended until the company has been incorporated for twelve months from its certificate."
+        },
+        {
+          "key": "E",
+          "text": "It must display the name at both premises and state the place of registration, registered number and office address on letters and the website."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Section 82 of the Companies Act 2006 empowers the Secretary of State to make regulations requiring companies to display and state specified information, and the Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015 (S.I. 2015/17) do so. Under reg 21(1) a company must display its registered name at its registered office and at any inspection place, and reg 22(2) extends that duty to any other location at which it carries on business, subject to the exceptions in reg 22(3) to (5) for living accommodation, insolvency practitioners' premises and relevant directors, none of which applies here. Under reg 25(1) every company must disclose, on its business letters, order forms and websites, the particulars in reg 25(2): the part of the United Kingdom in which it is registered, its registered number, and the address of its registered office. Letterheads and a website bearing only the registered name therefore fall short. Reg 28(1) makes a failure to comply with regs 20 to 27 an offence by the company and every officer in default, subject to the defence of reasonable excuse. Option E states the disclosure duties accurately; the others each add or remove a requirement the Regulations do not contain.",
+      "whyWrong": {
+        "A": "Regulation 24(2) requires every company to disclose its registered name on its websites, and regs 21 and 22 require it to be displayed at the registered office and at other locations where the company carries on business, so those duties are squarely within the Regulations.",
+        "B": "Regulation 26(1) requires the names of directors on a business letter only where the letter already includes the name of any director other than in the text or as a signatory, and there is no requirement to display directors' names at a place of business.",
+        "C": "Regulation 25(2)(a) to (c) require the part of the United Kingdom in which the company is registered, its registered number and its registered office address to appear on business letters, order forms and websites, so the omission is a breach.",
+        "D": "Regulations 21 and 25 impose the duties on every company from incorporation; the only exemption from displaying the name at the registered office is reg 21(2), which applies to a company dormant at all times since incorporation."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
       "verified": true,
       "stem": "A local authority has refused a woman's application for a tenancy of a council flat. The decision was taken last month under regulations made by a government minister under powers contained in an Act of Parliament. The regulations require applicants to have lived in the borough for at least five years, and she has lived there for four years and eleven months. She alleges that the rule interferes with her right to respect for her private and family life under Article 8 of the Convention. She has asked a solicitor whether she can challenge the regulation itself, as well as the decision made under it, and what difference a Convention argument would make for her personally. Which course of action is best?",
@@ -1078,6 +1150,114 @@
         "B": "The court gives permission to proceed; the defendant authority grants nothing. A mandatory order compels the performance of a public duty that the law already requires, and granting a licence involves weighing the application, so it is not the remedy to seek.",
         "C": "Permission is a distinct stage that comes before the merits and is always required (CPR r 54.4). The court decides permission on the papers or at a hearing, and an unarguable claim normally fails at that stage rather than at the final hearing; permission is also not a reward for success.",
         "D": "A declaration of incompatibility under s 4 of the Human Rights Act 1998 addresses the incompatibility of legislation with Convention rights. It is not a remedy for a discretionary licensing decision and would not set the decision aside."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0007",
+      "verified": false,
+      "stem": "A UK minister is about to sign an international treaty on the mutual recognition of driving penalties. A client organisation has been told that, once the treaty is signed and ratified, the minister will use a power to give it effect in domestic law by order rather than by Act. The organisation's solicitors accept that signing and ratifying treaties is part of the royal prerogative exercised by ministers without the need for an Act. The organisation now asks whether it can challenge in the courts the way the minister decided to exercise that treaty-making power. Which statement best describes the position the court will take?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court will review the treaty-making decision on its merits, because the Minister of the Crown Act 1975 removed the courts' earlier refusal to examine prerogative powers, and will quash the decision if it is unreasonable."
+        },
+        {
+          "key": "B",
+          "text": "The court has no role at all, because a valid treaty would fall outside the ordinary domestic legal order, so it cannot even decide whether the exercise of a prerogative power needs authorisation by statute."
+        },
+        {
+          "key": "C",
+          "text": "The court will decide the legal limits of the treaty-making power, but the way the minister exercises a recognised prerogative in the conduct of foreign affairs is not a matter it will review."
+        },
+        {
+          "key": "D",
+          "text": "The court will review the treaty-making decision only if the treaty has already been registered with the High Court under the Constitutional Reform and Governance Act 2010, which makes the decision conditional on that step."
+        },
+        {
+          "key": "E",
+          "text": "The court will quash the ratification because a minister cannot lawfully make a treaty that affects private rights, since the Crown remains subject to the ordinary law and cannot exercise any prerogative in its own favour."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "The royal prerogative is the residue of powers which remain vested in the Crown and are exercisable by ministers, provided the exercise is consistent with parliamentary legislation: R (Miller) v Secretary of State for Exiting the European Union [2017] UKSC 5, para 47. In that judgment the Supreme Court decided the legal question the challenge raised, and applied the Case of Proclamations (1611) 12 Co Rep 74 and De Keyser's Royal Hotel [1920] AC 508 to hold that a prerogative power has been displaced where statute occupies the field, so that notice under article 50 needed an Act of Parliament. The courts therefore decide whether a prerogative exists and how far it reaches, and they enforce the boundaries set by statute and common law. They do not adjudicate the manner in which a minister exercises a recognised treaty-making power. In Miller the court held that the exercise of that treaty-making power is not justiciable by the courts unless statute has made it so. Option C states both halves correctly. Option B is the closest distractor: it overstates the position by denying the court any part in deciding the legal limits of the power.",
+      "whyWrong": {
+        "A": "The courts' historic refusal to examine the exercise of prerogative powers was a doctrine of the common law. It was developed in the case law, not removed by any provision of the Minister of the Crown Act 1975, which concerns the holding of ministerial office and the transfer of ministerial functions.",
+        "B": "The court will decide the legal limits of the power, and did exactly that in R (Miller) v Secretary of State for Exiting the European Union [2017] UKSC 5. The majority held that notice under article 50 could not be given under the prerogative because statute had displaced that residue of power, which is an exercise applying and policing the limits of the prerogative.",
+        "D": "The court does not depend on registration with the High Court. The Constitutional Reform and Governance Act 2010, Part 2, sets out parliamentary procedures for ratifying treaties, including provision for their laying before Parliament, but it confers no registering role on the High Court and confers no justiciability on the exercise of the treaty-making power.",
+        "E": "The Crown does have a prerogative power to make and unmake treaties, and a treaty that alters domestic law needs statutory authority to have that effect. That does not make the ratification itself one that the court will quash, because a court does not review the exercise of the recognised treaty-making power; it enforces the limits on its effect."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0008",
+      "verified": false,
+      "stem": "A client runs a waste-processing business in Wales. A provision derived from an EU regulation forms part of domestic law, and a Welsh statutory instrument made in 2025 conflicts with it. The client's solicitors argue that because of the former principle of the supremacy of EU law the provision should still prevail over that instrument, and that in any event the general principle of proportionality permits a challenge on a proportionate basis. The client asks which statement best describes the present status of the provision and of that general principle in domestic law?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The former principle of supremacy of EU law still applies, because the 2018 Act preserved it so that assimilated law prevails over inconsistent domestic enactments."
+        },
+        {
+          "key": "B",
+          "text": "The assimilated provision must so far as possible be read compatibly with the domestic instrument, and is subject to it so far as they conflict."
+        },
+        {
+          "key": "C",
+          "text": "The assimilated provision is treated as an Act of Parliament, so it prevails over the instrument, but no general principle of EU law has any part in domestic law."
+        },
+        {
+          "key": "D",
+          "text": "The assimilated provision prevails over the instrument, because only an Act of Parliament may be read so as to displace law derived from EU measures."
+        },
+        {
+          "key": "E",
+          "text": "The former principle of supremacy still governs, because the 2018 Act made its removal conditional on a Minister first laying a commencement report before Parliament."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Since 1 January 2024 the European Union (Withdrawal) Act 2018 has spoken of assimilated law rather than retained EU law; section 6(7) now defines assimilated law, assimilated case law and assimilated direct legislation. Section 5(A1) as amended provides that the principle of the supremacy of EU law is not part of domestic law after the end of 2023, in relation to any enactment or rule of law. Section 5(A2) then sets the rank of a provision of assimilated direct legislation: it must so far as possible be read and given effect in a way which is compatible with all domestic enactments, and it is subject to all domestic enactments so far as it is incompatible with them, a rule that section 5(8) applies to assimilated direct legislation and not to the rest. Section 5(A4) provides that no general principle of EU law is part of domestic law after the end of 2023. Applying that, the waste provision sits below the Welsh instrument, which is a domestic enactment, and neither supremacy nor proportionality survives. Option B follows. The closest distractor is C: the description of the general principles is right, but the provision does not prevail, because it is assimilated direct legislation and is subject to the instrument.",
+      "whyWrong": {
+        "A": "Section 5(A1) of the European Union (Withdrawal) Act 2018 provides that the principle of the supremacy of EU law is not part of domestic law after the end of 2023, in relation to any enactment or rule of law. Nothing in the Act preserves the priority of assimilated law over domestic enactments.",
+        "C": "The second half is right under section 5(A4), but the first half is not: a regulation-derived provision is assimilated direct legislation, which under section 5(A2) is subject to all domestic enactments so far as it is incompatible with them, and under section 7(4A) may be modified by primary or authorised subordinate legislation. It does not outrank the Welsh instrument.",
+        "D": "This states the position the wrong way round. Section 5(A2) requires the provision of assimilated direct legislation to be read compatibly with domestic enactments and makes it subject to them so far as they conflict, so the instrument prevails rather than being displaced.",
+        "E": "The removal of the principle of supremacy took effect from 1 January 2024 under the Retained EU Law (Revocation and Reform) Act 2023, by the commencement regulations made under that Act. There is no condition in section 5(A1) requiring a Minister to lay a report before the principle ceases to apply."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0009",
+      "verified": false,
+      "stem": "A charity operating in Scotland asks a solicitor about a UK Bill whose subject matter falls within the legislative competence of the Scottish Parliament. The charity wants the UK Parliament to be stopped from passing the Bill without a legislative consent motion, and says it has read that it is recognised that the UK Parliament will not normally legislate on devolved matters without the Scottish Parliament's consent. The solicitor explains the effect of sections 28(7) and 28(8) of the Scotland Act 1998 and of the decision of the Supreme Court in R (Miller) v Secretary of State for Exiting the European Union [2017] UKSC 5. Which advice is correct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The UK Parliament can pass the Bill, because its power to make laws for Scotland is preserved, and a court cannot prevent the Bill passing because the convention gives the Scottish Parliament no legal veto and the courts cannot enforce it."
+        },
+        {
+          "key": "B",
+          "text": "The UK Parliament can pass the Bill, but only after the Scottish Parliament has passed a legislative consent motion, because section 28(8) places a condition on the competence of the UK Parliament."
+        },
+        {
+          "key": "C",
+          "text": "The UK Parliament may pass the Bill only if the Scottish Parliament has first been consulted and its views laid before Parliament, because the convention is a statutory condition whose observance the courts will enforce by quashing the Bill."
+        },
+        {
+          "key": "D",
+          "text": "The UK Parliament cannot pass the Bill at all, because section 28(7) of the Scotland Act 1998 was repealed by section 63A, which made the Scottish Parliament a permanent part of the United Kingdom's constitutional arrangements."
+        },
+        {
+          "key": "E",
+          "text": "The UK Parliament can pass the Bill, but the courts will quash it because section 28(8) converted the Sewel convention into a rule that the courts can interpret and apply."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 28(7) of the Scotland Act 1998 provides that the section does not affect the power of the Parliament of the United Kingdom to make laws for Scotland. Section 28(8), inserted by section 2 of the Scotland Act 2016, provides that it is recognised that the UK Parliament will not normally legislate with regard to devolved matters without the consent of the Scottish Parliament. In R (Miller) v Secretary of State for Exiting the European Union [2017] UKSC 5 the Supreme Court held that by such a provision Parliament was not converting the convention into a rule which can be interpreted, let alone enforced, by the courts, but was recognising it as a political convention (paragraph 148). The court also held that it could not give a legal ruling on the operation or scope of such a convention, because those matters are determined in the political world (paragraph 146). The charity can therefore put its case to Parliament politically, but no court will stop the Bill. Option A is correct. The closest distractor is E, which mistakes a recognised political convention for an enforceable rule of law.",
+      "whyWrong": {
+        "B": "Section 28(8) is a recognition that a convention will be observed; it imposes no condition on the competence of the UK Parliament. The Lord Advocate and the Counsel General for Wales accepted in R (Miller) v Secretary of State for Exiting the European Union [2017] UKSC 5 that the devolved legislatures had no legal veto, and the Supreme Court so held at paragraph 150.",
+        "C": "Section 28(8) creates no statutory duty of consultation and, as the Supreme Court held, the convention is not capable of being interpreted or enforced by the courts. A court cannot quash an Act of Parliament for breach of a constitutional convention.",
+        "D": "Section 28(7) remains in force and was expressly preserved. Section 63A, inserted by section 1 of the Scotland Act 2016, makes the devolved institutions permanent and provides for a referendum before abolition; it does not repeal section 28(7).",
+        "E": "The Supreme Court said that Parliament would have used other words if it had sought to convert the convention into a legal rule justiciable by the courts. Section 28(8) declares a political convention, so a court cannot quash an Act for non-observance of it."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -1586,6 +1766,42 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-contract-0018",
+      "verified": false,
+      "stem": "A club contracts a caterer to provide a dinner at its hall on a fixed date for an agreed sum, and the caterer begins preparing the meal. Before the dinner the caterer pays 450 pounds to a marquee supplier and spends 600 pounds hiring crockery. Three days before the event a fire, caused by a fault in the hall's wiring, destroys the hall, and the dinner cannot take place. The club has paid the caterer nothing, and the caterer has supplied nothing that the club has used. The caterer's storage and administration overheads for the month were the same as in any other month. Which statement best describes the caterer's claim against the club under the Law Reform (Frustrated Contracts) Act 1943?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The contract is not frustrated, because it cannot be discharged where the frustrating event results from the fault of one party."
+        },
+        {
+          "key": "B",
+          "text": "The contract is frustrated, but neither party may recover anything, because the 1943 Act abolishes rights which accrued before discharge."
+        },
+        {
+          "key": "C",
+          "text": "The contract is frustrated, and the caterer may recover the value of the benefit that the club has received, measured by the contract price payable."
+        },
+        {
+          "key": "D",
+          "text": "The contract is frustrated, and the court must order the club to pay the caterer the whole of its wasted expenditure, including overheads."
+        },
+        {
+          "key": "E",
+          "text": "The contract is frustrated, and the court may allow the caterer to recover such of its incurred expenses as it considers just, up to 1,050 pounds."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "The hall's destruction makes performance impossible, so the contract is frustrated and the parties are discharged. The Law Reform (Frustrated Contracts) Act 1943 then governs what is recoverable. Under s 1(2) sums paid before discharge are recoverable and sums payable cease to be payable; the proviso lets the party to whom sums were paid or payable retain or recover expenses actually incurred, up to the amount of those sums. The caterer spent a 450 pounds deposit on a marquee plus 600 pounds on crockery, which is 1,050 pounds in all, and the club owes nothing, so that is the ceiling and there is no floor. Section 1(3), which allows recovery of a valuable benefit, cannot help the caterer because the club obtained no benefit: no food was supplied and the dinner never took place. Option B is the closest distractor because it rightly treats the contract as frustrated, but it ignores the very provision that gives the caterer its claim.",
+      "whyWrong": {
+        "A": "Fault in the sense of causing the frustrating event does not necessarily prevent frustration; nothing in the 1943 Act makes the hall owner's fault a bar, and the caterer was not at fault in any event.",
+        "B": "The 1943 Act does the opposite of abolishing rights: s 1(2) restores sums paid before discharge and stops sums payable from falling due.",
+        "C": "Section 1(3) allows recovery only where the other party has obtained a valuable benefit other than money; the club obtained none, and the measure is the value of the benefit to the recipient, not the contract price.",
+        "D": "The power under s 1(2) is discretionary, not mandatory, and overheads may be included under s 1(4) only where it appears to the court reasonable. On the facts no overhead was incurred because of the contract."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-dispute-resolution-0001",
       "verified": true,
       "stem": "Your firm is instructed by a warehouse operative who injured his back at work on 1 March 2024 when a forklift struck him. The employer's insurer admits that the forklift was driven carelessly but alleges that the client was partly to blame. The client consulted your firm only last week, and the parties have begun to exchange evidence under the Pre-Action Protocol for Personal Injury Claims. The client asks how long he has to bring his claim and whether following the protocol protects his position. What is the best advice to give him?",
@@ -1977,6 +2193,150 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-dispute-resolution-0012",
+      "verified": false,
+      "stem": "Your firm acts for a limited company which is the defendant to a claim for a specified sum of money, begun in the County Court. The claim form says that particulars of claim are to follow, and the particulars were served on the company on 4 November 2026. Instructions from the client arrive only on 25 November 2026; they show that the company means to defend the whole claim on the basis that the invoiced goods were never delivered to its premises. The claimant's solicitors confirm that they have not filed anything at court, and no acknowledgment of service has yet been filed. Today is 30 November 2026. The client wants to know whether anything can still be filed to protect its position. What is the best advice on the company's position and on what can now be filed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nothing further can be filed now that the 14 days have passed, and the claimant may enter judgment for the sum claimed."
+        },
+        {
+          "key": "B",
+          "text": "The acknowledgment period has gone and a defence is now overdue, but a defence may still be filed unless and until the claimant enters judgment."
+        },
+        {
+          "key": "C",
+          "text": "The time for responding runs for 28 days from service of the particulars of claim in every defended money claim, so the company has two more days to file."
+        },
+        {
+          "key": "D",
+          "text": "The acknowledgment period is 21 days, so the company is already in default and the claimant may enter judgment without filing any request or application."
+        },
+        {
+          "key": "E",
+          "text": "No acknowledgment of service is needed in a money claim, because a defendant defends simply by filing a defence within 28 days."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "By CPR r 10.3(1)(a), where the defendant is served with a claim form stating that particulars of claim are to follow, the period for filing an acknowledgment of service is 14 days after service of the particulars. The period for filing a defence is governed by r 15.4: it is 14 days after service of the particulars, or 28 days if the defendant files an acknowledgment under Part 10. The two periods differ, and the longer one depends on something the defendant must actually do. The particulars were served on 4 November 2026, so the 14 days under r 15.4(1)(a) expired at midnight on 18 November 2026, and the company did not file a defence within it. Because no acknowledgment was filed either, the claimant can seek default judgment for failure to acknowledge under r 12.3(1), which requires only that the period for acknowledging service has expired; the route for failure to file a defence under r 12.3(2)(a) and r 12.12(6)(b) is closed to the claimant here, because it requires an acknowledgment to have been filed first. Filing a defence out of time does not undo the expiry, and any acknowledgment now needs the court permission under r 10.6(1). The step the company should take is an application to set aside any default judgment under r 13. Option A is the closest distractor because it states the position once a defence has actually been missed, and that is now the position: the 14 day period has run out.",
+      "whyWrong": {
+        "A": "Once a defence has not been filed and its period has expired the claimant may enter judgment in default on a specified money claim by filing a request under r 12.4(1)(a), but r 15.3 makes that right depend on a failure to file a defence, which has not yet occurred.",
+        "C": "Twenty-eight days is the period for a defence only where an acknowledgment of service has been filed (r 15.4(1)(b)); the general period is 14 days after service of the particulars under r 15.4(1)(a), which expired on 18 November 2026.",
+        "D": "The period for filing an acknowledgment of service is 14 days, not 21 (r 10.3(1)), and a default judgment on a claim for a specified amount of money is obtained by filing a request in a practice form under r 12.4(1)(a), not entered automatically by the court.",
+        "E": "An acknowledgment of service is required where the defendant cannot file a defence within the r 15.4 period or wishes to dispute jurisdiction (r 10.1(3)), and it is the step that extends the defence period from 14 to 28 days under r 15.4(1)(b); the 28-day period does not apply automatically."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-dispute-resolution-0013",
+      "verified": false,
+      "stem": "Your client runs a distribution business and holds an exclusive licence to sell a manufacturer's products in the Midlands. It has paid the quarterly licence fee in full. The manufacturer now says it will supply those products in the Midlands to a rival wholesaler instead, starting next week, and refuses to withdraw that instruction. Your client has already issued a Part 7 claim for breach of the licence and seeks an interim injunction to stop the supply. On the evidence the licence is properly arguable, damages would not give your client back the retail contracts it would lose, and the rival could be compensated in money if it later turns out the injunction should never have been granted. There is no question of the claimant being unable to pay. What is the best advice on how the court will approach the application?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court will grant the injunction as of right once satisfied that the licence exists, because a licensee is presumed to be entitled to be free of competing supply."
+        },
+        {
+          "key": "B",
+          "text": "The court will weigh who has the stronger case on the papers and will grant the injunction only where it concludes that the client would probably succeed at trial."
+        },
+        {
+          "key": "C",
+          "text": "The court will refuse the injunction because the claim is for breach of contract, and an interim injunction can never be granted to restrain a breach of contract."
+        },
+        {
+          "key": "D",
+          "text": "The court will ask whether the claim has a real prospect of success, then whether damages are an adequate remedy for each side, and require the client's damages undertaking."
+        },
+        {
+          "key": "E",
+          "text": "The court will compare only the rival's loss against the client's lost profits, and will require no undertaking from the client, since that is ordered only in freezing cases."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "The court's power to grant an interim injunction is CPR r 25.1(1)(a) and the application must be supported by evidence under r 25.3(1). The approach is the one laid down in American Cyanamid Co v Ethicon Ltd [1975] AC 396: whether the claim discloses a real prospect of succeeding in a claim for a permanent injunction at trial (p 408A-B), then whether damages would be an adequate remedy for each side if the injunction were granted or refused, and only where neither side can be compensated in money does the court go on to the balance of convenience and the preservation of the status quo. The gateway is not a forecast of the trial result. In Isabel Dos Santos v Unitel S.A. [2024] EWCA Civ 1109, Popplewell LJ said at [124] that the American Cyanamid merits test bears the same meaning as on summary judgment, namely whether the claim has a real prospect of success. Where an injunction is granted, r 25.9(3)(a) requires the order, unless the court orders otherwise, to contain the applicant's undertaking to pay damages the respondent sustains; that undertaking is the cross-undertaking in damages, and r 25.9(5) requires the court to consider extending it to third parties. On these facts the client's lost retail contracts are not compensable in money while the rival's losses are, and the client can pay, so an injunction is likely once the undertaking is offered. Option B is the closest distractor: it invites the court to predict the trial outcome, which is what the interim stage exists to avoid.",
+      "whyWrong": {
+        "A": "There is no injunction as of right; the remedy is discretionary under CPR r 25.1(1)(a) and is governed by the American Cyanamid guidance on the adequacy of damages and the balance of convenience, so establishing the licence is only the gateway.",
+        "B": "The court does not decide who would probably win at an interim hearing; the merits test is whether the claim discloses a real prospect of succeeding in a claim for a permanent injunction at trial, as American Cyanamid at p 408A-B and Isabel Dos Santos at [124] confirm.",
+        "C": "There is no rule barring an interim injunction to restrain a breach of contract; CPR r 25.1(1)(a) confers the power generally, and the American Cyanamid test applies to applications generally subject to any special rule for a particular cause of action.",
+        "E": "The court does not confine itself to comparing the rival's loss with the client's lost profits, and r 25.9(3)(a) requires the damages undertaking unless the court orders otherwise, in other injunctions as well as freezing cases; r 25.9(5) adds the third-party undertaking."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-dispute-resolution-0014",
+      "verified": false,
+      "stem": "Your client, a freight forwarding company, has had a claim issued against it in the Commercial Court by a customer for loss of a consignment. The contract of carriage contains a written clause agreeing that disputes 'are to be referred to and finally resolved by arbitration under the Arbitration Act 1996, seated in London'. Your client believes the tribunal would simply get the answer wrong, because the contract says nothing at all about how risk of loss during loading is to be allocated, and the customer's case depends on an implied term. Your client would rather have the dispute decided by the judges in the Commercial Court. It has acknowledged service but has not yet filed a defence. Which statement best describes your client's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It may apply to stay the proceedings before filing a defence, and the court must grant the stay unless the arbitration agreement is null and void, inoperative or incapable of being performed."
+        },
+        {
+          "key": "B",
+          "text": "It may apply to stay the proceedings at any time before trial, and the court has a discretion to refuse the stay whenever it considers that the arbitral tribunal is likely to reach the wrong result."
+        },
+        {
+          "key": "C",
+          "text": "It has lost the right to apply for a stay by acknowledging service, so it must now defend in the Commercial Court and may not raise the arbitration clause at all."
+        },
+        {
+          "key": "D",
+          "text": "The court will refuse a stay, because a dispute over an implied term is a question of law for the court and cannot properly be referred to arbitration."
+        },
+        {
+          "key": "E",
+          "text": "It may apply to stay the proceedings, but the stay will end any right it has to challenge any later award for error of law, even where the tribunal was obviously wrong."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Arbitration Act 1996 s 9(1) allows a party to an arbitration agreement against whom legal proceedings are brought in respect of a matter which under the agreement is to be referred to arbitration to apply to the court to stay the proceedings. Two limits make option A the right answer. First, s 9(3) bars an application if the applicant has taken a step in the proceedings to answer the substantive claim, so the acknowledgment of service does not bar the application but a defence would; the application must be made now, before filing a defence. Secondly, s 9(4) is mandatory: the court 'shall grant a stay' unless satisfied that the agreement is null and void, inoperative or incapable of being performed. A fear that the tribunal will answer a question of law wrongly is not one of those grounds, and s 1(b) and (c) state that the parties should be free to agree how their disputes are resolved and that the court should not intervene except as provided by Part I. The objection that the clause is silent on the risk of loss during loading goes to the merits, not to whether the agreement exists. Option B is the closest distractor: it correctly avoids the service point but wrongly displaces the mandatory 'shall grant' with a general discretion, and none of the s 9(4) grounds is present.",
+      "whyWrong": {
+        "B": "The court has no general discretion to refuse a stay because it disagrees with the likely outcome of the arbitration; s 9(4) requires a stay unless the agreement is null and void, inoperative or incapable of being performed, and s 1(c) limits the court's intervention.",
+        "C": "Section 9(3) bars the application only where the applicant has taken a step in the proceedings to answer the substantive claim; acknowledging service is a procedural step and is not such a step, so the right to apply is preserved until a defence is filed.",
+        "D": "A dispute over an implied term is a dispute arising under the contract and is capable of being referred to arbitration; nothing in the 1996 Act excludes questions of law from arbitration, which is why s 69 provides a limited appeal on a point of law.",
+        "E": "A stay under s 9 does not remove the statutory route in s 69, by which a party may, unless the parties have otherwise agreed, appeal on a question of law arising out of an award with leave of the court; and a stay is not itself a bar on challenging the award under ss 67 or 68."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-dispute-resolution-0015",
+      "verified": false,
+      "stem": "You act for the claimant in a personal injury claim arising from a fall in a warehouse. A witness has given a signed statement saying the floor was dry. Two days before the trial the client tells you that she meets the witness socially this evening. She asks what to say if the witness mentions the trial, and mentions that the witness has been offered two thousand pounds towards her holiday if the claimant wins. The client adds that she will offer to pay the witness herself, since the witness is short of money. The witness has not retracted her statement, and you have no reason to doubt her honesty. Which statement best describes your obligations under the SRA Code of Conduct for Solicitors?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Permitted, because the evidence is favourable and paying the witness merely secures attendance the court could compel anyway."
+        },
+        {
+          "key": "B",
+          "text": "Permitted, provided the payment is disclosed to the court and the witness confirms the evidence is unchanged by it."
+        },
+        {
+          "key": "C",
+          "text": "Permitted, because the money is offered by the client rather than by you, so the conduct falls outside the Code of Conduct."
+        },
+        {
+          "key": "D",
+          "text": "You must refuse to be involved, explain that the payment is prohibited, and decline to put evidence that she has influenced."
+        },
+        {
+          "key": "E",
+          "text": "You should advise the client that the decision rests with her and that you will call whatever evidence the witness ultimately gives."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Paragraph 2.2 of the Code says that you do not seek to influence the substance of evidence, including generating false evidence or persuading witnesses to change their evidence. Paragraph 2.3 says that you do not provide or offer to provide any benefit to witnesses dependent upon the nature of their evidence or the outcome of the case. Paragraph 2.1 says that you do not misuse or tamper with evidence or attempt to do so, and para 1.4 adds that you do not mislead or attempt to mislead the court either by your own acts or omissions or by allowing or being complicit in the acts or omissions of others including your client. A payment of two thousand pounds contingent on the claimant winning is precisely a benefit dependent on the outcome of the case, so the client must not pay it. Nothing in the Code permits the payment on disclosure, and nothing makes it permissible because the client rather than the solicitor is paying: para 1.4 catches complicity. Option D correctly requires refusal and explanation, and it also bars putting a version of events the witness had been induced to give. Advising that the choice is the client's would procure a breach.",
+      "whyWrong": {
+        "A": "Whether the evidence is favourable is irrelevant: para 2.3 prohibits any benefit to a witness dependent on the nature of the evidence or the outcome of the case, and para 2.4 requires that assertions put forward be properly arguable.",
+        "B": "Disclosure to the court does not cure the breach; para 2.3 prohibits the offer itself, and a witness who confirms that the evidence is unchanged after being offered a contingent payment is evidence that has been influenced within para 2.2.",
+        "C": "Paragraph 1.4 prohibits misleading the court by allowing or being complicit in the acts or omissions of others including the client, so the client's role in making the payment does not remove the solicitor's obligation.",
+        "E": "Leaving the decision to the client and calling whatever evidence results would be complicity in the client's breach of paras 2.2 and 2.3 and would risk misleading the court under para 1.4."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-legal-services-0001",
       "verified": true,
       "stem": "A regional firm acts for the owner of a small haulage business on a dispute with a customer over unpaid invoices. While acting for him on that matter the firm learned, from his own disclosure in a routine asset-and-liability review, that in April 2025 the business was advised by in-house counsel to settle a different claim brought against a rival haulier. The firm has now been asked to act for that rival in fresh proceedings on the same underlying events. The two matters are run by the same partners and the firm has no systems segregating the files. The haulage owner has refused to consent to the firm acting for the rival and refuses to allow any of his information to be used. What is the best advice on whether the firm may accept the new instructions?",
@@ -2301,6 +2661,114 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-legal-services-0013",
+      "verified": false,
+      "stem": "A solicitor in a small commercial firm is approached by two long-standing clients. Each wants to bid for the same freehold warehouse, which is to be sold next month by sealed tender, and each asks the firm to prepare and submit its bid. Each client would be unhappy to lose the warehouse to the other, and the price each is willing to pay is confidential. The solicitor believes she can act fairly for both, and she asks the firm's compliance officer whether the SRA Code of Conduct for Solicitors allows her to act for both clients, and if so on what terms. Which statement best describes the position under the Code?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She may act for both because they are competing for the same objective, provided all the clients give informed consent, given or evidenced in writing, effective safeguards protect their confidential information where appropriate, and she is satisfied it is reasonable to act for all of them."
+        },
+        {
+          "key": "B",
+          "text": "She may act for both provided each client gives informed consent, given or evidenced in writing, because consent to a joint retainer is the only requirement the Code imposes where two clients both want to acquire the same asset."
+        },
+        {
+          "key": "C",
+          "text": "She may not act for either client, because the Code forbids a solicitor from acting where two clients are competing against each other for the same asset, whatever consents are given or conditions are satisfied."
+        },
+        {
+          "key": "D",
+          "text": "She may act for both provided she puts in place effective safeguards, such as separate files and restricted access to each file, because information barriers on their own satisfy the Code where clients are bidding against each other."
+        },
+        {
+          "key": "E",
+          "text": "She may not act for both, because acting would place the firm's own interest in earning a fee from whichever bid succeeds against its duty to act in the best interests of each individual client, and paragraph 6.1 of the Code does not allow an own interest conflict to be overcome by the consent of the clients."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Paragraph 6.1 of the SRA Code of Conduct for Solicitors provides that you do not act if there is an own interest conflict or a significant risk of such a conflict, which the Glossary defines as a conflict between your duty to act in a client's best interests and your own interests. Paragraph 6.2 provides that you do not act in relation to a matter if you have a conflict of interest or a significant risk of one, the Glossary defining that as a situation where your separate duties to act in the best interests of two or more clients in relation to the same or a related matter conflict. Acting for both rival bidders engages para 6.2, because the duties owed to each client in relation to the same tender conflict. Paragraph 6.2 then permits acting only where the clients have a substantially common interest or are competing for the same objective, and the Glossary defines the latter to include competing for an asset by means of an auction or tender process or a bid or offer; these clients are rival bidders in a sealed tender, so the gateway is met. All three conditions must then be satisfied: informed consent, given or evidenced in writing, from all the clients; effective safeguards for their confidential information where appropriate; and the solicitor being satisfied it is reasonable to act for all of them. Consent alone, as option B suggests, or safeguards alone, as option D suggests, does not satisfy para 6.2.",
+      "whyWrong": {
+        "B": "Informed consent, given or evidenced in writing, is only the first of the three conditions and can never substitute for a gateway. Para 6.2 permits acting in a conflict only where there is a substantially common interest or the clients compete for the same objective, and then all of conditions (I) to (III) must be met.",
+        "C": "The Code does not forbid acting for competing clients in all circumstances. Para 6.2 expressly permits it where the clients are competing for the same objective and the conditions are met, and the Glossary confirms that the objective includes an asset sought by bid or through a tender or auction.",
+        "D": "Effective safeguards are one condition only, and apply where appropriate. They sit alongside informed written consent from all the clients and the solicitor's satisfaction that it is reasonable to act for all of them, and cannot on their own open a gateway or replace the other conditions.",
+        "E": "No own interest conflict arises here. The Glossary defines that as a conflict between the duty to act in a client's best interests and your own interests, whereas the competing duties here are those owed to two separate clients, which is the para 6.2 conflict of interest. The point that consent cannot cure an own interest conflict is right, but para 6.1 is not engaged on these facts."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-legal-services-0014",
+      "verified": false,
+      "stem": "A managing partner of a firm of solicitors is concerned that solicitors who share one racial group are under-represented among the firm's partners, and she reasonably believes that people who share that protected characteristic suffer career disadvantage connected to it. She proposes two measures: reserving the next two partnership vacancies for candidates from that racial group, and funding an open mentoring and outreach programme aimed at encouraging solicitors from that group to overcome that disadvantage and to apply for promotion. In the same week, a trainee of Polish nationality reports that a partner has repeatedly mimicked his accent and joked about his nationality, leaving him humiliated. What is the best advice to give the managing partner?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The firm should drop both measures, because the Act does not allow it to take race into account in decisions about career progression, and remarks about a colleague's accent are private matters for the individuals involved and outside the Act."
+        },
+        {
+          "key": "B",
+          "text": "The firm may lawfully reserve the next two partnership vacancies, because positive action to help a racial group that the firm reasonably believes suffers a disadvantage connected to race is permitted under the Act."
+        },
+        {
+          "key": "C",
+          "text": "The trainee has no claim under the Act, because nationality is not a protected characteristic, so comments about it cannot amount to discrimination or harassment related to race."
+        },
+        {
+          "key": "D",
+          "text": "The mentoring and outreach programme is lawful if it is a proportionate means of enabling or encouraging that group to overcome the disadvantage, but reserving the vacancies is not, and the accent mockery may be harassment related to race."
+        },
+        {
+          "key": "E",
+          "text": "The firm should go ahead and reserve the vacancies, and refer the trainee's complaint to its grievance procedure, because the Act encourages positive discrimination of this kind to address under-representation in the profession."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 4 of the Equality Act 2010 lists race among the protected characteristics, and s 9(1) provides that race includes colour, nationality and ethnic or national origins. The partner's conduct is therefore unwanted conduct related to a relevant protected characteristic, race being one of the characteristics listed in s 26(5); its humiliating effect, judged by the s 26(4) factors of the trainee's perception, the other circumstances of the case and whether it is reasonable for the conduct to have that effect, can make it harassment under s 26(1). On the proposals, s 158(1) applies where a person reasonably thinks that persons who share a protected characteristic suffer a disadvantage connected to that characteristic, and s 158(2) then permits action which is a proportionate means of enabling or encouraging persons who share the characteristic to overcome or minimise that disadvantage. A mentoring and outreach programme aimed at encouraging applications for promotion can satisfy that. Reserving vacancies is different: s 158(4) expressly excludes action within s 159(3) from s 158, and s 159 permits more favourable treatment in promotion only if the preferred candidate is as qualified as the other, the employer has no policy of treating persons who share the characteristic more favourably in promotion, and the step is proportionate. A policy of reserving posts for the group is such a policy and fails s 159(4)(b), so it is not action s 158 authorises either.",
+      "whyWrong": {
+        "A": "Positive action is lawful: s 158(2) permits proportionate action to enable or encourage a group that the employer reasonably thinks suffers a disadvantage connected to the characteristic to overcome that disadvantage. The Act therefore does not forbid all account of race, and the remarks are capable of being harassment under s 26(1) rather than a private matter.",
+        "B": "Reserving vacancies is not what s 158 authorises. It permits action that is a proportionate means of enabling or encouraging participation or overcoming disadvantage; s 158(4) excludes recruitment and promotion preference from the section, and s 159(4) allows preference only between equally qualified candidates and where the employer has no policy of automatic preference for the group.",
+        "C": "Section 9(1) includes nationality and national origins within race, so conduct related to nationality is conduct related to a protected characteristic; race is a relevant protected characteristic for harassment under s 26(5), and mocking conduct with a humiliating effect can breach s 26(1) however it is labelled.",
+        "E": "The Act does not encourage positive discrimination, meaning automatic preference for a group: s 159(4)(b) itself forbids a policy of treating persons who share the characteristic more favourably in promotion, so reserving posts is unlawful. A grievance procedure is also not an answer to the harassment point; the conduct itself engages s 26."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-legal-services-0015",
+      "verified": false,
+      "stem": "A client instructed a firm of solicitors on the purchase of a house, which completed eleven months ago. She is an individual who paid the firm privately for the work, which included investigating the title. Last week she discovered that the firm had failed to point out a restrictive covenant affecting the property, which now prevents her from running the business she bought the house for. She has not raised the problem with the firm, which has never been told anything about it, and she wants to refer the complaint to the Legal Ombudsman today. What is the best advice to give her?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She can refer the complaint to the Legal Ombudsman straight away, because the scheme rules do not require a complainant to complain to the firm first or to give the firm any chance to resolve the complaint before the Ombudsman investigates."
+        },
+        {
+          "key": "B",
+          "text": "The complaint is out of time, because a complainant must ordinarily refer a complaint to the Legal Ombudsman within six months of the date on which she first became aware of the problem, which means her complaint is now barred."
+        },
+        {
+          "key": "C",
+          "text": "She has years to spare, because the scheme requires only that a complaint be referred within six years of the act or omission complained of or, if later, within three years of the date on which she should reasonably have known there was cause for complaint, so she can safely leave the matter for the time being."
+        },
+        {
+          "key": "D",
+          "text": "She should report the firm to the SRA, because the SRA handles complaints about poor service by solicitors and has power to order a firm to compensate a client for loss caused by a missed covenant, so that is the quicker route to redress."
+        },
+        {
+          "key": "E",
+          "text": "She should first complain to the firm, because ordinarily she cannot use the Legal Ombudsman until she has used the firm's complaints procedure, and then refer the complaint within one year of the act or omission or of when she should reasonably have known there was cause for complaint."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Rule 4.1 of the Legal Ombudsman Scheme Rules (the April 2023 version, applying to complaints referred from 1 April 2023) provides that ordinarily a complainant cannot use the Legal Ombudsman unless she has first used the authorised person's complaints procedure. The exceptions in rule 4.2, such as the complaint not being resolved within eight weeks of being made to the firm, exceptional reasons to consider the complaint sooner, or an irretrievable breakdown in the relationship, presuppose that the complaint has been made to the firm or rest on an ombudsman's discretion; none applies to a complaint the firm has never received. She should therefore complain to the firm first. Rule 4.5 sets the ordinary time limits for referral: no later than one year from the act or omission, or one year from when the complainant should reasonably have known there was cause for complaint. The omission occurred eleven months ago and she knew of it only last week, so she is within both periods. The six-year and three-year limits belonged to the superseded 2015 rules and were replaced when the April 2023 rules took effect. The six-month period in rule 4.4 runs from a written final response that carried the required warning about the Ombudsman, so option B misreads when that clock starts. Rule 4.7 also allows an ombudsman to extend any of these limits where it is fair and reasonable to do so. Option D confuses the SRA's disciplinary role with the Ombudsman's service-complaint redress function.",
+      "whyWrong": {
+        "A": "Rule 4.1 of the Scheme Rules ordinarily bars use of the scheme until the complainant has first used the firm's complaints procedure. The rule 4.2 exceptions, including no resolution within eight weeks, exceptional reasons to act sooner, and irretrievable breakdown of the relationship, do not cover a complaint that has never been made to the firm at all.",
+        "B": "The six-month period in rule 4.4 runs from the firm's written final response, and only where that response prominently contained the required explanation, contact details and warning about the Legal Ombudsman. No such response exists because the firm has never been told. The ordinary limits are the one-year periods in rule 4.5, which she meets.",
+        "C": "The six-year and three-year limits belonged to the superseded 2015 Scheme Rules. From 1 April 2023, rule 4.5 requires referral within one year of the act or omission or of the knowledge date, so waiting is risky; the advice also omits the rule 4.1 requirement to complain to the firm first.",
+        "D": "The SRA regulates conduct and can discipline a firm for failures, but it does not adjudicate individual service complaints or order compensation for poor service; that is the function of the Legal Ombudsman under the scheme, which this client should use for redress."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-legal-system-0001",
       "verified": true,
       "stem": "A solicitor acts in a negligence claim that turns on whether a property owner owed a duty of care to an unexpected visitor who entered through an unlocked side gate. The Court of Appeal has dismissed an appeal on this point. In the course of its judgment the Court of Appeal also remarked that it considered the position would have been the same if the gate had been locked and the visitor had climbed over a wall. The solicitor has now settled a materially different matter in the same area in which the claimant tripped on a broken step inside a shop to which the public were admitted. The defendant there relies on the Court of Appeal's remark about locked gates. The solicitor wants to know how far that remark binds the judge in the new matter. Which statement best describes the position?",
@@ -2523,7 +2991,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Leave and representation, because universal credit means she need not show either qualifying financial resources or merits and is assessed on the interests of justice alone."
+          "text": "Leave and representation, because there is no determination of her financial resources for representation in a care case, and seventy per cent prospects are good under the merits test."
         },
         {
           "key": "B",
@@ -2543,12 +3011,12 @@
         }
       ],
       "answer": "C",
-      "reasoning": "Civil legal aid has four layers. First, the matter must be within the descriptions in Part 1 of Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012: paragraph 1 covers civil legal services about orders under Part 4 of the Children Act 1989 for care and supervision, which includes the application to remove the child. Because it is within Part 1, section 9 does not require an exceptional case determination. Second, the applicability of the financial test is fixed by section 21 and, by section 11(1)(a), the Director must apply the Civil Legal Aid (Financial Resources and Payment for Services) Regulations 2013, so some means test always applies. Third, section 11(1)(b) requires the Director to apply the merits criteria in the Civil Legal Aid (Merits Criteria) Regulations 2013. Regulation 5(1)(b) classifies prospects of sixty per cent or more, but under eighty per cent, as good, and regulation 43 makes very good, good or moderate prospects sufficient for full representation. At seventy per cent the case is good and so clears the merits test. The financial position is not yet evidenced, but the question asks about merits and funding. She therefore gets representation for the final hearing.",
+      "reasoning": "Civil legal aid has layers, and two of them are answered by the statute rather than by the facts about money. First, the matter must fall within Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012. Care and supervision proceedings are within paragraph 1(1)(b) of Part 1, so no exceptional case determination under section 9 is needed. Second, the financial test does not apply to every kind of civil legal services. Regulation 5(1)(c) of the Civil Legal Aid (Financial Resources and Payment for Services) Regulations 2013 provides that legal representation in a special Children Act 1989 case is available without a determination of the individual financial resources, and the definition covers representation to the extent that the matter relates to section 31 of the Children Act 1989 where the individual is the child parent or other person with parental responsibility. Her universal credit and absence of savings are therefore irrelevant to representation in the care proceedings. Third, section 11(1)(b) still requires the merits criteria in the Civil Legal Aid (Merits Criteria) Regulations 2013. Regulation 5(1)(b) treats prospects of sixty per cent or more but under eighty per cent as good, and regulation 43 makes good prospects sufficient for full representation, so at seventy per cent the merits test is met. Leave and representation follow from the merits assessment, not from her means.",
       "whyWrong": {
-        "A": "Universal credit passports a person through the financial test, but it does not remove the merits test. Section 11(1)(b) still requires the Director to apply the criteria, and the interests of justice test applies to criminal proceedings and to advice in custody, not to civil legal aid of this kind.",
-        "B": "The gross income test in regulation 7 of the Civil Legal Aid (Financial Resources and Payment for Services) Regulations 2013 is a cap that disqualifies a high earner; it does not make a case eligible. Regulation 8 requires disposable income not exceeding £733 a month and disposable capital not exceeding £8,000, and regulation 43 requires very good, good or moderate prospects, so this option states neither test correctly.",
-        "D": "The order of events is wrong, and it misreads the means test. Disposable capital is a ceiling on eligibility, not a fund that must first be spent, and she has none. The missing figures are a gap in the evidence to be supplied, not a reason to refuse a case that passes the means and merits criteria.",
-        "E": "Care and supervision proceedings are expressly within the funded services. Paragraph 1 of Part 1 of Schedule 1 includes civil legal services about orders under Part 4 of the Children Act 1989, and the advocacy is within Part 3, so removal proceedings are not excluded."
+        "A": "This treats universal credit as passporting the application and confuses the two merits standards. Regulation 5(1)(c) means no financial determination is made for representation in this case, so universal credit neither passports nor excludes her, and the merits test under regulation 43 asks for good prospects, meaning sixty per cent or more, not a general view of the interests of justice.",
+        "B": "This assumes a financial determination is made and states the merits threshold wrongly. Regulation 5(1)(c) requires no determination of her financial resources for representation in this case, so no income limit is applied to her at all, and the merits test asks for good prospects, meaning sixty per cent or more, rather than the absence of poor or marginal prospects.",
+        "D": "There is no requirement to exhaust disposable capital, and no capital determination is made for representation in this case. Disposable capital operates as a ceiling on eligibility where a determination is required, not as a fund to be spent first.",
+        "E": "Care and supervision proceedings are expressly inside the funded descriptions. Paragraph 1(1)(b) of Part 1 of Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012 covers care and supervision matters, and advocacy in them is provided for in Part 3, so an application to remove a child is not in the excluded category."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -2863,6 +3331,78 @@
         "B": "The rule is not a general strict liability for everything on a person's land; it requires a non-natural use of something likely to do mischief, and even then the Blackburn J exceptions apply.",
         "C": "The rule is one of strict liability and is not defeated by the occupier having taken reasonable care; the claim fails for a different reason, the act of a stranger.",
         "D": "The rule is not limited to disputes between two occupiers of land; a neighbour may claim for damage to property and, in principle, for personal injury, whatever their distinct interest in the land."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-tort-0010",
+      "verified": false,
+      "stem": "A landowner grants a utilities company an oral, informal right to lay a pipe across a field to reach a neighbouring property. The work is done, and over two years the company's engineers return from time to time, without asking, to inspect the pipe. The landowner then writes to the company plainly withdrawing the informal permission. A week later the engineers come again to check the pipe. They honestly believe that the right still exists, and they pass through the same gate they have always used. The landowner wants to sue the company in trespass. Which statement best describes the merits of that claim?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claim fails, because entry is not unlawful where the company honestly believed that it still had the landowner's permission."
+        },
+        {
+          "key": "B",
+          "text": "The claim fails, because the engineers never deviated from the route that had been used over the previous two years."
+        },
+        {
+          "key": "C",
+          "text": "The claim succeeds, because an informal right of this kind cannot be withdrawn by a letter once it has been acted upon."
+        },
+        {
+          "key": "D",
+          "text": "The claim fails, because nothing more than a pipe buried beneath the land can found an action for trespass."
+        },
+        {
+          "key": "E",
+          "text": "The claim succeeds, because the letter ended the permission and a mistaken belief that it remained is no answer."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "A trespass to land is committed by an unjustified intrusion upon land in the possession of another: Bocardo SA v Star Energy Weald Basin Ltd [2010] UKSC 35, [2011] 1 AC 380, para 26, where Lord Hope adopted Blackstone's Commentaries vol 3, p 209 as the classification of the tort. Entry under a licence is lawful only while the licence subsists. The oral permission here is a bare licence, which is revocable, and the landowner's letter revoked it. From that moment the engineers had no authority to enter, so their next visit was an unjustified intrusion and the claim succeeds. Honest belief is no defence, because the tort asks whether the entry was justified in fact, not whether the entrant thought it was. Option A is the closest distractor because an honest belief sounds fair, but a mistake does not supply the authority that the revoked licence has taken away.",
+      "whyWrong": {
+        "A": "A mistaken but honest belief that permission still exists does not make the entry justified; what matters is whether a licence is in fact in force at the time of entry.",
+        "B": "Using the same gate or route is not the test. The intrusion is unjustified once the licence has been withdrawn, whatever route is used, and no granted right of way has been shown.",
+        "C": "The permission here is a bare licence, which is revocable at will. Reliance by the company does not convert it into a right that a letter cannot end.",
+        "D": "Bocardo itself was decided on whether subsurface works were a trespass, so objects and structures below the surface can certainly found the action; the point is whether the intrusion is justified."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-tort-0011",
+      "verified": false,
+      "stem": "A visitor slips on a tradefair floor laid negligently by the occupier and breaks an arm. Before the accident the visitor earned 30,000 pounds a year. The injury keeps the visitor off work for six months, and the lost earnings are agreed at 15,000 pounds. The visitor also spent 900 pounds on a taxi home and private medical treatment after the fall, and suffers continuing pain, which is valued at 8,000 pounds. The visitor's friend, who gave up an evening to drive the visitor to hospital, lost 120 pounds they would otherwise have earned. The occupier admits liability. Which statement is the correct analysis of the damages recoverable?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The 900 pounds and 15,000 pounds are special damages, the 8,000 pounds general damages, and the 120 pounds is recoverable."
+        },
+        {
+          "key": "B",
+          "text": "Damages in tort are punitive, so the occupier must also pay a sum to mark the seriousness of the fall."
+        },
+        {
+          "key": "C",
+          "text": "Remoteness is irrelevant once the occupier has admitted that it negligently caused the fall in question."
+        },
+        {
+          "key": "D",
+          "text": "The earnings and the 900 pounds are special damages, the 8,000 pounds general, and the 120 pounds is not recoverable."
+        },
+        {
+          "key": "E",
+          "text": "All of the losses, including the friend's 120 pounds, are recoverable as general damages, since no figure was agreed."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "The compensatory principle restores the claimant to the position they would have been in but for the tort, and it reaches only losses actually suffered by the claimant. Special damages are those calculable in figures at the date of trial, such as earnings lost and out-of-pocket expenses; general damages are those the court must assess, such as pain, suffering and loss of amenity. The lost earnings are 30,000 pounds times six months of a year, which is 15,000 pounds, and the taxi and treatment are 900 pounds, so the special damages are 15,000 plus 900, making 15,900 pounds; the continuing pain is 8,000 pounds of general damages. The friend's 120 pounds was the friend's loss, not the claimant's own, so the claimant cannot recover it. Option C is wrong because a careless act does not make every consequence compensable: the damage must be of a kind the defendant should have foreseen, as The Wagon Mound (No 1) holds.",
+      "whyWrong": {
+        "A": "The only error is the 120 pounds. It was the friend's lost earnings, not the claimant's, so it is not recoverable by the claimant as damages.",
+        "B": "Damages in tort are compensatory, not punitive, other than in rare and specific contexts; an ordinary slip caused by a negligently laid floor attracts compensation, not a penal addition.",
+        "C": "Admitting that the act was careless does not make every consequence recoverable. Remoteness still limits the loss to damage of a kind the defendant should have foreseen.",
+        "E": "Damages are not all general. The 15,000 pounds of lost earnings (30,000 pounds times six months of a year) and the 900 pounds of expenses are special damages, being calculable in figures, and the friend's 120 pounds is not the claimant's loss."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -4448,6 +4988,78 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk2-property-practice-0019",
+      "verified": false,
+      "stem": "A buyer who is resident in the United Kingdom is buying a freehold house in Bristol for £600,000. Contracts were exchanged in October 2025 and completion is due on 20 January 2027. The buyer intends to live in the house, but she also owns a one-bedroom buy-to-let flat in Leeds which she is keeping and which is worth far more than £40,000. She is not buying with anyone else and has no interest in any trust. No relief or exemption applies to the transaction. Her lender has asked the firm to confirm the stamp duty land tax that will fall to be paid for the purchase. What is the stamp duty land tax payable on the house, applying the rates that apply to the transaction on its effective date?",
+      "options": [
+        {
+          "key": "A",
+          "text": "£37,000, being 5 per cent on the first £250,000 and 7 per cent on the remaining £350,000 of the £600,000."
+        },
+        {
+          "key": "B",
+          "text": "£90,750, being 10 per cent on the first £125,000, 15 per cent on the next £125,000 and 17 per cent on the rest."
+        },
+        {
+          "key": "C",
+          "text": "£30,000, being one flat rate of 5 per cent on each of the three slices into which the £600,000 falls."
+        },
+        {
+          "key": "D",
+          "text": "£50,000, being 5 per cent on the first £125,000, 7 per cent on the next £125,000 and 10 per cent on the rest."
+        },
+        {
+          "key": "E",
+          "text": "£15,000, being 5 per cent on the first £125,000, 7 per cent on the next £125,000 and nothing on the rest."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "The surcharge turns on what the buyer owns at the end of the effective date, not on what she intends to do with the house. Section 55(1B) of the Finance Act 2003, read with Schedule 4ZA, charges the higher rates where the buyer will own another dwelling worth £40,000 or more on completion, and HMRC's guidance confirms that a home still owned on that day is counted. She keeps the Leeds flat, so the higher rates apply to the whole £600,000. The rates for an effective date on or after 1 April 2025 are those substituted by section 51 of the Finance Act 2025: 5 per cent, 7 per cent, 10 per cent, 15 per cent and 17 per cent, charged only on the slice of consideration falling within each band, and the completion date falls after that change. On £600,000: 5 per cent on the first £125,000 is £6,250; 7 per cent on the next £125,000 (above £125,000 up to £250,000) is £8,750; 10 per cent on the last £350,000 (above £250,000 up to £600,000) is £35,000. The total is £6,250 + £8,750 + £35,000 = £50,000, which is option D. The closest distractor is E, which applies the correct first two rates and then treats the slice above £250,000 as free.",
+      "whyWrong": {
+        "A": "Option A is the right shape with the wrong rates. It charges a flat 5 per cent on the first £250,000 (£12,500) and 7 per cent on the remaining £350,000 (£24,500), giving £12,500 + £24,500 = £37,000. The rates are not flat: the first £125,000 carries 5 per cent (£6,250), the next £125,000 carries 7 per cent (£8,750) and the £350,000 above £250,000 carries 10 per cent (£35,000), so the total is £6,250 + £8,750 + £35,000 = £50,000.",
+        "B": "Option B takes the rates from the middle of the table and puts them one band too low. On its own working the first £125,000 at 10 per cent is £12,500, the next £125,000 at 15 per cent is £18,750 and the last £350,000 at 17 per cent is £59,500, which totals £90,750 and is not a correct figure either. The table starts at 5 and 7 per cent, and 15 and 17 per cent bite only above £925,000 and £1,500,000, so the correct total is £6,250 + £8,750 + £35,000 = £50,000.",
+        "C": "Option C taxes three slices of £125,000, £125,000 and £350,000 but applies 5 per cent to all of them: £6,250 + £6,250 + £17,500 = £30,000. Only the first slice carries 5 per cent; the second carries 7 per cent (£8,750) and the third carries 10 per cent (£35,000), so the correct total is £6,250 + £8,750 + £35,000 = £50,000.",
+        "E": "Option E applies the correct first two rates and then treats the slice above £250,000 as outside any band: £6,250 + £8,750 + nothing = £15,000. The 10 per cent band runs from £250,000 up to £925,000, so the whole £350,000 above £250,000 is charged at 10 per cent, which is £35,000, and the total is £6,250 + £8,750 + £35,000 = £50,000."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-property-practice-0020",
+      "verified": false,
+      "stem": "A firm acted for a husband and wife on the purchase of a flat in Manchester. On completion the firm gave the seller's solicitors a written undertaking to redeem the existing charge on the title within fourteen days of completion. The redemption requested was later rejected by the chargee, and the undertaking remains unfulfilled. The wife has since asked the firm to act for her alone in a claim against her husband to set aside the transfer of his share to her and to have the flat sold, alleging that he misled her about the amount of the mortgage. The firm holds confidential information from the previous joint purchase which is material to that claim. The husband has not consented to the firm acting. What is the most appropriate course for the firm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Act for the wife, since she is a former client and the husband has no current relationship with the firm at all."
+        },
+        {
+          "key": "B",
+          "text": "Decline the claim, as there is neither consent nor any measure removing the real risk, and perform the undertaking."
+        },
+        {
+          "key": "C",
+          "text": "Act for the wife if a barrier is put in place around the fee earners who acted on the purchase and who hold the information."
+        },
+        {
+          "key": "D",
+          "text": "Decline the claim and tell the wife nothing further, because the undertaking and her new claim are altogether separate matters."
+        },
+        {
+          "key": "E",
+          "text": "Act for the wife and tell her that the redemption undertaking may safely be left outstanding until her claim is concluded."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Two duties run together here. Paragraph 1.3 of the SRA Code of Conduct for Solicitors requires you to perform all undertakings given by you, within the agreed timescale or otherwise within a reasonable amount of time. The fourteen days have passed and performance is still owed, whether or not the recipient can sue on it, and if it cannot now be performed promptly it must be reported. Paragraph 6.5 then bars acting for a client whose interest is adverse to a current or former client for whom the firm holds confidential information material to the matter, unless effective measures have been taken which result in there being no real risk of disclosure, or that client has given informed consent in writing. The wife's claim is adverse to the husband, a former client, and the firm holds material confidential information from the very transaction the claim attacks. The husband has not consented, and no measures can remove a real risk arising from the same small matter, so the firm must decline. Option C fails because a screen cannot eliminate that risk, and option A wrongly assumes that paragraph 6.5 protects only current clients.",
+      "whyWrong": {
+        "A": "Paragraph 6.5 expressly covers a current or former client, so the husband's status as a former client does not remove the bar. Acting with no written consent and no effective measures would breach it.",
+        "C": "A screen is one form of effective measure, but it must remove any real risk of disclosure. The wife's claim challenges a purchase on which the firm acted for both spouses, so the information is inherent in the same matter and a barrier between fee earners cannot eliminate the risk.",
+        "D": "A refusal on the conflict ground is right, but a solicitor must not leave an unperformed undertaking in place. Paragraph 1.3 requires performance within the agreed timescale, and where that is not possible the position must be reported.",
+        "E": "An undertaking is given to the recipient rather than held over for the client's convenience. Paragraph 1.3 requires performance within the fourteen days agreed, and telling the client it can wait condones a breach."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk2-solicitors-accounts-0001",
       "verified": true,
       "stem": "You act for a client in a divorce and financial settlement. On Monday the firm receives two payments. First, a cheque for 3,000 pounds from the client, described on the payment slip as an advance against the firm's future costs and against the court fee, which the firm will pay on her behalf and for which the firm will be liable to the court. Second, a cheque for 175 pounds from her brother, with written instructions asking the firm to hold it as a stakeholder until the financial settlement is concluded. The firm does not presently operate a client account and holds no other client money. A partner tells you the two payments are treated the same way because both are held for someone other than the firm. Which statement best describes the firm's obligations when dealing with these two payments?",
@@ -5773,6 +6385,42 @@
         "C": "Pecuniary legacies rank below property comprised in the residue in Part II of the First Schedule. The retained fund is reached only after the residuary shares, so it is not the first source for the trade debt.",
         "D": "Administration of Estates Act 1925 s 34(3) applies to the estate of any deceased person whose estate is solvent, whether or not there is a will; a will may vary the order but cannot displace it by silence.",
         "E": "Specific property bears debts rateably according to value only after all earlier classes in Part II are exhausted, and it is not sold for a debt that the residuary property can discharge."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-wills-and-administration-of-estates-0012",
+      "verified": false,
+      "stem": "A testator died in November 2026 leaving an estate worth £3,300,000. The estate includes shares worth £2,000,000 in an unquoted trading company which he had owned for ten years, and a freehold workshop worth £800,000 which he owned personally and which the same company used wholly for its trade throughout his ownership. He had made no lifetime transfers, there is no spouse to transfer an unused nil-rate band from, and the residence nil-rate band does not apply. His personal representatives ask how business property relief applies to these two assets on the charge to inheritance tax on death. What is the correct analysis of the relief available under sections 104, 105 and 106 of the Inheritance Tax Act 1984?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The shares and the workshop each obtain 100 per cent relief, and relief above £2,500,000 is denied in full."
+        },
+        {
+          "key": "B",
+          "text": "The shares obtain 100 per cent relief and the workshop obtains 50 per cent relief, because control of the company governs the workshop."
+        },
+        {
+          "key": "C",
+          "text": "The shares obtain 100 per cent relief and the workshop obtains nothing, because only shares and securities are relevant business property."
+        },
+        {
+          "key": "D",
+          "text": "The shares obtain 50 per cent relief and the workshop obtains 50 per cent relief, because relief on unquoted shares is now capped."
+        },
+        {
+          "key": "E",
+          "text": "The shares obtain 100 per cent relief, the workshop obtains 50 per cent relief, and only relief above £2,500,000 is cut to 50 per cent."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Relevant business property is defined by section 105(1) of the Inheritance Tax Act 1984. Unquoted shares fall within paragraph (bb), and land used wholly or mainly for the purposes of a business carried on by a company the transferor controlled falls within paragraph (d); he owned the workshop and the company used it wholly for its trade for the whole of his ownership, so the two-year condition in section 106 is met. Under section 104, as amended by Schedule 12 to the Finance Act 2026 for transfers of value on or after 6 April 2026, the 100 per cent rate in section 104(1A) is limited to a 100 per cent relief allowance of £2,500,000 under section 124D, and section 104(1) then reduces the balance by 50 per cent. The shares at £2,000,000 use the allowance but fit within it, so £2,000,000 is relieved at 100 per cent. The workshop of £800,000 would have taken 100 per cent relief because it is within section 105(1)(d), but only £500,000 of the allowance remains, so £500,000 is relieved at 100 per cent and the remaining £300,000 is relieved at 50 per cent, being £150,000. The shares and the workshop each qualify; the split is caused only by exhaustion of the £2,500,000 allowance, which option E reflects.",
+      "whyWrong": {
+        "A": "Option A ignores the interaction between the shares and the workshop. The allowance of £2,500,000 is applied in order: the shares use £2,000,000 of it, leaving £500,000, so only the £300,000 of the workshop above that is cut to 50 per cent and no part of the relief is denied in full.",
+        "B": "Section 105(1)(d) does not require control of the company where the land is used for the purposes of the business, and the workshop here is used wholly for the trade, so it obtains 100 per cent relief on the £500,000 of allowance that remains, not 50 per cent throughout.",
+        "C": "Section 105(1)(d) expressly makes land and buildings relevant business property where they are used wholly or mainly for the purposes of a business carried on by a company the transferor controlled, so the workshop obtains relief of 100 per cent on £500,000 and 50 per cent on £300,000.",
+        "D": "Unquoted shares within section 105(1)(bb) still attract 100 per cent relief under section 104(1A); the cap is on the amount relieved at 100 per cent, not a change of rate for the shares, so the shares retain 100 per cent relief on £2,000,000 and the workshop receives 100 per cent on £500,000 and 50 per cent on £300,000."
       },
       "lawAsOf": "2026-12-03"
     }

@@ -42,7 +42,7 @@ const NOTES: Record<string, StepNotes> = {
   'flk1-business-law-and-practice-0002': {
     A: { step: 'only the basic rate band is charged on her profits', verdict: 'This stops at 37,700 of taxable income and ignores the 9,730 that falls into the higher band.', figures: 'taxable 47,430: 37,700 at 20% + 9,730 at 40%' },
     C: { step: 'income tax and Class 4 national insurance are both payable', verdict: 'This is tax and national insurance added together; the question asks for income tax alone.', figures: '11,432 + 2,456.60 = 13,888.60' },
-    D: { step: 'the higher rate applies to all of her income above the personal allowance', verdict: 'The first 37,700 above the allowance is at 20 per cent, so applying 40 per cent throughout overstates.', figures: '47,430 at 40% = 18,972' },
+    D: { step: 'the higher rate applies to all of her income above the personal allowance', verdict: 'The first 37,700 above the allowance is at 20 per cent, so applying 40 per cent to all of it overstates the tax.', figures: '47,430 at 40% = 18,972 against 11,432' },
     E: { step: 'the higher rate applies above the personal allowance and Class 4 is added', verdict: 'It repeats the error in D and adds national insurance the question did not ask for.' },
   },
   // Scenario C - the 110,000 taper.
@@ -86,6 +86,13 @@ const NOTES: Record<string, StepNotes> = {
     C: { step: 'the taxable income falls to 55,000 pounds and the basic rate band stays at 37,700', verdict: 'A Gift Aid donation is not deducted from income, and it does move the band.' },
     D: { step: 'the 4,000 pounds actually given widens the basic rate band to 41,700', verdict: 'The band widens by the grossed-up 5,000, not by the 4,000 net paid.' },
     E: { step: 'the taxable income falls to 56,000 pounds', verdict: 'The donation does not reduce taxable income; it changes the width of the bands.' },
+  },
+  // Director with a salary and dividends, the dividend rates split across two bands.
+  'flk1-business-law-and-practice-0016': {
+    A: { step: 'the dividends above the 500 pound allowance are charged at the upper dividend rate only', verdict: 'The salary has not filled the basic band, so part of the dividends is still at the dividend basic rate.' },
+    C: { step: 'all of the income is taxed at 20 per cent after the personal allowance', verdict: 'Dividends are not ordinary income; they are charged at dividend rates.' },
+    D: { step: 'the dividends above the allowance are all charged at the 10.75 per cent dividend basic rate', verdict: 'The dividends cross into the higher rate band, where the dividend upper rate applies to the part above it.' },
+    E: { step: 'the dividends are taxed before the salary and Class 1 national insurance is added', verdict: 'Dividends are the top slice, and the question asks for income tax alone, so neither step belongs.' },
   },
   // Employee national insurance.
   'flk1-business-law-and-practice-0018': {

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0018",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "discharge-and-frustration"
+  ],
+  "stem": "A club contracts a caterer to provide a dinner at its hall on a fixed date for an agreed sum, and the caterer begins preparing the meal. Before the dinner the caterer pays 450 pounds to a marquee supplier and spends 600 pounds hiring crockery. Three days before the event a fire, caused by a fault in the hall's wiring, destroys the hall, and the dinner cannot take place. The club has paid the caterer nothing, and the caterer has supplied nothing that the club has used. The caterer's storage and administration overheads for the month were the same as in any other month. Which statement best describes the caterer's claim against the club under the Law Reform (Frustrated Contracts) Act 1943?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The contract is not frustrated, because it cannot be discharged where the frustrating event results from the fault of one party."
+    },
+    {
+      "key": "B",
+      "text": "The contract is frustrated, but neither party may recover anything, because the 1943 Act abolishes rights which accrued before discharge."
+    },
+    {
+      "key": "C",
+      "text": "The contract is frustrated, and the caterer may recover the value of the benefit that the club has received, measured by the contract price payable."
+    },
+    {
+      "key": "D",
+      "text": "The contract is frustrated, and the court must order the club to pay the caterer the whole of its wasted expenditure, including overheads."
+    },
+    {
+      "key": "E",
+      "text": "The contract is frustrated, and the court may allow the caterer to recover such of its incurred expenses as it considers just, up to 1,050 pounds."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "The hall's destruction makes performance impossible, so the contract is frustrated and the parties are discharged. The Law Reform (Frustrated Contracts) Act 1943 then governs what is recoverable. Under s 1(2) sums paid before discharge are recoverable and sums payable cease to be payable; the proviso lets the party to whom sums were paid or payable retain or recover expenses actually incurred, up to the amount of those sums. The caterer spent a 450 pounds deposit on a marquee plus 600 pounds on crockery, which is 1,050 pounds in all, and the club owes nothing, so that is the ceiling and there is no floor. Section 1(3), which allows recovery of a valuable benefit, cannot help the caterer because the club obtained no benefit: no food was supplied and the dinner never took place. Option B is the closest distractor because it rightly treats the contract as frustrated, but it ignores the very provision that gives the caterer its claim.",
+  "whyWrong": {
+    "A": "Fault in the sense of causing the frustrating event does not necessarily prevent frustration; nothing in the 1943 Act makes the hall owner's fault a bar, and the caterer was not at fault in any event.",
+    "B": "The 1943 Act does the opposite of abolishing rights: s 1(2) restores sums paid before discharge and stops sums payable from falling due.",
+    "C": "Section 1(3) allows recovery only where the other party has obtained a valuable benefit other than money; the club obtained none, and the measure is the value of the benefit to the recipient, not the contract price.",
+    "D": "The power under s 1(2) is discretionary, not mandatory, and overheads may be included under s 1(4) only where it appears to the court reasonable. On the facts no overhead was incurred because of the contract."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law Reform (Frustrated Contracts) Act 1943, s 1(2), s 1(3), s 1(4)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo6/6-7/40/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Contract — discharge: frustration and the Law Reform (Frustrated Contracts) Act 1943 (s 1(2) sums paid and expenses; s 1(3) valuable benefit)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-71",
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0014",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-206",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Equality Act 2010 ss 4, 9, 26, 158 and 159 on legislation.gov.uk (ss 26, 9, 4 and 158 carry the current 'up to date with all changes in force' statement, latest 13 December 2026; ss 158 and 159 are unmodified). s 4 lists race as a protected characteristic; s 9(1) provides race includes colour, nationality and ethnic or national origins, so Polish nationality and accent are within race and C is wrong; s 26(1) plus s 26(5) (race listed) makes the repeated mocking of an accent capable of being harassment, with the s 26(4) perception/circumstances/reasonableness test. On the proposals, s 158(2)(a) permits action that is a proportionate means of enabling or encouraging a group to overcome the disadvantage it reasonably thinks they suffer, which covers the mentoring and outreach programme; reserving two vacancies is recruitment or promotion preference, and s 158(4)(a) expressly excludes action within s 159(3), so it must clear s 159(4), which forbids a policy of treating a group more favourably in promotion (159(4)(b)) as well as requiring the candidate to be as qualified as the comparator (159(4)(a)). A reservation of named vacancies is exactly such a policy, so D is right. I decided D before reading the key and it matched. Closest distractor was B, because s 158 genuinely does allow positive action and the firm's belief is reasonable, but 158 does not reach vacancy reservation at all, being carved out by 158(4)(a); A is wrong because positive action is lawful and the remarks are capable of harassment; E is wrong because reserving posts is the very policy 159(4)(b) forbids and a grievance referral does not answer the breach. Four distinct failure modes, and no second defensible answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/4",
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/9",
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/26",
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/158",
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/159"
+  ],
+  "checkedAt": "2026-12-14T10:55:01.393Z"
+}

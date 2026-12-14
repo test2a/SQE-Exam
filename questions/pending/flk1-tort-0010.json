@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0010",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "trespass"
+  ],
+  "stem": "A landowner grants a utilities company an oral, informal right to lay a pipe across a field to reach a neighbouring property. The work is done, and over two years the company's engineers return from time to time, without asking, to inspect the pipe. The landowner then writes to the company plainly withdrawing the informal permission. A week later the engineers come again to check the pipe. They honestly believe that the right still exists, and they pass through the same gate they have always used. The landowner wants to sue the company in trespass. Which statement best describes the merits of that claim?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claim fails, because entry is not unlawful where the company honestly believed that it still had the landowner's permission."
+    },
+    {
+      "key": "B",
+      "text": "The claim fails, because the engineers never deviated from the route that had been used over the previous two years."
+    },
+    {
+      "key": "C",
+      "text": "The claim succeeds, because an informal right of this kind cannot be withdrawn by a letter once it has been acted upon."
+    },
+    {
+      "key": "D",
+      "text": "The claim fails, because nothing more than a pipe buried beneath the land can found an action for trespass."
+    },
+    {
+      "key": "E",
+      "text": "The claim succeeds, because the letter ended the permission and a mistaken belief that it remained is no answer."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A trespass to land is committed by an unjustified intrusion upon land in the possession of another: Bocardo SA v Star Energy Weald Basin Ltd [2010] UKSC 35, [2011] 1 AC 380, para 26, where Lord Hope adopted Blackstone's Commentaries vol 3, p 209 as the classification of the tort. Entry under a licence is lawful only while the licence subsists. The oral permission here is a bare licence, which is revocable, and the landowner's letter revoked it. From that moment the engineers had no authority to enter, so their next visit was an unjustified intrusion and the claim succeeds. Honest belief is no defence, because the tort asks whether the entry was justified in fact, not whether the entrant thought it was. Option A is the closest distractor because an honest belief sounds fair, but a mistake does not supply the authority that the revoked licence has taken away.",
+  "whyWrong": {
+    "A": "A mistaken but honest belief that permission still exists does not make the entry justified; what matters is whether a licence is in fact in force at the time of entry.",
+    "B": "Using the same gate or route is not the test. The intrusion is unjustified once the licence has been withdrawn, whatever route is used, and no granted right of way has been shown.",
+    "C": "The permission here is a bare licence, which is revocable at will. Reliance by the company does not convert it into a right that a letter cannot end.",
+    "D": "Bocardo itself was decided on whether subsurface works were a trespass, so objects and structures below the surface can certainly found the action; the point is whether the intrusion is justified."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Bocardo SA v Star Energy Weald Basin Ltd [2010] UKSC 35, [2011] 1 AC 380 (Lord Hope at paras 26-27)",
+      "url": "https://www.bailii.org/uk/cases/UKSC/2010/35.html"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Tort — trespass to land: the nature of the tort (unjustified intrusion on land in another's possession), licence and its revocation, and mistake as no defence",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-71",
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

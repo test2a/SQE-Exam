@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0011",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "tort-remedies"
+  ],
+  "stem": "A visitor slips on a tradefair floor laid negligently by the occupier and breaks an arm. Before the accident the visitor earned 30,000 pounds a year. The injury keeps the visitor off work for six months, and the lost earnings are agreed at 15,000 pounds. The visitor also spent 900 pounds on a taxi home and private medical treatment after the fall, and suffers continuing pain, which is valued at 8,000 pounds. The visitor's friend, who gave up an evening to drive the visitor to hospital, lost 120 pounds they would otherwise have earned. The occupier admits liability. Which statement is the correct analysis of the damages recoverable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The 900 pounds and 15,000 pounds are special damages, the 8,000 pounds general damages, and the 120 pounds is recoverable."
+    },
+    {
+      "key": "B",
+      "text": "Damages in tort are punitive, so the occupier must also pay a sum to mark the seriousness of the fall."
+    },
+    {
+      "key": "C",
+      "text": "Remoteness is irrelevant once the occupier has admitted that it negligently caused the fall in question."
+    },
+    {
+      "key": "D",
+      "text": "The earnings and the 900 pounds are special damages, the 8,000 pounds general, and the 120 pounds is not recoverable."
+    },
+    {
+      "key": "E",
+      "text": "All of the losses, including the friend's 120 pounds, are recoverable as general damages, since no figure was agreed."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "The compensatory principle restores the claimant to the position they would have been in but for the tort, and it reaches only losses actually suffered by the claimant. Special damages are those calculable in figures at the date of trial, such as earnings lost and out-of-pocket expenses; general damages are those the court must assess, such as pain, suffering and loss of amenity. The lost earnings are 30,000 pounds times six months of a year, which is 15,000 pounds, and the taxi and treatment are 900 pounds, so the special damages are 15,000 plus 900, making 15,900 pounds; the continuing pain is 8,000 pounds of general damages. The friend's 120 pounds was the friend's loss, not the claimant's own, so the claimant cannot recover it. Option C is wrong because a careless act does not make every consequence compensable: the damage must be of a kind the defendant should have foreseen, as The Wagon Mound (No 1) holds.",
+  "whyWrong": {
+    "A": "The only error is the 120 pounds. It was the friend's lost earnings, not the claimant's, so it is not recoverable by the claimant as damages.",
+    "B": "Damages in tort are compensatory, not punitive, other than in rare and specific contexts; an ordinary slip caused by a negligently laid floor attracts compensation, not a penal addition.",
+    "C": "Admitting that the act was careless does not make every consequence recoverable. Remoteness still limits the loss to damage of a kind the defendant should have foreseen.",
+    "E": "Damages are not all general. The 15,000 pounds of lost earnings (30,000 pounds times six months of a year) and the 900 pounds of expenses are special damages, being calculable in figures, and the friend's 120 pounds is not the claimant's loss."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Overseas Tankship (UK) Ltd v Morts Dock and Engineering Co Ltd (The Wagon Mound) (No 1) [1961] UKPC 2, [1961] AC 388",
+      "url": "https://www.bailii.org/uk/cases/UKPC/1961/1961_2.html"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Tort — damages in tort: the compensatory principle, special and general damages, actual loss of the claimant and remoteness",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-71",
+  "createdAt": "2026-12-14T00:00:00.000Z"
+}

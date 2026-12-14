@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0011",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-206",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened the current SRA Code of Conduct for Firms (in effect from 11 April 2025) and Code for Solicitors, and read para 7.1 of the Firms Code: it applies paras 2.1-2.7, 5.1-5.3 and 8.1-8.11 of the individual Code to the firm 'in their entirety as though references to you were references to a firm', and para 3 of the Firms Code contains the matching court sub-paragraphs. So the 8.3 duty to inform clients in writing at engagement of the right to complain to the Legal Ombudsman binds the firm itself, which makes the missing engagement information a firm failure - and it is also the individual's own duty under her Code, so C is right. I read the current 8.2-8.5 text: 8.3 is now '(a) right to complain to you, (b) how and to whom, (c) any right to complain to the Legal Ombudsman and when', and the pricing duty is 8.7, not a complaints paragraph. I decided C before reading the key and it matched. Closest distractor was D: it fails because 7.1(c) expressly applies 8.2-8.5 including 8.3, so the complaints information is not an individual duty only, while the quoted-approved 2.1-2.7 subset is why the 'whole Code' limb also fails. A fails by reversing which Code owns which duty; B fails because 7.1 applies both limb sets, so the firm does owe both duties; E fails because 7.1 applies paragraphs to the firm and 8.1 makes managers jointly responsible. Each of the four wrong options fails on a different clause. The para numbers are current, not the pre-2019 Handbook numbering. Note for the record, not a gate failure: specRef says 'current versions in effect from 11 April 2025', which is correct, and the SRA Standards and Regulations replaced the Handbook on 25 November 2019.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/"
+  ],
+  "checkedAt": "2026-12-14T10:55:00.631Z"
+}

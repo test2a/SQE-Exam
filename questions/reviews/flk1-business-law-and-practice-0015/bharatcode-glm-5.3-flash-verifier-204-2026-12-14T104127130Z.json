@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0015",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-204",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Recomputed from scratch. FY2026 rates verified on gov.uk rates-and-allowances-corporation-tax table (main rate 25%, small profits rate 19%, limits 50,000/250,000, standard fraction 3/200) and CTA 2010 s 18D (no associated companies, 12-month period, limits unmodified). Tax 120,000 x 25% = 30,000; marginal relief (250,000 - 120,000) x 3/200 = 130,000 x 0.015 = 1,950; payable 28,050; cross-check band method 50,000 x 19% + 70,000 x 26.5% = 9,500 + 18,550 = 28,050; effective rate 23.375%. Marked answer C correct. Closest distractor B (30,000) computes the main rate correctly but ignores marginal relief. A (22,800) applies 19% beyond the 50,000 lower limit; D (27,000) wrongly slices profits as if the limits were tax bands (9,500 + 17,500); E (24,000) invents a flat 20%. Each wrong for a different reason, none arithmetically right. The period straddles 1 April 2027 but 25%/19% is maintained in both financial years, so no apportionment changes the figure.",
+  "citations": [
+    "https://www.gov.uk/government/publications/rates-and-allowances-corporation-tax/rates-and-allowances-corporation-tax"
+  ],
+  "checkedAt": "2026-12-14T10:41:27.131Z"
+}

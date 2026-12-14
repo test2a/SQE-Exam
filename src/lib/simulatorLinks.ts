@@ -45,6 +45,7 @@ const SOURCES: PracticeSource[] = [
       'flk1-business-law-and-practice-0004': 'c',
       'flk1-business-law-and-practice-0005': 'd',
       'flk1-business-law-and-practice-0006': 'e',
+      'flk1-business-law-and-practice-0018': 'f',
     },
   },
 ]
