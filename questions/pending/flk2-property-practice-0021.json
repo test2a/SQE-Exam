@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0021",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "commercial-leases"
+  ],
+  "stem": "Your firm acts for a landlord company that owns a registered freehold retail unit in Leeds. On 1 December the company granted its tenant a lease of the whole unit for a term of ten years at a premium of 25,000 pounds and a yearly rent, reserving a right of re-entry and a right for the landlord to enter and repair. The lease was completed by deed and the tenant went into occupation the same day. Five months later the landlord tells you that no application has been made to HM Land Registry in respect of the lease, and asks what the position is and what he should now do. What is the best advice to give him?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No registration was needed at all, because a lease of ten years is a short lease that binds every later buyer without any entry on the register.",
+      "quote": ""
+    },
+    {
+      "key": "B",
+      "text": "The lease took effect as a legal term on completion as between the landlord and the tenant, and a buyer of the freehold would be bound by it unless the title was registered.",
+      "quote": ""
+    },
+    {
+      "key": "C",
+      "text": "The grant was a registrable disposition that did not operate at law until registered, so the tenant now holds only a contract to grant the lease and not the term itself.",
+      "quote": ""
+    },
+    {
+      "key": "D",
+      "text": "The lease has failed altogether, so the tenant has no rights of any kind and must vacate the unit unless a fresh lease is granted and is protected on the register.",
+      "quote": ""
+    },
+    {
+      "key": "E",
+      "text": "Registration was needed but the omission is harmless, because the tenant is in occupation of the whole of the unit and is therefore protected as a person in actual occupation.",
+      "quote": ""
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Under section 27(2)(b)(i) of the Land Registration Act 2002 the grant of a term of years absolute of more than seven years from the date of the grant is a disposition of a registered estate that is required to be completed by registration, and section 27(1) provides that such a disposition does not operate at law until the relevant registration requirements are met. A ten-year term exceeds seven years, and the lease is granted out of a registered freehold estate, so section 27 applies. Section 7(1) states the consequence of failure: where a disposition under section 4 is not registered, it becomes void as regards the creation of a legal estate and, by section 7(2)(b), the grant has effect as a contract made for valuable consideration to grant the legal estate concerned. The tenant therefore has a contractual right to the lease rather than the legal term, and the landlord should apply to register the lease now. Option A confuses the seven-year line with short leases that override under Schedule 3, and E overlooks that Schedule 3 cannot assist where the lease itself is a registrable disposition.",
+  "whyWrong": {
+    "A": "Schedule 3, paragraph 1 protects leases granted for a term not exceeding seven years from the date of the grant, and expressly excepts a lease whose grant constitutes a registrable disposition. A ten-year grant is neither short nor outside section 27.",
+    "B": "Section 27(1) governs the position as between the parties as well as against third parties: the grant does not operate at law until registered at all, so the lease never took effect as a legal term on completion.",
+    "D": "The consequence of non-registration in section 7(2)(b) is not that the grant has no effect but that it takes effect as a contract for valuable consideration to grant the legal estate, so the tenant keeps enforceable rights against the landlord.",
+    "E": "Schedule 3, paragraph 2 protects an interest belonging to a person in actual occupation, but a lease that is itself a registrable disposition under section 27 is not protected by occupation, and the entry would still be needed to give the tenant a legal term."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 27",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/27"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 7",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/7"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, Sch 3",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Property Practice - commercial leases: grant of a lease for more than seven years out of a registered estate as a registrable disposition requiring completion by registration (Land Registration Act 2002, ss 7, 27 and Sch 3)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-74",
+  "createdAt": "2026-12-14T09:40:00.000Z"
+}

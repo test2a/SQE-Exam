@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0013",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "estate-accounts-and-distribution"
+  ],
+  "stem": "Your client is the sole administratrix of her late brother's intestate estate, which has been fully collected and is ready for distribution. Four months before the intended distribution she placed a notice in the London Gazette and in a local newspaper circulating where he lived, stating that the estate would be distributed after two months and requiring anyone with a claim to write to her. The two months expired without a reply. Since the notice, the brother's former business partner has written asserting that the brother owed him 60,000 pounds under an oral loan agreement, and has produced a signed bank statement showing the transfer to the brother's account. The administratrix has set nothing aside and asks whether she may distribute the residue in full once the business partner's claim is settled, and how far she is protected. What is the best advice to give her?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She is protected in full, because once the two months in the newspaper and Gazette notices have expired without any response the advertisements bar every later claim on the estate."
+    },
+    {
+      "key": "B",
+      "text": "She may not safely ignore the asserted claim, and she may be personally liable if she distributes in the teeth of it, because the protection covers only claims of which she had no notice."
+    },
+    {
+      "key": "C",
+      "text": "She is fully protected, because the section frees her from any duty to make searches or enquiries about possible claimants once the period fixed in the advertisements has expired."
+    },
+    {
+      "key": "D",
+      "text": "She may distribute now and rely on the statutory protection, because an assertion that the estate is disputed and that the claimant has produced some documents is not notice."
+    },
+    {
+      "key": "E",
+      "text": "She must apply to the court for directions before distributing, because a personal representative who distributes an intestate estate otherwise than under an order of the court loses the protection."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 27 of the Trustee Act 1925 lets personal representatives advertise in the Gazette and in a newspaper circulating where the deceased lived, requiring claimants to notify them within a period of not less than two months, and then distribute having regard only to the claims of which they then had notice. Section 27(2) says they are not liable to a person whose claim they had no notice of at the time of distribution, so the protection is real but conditional. Its condition is absence of notice, and the statutory advertisement does not convert notice into ignorance. Here the partner wrote before distribution, so the administratrix does have notice of the claim. Distributing in the teeth of a claim of which she is aware takes her outside the protection and she risks personal liability to him, even though she acted in good faith. Options A and C invert the provision, D invents a distinction the section does not draw, and E overstates the remedy: an application to the court is available but is not compulsory. Section 61 of the Trustee Act 1925 offers relief only after the event, and only where she acted honestly and reasonably.",
+  "whyWrong": {
+    "A": "The notices under section 27(1) fix the period for claims and identify whom the personal representatives must have regard to; section 27(2) protects only against claimants of whose claim they had no notice. A claimant who responds within time and before distribution is outside the shield.",
+    "C": "Section 27(2)(b) says the opposite: the section does not free personal representatives from any obligation to make searches and obtain official certificates of search that an intending purchaser would be advised to make. The notices do not substitute for enquiry.",
+    "D": "Section 27(2) refers to claims, whether formal or not, of which the personal representatives had notice. Nothing in the section disregards a notice because the claim is disputed, and a written assertion supported by documents is plainly notice.",
+    "E": "The court has power to give directions, but section 27(2) expressly contemplates distribution without any application, and an application is a prudent option rather than a precondition. The answer overstates the requirement."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Trustee Act 1925, s 27",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/19/section/27"
+    },
+    {
+      "type": "statute",
+      "cite": "Trustee Act 1925, s 61",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/19/section/61"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Wills and Administration of Estates - estate accounts and distribution: protection of personal representatives who distribute after advertisement (Trustee Act 1925, s 27) and relief from personal liability (s 61)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-74",
+  "createdAt": "2026-12-14T09:20:00.000Z"
+}

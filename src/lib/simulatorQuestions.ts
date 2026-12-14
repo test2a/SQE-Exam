@@ -94,7 +94,10 @@ const NOTES: Record<string, StepNotes> = {
     D: { step: 'the dividends above the allowance are all charged at the 10.75 per cent dividend basic rate', verdict: 'The dividends cross into the higher rate band, where the dividend upper rate applies to the part above it.' },
     E: { step: 'the dividends are taxed first and Class 1 national insurance is added', verdict: 'Dividends are the top slice, and the question asks for income tax alone, so neither step belongs.' },
   },
-  // Employee national insurance.
+  // Scenario F - salary and employee national insurance.
+  // The bank question keys 14,642.32 and the calculator, working in pence, shows 14,642.60: a 28p
+  // gap from a different rounding basis. The annotations below therefore name the bands and never
+  // the total, so a reader is never shown two figures for the same answer.
   'flk1-business-law-and-practice-0018': {
     A: { step: 'the whole of the taxable pay is charged at the basic rate', verdict: 'Taxable pay above 37,700 bears 40 per cent, so the whole cannot be inside the basic band.' },
     B: { step: 'Class 1 is charged at 8 per cent on every pound above the personal allowance', verdict: 'Class 1 starts at the primary threshold, which sits above the personal allowance, so this overcharges.' },

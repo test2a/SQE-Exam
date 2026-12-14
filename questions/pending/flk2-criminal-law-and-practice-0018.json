@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0018",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "trial-procedure-and-sentencing"
+  ],
+  "stem": "A 31-year-old man of previous good character is convicted after a summary trial in the magistrates' court of an offence triable only summarily. The offence was deliberate and persistent, causing considerable loss to the victim, and the bench regards it as serious enough that it has considered whether its powers are adequate. The maximum penalty specified for the offence is six months' imprisonment and a fine. The magistrates wish to pass a custodial sentence. The defendant has asked his solicitor whether the bench can send him to the Crown Court for sentence so that a longer term becomes available. What is the best advice to give him?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The court may commit him to the Crown Court for sentence, because the offence is so serious that the Crown Court should have all its sentencing powers."
+    },
+    {
+      "key": "B",
+      "text": "The court may impose up to twelve months, because the general limit in a magistrates' court was raised to that figure for every offence."
+    },
+    {
+      "key": "C",
+      "text": "The court has no power to imprison him at all, because a summary offence carrying six months also carries a presumption of a fine only."
+    },
+    {
+      "key": "D",
+      "text": "The court may commit him to the Crown Court for sentence, but only if he first consents to be sentenced there rather than in the magistrates' court."
+    },
+    {
+      "key": "E",
+      "text": "The court cannot commit him for sentence, and its own power is limited to six months for this offence, even though the offence is a serious one."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 224(1) of the Sentencing Act 2020 provides that a magistrates' court has no power to impose imprisonment for a term exceeding the applicable limit in respect of any one offence. Section 224(1A) fixes that limit at six months for a summary offence and, since 18 November 2024, twelve months for an offence triable either way. The twelve-month figure was substituted for six months in section 224(1A)(b) by regulation 2 of the Sentencing Act 2020 (Magistrates' Court Sentencing Powers) (Amendment) Regulations 2024 (S.I. 2024/1067), which came into force on that date. This offence is triable only summarily, so the six-month limit in section 224(1A)(a) applies and the seriousness of the conduct cannot enlarge it. Committal for sentence is unavailable because section 14 of the Act applies only where a person is convicted on the summary trial of an offence triable either way. Option B correctly recalls the 2024 change but applies it to the wrong class of offence, and A states the section 14 test without noticing that it cannot be met here.",
+  "whyWrong": {
+    "A": "The test in section 14(1) of the Sentencing Act 2020, that the offence was so serious that the Crown Court should have full powers, applies only where a person has been convicted on the summary trial of an offence triable either way. This offence is triable only summarily, so the route is closed whatever the seriousness.",
+    "B": "The twelve-month limit applies only to an offence triable either way, under section 224(1A)(b) as amended by S.I. 2024/1067 on 18 November 2024. A summary offence remains subject to six months under section 224(1A)(a).",
+    "C": "A summary offence punishable with imprisonment may be visited with imprisonment; section 224(1) presumes that the court has the power and merely caps its length. Nothing in the Act makes a fine the only sentence for such an offence.",
+    "D": "The defendant's consent is not the condition. Committal for sentence under sections 14 and 18 of the Sentencing Act 2020 rests on the nature of the offence and the court's assessment, not on the offender's agreement."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Sentencing Act 2020, s 224",
+      "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/224"
+    },
+    {
+      "type": "statute",
+      "cite": "Sentencing Act 2020, s 14",
+      "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/14"
+    },
+    {
+      "type": "statute",
+      "cite": "Sentencing Act 2020 (Magistrates' Court Sentencing Powers) (Amendment) Regulations 2024 (S.I. 2024/1067), reg 2",
+      "url": "https://www.legislation.gov.uk/uksi/2024/1067/made"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Criminal Law and Practice - criminal procedure and sentencing: the general limit on a magistrates' court's power to imprison for one offence (Sentencing Act 2020, s 224) and committal for sentence after summary trial of an either-way offence (s 14)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-74",
+  "createdAt": "2026-12-14T10:05:00.000Z"
+}
