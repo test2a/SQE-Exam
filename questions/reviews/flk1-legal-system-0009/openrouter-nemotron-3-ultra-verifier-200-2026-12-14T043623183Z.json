@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0009",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-200",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "My answer before key: C (matched). Hierarchy: Act > valid SI > common law. Option C correctly states this. A wrong: secondary derives from primary. B wrong: s4 Interpretation Act 1978 fixes commencement, not judicial application. D wrong: courts cannot disapply statute as unjust. E wrong: reverses SI/common law ranking. All four distractors fail for distinct reasons. Reasoning applies Pickin principle and s4 IA 1978. Law current at lawAsOf and today. Spec in scope: FLK1 sources of law hierarchy. Single best answer: only C defensible. Opened s4 IA 1978 (confirmed); BAILII Pickin link returned 500 but principle is settled law.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1978/30/section/4"
+  ],
+  "checkedAt": "2026-12-14T04:36:23.183Z"
+}
