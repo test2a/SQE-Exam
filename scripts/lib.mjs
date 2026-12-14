@@ -223,6 +223,23 @@ export function validateQuestion(q, context) {
       }
     }
     if (!keys.has(q.answer)) add(`answer "${q.answer}" does not match an option key`)
+
+    // A correct option that is much longer than every distractor is a test-taking cue: candidates
+    // learn to pick the longest sentence. Not an error, because some correct answers genuinely need
+    // more words than a wrong one, but worth seeing before review.
+    const answerOption = q.options.find((option) => option.key === q.answer)
+    if (answerOption && typeof answerOption.text === 'string') {
+      const wrongLengths = q.options
+        .filter((option) => option.key !== q.answer && typeof option.text === 'string')
+        .map((option) => option.text.trim().length)
+      const longestWrong = Math.max(0, ...wrongLengths)
+      const correctLength = answerOption.text.trim().length
+      if (longestWrong > 0 && correctLength > longestWrong * 1.2) {
+        warn(
+          `the correct option is ${Math.round((correctLength / longestWrong - 1) * 100)}% longer than the longest wrong option — a length cue gives the answer away`,
+        )
+      }
+    }
   }
 
   if (typeof q.reasoning !== 'string' || q.reasoning.trim().length < 180) {
