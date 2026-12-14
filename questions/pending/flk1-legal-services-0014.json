@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0014",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "equality-diversity-and-discrimination"
+  ],
+  "stem": "A managing partner of a firm of solicitors is concerned that solicitors who share one racial group are under-represented among the firm's partners, and she reasonably believes that people who share that protected characteristic suffer career disadvantage connected to it. She proposes two measures: reserving the next two partnership vacancies for candidates from that racial group, and funding an open mentoring and outreach programme aimed at encouraging solicitors from that group to overcome that disadvantage and to apply for promotion. In the same week, a trainee of Polish nationality reports that a partner has repeatedly mimicked his accent and joked about his nationality, leaving him humiliated. What is the best advice to give the managing partner?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm should drop both measures, because the Act does not allow it to take race into account in decisions about career progression, and remarks about a colleague's accent are private matters for the individuals involved and outside the Act."
+    },
+    {
+      "key": "B",
+      "text": "The firm may lawfully reserve the next two partnership vacancies, because positive action to help a racial group that the firm reasonably believes suffers a disadvantage connected to race is permitted under the Act."
+    },
+    {
+      "key": "C",
+      "text": "The trainee has no claim under the Act, because nationality is not a protected characteristic, so comments about it cannot amount to discrimination or harassment related to race."
+    },
+    {
+      "key": "D",
+      "text": "The mentoring and outreach programme is lawful if it is a proportionate means of enabling or encouraging that group to overcome the disadvantage, but reserving the vacancies is not, and the accent mockery may be harassment related to race."
+    },
+    {
+      "key": "E",
+      "text": "The firm should go ahead and reserve the vacancies, and refer the trainee's complaint to its grievance procedure, because the Act encourages positive discrimination of this kind to address under-representation in the profession."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 4 of the Equality Act 2010 lists race among the protected characteristics, and s 9(1) provides that race includes colour, nationality and ethnic or national origins. The partner's conduct is therefore unwanted conduct related to a relevant protected characteristic, race being one of the characteristics listed in s 26(5); its humiliating effect, judged by the s 26(4) factors of the trainee's perception, the other circumstances of the case and whether it is reasonable for the conduct to have that effect, can make it harassment under s 26(1). On the proposals, s 158(1) applies where a person reasonably thinks that persons who share a protected characteristic suffer a disadvantage connected to that characteristic, and s 158(2) then permits action which is a proportionate means of enabling or encouraging persons who share the characteristic to overcome or minimise that disadvantage. A mentoring and outreach programme aimed at encouraging applications for promotion can satisfy that. Reserving vacancies is different: s 158(4) expressly excludes action within s 159(3) from s 158, and s 159 permits more favourable treatment in promotion only if the preferred candidate is as qualified as the other, the employer has no policy of treating persons who share the characteristic more favourably in promotion, and the step is proportionate. A policy of reserving posts for the group is such a policy and fails s 159(4)(b), so it is not action s 158 authorises either.",
+  "whyWrong": {
+    "A": "Positive action is lawful: s 158(2) permits proportionate action to enable or encourage a group that the employer reasonably thinks suffers a disadvantage connected to the characteristic to overcome that disadvantage. The Act therefore does not forbid all account of race, and the remarks are capable of being harassment under s 26(1) rather than a private matter.",
+    "B": "Reserving vacancies is not what s 158 authorises. It permits action that is a proportionate means of enabling or encouraging participation or overcoming disadvantage; s 158(4) excludes recruitment and promotion preference from the section, and s 159(4) allows preference only between equally qualified candidates and where the employer has no policy of automatic preference for the group.",
+    "C": "Section 9(1) includes nationality and national origins within race, so conduct related to nationality is conduct related to a protected characteristic; race is a relevant protected characteristic for harassment under s 26(5), and mocking conduct with a humiliating effect can breach s 26(1) however it is labelled.",
+    "E": "The Act does not encourage positive discrimination, meaning automatic preference for a group: s 159(4)(b) itself forbids a policy of treating persons who share the characteristic more favourably in promotion, so reserving posts is unlawful. A grievance procedure is also not an answer to the harassment point; the conduct itself engages s 26."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Equality Act 2010, ss 4 and 9",
+      "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/9"
+    },
+    {
+      "type": "statute",
+      "cite": "Equality Act 2010, s 26",
+      "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/26"
+    },
+    {
+      "type": "statute",
+      "cite": "Equality Act 2010, ss 158 and 159",
+      "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/158"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Legal Services - equality, diversity and discrimination: protected characteristics, race, harassment and positive action under the Equality Act 2010",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/glm-5.3-flash:author-72",
+  "createdAt": "2026-12-14T09:46:00.000Z"
+}
