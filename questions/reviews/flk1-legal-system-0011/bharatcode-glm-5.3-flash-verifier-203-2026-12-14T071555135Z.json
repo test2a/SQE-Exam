@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0011",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-203",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Marked answer C is right and I verified the merits chain: 70% prospects are good under reg 5(1)(b) of S.I. 2013/104 and reg 43(a) makes very good, good or moderate prospects sufficient for full representation; B is the closest distractor but fails twice, since no financial resources determination is made at all for legal representation in a special Children Act 1989 case or a parental placement and adoption case (reg 5(1)(c), (da) of S.I. 2013/480) and not poor or marginal is the wrong merits threshold because borderline or marginal prospects fail reg 43 absent significant wider public interest or overwhelming importance. The failure is in the reasoning: it says some means test always applies and whyWrong A frames universal credit as passporting through the financial test, but for a parent opposing a s 31 care order or a placement or adoption order no financial determination is made, so the means layer and the stem emphasis on universal credit misdirect the candidate on a point the syllabus tests. reg 8(2) does confirm the quoted limits of 733 pounds monthly disposable income and 8,000 pounds disposable capital. Fix by re-anchoring the second layer on reg 5(1)(c)/(da), dropping or recasting the UC-passporting framing, and recasting whyWrong A and B; the marked answer can stay C.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2013/480/regulation/5",
+    "https://www.legislation.gov.uk/uksi/2013/480/regulation/8",
+    "https://www.legislation.gov.uk/uksi/2013/104/regulation/5",
+    "https://www.legislation.gov.uk/uksi/2013/104/regulation/43",
+    "https://www.legislation.gov.uk/uksi/2013/104/regulation/11"
+  ],
+  "checkedAt": "2026-12-14T07:15:55.135Z"
+}

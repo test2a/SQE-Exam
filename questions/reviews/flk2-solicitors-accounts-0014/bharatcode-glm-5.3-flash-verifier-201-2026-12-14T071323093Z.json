@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0014",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-201",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I first chose D from the stem, then read rules 8.1 to 8.3 verbatim on the SRA page and switched to E. Rule 8.2 requires statements at least every five weeks and 8.3 a reconciliation of the statement balance with the cash book balance and the client ledger total, signed off by the COFA or a manager; the four-weekly cycle is frequent enough, but the COFA matches the fresh statement against figures already typed in the cash book and a ledger list prepared last month, so the reconciliation the rule describes was never made against the cash book balance and client ledger total as they stand. Closest distractor D fails because no rule requires the list to be prepared anew on each reconciliation date: 8.1(b) requires maintaining a running total list and 8.3 requires the reconciliation itself, so D asserts a duty the rules do not impose. A fails on sign-off curing substance, B on frequency, C on daily not being required. Nit: 8.3 investigate differences is should language, non-load-bearing.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-14T07:13:23.094Z"
+}

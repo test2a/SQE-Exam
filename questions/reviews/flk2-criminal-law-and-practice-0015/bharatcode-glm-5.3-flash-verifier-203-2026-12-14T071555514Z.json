@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0015",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-203",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided B before reading the key: the Smith/Cheshire rule that treatment breaks the chain only if so independent and potent as to make the original wound insignificant, and the stem states the stabbing remains an operating cause. Neither authority is cited with a URL and neither [1959] 2 QB 35 nor [1991] 1 WLR 844 is openable on free sources, so per protocol I decided on the propositions as I know them rather than from a report; I checked currency by opening the CPS homicide guidance updated 10 March 2026, which states the act must be a substantial cause of death, not necessarily the sole or principal cause, citing Wallace [2018] EWCA Crim 690, so the test is unchanged. Closest distractor D fails because but for establishes only factual causation and treatment quality remains relevant at the legal causation stage; C overstates the rule since grossly negligent treatment can in principle break the chain, A reverses the outcome on the given facts, and E has no doctrinal basis for downgrading murder to manslaughter. All four are wrong for different reasons and B is the only defensible answer.",
+  "citations": [
+    "https://www.cps.gov.uk/legal-guidance/homicide-murder-and-manslaughter"
+  ],
+  "checkedAt": "2026-12-14T07:15:55.514Z"
+}

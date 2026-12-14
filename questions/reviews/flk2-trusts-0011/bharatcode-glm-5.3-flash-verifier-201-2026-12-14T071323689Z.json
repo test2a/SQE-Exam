@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0011",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-201",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A, 20000, before reading the key, and redid the arithmetic: 15000 own in the account plus 20000 trust makes 35000; the 12000 withdrawal is attributed to his own money first under the Re Hallett presumption so the trust money stays whole and the lowest intermediate balance is 23000; the later 30000 of own money lifts the balance to 53000 but does not enlarge the claim, so recovery is capped at the lesser of the trust money 20000 and the lowest intermediate balance 23000, namely 20000. Confirmed the citation Re Halletts Estate (1880) 13 Ch D 696 CA and the own money first presumption on an opened case summary page. Closest distractor E names 23000, the lowest intermediate balance, but the claim is capped at the trust sum and proportionate sharing applies between competing beneficiaries, not against the defaulting trustee; B inverts the presumption, C confuses the amount spent with the lowest balance, D treats later own money as trust money.",
+  "citations": [
+    "https://ipsaloquitur.com/equity/cases/re-halletts-estate/"
+  ],
+  "checkedAt": "2026-12-14T07:13:23.690Z"
+}

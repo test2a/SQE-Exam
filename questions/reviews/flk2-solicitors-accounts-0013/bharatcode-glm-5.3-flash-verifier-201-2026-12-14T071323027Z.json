@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0013",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-201",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key. Opened the SRA Accounts Rules page and read rule 12 verbatim: 12.1 triggers the report on holding client money at any time in the period, obtainable within six months of period end and delivered only if qualified to show a failure placing client or third party money at risk; the 12.2 exemption needs an average not over 10000 and a maximum not over 250000 (firm averaged about 300000); 12.5 and 12.9 require a chartered body accountant who is or works for a registered auditor to prepare and sign. Closest distractor B fails because the six months runs from period end not the breach and only a qualified report is delivered; the corrected unrecorded lapse neither disapplies 12.1 nor makes the report qualified. D fails because delivery is not triggered by holding size, E because partners cannot sign under 12.5 and 12.9. Page confirms rules current from 25 Nov 2019.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-14T07:13:23.030Z"
+}

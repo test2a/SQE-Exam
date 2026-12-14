@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0009",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-203",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided B before reading the key: transferred malice under R v Latimer. I opened the House of Lords page for AGs Reference (No 3 of 1994), which recites Latimer's belt-in-a-public-house facts, the section 20 OAPA 1861 conviction, Lord Coleridge CJ's holding that the malice is what the law deems malice against the person injured, and Bowen LJ's distinction of Pembliton as a property-malice case, exactly as the reasoning states. Closest distractor D fails because transfer removes any need for mens rea directed at the actual victim; A asserts an identity rule Latimer rejects, C wrongly confines the doctrine to homicide (Latimer was itself a section 20 conviction), and E inverts Pembliton. Law current: the HL retained the doctrine and it remains good law; I did not open the Gnango PDF, so para 16 is unverified but not load-bearing. Note: the author is glm-5.3-flash, my own maker, so this approval does not count toward the two-review gate.",
+  "citations": [
+    "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd970724/gneral03.htm"
+  ],
+  "checkedAt": "2026-12-14T07:15:55.336Z"
+}

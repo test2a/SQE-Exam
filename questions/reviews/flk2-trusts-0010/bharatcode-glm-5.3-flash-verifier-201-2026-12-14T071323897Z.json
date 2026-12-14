@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-201",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D before reading the key. Opened Trustee Act 2000 sections 3, 4, 5 and 11 on legislation.gov.uk via r.jina.ai and read them verbatim: s 3(1) general power of investment as if absolutely entitled; s 4(1) and (3) duty to have regard to suitability and the need for diversification so far as appropriate to the circumstances; s 5(1) duty to obtain and consider proper advice on the way the power should be exercised having regard to the criteria, s 5(3) exception where the trustee reasonably concludes advice is unnecessary or inappropriate, s 5(4) proper advice definition. Closest distractor B fails because it makes the advice duty absolute whereas s 5(3) qualifies it. A ignores s 4, C invents a court authority requirement, E turns the permissive s 11(1) may into a duty. Law current at the stated date and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/3",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/4",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/5",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/11"
+  ],
+  "checkedAt": "2026-12-14T07:13:23.897Z"
+}

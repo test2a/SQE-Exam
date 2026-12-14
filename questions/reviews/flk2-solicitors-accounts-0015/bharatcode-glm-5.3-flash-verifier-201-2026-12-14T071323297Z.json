@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0015",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-201",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Opened the SRA Accounts Rules page and read rules 3.3, 2.1 and 2.3 verbatim: 3.3 forbids using a client account to provide banking facilities and confines payments in and transfers or withdrawals to the delivery of regulated services; 2.1(b) makes stakeholder money client money only in relation to regulated services; 2.3(c) permits a written alternative arrangement only for money that is already client money. Closest distractor D fails because 2.3(c) cannot convert non client money into client money or disapply 3.3. A fails on the missing regulated services link, C because client consent cannot disapply 3.3, E because the business account gives no protection and the money would belong to the firm. Page confirms rules current from 25 Nov 2019.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-14T07:13:23.298Z"
+}
