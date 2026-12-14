@@ -7,36 +7,36 @@
   "topics": [
     "stamp-duty-land-tax"
   ],
-  "stem": "A buyer who is resident in the United Kingdom and has never owned residential property is buying a freehold house in Bristol for £600,000. Contracts were exchanged in October 2025 and completion is due on 20 January 2027. The buyer intends to live in the house, but she also owns a one-bedroom buy-to-let flat in Leeds which she is keeping and which is worth far more than £40,000. She is not buying with anyone else and has no interest in any trust. Her lender has asked the firm to confirm the stamp duty land tax that will fall to be paid for this transaction. What is the stamp duty land tax payable on the house, applying the rates that apply to the transaction on its effective date?",
+  "stem": "A buyer who is resident in the United Kingdom is buying a freehold house in Bristol for £600,000. Contracts were exchanged in October 2025 and completion is due on 20 January 2027. The buyer intends to live in the house, but she also owns a one-bedroom buy-to-let flat in Leeds which she is keeping and which is worth far more than £40,000. She is not buying with anyone else and has no interest in any trust. No relief or exemption applies to the transaction. Her lender has asked the firm to confirm the stamp duty land tax that will fall to be paid for the purchase. What is the stamp duty land tax payable on the house, applying the rates that apply to the transaction on its effective date?",
   "options": [
     {
       "key": "A",
-      "text": "£20,000, being 5 per cent on the first £125,000 and 7 per cent on the remaining £475,000."
+      "text": "£37,000, being 5 per cent on the first £250,000 and 7 per cent on the remaining £350,000 of the £600,000."
     },
     {
       "key": "B",
-      "text": "£17,500, being the standard residential rates with relief for first-time buyers."
+      "text": "£90,750, being 10 per cent on the first £125,000, 15 per cent on the next £125,000 and 17 per cent on the rest."
     },
     {
       "key": "C",
-      "text": "£27,500, being 5 per cent on the whole of the £600,000 consideration."
+      "text": "£30,000, being one flat rate of 5 per cent on each of the three slices into which the £600,000 falls."
     },
     {
       "key": "D",
-      "text": "£40,000, being 5 per cent on the first £125,000, 7 per cent on the next £125,000, 10 per cent on the next £350,000 and 15 per cent on the rest."
+      "text": "£50,000, being 5 per cent on the first £125,000, 7 per cent on the next £125,000 and 10 per cent on the last £350,000."
     },
     {
       "key": "E",
-      "text": "£36,250, being 5 per cent on the first £125,000, 7 per cent on the next £125,000, 10 per cent on the next £350,000 and nothing above that."
+      "text": "£15,000, being 5 per cent on the first £125,000, 7 per cent on the next £125,000 and nothing on the rest."
     }
   ],
   "answer": "D",
-  "reasoning": "The surcharge turns on what the buyer owns at the end of the effective date, not on what she intends to do with the house. Section 55(1B) of the Finance Act 2003, read with Schedule 4ZA, charges the higher rates where the buyer will own another dwelling worth £40,000 or more on completion, and HMRC's guidance confirms that a home still owned on that day is counted. She keeps the Leeds flat, so the higher rates apply to the whole £600,000 and first-time buyer relief cannot stand with them. The rates for an effective date on or after 1 April 2025 are those substituted by section 51 of the Finance Act 2025: 5 per cent, 7 per cent, 10 per cent, 15 per cent and 17 per cent, charged only on the slice of consideration falling within each band. On £600,000: 5 per cent on the first £125,000 is £6,250; 7 per cent on the next £125,000 (above £125,000 up to £250,000) is £8,750; 10 per cent on the next £350,000 (above £250,000 up to £600,000) is £35,000. The total is £6,250 + £8,750 + £35,000 = £40,000, which is option D. The closest distractor is E, which applies the right three rates to the right three slices and is wrong only because it omits the last £350,000 of the third band.",
+  "reasoning": "The surcharge turns on what the buyer owns at the end of the effective date, not on what she intends to do with the house. Section 55(1B) of the Finance Act 2003, read with Schedule 4ZA, charges the higher rates where the buyer will own another dwelling worth £40,000 or more on completion, and HMRC's guidance confirms that a home still owned on that day is counted. She keeps the Leeds flat, so the higher rates apply to the whole £600,000. The rates for an effective date on or after 1 April 2025 are those substituted by section 51 of the Finance Act 2025: 5 per cent, 7 per cent, 10 per cent, 15 per cent and 17 per cent, charged only on the slice of consideration falling within each band, and the completion date falls after that change. On £600,000: 5 per cent on the first £125,000 is £6,250; 7 per cent on the next £125,000 (above £125,000 up to £250,000) is £8,750; 10 per cent on the last £350,000 (above £250,000 up to £600,000) is £35,000. The total is £6,250 + £8,750 + £35,000 = £50,000, which is option D. The closest distractor is E, which applies the correct first two rates and then treats the slice above £250,000 as free.",
   "whyWrong": {
-    "A": "Option A reaches £20,000 by charging 5 per cent on the first £125,000 (£6,250) and 7 per cent on the whole remaining £475,000 (£33,250). Seven per cent stops at £250,000. The slice above £250,000 is charged at 10 per cent, so £6,250 + £8,750 + £35,000 = £40,000, not £6,250 + £33,250 = £20,000.",
-    "B": "First-time buyer relief is unavailable because this buyer has never been a first-time buyer only if she has never owned a dwelling, and she owns the Leeds flat, so relief is denied and the higher rates apply. The standard rates refused here would themselves produce 0 per cent on the first £125,000, 2 per cent on the next £125,000 (£2,500) and 5 per cent on the remaining £350,000 (£17,500), a total of £20,000, so £17,500 is not even the standard-rate answer and is wrong twice over.",
-    "C": "Option C reaches £27,500 by applying one flat 5 per cent to the entire £600,000. Stamp duty land tax is charged on slices, not on the whole: 5 per cent on the first £125,000 (£6,250), 7 per cent on the next £125,000 (£8,750) and 10 per cent on the next £350,000 (£35,000), giving £40,000, not £27,500.",
-    "E": "Option E is the arithmetically right rates on the right three slices but stops the third band at £250,000 instead of £925,000, so it taxes only 0 pounds of the slice above £250,000: £6,250 + £8,750 + £0 = £15,000 is not £36,250 either, and on the correct slices the third band holds £350,000 at 10 per cent (£35,000), so the total is £6,250 + £8,750 + £35,000 = £40,000. The band is not exhausted at £250,000."
+    "A": "Option A is the right shape with the wrong rates. It charges a flat 5 per cent on the first £250,000 (£12,500) and 7 per cent on the remaining £350,000 (£24,500), giving £12,500 + £24,500 = £37,000. The rates are not flat: the first £125,000 carries 5 per cent (£6,250), the next £125,000 carries 7 per cent (£8,750) and the £350,000 above £250,000 carries 10 per cent (£35,000), so the total is £6,250 + £8,750 + £35,000 = £50,000.",
+    "B": "Option B takes the rates from the middle of the table and puts them one band too low. On its own working the first £125,000 at 10 per cent is £12,500, the next £125,000 at 15 per cent is £18,750 and the last £350,000 at 17 per cent is £59,500, which totals £90,750 and is not a correct figure either. The table starts at 5 and 7 per cent, and 15 and 17 per cent bite only above £925,000 and £1,500,000, so the correct total is £6,250 + £8,750 + £35,000 = £50,000.",
+    "C": "Option C taxes three slices of £125,000, £125,000 and £350,000 but applies 5 per cent to all of them: £6,250 + £6,250 + £17,500 = £30,000. Only the first slice carries 5 per cent; the second carries 7 per cent (£8,750) and the third carries 10 per cent (£35,000), so the correct total is £6,250 + £8,750 + £35,000 = £50,000.",
+    "E": "Option E applies the correct first two rates and then treats the slice above £250,000 as outside any band: £6,250 + £8,750 + nothing = £15,000. The 10 per cent band runs from £250,000 up to £925,000, so the whole £350,000 above £250,000 is charged at 10 per cent, which is £35,000, and the total is £6,250 + £8,750 + £35,000 = £50,000."
   },
   "authorities": [
     {
@@ -46,7 +46,7 @@
     },
     {
       "type": "guidance",
-      "cite": "HMRC, Higher rates of Stamp Duty Land Tax (rates from 1 April 2025 of 5%, 7%, 10%, 15% and 17%; the higher rates apply where the buyer owns more than one dwelling worth £40,000 or more; a current home still owned at the end of the day of purchase is counted)",
+      "cite": "HMRC, Higher rates of Stamp Duty Land Tax (rates from 1 April 2025 of 5%, 7%, 10%, 15% and 17%; higher rates apply where the buyer owns more than one dwelling worth £40,000 or more; a current home still owned at the end of the day of purchase is counted)",
       "url": "https://www.gov.uk/guidance/stamp-duty-land-tax-buying-an-additional-residential-property"
     },
     {

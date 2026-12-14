@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0020",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "property-ethics-and-aml"
+  ],
+  "stem": "A firm acted for a husband and wife on the purchase of a flat in Manchester. On completion the firm gave the seller's solicitors a written undertaking to redeem the existing charge on the title within fourteen days of completion. The redemption requested was later rejected by the chargee, and the undertaking remains unfulfilled. The wife has since asked the firm to act for her alone in a claim against her husband to set aside the transfer of his share to her and to have the flat sold, alleging that he misled her about the amount of the mortgage. The firm holds confidential information from the previous joint purchase which is material to that claim. The husband has not consented to the firm acting. What is the most appropriate course for the firm?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Act for the wife, since she is a former client and the husband has no continuing relationship with the firm."
+    },
+    {
+      "key": "B",
+      "text": "Decline the claim because paragraph 6.5 bars acting unless consent is obtained or effective measures eliminate any real risk of disclosure, and ensure the redemption undertaking is performed or its breach reported."
+    },
+    {
+      "key": "C",
+      "text": "Act for the wife if an internal information barrier is put in place around the fee earners who acted on the purchase."
+    },
+    {
+      "key": "D",
+      "text": "Decline the claim and tell the wife nothing further, because the undertaking and the claim are separate matters."
+    },
+    {
+      "key": "E",
+      "text": "Act for the wife and tell her that the undertaking can be left outstanding until the claim is concluded."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Two duties run together here. Paragraph 1.3 of the SRA Code of Conduct for Solicitors requires you to perform all undertakings given by you, within the agreed timescale or otherwise within a reasonable amount of time; the fourteen-day period has passed and performance is still owed, whether or not the other side can sue on it, and if it cannot now be performed promptly it must be reported. Paragraph 6.5 then bars acting for a client whose interest is adverse to a current or former client for whom the firm holds confidential information material to the matter, unless effective measures have been taken which result in there being no real risk of disclosure, or that client has given informed consent in writing. The wife's claim is adverse to the husband, a former client, and the firm holds material confidential information; the husband has not consented, and the information comes from the same small transaction, so no measures can remove the real risk. The firm must therefore decline. Option C fails because a screen does not cure a risk arising from the same matter, and option A ignores paragraph 6.5's reference to former clients.",
+  "whyWrong": {
+    "A": "Paragraph 6.5 expressly covers a current or former client, so the husband's status as a former client does not remove the bar. Acting with no consent and no effective measures would breach it.",
+    "C": "A screen is one form of effective measure, but it must remove any real risk of disclosure. The wife's claim challenges a purchase on which the firm acted for both spouses, so the material confidential information is inherent in the same matter and a barrier between fee earners cannot eliminate the risk.",
+    "D": "A refusal on the conflict ground is right, but a solicitor must not leave an unperformed undertaking in place: paragraph 1.3 requires performance within the agreed timescale, and where performance is not possible the client must be told and the position reported.",
+    "E": "An undertaking is given to the recipient, not held over for the client's convenience. Paragraph 1.3 requires performance within the fourteen days agreed, and telling the client the undertaking can wait condones a breach."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, para 1.3 (you perform all undertakings given by you within the agreed timescale or a reasonable time) and para 6.5 (no acting where a current or former client's confidential information is material and there is a real risk of disclosure, absent effective measures or written informed consent), current version in effect from 11 April 2025",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Standards and Regulations Glossary, definition of undertaking (a statement, given orally or in writing, whether or not it includes the word undertake or undertaking, to someone who reasonably places reliance on it, that you will do something or refrain from doing something)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Property Law and Practice - ethics, undertakings and conflicts in conveyancing: performance of an undertaking on completion (SRA Code para 1.3) and the bar on acting against a former client whose confidential information the firm holds (SRA Code para 6.5)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-68",
+  "createdAt": "2026-12-13T10:00:00.000Z"
+}
