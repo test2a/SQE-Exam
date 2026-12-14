@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0013",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "interim-applications"
+  ],
+  "stem": "Your client runs a distribution business and holds an exclusive licence to sell a manufacturer's products in the Midlands. It has paid the quarterly licence fee in full. The manufacturer now says it will supply those products in the Midlands to a rival wholesaler instead, starting next week, and refuses to withdraw that instruction. Your client has already issued a Part 7 claim for breach of the licence and seeks an interim injunction to stop the supply. On the evidence the licence is properly arguable, damages would not give your client back the retail contracts it would lose, and the rival could be compensated in money if it later turns out the injunction should never have been granted. There is no question of the claimant being unable to pay. What is the best advice on how the court will approach the application?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The court will grant the injunction as of right once satisfied that the licence exists, because a licensee is presumed to be entitled to be free of competing supply."
+    },
+    {
+      "key": "B",
+      "text": "The court will weigh who has the stronger case on the papers and will grant the injunction only where it concludes that the client would probably succeed at trial."
+    },
+    {
+      "key": "C",
+      "text": "The court will refuse the injunction because the claim is for breach of contract, and an interim injunction can never be granted to restrain a breach of contract."
+    },
+    {
+      "key": "D",
+      "text": "The court will ask whether the claim has a real prospect of success, then whether damages are an adequate remedy for each side, and require the client's damages undertaking."
+    },
+    {
+      "key": "E",
+      "text": "The court will compare only the rival's loss against the client's lost profits, and will require no undertaking from the client, since that is ordered only in freezing cases."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "The court's power to grant an interim injunction is CPR r 25.1(1)(a) and the application must be supported by evidence under r 25.3(1). The approach is the one laid down in American Cyanamid Co v Ethicon Ltd [1975] AC 396: whether the claim discloses a real prospect of succeeding in a claim for a permanent injunction at trial (p 408A-B), then whether damages would be an adequate remedy for each side if the injunction were granted or refused, and only where neither side can be compensated in money does the court go on to the balance of convenience and the preservation of the status quo. The gateway is not a forecast of the trial result. In Isabel Dos Santos v Unitel S.A. [2024] EWCA Civ 1109, Popplewell LJ said at [124] that the American Cyanamid merits test bears the same meaning as on summary judgment, namely whether the claim has a real prospect of success. Where an injunction is granted, r 25.9(3)(a) requires the order, unless the court orders otherwise, to contain the applicant's undertaking to pay damages the respondent sustains; that undertaking is the cross-undertaking in damages, and r 25.9(5) requires the court to consider extending it to third parties. On these facts the client's lost retail contracts are not compensable in money while the rival's losses are, and the client can pay, so an injunction is likely once the undertaking is offered. Option B is the closest distractor: it invites the court to predict the trial outcome, which is what the interim stage exists to avoid.",
+  "whyWrong": {
+    "A": "There is no injunction as of right; the remedy is discretionary under CPR r 25.1(1)(a) and is governed by the American Cyanamid guidance on the adequacy of damages and the balance of convenience, so establishing the licence is only the gateway.",
+    "B": "The court does not decide who would probably win at an interim hearing; the merits test is whether the claim discloses a real prospect of succeeding in a claim for a permanent injunction at trial, as American Cyanamid at p 408A-B and Isabel Dos Santos at [124] confirm.",
+    "C": "There is no rule barring an interim injunction to restrain a breach of contract; CPR r 25.1(1)(a) confers the power generally, and the American Cyanamid test applies to applications generally subject to any special rule for a particular cause of action.",
+    "E": "The court does not confine itself to comparing the rival's loss with the client's lost profits, and r 25.9(3)(a) requires the damages undertaking unless the court orders otherwise, in other injunctions as well as freezing cases; r 25.9(5) adds the third-party undertaking."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "CPR r 25.1(1)(a) (interim remedies include an interim injunction)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 25.3(1) (an application for an interim remedy must be supported by evidence unless the court directs otherwise)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 25.9(3)(a) and r 25.9(5) (interim injunction order must contain the applicant's undertaking to pay damages, and the court must consider an undertaking to third parties)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+    },
+    {
+      "type": "case",
+      "cite": "American Cyanamid Co v Ethicon Ltd [1975] AC 396 (real prospect of succeeding at trial, p 408A-B); as quoted in Isabel Dos Santos v Unitel S.A. [2024] EWCA Civ 1109 at [124]",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1109"
+    },
+    {
+      "type": "case",
+      "cite": "Isabel Dos Santos v Unitel S.A. [2024] EWCA Civ 1109, Popplewell LJ at [124] (the American Cyanamid 'serious issue to be tried' gateway bears the same meaning as the real prospect of success on summary judgment)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1109"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Dispute Resolution - interim applications, injunctions and security for costs: the interim injunction application under CPR Part 25, the American Cyanamid guidelines and the cross-undertaking in damages",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-70",
+  "createdAt": "2026-12-14T07:22:00.000Z"
+}

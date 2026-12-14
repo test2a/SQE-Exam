@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0019",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "stamp-duty-land-tax"
+  ],
+  "stem": "A buyer who is resident in the United Kingdom and has never owned residential property is buying a freehold house in Bristol for £600,000. Contracts were exchanged in October 2025 and completion is due on 20 January 2027. The buyer intends to live in the house, but she also owns a one-bedroom buy-to-let flat in Leeds which she is keeping and which is worth far more than £40,000. She is not buying with anyone else and has no interest in any trust. Her lender has asked the firm to confirm the stamp duty land tax that will fall to be paid for this transaction. What is the stamp duty land tax payable on the house, applying the rates that apply to the transaction on its effective date?",
+  "options": [
+    {
+      "key": "A",
+      "text": "£20,000, being 5 per cent on the first £125,000 and 7 per cent on the remaining £475,000."
+    },
+    {
+      "key": "B",
+      "text": "£17,500, being the standard residential rates with relief for first-time buyers."
+    },
+    {
+      "key": "C",
+      "text": "£27,500, being 5 per cent on the whole of the £600,000 consideration."
+    },
+    {
+      "key": "D",
+      "text": "£40,000, being 5 per cent on the first £125,000, 7 per cent on the next £125,000, 10 per cent on the next £350,000 and 15 per cent on the rest."
+    },
+    {
+      "key": "E",
+      "text": "£36,250, being 5 per cent on the first £125,000, 7 per cent on the next £125,000, 10 per cent on the next £350,000 and nothing above that."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "The surcharge turns on what the buyer owns at the end of the effective date, not on what she intends to do with the house. Section 55(1B) of the Finance Act 2003, read with Schedule 4ZA, charges the higher rates where the buyer will own another dwelling worth £40,000 or more on completion, and HMRC's guidance confirms that a home still owned on that day is counted. She keeps the Leeds flat, so the higher rates apply to the whole £600,000 and first-time buyer relief cannot stand with them. The rates for an effective date on or after 1 April 2025 are those substituted by section 51 of the Finance Act 2025: 5 per cent, 7 per cent, 10 per cent, 15 per cent and 17 per cent, charged only on the slice of consideration falling within each band. On £600,000: 5 per cent on the first £125,000 is £6,250; 7 per cent on the next £125,000 (above £125,000 up to £250,000) is £8,750; 10 per cent on the next £350,000 (above £250,000 up to £600,000) is £35,000. The total is £6,250 + £8,750 + £35,000 = £40,000, which is option D. The closest distractor is E, which applies the right three rates to the right three slices and is wrong only because it omits the last £350,000 of the third band.",
+  "whyWrong": {
+    "A": "Option A reaches £20,000 by charging 5 per cent on the first £125,000 (£6,250) and 7 per cent on the whole remaining £475,000 (£33,250). Seven per cent stops at £250,000. The slice above £250,000 is charged at 10 per cent, so £6,250 + £8,750 + £35,000 = £40,000, not £6,250 + £33,250 = £20,000.",
+    "B": "First-time buyer relief is unavailable because this buyer has never been a first-time buyer only if she has never owned a dwelling, and she owns the Leeds flat, so relief is denied and the higher rates apply. The standard rates refused here would themselves produce 0 per cent on the first £125,000, 2 per cent on the next £125,000 (£2,500) and 5 per cent on the remaining £350,000 (£17,500), a total of £20,000, so £17,500 is not even the standard-rate answer and is wrong twice over.",
+    "C": "Option C reaches £27,500 by applying one flat 5 per cent to the entire £600,000. Stamp duty land tax is charged on slices, not on the whole: 5 per cent on the first £125,000 (£6,250), 7 per cent on the next £125,000 (£8,750) and 10 per cent on the next £350,000 (£35,000), giving £40,000, not £27,500.",
+    "E": "Option E is the arithmetically right rates on the right three slices but stops the third band at £250,000 instead of £925,000, so it taxes only 0 pounds of the slice above £250,000: £6,250 + £8,750 + £0 = £15,000 is not £36,250 either, and on the correct slices the third band holds £350,000 at 10 per cent (£35,000), so the total is £6,250 + £8,750 + £35,000 = £40,000. The band is not exhausted at £250,000."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Finance Act 2025, s 51 (increased rates for additional dwellings: Table A substituted in Sch 4ZA to FA 2003, being 5%, 7%, 10%, 15% and 17%, with effect for land transactions whose effective date falls on or after 1 April 2025)",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/8/section/51"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, Higher rates of Stamp Duty Land Tax (rates from 1 April 2025 of 5%, 7%, 10%, 15% and 17%; the higher rates apply where the buyer owns more than one dwelling worth £40,000 or more; a current home still owned at the end of the day of purchase is counted)",
+      "url": "https://www.gov.uk/guidance/stamp-duty-land-tax-buying-an-additional-residential-property"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Stamp Duty Land Tax: Residential property rates (rates for a single property, and first-time buyers' relief available only where the buyer and any co-buyer are first-time buyers)",
+      "url": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Property Law and Practice - stamp duty land tax: residential rates, the band-by-band calculation and the higher rates for additional dwellings as at the completion date",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-68",
+  "createdAt": "2026-12-13T10:00:00.000Z"
+}

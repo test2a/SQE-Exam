@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-legal-system-0011",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "legal-system",
   "topics": [
@@ -11,7 +11,7 @@
   "options": [
     {
       "key": "A",
-      "text": "Leave and representation, because universal credit means she need not show either qualifying financial resources or merits and is assessed on the interests of justice alone."
+      "text": "Leave and representation, because there is no determination of her financial resources for representation in a care case, and seventy per cent prospects are good under the merits test."
     },
     {
       "key": "B",
@@ -31,13 +31,12 @@
     }
   ],
   "answer": "C",
-  "reasoning": "Civil legal aid has four layers. First, the matter must be within the descriptions in Part 1 of Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012: paragraph 1 covers civil legal services about orders under Part 4 of the Children Act 1989 for care and supervision, which includes the application to remove the child. Because it is within Part 1, section 9 does not require an exceptional case determination. Second, the applicability of the financial test is fixed by section 21 and, by section 11(1)(a), the Director must apply the Civil Legal Aid (Financial Resources and Payment for Services) Regulations 2013, so some means test always applies. Third, section 11(1)(b) requires the Director to apply the merits criteria in the Civil Legal Aid (Merits Criteria) Regulations 2013. Regulation 5(1)(b) classifies prospects of sixty per cent or more, but under eighty per cent, as good, and regulation 43 makes very good, good or moderate prospects sufficient for full representation. At seventy per cent the case is good and so clears the merits test. The financial position is not yet evidenced, but the question asks about merits and funding. She therefore gets representation for the final hearing."
-  ,
+  "reasoning": "Civil legal aid has layers, and two of them are answered by the statute rather than by the facts about money. First, the matter must fall within Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012. Care and supervision proceedings are within paragraph 1(1)(b) of Part 1, so no exceptional case determination under section 9 is needed. Second, the financial test does not apply to every kind of civil legal services. Regulation 5(1)(c) of the Civil Legal Aid (Financial Resources and Payment for Services) Regulations 2013 provides that legal representation in a special Children Act 1989 case is available without a determination of the individual financial resources, and the definition covers representation to the extent that the matter relates to section 31 of the Children Act 1989 where the individual is the child parent or other person with parental responsibility. Her universal credit and absence of savings are therefore irrelevant to representation in the care proceedings. Third, section 11(1)(b) still requires the merits criteria in the Civil Legal Aid (Merits Criteria) Regulations 2013. Regulation 5(1)(b) treats prospects of sixty per cent or more but under eighty per cent as good, and regulation 43 makes good prospects sufficient for full representation, so at seventy per cent the merits test is met. Leave and representation follow from the merits assessment, not from her means.",
   "whyWrong": {
-    "A": "Universal credit passports a person through the financial test, but it does not remove the merits test. Section 11(1)(b) still requires the Director to apply the criteria, and the interests of justice test applies to criminal proceedings and to advice in custody, not to civil legal aid of this kind.",
-    "B": "The gross income test in regulation 7 of the Civil Legal Aid (Financial Resources and Payment for Services) Regulations 2013 is a cap that disqualifies a high earner; it does not make a case eligible. Regulation 8 requires disposable income not exceeding £733 a month and disposable capital not exceeding £8,000, and regulation 43 requires very good, good or moderate prospects, so this option states neither test correctly.",
-    "D": "The order of events is wrong, and it misreads the means test. Disposable capital is a ceiling on eligibility, not a fund that must first be spent, and she has none. The missing figures are a gap in the evidence to be supplied, not a reason to refuse a case that passes the means and merits criteria.",
-    "E": "Care and supervision proceedings are expressly within the funded services. Paragraph 1 of Part 1 of Schedule 1 includes civil legal services about orders under Part 4 of the Children Act 1989, and the advocacy is within Part 3, so removal proceedings are not excluded."
+    "A": "This treats universal credit as passporting the application and confuses the two merits standards. Regulation 5(1)(c) means no financial determination is made for representation in this case, so universal credit neither passports nor excludes her, and the merits test under regulation 43 asks for good prospects, meaning sixty per cent or more, not a general view of the interests of justice.",
+    "B": "This assumes a financial determination is made and states the merits threshold wrongly. Regulation 5(1)(c) requires no determination of her financial resources for representation in this case, so no income limit is applied to her at all, and the merits test asks for good prospects, meaning sixty per cent or more, rather than the absence of poor or marginal prospects.",
+    "D": "There is no requirement to exhaust disposable capital, and no capital determination is made for representation in this case. Disposable capital operates as a ceiling on eligibility where a determination is required, not as a fund to be spent first.",
+    "E": "Care and supervision proceedings are expressly inside the funded descriptions. Paragraph 1(1)(b) of Part 1 of Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012 covers care and supervision matters, and advocacy in them is provided for in Part 3, so an application to remove a child is not in the excluded category."
   },
   "authorities": [
     {

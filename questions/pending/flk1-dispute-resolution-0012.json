@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0012",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "defending-and-default-judgment"
+  ],
+  "stem": "Your firm acts for a limited company which is the defendant to a claim for a specified sum of money, begun in the County Court. The claim form says that particulars of claim are to follow, and the particulars were served on the company on 4 November 2026. Instructions from the client arrive only on 25 November 2026; they show that the company means to defend the whole claim on the basis that the invoiced goods were never delivered to its premises. The claimant's solicitors confirm that they have not filed anything at court, and no acknowledgment of service has yet been filed. Today is 30 November 2026. The client wants to know whether anything can still be filed to protect its position. What is the best advice on the company's position and on what can now be filed?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Nothing further can be filed now that the 14 days have passed, and the claimant may enter judgment for the sum claimed."
+    },
+    {
+      "key": "B",
+      "text": "The acknowledgment period has gone and a defence is now overdue, but a defence may still be filed unless and until the claimant enters judgment."
+    },
+    {
+      "key": "C",
+      "text": "The time for responding runs for 28 days from service of the particulars of claim in every defended money claim, so the company has two more days to file."
+    },
+    {
+      "key": "D",
+      "text": "The acknowledgment period is 21 days, so the company is already in default and the claimant may enter judgment without filing any request or application."
+    },
+    {
+      "key": "E",
+      "text": "No acknowledgment of service is needed in a money claim, because a defendant defends simply by filing a defence within 28 days."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "By CPR r 10.3(1)(a), where the defendant is served with a claim form stating that particulars of claim are to follow, the period for filing an acknowledgment of service is 14 days after service of the particulars. The period for filing a defence is governed by r 15.4: it is 14 days after service of the particulars, or 28 days if the defendant files an acknowledgment of service under Part 10. The two periods differ, and the longer one depends on something the defendant must actually do. The particulars were served on 4 November 2026, so both the acknowledgment and the defence were due by 18 November 2026. Filing an acknowledgment today does not revive the expired 14 days in r 10.3, and r 10.6(1) allows an acknowledgment to be amended or withdrawn only with the court's permission, so a late acknowledgment is not the route back. What the company has lost by not acknowledging is the two-week extension of the defence period, and that is what the rule tells it. The claim is not yet undefended: r 15.3 provides that the claimant may obtain default judgment only if the defendant fails to file a defence, and a defence not yet due and not yet filed is not such a failure. A defence filed today therefore prevents judgment in default. Option A is the closest distractor because it states the rule that would apply once a defence were missed, but on these facts the condition in r 15.3 has not yet been met.",
+  "whyWrong": {
+    "A": "Once a defence has not been filed and its period has expired the claimant may enter judgment in default on a specified money claim by filing a request under r 12.4(1)(a), but r 15.3 makes that right depend on a failure to file a defence, which has not yet occurred.",
+    "C": "Twenty-eight days is the period for a defence only where an acknowledgment of service has been filed (r 15.4(1)(b)); the general period is 14 days after service of the particulars under r 15.4(1)(a), which expired on 18 November 2026.",
+    "D": "The period for filing an acknowledgment of service is 14 days, not 21 (r 10.3(1)), and a default judgment on a claim for a specified amount of money is obtained by filing a request in a practice form under r 12.4(1)(a), not entered automatically by the court.",
+    "E": "An acknowledgment of service is required where the defendant cannot file a defence within the r 15.4 period or wishes to dispute jurisdiction (r 10.1(3)), and it is the step that extends the defence period from 14 to 28 days under r 15.4(1)(b); the 28-day period does not apply automatically."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "CPR r 10.3(1)(a) (period for filing an acknowledgment of service: 14 days after service of the particulars of claim where the claim form states that particulars are to follow)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part10"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 10.2 (consequence of not filing an acknowledgment of service: claimant may obtain default judgment if Part 12 allows)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part10"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 10.6(1) (amendment or withdrawal of an acknowledgment of service only with the permission of the court)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part10"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR r 15.3, r 15.4(1) (period for filing a defence: 14 days after service of the particulars, or 28 days if an acknowledgment of service is filed)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part15"
+    },
+    {
+      "type": "regulation",
+      "cite": "CPR rr 12.1, 12.3(1), 12.4(1)(a) (meaning of default judgment; conditions to be satisfied; request for judgment on a specified money claim)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part12"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Dispute Resolution - defending claims, acknowledgments of service and default judgment: the periods in CPR rr 10.3 and 15.4 and the conditions for default judgment under CPR Part 12",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-70",
+  "createdAt": "2026-12-14T07:20:00.000Z"
+}
