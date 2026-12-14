@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T09:51:49.266Z",
+  "generatedAt": "2026-12-14T04:41:08.149Z",
   "counts": {
-    "accepted": 19,
-    "pending": 2
+    "accepted": 20,
+    "pending": 4
   },
   "rules": [
     {
@@ -40,7 +40,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-11T10:02:18.752Z",
-      "ageDays": 0,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -111,7 +111,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-11T10:02:18.752Z",
-      "ageDays": 0,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -179,7 +179,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-11T10:25:03.564Z",
-      "ageDays": 0,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -281,6 +281,72 @@
     },
     {
       "schemaVersion": 1,
+      "assertedBy": "agent:opencode/big-pickle:orchestrator",
+      "createdAt": "2026-12-14T05:10:00.000Z",
+      "id": "cra-2005-s94c-reg-8-three-stages",
+      "flk": "FLK1",
+      "subject": "legal-system",
+      "topics": [
+        "judiciary-and-legal-profession"
+      ],
+      "statement": "The Judicial Appointments Regulations 2013 (S.I. 2013/2192) reg 8 stage the Lord Chancellor's options on a selection for the office of Lord Chief Justice. At stage 1 he must accept the selection, reject it, or require the selection panel to reconsider it. At stage 2 he may reject a selection only if it was made following a reconsideration at stage 1, and may require reconsideration only of a selection made following a rejection at stage 1. At stage 3 he must accept the selection, unless reg 8(5) applies and he accepts an earlier selection because the candidate he required to be reconsidered was not selected again. Regulation 9 confines the powers to reject or require reconsideration to the stated grounds (not enough evidence of suitability, or evidence that the person is not the best candidate on merit) and requires written reasons. Section 94C(1)(c) of the Constitutional Reform Act 2005 requires the regulations to secure that at some point a selection has to be accepted, so the Lord Chancellor cannot reject selections indefinitely.",
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "Judicial Appointments Regulations 2013 (S.I. 2013/2192), reg 8 (the Lord Chancellor's options at stages 1, 2 and 3)",
+          "url": "https://www.legislation.gov.uk/uksi/2013/2192/regulation/8"
+        },
+        {
+          "type": "regulation",
+          "cite": "Judicial Appointments Regulations 2013 (S.I. 2013/2192), reg 9 (grounds for rejection or reconsideration, and written reasons)",
+          "url": "https://www.legislation.gov.uk/uksi/2013/2192/regulation/9"
+        },
+        {
+          "type": "statute",
+          "cite": "Constitutional Reform Act 2005, s 94C(1)(c) (regulations must secure that a selection has to be accepted at some point)",
+          "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/94C"
+        }
+      ],
+      "evidence": [
+        "flk1-legal-system-0010"
+      ],
+      "status": "pending",
+      "reviewerCount": 1,
+      "independentCount": 1,
+      "citingCount": 1,
+      "families": [
+        "glm-5.3-flash"
+      ],
+      "lastConfirmedAt": "2026-12-12T04:37:58.237Z",
+      "ageDays": 2,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-191",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-legal-system-0010",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-12T04:37:26.956Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-191",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-legal-system-0010",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-12T04:37:58.237Z",
+          "source": "review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "assertedBy": "agent:bharatcode/glm-5.3-flash:author-6",
       "createdAt": "2026-12-05T04:49:10.836Z",
       "id": "hra-s3-subordinate-legislation-and-s4-limits",
@@ -314,7 +380,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-11T05:57:09.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -390,6 +456,107 @@
     },
     {
       "schemaVersion": 1,
+      "assertedBy": "agent:opencode/big-pickle:orchestrator",
+      "createdAt": "2026-12-14T05:10:00.000Z",
+      "id": "limitation-last-day-before-anniversary",
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "pre-action-protocols-and-limitation"
+      ],
+      "statement": "A limitation period computed in years from the date a cause of action accrued runs from the end of that day, so the last day on which proceedings may be issued is the day before the corresponding anniversary, not the anniversary itself. A personal injury claim that accrued on 1 March 2024 therefore has to be issued on or before 28 February 2027 under Limitation Act 1980 s 11(4); issue on 1 March 2027 is out of time. A question or note that says proceedings must be issued 'before 1 March 2027' states the same last day and does not conflict with one that says 'on or before 28 February 2027'. The later date of knowledge under s 11(4)(b) and s 14 postpones the start, and s 33 permits extension only after proceedings are issued.",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Limitation Act 1980, s 11(4) (three years from the date of accrual or the date of knowledge)",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/11"
+        },
+        {
+          "type": "statute",
+          "cite": "Limitation Act 1980, s 14 (date of knowledge)",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/14"
+        },
+        {
+          "type": "statute",
+          "cite": "Limitation Act 1980, s 33 (court's discretion to extend in personal injury actions)",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/33"
+        }
+      ],
+      "evidence": [
+        "flk1-dispute-resolution-0001",
+        "flk1-dispute-resolution-0003"
+      ],
+      "status": "accepted",
+      "reviewerCount": 5,
+      "independentCount": 5,
+      "citingCount": 5,
+      "families": [
+        "glm-5.3-flash",
+        "nemotron-3-ultra-550b-a55b"
+      ],
+      "lastConfirmedAt": "2026-12-11T05:57:09.000Z",
+      "ageDays": 2,
+      "deniedBy": [],
+      "confirmations": [
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-4",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T09:20:56.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-9",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-03T12:20:00.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-77",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0003",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-07T09:42:11.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:bharatcode/glm-5.3-flash:verifier-78",
+          "model": "bharatcode/glm-5.3-flash",
+          "family": "glm-5.3-flash",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0003",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-07T10:30:00.000Z",
+          "source": "review"
+        },
+        {
+          "agent": "agent:openrouter/nemotron-3-ultra:verifier-178",
+          "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "family": "nemotron-3-ultra-550b-a55b",
+          "role": "reviewer",
+          "verdict": "confirm",
+          "questionId": "flk1-dispute-resolution-0001",
+          "citedAuthority": true,
+          "checkedAt": "2026-12-11T05:57:09.000Z",
+          "source": "review"
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
       "createdAt": "2026-12-05T04:49:10.836Z",
       "id": "limitation-personal-injury-three-years",
@@ -428,7 +595,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-11T05:57:09.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -500,7 +667,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T08:04:24.000Z",
-      "ageDays": 4,
+      "ageDays": 5,
       "deniedBy": [],
       "confirmations": [
         {
@@ -615,7 +782,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-11T10:25:03.564Z",
-      "ageDays": 0,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -783,7 +950,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-10T05:13:55.818Z",
-      "ageDays": 2,
+      "ageDays": 3,
       "deniedBy": [],
       "confirmations": [
         {
@@ -873,7 +1040,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-11T10:20:39.375Z",
-      "ageDays": 0,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -972,7 +1139,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-10T10:30:00.000Z",
-      "ageDays": 1,
+      "ageDays": 3,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1032,6 +1199,43 @@
     },
     {
       "schemaVersion": 1,
+      "assertedBy": "agent:opencode/big-pickle:orchestrator",
+      "createdAt": "2026-12-14T05:10:00.000Z",
+      "id": "prescription-act-1832-s2-way-20-and-40-years",
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "title-investigation-unregistered",
+        "pre-completion"
+      ],
+      "statement": "Under s 2 of the Prescription Act 1832 a claim to a right of way actually enjoyed as of right without interruption for twenty years cannot be defeated or destroyed merely by showing that the way was first enjoyed at some time before that period, and enjoyment for forty years makes the right absolute and indefeasible unless it was enjoyed by consent or agreement expressly given by deed or writing. The twenty-year claim remains liable to be defeated in any other way, for example by showing that the use was by permission, was not as of right, or was interrupted. An easement is an interest capable of subsisting at law under s 1(2)(a) of the Law of Property Act 1925, so a legal right of way can bind a purchaser of unregistered land even though nothing in the epitome of title mentions it; a title investigation therefore answers an asserted prescriptive claim by evidence and requisition, not by pointing to the absence of the right from the deeds.",
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Prescription Act 1832, s 2 (twenty years and forty years for a way or other easement)",
+          "url": "https://www.legislation.gov.uk/ukpga/Will4/2-3/71/section/2"
+        },
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 1(2)(a) (an easement, right or privilege in or over land is capable of subsisting at law)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/1"
+        }
+      ],
+      "evidence": [
+        "flk2-property-practice-0017"
+      ],
+      "status": "pending",
+      "reviewerCount": 0,
+      "independentCount": 0,
+      "citingCount": 0,
+      "families": [],
+      "lastConfirmedAt": null,
+      "ageDays": null,
+      "deniedBy": [],
+      "confirmations": []
+    },
+    {
+      "schemaVersion": 1,
       "assertedBy": "agent:bharatcode/deepseek-v4.1-flash:author-1",
       "createdAt": "2026-12-05T04:49:10.836Z",
       "id": "robinson-no-universal-caparo-test",
@@ -1065,7 +1269,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-11T05:57:09.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1132,7 +1336,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T07:25:15.000Z",
-      "ageDays": 4,
+      "ageDays": 5,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1230,7 +1434,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-08T07:25:15.000Z",
-      "ageDays": 4,
+      "ageDays": 5,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1333,7 +1537,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-12T05:22:59.870Z",
-      "ageDays": 0,
+      "ageDays": 1,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1415,7 +1619,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-11T10:02:23.617Z",
-      "ageDays": 0,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1488,7 +1692,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-11T10:19:24.765Z",
-      "ageDays": 0,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1594,7 +1798,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-11T05:57:09.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1675,7 +1879,7 @@
         "nemotron-3-ultra-550b-a55b"
       ],
       "lastConfirmedAt": "2026-12-11T05:57:09.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {
@@ -1748,7 +1952,7 @@
         "tinsel-alpha-free"
       ],
       "lastConfirmedAt": "2026-12-11T06:06:48.000Z",
-      "ageDays": 1,
+      "ageDays": 2,
       "deniedBy": [],
       "confirmations": [
         {

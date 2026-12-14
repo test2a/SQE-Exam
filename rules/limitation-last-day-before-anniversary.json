@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "assertedBy": "agent:opencode/big-pickle:orchestrator",
+  "createdAt": "2026-12-14T05:10:00.000Z",
+  "id": "limitation-last-day-before-anniversary",
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "pre-action-protocols-and-limitation"
+  ],
+  "statement": "A limitation period computed in years from the date a cause of action accrued runs from the end of that day, so the last day on which proceedings may be issued is the day before the corresponding anniversary, not the anniversary itself. A personal injury claim that accrued on 1 March 2024 therefore has to be issued on or before 28 February 2027 under Limitation Act 1980 s 11(4); issue on 1 March 2027 is out of time. A question or note that says proceedings must be issued 'before 1 March 2027' states the same last day and does not conflict with one that says 'on or before 28 February 2027'. The later date of knowledge under s 11(4)(b) and s 14 postpones the start, and s 33 permits extension only after proceedings are issued.",
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 11(4) (three years from the date of accrual or the date of knowledge)",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/11"
+    },
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 14 (date of knowledge)",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/14"
+    },
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 33 (court's discretion to extend in personal injury actions)",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/33"
+    }
+  ],
+  "evidence": [
+    "flk1-dispute-resolution-0001",
+    "flk1-dispute-resolution-0003"
+  ]
+}
