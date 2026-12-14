@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0011",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-197",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Rule 8.1(c) SRA Accounts Rules 2019 requires a cash book showing running total of all transactions through client accounts. Loose deposit slips in a box fail this. Option A wrong: 8.1 requires three records, balances list is only 8.1(b). Option B wrong: records must be contemporaneous per 8.1, reconciliation every 5 weeks per 8.3. Option C wrong: separate bank accounts per client not required; ledgers suffice per 4.1 and 8.1(a). Option E wrong: 8.1(a) expressly requires client name AND matter description. All distractors wrong for distinct reasons; answer D correct.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-14T04:30:30.996Z"
+}

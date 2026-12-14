@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:46:57.419Z",
+  "generatedAt": "2026-12-14T04:32:38.057Z",
   "questions": [
     {
       "id": "flk1-business-law-and-practice-0001",
@@ -686,6 +686,186 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-business-law-and-practice-0024",
+      "verified": false,
+      "stem": "A private company limited by shares was incorporated in 2019 with a bespoke set of articles. Those articles neither grant the directors any authority to allot shares nor prohibit them from doing so. The company has only one class of shares, all ordinary. Its shareholders are the two founders and a seed investor. The company now wishes to issue 50,000 new ordinary shares to a new investor introduced by one founder. No shareholder resolution has yet been passed. An existing shareholder holds a side letter with the seed investor promising a right of first refusal over any new shares. The board asks whether it can simply proceed with the allotment at a board meeting. Which statement best describes the directors' position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The directors may allot the shares without further authority, but must then file a confirmation statement within 14 days of the allotment."
+        },
+        {
+          "key": "B",
+          "text": "The directors may allot the shares without authority from the shareholders under section 550 of the Companies Act 2006."
+        },
+        {
+          "key": "C",
+          "text": "The directors may not allot until the articles are amended by special resolution, after which no further shareholder step is required."
+        },
+        {
+          "key": "D",
+          "text": "The directors need authorisation by ordinary resolution, and the allotment must also be preceded by an offer to the existing holders."
+        },
+        {
+          "key": "E",
+          "text": "The directors need authorisation by ordinary resolution, which may be given for up to ten years at a time and removes any pre-emption."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 550 of the Companies Act 2006 provides that where a private company has only one class of shares, the directors may allot shares of that class except to the extent that they are prohibited from doing so by the articles. The company has one class, all ordinary, and the bespoke articles neither authorise nor prohibit allotments, so the section applies of its own force and there is no need for a section 551 authorisation by the members. Section 561 pre-emption does not stand in the way either: section 567(1) allows sections 561 and 562 to be excluded by provision in the articles of a private company, and section 567(3) treats an authorisation in the articles that is inconsistent with those sections as such an exclusion. Because the articles confer no pre-emption procedure at all, the exclusion operates. Once the shares are allotted, section 555 requires the return of allotment to be delivered to the registrar, which is what the confirmation statement cannot replace. The best answer is B. A is wrong because the filing duty is a return of allotment, not a confirmation statement. C is wrong because a special resolution is unnecessary. D and E correctly spot the alternative route of a section 551 authorisation but then attach a pre-emption requirement the article exclusion has removed.",
+      "whyWrong": {
+        "A": "The requirement after an allotment under section 555 of the Companies Act 2006 is to deliver a return of allotment to the registrar within one month, not to file a confirmation statement within 14 days; the confirmation statement is an annual document and does not record the allotment.",
+        "C": "An authorisation to allot may be given by ordinary resolution under section 551 of the Companies Act 2006 and need not appear in the articles at all, so there is no need for an amendment by special resolution.",
+        "D": "This correctly identifies the section 551 authorisation route but adds a pre-emption step: because the private company's articles contain no pre-emption provision, section 567(3) treats that silence as an exclusion of section 561, so no offer to existing holders is required.",
+        "E": "This correctly identifies the section 551 authorisation route but states the maximum period wrongly: section 551(3)(b) caps the authorisation at five years from the passing of the resolution, not ten years."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0025",
+      "verified": false,
+      "stem": "A private company granted a fixed charge over its factory in favour of a bank to secure a term loan drawn down on 3 March 2026. The charge was created on that date. The company went into administration on 2 December 2026. The administrator has now discovered that neither the company nor the bank delivered a statement of particulars or a certified copy of the debenture to the registrar, and no extension of time was ever ordered by the court. The bank asks what its security is now worth in the administration. Which statement best describes the position between the bank and the administrator?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The charge remains fully effective in the administration, because failure to register is an offence by the company which does not affect the security itself."
+        },
+        {
+          "key": "B",
+          "text": "The charge is void against the administrator, and the loan is extinguished because the company obtains the money back from the bank."
+        },
+        {
+          "key": "C",
+          "text": "The charge is merely ineffective until registered, and registration at any time before the administration ends restores it with the priority it would have had."
+        },
+        {
+          "key": "D",
+          "text": "The charge is void against the administrator as security for the debt, but the company's obligation to repay the money secured by it remains in place."
+        },
+        {
+          "key": "E",
+          "text": "The charge is valid against the administrator but is void only in a liquidation, because the administrator must first consider a company voluntary arrangement."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 859A of the Companies Act 2006 requires the company or any person interested in the charge to deliver a section 859D statement of particulars, with a certified copy of the instrument where the charge is created or evidenced by one, within the period allowed for delivery. By section 859A(4) and section 859E that period is 21 days beginning with the day after the date of creation. The charge was created on 3 March 2026 and nothing was delivered, so the deadline expired around 24 March 2026. Section 859H(1) then applies, and section 859H(3) makes the charge void so far as any security on the company's property is conferred by it against a liquidator, an administrator and a creditor of the company. The company entered administration on 2 December 2026, so the charge confers no security against the administrator. Section 859H(4) is decisive on the loan: subsection (3) is without prejudice to any contract or obligation for repayment, and the money secured becomes immediately payable. The bank therefore becomes an unsecured creditor for the outstanding loan but cannot enforce the fixed charge over the factory. The best answer is D. E is close because section 859H(3) lists a liquidator first, but it expressly names an administrator too.",
+      "whyWrong": {
+        "A": "Registration is not merely a criminal matter: section 859H(3) of the Companies Act 2006 makes an unregistered charge void as security against an administrator, and section 859H(4) applies the same consequence when the company enters administration, not only liquidation.",
+        "B": "Section 859H(4) preserves the contract or obligation for repayment and makes the money secured immediately payable, so the debt survives; only the security over the factory is void against the administrator.",
+        "C": "The 21-day period allowed for delivery is a fixed window beginning the day after creation, and late delivery does not revive the charge; the only route to an extension is an order under section 859F, which was never made, so registration after the administration began cannot restore priority.",
+        "E": "Section 859H(3) expressly makes a late-registered charge void against an administrator as well as a liquidator and a creditor; an administrator's duty to consider a company voluntary arrangement does not postpone that consequence."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0026",
+      "verified": false,
+      "stem": "A company manufactures garden furniture and has traded profitably for six years. In April 2026 its directors, who are also its only shareholders, learned that a major contract had been lost and that the company could not meet the redundancy costs that would follow. Both directors concluded in April 2026 that there was no reasonable prospect of avoiding insolvent liquidation. Hoping to save the business, they took no advice, continued trading for seven months, paid their own salaries in preference to trade creditors, and sold a delivery van to a connected company for about 40 per cent of its market value. The company entered insolvent administration in November 2026 and a liquidator was appointed in December 2026. The liquidator has threatened proceedings under section 214 of the Insolvency Act 1986. Which statement best describes the directors' exposure?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They may have to contribute to the company's assets, because they cannot show they took every step to minimise loss to creditors."
+        },
+        {
+          "key": "B",
+          "text": "They face no section 214 liability, because the company entered administration rather than going into insolvent liquidation."
+        },
+        {
+          "key": "C",
+          "text": "They are safe from section 214 while they acted honestly, since liability depends on fraud and not on the standard of care."
+        },
+        {
+          "key": "D",
+          "text": "They face liability only if they are disqualified as directors, because section 214 follows a disqualification order."
+        },
+        {
+          "key": "E",
+          "text": "They are safe because section 214 applies only where the company is a creditor's voluntary winding up rather than a compulsory one."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 214(2) of the Insolvency Act 1986 applies where the company has gone into insolvent liquidation and a director knew or ought to have concluded, at some time before the commencement of the winding up, that there was no reasonable prospect that the company would avoid going into insolvent liquidation or entering insolvent administration, and was a director at that time. Section 214(6A) makes the administration limb available on these facts. The standard is objective and partly subjective under section 214(4): the knowledge, skill and experience reasonably expected of a person carrying out those functions, together with what that director actually has. A defence lies under section 214(3) only if, after the condition was first satisfied, the director took every step to minimise the potential loss to creditors that he ought to have taken. The directors concluded in April 2026 that insolvent liquidation could not be avoided, then traded for seven months, preferred their own salaries and sold a van at a large undervalue. That is the opposite of minimising loss, so the liquidator's application is likely to succeed and the court may order contribution to the assets. Separately, sections 238 and 240 would let the same office-holder attack the sale of the van as a transaction at an undervalue within two years of the onset of insolvency with a connected person, but that is a distinct claim and does not answer the section 214 question. The best answer is A. B misreads section 214(2)(b), which need not be satisfied through liquidation alone.",
+      "whyWrong": {
+        "B": "Section 214(2)(b) of the Insolvency Act 1986, as extended, applies where there was no reasonable prospect that the company would avoid going into insolvent liquidation or entering insolvent administration, and section 214(6A) defines insolvent administration, so the route through administration does not defeat the claim.",
+        "C": "Section 214 does not require dishonesty. Section 214(4) applies an objective standard of the reasonably diligent director with the functions and the actual director's knowledge and skill, so honest but careless trading after the point of no return is exactly what it catches.",
+        "D": "Section 214 is a freestanding remedy on the liquidator's application, independent of the Company Directors Disqualification Act 1986; a disqualification order is neither a precondition nor a consequence of a section 214 declaration.",
+        "E": "Section 214 refers to the winding up of the company generally and draws no line between creditors' voluntary and compulsory winding up; the bases of voluntary winding up in Chapter IV of Part IV are not a precondition."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0027",
+      "verified": false,
+      "stem": "A client is an employee with a salary of 60,000 pounds for 2026/27. In the same year she receives 4,000 pounds of interest from a building society account, paid gross and with no tax stopped at source. She has no other income of any kind, makes no pension contributions and no Gift Aid donations, and her adjusted net income is below 100,000 pounds. She asks how much income tax falls due on the 4,000 pounds of interest for the year, leaving the tax on her salary and all national insurance aside. Which figure is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1,600 pounds, because no part of the interest falls within her personal savings allowance."
+        },
+        {
+          "key": "B",
+          "text": "1,200 pounds, because her personal savings allowance is 1,000 pounds and the other 3,000 pounds is taxed at 40 per cent."
+        },
+        {
+          "key": "C",
+          "text": "700 pounds, because the personal savings allowance is 500 pounds and the remaining 3,500 pounds is taxed at the basic rate."
+        },
+        {
+          "key": "D",
+          "text": "1,400 pounds, because her allowance is 500 pounds and the 3,500 pounds left is taxed at 40 per cent."
+        },
+        {
+          "key": "E",
+          "text": "1,260 pounds, because the interest is taxed at a savings higher rate of 36 per cent."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Savings income is taxed last, after non-savings income, and the band is fixed by adding all the interest to the other income. Her salary less the 12,570 pound personal allowance for 2026/27 leaves 47,430 pounds of taxable income, which is more than the 37,700 pound basic rate limit, so she is a higher rate taxpayer and every pound of the interest lies above the basic rate limit. Income Tax Act 2007 s 12B(3) gives a higher rate taxpayer who has no additional rate income a personal savings allowance of 500 pounds, which s 12A charges at the savings nil rate of 0 per cent. That leaves 3,500 pounds, and 3,500 pounds at the 40 per cent higher rate for 2026/27 is 1,400 pounds. Option C is the closest distractor: it uses the right allowance but charges the 3,500 pounds at the basic rate of 20 per cent, giving 700 pounds, when the 40 per cent rate applies. Option E invents a 36 per cent savings higher rate; the savings rates for 2026/27 mirror the main rates, so it is 40 per cent.",
+      "whyWrong": {
+        "A": "This taxes all 4,000 pounds at 40 per cent, giving 1,600 pounds, and so gives her no personal savings allowance at all; that allowance is nil only for a taxpayer with additional rate income, which she does not have on these facts.",
+        "B": "This gives her the 1,000 pound allowance that s 12B(4) reserves for a taxpayer with no higher rate income, then taxes the other 3,000 pounds at 40 per cent, which is 1,200 pounds. Her taxable income of 47,430 pounds exceeds the 37,700 pound basic rate limit, so s 12B(3) sets her allowance at 500 pounds, and 3,500 pounds at 40 per cent is 1,400 pounds.",
+        "C": "This applies the basic rate of 20 per cent to the 3,500 pounds, which is 700 pounds, but the interest sits above the basic rate limit because her salary has already used it, so the higher rate of 40 per cent applies instead.",
+        "E": "There is no 36 per cent savings higher rate for 2026/27. The savings higher rate is 40 per cent, the same as the higher rate, so 36 per cent of the 3,500 pounds gives 1,260 pounds whereas 4,000 pounds less the 500 pound allowance at the correct 40 per cent rate is 1,400 pounds."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-business-law-and-practice-0028",
+      "verified": false,
+      "stem": "A client is employed and, before any relief, has taxable income of 60,000 pounds for 2026/27 after deducting her personal allowance. During the year she makes a Gift Aid donation of 4,000 pounds to a registered charity, keeping the declaration the charity gave her. She has no other relief, no pension contributions and no other donations, and her adjusted net income is below 100,000 pounds. She has read that Gift Aid works by adjusting her rate bands rather than by reducing her taxable income, and asks what the donation does to her basic rate band and to the point at which the higher rate begins for the year. Which description is right?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The grossed up 5,000 pounds widens the basic rate band to 42,700 pounds, so the higher rate begins at 55,270 pounds of taxable income in total."
+        },
+        {
+          "key": "B",
+          "text": "The grossed up 5,000 pounds widens the basic rate band to 42,700 pounds, so the higher rate begins at 50,270 pounds of taxable income in total."
+        },
+        {
+          "key": "C",
+          "text": "The taxable income falls to 55,000 pounds and the basic rate band stays at 37,700 pounds, so the higher rate begins at 50,270 pounds in total."
+        },
+        {
+          "key": "D",
+          "text": "The 4,000 pounds actually given widens the basic rate band to 41,700 pounds, so the higher rate begins at 54,270 pounds of taxable income in total."
+        },
+        {
+          "key": "E",
+          "text": "The taxable income falls to 56,000 pounds and the basic rate band stays at 37,700 pounds, so the higher rate begins at 50,270 pounds in total."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "A Gift Aid payment is not deducted from taxable income. Income Tax Act 2007 s 414(2)(a) treats the gift as made after deduction of income tax at the basic rate, and s 414(2)(b) increases the basic rate limit and the higher rate limit by the grossed up amount of the gift. Section 415 defines the grossed up amount by reference to the basic rate, so with a basic rate of 20 per cent for 2026/27 the gift is grossed up by multiplying by 100 and dividing by 80. The gift of 4,000 pounds therefore grosses up to 5,000 pounds, the amount the charity reclaims 20 per cent of. The basic rate limit of 37,700 pounds for 2026/27 becomes 42,700 pounds. Because the personal allowance of 12,570 pounds has already been deducted and does not change, the higher rate begins at 42,700 pounds plus 12,570 pounds, which is 55,270 pounds. The 5,000 pounds that falls between 50,270 pounds and 55,270 pounds is then charged at 20 per cent instead of 40 per cent.",
+      "whyWrong": {
+        "B": "The widened band is right but the threshold is not: the band is measured in taxable income, and the personal allowance of 12,570 pounds must be added back, giving 42,700 pounds plus 12,570 pounds, which is 55,270 pounds, not the unchanged 50,270 pounds.",
+        "C": "This deducts the grossed up 5,000 pounds from taxable income, giving 55,000 pounds, which is the pension-contribution model and not what s 414(2)(b) does; the higher rate limit is also raised, so the threshold moves to 55,270 pounds.",
+        "D": "This widens the band by the 4,000 pounds actually handed over rather than by the grossed up 5,000 pounds, so it reaches 41,700 pounds and a threshold of 54,270 pounds; the charity reclaims 20 per cent of 5,000 pounds, and it is that 5,000 pounds which extends the limit.",
+        "E": "This deducts the grossed up 5,000 pounds from taxable income to get 56,000 pounds and leaves the band untouched; neither step happens, and the threshold rises to 55,270 pounds because the band widens."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
       "verified": true,
       "stem": "A local authority has refused a woman's application for a tenancy of a council flat. The decision was taken last month under regulations made by a government minister under powers contained in an Act of Parliament. The regulations require applicants to have lived in the borough for at least five years, and she has lived there for four years and eleven months. She alleges that the rule interferes with her right to respect for her private and family life under Article 8 of the Convention. She has asked a solicitor whether she can challenge the regulation itself, as well as the decision made under it, and what difference a Convention argument would make for her personally. Which course of action is best?",
@@ -790,6 +970,114 @@
         "C": "A legislative consent motion is a convention-based political step, not a legal condition that gives a UK Act force; a UK Act applies in Scotland whether or not consent is given.",
         "D": "There is no rule of automatic voidness; the UK Parliament may legislate for Scotland, and the doctrine of implied repeal operates according to ordinary principles rather than automatically voiding devolved Acts.",
         "E": "The Scottish courts do not certify or consent to UK legislation; the courts may interpret and apply the Scotland Act, but they do not authorise UK Acts."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0004",
+      "verified": false,
+      "stem": "A tradeswoman challenges a byelaw made by a district council, arguing that the byelaw penalises conduct authorised by an Act of Parliament passed several years earlier. Her case depends on her contention that Parliament, by passing the general words of a later Act, must be taken to have repealed those provisions of the earlier Act, even though the later Act says nothing about them. Her solicitor is preparing advice on how the court is likely to approach that contention. Which statement best describes how the court will approach her contention?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court must strike down the later Act, because an Act passed by one Parliament cannot alter rights created by an earlier Parliament."
+        },
+        {
+          "key": "B",
+          "text": "Once the byelaw has been made, the court may apply it notwithstanding the terms of the earlier Act, because delegated legislation ranks above the statute that authorised it."
+        },
+        {
+          "key": "C",
+          "text": "The court will give effect to the byelaw unless the later Act shows an actual intention to repeal, because general words do not impliedly repeal constitutional provisions."
+        },
+        {
+          "key": "D",
+          "text": "The court will look only at the later Act when it is passed, because statutory drafters are presumed not to know of provisions in earlier Acts."
+        },
+        {
+          "key": "E",
+          "text": "Because the tradeswoman is a private individual and not a public authority, the court will not construe the two Acts against one another at all."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Parliamentary sovereignty means that a later Act can override an earlier one, but the courts identify an override by construing the two statutes together. For ordinary statutes the common law doctrine of implied repeal applies: where two Acts are irreconcilably inconsistent, the earlier is repealed pro tanto by the later. In Thoburn v Sunderland City Council Laws LJ distinguished ordinary from constitutional statutes. Ordinary statutes may be impliedly repealed; a constitutional statute may be repealed or significantly amended only by express words, or by words so specific that an actual intention to repeal is irresistible, because general words do not satisfy that test. It is for the courts to police that principle, and Parliament's sovereignty is preserved because it can always repeal a constitutional statute expressly. The provisions the tradeswoman relies on have that special status, so the byelaw does not yield simply because a later Act used general words. Option C therefore states the position. The closest distractor is A: it treats Parliament as unable to alter earlier legislation at all, which is the opposite error.",
+      "whyWrong": {
+        "A": "This reverses parliamentary sovereignty. A later Parliament can always alter or repeal the work of an earlier one, provided the intention to do so is expressed in the later Act; what it cannot do is bind or disable its successors.",
+        "B": "Delegated legislation cannot outrank its parent statute. A byelaw is subordinate to the Act that authorises it, and if it is inconsistent with that Act it is ultra vires and void, not overriding.",
+        "D": "The courts construe the whole statute book, not the later Act in isolation; that is exactly what the implied-repeal doctrine requires. A drafter's presumed ignorance of earlier Acts is not an interpretive starting point in English law.",
+        "E": "The court must construe the two Acts against one another whatever the status of the litigant. Judicial review is quite often brought by private individuals, and the same rule of construction applies in civil proceedings."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0005",
+      "verified": false,
+      "stem": "A man was convicted of an offence nine years ago and received a determinate sentence. A government minister now publishes a fresh policy which states that, when the release of such prisoners is decided, the punitive element of the sentence may be recalculated upwards if the minister, on reflection, considers the original punishment too lenient. The new calculation is to apply to sentences imposed before the policy was published. The governing statute confers a wide power to release prisoners but says nothing about recalculating punishment. The prisoner's solicitor is asked which constitutional principle is most likely to make the new policy vulnerable to challenge. Which principle is most likely to make the new policy vulnerable to challenge?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The rule of law, because a general power is not read as authorising a retrospective increase in punishment already imposed and made known."
+        },
+        {
+          "key": "B",
+          "text": "The separation of powers, because a minister is constitutionally barred from taking any decision that affects the length of time a prisoner actually serves in custody."
+        },
+        {
+          "key": "C",
+          "text": "Parliamentary sovereignty, because the statute confers the release power and the courts may not review the way in which a minister exercises it."
+        },
+        {
+          "key": "D",
+          "text": "The rule of law, because the policy was not laid before Parliament for approval before it was published, so it is invalid for want of parliamentary sanction."
+        },
+        {
+          "key": "E",
+          "text": "The separation of powers, because the recalculation must be carried out by the judge who imposed the original sentence and not by the minister."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "In R v Secretary of State for the Home Department, ex parte Pierson the House of Lords held that the Home Secretary had no general power to increase a tariff that he or a predecessor had fixed and communicated. Lord Steyn reasoned that unless the clearest provision to the contrary is used, Parliament must be presumed not to legislate contrary to the rule of law, and that the rule of law enforces minimum standards of fairness. A convicted prisoner is entitled to legal certainty about his punishment, and the deep-rooted common law principle against retrospectively increasing a lawful sentence applies a fortiori where the statute itself enacts that principle. The statutory power to release prisoners was wide and general and did not authorise a retrospective increase, so the decision was unlawful and was quashed. Here the minister proposes exactly that, on the strength of a power that says nothing about recalculation, so the rule of law is the principle engaged. Option A follows. The closest distractor is B: a minister may lawfully be given some role in release decisions, so an absolute constitutional bar is wrong.",
+      "whyWrong": {
+        "B": "Ministers do exercise statutory functions relating to the release of prisoners, so there is no absolute constitutional bar. What Pierson forbids is the retrospective increase of punishment already fixed and communicated, whatever the identity of the decision-maker.",
+        "C": "Parliamentary sovereignty does not license a minister to read into a wide statutory power something the statute does not contain. Acts that confer discretion are still construed on the presumption that Parliament does not legislate contrary to the rule of law, and Pierson shows the courts reviewing such a decision and quashing it.",
+        "D": "There is no general requirement that a policy of this kind be laid before Parliament before publication. A failure to lay the policy before Parliament is therefore not the defect, and Parliament's approval would not have cured the retrospective increase either.",
+        "E": "The relevant principle in Pierson concerns the substance of the power, not who exercises it. The defect lies in recalculating punishment retrospectively, and the House of Lords did not require the original sentencing judge to perform the exercise in order to make it lawful."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0006",
+      "verified": false,
+      "stem": "A licensing authority refuses an application for a premises licence, the decision letter stating only that it is 'not satisfied as a matter of discretion'. A licensing sub-committee, rather than the full authority, took the decision, and neither the sub-committee's own procedure nor any rule of natural justice required the applicant to be heard. The applicant is a private individual, not a public body, and was notified of the decision five weeks ago. She wants to challenge the decision in judicial review and to have it set aside. Which advice best reflects the correct procedure and the available remedy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She may issue her claim at any time within six months of the decision, because Part 8 claims have no special time limit for judicial review."
+        },
+        {
+          "key": "B",
+          "text": "She must first obtain permission from the authority to review its own decision, and then seek a mandatory order compelling the authority to grant the licence."
+        },
+        {
+          "key": "C",
+          "text": "She should issue her claim and rely on the court to grant permission only if the claim ultimately succeeds, so that an unarguable claim fails at the setting-aside stage."
+        },
+        {
+          "key": "D",
+          "text": "She should apply for a declaration of incompatibility under the Human Rights Act 1998, which is the usual remedy where a licensing authority is not satisfied as to a matter of discretion."
+        },
+        {
+          "key": "E",
+          "text": "She should file the claim within three months, seek the court's permission, and in due course ask for a quashing order setting aside the decision."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "A claim for judicial review is governed by Part 54 of the Civil Procedure Rules. Rule 54.5 requires the claim form to be filed promptly and in any event no later than three months after the grounds first arose, and that limit cannot be extended by agreement. Rule 54.4 makes the court's permission to proceed necessary, and permission is decided on the papers or at a hearing. If permission is granted and the claim succeeds, the court may grant a quashing order under CPR r 54.2 and, under r 54.19, remit the matter to the decision-maker to reconsider or, where an enactment permits, substitute its own decision. Standing is not a bar: a private individual directly affected by the refusal may claim, and the approach is protective rather than proprietary. Five weeks after the decision, the applicant is still inside the three-month window but must satisfy the promptness requirement. Option E correctly states the limit, the permission stage and the remedy. The closest distractor is A, which imports the ordinary six-month limitation period.",
+      "whyWrong": {
+        "A": "Six months is the ordinary limitation period for other civil claims. A judicial review claim form must be filed promptly and in any event within three months of the grounds arising (CPR r 54.5(1)), and the rule expressly cannot be sidestepped by agreement.",
+        "B": "The court gives permission to proceed; the defendant authority grants nothing. A mandatory order compels the performance of a public duty that the law already requires, and granting a licence involves weighing the application, so it is not the remedy to seek.",
+        "C": "Permission is a distinct stage that comes before the merits and is always required (CPR r 54.4). The court decides permission on the papers or at a hearing, and an unarguable claim normally fails at that stage rather than at the final hearing; permission is also not a reward for success.",
+        "D": "A declaration of incompatibility under s 4 of the Human Rights Act 1998 addresses the incompatibility of legislation with Convention rights. It is not a remedy for a discretionary licensing decision and would not set the decision aside."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -1941,6 +2229,78 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk1-legal-services-0011",
+      "verified": false,
+      "stem": "A solicitor is a salaried employee of a large firm of solicitors authorised by the SRA as a recognised body; she is not a manager, owner or compliance officer. The firm's COLP discovers a firm-wide failure to tell clients, when they are engaged, of their right to complain to the Legal Ombudsman, and a junior solicitor has also misled a court about the date on which a key document was served. The COLP accepts that the firm's client care materials must be rewritten but suggests the court incident is a personal matter for the solicitor concerned alone. Which statement best describes the regulatory position under the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs and the SRA Code of Conduct for Firms?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The firm is answerable only for the client care failure because the complaints paragraphs apply to it, while any court incident remains purely the individual solicitor's own breach to answer."
+        },
+        {
+          "key": "B",
+          "text": "Only the individual solicitor bears responsibility for both failures, because the Code for Firms imposes no duty about client information or about court proceedings."
+        },
+        {
+          "key": "C",
+          "text": "The firm is answerable for the complaints failure because those paragraphs apply to it, and the solicitor is answerable for the court incident under her own Code."
+        },
+        {
+          "key": "D",
+          "text": "The firm is answerable for the court incident because the whole Code for Solicitors applies to it, but not for the complaints information, which is an individual duty only."
+        },
+        {
+          "key": "E",
+          "text": "Neither failure engages the firm's Code, because a firm answers only for the conduct of its managers and compliance officers and not for that of its other employees."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Two Codes operate together. The Code for Solicitors applies to individuals under paragraph 1 of its introduction, and the individual is personally accountable for compliance with it. Paragraph 8.3 requires the individual to ensure that clients are informed in writing at the time of engagement about their right to complain, how to complain, and any right to complain to the Legal Ombudsman; paragraphs 2.1 to 2.7 require the individual not to mislead a court. The Code for Firms does not repeat all of that Code. Paragraph 7.1 applies the paragraphs on dispute resolution and proceedings (2.1 to 2.7), referrals and separate businesses, and client identification, complaints and client information (8.1 to 8.11) to the firm as though references to you were references to the firm. The complaints information duty at 8.3 therefore binds the firm itself, so the missing engagement information is a firm failure. The misleading of the court is, by contrast, a matter for the individual under her own Code. That is why option C is correct, and why the COLP's suggestion that the court incident is personal is right only as to the court incident.",
+      "whyWrong": {
+        "A": "This reverses the two Codes. Paragraph 7.1 of the Code for Firms applies the whole of paragraphs 2.1 to 2.7 (dispute resolution and proceedings before courts) to the firm in their entirety as though references to you were references to the firm, so a court incident at the firm is capable of being a firm matter, not one confined to the individual.",
+        "B": "Both limbs are wrong. Paragraph 7.1 of the Code for Firms expressly applies paragraphs 8.1 to 8.11, including the client information duties at 8.3 and 8.7, to the firm, and it also applies the proceedings paragraphs at 2.1 to 2.7. A firm therefore does owe duties about client information and about court proceedings.",
+        "D": "Paragraph 7.1 of the Code for Firms applies only the named paragraphs of the Code for Solicitors to the firm, not the whole of it. It applies 2.1 to 2.7, 5.1 to 5.3, and 8.1 to 8.11. The court paragraphs are therefore covered, but the proposition that the complaints information duty is an individual duty only is contradicted by the inclusion of 8.2 to 8.5 in paragraph 7.1.",
+        "E": "Paragraph 2.1 of the Code for Firms requires the firm to have governance structures and systems that ensure its managers and employees comply with the SRA's regulatory arrangements, and paragraph 2.2 requires it to keep records demonstrating compliance. Paragraph 1.6 also requires the firm to require its employees to meet its standard. The Code therefore reaches employee conduct, as does paragraph 8.1, which makes managers jointly and severally responsible for the firm's compliance."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-legal-services-0012",
+      "verified": false,
+      "stem": "A firm of solicitors authorised by the SRA as a recognised body has for years bought a standard professional indemnity policy from an insurance company authorised by the FCA. The company has never signed any agreement with the SRA, and a disclaimer on its quotation says the policy is offered on commercial terms that do not follow the SRA minimum terms. The policy is in force for the current indemnity period. The firm's COLP has now discovered this and asks the compliance manager to explain how matters stand under the SRA Indemnity Insurance Rules. Which statement best describes the firm's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The policy is not qualifying insurance, because it must be underwritten by a participating insurer that has agreed the minimum terms and conditions with the SRA."
+        },
+        {
+          "key": "B",
+          "text": "The policy is qualifying insurance, because any insurer authorised by the Financial Conduct Authority may issue it on whatever terms the firm and the insurer agree."
+        },
+        {
+          "key": "C",
+          "text": "The policy is acceptable if it reaches the minimum sum insured, because the minimum terms and conditions apply only to the level of cover and not to the insurer's identity."
+        },
+        {
+          "key": "D",
+          "text": "The policy is acceptable for the current indemnity period because the rules bite only at renewal, and the firm need only secure qualifying insurance when the policy next falls due."
+        },
+        {
+          "key": "E",
+          "text": "The policy is acceptable because the firm is a recognised body, and the duty to buy cover from a participating insurer applies only to licensed bodies."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Rule 2.1 of the SRA Indemnity Insurance Rules provides that an authorised body carrying on a practice during any indemnity period beginning on or after 25 November 2019 must take out and maintain qualifying insurance under the rules with a participating insurer. The Glossary defines qualifying insurance as a policy providing cover in accordance with the Minimum Terms and Conditions, but only to the extent required by them, and defines a participating insurer as an authorised insurer which has entered into a participating insurer's agreement with the SRA that remains in force for underwriting new business at the date the relevant contract is made. The firm's insurer is authorised by the FCA, but it has signed no agreement with the SRA and expressly does not follow the minimum terms. The policy is therefore neither qualifying insurance nor issued by a participating insurer, whatever its commercial merits, so the firm is in breach of rule 2.1 and must remedy the position. On the facts nothing turns on renewal timing or on the type of authorised body, because rule 2.1 applies to authorised bodies generally.",
+      "whyWrong": {
+        "B": "Being an authorised insurer under section 87 of the Solicitors Act 1974, and so subject to FCA regulation, only makes an insurer eligible to become a participating insurer. The Glossary requires also a participating insurer's agreement with the SRA, and qualifying insurance must comply with the minimum terms, so freedom of contract does not cure the defect.",
+        "C": "The minimum terms govern far more than the sum insured. Clause 4.1 of the minimum terms forbids the insurer from avoiding or repudiating the insurance on any grounds, clause 4.2 forbids reduction or denial of liability except by the permitted exclusions, and clause 2.1 sets the minimum sum insured. A policy may not simply buy a sufficient limit and drop the rest.",
+        "D": "Rule 2.1 binds the firm throughout any indemnity period, and rule 3.2 requires it to ensure that clients have the benefit of the required insurance. Rule 3.1 also requires adequate and appropriate cover for current or past practice. A firm cannot wait for renewal while it is practising without qualifying insurance at all.",
+        "E": "Rule 1.1 makes the rules apply to authorised bodies, which the Glossary defines to include recognised bodies and recognised sole practices as well as licensed bodies, and rule 2.1 applies to an authorised body without distinguishing between them. The two million pound and three million pound figures in clause 2.1 are limits of cover, not different classes of insurer."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk1-legal-system-0001",
       "verified": true,
       "stem": "A solicitor acts in a negligence claim that turns on whether a property owner owed a duty of care to an unexpected visitor who entered through an unlocked side gate. The Court of Appeal has dismissed an appeal on this point. In the course of its judgment the Court of Appeal also remarked that it considered the position would have been the same if the gate had been locked and the visitor had climbed over a wall. The solicitor has now settled a materially different matter in the same area in which the claimant tripped on a broken step inside a shop to which the public were admitted. The defendant there relies on the Court of Appeal's remark about locked gates. The solicitor wants to know how far that remark binds the judge in the new matter. Which statement best describes the position?",
@@ -2431,6 +2791,78 @@
         "B": "Six years is the general tort period under s 2; s 11 displaces it for actions including damages for personal injuries.",
         "C": "Section 11 imposes a three-year limit for personal injury actions; there is no unlimited period.",
         "E": "The period is three years, not two, and it may run from the date of knowledge rather than the accident."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-tort-0008",
+      "verified": false,
+      "stem": "A cricket club has played on its ground beside a lane for many years. In thirty years a ball has been struck over the boundary fence into the lane on only a handful of occasions, and never before has anyone been hit. A neighbour who lives nearer the ground had previously complained about balls landing in her garden. The club has never considered erecting a higher fence. During a match a visiting batsman hits a six, the ball clears the fence and strikes a passer-by on the lane, breaking her collarbone. The passer-by wants to claim damages in negligence. The club says that its committee never weighed the risk of harm to people on the lane. Which statement best describes the club's liability?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The club is liable, because users of the lane are foreseeable and any injury to a road user shows that the committee must have been careless in some measure."
+        },
+        {
+          "key": "B",
+          "text": "The club is liable, because once a ball has been driven into the lane the risk of injury is foreseen, which fixes the club with liability however remote the chance."
+        },
+        {
+          "key": "C",
+          "text": "The club is not liable, because a risk so slight that a reasonable person would not have thought a higher fence necessary is not a breach of duty."
+        },
+        {
+          "key": "D",
+          "text": "The club is not liable, because the reasonable person takes no precautions unless injury to a neighbour is certain to happen."
+        },
+        {
+          "key": "E",
+          "text": "The club is liable, because the reasonable person must guard against every risk to a neighbour that can be foreseen at all."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Breach of duty is judged by the standard of what the reasonable person would do, not by the personal shortcomings or the actual thinking of the defendant. In Bolton v Stone [1951] AC 850 the House of Lords held that a cricket club was not negligent when a six hit out of the ground injured a passer-by, because the ball had been driven out of the ground only very rarely and the chance of it striking anyone had been so small that a reasonable person, considering the matter from the point of view of safety, would not have thought it necessary to take further precautions. When the club's committee says it never weighed the risk, the standard is still what it should have weighed, not what it happened to think. The guidance in Bolton v Stone is that a reasonable person takes precautions against risks that are reasonably likely to happen, and the seriousness of a broken collarbone is a factor on the other side, but even a serious injury does not tip the balance where the chance of it materialising is very small. Option C states the standard correctly. The club's own failure to consider the risk does not convert a negligible risk into a breach, because the test is objective.",
+      "whyWrong": {
+        "A": "Foreseeability of harm establishes the duty of care, not a breach of it; the claimant must go further and show that the reasonable person would not have acted as the club did.",
+        "B": "Bolton v Stone rejects the argument that a single ball driven into the lane, though it makes a repetition conceivable, fixes liability however remote the chance of injury.",
+        "D": "No rule requires certainty of harm before precautions are needed; the standard weighs the likelihood of damage and the seriousness of the harm against the burden of precautions.",
+        "E": "Bolton v Stone expressly rejects the argument that a foreseen possibility of injury compels precautions; the ordinary careful person takes precautions only against risks that are reasonably likely to happen."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk1-tort-0009",
+      "verified": false,
+      "stem": "A factory owner keeps a bulk tank of industrial solvent on a site next to a shop. The solvent was deliberately brought onto the land for the manufacturing process. The tank is inspected regularly and the factory has taken all reasonable care to prevent any escape, although it accepts that the solvent would cause serious damage if it did escape. During a gale, a sheet of corrugated iron peeling off the shop's own roof is blown against the tank and splits it, and the solvent runs into the shop and ruins its stock. The factory had no part in loosening the iron. The shop owner wants to recover the loss from the factory under the rule in Rylands v Fletcher. Which statement best describes the shop owner's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claim succeeds, because the solvent was a thing likely to do mischief if it escaped and was kept in a non-natural use of the land."
+        },
+        {
+          "key": "B",
+          "text": "The claim succeeds, because the factory owner is strictly liable in tort whenever property on its land escapes and damages a neighbour's goods."
+        },
+        {
+          "key": "C",
+          "text": "The claim fails, because the factory owner took all reasonable care and reasonable care is sufficient to answer the claim."
+        },
+        {
+          "key": "D",
+          "text": "The claim fails, because the rule in Rylands v Fletcher applies only where the claimant and the defendant are both occupiers of land."
+        },
+        {
+          "key": "E",
+          "text": "The claim fails, because the escape was caused by the act of a stranger, namely the iron from the shop's own roof, which is a defence."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "The rule in Rylands v Fletcher (1868) LR 3 HL 330, stated by Blackburn J and adopted by Lord Cairns, imposes strict liability where a person brings onto land something likely to do mischief if it escapes, keeps it there in a non-natural use of the land, and it escapes and causes damage. It is no answer that the occupier took reasonable care, so the factory's careful inspection does not defeat the shop owner once accumulation, non-natural use and escape are shown. Here the solvent was deliberately brought onto the land in bulk, which is a non-natural use (Cambridge Water Co v Eastern Counties Leather plc [1994] 2 AC 264 treats the storage of substantial quantities of chemicals on industrial premises as an almost classic case), and it escaped and damaged the stock. What defeats the claim is Blackburn J's own exception: the escape was caused by the act of a stranger, the iron from the shop's own roof, which the factory had no part in loosening. Option A is the closest distractor because it correctly states the elements, but it overlooks the defence raised by the facts.",
+      "whyWrong": {
+        "A": "The elements of the rule are made out on the face of the facts, but a complete statement must also deal with the escape being caused by the independent act of a stranger, which Blackburn J expressly allowed as an excuse.",
+        "B": "The rule is not a general strict liability for everything on a person's land; it requires a non-natural use of something likely to do mischief, and even then the Blackburn J exceptions apply.",
+        "C": "The rule is one of strict liability and is not defeated by the occupier having taken reasonable care; the claim fails for a different reason, the act of a stranger.",
+        "D": "The rule is not limited to disputes between two occupiers of land; a neighbour may claim for damage to property and, in principle, for personal injury, whatever their distinct interest in the land."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -2934,6 +3366,114 @@
         "B": "The duty in s 57 applies whenever the court is dealing with an offender aged 18 or over when convicted, whether the sentence under consideration is custodial or not.",
         "D": "Seriousness, assessed under s 63 by reference to the offender's culpability and the harm the offence caused, intended or might foreseeably have caused, determines the severity of the punishment; it is not one of the purposes listed in s 57(2).",
         "E": "Section 57(2) imposes a mandatory list of purposes which the court must have regard to; the judge has no discretion to ignore the statutory list."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-criminal-law-and-practice-0015",
+      "verified": false,
+      "stem": "The defendant stabbed the victim once in the abdomen, causing a wound that would ordinarily have healed without surgery. The wound was closed at hospital but became infected on the ward three days later. A consultant physician gives evidence that the correct antibiotic was prescribed and that, administered as directed, it would very probably have saved the victim, but that a nurse omitted the drug for two shifts, by which time the infection was irretrievable. The stabbing remains an operating cause of death. The defendant is charged with murder, and his counsel argues that the nursing omission broke the chain of causation. Which statement best describes the correct legal position on the defendant's liability?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defendant must be acquitted of both murder and manslaughter, because the negligent treatment replaced his act as the cause of death and so became what lawyers call a novus actus interveniens."
+        },
+        {
+          "key": "B",
+          "text": "The defendant remains liable, because the wound was an operating and substantial cause of death and treatment breaks the chain only if it makes that act insignificant."
+        },
+        {
+          "key": "C",
+          "text": "The defendant remains liable, since the acts and omissions of doctors and nurses can never be treated as breaking the chain of causation, however negligent their treatment of the victim may have been."
+        },
+        {
+          "key": "D",
+          "text": "The defendant's liability depends only on whether the victim would have died but for the stab wound, and the quality of the care he later received in hospital has no bearing on the answer, so the defence argument fails."
+        },
+        {
+          "key": "E",
+          "text": "The defendant is liable only for manslaughter, since the intervening negligence of the nurse must be treated as reducing the culpability of his original act, so that the murder charge cannot be sustained against him."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Causation has two limbs. Factual causation is the 'but for' test: the defendant's conduct must be a sine qua non of the result, which on the agreed medical evidence it plainly is, since the victim would not have been stabbed and infected without it. Legal causation then asks whether the defendant's act was an operating and substantial cause of death at the moment of death, an approach confirmed in R v Smith [1959] 2 QB 35, where the Court of Appeal upheld a murder conviction although the victim was dropped twice on the way to the sick bay and was wrongly given a saline transfusion instead of blood, the court holding that only medical treatment so overwhelming and independent of the accused's act as to make that act insignificant would suffice to break the chain. R v Cheshire [1991] 1 WLR 844 restated the test in the same demanding terms and added that the court's own view of the surgeon's or nurse's conduct is largely irrelevant. Here the stabbing remains an operating cause and the omission to administer the correct antibiotic, although negligent and a cause of death in fact, is not so overwhelming as to make the defendant's act insignificant; the defendant remains liable for murder on the mens rea alleged. Option C overstates the rule, since gross medical negligence can in principle break the chain; option D stops at the 'but for' limb; option A reverses the outcome; option E has no basis, because the intervening negligence does not alter the mens rea charged or reduce murder to manslaughter.",
+      "whyWrong": {
+        "A": "Negligent or even grossly negligent medical treatment is not automatically a new cause of death. R v Smith and R v Cheshire establish that the treatment must be so overwhelming and independent that the defendant's act no longer counts, and a two-shift omission of a correct antibiotic does not reach that threshold.",
+        "C": "The chain can be broken by medical treatment which is so grossly negligent and independent that it makes the original injury insignificant, so the defendant's liability is not absolute; the rule is merely a demanding one rather than one that excludes the possibility altogether.",
+        "D": "The 'but for' test alone establishes factual causation only; legal causation also requires the defendant's act to remain an operating and substantial cause of death, so the consequences of the nursing omission must still be assessed.",
+        "E": "The intervening negligence does not downgrade the offence: if the defendant's act remains an operating cause of death, it remains an operating cause whether the charge is murder or manslaughter, and the partial defences alone reduce murder to manslaughter."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-criminal-law-and-practice-0016",
+      "verified": false,
+      "stem": "A 29-year-old woman has lived for three years with her partner, who has never used violence towards her. She has discovered that for two years he and her sister have been having a sexual affair, which the pair have taunted her about in her own home. He has also told her, untruthfully, that he has taken every penny from their joint account, leaving her unable to pay the mortgage. One evening, after he and the sister had again mocked her about the affair, she went to the kitchen, took a knife and returned to the sitting room, where she stabbed him repeatedly, killing him. She accepts that she intended to kill him, denies that she feared violence from him, and denies any abnormality of mental functioning. Her defence is loss of control alone. Which statement best describes her position on that defence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defence is unavailable because the loss of self-control was not sudden but followed her deliberate decision to fetch the knife."
+        },
+        {
+          "key": "B",
+          "text": "The defence is unavailable because sexual infidelity can form no part of the circumstances on which she may rely."
+        },
+        {
+          "key": "C",
+          "text": "The defence is available on the qualifying trigger in section 55(3), since his conduct shows he was likely to turn violent."
+        },
+        {
+          "key": "D",
+          "text": "The defence is available if the affair and the mocking about it would have caused a person of normal tolerance and self-restraint to act as she did."
+        },
+        {
+          "key": "E",
+          "text": "The defence is available through the qualifying trigger in section 55(4), provided the affair, the taunting and the lie about the money together amount to circumstances of an extremely grave character and caused her a justifiable sense of being seriously wronged."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Section 54(1) of the Coroners and Justice Act 2009 leaves murder for manslaughter where the killing resulted from a loss of self-control, that loss had a qualifying trigger, and a person of the defendant's sex and age with a normal degree of tolerance and self-restraint in her circumstances might have reacted in the same or a similar way; s 54(2) makes clear that the loss need not be sudden, and s 54(4) excludes a considered desire for revenge. Section 55(2) means that a loss of self-control had a qualifying trigger if s 55(3), (4) or (5) applies. Section 55(3) concerns fear of serious violence, which she denies. Section 55(4) applies where the loss was attributable to a thing or things done or said which constituted circumstances of an extremely grave character and caused the defendant to have a justifiable sense of being seriously wronged. The taunting about the affair is a thing said; sexual infidelity is disregarded only by s 55(6)(c), and it does so as a trigger in its own right, so evidence of infidelity remains relevant alongside other things done or said, as the Court of Appeal accepted in R v Clinton. The lie about the joint account may be weighed with the taunting. Whether the combined circumstances are extremely grave and produce a justifiable sense of being seriously wronged is for the judge to leave to the jury. Options A and D misstate s 54(2) and s 54(1)(c); B overstates s 55(6)(c); C rests on a fear of violence she denies. If the defence succeeds she is convicted of manslaughter by s 54(7).",
+      "whyWrong": {
+        "A": "Section 54(2) provides expressly that it does not matter whether or not the loss of control was sudden, so the interval and her taking of the knife do not exclude the defence; they may instead raise the separate question of a considered desire for revenge under s 54(4), which is not established on these facts.",
+        "B": "Section 55(6)(c) only requires that the fact that a thing done or said constituted sexual infidelity be disregarded; it does not bar reliance on other things done or said, such as the taunting, which may be weighed in deciding whether a s 55(4) trigger exists.",
+        "C": "Section 55(3) applies only where the loss of self-control was attributable to fear of serious violence from the victim or another identified person, and she denies any such fear; his past conduct cannot be converted into a fear she did not have.",
+        "D": "Section 54(1)(c) asks whether a person of normal tolerance and self-restraint might have reacted in the same or a similar way; an objective test that asks whether any such person would in fact have acted in that way is too high and misstates the statutory question."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-criminal-law-and-practice-0017",
+      "verified": false,
+      "stem": "An adult defendant was convicted of robbery after a Crown Court trial before a jury. He wants to challenge the conviction, relying on three matters: the judge's summing up of the identification evidence, which he says was unfair; a witness who says he was not in the area and who was found only after the verdict; and his belief that the jury reached their verdict too quickly. His solicitor advises on the test the Court of Appeal will apply on an appeal against conviction, the leave needed to appeal, and the outcome of a successful appeal. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Court of Appeal may allow the appeal only if the judge's summing up amounted to an error of law, because questions of fact cannot be argued on an appeal against conviction."
+        },
+        {
+          "key": "B",
+          "text": "The Court of Appeal will quash the conviction whenever the trial judge has misstated the law, whatever the effect of the misstatement."
+        },
+        {
+          "key": "C",
+          "text": "The Court of Appeal must allow the appeal if it thinks the conviction unsafe and must dismiss it in any other case; leave is needed, notice must normally be given within 28 days of conviction, and if the appeal is allowed the conviction is quashed and a retrial may be ordered."
+        },
+        {
+          "key": "D",
+          "text": "The Court of Appeal must allow the appeal if it considers that the verdict of the jury is unreasonable or cannot be supported having regard to the evidence, and must otherwise dismiss it."
+        },
+        {
+          "key": "E",
+          "text": "An appeal against conviction requires no leave if it is based on a question of mixed law and fact, and the Court of Appeal must retry the case itself if it allows the appeal."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "By section 1(1) of the Criminal Appeal Act 1968 a person convicted on indictment may appeal to the Court of Appeal against conviction and, under s 1(2), such an appeal lies only with the leave of the Court of Appeal or, without leave, if the trial judge grants a certificate that the case is fit for appeal. No certificate has been given here, so leave remains necessary. Section 18(2) requires notice of appeal to be given within twenty-eight days from the date of conviction, a period the Court may extend under s 18(3). The merits are governed by s 2(1), substituted by the Criminal Appeal Act 1995, s 2(1) with effect from 1 January 1996: the Court shall allow the appeal if it thinks the conviction unsafe and shall dismiss it in any other case, so the single controlling question is the safety of the conviction. Each of the defendant's complaints, including the fresh witness and the speed of the verdict, goes to that question rather than to a separate legal test. If the appeal is allowed, s 2(2) requires the conviction to be quashed and s 7(1) permits a retrial where the interests of justice so require. Option A is the closest distractor, but questions of fact may be argued with leave. Options B and D substitute for s 2(1) the pre-1996 law and a Scottish test respectively, and E misstates both the need for leave and the consequence of success.",
+      "whyWrong": {
+        "A": "An appeal may be brought on any ground, and s 1(2) makes any ground involving a question of fact, or mixed law and fact, arguable with the leave of the Court of Appeal; the unfairness of the summing up is itself a ground of appeal.",
+        "B": "Since 1 January 1996 s 2(1) contained no separate ground of a wrong decision on a question of law; the Court asks whether the conviction is unsafe, and a mere misdirection that has no bearing on the safety of the conviction does not require the conviction to be quashed.",
+        "D": "The phrase about a verdict that is unreasonable or cannot be supported having regard to the evidence belongs to the Scottish appeal provisions; in England and Wales s 2(1) of the Criminal Appeal Act 1968 requires the Court to allow an appeal where it thinks the conviction is unsafe.",
+        "E": "Section 1(2) provides that an appeal lies only with the leave of the Court of Appeal or, within 28 days, on a certificate of the trial judge, and the Court does not retry the case itself; it either orders a retrial under s 7 or declares a verdict of acquittal under s 2(3)."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -3693,7 +4233,7 @@
     },
     {
       "id": "flk2-property-practice-0010",
-      "verified": false,
+      "verified": true,
       "stem": "A property developer is granting a five-year lease of a warehouse unit to a logistics company, and both parties want the tenant to have no right to renew at the end of the term. The parties agree the terms directly, with no earlier contract for the lease, and complete the lease on 1 March. On 19 February the landlord's solicitors serve on the tenant the notice in the form set out in Schedule 1 to the Regulatory Reform (Business Tenancies) (England and Wales) Order 2003. On 25 February the tenant's director signs and delivers to the landlord a declaration in the form set out in paragraph 7 of Schedule 2 to that Order; no statutory declaration is made. The completed lease contains the agreement to exclude sections 24 to 28 of the Landlord and Tenant Act 1954 and recites the notice and the declaration. Which statement best describes the tenant's security of tenure at the end of the five-year term?",
       "options": [
         {
@@ -3729,7 +4269,7 @@
     },
     {
       "id": "flk2-property-practice-0011",
-      "verified": false,
+      "verified": true,
       "stem": "A distributor held a ten-year lease of a warehouse subject to a full repairing covenant, but it carried out no repairs during the term, which ended two months ago. The landlord's surveyor has served a final schedule of dilapidations costing the outstanding repairs at £86,000. An independent valuation shows that the freehold reversion in its present state is worth £35,000 less than it would have been if the premises had been in the required state of repair, because buyers in the local market would modernise the building in any event and demand for industrial space is weak. The landlord insists on recovering the full £86,000 and asks what it can actually recover. Which statement best describes the measure of damages for the breach of the repairing covenant?",
       "options": [
         {
@@ -3765,7 +4305,7 @@
     },
     {
       "id": "flk2-property-practice-0012",
-      "verified": false,
+      "verified": true,
       "stem": "A company owns a registered freehold factory. In January it grants a legal charge over the factory to a private investor to secure a loan, but nothing is ever sent to HM Land Registry and no application for registration or for a notice is made. In March the company contracts to sell the factory to a buyer funded by a loan from a bank; the bank's mortgage offer requires its charge to secure the loan. The purchase completes on 28 April, and the application registering the buyer as proprietor and the bank's legal charge is completed on 1 May. Before completion the investor wrote to the bank's solicitors stating that its charge existed and demanding that the sale proceeds repay its loan, but the letter was overlooked. On 4 May the investor applies to register its charge, claiming priority as the earlier chargee. Which statement best describes the priority of the two charges?",
       "options": [
         {
@@ -3838,36 +4378,36 @@
     {
       "id": "flk2-property-practice-0017",
       "verified": false,
-      "stem": "Your firm acts for the buyer of an unregistered freehold house in England. Contracts were exchanged last month on the Standard Conditions of Sale (Fifth Edition, 2018 Revision) without amendment, and completion is due next Friday. The buyer's lender has confirmed that its mortgage funds will be released on the morning of completion. You receive a letter from an adjoining owner raising a claim: a right of way over the buyer's driveway which she says has been used for many years, even though nothing appears in the title documents. The seller's solicitors say the matter is for the seller to defend and the buyer should not delay. What is the most appropriate pre-completion step for the buyer's solicitor to take?",
+      "stem": "Your firm acts for the buyer of an unregistered freehold house in England. The seller's solicitors have sent the draft contract and the epitome of title, and contracts have not yet been exchanged. Completion is planned in three weeks. The buyer's lender has issued a mortgage offer that requires good and marketable title. Nothing in the title documents mentions any right over the driveway. The adjoining owner has now written to the buyer asserting that she and her visitors have used the driveway for many years and that she has a right of way across it. The seller's solicitors reply that the letter is the first they have heard of the matter and that the title deeds are conclusive. What is the most appropriate step for the buyer's solicitor to take?",
       "options": [
         {
           "key": "A",
-          "text": "Register the contract by a search for the contract against the seller's name in the Land Charges Register before completion date."
+          "text": "Exchange contracts now and rely afterwards on the seller's covenant for title, because a right of way that only emerges later gives the buyer a claim for damages against the seller."
         },
         {
           "key": "B",
-          "text": "Advise the buyer that the property is at the seller's risk until completion, so the adjoining owner has no claim against the buyer."
+          "text": "Serve a notice to complete on the seller's solicitors, requiring the claim to be dealt with within ten working days before completion takes place."
         },
         {
           "key": "C",
-          "text": "Postpone completion date by giving the seller a notice to complete and waiting ten clear working days before moving to complete."
+          "text": "Raise a requisition on title with the seller's solicitors, ask what evidence supports the claim, and do not exchange until it is resolved."
         },
         {
           "key": "D",
-          "text": "Ask the lender to pay the buyer's mortgage advance directly to the seller, because a letter from the buyer is enough authority to release the funds."
+          "text": "Complete as planned, because an easement that appears nowhere in the epitome of title cannot bind a purchaser who buys the freehold in good faith."
         },
         {
           "key": "E",
-          "text": "Ask the seller to confirm in writing that the buyer may deduct the mortgage advance from the purchase price, so the balance falls due."
+          "text": "Ask the adjoining owner for a signed statement that she has no right of way, and exchange once that statement has been received."
         }
       ],
-      "answer": "A",
-      "reasoning": "Condition 5.1.1 of the Standard Conditions of Sale (Fifth Edition, 2018 Revision) puts the property at the buyer's risk from the date of the contract, so option B states the reverse of the rule. An estate contract is a Class C(iv) land charge under section 2(4) of the Land Charges Act 1972, and by section 4(6) it is void against a purchaser for money or money's worth of a legal estate unless it is registered in the appropriate register before the completion of the purchase. Section 198(1) of the Law of Property Act 1925 then makes registration actual notice to all persons and for all purposes connected with the land. Because this title is unregistered, the buyer's solicitor protects the contract by searching against the seller's name in the Land Charges Register before completion, which is what option A describes. Condition 6.1.1 makes completion due twenty working days after the date of the contract and time is not of the essence, yet a purchase completed without the protection in place takes the property still vulnerable, so protecting the contract is the step that must be taken. The adjoining owner's claimed right of way is not answered by a promise that the seller will defend the matter.",
+      "answer": "C",
+      "reasoning": "Before exchange the buyer is not committed and can refuse to proceed until the title objection is answered, so the step that protects her is to raise a requisition on title with the seller's solicitors and ask for the evidence behind the claim, for example statutory declarations about the use of the driveway and whether it was ever by permission. The claim cannot be dismissed because the title documents are silent. By section 1(2)(a) of the Law of Property Act 1925 an easement is an interest capable of subsisting at law, and it binds the land it burdens whether or not it appears in the epitome of title; by section 2 of the Prescription Act 1832 twenty years of enjoyment as of right can establish a right of way, and forty years of such enjoyment makes the right absolute and indefeasible unless it was enjoyed by written consent. A twenty-year claim is not defeated merely by showing that the use began earlier than that period, although it can be defeated by showing that the use was by permission or was not as of right, which is why evidence matters rather than assertion either way. The claim must also be reported to the lender, whose offer requires good and marketable title, but the step that actually protects the buyer is the requisition raised before she becomes bound. Option A is wrong because after exchange the buyer is bound to complete and a claim in damages does not remove an easement binding the land. Option B is wrong because there is no contract yet, so there is no completion date and no notice to serve. Option D states the opposite of the law on legal easements. Option E is wrong because the adjoining owner's own denial proves nothing and cannot bind her if she later sues on the right.",
       "whyWrong": {
-        "B": "Condition 5.1.1 of the Standard Conditions of Sale (Fifth Edition, 2018 Revision) places the property at the buyer's risk from the date of the contract, not at the seller's. Ownership of the dispute is not the same as risk, and the buyer who ignores the claim may find the property bound by it.",
-        "C": "Condition 6.8.1 allows a party who is ready, able and willing to complete to serve a notice to complete after the time applicable under condition 6.1.2 on completion date, and condition 6.8.2 gives the other party ten working days from the notice. The buyer is not yet ready because the contract is unprotected, so a notice to complete is not the step to take.",
-        "D": "The standard conveyancing practice is for the lender's mortgage advance to be sent to the buyer's solicitor, who holds it and accounts for it on completion. What the lender requires is a matter of its mortgage instructions, and a buyer's letter does not displace those instructions.",
-        "E": "Deduction of the advance from the purchase price is not a pre-completion step known to the Standard Conditions of Sale. If the seller allows the buyer to retain part of the price, that has to be agreed in the contract by a special condition, and it does not protect the estate contract."
+        "A": "Exchanging first puts the buyer under an obligation to complete, and the remedy that remains is a claim in damages on the seller's covenant, which does not remove an easement that binds the land and may be worth little if the seller has gone.",
+        "B": "A notice to complete is served under a binding contract once the completion date has passed. No contract has been exchanged here, so there is no completion date and nothing on which such a notice could operate.",
+        "D": "This inverts the law. An easement is a legal interest in land under section 1(2)(a) of the Law of Property Act 1925 and can arise by prescription under section 2 of the Prescription Act 1832; the epitome of title is not a complete statement of the rights that bind the property.",
+        "E": "A signed denial from the person asserting the right is not evidence of title and cannot bind her. If she has in fact acquired a right of way, her statement would not prevent her from enforcing it against the buyer after completion."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -4232,7 +4772,7 @@
     },
     {
       "id": "flk2-solicitors-accounts-0010",
-      "verified": false,
+      "verified": true,
       "stem": "A new two-partner firm in Cardiff has just been authorised by the SRA. Taking client money for the first time, the partners want a client account at a bank that offers free banking to smaller firms. Their chosen bank has one branch for personal clients in Cardiff and a commercial centre in Edinburgh, and the Edinburgh centre offers the free banking. The firm's existing business account is at a different bank in Swansea. The partners propose to open the client account at the Edinburgh commercial centre, named 'Harlow & Rees Client Account'. There is no suggestion that the firm intends to offer banking facilities to any client. Which statement best describes the firm's compliance with the SRA Accounts Rules 2019?",
       "options": [
         {
@@ -4268,7 +4808,7 @@
     },
     {
       "id": "flk2-solicitors-accounts-0011",
-      "verified": false,
+      "verified": true,
       "stem": "An accounts manager who joined a three-partner firm last month reviews the firm's books. She finds that receipts and payments of client money are entered in client ledgers identified by client name and matter, and that the firm keeps a list of client ledger balances with a running total. However, the firm records receipts and payments through its client bank accounts on loose deposit slips kept in a box, and does not produce any single record showing a running total of transactions through those accounts. One partner says this has always been the practice and asks whether anything needs to change. Which statement best describes the firm's position under the SRA Accounts Rules 2019?",
       "options": [
         {
@@ -4304,7 +4844,7 @@
     },
     {
       "id": "flk2-solicitors-accounts-0012",
-      "verified": false,
+      "verified": true,
       "stem": "A cashier at a solicitors' firm pays a bill for the firm's own professional costs out of the client account of a client whose matter is continuing, without giving the client any bill or written notification of the costs. The firm is not holding enough money for that particular client to cover the payment, so other clients' money is used to make up the shortfall. The managing partner discovers the payment two days later and takes no steps at all, telling the cashier that things will be put right when the matter finishes. The firm has a COFA. Which statement best describes what the firm must do now?",
       "options": [
         {
@@ -4335,6 +4875,114 @@
         "C": "The client's consent cannot cure a breach of rule 6.1, and the shortfall is met from other clients' money, so the client is not the only person affected.",
         "D": "Rule 6.1 requires immediate correction, not disclosure in the accountant's report; the accountant's report is no substitute for replacing the money and reporting a serious breach.",
         "E": "Rule 5.1(c) allows SRA authorisation for certain withdrawals, but it is not a means of retrospectively curing an unauthorised withdrawal, and rule 6.1 requires the money to be replaced at once rather than an application to regularise it."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-solicitors-accounts-0013",
+      "verified": false,
+      "stem": "A four-partner firm in Leeds holds an average of about 300,000 pounds of client money throughout its accounting period, which ended on 31 March. In August a trainee had failed to sign off a five-weekly bank reconciliation, and the COFA corrected the position a week later. Nobody noted the lapse in the firm's central breach register, and nobody told anyone outside the firm about it. The firm then instructed a reporting accountant. That accountant is a member of a chartered accountancy body and works for a registered auditor, and he prepares and signs a report that is unqualified. The partners ask what the Accounts Rules require for this period. Which statement best describes the firm's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No report is needed once the reconciliation has been signed off, so the firm may keep the report as an internal record only."
+        },
+        {
+          "key": "B",
+          "text": "The report must be obtained and delivered to the SRA within six months of the breach, because any missed reconciliation must be reported."
+        },
+        {
+          "key": "C",
+          "text": "The firm must obtain the report within six months of the period end, but since it is unqualified it need not be delivered to the SRA."
+        },
+        {
+          "key": "D",
+          "text": "The firm must deliver the report to the SRA within six months of the period end because it held over 10,000 pounds of client money."
+        },
+        {
+          "key": "E",
+          "text": "The partners may sign the report as unqualified themselves and then deliver a copy to the SRA at the same time."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Rule 12.1 requires a firm that has held or received client money at any time in an accounting period to obtain an accountant's report for that period within six months of the end of the period. Delivery to the SRA within the same six months is required only where the report is qualified to show a failure to comply with the Accounts Rules such that money belonging to clients or third parties is, or has been, or is likely to be, placed at risk. The firm held an average of about 300,000 pounds, so the small-balance exemption in rule 12.2 does not apply: that exemption needs both an average of no more than 10,000 pounds and a maximum of no more than 250,000 pounds. The report was prepared and signed by a chartered accountant who works for a registered auditor, which satisfies rule 12.5, and rule 12.9 requires the accountant to complete and sign it. On these facts the report is unqualified, so the duty is to obtain it and keep it, not to send it. Correcting the lapse did not remove the duty to obtain the report.",
+      "whyWrong": {
+        "A": "Rule 12.1 applies because the firm held client money at some time in the accounting period, and nothing in the rule says that correcting a breach removes the need to obtain a report for the period.",
+        "B": "Rule 12.1 measures the six-month period from the end of the accounting period, not from the date of the breach, and it does not require a qualified report merely because a breach occurred.",
+        "D": "Delivery is not triggered by the size of the holding. Rule 12.1(b) turns on whether the report is qualified to show a failure to comply that puts client money at risk.",
+        "E": "Rule 12.5 requires the report to be prepared and signed by an accountant who is a member of a chartered accountancy body and who is, or works for, a registered auditor, and rule 12.9 requires the accountant to sign it."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-solicitors-accounts-0014",
+      "verified": false,
+      "stem": "A three-partner firm operates one client bank account. Its COFA, a non-solicitor, takes a fresh bank statement at the end of each four-week period and compares it with balances already typed in the cash book and with the client ledger balances list he prepared last month. He records and signs off each exercise, and looks into any differences that show up. The managing partner says this is thorough enough and that taking statements every five weeks would only add cost, since client money rarely exceeds 40,000 pounds. Which statement best describes the firm's practice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The practice complies, because the COFA is a manager of the firm and has signed off every reconciliation exercise."
+        },
+        {
+          "key": "B",
+          "text": "The practice complies, because the four-week cycle is more frequent than the interval the rules require."
+        },
+        {
+          "key": "C",
+          "text": "The practice breaches, because the rules require every client account to be reconciled with its ledger every day."
+        },
+        {
+          "key": "D",
+          "text": "The practice breaches, because the client ledger balances list must be prepared anew on each reconciliation date."
+        },
+        {
+          "key": "E",
+          "text": "The practice breaches, because no reconciliation has been made against the cash book and ledger totals."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Rule 8.2 requires statements to be obtained from banks for all client accounts and business accounts at least every five weeks, and rule 8.3 requires a reconciliation of the statement balance with the cash book balance and the client ledger total at least every five weeks, with a record signed off by the COFA or a manager and any differences promptly investigated and resolved. The statement obtained at the end of the four-week period is the artefact the reconciliation must use. This firm instead matches that statement against balances the COFA typed in earlier, not against the cash book and ledger totals as they stood, so the exercise is not the reconciliation the rules describe. Reconciling on the basis of statements obtained within the preceding five weeks complies with rule 8.3, because the rule does not require a statement to be newly obtained on the very day of the reconciliation. Sign-off by the COFA satisfies the second limb of rule 8.3. A firm of this size cannot rely on rule 12.2 to escape the controls in rule 8.",
+      "whyWrong": {
+        "A": "Sign-off by the COFA is the rule 8.3 requirement and is present here, but it does not make stale figures in the cash book and ledger list a valid basis for the reconciliation.",
+        "B": "Rule 8.3 sets a maximum interval, so a four-week cycle is frequent enough; the defect is that the comparison is not made against the cash book and client ledger totals.",
+        "C": "Rule 8.3 requires the reconciliation at least every five weeks, not daily, and rule 8.2 likewise requires statements at least every five weeks.",
+        "D": "Rule 8.1(b) requires a list of client ledger balances with a running total, and neither rule 8.2 nor rule 8.3 requires it to be re-prepared for each reconciliation; the list itself is not the defect."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-solicitors-accounts-0015",
+      "verified": false,
+      "stem": "A firm has just completed a client's straightforward employment dispute and has returned the balance held in the client account. The client now asks the firm to hold 120,000 pounds of inherited money in the firm's client account for about a year, so that his business partner cannot easily reach it. The client owns a bakery, and no legal work of any kind is proposed, either now or later. His care letter already authorises the firm to hold money for him in this way, and the bank mandates have been signed. One of the partners asks whether the firm should take the money. Which statement best describes the firm's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The firm may hold the money as a stakeholder, because a client account is a permitted place to keep funds while no legal work is required."
+        },
+        {
+          "key": "B",
+          "text": "The firm must decline, because taking the money would use the client account to give the client banking facilities."
+        },
+        {
+          "key": "C",
+          "text": "The firm may hold the money, because the client's care letter authorises the arrangement and the bank mandates have been signed."
+        },
+        {
+          "key": "D",
+          "text": "The firm must decline unless it agrees a written alternative arrangement with the client under rule 2.3(c)."
+        },
+        {
+          "key": "E",
+          "text": "The firm may hold the money, provided the money is paid into the business account rather than the client account."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Rule 3.3 provides that a client account must not be used to provide banking facilities to clients or third parties, and that payments into, and transfers or withdrawals from, a client account must be in respect of the delivery of regulated services by the firm. The glossary defines regulated services as the legal and other professional services the firm provides that are regulated by the SRA. The firm has finished the employment matter, and no legal work is proposed now or later, so there is no regulated service to which this 120,000 pounds can attach. Holding it for a year, for the client's own family and business reasons, would be the firm lending the client its bank account, which is exactly what rule 3.3 forbids. The SRA's case studies make the point that a firm should refuse money where no regulated services are being provided, however willing the client is. The client's authority cannot cure a rule 3.3 breach, because the prohibition is not made subject to client consent.",
+      "whyWrong": {
+        "A": "Stakeholder money is client money only where it is held or received in relation to the delivery of regulated services (rule 2.1(b)); with no legal work being done, the money does not become client money at all.",
+        "C": "Rule 3.3 is not qualified by client consent, so client instructions and signed mandates cannot make lawful what the rule prohibits.",
+        "D": "Rule 2.3(c) allows a written arrangement for money that is otherwise client money to be held outside a client account; it cannot make unregulated money into client money, so it does not help here.",
+        "E": "Paying unregulated money into the business account does not answer rule 3.3 and would sidestep the protection the client appears to want, since the money would then simply belong to the firm."
       },
       "lawAsOf": "2026-12-03"
     },
@@ -4662,6 +5310,114 @@
       "lawAsOf": "2026-12-03"
     },
     {
+      "id": "flk2-trusts-0010",
+      "verified": false,
+      "stem": "A woman died last month leaving the residue of her estate on accumulation and maintenance trusts for her two grandchildren. The will contains no investment powers and refers to no statute. The two trustees are her brother, a retired teacher, and her nephew, a builder, and neither of them has ever managed a share portfolio. The estate holds £400,000 in cash and the trustees propose to spend £380,000 of it on a single holding of shares in the company the deceased's husband once ran. When the solicitors advise on the steps the trustees must take before investing the fund in that way, which requirement most accurately reflects their duties under the Trustee Act 2000?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They need not consider diversification or suitability, because as an absolute owner could buy that holding the general power of investment is unlimited."
+        },
+        {
+          "key": "B",
+          "text": "They must obtain advice from a person qualified in financial matters, and that duty applies whatever they may conclude about its necessity."
+        },
+        {
+          "key": "C",
+          "text": "They must apply to the court for authority to invest before departing from a prudent spread of investments across the fund."
+        },
+        {
+          "key": "D",
+          "text": "They must weigh the holding's suitability and the trust's need for diversification, and obtain and consider proper advice on the investment."
+        },
+        {
+          "key": "E",
+          "text": "They must delegate the investment decision to a discretionary fund manager and review that appointment from time to time."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "The will confers no investment power, so the trustees rely on the general power of investment in Trustee Act 2000 s 3, and by s 4(1) they must have regard to the standard investment criteria: under s 4(3) the suitability to the trust of that kind of investment and of the particular holding, and the need for diversification so far as appropriate to the trust's circumstances. Section 4(2) also requires them to review the investments from time to time and consider whether they should be varied. Section 5(1) requires a trustee, before exercising a power of investment, to obtain and consider proper advice on how the power should be exercised in the light of those criteria. Proper advice is the advice of a person reasonably believed to be qualified by ability and practical experience in financial matters (s 5(4)). Two inexperienced trustees putting almost the whole fund into one private holding plainly engage both duties: suitability and diversification must be weighed, and the exception in s 5(3) for advice that is unnecessary or inappropriate can hardly apply to first-time lay trustees making a £380,000 purchase. Option B is the nearest miss, and it fails because it turns a qualified duty into an absolute one.",
+      "whyWrong": {
+        "A": "Section 3 confers a wide power, but s 4(1) imposes the separate duty to have regard to suitability and diversification whenever a power of investment is exercised, and an absolute owner is subject to no such duty.",
+        "B": "It is close, but the duty is not unqualified: s 5(3) excuses a trustee who reasonably concludes that in all the circumstances it is unnecessary or inappropriate to obtain advice, so the duty is not absolute.",
+        "C": "No court authority is needed to invest under the general power of investment. The statute governs how the power is exercised; it does not require prior judicial approval for a lower-risk portfolio.",
+        "E": "Delegation under s 11 is a power, not a duty, and it is confined to the delegable functions; the trustees may make the investment decision themselves if they comply with ss 4 and 5."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-trusts-0011",
+      "verified": false,
+      "stem": "A trustee of a family trust, who was also its bookkeeper, misappropriated £20,000 of trust money held solely for the trust and paid it into his own current account. That account already held £15,000 of his own money, and he then spent £12,000 of the mixed balance on his own living expenses. A week later he paid a further £30,000 of his own money into the account, and it now stands at £53,000. The trust has just discovered the misappropriation and the trustee still holds the account. The beneficiaries wish to trace their £20,000 into what remains of that mixed fund. What is the maximum sum they can recover from the account on the basis of the rule in Re Hallett's Estate and the lowest intermediate balance rule?",
+      "options": [
+        {
+          "key": "A",
+          "text": "£20,000, because the spending is attributed to his own money first, and later payments in do not restore the fund."
+        },
+        {
+          "key": "B",
+          "text": "£35,000, because the trust money is treated as the first money withdrawn and the whole later balance is held as a charge."
+        },
+        {
+          "key": "C",
+          "text": "£12,000, because the lowest balance after the trust money was paid in is the limit of the beneficiaries' claim."
+        },
+        {
+          "key": "D",
+          "text": "£53,000, because the trust has a charge over the whole of the mixed fund as it stands at the date of discovery."
+        },
+        {
+          "key": "E",
+          "text": "£23,000, because the beneficiaries share the remaining fund with the trustee in proportion to the sums paid in."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The money was paid in cash into the trustee's own account, so this is following the trust money rather than any substitution of it into an asset, which is the different question addressed in Re Oatway. Where a trustee mixes trust money with his own in a bank account and draws on the account, the trustee is presumed to have drawn out his own money first and to have kept the trust money in the account: In re Hallett's Estate (1880) 13 Ch D 696, where Jessel MR held that a trustee who spends money from a mixed fund must be taken to have spent his own. The lowest intermediate balance rule then limits the claim to the smallest balance the trust money reached after mixing. Here only £12,000 was spent, and the trustee's own £15,000 absorbed that outgoing in full, so the trust's £20,000 never diminished. The later £30,000 is his own and does not enlarge the claim, though it does not count against the trust either. The claim therefore remains £20,000 and no more.",
+      "whyWrong": {
+        "B": "This inverts Re Hallett's Estate and imports the first-in-first-out ordering of Clayton's Case, which the Court of Appeal refused to apply as between a trustee and the beneficiary of a mixed account.",
+        "C": "£12,000 is the amount withdrawn, not the lowest balance. The balance ran from £35,000 to £23,000, and that £23,000 still exceeded the £20,000 of trust money, so the trust fund was never depleted.",
+        "D": "The lowest intermediate balance rule caps the claim at the least sum the trust money reached; the trustee's own £30,000 paid in later does not become trust money, and is held to his own account.",
+        "E": "Proportionate sharing applies between rival beneficiaries with competing equitable claims on a deficient fund, not between a beneficiary and the defaulting trustee who mixed the money with his own."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-trusts-0012",
+      "verified": false,
+      "stem": "A woman who had been a founder member of a local amateur dramatics society for thirty years has died. By her will she left £50,000 to the society to be used for staging plays in the village hall. The society is an unincorporated association with no legal personality, a written constitution allowing rehearsals and performances, annual subscriptions and provision for dissolution with the proceeds divided among the members. It is also a registered charity. The executors ask for advice on whether the gift is effective and on what terms the money will be held, given that the society continues to perform each year. Which statement most accurately describes how the gift takes effect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The gift takes effect as a purpose trust, and because its aim is charitable the Attorney General may enforce those purposes."
+        },
+        {
+          "key": "B",
+          "text": "The gift lapses, since the society has no legal personality and so cannot be a beneficiary under a will."
+        },
+        {
+          "key": "C",
+          "text": "The gift takes effect as a gift to the members for the time being, subject to the constitution, with no severable share."
+        },
+        {
+          "key": "D",
+          "text": "The gift takes effect as a gift to the members alive at the date of death, who hold the fund as joint tenants."
+        },
+        {
+          "key": "E",
+          "text": "The gift takes effect as an outright gift to the society itself, which takes legal title subject to its charitable status."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "A gift to an unincorporated association usually takes effect as a gift to its members at the time of the gift, subject to their contractual rights and liabilities towards one another under the constitution: Neville Estates v Madden [1962] Ch 832 at 849, where Cross J described the usual construction as a gift to the existing members, not as joint tenants, but subject to their contractual rights and liabilities towards one another. This analysis explains why the gift does not fail for perpetuity or uncertainty: under that construction a member cannot sever a share, and it accrues to the other members on death or resignation, including to those who joined after the gift. The Court of Appeal adopted the same analysis in Haque v Hussain [2024] EWCA Civ 806. Here the settlor was a member while she was alive, the constitution permits the society's activities and provides for division of the proceeds only on dissolution, and the money is held for the members for the time being, subject to that constitution. A purpose trust would arise only if the gift were construed differently and the association were charitable.",
+      "whyWrong": {
+        "A": "That is the alternative construction, available where a donor's intention is to benefit the purposes rather than the members, but it is not how such a gift is usually construed, so it cannot be the most accurate description.",
+        "B": "Lack of legal personality does not defeat the gift; the members as a body can take beneficially even though no separate entity holds a legal title, as the usual construction shows.",
+        "D": "The members take as beneficial owners for the time being subject to the constitution, so membership changes do not cut off later joiners; describing them as joint tenants at the death ignores that limit.",
+        "E": "The society cannot itself take a legal title, having no legal personality, and the disposition of shares on dissolution matters because the fund belongs to the members rather than to the society."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
       "id": "flk2-wills-and-administration-of-estates-0001",
       "verified": true,
       "stem": "An elderly client attends your office to sign her will, which you have drafted. She has testamentary capacity and knows and approves its contents. In your presence she reads the will through, says she is content with it, and signs her full name at the foot of the last page. You and a trainee solicitor are both in the room and remain there throughout. Each of you watches her sign, and you then sign your own full names in the space provided at the foot of the same page. The will contains no attestation clause and neither of you writes anything other than your signature. The client later asks whether the document is a valid will, because a relative has told her that a will without a formal attestation wording is not effective. Which statement best describes the validity of this will?",
@@ -4945,6 +5701,78 @@
         "B": "£174,000 comes from 40 per cent of £435,000 (£760,000 less £325,000); it applies the nil rate band but overlooks that the £720,000 residue to the wife is exempt under s 18, leaving only £40,000 chargeable.",
         "D": "£16,000 comes from 40 per cent of the £40,000 legacy (0.40 x £40,000) and forgets that the £325,000 nil rate band for 2026/27 absorbs that legacy before any 40 per cent charge arises.",
         "E": "£8,000 comes from applying 20 per cent, the lifetime rate equal to half the death rate under s 7(2), to the £40,000; that halving applies to chargeable transfers made before death, not to the death charge under s 4."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-wills-and-administration-of-estates-0009",
+      "verified": false,
+      "stem": "Your client's father died on 10 January 2026. Under his will, his residuary estate passes to trustees to hold on trust for your client's mother for life, with remainder to your client and her brother in equal shares. The residue is ample to meet all debts, funeral and testamentary expenses and any inheritance tax arising on the death. The executors have taken no step to complete the administration. The mother has now inherited a much larger sum under a sister's will, and on 20 November 2026 the mother, your client and the brother tell you they all wish the mother's life interest to be surrendered so that the children take the capital immediately, without any payment passing between them. Probate was granted on 1 March 2026. What is the most appropriate way to carry their wishes into effect with the inheritance tax consequences they intend?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A deed of variation executed by the mother alone, since she is the only person whose interest is reduced by the change."
+        },
+        {
+          "key": "B",
+          "text": "A written instrument made by the mother and both children, with a statement by all three that section 142 is intended to apply."
+        },
+        {
+          "key": "C",
+          "text": "A written instrument made by the three beneficiaries and the executors, in which all four state that section 142 is intended to apply."
+        },
+        {
+          "key": "D",
+          "text": "A claim to rectify the will in the High Court, since the will no longer reflects what the family wishes to happen."
+        },
+        {
+          "key": "E",
+          "text": "A deed of variation executed by the executors, since legal title to the residue still vests in them."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Inheritance Tax Act 1984 s 142(1) permits the dispositions taking effect on death to be varied by an instrument in writing made within two years after the death by the persons, or any of the persons, who benefit or would benefit under those dispositions; the estate is then taxed as if the deceased had made the variation. The death was on 10 January 2026 and the instrument is to be made on 20 November 2026, well inside the two-year window, which expires on 10 January 2028. By s 142(2) and (2A) the instrument must contain a statement, made by all the relevant persons, that they intend s 142 to apply. The relevant persons are the persons making the instrument and, where the variation results in additional tax being payable, the personal representatives. On these facts the residue is ample for every liability, so no additional tax falls on the estate and the executors are not relevant persons. Section 142(3) also requires that the mother's surrender is not given for consideration in money or money's worth, which the facts exclude. The mother and both children should therefore join in the instrument and make the s 142(2) statement.",
+      "whyWrong": {
+        "A": "The mother alone is a person who benefits, but the two children also benefit under the dispositions being varied, and the section 142(2) statement must be made by all the relevant persons, which includes them.",
+        "C": "The executors are relevant persons only where the variation results in additional tax being payable. Here the residue covers every liability, so there is no additional tax and their joinder is unnecessary.",
+        "D": "Rectification corrects a will that fails to record the testator's actual intentions; it cannot be used to re-write a will because the family has since changed its mind, and it would not attract the section 142 treatment.",
+        "E": "A variation is made by the persons who benefit or would benefit under the dispositions, not by the personal representatives, whose role under section 142(2A) is limited to joining in the statement on additional tax."
+      },
+      "lawAsOf": "2026-12-03"
+    },
+    {
+      "id": "flk2-wills-and-administration-of-estates-0011",
+      "verified": false,
+      "stem": "Your client's mother died last month leaving a valid will. The estate is solvent and the will contains no direction altering the statutory order in which assets are applied. The assets available after payment of the funeral, testamentary and administration expenses are: a portfolio of quoted shares specifically bequeathed to the client's sister; a holding of quoted shares that falls into the residue, which passes to the client; and a sum of cash retained out of the residue to meet a pecuniary legacy of £20,000 given to a charity. The estate still owes an unsecured debt of £12,000 to a supplier, together with the charity's pecuniary legacy. The executors ask you whether they may pay the trade debt out of the specifically bequeathed shares, since those shares are readily realisable. What is the best advice to give them?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They must pay the supplier's debt out of the residuary shares, because specifically bequeathed property is applied to debts only after property included in the residue."
+        },
+        {
+          "key": "B",
+          "text": "They may pay the supplier's debt out of the specifically bequeathed shares, because they are the most readily realisable asset in the estate."
+        },
+        {
+          "key": "C",
+          "text": "They must pay the supplier's debt out of the cash retained for the charity's legacy, because pecuniary legacies abate before any other asset."
+        },
+        {
+          "key": "D",
+          "text": "They may pay the supplier's debt and the charity's legacy out of any asset they choose, because the statutory order binds only an administrator on intestacy."
+        },
+        {
+          "key": "E",
+          "text": "They must sell the specifically bequeathed shares and pay the supplier's debt, because specific gifts bear the debts of the estate rateably according to value."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Administration of Estates Act 1925 s 34(3) provides that where the estate of a deceased person is solvent, the funeral, testamentary and administration expenses, debts and liabilities are payable out of the real and personal estate in the order set out in Part II of the First Schedule to the Act, subject to any contrary provision in the will. Part II ranks property undisposed of by will first, then property included in a residuary gift, then property appropriated or devised for the payment of debts, then property charged with debts, then the fund retained to meet pecuniary legacies, then property specifically devised or bequeathed rateably according to value, and last property appointed under a general power. The estate is solvent and the will gives no direction, so the statutory order applies. The supplier's debt of £12,000 must therefore be met first from the residuary shares, which pass to the client and are ample to cover it, and only the shortfall, if any, would reach the specific gift. The charity's pecuniary legacy is met out of the retained fund, which is not touched until the earlier classes are exhausted.",
+      "whyWrong": {
+        "B": "Realising an asset easily is not a ground for departing from the statutory order; the question is which class of property the statute directs to be applied, and specific gifts rank near the end.",
+        "C": "Pecuniary legacies rank below property comprised in the residue in Part II of the First Schedule. The retained fund is reached only after the residuary shares, so it is not the first source for the trade debt.",
+        "D": "Administration of Estates Act 1925 s 34(3) applies to the estate of any deceased person whose estate is solvent, whether or not there is a will; a will may vary the order but cannot displace it by silence.",
+        "E": "Specific property bears debts rateably according to value only after all earlier classes in Part II are exhausted, and it is not sold for a debt that the residuary property can discharge."
       },
       "lawAsOf": "2026-12-03"
     }

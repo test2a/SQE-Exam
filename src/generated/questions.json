@@ -1,7 +1,7 @@
 {
-  "bankVersion": "f00fdeb80342",
-  "generatedAt": "2026-12-12T05:46:57.419Z",
-  "lastVerifiedAt": "2026-12-12T05:46:57.419Z",
+  "bankVersion": "58db036740bf",
+  "generatedAt": "2026-12-14T04:32:38.057Z",
+  "lastVerifiedAt": "2026-12-14T04:32:38.056Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -2147,7 +2147,7 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-07T10:30:00.000Z",
-        "disputesResolved": 0
+        "disputesResolved": 1
       }
     },
     {
@@ -5962,6 +5962,221 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-property-practice-0010",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "commercial-leases"
+      ],
+      "stem": "A property developer is granting a five-year lease of a warehouse unit to a logistics company, and both parties want the tenant to have no right to renew at the end of the term. The parties agree the terms directly, with no earlier contract for the lease, and complete the lease on 1 March. On 19 February the landlord's solicitors serve on the tenant the notice in the form set out in Schedule 1 to the Regulatory Reform (Business Tenancies) (England and Wales) Order 2003. On 25 February the tenant's director signs and delivers to the landlord a declaration in the form set out in paragraph 7 of Schedule 2 to that Order; no statutory declaration is made. The completed lease contains the agreement to exclude sections 24 to 28 of the Landlord and Tenant Act 1954 and recites the notice and the declaration. Which statement best describes the tenant's security of tenure at the end of the five-year term?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The agreement to exclude is void, so sections 24 to 28 of the 1954 Act continue to apply and the tenant may apply for a new tenancy at the end of the term."
+        },
+        {
+          "key": "B",
+          "text": "The agreement to exclude is valid, because the landlord served the prescribed notice before the lease was completed and the tenant signed a declaration before that time."
+        },
+        {
+          "key": "C",
+          "text": "The agreement to exclude is valid, because what the 1954 Act requires is that the tenant understands the consequences of contracting out, which the tenant's director did."
+        },
+        {
+          "key": "D",
+          "text": "The agreement to exclude is void, and the lease itself is of no effect, so the parties must complete a fresh lease before the tenant can occupy under it."
+        },
+        {
+          "key": "E",
+          "text": "The defect can be cured after completion if the tenant makes a statutory declaration within fourteen days of the date of completion."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 38A(3) of the Landlord and Tenant Act 1954 makes an agreement to exclude sections 24 to 28 void unless the landlord has served the notice set out in Schedule 1 to the Regulatory Reform (Business Tenancies) (England and Wales) Order 2003 and the requirements in Schedule 2 to that Order are met. Paragraph 2 of Schedule 2 requires the notice to be served not less than fourteen days before the tenant enters into the tenancy or, if earlier, becomes contractually bound to do so; here it was served only ten days before completion, so paragraph 2 is not met. Paragraph 4 then applies: the notice must be served before the tenant enters into the tenancy, which it was, and the tenant must make a statutory declaration in the paragraph 8 form before that time. Only a paragraph 7 declaration was made, so the Schedule 2 requirements are not satisfied and the agreement to exclude is void by section 38A(3). The lease itself was validly granted; what fails is only the exclusion, so the tenancy has the protection of sections 24 to 28 and the tenant may apply for a new tenancy when the term ends. Option B is the close distractor: service before completion is not enough, because the fourteen-day minimum and the statutory declaration route both were missed.",
+      "whyWrong": {
+        "B": "Paragraph 2 of Schedule 2 to the 2003 Order requires the notice to be served not less than fourteen days before the tenant enters into the tenancy; with only ten days, paragraph 4 requires a statutory declaration before that time, and a paragraph 7 declaration does not satisfy it.",
+        "C": "The procedure is formal. Section 38A(3) and Schedule 2 prescribe the form of the notice, the fourteen-day minimum and the form of declaration or statutory declaration. There is no test of the tenant's understanding that can validate a defective procedure.",
+        "D": "Failure of the exclusion procedure does not affect the validity of the lease. The tenancy takes effect as granted, but it carries the protection of sections 24 to 28 instead of being excluded from it.",
+        "E": "Paragraphs 3 and 4 of Schedule 2 both require the declaration or statutory declaration to be made before the tenant enters into the tenancy or, if earlier, becomes contractually bound to do so, so a statutory declaration made after completion cannot cure the defect."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Landlord and Tenant Act 1954, s 38A (agreements to exclude provisions of Part 2)",
+          "url": "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/38A"
+        },
+        {
+          "type": "statute",
+          "cite": "The Regulatory Reform (Business Tenancies) (England and Wales) Order 2003, SI 2003/3096, Schedule 2 (requirements for a valid agreement to exclude)",
+          "url": "https://www.legislation.gov.uk/uksi/2003/3096/schedule/2/made"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice — grant of commercial leases: contracting out of the Landlord and Tenant Act 1954 (s 38A and the 2003 Order)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-36",
+      "createdAt": "2026-12-09T09:14:00.000Z",
+      "verifiedAt": "2026-12-14T04:32:37.968Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-197",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-161"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:31:28.087Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0011",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "lease-covenants-and-breach"
+      ],
+      "stem": "A distributor held a ten-year lease of a warehouse subject to a full repairing covenant, but it carried out no repairs during the term, which ended two months ago. The landlord's surveyor has served a final schedule of dilapidations costing the outstanding repairs at £86,000. An independent valuation shows that the freehold reversion in its present state is worth £35,000 less than it would have been if the premises had been in the required state of repair, because buyers in the local market would modernise the building in any event and demand for industrial space is weak. The landlord insists on recovering the full £86,000 and asks what it can actually recover. Which statement best describes the measure of damages for the breach of the repairing covenant?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The landlord can recover £86,000, the cost of the works, because damages for breach of a repairing covenant are measured by the cost of carrying out the repairs."
+        },
+        {
+          "key": "B",
+          "text": "The landlord can recover nothing, because where the diminution in the value of the reversion is less than the cost of the repairs no damages at all are recoverable."
+        },
+        {
+          "key": "C",
+          "text": "The landlord can recover only nominal damages, because a claim under a schedule of dilapidations cannot be maintained once the tenancy has ended."
+        },
+        {
+          "key": "D",
+          "text": "The landlord can recover £86,000, because the premises were not going to be pulled down at the end of the term and so the statutory limit on damages does not apply."
+        },
+        {
+          "key": "E",
+          "text": "The landlord can recover £35,000, because damages are capped at the amount by which the value of the reversion is diminished owing to the breach."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Section 18(1) of the Landlord and Tenant Act 1927 provides that damages for a breach of a covenant to keep or put premises in repair during the currency of a lease, or to leave or put premises in repair at the termination of a lease, shall in no case exceed the amount by which the value of the reversion in the premises is diminished owing to the breach. Here the cost of the works is £86,000, but the independent valuation fixes the diminution in the value of the reversion owing to the breach at £35,000. The damages are therefore capped at £35,000, however large the schedule of dilapidations is. Option A is the close distractor: the cost of reinstatement is what the surveyor's schedule states, but it is not the statutory measure, and section 18(1) limits the recovery even though the tenant broke the covenant throughout the term. The demolition limb within section 18(1) would further reduce damages to what the land is worth as subject to the pulling down or alteration of the premises; its absence on these facts does not make the cost of the works the measure, because the general cap remains in force.",
+      "whyWrong": {
+        "A": "Section 18(1) of the 1927 Act caps damages at the amount by which the value of the reversion is diminished owing to the breach. The cost of the works is not the measure, whatever the surveyor's schedule states, and here the cap is £35,000.",
+        "B": "The cap limits damages to the diminution in the value of the reversion; it does not abolish the claim. The reversion is worth £35,000 less because of the breach, so damages of £35,000 are recoverable.",
+        "C": "The claim is not nominal. Section 18(1) applies to covenants to keep premises in repair during the currency of the lease and to leave or put them in repair at termination, and a real diminution of £35,000 remains recoverable after the tenancy has ended.",
+        "D": "The absence of the demolition limb of section 18(1) does not make the cost of the repairs the measure. It would only further limit damages where the premises would have been pulled down or structurally altered; the general cap at the diminution in the value of the reversion still applies, and here it is £35,000."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Landlord and Tenant Act 1927, s 18(1) (limit on damages for breach of covenant to repair)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/17-18/36/section/18"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice — lease covenants, breach and dilapidations: the s 18 limit on damages for breach of a repairing covenant",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-36",
+      "createdAt": "2026-12-09T09:14:00.000Z",
+      "verifiedAt": "2026-12-14T04:32:37.992Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-197",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-161"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:31:46.851Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0012",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "mortgages-and-lenders"
+      ],
+      "stem": "A company owns a registered freehold factory. In January it grants a legal charge over the factory to a private investor to secure a loan, but nothing is ever sent to HM Land Registry and no application for registration or for a notice is made. In March the company contracts to sell the factory to a buyer funded by a loan from a bank; the bank's mortgage offer requires its charge to secure the loan. The purchase completes on 28 April, and the application registering the buyer as proprietor and the bank's legal charge is completed on 1 May. Before completion the investor wrote to the bank's solicitors stating that its charge existed and demanding that the sale proceeds repay its loan, but the letter was overlooked. On 4 May the investor applies to register its charge, claiming priority as the earlier chargee. Which statement best describes the priority of the two charges?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The investor's charge has priority, because it was created in January and an earlier charge ranks ahead of a later charge regardless of registration."
+        },
+        {
+          "key": "B",
+          "text": "The bank's charge has priority, because completion of its disposition by registration postponed the investor's charge, whose priority was not protected at that time."
+        },
+        {
+          "key": "C",
+          "text": "The investor's charge has priority, because a legal charge takes effect at law when the charge deed is executed and registration is optional."
+        },
+        {
+          "key": "D",
+          "text": "The bank's charge is postponed, because the bank's solicitors were told of the investor's charge before completion and a lender with actual notice is postponed."
+        },
+        {
+          "key": "E",
+          "text": "The investor's charge has priority, because an unregistered charge is an overriding interest which binds any later registered disposition."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Under section 27(1) and (2)(f) of the Land Registration Act 2002 the grant of a legal charge over a registered estate is a disposition required to be completed by registration, and it does not operate at law until the relevant registration requirements are met; Swift 1st Ltd v Chief Land Registrar [2015] EWCA Civ 330 confirms this at paragraph 7. The investor's January deed therefore affected the factory only in equity, and its priority was unprotected: it was neither a registered charge nor the subject of a notice (section 29(2)(a)), and it does not fall within Schedule 3. Section 28 gives priority by order of time as the basic rule, but expressly subject to sections 29 and 30. Section 29(1) applies because the transfer of the estate to the buyer and the grant of the bank's charge were registrable dispositions for valuable consideration: completion by registration on 1 May postponed to the bank's interest any interest affecting the estate whose priority was not protected at the time of registration. The investor's 4 May application cannot restore a priority already lost. Actual notice of the unprotected interest is irrelevant, because section 29 protects priority by registration alone. The bank's charge therefore has priority over the investor's charge.",
+      "whyWrong": {
+        "A": "Section 28 gives priority by order of time only as the basic rule, and it is expressly subject to sections 29 and 30. Section 29(1) postponed the investor's unprotected interest when the bank's disposition was completed by registration on 1 May.",
+        "C": "Under section 27(1) and (2)(f) the grant of a legal charge over a registered estate does not operate at law until the registration requirements are met, so the investor's January deed never became a legal charge at law and registration was not optional.",
+        "D": "Section 29(2) protects priority only where the interest is a registered charge, the subject of a notice, within Schedule 3, or appears from the register to be excepted from the effect of registration. There is no postponement for actual notice of an unprotected interest, so the letter to the bank's solicitors does not help the investor.",
+        "E": "An unregistered charge is a registrable disposition under section 27(2)(f), not an interest within Schedule 3. It was neither a registered charge nor the subject of a notice, so it was not an overriding interest and did not bind the bank's registered disposition."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 27(1) and (2)(f) (dispositions required to be completed by registration: legal charge)",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/27"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 28 (basic rule: priority unaffected by disposition except as provided by ss 29 and 30)",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/28"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 29 (effect of registered dispositions: postponement of unprotected interests)",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+        },
+        {
+          "type": "case",
+          "cite": "Swift 1st Ltd v Chief Land Registrar [2015] EWCA Civ 330",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2015/330"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice — mortgages and lenders: priority of competing charges on registered land (LRA 2002 ss 27-29)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-36",
+      "createdAt": "2026-12-09T09:14:00.000Z",
+      "verifiedAt": "2026-12-14T04:32:38.010Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-197",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-161"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:32:19.169Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-solicitors-accounts-0001",
       "revision": 3,
       "flk": "FLK2",
@@ -6635,6 +6850,226 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-10T14:30:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0010",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "client-and-business-accounts"
+      ],
+      "stem": "A new two-partner firm in Cardiff has just been authorised by the SRA. Taking client money for the first time, the partners want a client account at a bank that offers free banking to smaller firms. Their chosen bank has one branch for personal clients in Cardiff and a commercial centre in Edinburgh, and the Edinburgh centre offers the free banking. The firm's existing business account is at a different bank in Swansea. The partners propose to open the client account at the Edinburgh commercial centre, named 'Harlow & Rees Client Account'. There is no suggestion that the firm intends to offer banking facilities to any client. Which statement best describes the firm's compliance with the SRA Accounts Rules 2019?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The arrangement complies, because the bank is authorised in the United Kingdom and the account name includes both the firm's name and the word 'client'."
+        },
+        {
+          "key": "B",
+          "text": "The arrangement breaches the rules, because a client account may only be maintained at a branch or the head office of a bank or building society in England and Wales, and the Edinburgh centre is in Scotland."
+        },
+        {
+          "key": "C",
+          "text": "The arrangement breaches the rules, because a client account must be held at the same institution and branch as the firm's business account."
+        },
+        {
+          "key": "D",
+          "text": "The arrangement breaches the rules, because the account name should use the word 'trust' rather than the word 'client'."
+        },
+        {
+          "key": "E",
+          "text": "The arrangement is permitted, provided the firm records the reason for using the Edinburgh centre and reviews the arrangement every five weeks."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Rule 3.1 of the SRA Accounts Rules 2019 permits a client account to be maintained only at a branch or head office of a bank or building society in England and Wales. Scotland is not within that description, so an account at the Edinburgh commercial centre would breach rule 3.1 however favourable its terms. Rule 3.2 requires the account name to include the name of the authorised body and the word 'client', which 'Harlow & Rees Client Account' does, and rule 3.3 forbids using a client account to provide banking facilities, which is not proposed. Those points are therefore not the problem. Nothing in the rules requires a client account to be at the same bank or branch as the business account, and no rule requires the choice of bank to be recorded or reviewed every five weeks. Option A is the closest distractor: an authorised UK bank and a compliant name are necessary, but they do not cure a location outside England and Wales.",
+      "whyWrong": {
+        "A": "A UK authorisation and a compliant name are not enough: rule 3.1 also requires the branch or head office to be in England and Wales, and Edinburgh is in Scotland.",
+        "C": "There is no rule requiring the client account to be held at the same institution or branch as the business account; each account has its own purpose.",
+        "D": "Rule 3.2 requires the word 'client' in the account name; 'trust' is not the prescribed word.",
+        "E": "No rule requires the choice of bank to be recorded or reviewed every five weeks; that is not a condition of compliance."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rules 3.1, 3.2 and 3.3",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Solicitors Accounts — client and business accounts (SRA Accounts Rules 2019, rr 3.1, 3.2, 3.3)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-38",
+      "createdAt": "2026-12-09T14:30:00.000Z",
+      "verifiedAt": "2026-12-14T04:32:38.025Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-197",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-184"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:30:18.894Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0011",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "ledgers-and-bookkeeping"
+      ],
+      "stem": "An accounts manager who joined a three-partner firm last month reviews the firm's books. She finds that receipts and payments of client money are entered in client ledgers identified by client name and matter, and that the firm keeps a list of client ledger balances with a running total. However, the firm records receipts and payments through its client bank accounts on loose deposit slips kept in a box, and does not produce any single record showing a running total of transactions through those accounts. One partner says this has always been the practice and asks whether anything needs to change. Which statement best describes the firm's position under the SRA Accounts Rules 2019?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The firm's position is compliant, because the ledger balances list with a running total is the only record the rules require."
+        },
+        {
+          "key": "B",
+          "text": "The firm's position is compliant, provided the missing record is prepared in time for the next accountant's report."
+        },
+        {
+          "key": "C",
+          "text": "The firm is in breach, because it should be keeping a separate bank account for each client rather than separate ledger accounts."
+        },
+        {
+          "key": "D",
+          "text": "The firm is in breach, because rule 8.1(c) requires a cash book showing a running total of all transactions through its client bank accounts."
+        },
+        {
+          "key": "E",
+          "text": "The firm is in breach, because client ledgers must be identified only by matter reference and must not name the client."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Rule 8.1 of the SRA Accounts Rules 2019 requires you to keep and maintain accurate, contemporaneous and chronological records in order to: record in client ledgers identified by the client's name and an appropriate description of the matter all receipts and payments which are client money on the client side, and all receipts and payments which are not client money and bills of costs on the business side (rule 8.1(a)); maintain a list of all the balances shown by the client ledger accounts with a running total (rule 8.1(b)); and provide a cash book showing a running total of all transactions through client accounts held or operated by you (rule 8.1(c)). The firm complies with rule 8.1(a) and (b), but keeping deposit slips in a box is not a cash book showing a running total, so rule 8.1(c) is not met. The breach is current and is not cured by preparing the record later for the accountant's report. The remedy is to maintain a proper cash book, and separately to store all accounting records securely and retain them for at least six years under rule 13.1. Option D correctly identifies the missing record and the provision that requires it.",
+      "whyWrong": {
+        "A": "Rule 8.1 requires three distinct records; the balances list with a running total satisfies rule 8.1(b) only and does not replace the cash book required by rule 8.1(c).",
+        "B": "Rule 8.1 requires the records to be kept and maintained accurately and contemporaneously, and rule 8.3 requires reconciliation every five weeks, so a record produced later for the accountant's report does not cure the breach.",
+        "C": "The rules require client money to be kept separate from the firm's money (rule 4.1), not a separate bank account for each client; separate client ledgers, which the firm does keep, are the rule 8.1(a) requirement.",
+        "E": "Rule 8.1(a) expressly requires client ledgers to be identified by the client's name and an appropriate description of the matter, so identifying them by client name is correct and not the defect."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rule 8.1",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rule 8.3 (five-weekly reconciliation) and rule 13.1 (retention of accounting records for at least six years)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rule 4.1",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Solicitors Accounts — ledgers, cash books and double-entry bookkeeping (SRA Accounts Rules 2019, r 8)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-38",
+      "createdAt": "2026-12-09T10:05:00.000Z",
+      "verifiedAt": "2026-12-14T04:32:38.042Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-197",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-170"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:30:30.996Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0012",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "breaches-and-remedies"
+      ],
+      "stem": "A cashier at a solicitors' firm pays a bill for the firm's own professional costs out of the client account of a client whose matter is continuing, without giving the client any bill or written notification of the costs. The firm is not holding enough money for that particular client to cover the payment, so other clients' money is used to make up the shortfall. The managing partner discovers the payment two days later and takes no steps at all, telling the cashier that things will be put right when the matter finishes. The firm has a COFA. Which statement best describes what the firm must do now?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Correct the breach promptly by replacing the money in the client account immediately, and record the breach so it can be reported to the SRA as required."
+        },
+        {
+          "key": "B",
+          "text": "Wait until the client's matter is completed and then deduct the sum from the money held, so that no correction is needed."
+        },
+        {
+          "key": "C",
+          "text": "Notify the client of the error and, if the client has no objection, take no further action because the client is the only person affected."
+        },
+        {
+          "key": "D",
+          "text": "Leave the money in place and report the payment in the next accountant's report covering the accounting period."
+        },
+        {
+          "key": "E",
+          "text": "Apply to the SRA for prior written authorisation to regularise the withdrawal, and then report the matter to the firm's COLP."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Rule 6.1 of the SRA Accounts Rules 2019 requires you to correct any breach of the rules promptly upon discovery, and any money improperly withheld or withdrawn from a client account must be immediately paid into the account or replaced as appropriate. Rule 5.3 also prohibits withdrawal where insufficient funds are held for that specific client or third party, and rule 4.3 requires a bill or written notification of costs before client money is transferred to pay the firm's costs. The payment therefore breached rules 4.3, 5.3 and 6.1, and because it draws on other clients' money the shortage must be made good at once, not at the end of the matter. The breach must also be recorded so that it can be reported: the COFA must take all reasonable steps to ensure compliance with the Accounts Rules and to ensure a prompt report to the SRA of facts capable of amounting to a serious breach (Code of Conduct for Firms, paragraph 9.2(a) and (b)), and the SRA's warning notice on money missing from client account requires a shortage to be replaced in full immediately. Option A states the duty to correct and the reporting route.",
+      "whyWrong": {
+        "B": "Rule 6.1 requires a breach to be corrected promptly upon discovery and any improperly withdrawn money to be replaced immediately; waiting for the matter to finish leaves a live shortage funded by other clients in the meantime.",
+        "C": "The client's consent cannot cure a breach of rule 6.1, and the shortfall is met from other clients' money, so the client is not the only person affected.",
+        "D": "Rule 6.1 requires immediate correction, not disclosure in the accountant's report; the accountant's report is no substitute for replacing the money and reporting a serious breach.",
+        "E": "Rule 5.1(c) allows SRA authorisation for certain withdrawals, but it is not a means of retrospectively curing an unauthorised withdrawal, and rule 6.1 requires the money to be replaced at once rather than an application to regularise it."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rule 6.1",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rules 4.3, 5.1(c) and 5.3",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Firms, paragraphs 9.2(a) and 9.2(b)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA warning notice, Money missing from client account (published 21 June 2024)",
+          "url": "https://www.sra.org.uk/solicitors/guidance/money-missing-client-account/"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Solicitors Accounts — breaches of the Accounts Rules and remedies (SRA Accounts Rules 2019, r 6)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/glm-5.3-flash:author-38",
+      "createdAt": "2026-12-09T10:10:00.000Z",
+      "verifiedAt": "2026-12-14T04:32:38.056Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-197",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-170"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:30:43.851Z",
         "disputesResolved": 0
       }
     },

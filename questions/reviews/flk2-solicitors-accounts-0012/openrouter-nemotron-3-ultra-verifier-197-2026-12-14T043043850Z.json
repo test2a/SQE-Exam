@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0012",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-197",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Rule 6.1 SRA Accounts Rules 2019 requires prompt correction of breaches; improperly withdrawn money must be immediately replaced. Payment breached rules 4.3 (no bill), 5.3 (insufficient client-specific funds), and 6.1. Shortfall funded by other clients' money requires immediate replacement. Option B wrong: waiting for matter end leaves live shortage. Option C wrong: client consent cannot cure rule 6.1 breach; other clients affected. Option D wrong: accountant's report not substitute for immediate correction. Option E wrong: rule 5.1(c) is for prior authorisation, not retrospective cure; rule 6.1 requires immediate replacement. All distractors wrong for distinct reasons; answer A correct.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-14T04:30:43.851Z"
+}

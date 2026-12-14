@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0010",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-197",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Rule 3.1 SRA Accounts Rules 2019 requires client account at branch/head office in England and Wales; Edinburgh is in Scotland so breaches rule 3.1. Option A fails because UK authorisation + compliant name don't cure wrong jurisdiction. Option C wrong: no same-bank requirement. Option D wrong: rule 3.2 requires 'client' not 'trust'. Option E wrong: 5-week rule (rr 8.2-8.3) is for reconciliations, not bank choice recording. All distractors wrong for distinct reasons; answer B correct.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-14T04:30:18.894Z"
+}

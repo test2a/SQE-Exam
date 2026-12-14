@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0012",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-197",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "LRA 2002 s 27(1)/(2)(f): legal charge over registered estate doesn't operate at law until registered; investor's January deed only equitable, priority unprotected (not registered charge, no notice, not Sch 3). s 28 basic rule subject to ss 29/30. s 29(1): registrable dispositions for value (transfer + bank's charge) completed by registration on 1 May postponed any unprotected interest. Investor's 4 May application can't restore lost priority. Actual notice irrelevant under s 29 — priority by registration alone. Option A wrong: s 28 subject to s 29(1) postponement. Option C wrong: s 27(1)/(2)(f) means legal charge doesn't operate at law until registered. Option D wrong: s 29(2) protects only registered charge/notice/Sch 3/register exception; actual notice of unprotected interest irrelevant. Option E wrong: unregistered charge is s 27(2)(f) registrable disposition, not Sch 3 overriding interest. All distractors wrong for distinct reasons; answer B correct.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/27"
+  ],
+  "checkedAt": "2026-12-14T04:32:19.169Z"
+}

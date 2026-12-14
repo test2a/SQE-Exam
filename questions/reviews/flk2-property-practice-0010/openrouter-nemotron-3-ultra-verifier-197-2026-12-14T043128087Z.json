@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0010",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-197",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "LTA 1954 s 38A(3) + 2003 Order Sch 2: exclusion void unless notice served ≥14 days before tenancy (para 2) OR if <14 days, notice before tenancy AND statutory declaration in para 8 form before tenancy (para 4). Here: notice 19 Feb, completion 1 Mar = 10 days (<14); para 7 declaration (not statutory declaration) on 25 Feb. Para 2 not met; para 4 requires para 8 statutory declaration before completion — not done. Exclusion void; ss 24-28 apply; tenant has renewal right. Option B wrong: service before completion insufficient without 14 days or statutory declaration. Option C wrong: formal procedure required, not understanding test. Option D wrong: lease valid, only exclusion fails. Option E wrong: statutory declaration must be before completion, not after. All distractors wrong for distinct reasons; answer A correct.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2003/3096/schedule/2/made"
+  ],
+  "checkedAt": "2026-12-14T04:31:28.087Z"
+}

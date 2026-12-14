@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0011",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-197",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "LTA 1927 s 18(1): damages for breach of repairing covenant capped at diminution in value of reversion. Here cost £86,000, diminution £35,000 → cap £35,000. Option A wrong: cost of works not measure due to statutory cap. Option B wrong: cap limits to diminution, doesn't abolish claim; £35,000 recoverable. Option C wrong: claim valid after tenancy ends; not nominal (real £35,000 loss). Option D wrong: absence of demolition limb doesn't make cost the measure; general cap still applies. All distractors wrong for distinct reasons; answer E correct.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/17-18/36/section/18"
+  ],
+  "checkedAt": "2026-12-14T04:31:46.851Z"
+}
