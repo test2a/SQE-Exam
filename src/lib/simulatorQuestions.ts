@@ -89,10 +89,10 @@ const NOTES: Record<string, StepNotes> = {
   },
   // Director with a salary and dividends, the dividend rates split across two bands.
   'flk1-business-law-and-practice-0016': {
-    A: { step: 'the dividends above the 500 pound allowance are charged at the upper dividend rate only', verdict: 'The salary has not filled the basic band, so part of the dividends is still at the dividend basic rate.' },
+    A: { step: 'the dividends above the 500 pound allowance are all charged at the upper dividend rate', verdict: 'The salary has not filled the basic band, so part of the dividends is still at the dividend basic rate.' },
     C: { step: 'all of the income is taxed at 20 per cent after the personal allowance', verdict: 'Dividends are not ordinary income; they are charged at dividend rates.' },
     D: { step: 'the dividends above the allowance are all charged at the 10.75 per cent dividend basic rate', verdict: 'The dividends cross into the higher rate band, where the dividend upper rate applies to the part above it.' },
-    E: { step: 'the dividends are taxed before the salary and Class 1 national insurance is added', verdict: 'Dividends are the top slice, and the question asks for income tax alone, so neither step belongs.' },
+    E: { step: 'the dividends are taxed first and Class 1 national insurance is added', verdict: 'Dividends are the top slice, and the question asks for income tax alone, so neither step belongs.' },
   },
   // Employee national insurance.
   'flk1-business-law-and-practice-0018': {
