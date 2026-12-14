@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0029",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "llp-law"
+  ],
+  "stem": "Two accountants who have traded for years as an ordinary partnership are forming a limited liability partnership, and the incorporation document has been delivered to the registrar with the required statement. Before they move the existing clients across, they ask what the new body will actually be. They are worried that a member who signs a separate office lease, if that member later becomes insolvent, will expose the other member personally. They also want to know whether having two members prevents the body from being a separate entity. Which statement best describes the effect of incorporation under the Limited Liability Partnerships Act 2000?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The members of the new body become jointly and severally liable, alongside it, for every debt it incurs in its business."
+    },
+    {
+      "key": "B",
+      "text": "The body remains an unincorporated association, and the liability of its members is governed by the general law of partnership."
+    },
+    {
+      "key": "C",
+      "text": "A body corporate with legal personality separate from its members, whose members are liable only as the Act provides."
+    },
+    {
+      "key": "D",
+      "text": "The body has a legal personality separate from its members only once the registrar has registered its first annual accounts."
+    },
+    {
+      "key": "E",
+      "text": "A body corporate in which every member is liable, in equal shares, for a debt unless the creditor was told that the body exists."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 1(2) of the Limited Liability Partnerships Act 2000 provides that an LLP is a body corporate, with legal personality separate from that of its members, which is formed by being incorporated under the Act. That separation arises on incorporation by registration, not on the delivery of accounts later, so D misstates when the personality begins. Section 2(1) supplies the three steps: two or more persons associated for carrying on a lawful business with a view to profit must subscribe their names to an incorporation document, that document or a copy must be delivered to the registrar, and a statement of compliance must be delivered by a solicitor engaged in the formation or by a subscriber. Section 4(2) then confirms that any other person may become a member by agreement with the existing members, so a body with only two members is an ordinary LLP. On liability, s 1(4) provides only that the members have such liability to contribute to the assets of the LLP on winding up as the Act provides, and s 1(5) disapplies the general law of partnership except so far as the Act or another enactment provides. Option C states both limbs correctly: separate personality, and liability confined to what the Act provides.",
+  "whyWrong": {
+    "A": "Joint and several liability of the members for the LLP's debts is the position of an ordinary partnership; s 1(4) limits the members' liability to contribute to the LLP's assets on winding up to what the Act provides, and s 1(5) disapplies the general law of partnership.",
+    "B": "Section 1(2) makes incorporation create a body corporate with legal personality separate from its members, and s 1(5) provides that, except so far as the Act or another enactment provides, the law relating to partnerships does not apply to an LLP.",
+    "D": "Section 1(2) attaches separate legal personality to the body corporate formed by being incorporated under the Act, and s 3(4) makes the registrar's certificate conclusive evidence of incorporation; no later registration of accounts is required.",
+    "E": "Section 1(2) creates separation from incorporation and s 8 governs designated members; nothing in the Act makes members liable for the LLP's debts in equal shares or makes liability turn on notice to the registrar."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limited Liability Partnerships Act 2000, s 1(2), (3), (4) and (5) (body corporate with legal personality separate from its members; members' liability to contribute to assets; general law of partnership disapplied)",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Limited Liability Partnerships Act 2000, s 2(1) (incorporation document subscribed by two or more persons associated for carrying on a lawful business with a view to profit, delivery to the registrar, and statement of compliance)",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/2"
+    },
+    {
+      "type": "statute",
+      "cite": "Limited Liability Partnerships Act 2000, s 3(1) and (4) (incorporation by registration; registrar's certificate is conclusive evidence of incorporation)",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/3"
+    },
+    {
+      "type": "statute",
+      "cite": "Limited Liability Partnerships Act 2000, s 4(2) (any other person may become a member by agreement with the existing members)",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business law and practice - limited liability partnerships: incorporation by registration, the LLP as a body corporate with legal personality separate from its members, and the exclusion of partners' joint and several liability",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-73",
+  "createdAt": "2026-12-14T08:40:00.000Z"
+}
