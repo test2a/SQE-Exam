@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0007",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-198",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "My answer before reading key: C. Resulting trust presumed in payer's favour proportionate to contribution, rebuttable by evidence of intention to gift at time of purchase. No presumption of advancement between unrelated friends. Option D fails by calling presumption irrebuttable. All four distractors wrong for distinct reasons: A ignores resulting trust; B invents advancement for friends and signed declaration requirement; D makes presumption irrebuttable; E substitutes discretionary conduct-based division. Reasoning correctly applies Dyer v Dyer and Tinsley v Milligan. Law current at 2026-12-03 and today. In scope for FLK2 Trusts resulting trusts.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1925/20/section/60"
+  ],
+  "checkedAt": "2026-12-14T04:33:12.305Z"
+}

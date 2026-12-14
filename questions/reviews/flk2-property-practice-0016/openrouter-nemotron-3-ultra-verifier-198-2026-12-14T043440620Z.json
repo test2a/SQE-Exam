@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0016",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-198",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "My answer before reading key: C. SRA Code of Conduct para 8.1 requires identifying who you are acting for; para 8.7 requires giving best possible information about pricing and likely overall cost at engagement and as matter progresses. Facts raise real doubt: company named as purchaser but director paying personally for son, company off transfer. Director asks to act without sending anything further. Option C correctly requires written confirmation of client identity and clear costs information before work proceeds. Option A wrongly treats retainer as implied agreement, ignoring para 8.1/8.7. Option B wrongly equates title papers with client identification/costs info. Option D wrongly claims company cannot instruct without all directors signing. Option E wrongly limits to fee estimate and leaves identity/beneficial ownership to client. All distractors wrong for distinct reasons. Verified paras 8.1 and 8.7 on SRA website. Law current. In scope for FLK2 Property Practice instructions and client care.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-14T04:34:40.620Z"
+}

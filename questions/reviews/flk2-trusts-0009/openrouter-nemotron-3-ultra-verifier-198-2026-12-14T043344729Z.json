@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0009",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-198",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "My answer before reading key: B. Trustee Act 1925 s 39 allows retirement without replacement where a trust corporation or at least two trustees remain, by deed from retiring trustee and co-trustees' deed of consent. Conditions met: two will remain, deed has no restriction, both co-trustees willing. Option A fails: no unilateral right to resign on notice. Option C ignores s 39's specific provision for retirement without replacement. Option D is wrong: court leave is fallback, not required when s 39 conditions met. Option E overstates beneficiaries' consent: it does not itself operate as retirement; statutory deed and co-trustee consent still required. All four distractors wrong for distinct reasons. Reasoning correctly applies s 39, distinguishes from s 36. Verified s 39 text on legislation.gov.uk. Law current. In scope for FLK2 Trusts appointment and removal.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/section/39"
+  ],
+  "checkedAt": "2026-12-14T04:33:44.729Z"
+}

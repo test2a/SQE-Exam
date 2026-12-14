@@ -1,7 +1,7 @@
 {
-  "bankVersion": "58db036740bf",
-  "generatedAt": "2026-12-14T04:32:38.057Z",
-  "lastVerifiedAt": "2026-12-14T04:32:38.056Z",
+  "bankVersion": "847bcfc0b1d7",
+  "generatedAt": "2026-12-14T04:35:31.849Z",
+  "lastVerifiedAt": "2026-12-14T04:35:31.848Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -5215,6 +5215,87 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-land-law-0011",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "land-law",
+      "topics": [
+        "registration-formalities-and-overriding-interests"
+      ],
+      "stem": "A landlord owns a registered freehold flat and let it to a tenant for a term of five years at a market rent, taking no premium. The tenant moved in and has occupied the flat continuously ever since. Nothing about the lease was ever entered in the register. The landlord now transfers the flat to a buyer for a full market price, and the buyer asks you whether the tenant's lease will bind it. The buyer had not inspected the flat and did not know the tenant was there. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The lease overrides the transfer under paragraph 1 of Schedule 3 to the Land Registration Act 2002, so the buyer takes subject to it."
+        },
+        {
+          "key": "B",
+          "text": "The lease is void against the buyer, because a lease of more than three years must be completed by registration to bind anyone."
+        },
+        {
+          "key": "C",
+          "text": "The lease overrides the transfer only because the tenant is in actual occupation, paragraph 1 having no application to a five-year term."
+        },
+        {
+          "key": "D",
+          "text": "The lease does not bind the buyer, because the buyer gave valuable consideration and had no actual knowledge of the lease."
+        },
+        {
+          "key": "E",
+          "text": "The lease binds the buyer only if the tenant entered a notice against the landlord's title before the transfer was registered."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 29(1) of the Land Registration Act 2002 postpones to a registrable disposition for valuable consideration any interest whose priority is not protected at the time of registration, and section 29(2)(a)(ii) treats an interest as protected if it falls within any paragraph of Schedule 3. Paragraph 1 of Schedule 3 covers a leasehold estate granted for a term not exceeding seven years from the date of the grant, except a lease whose grant falls within section 4(1)(d), (e) or (f) and a lease whose grant is a registrable disposition. This grant is five years at a market rent with no premium. The section 4(1)(d) and (e) exceptions do not apply to it: they concern a grant in which possession is deferred beyond three months and a grant in pursuance of the right to buy out of an unregistered estate, not the length of the term. The grant is also not a registrable disposition, because section 27(2)(b) requires registration of the grant of a term of years absolute out of a registered estate only where the term exceeds seven years, takes effect in possession more than three months after the grant, is discontinuous, or arises under the right to buy. A five-year term therefore falls squarely within paragraph 1 of Schedule 3 and overrides the transfer. Paragraph 2 is not the operative provision: although the tenant is also in actual occupation, paragraph 1 protects the short lease whether or not the buyer inspected or knew of it.",
+      "whyWrong": {
+        "B": "A five-year grant out of a registered estate is not a registrable disposition, because section 27(2)(b) of the Land Registration Act 2002 requires registration only for a term of more than seven years, for possession deferred beyond three months, for a discontinuous term, or for a grant under the right to buy. Paragraph 1 of Schedule 3 accordingly makes the lease an overriding interest.",
+        "C": "Paragraph 1 does apply to a five-year term: it covers terms not exceeding seven years from the date of the grant, and neither of its two exceptions is satisfied here. The lease is protected by paragraph 1 independently of the tenant's occupation, so the reason given in this option is wrong even though the outcome is right.",
+        "D": "Actual knowledge is a condition only under paragraph 2(c), for interests of a person in actual occupation whose occupation is not obvious. Paragraph 1 protects a short lease without any requirement of knowledge or inspection.",
+        "E": "A notice in the register is one route to protection under section 29(2)(a)(i), but an interest falling within Schedule 3 is protected without one under section 29(2)(a)(ii). The lease is overriding, so the absence of a notice does not defeat it."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 29(1) and (2) (registered dispositions for valuable consideration and the meaning of protected priority)",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, Sch 3 para 1 (unregistered interests which override: leasehold estate granted for a term not exceeding seven years)",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, Sch 3 para 2 (unregistered interests which override: interests of persons in actual occupation)",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3"
+        },
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 27 (dispositions required to be registered)",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/27"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Land Law — overriding interests: LRA 2002 Sch 3 paras 1 and 2",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-42",
+      "createdAt": "2026-12-10T09:05:00.000Z",
+      "verifiedAt": "2026-12-14T04:35:31.719Z",
+      "verification": {
+        "approvals": 3,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-198",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-192",
+          "agent:bharatcode/glm-5.3-flash:verifier-185"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:34:14.775Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-land-law-0012",
       "revision": 1,
       "flk": "FLK2",
@@ -6172,6 +6253,166 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-14T04:32:19.169Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0016",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "instructions-and-client-care"
+      ],
+      "stem": "Your firm has been instructed to act on the purchase of a house in England for a limited company. On the telephone, one of the two directors tells you that the other director will be paying from a personal account in her own name, that she is buying the house for her son to live in, and that the company will not be on the transfer. Before you order any searches, the first director says the price is confidential and asks you to act on that basis without sending anything further, because the second director has already seen the title papers. Which course of action best reflects your obligations on taking instructions and client care under the SRA Code of Conduct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Accept the instruction, because on these facts the retainer arises the moment a client requests work and the contract of retainer is a matter of implied agreement."
+        },
+        {
+          "key": "B",
+          "text": "Rely on the second director having seen the title papers, since a client is taken to know the terms of the retainer once papers are supplied."
+        },
+        {
+          "key": "C",
+          "text": "Confirm in writing who the client is, and give the client the best information about pricing and likely overall cost before work proceeds."
+        },
+        {
+          "key": "D",
+          "text": "Decline the instruction, because a company cannot be a client of a solicitor unless every director has signed the retainer."
+        },
+        {
+          "key": "E",
+          "text": "Ask only for a signed estimate of fees, since the identified issues about identity and beneficial ownership are matters for the client."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Paragraph 8.1 of the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs requires you to identify who you are acting for in relation to any matter, and paragraph 8.7 requires you to ensure that clients receive the best possible information about how their matter will be priced and, both at the time of engagement and when appropriate as their matter progresses, about the likely overall cost of the matter and any costs incurred. Both apply from the outset, before searches are ordered. The facts give real reason to doubt who the client is: a company is named as purchaser, yet a director is paying personally in her own name, the property is for her son, and the company will not take the transfer. The SRA guidance on client care letters and on costs confirms that costs information must be clear at the outset and as the matter progresses, and that the client is not made aware merely by receiving title papers or a bare figure. The best advice is therefore to record the identity of the client in writing and to give clear costs information before the work proceeds.",
+      "whyWrong": {
+        "A": "A retainer is a contract, and likening it to a matter of implied agreement does not answer the point. The obligation in paragraph 8.7 to give the best possible information about pricing and likely overall cost arises on engagement and continues as the matter progresses; it is not displaced once work has begun.",
+        "B": "Title papers tell the client nothing about who the solicitor acts for or what the matter will cost. Paragraph 8.1 requires you to identify the client, and paragraph 8.7 requires costs information to be given; supplying documents is not a substitute for either.",
+        "D": "A company can instruct a solicitor; a client is not made a client only by every director signing the retainer. Declining the instruction is not required by the Code, and would not resolve the doubt about who the purchaser is.",
+        "E": "An estimate of fees does not discharge paragraph 8.1. Who the client is, and the fact that a director is buying personally for a relative with the company off the transfer, are matters the solicitor must clarify and record rather than leaving to the client."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, paragraph 8.1 (client identification)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, paragraph 8.7 (information about how the matter will be priced and likely overall cost)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Firms, paragraph 7.1(c) (paragraphs 8.6 to 8.11 applied to the firm), and paragraph 8.3 (complaints information in writing at the time of engagement)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA, Client care letters (updated 25 November 2019)",
+          "url": "https://www.sra.org.uk/solicitors/guidance/client-care-letters/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA, Extension of Fixed Recoverable Costs - Client Costs Information (9 October 2023), quoting paragraph 8.7",
+          "url": "https://www.sra.org.uk/news/news/sra-update-120-fixed-costs-regime/"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice — instructions and client care: identifying the client and giving costs information at the time of engagement (SRA Code of Conduct for Solicitors paras 8.1, 8.7)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-55",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "verifiedAt": "2026-12-14T04:35:31.750Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-198",
+          "agent:bharatcode/glm-5.3-flash:verifier-191"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:34:40.620Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0018",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "title-investigation-unregistered"
+      ],
+      "stem": "Your firm acts for the buyer of a freehold farmhouse in England whose title is not registered, and the contract is made in 2026 on the Standard Conditions of Sale with nothing said about the period of title. The seller's solicitors send a bundle containing an abstract of the deeds, beginning with a conveyance of the freehold dated 2 March 2009 in which the seller's predecessor was the purchaser for value, and running through to a transfer to the seller dated 2021. Older deeds are held by a family trust and are not offered. The bundle is not indexed, not chronological and has no covering schedule. The buyer's lender requires an unqualified report on title. Which statement best describes the buyer's position on the period of title and the form of the bundle supplied?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The buyer can require the seller to deduce a title beginning with a conveyance not less than forty years old, because that is the statutory period."
+        },
+        {
+          "key": "B",
+          "text": "The buyer can require the seller to deduce a title beginning with a conveyance not less than thirty years old, because that period was fixed in 1925."
+        },
+        {
+          "key": "C",
+          "text": "The buyer can require the seller to deduce a title going back to the first conveyance of the freehold, since the seller's title is not registered."
+        },
+        {
+          "key": "D",
+          "text": "The March 2009 conveyance is a good root of title, and the buyer may require the bundle to be arranged chronologically and indexed."
+        },
+        {
+          "key": "E",
+          "text": "The buyer can require the seller to deduce a title beginning with a conveyance not less than fifty years old, because the seller holds no first registration."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "An unregistered title is deduced by an epitome of title: an abstract, or a bundle of copy documents, that begins with a good root of title. A good root is a document that deals with the whole legal and equitable interest, contains a description of the property, shows the vendor as owner, and does not cast doubt on the title, such as a conveyance on sale for value. The conveyance of 2 March 2009 is of that character. Section 44(1) of the Law of Property Act 1925, as amended by section 23 of the Law of Property Act 1969, fixes the statutory period of commencement of title at fifteen years for contracts made after 1 January 1970 where the contract expresses no contrary intention, so a conveyance made in 2009 lies more than fifteen years before a 2026 contract and is a good root at common law. What the buyer's solicitor should insist on is presentation: the authorities require the documents to be abstracted in chronological order, and an unindexed bundle out of sequence is not a proper epitome. The older deeds need not be produced, and the seller's title does not have to go back further than the root.",
+      "whyWrong": {
+        "A": "Forty years was the period of commencement of title before the Law of Property Act 1925; section 44(1) of the 1925 Act replaced it with thirty years, reduced to fifteen by section 23 of the Law of Property Act 1969. No forty-year period applies to this contract.",
+        "B": "Thirty years is the penal figure that appeared in the original text of section 44(1) of the 1925 Act. Section 23 of the Law of Property Act 1969 substituted fifteen years for contracts made after its commencement on 1 January 1970, so the thirty-year point is out of date.",
+        "C": "The statutory period of commencement of title is a floor, not an obligation to trace back to the earliest conveyance. Section 45(1)(a) of the 1925 Act, reinforced by section 44(8), means the buyer may not call for documents dated before the period of commencement of title, and is not concerned with matters before that date.",
+        "E": "Fifty years has never been the statutory period of commencement of title. First registration is irrelevant here: the statutory period applies to contracts for the sale of unregistered land, and section 44(12) of the 1925 Act excludes only registered land."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 44(1) (period of commencement of title), s 44(8) (notice of matters before that period) and s 44(12) (exclusion of registered land)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/44"
+        },
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1969, s 23 (reduction of statutory period of title to fifteen years) and s 31(2) (commencement on 1 January 1970)",
+          "url": "https://www.legislation.gov.uk/ukpga/1969/59/section/23"
+        },
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 45(1)(a) (documents dated before the commencement of the title may not be required)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/45"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Property Law and Practice — investigating unregistered title: the fifteen-year period of commencement of title (LPA 1925 s 44(1) as amended by LPA 1969 s 23), the root of title and the epitome of title",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-55",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "verifiedAt": "2026-12-14T04:35:31.777Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-198",
+          "agent:bharatcode/glm-5.3-flash:verifier-191"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:35:06.156Z",
         "disputesResolved": 0
       }
     },
@@ -7490,6 +7731,222 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-09T07:42:53.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0007",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "resulting-trusts"
+      ],
+      "stem": "Two friends, neither related to the other, agree to buy a flat together but put the legal title in one name only, to simplify the mortgage. They take no declaration of trust. Each paid half the purchase price from savings held in her own name. Years later they fall out, and the friend whose name is not on the title claims a half share. The registered owner says the price came from her friend with no strings attached, so the whole flat is hers. Which statement best describes the position in law?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The registered owner keeps the whole flat, because a person who pays the price but takes no interest in the title has no claim on it at all."
+        },
+        {
+          "key": "B",
+          "text": "The registered owner keeps the whole flat, because a gift of the price is presumed between friends and can be rebutted only by a signed declaration of trust."
+        },
+        {
+          "key": "C",
+          "text": "A resulting trust is presumed in the payer's favour in proportion to her contribution, and the registered owner may rebut it by showing the payer intended a gift at the time of the purchase."
+        },
+        {
+          "key": "D",
+          "text": "The payer takes a half share automatically, because a contribution to the purchase price vests a beneficial interest in her and the presumption cannot be rebutted once the price is paid."
+        },
+        {
+          "key": "E",
+          "text": "The court will divide the flat according to the parties' conduct over the years of occupation, because the parties are not married and no presumption operates."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Where one person pays the purchase price and the property is conveyed into another's name, equity presumes that the payer did not intend to give the beneficial interest away. The interest is held on a resulting trust for the payer, and where two people contribute the presumption is that they take in proportion to their contributions: Dyer v Dyer (1788) 2 Cox Eq Cas 92, where Eyre CB described the trust as following from the ordinary state of mind of a purchaser, that he does not part with value for nothing. The presumption is rebuttable by evidence of the payer's actual intention at the time of purchase. The exception that matters here is absent: the presumption of advancement, which presumes a gift, applies to certain relationships such as a parent buying in a child's name, and these friends are unrelated. Tinsley v Milligan [1994] 1 AC 340 shows the resulting trust doing exactly this work as between joint contributors whose names were not both on the title. Option D is the closest distractor: it gives the right result but calls the presumption irrebuttable, and it can be displaced by proof of a genuine intention to give.",
+      "whyWrong": {
+        "A": "A resulting trust follows the money: the payer of part of the price can claim a beneficial interest even though she took no legal title.",
+        "B": "Between unrelated friends there is no presumption of advancement; a gift may be shown by evidence of intention and does not require a signed declaration of trust.",
+        "D": "The resulting trust is a presumption, not a rule of law, and it yields to evidence that the payer intended to make a gift at the time of purchase.",
+        "E": "The claim is a proprietary one determined by the contributions and the payer's intention at the time of purchase, not a discretionary division based on the years of occupation."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Dyer v Dyer (1788) 2 Cox Eq Cas 92; 30 ER 42"
+        },
+        {
+          "type": "case",
+          "cite": "Tinsley v Milligan [1994] 1 AC 340"
+        },
+        {
+          "type": "case",
+          "cite": "Shephard v Cartwright [1955] AC 431 (presumption of advancement and its rebuttal)"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Trusts — resulting trusts (presumption of a resulting trust and rebuttal; presumption of advancement)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-34",
+      "createdAt": "2026-12-09T07:20:00.000Z",
+      "verifiedAt": "2026-12-14T04:35:31.795Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-198",
+          "agent:bharatcode/glm-5.3-flash:verifier-181"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:33:12.305Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0008",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "constructive-trusts"
+      ],
+      "stem": "A property company instructs an individual to act as its agent in negotiating the purchase of a substantial commercial building. The agent is paid a fixed fee and the company gives him no authority to receive any payment from the seller. The seller separately agrees to pay the agent a commission of 200,000 pounds if the sale completes, and the agent does not tell the company about that agreement. The sale completes and the seller pays the commission. The company then discovers the payment. The company has suffered no measurable loss from the transaction, and the building has performed in line with the projections the agent prepared. The agent has since been declared bankrupt, and his trustee in bankruptcy says the 200,000 pounds forms part of his estate and must be shared among his creditors. Which statement best describes the position in law?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The company ranks as an ordinary unsecured creditor for 200,000 pounds, because the sum was received from the seller and never became trust property."
+        },
+        {
+          "key": "B",
+          "text": "The company may recover the 200,000 pounds only to the extent that it can show it suffered loss greater than that sum from the transaction."
+        },
+        {
+          "key": "C",
+          "text": "The company has a proprietary claim to the 200,000 pounds because the agent was a trustee of the property from the outset, having agreed to act for it."
+        },
+        {
+          "key": "D",
+          "text": "The company may recover the 200,000 pounds from the seller as money had and received, since the seller should not have paid a commission to a party acting for the buyer."
+        },
+        {
+          "key": "E",
+          "text": "The 200,000 pounds is held on constructive trust for the company, which has a proprietary claim in the agent's bankruptcy that outranks his other creditors."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "An agent who receives a secret commission in connection with his agency holds it on constructive trust for his principal. In FHR European Ventures LLP v Cedar Capital Partners LLC [2014] UKSC 45 the Supreme Court held that a bribe or secret commission accepted by an agent is held on trust for the principal, resolving the conflict between Lister and Attorney General for Hong Kong v Reid, and overruling the earlier domestic authorities to the contrary. The Court stressed the practical consequence: because the principal has a proprietary rather than merely personal claim, the money is unavailable to the agent's creditors if he becomes insolvent. That is the reverse of the position that would follow from an account of profits alone. In Boardman v Phipps [1967] 2 AC 46 the House of Lords applied the same no-profit rule to an agent who had profited from an opportunity arising from his fiduciary position, and held that he had to account for the gain. The absence of loss is irrelevant: liability to account does not depend on the principal having suffered a loss. Here the agent took an undisclosed commission from the seller, so the sum is held on constructive trust for the company.",
+      "whyWrong": {
+        "A": "This is the position that FHR European Ventures rejected. Because the secret commission is held on constructive trust from receipt, the company has a proprietary claim and does not rank with unsecured creditors.",
+        "B": "The liability to account for an unauthorised profit is not measured by the principal's loss; the fiduciary must account for the gain, and the principal can elect between the proprietary and personal remedies.",
+        "C": "The agent was an agent, not a trustee, of the building or of the company's property generally. The constructive trust arises over the secret commission itself, not over everything he holds.",
+        "D": "The claim is against the agent who took the money, not the payer. The Supreme Court in FHR treated the payer's liability as separate, and a claim against the seller would not give the company priority in the agent's bankruptcy."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "FHR European Ventures LLP v Cedar Capital Partners LLC [2014] UKSC 45; [2015] AC 250",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2014/45"
+        },
+        {
+          "type": "case",
+          "cite": "Boardman v Phipps [1967] 2 AC 46"
+        },
+        {
+          "type": "case",
+          "cite": "Rukhadze v Recovery Partners GP Ltd [2025] UKSC 10",
+          "url": "https://supremecourt.uk/cases/judgments/uksc-2023-0062"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Trusts — constructive trusts and fiduciary dealing",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-34",
+      "createdAt": "2026-12-09T10:40:41.000Z",
+      "verifiedAt": "2026-12-14T04:35:31.820Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-198",
+          "agent:bharatcode/glm-5.3-flash:verifier-171"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:33:26.541Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0009",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "trustees-appointment-and-removal"
+      ],
+      "stem": "A family trust of personal investments was set up by a deed twenty years ago. The deed names three original trustees and reserves no power of appointing or removing trustees to the settlor or to anyone else, and the settlor is now dead. One of the three trustees, who has served since the trust began, wishes to retire because of ill health. She wants to retire without any replacement being appointed, leaving the other two in office. The two continuing trustees agree that she should be allowed to go, and they are content to carry on as trustees of the fund. The beneficiaries are all adults and are absolutely entitled to the whole fund between them, and they consent to the arrangement. What is the most appropriate way for the retirement to be carried into effect?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She may retire by giving one month's written notice to the continuing trustees, since a trustee always has a unilateral right to resign."
+        },
+        {
+          "key": "B",
+          "text": "She may retire by deed declaring her wish to be discharged, provided her co-trustees consent by deed, because at least two trustees will remain."
+        },
+        {
+          "key": "C",
+          "text": "She cannot retire at all, because a trustee may only leave office where a replacement is appointed in her place."
+        },
+        {
+          "key": "D",
+          "text": "She may retire only with the leave of the court, because the trust deed contains no express power of removal."
+        },
+        {
+          "key": "E",
+          "text": "She may retire automatically because the beneficiaries are all adults and absolutely entitled, and their consent operates as a variation of the trust."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Trustee Act 1925 s 39 allows a trustee to retire without a new trustee being appointed in her place, provided that after her discharge there will be either a trust corporation or at least two persons acting as trustees. The retiring trustee must declare by deed that she is desirous of being discharged, and her co-trustees, and any other person empowered to appoint trustees, must by deed consent to the discharge and to the vesting of the trust property in the co-trustees alone. On these facts two trustees will remain, so the two-person condition is met, the deed contains no restriction, and both remaining trustees are willing to consent, so a deed of retirement on those lines is the correct route. Section 39 is a distinct provision from s 36, which deals with appointing a trustee in the place of one who has died, retired, refused, become unfit or incapable or is an infant. Option A is the nearest miss, and it fails because no trustee has any general power to resign on notice alone.",
+      "whyWrong": {
+        "A": "There is no general unilateral right of resignation. Retirement without replacement depends on the statutory conditions in Trustee Act 1925 s 39, or on an express power in the trust deed, and a bare notice to co-trustees is neither.",
+        "C": "This ignores s 39, which exists precisely so that a trustee can retire where no new trustee is appointed, as long as a trust corporation or at least two trustees remain in office.",
+        "D": "The court's power to appoint or replace trustees is a fallback where there is no other route to a workable trusteeship; nothing in s 39 requires the court's leave for a retirement that meets its conditions.",
+        "E": "A unanimous request by absolutely entitled adult beneficiaries may be able to compel a retirement, but it does not itself operate as a retirement, and the statute still requires the deed and the co-trustees' consent."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Trustee Act 1925, s 39",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/section/39"
+        },
+        {
+          "type": "statute",
+          "cite": "Trustee Act 1925, s 36",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/section/36"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Trusts — appointment and removal of trustees",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-34",
+      "createdAt": "2026-12-09T10:40:41.000Z",
+      "verifiedAt": "2026-12-14T04:35:31.848Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-198",
+          "agent:bharatcode/glm-5.3-flash:verifier-171"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-14T04:33:44.729Z",
         "disputesResolved": 0
       }
     },

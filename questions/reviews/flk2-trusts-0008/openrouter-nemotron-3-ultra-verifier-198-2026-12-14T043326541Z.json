@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0008",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-198",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "My answer before reading key: E. FHR European Ventures [2014] UKSC 45 established that an agent's secret commission is held on constructive trust for the principal, giving a proprietary claim that outranks unsecured creditors in bankruptcy. Loss is irrelevant. Option A is the pre-FHR position rejected by the Supreme Court. Option B wrongly ties recovery to loss. Option C overstates: the agent was an agent, not a trustee of the building; the trust attaches to the commission. Option D misdirects the claim against the seller, which would not give priority in the agent's bankruptcy. All four distractors fail for distinct reasons. Reasoning correctly applies FHR and Boardman v Phipps. Law current at 2026-12-03 and today. In scope for FLK2 Trusts constructive trusts.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2014/45"
+  ],
+  "checkedAt": "2026-12-14T04:33:26.541Z"
+}

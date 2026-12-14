@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-land-law-0011",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-198",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "My answer before reading key: A. Sch 3 para 1 LRA 2002 protects a leasehold estate granted for term not exceeding 7 years, except if grant falls within s 4(1)(d),(e),(f) or is a registrable disposition. Here: 5-year term, market rent, no premium, possession immediate (not deferred >3 months), not discontinuous, not right to buy. Not a registrable disposition under s 27(2)(b) (requires >7 years, deferred possession, discontinuous, or right to buy). Not within s 4(1)(d),(e),(f) exceptions. Therefore para 1 applies and lease overrides transfer regardless of buyer's knowledge or inspection. Para 2 (actual occupation) also applies but para 1 is the direct provision. Option B wrong: registration required only for >7 years. Option C wrong: para 1 DOES apply to 5-year term; reason given is incorrect. Option D wrong: knowledge requirement only under para 2(c), not para 1. Option E wrong: Schedule 3 interests protected without notice. All distractors wrong for distinct reasons. Verified Sch 3 para 1 and s 27(2)(b) on legislation.gov.uk. Law current. In scope for FLK2 Land Law overriding interests.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3"
+  ],
+  "checkedAt": "2026-12-14T04:34:14.775Z"
+}

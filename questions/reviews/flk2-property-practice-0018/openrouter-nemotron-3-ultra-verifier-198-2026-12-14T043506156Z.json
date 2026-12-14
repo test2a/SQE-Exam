@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0018",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-198",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "My answer before reading key: D. LPA 1925 s 44(1) as amended by LPA 1969 s 23 fixes statutory period of commencement of title at fifteen years for contracts after 1 Jan 1970. Contract is 2026, so 2009 conveyance (>15 years) is a good root of title (conveyance on sale for value, whole interest, describes property, no doubt cast). S 44(8) and s 45(1)(a) mean buyer may not require documents before that period. Buyer's solicitor should insist on proper epitome: chronological order and indexed. Option A wrong: 40 years was pre-1925 period. Option B wrong: 30 years was original 1925 figure, reduced to 15 by LPA 1969. Option C wrong: statutory period is a floor, not obligation to trace to first conveyance. Option E wrong: 50 years never the period. All distractors wrong for distinct reasons. Verified s 44(1) and s 45(1)(a) on legislation.gov.uk. Law current. In scope for FLK2 Property Practice unregistered title investigation.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/44"
+  ],
+  "checkedAt": "2026-12-14T04:35:06.156Z"
+}
