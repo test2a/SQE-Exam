@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0012",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "inheritance-tax-reliefs"
+  ],
+  "stem": "A testator died in November 2026 leaving an estate worth £3,300,000. The estate includes shares worth £2,000,000 in an unquoted trading company which he had owned for ten years, and a freehold workshop worth £800,000 which he owned personally and which the same company used wholly for its trade throughout his ownership. He had made no lifetime transfers, there is no spouse to transfer an unused nil-rate band from, and the residence nil-rate band does not apply. His personal representatives ask how business property relief applies to these two assets on the charge to inheritance tax on death. What is the correct analysis of the relief available under sections 104, 105 and 106 of the Inheritance Tax Act 1984?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The shares and the workshop each obtain 100 per cent relief, and relief above £2,500,000 is denied in full."
+    },
+    {
+      "key": "B",
+      "text": "The shares obtain 100 per cent relief and the workshop obtains 50 per cent relief, because control of the company governs the workshop."
+    },
+    {
+      "key": "C",
+      "text": "The shares obtain 100 per cent relief and the workshop obtains nothing, because only shares and securities are relevant business property."
+    },
+    {
+      "key": "D",
+      "text": "The shares obtain 50 per cent relief and the workshop obtains 50 per cent relief, because relief on unquoted shares is now capped."
+    },
+    {
+      "key": "E",
+      "text": "The shares obtain 100 per cent relief, the workshop obtains 50 per cent relief, and only relief above £2,500,000 is cut to 50 per cent."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Relevant business property is defined by section 105(1) of the Inheritance Tax Act 1984. Unquoted shares fall within paragraph (bb), and land used wholly or mainly for the purposes of a business carried on by a company the transferor controlled falls within paragraph (d); he owned the workshop and the company used it wholly for its trade for the whole of his ownership, so the two-year condition in section 106 is met. Under section 104, as amended by Schedule 12 to the Finance Act 2026 for transfers of value on or after 6 April 2026, the 100 per cent rate in section 104(1A) is limited to a 100 per cent relief allowance of £2,500,000 under section 124D, and section 104(1) then reduces the balance by 50 per cent. The shares at £2,000,000 use the allowance but fit within it, so £2,000,000 is relieved at 100 per cent. The workshop of £800,000 would have taken 100 per cent relief because it is within section 105(1)(d), but only £500,000 of the allowance remains, so £500,000 is relieved at 100 per cent and the remaining £300,000 is relieved at 50 per cent, being £150,000. The shares and the workshop each qualify; the split is caused only by exhaustion of the £2,500,000 allowance, which option E reflects.",
+  "whyWrong": {
+    "A": "Option A ignores the interaction between the shares and the workshop. The allowance of £2,500,000 is applied in order: the shares use £2,000,000 of it, leaving £500,000, so only the £300,000 of the workshop above that is cut to 50 per cent and no part of the relief is denied in full.",
+    "B": "Section 105(1)(d) does not require control of the company where the land is used for the purposes of the business, and the workshop here is used wholly for the trade, so it obtains 100 per cent relief on the £500,000 of allowance that remains, not 50 per cent throughout.",
+    "C": "Section 105(1)(d) expressly makes land and buildings relevant business property where they are used wholly or mainly for the purposes of a business carried on by a company the transferor controlled, so the workshop obtains relief of 100 per cent on £500,000 and 50 per cent on £300,000.",
+    "D": "Unquoted shares within section 105(1)(bb) still attract 100 per cent relief under section 104(1A); the cap is on the amount relieved at 100 per cent, not a change of rate for the shares, so the shares retain 100 per cent relief on £2,000,000 and the workshop receives 100 per cent on £500,000 and 50 per cent on £300,000."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 104 (business property relief: 50 per cent under s 104(1), 100 per cent under s 104(1A) limited by the s 124D 100 per cent relief allowance, as amended by Finance Act 2026, Sch 12 para 2)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/104"
+    },
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 105(1)(bb) (unquoted shares) and s 105(1)(d) (land or buildings used wholly or mainly for the purposes of a business carried on by a company controlled by the transferor)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/105"
+    },
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 106 (minimum period of ownership of two years)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/106"
+    },
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 112 (exclusion of value of excepted assets)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/112"
+    },
+    {
+      "type": "statute",
+      "cite": "Finance Act 2026, Sch 12 paras 4 and 17 (insertion of ss 124D to 124F, the 100 per cent relief allowance of £2,500,000, with effect for transfers of value made on or after 6 April 2026)",
+      "url": "https://www.legislation.gov.uk/ukpga/2026/11/schedule/12"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Business Relief for Inheritance Tax: what qualifies for 100 per cent relief (capped at £2,500,000 for deaths on or after 6 April 2026) and for 50 per cent relief (qualifying property above the £2,500,000 allowance)",
+      "url": "https://www.gov.uk/business-relief-inheritance-tax/what-qualifies-for-business-relief"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK2 Wills and the Administration of Estates - inheritance tax reliefs: business property relief at 100 per cent on unquoted shares and 50 per cent elsewhere, the two-year ownership condition and the £2,500,000 100 per cent relief allowance for deaths on or after 6 April 2026",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-68",
+  "createdAt": "2026-12-13T10:00:00.000Z"
+}
