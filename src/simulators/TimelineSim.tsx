@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
-import { simulatorQuestion } from '../lib/simulatorQuestions'
+import { simulatorQuestion, stepNotes } from '../lib/simulatorQuestions'
+import { QuestionShell } from './components/QuestionShell'
 import type { SimulatorQuestion } from '../lib/simulatorQuestions'
 import {
   BINDINGS,
@@ -692,27 +693,12 @@ export function TimelineSim() {
             {questionId === binding.questionId && binding.note && (
               <p className="sim-note tl-question-note">{binding.note}</p>
             )}
-            <p className="tl-stem">{question.stem}</p>
-            <ol className="tl-options">
-              {question.options.map((option) => (
-                <li key={option.key}>
-                  <strong>{option.key}</strong> {option.text}
-                </li>
-              ))}
-            </ol>
-            <details>
-              <summary>Show the answer and reasoning</summary>
-              <p>
-                <strong>Answer {question.answer}.</strong> {question.reasoning}
-              </p>
-              <ul className="tl-why">
-                {Object.entries(question.whyWrong).map(([key, text]) => (
-                  <li key={key}>
-                    <strong>{key}:</strong> {text}
-                  </li>
-                ))}
-              </ul>
-            </details>
+            <QuestionShell
+              question={question}
+              notes={stepNotes(question.id)}
+              name={`tl-answer-${question.id}`}
+              context={question.id}
+            />
           </>
         ) : (
           <p className="sim-note">

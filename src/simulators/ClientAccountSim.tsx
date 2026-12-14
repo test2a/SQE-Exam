@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
-import { simulatorQuestion } from '../lib/simulatorQuestions'
+import { simulatorQuestion, stepNotes } from '../lib/simulatorQuestions'
+import { QuestionShell } from './components/QuestionShell'
 import { requestedScene } from '../lib/simulatorLinks'
 import './clientAccount.css'
 
@@ -855,8 +856,7 @@ export function ClientAccountSim() {
   const [state, setState] = useState<SimState>(() => createState(scenario))
   const [draft, setDraft] = useState<Draft>(() => defaultDraft(scenario))
   const [entryType, setEntryType] = useState<EntryType>('receipt')
-  const [answerChoice, setAnswerChoice] = useState('')
-  const [answerChecked, setAnswerChecked] = useState(false)
+  const [answerDone, setAnswerDone] = useState(false)
   const [ruleFilter, setRuleFilter] = useState<'all' | 'attention'>('all')
   const [message, setMessage] = useState('')
   const [formError, setFormError] = useState('')
@@ -886,8 +886,7 @@ export function ClientAccountSim() {
     setState(createState(target))
     setDraft(defaultDraft(target))
     setEntryType('receipt')
-    setAnswerChoice('')
-    setAnswerChecked(false)
+    setAnswerDone(false)
     setRuleFilter('all')
     setMessage(`Loaded “${target.title}”.`)
     setFormError('')
@@ -935,7 +934,7 @@ export function ClientAccountSim() {
   function taskDone(id: string): boolean {
     const receiptTo = (ledgerId: string, amount: Pence) =>
       state.transactions.some((tx) => tx.meta.kind === 'receipt' && tx.meta.ledgerId === ledgerId && txAmount(tx) === amount)
-    if (id === 'answer') return answerChecked
+    if (id === 'answer') return answerDone
     if (id === 'open-account') return checks.find((check) => check.id === 'R12')?.status === 'pass'
     if (id === 'post-fees') return receiptTo('cl-client', 300000)
     if (id === 'post-stakeholder') return receiptTo('cl-brother', 17500)
@@ -1059,42 +1058,13 @@ export function ClientAccountSim() {
             </ul>
           </div>
           {question && (
-            <div className="ca-question">
-              <h3>Question</h3>
-              <p className="ca-qmeta">
-                <span className={`sim-badge ${question.verified ? 'good' : 'warn'}`}>
-                  {question.verified ? 'From the verified bank' : 'In review — not yet in the question bank'}
-                </span>
-                <span>{question.id} · law as at {question.lawAsOf}</span>
-              </p>
-              <p className="ca-question-stem">{question.stem}</p>
-              <fieldset className="ca-choice">
-                <legend className="sim-note">Choose one option. The key and reasoning stay hidden until you check your answer.</legend>
-                {question.options.map((option) => (
-                  <label key={option.key}>
-                    <input
-                      type="radio"
-                      name={`answer-${scenario.id}`}
-                      checked={answerChoice === option.key}
-                      onChange={() => setAnswerChoice(option.key)}
-                      disabled={answerChecked}
-                    />
-                    <span><strong>{option.key}.</strong> {option.text}</span>
-                  </label>
-                ))}
-              </fieldset>
-              {!answerChecked ? (
-                <button type="button" className="sim-button primary" disabled={!answerChoice} onClick={() => setAnswerChecked(true)}>Check answer</button>
-              ) : (
-                <div className="ca-answer" aria-live="polite">
-                  <p><strong>{answerChoice === question.answer ? 'Correct.' : `Not quite. The approved answer is ${question.answer}.`}</strong></p>
-                  <p>{question.reasoning}</p>
-                  {Object.entries(question.whyWrong).map(([key, text]) => (
-                    <p key={key}><strong>Why {key} is wrong:</strong> {text}</p>
-                  ))}
-                </div>
-              )}
-            </div>
+            <QuestionShell
+              question={question}
+              notes={stepNotes(scenario.questionId)}
+              name={`ca-answer-${scenario.id}`}
+              context={scenario.title}
+              onCheck={() => setAnswerDone(true)}
+            />
           )}
           {scenario.questionId && !question && (
             <p className="sim-note">The question for this scenario is not in this build. Run the data build and reload.</p>

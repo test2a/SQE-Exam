@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
-import { simulatorQuestion } from '../lib/simulatorQuestions'
+import { simulatorQuestion, stepNotes } from '../lib/simulatorQuestions'
+import { QuestionShell } from './components/QuestionShell'
 import { requestedScene } from '../lib/simulatorLinks'
 import './incomeTax.css'
 
@@ -159,15 +160,9 @@ const RATES = {
 
 const GBP = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP' })
 const PCT = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 3 })
-const LAW_DATE = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 
 function formatPence(pence: Pence): string {
   return GBP.format(pence / 100)
-}
-
-function formatLawDate(iso: string): string {
-  const date = new Date(`${iso}T00:00:00Z`)
-  return Number.isNaN(date.getTime()) ? iso : LAW_DATE.format(date)
 }
 
 function formatSigned(pence: Pence): string {
@@ -683,8 +678,6 @@ export function IncomeTaxSim() {
   const [inputs, setInputs] = useState<InputStrings>(BLANK_INPUTS)
   const [scenarioId, setScenarioId] = useState<ScenarioId>(() => requestedScene(['a', 'b', 'c', 'd', 'e'] as const) ?? 'blank')
   const [showExpected, setShowExpected] = useState(false)
-  const [answerChoice, setAnswerChoice] = useState('')
-  const [answerChecked, setAnswerChecked] = useState(false)
 
   const parsed = useMemo(() => {
     const values: Inputs = { tradingProfit: 0, employment: 0, savings: 0, dividends: 0, pension: 0, giftAid: 0 }
@@ -727,8 +720,6 @@ export function IncomeTaxSim() {
   function loadScenario(id: ScenarioId) {
     setScenarioId(id)
     setShowExpected(false)
-    setAnswerChoice('')
-    setAnswerChecked(false)
     const target = SCENARIOS.find((item) => item.id === id)
     setInputs(target ? { ...target.inputs } : { ...BLANK_INPUTS })
   }
@@ -781,42 +772,12 @@ export function IncomeTaxSim() {
                 <p>{scenario.facts}</p>
                 <p className="sim-cite">Law as at {CHECKED_LABEL}. England and Wales, 2026/27.</p>
                 {scenario && question && (
-                  <div className="it-question">
-                    <div className="it-question-head">
-                      <p className="it-question-label">Practice question</p>
-                      <span className={`sim-badge it-question-badge ${question.verified ? 'good' : 'warn'}`}>
-                        {question.verified ? 'From the verified bank' : 'In review — not yet in the question bank'}
-                      </span>
-                    </div>
-                    <p className="it-question-meta">{question.id} · law as at {formatLawDate(question.lawAsOf)}</p>
-                    <p><strong>{question.stem}</strong></p>
-                    <fieldset className="it-choice">
-                      <legend className="it-sr-only">Choose one answer</legend>
-                      {question.options.map((option) => (
-                        <label key={option.key}>
-                          <input
-                            type="radio"
-                            name={`it-answer-${scenario.id}`}
-                            checked={answerChoice === option.key}
-                            onChange={() => setAnswerChoice(option.key)}
-                            disabled={answerChecked}
-                          />
-                          <span><strong>{option.key}.</strong> {option.text}</span>
-                        </label>
-                      ))}
-                    </fieldset>
-                    {!answerChecked ? (
-                      <button type="button" className="sim-button primary" disabled={!answerChoice} onClick={() => setAnswerChecked(true)}>Check answer</button>
-                    ) : (
-                      <div className="it-answer" aria-live="polite">
-                        <p><strong>{answerChoice === question.answer ? 'Correct.' : `Not quite. The answer is ${question.answer}.`}</strong></p>
-                        <p>{question.reasoning}</p>
-                        {Object.entries(question.whyWrong).map(([key, text]) => (
-                          <p key={key}><strong>Why {key} is wrong:</strong> {text}</p>
-                        ))}
-                      </div>
-                    )}
-                  </div>
+                  <QuestionShell
+                    question={question}
+                    notes={stepNotes(scenario.questionId)}
+                    name={`it-answer-${scenario.id}`}
+                    context={scenario.title}
+                  />
                 )}
                 {scenario && !question && (
                   <p className="sim-note it-question-missing">

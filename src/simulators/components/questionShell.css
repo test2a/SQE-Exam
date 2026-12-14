@@ -1,0 +1,178 @@
+/* The practice question shared by the simulators. Plain neutral surfaces: state is carried by
+   the badge and by the left rule, never by colour alone, so it reads the same in either theme. */
+
+.qs {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--border, rgba(0, 0, 0, 0.12));
+  border-radius: 0.75rem;
+  background: var(--surface, transparent);
+}
+
+.qs-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.qs-label {
+  margin: 0;
+  font-weight: 600;
+}
+
+.qs-meta {
+  margin: 0.1rem 0 0;
+  font-size: 0.85em;
+  opacity: 0.75;
+}
+
+.qs-stem {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.qs-choice {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.qs-option {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid transparent;
+  border-left: 3px solid transparent;
+  border-radius: 0.4rem;
+  background: var(--surface-alt, rgba(127, 127, 127, 0.06));
+  cursor: pointer;
+}
+
+.qs-option input {
+  margin-top: 0.25rem;
+}
+
+.qs-option-body {
+  display: grid;
+  gap: 0.35rem;
+  line-height: 1.5;
+}
+
+.qs-right {
+  border-left-color: var(--ok, #1f7a3d);
+}
+
+.qs-picked-wrong {
+  border-left-color: var(--bad, #a3312c);
+}
+
+.qs-other {
+  opacity: 0.85;
+}
+
+.qs-option-note {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.92em;
+}
+
+.qs-verdict {
+  opacity: 0.9;
+}
+
+.qs-figures {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.92em;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.3rem;
+  background: var(--code-bg, rgba(127, 127, 127, 0.14));
+  width: fit-content;
+}
+
+.qs-why {
+  opacity: 0.92;
+}
+
+.qs-result {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.qs-headline {
+  margin: 0;
+  font-weight: 600;
+}
+
+.qs-headline.right {
+  color: var(--ok, #1f7a3d);
+}
+
+.qs-headline.wrong {
+  color: var(--bad, #a3312c);
+}
+
+.qs-card {
+  padding: 0.7rem 0.8rem;
+  border-radius: 0.5rem;
+  background: var(--surface-alt, rgba(127, 127, 127, 0.07));
+}
+
+.qs-card h4 {
+  margin: 0 0 0.35rem;
+  font-size: 0.95em;
+}
+
+.qs-card-why {
+  border-left: 3px solid var(--bad, #a3312c);
+}
+
+.qs-card-step {
+  margin: 0 0 0.35rem;
+  font-style: italic;
+}
+
+.qs-method {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.3rem;
+}
+
+.qs-wrong-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.qs-wrong-list li {
+  display: grid;
+  gap: 0.2rem;
+  padding-left: 0.6rem;
+  border-left: 2px solid var(--border, rgba(0, 0, 0, 0.12));
+}
+
+.qs-wrong-list li.qs-your-pick {
+  border-left-color: var(--bad, #a3312c);
+}
+
+.qs-wrong-step {
+  font-style: italic;
+  opacity: 0.85;
+}
+
+@media (max-width: 520px) {
+  .qs {
+    padding: 0.75rem;
+  }
+  .qs-head {
+    flex-direction: column;
+  }
+}

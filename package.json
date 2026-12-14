@@ -23,7 +23,8 @@
     "q:rules:stale": "node scripts/rules.mjs --command stale",
     "q:figures": "node scripts/figures.mjs",
     "q:ledger": "node scripts/ledger.mjs",
-    "q:review": "node scripts/review.mjs"
+    "q:review": "node scripts/review.mjs",
+    "q:annotations": "node scripts/annotations.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
