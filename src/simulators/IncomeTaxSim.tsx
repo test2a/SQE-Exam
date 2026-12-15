@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { simulatorQuestion, stepNotes } from '../lib/simulatorQuestions'
 import { QuestionShell } from './components/QuestionShell'
-import { requestedScene } from '../lib/simulatorLinks'
+import { requestedQuestion, requestedScene } from '../lib/simulatorLinks'
 import './incomeTax.css'
 
 type Pence = number
@@ -493,9 +493,12 @@ interface Scenario {
     class4: Pence
     total: Pence
   }
-  /** The bank question this scenario practises. The text is never copied here: it is resolved
-   *  from the same build the quiz reads, so the scenario and the bank cannot disagree. */
-  questionId: string
+  /** The bank questions this scenario practises, in the order the picker offers them. The text is
+   *  never copied here: it is resolved from the same build the quiz reads, so the scenario and the
+   *  bank cannot disagree. A question belongs here only if its own stem uses this scenario's
+   *  figures; a question that prescribes different figures teaches a different calculation and is
+   *  attached to the scenario whose inputs it does use, or to none. */
+  questionIds: string[]
 }
 
 const BLANK_INPUTS: InputStrings = { tradingProfit: '', employment: '', savings: '', dividends: '', pension: '', giftAid: '' }
@@ -508,7 +511,7 @@ const SCENARIOS: Scenario[] = [
       'Amara is a sole trader. Her accounts for the year to 5 April 2027 show turnover of £84,000 and allowable expenses of £24,000. She bought equipment qualifying for capital allowances of £0 (it was fully expensed). She has no other income, no pension contributions and makes no Gift Aid donations. She claims expenses, not the trading allowance. Trading profit is therefore £84,000 − £24,000 = £60,000. England and Wales, 2026/27.',
     inputs: { ...BLANK_INPUTS, tradingProfit: '60000' },
     expected: { totalIncome: 6000000, personalAllowance: 1257000, taxableIncome: 4743000, incomeTax: 1143200, class1: 0, class4: 245660, total: 1388860 },
-    questionId: 'flk1-business-law-and-practice-0002',
+    questionIds: ['flk1-business-law-and-practice-0002'],
   },
   {
     id: 'b',
@@ -517,7 +520,10 @@ const SCENARIOS: Scenario[] = [
       'Ben is a director and employee of a trading company. He is paid a salary of £45,000 and receives dividends of £40,000 in 2026/27. He has no savings income, no pension contributions and makes no Gift Aid donations. The salary is employment income and is charged to Class 1 NIC. The dividends are the top slice of income, charged at dividend rates, and attract no NIC. England and Wales, 2026/27.',
     inputs: { ...BLANK_INPUTS, employment: '45000', dividends: '40000' },
     expected: { totalIncome: 8500000, personalAllowance: 1257000, taxableIncome: 7243000, incomeTax: 1941476, class1: 259440, class4: 0, total: 2200916 },
-    questionId: 'flk1-business-law-and-practice-0004',
+    // 0016 is the same director on the same 45,000 salary, with 25,000 of dividends rather than
+    // 40,000. Its own option B (13,927.26) is what calculate() gives for those figures, and the
+    // extra dividend inside the higher band is the slice 0004 (40,000 dividends) does not reach.
+    questionIds: ['flk1-business-law-and-practice-0004', 'flk1-business-law-and-practice-0016'],
   },
   {
     id: 'c',
@@ -526,7 +532,7 @@ const SCENARIOS: Scenario[] = [
       'Cleo is a sole trader with trading profit of £110,000. She has no other income and no reliefs. Her adjusted net income is therefore £110,000, inside the £100,000 to £125,140 taper zone. The personal allowance is reduced by £1 for every £2 above £100,000. England and Wales, 2026/27.',
     inputs: { ...BLANK_INPUTS, tradingProfit: '110000' },
     expected: { totalIncome: 11000000, personalAllowance: 757000, taxableIncome: 10243000, incomeTax: 3343200, class1: 0, class4: 345660, total: 3688860 },
-    questionId: 'flk1-business-law-and-practice-0003',
+    questionIds: ['flk1-business-law-and-practice-0003'],
   },
   {
     id: 'd',
@@ -535,7 +541,10 @@ const SCENARIOS: Scenario[] = [
       'Dara is employed on a salary of £30,000 and also receives £3,000 of non-ISA savings interest. She has no other income, no pension contributions and makes no Gift Aid donations. Adjusted net income is £33,000, so the personal allowance is not tapered. Savings income is taxed after non-savings income, so the basic-rate personal savings allowance of £1,000 is available, and the £3,000 of interest therefore uses £1,000 at 0% and £2,000 at 20%. Interest and salary both sit inside the basic band. England and Wales, 2026/27.',
     inputs: { ...BLANK_INPUTS, employment: '30000', savings: '3000' },
     expected: { totalIncome: 3300000, personalAllowance: 1257000, taxableIncome: 2043000, incomeTax: 388600, class1: 139440, class4: 0, total: 528040 },
-    questionId: 'flk1-business-law-and-practice-0006',
+    // 0027 teaches the allowance falling from 1,000 to 500, which needs a higher rate taxpayer; it
+    // uses 60,000 of salary and 4,000 of interest, so it belongs to no scenario here and is not
+    // attached. This scenario is the basic-rate case, with the 1,000 allowance intact.
+    questionIds: ['flk1-business-law-and-practice-0006'],
   },
   {
     id: 'e',
@@ -544,7 +553,7 @@ const SCENARIOS: Scenario[] = [
       'Cleo is a sole trader with trading profit of £110,000 and makes a Gift Aid donation of £2,000 net. She has no other income, no pension contributions and claims no reliefs. The donation is grossed up to £2,500. It is not deducted from total income: it reduces adjusted net income to £107,500, which cuts the personal allowance to £8,820, and it extends both the basic and higher rate limits by £2,500. England and Wales, 2026/27.',
     inputs: { ...BLANK_INPUTS, tradingProfit: '110000', giftAid: '2000' },
     expected: { totalIncome: 11000000, personalAllowance: 882000, taxableIncome: 10118000, incomeTax: 3243200, class1: 0, class4: 345660, total: 3588860 },
-    questionId: 'flk1-business-law-and-practice-0005',
+    questionIds: ['flk1-business-law-and-practice-0005'],
   },
   // Salary of £60,000 in 2026/27, worked through calculate() above.
   // Total income £60,000. Adjusted net income is below £100,000, so no taper:
@@ -563,9 +572,100 @@ const SCENARIOS: Scenario[] = [
       'Fiona is a director and employee of a trading company. She is paid a salary of £60,000 in 2026/27. She has no other income, no savings income, no dividends, no pension contributions and makes no Gift Aid donations. The salary is employment income and is charged to employee Class 1 NIC, whose bands run from the primary threshold of £12,570 to the upper earnings limit of £50,270, at 8% between those limits and 2% above the upper earnings limit. The personal allowance of £12,570 applies in full, the basic band runs to £37,700 of taxable income, and the salary above that sits in the higher band. England and Wales, 2026/27.',
     inputs: { ...BLANK_INPUTS, employment: '60000' },
     expected: { totalIncome: 6000000, personalAllowance: 1257000, taxableIncome: 4743000, incomeTax: 1143200, class1: 321060, class4: 0, total: 1464260 },
-    questionId: 'flk1-business-law-and-practice-0018',
+    questionIds: ['flk1-business-law-and-practice-0018'],
   },
 ]
+
+const SCENARIO_IDS = SCENARIOS.map((item) => item.id)
+
+/** A picker label short enough for a button: the question's own subject, not its id. */
+const QUESTION_LABELS: Record<string, string> = {
+  'flk1-business-law-and-practice-0002': 'Income tax on trading profit',
+  'flk1-business-law-and-practice-0003': 'Income tax with the allowance tapered',
+  'flk1-business-law-and-practice-0004': 'Income tax on salary and dividends',
+  'flk1-business-law-and-practice-0005': 'Gift Aid: allowance and band',
+  'flk1-business-law-and-practice-0006': 'Savings and the £1,000 allowance',
+  'flk1-business-law-and-practice-0016': 'Dividends split across two bands',
+  'flk1-business-law-and-practice-0018': 'Salary and employee Class 1',
+}
+
+function questionLabel(id: string): string {
+  return QUESTION_LABELS[id] ?? id
+}
+
+/**
+ * One scenario, several bank questions.
+ *
+ * The picker is a row of buttons rather than a select because there are at most a handful of
+ * questions and each needs a readable label. The first id is the default, so the sim behaves exactly
+ * as it did when it carried a single question. QuestionShell owns its state in plain useState, so
+ * remounting it per id (via `key`) gives each question a clean slate: two questions never share a
+ * radio group, and switching away never leaves the next question pre-answered or pre-checked. The
+ * picker separately records which questions have been checked, so "start again" is a choice the
+ * reader makes rather than a reset they are surprised by.
+ */
+function ScenarioQuestions({ scenario }: { scenario: Scenario }) {
+  // A deep link from question feedback names the question the reader came from; anything else, or an
+  // id this scenario does not carry, falls back to the first question.
+  const [selectedId, setSelectedId] = useState(() => {
+    const asked = requestedQuestion()
+    return asked && scenario.questionIds.includes(asked) ? asked : scenario.questionIds[0]
+  })
+  const [checkedIds, setCheckedIds] = useState<string[]>([])
+  const question = simulatorQuestion(selectedId)
+
+  // A scenario change replaces this component (keyed on scenario id below), so the selection can
+  // never point at an id from the previous scenario.
+  const needsPicker = scenario.questionIds.length > 1
+  const missing = scenario.questionIds.filter((id) => simulatorQuestion(id) === undefined)
+
+  return (
+    <div className="it-question">
+      {needsPicker && (
+        <div className="it-question-picker">
+          <span className="it-question-picker-label" id={`it-picker-${scenario.id}`}>
+            {scenario.questionIds.length} practice questions on these figures
+          </span>
+          <div className="it-question-picker-options" role="group" aria-labelledby={`it-picker-${scenario.id}`}>
+            {scenario.questionIds.map((id, index) => {
+              const present = simulatorQuestion(id) !== undefined
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  className="it-question-pick"
+                  aria-pressed={id === selectedId}
+                  title={present ? id : `${id}: not in this build`}
+                  onClick={() => setSelectedId(id)}
+                >
+                  <span className="it-question-pick-num">Question {index + 1}</span>
+                  <span className="it-question-pick-name">{questionLabel(id)}{!present && ' (not in this build)'}</span>
+                  {checkedIds.includes(id) && <span className="it-question-pick-done">Checked</span>}
+                </button>
+              )
+            })}
+          </div>
+        </div>
+      )}
+      {question ? (
+        <QuestionShell
+          key={selectedId}
+          question={question}
+          notes={stepNotes(selectedId)}
+          name={`it-answer-${scenario.id}-${selectedId}`}
+          context={scenario.title}
+          onCheck={() => setCheckedIds((current) => (current.includes(selectedId) ? current : [...current, selectedId]))}
+        />
+      ) : (
+        <p className="sim-note it-question-missing">
+          {missing.length > 1
+            ? `${missing.length} of this scenario's ${scenario.questionIds.length} bank questions (${missing.join(', ')}) are not in the current build of the question data, so no practice question is shown for the one you picked. The others are still offered above, and the calculator still works.`
+            : `The bank question ${selectedId} for this scenario is not in the current build of the question data${missing.length === 1 && scenario.questionIds.length > 1 ? ', so no practice question is shown for it. The other questions are still offered above' : ', so no practice question is shown'}, and the calculator still works.`}
+        </p>
+      )}
+    </div>
+  )
+}
 
 interface MoneyFieldProps {
   id: string
@@ -695,7 +795,7 @@ const FIELD_META: Array<{ key: FieldKey; label: string; hint: string; why: strin
 
 export function IncomeTaxSim() {
   const [inputs, setInputs] = useState<InputStrings>(BLANK_INPUTS)
-  const [scenarioId, setScenarioId] = useState<ScenarioId>(() => requestedScene(['a', 'b', 'c', 'd', 'e', 'f'] as const) ?? 'blank')
+  const [scenarioId, setScenarioId] = useState<ScenarioId>(() => requestedScene(SCENARIO_IDS) ?? 'blank')
   const [showExpected, setShowExpected] = useState(false)
 
   const parsed = useMemo(() => {
@@ -713,7 +813,6 @@ export function IncomeTaxSim() {
   const ledger = useMemo(() => buildLedger(calc), [calc])
   const marginal = useMemo(() => buildMarginal(calc), [calc])
   const scenario = SCENARIOS.find((item) => item.id === scenarioId)
-  const question = scenario ? simulatorQuestion(scenario.questionId) : undefined
   const stages = [...new Set(ledger.map((line) => line.stage))]
   const bands: Band[] = ['basic', 'higher', 'additional']
   const errorCount = Object.keys(parsed.errors).length
@@ -790,18 +889,8 @@ export function IncomeTaxSim() {
                 <h3>{scenario.title}</h3>
                 <p>{scenario.facts}</p>
                 <p className="sim-cite">Law as at {CHECKED_LABEL}. England and Wales, 2026/27.</p>
-                {scenario && question && (
-                  <QuestionShell
-                    question={question}
-                    notes={stepNotes(scenario.questionId)}
-                    name={`it-answer-${scenario.id}`}
-                    context={scenario.title}
-                  />
-                )}
-                {scenario && !question && (
-                  <p className="sim-note it-question-missing">
-                    This scenario&apos;s bank question ({scenario.questionId}) is not in the current build of the question data, so no practice question is shown. The calculator still works.
-                  </p>
+                {scenario && (
+                  <ScenarioQuestions key={scenario.id} scenario={scenario} />
                 )}
                 <button type="button" className="sim-button" onClick={() => setShowExpected((current) => !current)}>
                   {showExpected ? 'Hide the expected result' : 'Show the expected result'}

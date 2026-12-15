@@ -23,7 +23,8 @@ interface PracticeSource {
 
 /**
  * Kept in step with the question ids in ClientAccountSim's SCENARIOS and IncomeTaxSim's scenarios.
- * A stale id simply yields no link.
+ * A question can now be practised in more than one scenario, so the map lists one scene per scenario
+ * that carries it. A stale id simply yields no link.
  */
 const SOURCES: PracticeSource[] = [
   {
@@ -41,10 +42,12 @@ const SOURCES: PracticeSource[] = [
     label: 'Practise this in the income tax calculator',
     scenes: {
       'flk1-business-law-and-practice-0002': 'a',
-      'flk1-business-law-and-practice-0003': 'b',
-      'flk1-business-law-and-practice-0004': 'c',
-      'flk1-business-law-and-practice-0005': 'd',
-      'flk1-business-law-and-practice-0006': 'e',
+      // 0004 and 0016 are both practised on scenario B, whose figures each of them uses.
+      'flk1-business-law-and-practice-0004': 'b',
+      'flk1-business-law-and-practice-0016': 'b',
+      'flk1-business-law-and-practice-0003': 'c',
+      'flk1-business-law-and-practice-0006': 'd',
+      'flk1-business-law-and-practice-0005': 'e',
       'flk1-business-law-and-practice-0018': 'f',
     },
   },
@@ -55,14 +58,28 @@ export function simulatorFor(questionId: string): SimulatorLink | undefined {
   for (const source of SOURCES) {
     const scene = source.scenes[questionId]
     if (scene) {
+      // A scene can carry more than one question, so name the one the reader was sent from. The
+      // simulator reads `question` and falls back to its first question when it is absent.
       return {
         section: source.section,
         label: source.label,
-        href: `#/simulators/${source.section}?scene=${scene}`,
+        href: `#/simulators/${source.section}?scene=${scene}&question=${questionId}`,
       }
     }
   }
   return undefined
+}
+
+/**
+ * The question id asked for alongside the scene (`...?scene=b&question=<id>`), if one was given.
+ * Returns undefined when the link carries no question, so a simulator opens its own default.
+ */
+export function requestedQuestion(): string | undefined {
+  const hash = typeof window === 'undefined' ? '' : window.location.hash
+  const query = hash.split('?')[1] ?? ''
+  const question = new URLSearchParams(query).get('question')
+  if (!question || !/^[a-z0-9-]+-\d{4}$/.test(question)) return undefined
+  return question
 }
 
 /**

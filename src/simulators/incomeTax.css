@@ -227,6 +227,73 @@
   min-width: 0;
 }
 
+/* The picker: a row of buttons, one per bank question on the same figures. */
+.it-question-picker {
+  margin: 0 0 0.75rem;
+  min-width: 0;
+}
+
+.it-question-picker-label {
+  display: block;
+  margin: 0 0 0.35rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.it-question-picker-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.it-question-pick {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  min-height: 2.5rem;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.78rem;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+}
+
+.it-question-pick:hover {
+  border-color: var(--accent, var(--ink));
+}
+
+.it-question-pick[aria-pressed='true'] {
+  border-color: var(--ink);
+  background: var(--surface);
+  box-shadow: inset 0 -2px 0 var(--ink);
+}
+
+.it-question-pick-num {
+  font-size: 0.66rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.it-question-pick[aria-pressed='true'] .it-question-pick-num {
+  color: var(--ink);
+}
+
+.it-question-pick-done {
+  font-size: 0.66rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 .it-question-head {
   display: flex;
   flex-wrap: wrap;
