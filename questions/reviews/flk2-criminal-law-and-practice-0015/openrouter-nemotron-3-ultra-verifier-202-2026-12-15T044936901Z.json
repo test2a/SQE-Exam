@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0015",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-202",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Causation: factual (but-for) + legal (operating and substantial cause). R v Smith [1959] 2 QB 35: medical treatment breaks chain only if so overwhelming and independent as to make original wound insignificant. R v Cheshire [1991] 1 WLR 844: same demanding test; court's view of negligence largely irrelevant. Here stabbing remains operating cause; nurse's omission (negligent but correct antibiotic omitted for two shifts) not so overwhelming as to make stab wound insignificant. Defendant liable for murder. Each distractor wrong distinctly: A reverses outcome (treatment not automatically novus actus); C overstates (gross negligence CAN break chain in principle); D stops at but-for only; E has no basis (intervening negligence doesn't reduce murder to manslaughter). Authorities R v Smith, R v Cheshire are correct and binding.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWCA/Crim/1959/35.html"
+  ],
+  "checkedAt": "2026-12-15T04:49:36.902Z"
+}

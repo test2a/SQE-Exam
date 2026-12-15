@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0014",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-202",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Arbitration Act 1996 s9: (1) party may apply to stay; (3) application barred only after taking step to answer substantive claim (acknowledgment of service is procedural, not substantive); (4) court SHALL grant stay unless agreement null and void, inoperative, or incapable of being performed. Fear tribunal will err on implied term is not a s9(4) ground. s69 preserves appeal on point of law. Client acknowledged service but not filed defence: right to apply preserved, stay mandatory. Each distractor wrong distinctly: B replaces mandatory stay with discretion; C wrongly treats acknowledgment as substantive step; D falsely excludes implied terms from arbitration; E wrongly claims stay waives s69 appeal. Opened legislation.gov.uk s9, s1, s69 Arbitration Act 1996.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1996/23/section/9"
+  ],
+  "checkedAt": "2026-12-15T04:49:20.103Z"
+}

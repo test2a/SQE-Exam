@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0013",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-202",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Interim injunction governed by American Cyanamid [1975] AC 396: (1) real prospect of success (not probability of winning); (2) adequacy of damages for each side; (3) balance of convenience. Isabel Dos Santos [2024] EWCA Civ 1109 [124] confirms 'serious issue to be tried' = real prospect of success. CPR 25.9(3)(a) requires cross-undertaking in damages unless court orders otherwise. Facts: licence arguable, client's lost contracts not compensable, rival's losses compensable, client can pay. Option D correctly states the three-stage test and undertaking. Each distractor wrong distinctly: A claims injunction as of right; B invites predicting trial outcome; C falsely bars injunction for breach of contract; E limits comparison to rival loss vs profits and omits undertaking. Opened CPR Part 25 and caselaw.nationalarchives.gov.uk for Isabel Dos Santos.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+  ],
+  "checkedAt": "2026-12-15T04:49:11.579Z"
+}

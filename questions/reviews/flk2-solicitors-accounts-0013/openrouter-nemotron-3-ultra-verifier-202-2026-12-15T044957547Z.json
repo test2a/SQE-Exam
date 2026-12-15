@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0013",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-202",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "SRA Accounts Rules 2019 r12: r12.1(a) firm must obtain accountant's report within 6 months of period end if held client money; r12.1(b) deliver to SRA only if qualified showing failure putting client money at risk. r12.2 exemption: average ≤£10k AND max ≤£250k — firm held avg £300k, so no exemption. r12.5: report by chartered accountant working for registered auditor — satisfied. r12.9 (12.7 on SRA site): accountant must complete and sign prescribed form. Report unqualified, so obtain and keep, not deliver. Each distractor wrong distinctly: A says no report needed after correction; B says 6 months from breach and any breach triggers qualified report; D says delivery triggered by holding size; E says partners can sign report. Opened sra.org.uk Accounts Rules r12, r12.2, r12.5, r12.7, r8.3.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+  ],
+  "checkedAt": "2026-12-15T04:49:57.548Z"
+}

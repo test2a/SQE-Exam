@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0011",
+  "revision": 2,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-202",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified Reg 5(1)(c) CL(A)FR 2013: legal representation in special Children Act 1989 case (s31 care proceedings, parent) requires no financial determination. Merits: Reg 5(1)(b) CLAMC 2013 classifies 70% as 'good' (60-80%), Reg 43 makes good sufficient for full representation. Each distractor wrong for distinct reason: A misstates universal credit as passporting; B assumes means test applies; D invents capital exhaustion; E wrongly excludes care proceedings from scope. Opened legislation.gov.uk for Reg 5, Reg 6, Reg 8, Reg 5 MC, Reg 43 MC.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2013/480/regulation/5"
+  ],
+  "checkedAt": "2026-12-15T04:48:53.474Z"
+}

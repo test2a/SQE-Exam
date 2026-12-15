@@ -1,7 +1,7 @@
 {
-  "bankVersion": "5b1b5e90406f",
-  "generatedAt": "2026-12-14T11:19:03.856Z",
-  "lastVerifiedAt": "2026-12-14T11:19:03.853Z",
+  "bankVersion": "d23a495d9c80",
+  "generatedAt": "2026-12-15T04:53:22.625Z",
+  "lastVerifiedAt": "2026-12-15T04:53:22.626Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -2574,6 +2574,91 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0013",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "interim-applications"
+      ],
+      "stem": "Your client runs a distribution business and holds an exclusive licence to sell a manufacturer's products in the Midlands. It has paid the quarterly licence fee in full. The manufacturer now says it will supply those products in the Midlands to a rival wholesaler instead, starting next week, and refuses to withdraw that instruction. Your client has already issued a Part 7 claim for breach of the licence and seeks an interim injunction to stop the supply. On the evidence the licence is properly arguable, damages would not give your client back the retail contracts it would lose, and the rival could be compensated in money if it later turns out the injunction should never have been granted. There is no question of the claimant being unable to pay. What is the best advice on how the court will approach the application?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court will grant the injunction as of right once satisfied that the licence exists, because a licensee is presumed to be entitled to be free of competing supply."
+        },
+        {
+          "key": "B",
+          "text": "The court will weigh who has the stronger case on the papers and will grant the injunction only where it concludes that the client would probably succeed at trial."
+        },
+        {
+          "key": "C",
+          "text": "The court will refuse the injunction because the claim is for breach of contract, and an interim injunction can never be granted to restrain a breach of contract."
+        },
+        {
+          "key": "D",
+          "text": "The court will ask whether the claim has a real prospect of success, then whether damages are an adequate remedy for each side, and require the client's damages undertaking."
+        },
+        {
+          "key": "E",
+          "text": "The court will compare only the rival's loss against the client's lost profits, and will require no undertaking from the client, since that is ordered only in freezing cases."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "The court's power to grant an interim injunction is CPR r 25.1(1)(a) and the application must be supported by evidence under r 25.3(1). The approach is the one laid down in American Cyanamid Co v Ethicon Ltd [1975] AC 396: whether the claim discloses a real prospect of succeeding in a claim for a permanent injunction at trial (p 408A-B), then whether damages would be an adequate remedy for each side if the injunction were granted or refused, and only where neither side can be compensated in money does the court go on to the balance of convenience and the preservation of the status quo. The gateway is not a forecast of the trial result. In Isabel Dos Santos v Unitel S.A. [2024] EWCA Civ 1109, Popplewell LJ said at [124] that the American Cyanamid merits test bears the same meaning as on summary judgment, namely whether the claim has a real prospect of success. Where an injunction is granted, r 25.9(3)(a) requires the order, unless the court orders otherwise, to contain the applicant's undertaking to pay damages the respondent sustains; that undertaking is the cross-undertaking in damages, and r 25.9(5) requires the court to consider extending it to third parties. On these facts the client's lost retail contracts are not compensable in money while the rival's losses are, and the client can pay, so an injunction is likely once the undertaking is offered. Option B is the closest distractor: it invites the court to predict the trial outcome, which is what the interim stage exists to avoid.",
+      "whyWrong": {
+        "A": "There is no injunction as of right; the remedy is discretionary under CPR r 25.1(1)(a) and is governed by the American Cyanamid guidance on the adequacy of damages and the balance of convenience, so establishing the licence is only the gateway.",
+        "B": "The court does not decide who would probably win at an interim hearing; the merits test is whether the claim discloses a real prospect of succeeding in a claim for a permanent injunction at trial, as American Cyanamid at p 408A-B and Isabel Dos Santos at [124] confirm.",
+        "C": "There is no rule barring an interim injunction to restrain a breach of contract; CPR r 25.1(1)(a) confers the power generally, and the American Cyanamid test applies to applications generally subject to any special rule for a particular cause of action.",
+        "E": "The court does not confine itself to comparing the rival's loss with the client's lost profits, and r 25.9(3)(a) requires the damages undertaking unless the court orders otherwise, in other injunctions as well as freezing cases; r 25.9(5) adds the third-party undertaking."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "CPR r 25.1(1)(a) (interim remedies include an interim injunction)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+        },
+        {
+          "type": "regulation",
+          "cite": "CPR r 25.3(1) (an application for an interim remedy must be supported by evidence unless the court directs otherwise)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+        },
+        {
+          "type": "regulation",
+          "cite": "CPR r 25.9(3)(a) and r 25.9(5) (interim injunction order must contain the applicant's undertaking to pay damages, and the court must consider an undertaking to third parties)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+        },
+        {
+          "type": "case",
+          "cite": "American Cyanamid Co v Ethicon Ltd [1975] AC 396 (real prospect of succeeding at trial, p 408A-B); as quoted in Isabel Dos Santos v Unitel S.A. [2024] EWCA Civ 1109 at [124]",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1109"
+        },
+        {
+          "type": "case",
+          "cite": "Isabel Dos Santos v Unitel S.A. [2024] EWCA Civ 1109, Popplewell LJ at [124] (the American Cyanamid 'serious issue to be tried' gateway bears the same meaning as the real prospect of success on summary judgment)",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1109"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK1 Dispute Resolution - interim applications, injunctions and security for costs: the interim injunction application under CPR Part 25, the American Cyanamid guidelines and the cross-undertaking in damages",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-70",
+      "createdAt": "2026-12-14T07:22:00.000Z",
+      "verifiedAt": "2026-12-15T04:53:22.571Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-202",
+          "agent:bharatcode/glm-5.3-flash:verifier-205"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-15T04:49:11.579Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-legal-services-0001",
       "revision": 3,
       "flk": "FLK1",
@@ -4581,6 +4666,74 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-09T05:35:42.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0015",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "causation"
+      ],
+      "stem": "The defendant stabbed the victim once in the abdomen, causing a wound that would ordinarily have healed without surgery. The wound was closed at hospital but became infected on the ward three days later. A consultant physician gives evidence that the correct antibiotic was prescribed and that, administered as directed, it would very probably have saved the victim, but that a nurse omitted the drug for two shifts, by which time the infection was irretrievable. The stabbing remains an operating cause of death. The defendant is charged with murder, and his counsel argues that the nursing omission broke the chain of causation. Which statement best describes the correct legal position on the defendant's liability?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defendant must be acquitted of both murder and manslaughter, because the negligent treatment replaced his act as the cause of death and so became what lawyers call a novus actus interveniens."
+        },
+        {
+          "key": "B",
+          "text": "The defendant remains liable, because the wound was an operating and substantial cause of death and treatment breaks the chain only if it makes that act insignificant."
+        },
+        {
+          "key": "C",
+          "text": "The defendant remains liable, since the acts and omissions of doctors and nurses can never be treated as breaking the chain of causation, however negligent their treatment of the victim may have been."
+        },
+        {
+          "key": "D",
+          "text": "The defendant's liability depends only on whether the victim would have died but for the stab wound, and the quality of the care he later received in hospital has no bearing on the answer, so the defence argument fails."
+        },
+        {
+          "key": "E",
+          "text": "The defendant is liable only for manslaughter, since the intervening negligence of the nurse must be treated as reducing the culpability of his original act, so that the murder charge cannot be sustained against him."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Causation has two limbs. Factual causation is the 'but for' test: the defendant's conduct must be a sine qua non of the result, which on the agreed medical evidence it plainly is, since the victim would not have been stabbed and infected without it. Legal causation then asks whether the defendant's act was an operating and substantial cause of death at the moment of death, an approach confirmed in R v Smith [1959] 2 QB 35, where the Court of Appeal upheld a murder conviction although the victim was dropped twice on the way to the sick bay and was wrongly given a saline transfusion instead of blood, the court holding that only medical treatment so overwhelming and independent of the accused's act as to make that act insignificant would suffice to break the chain. R v Cheshire [1991] 1 WLR 844 restated the test in the same demanding terms and added that the court's own view of the surgeon's or nurse's conduct is largely irrelevant. Here the stabbing remains an operating cause and the omission to administer the correct antibiotic, although negligent and a cause of death in fact, is not so overwhelming as to make the defendant's act insignificant; the defendant remains liable for murder on the mens rea alleged. Option C overstates the rule, since gross medical negligence can in principle break the chain; option D stops at the 'but for' limb; option A reverses the outcome; option E has no basis, because the intervening negligence does not alter the mens rea charged or reduce murder to manslaughter.",
+      "whyWrong": {
+        "A": "Negligent or even grossly negligent medical treatment is not automatically a new cause of death. R v Smith and R v Cheshire establish that the treatment must be so overwhelming and independent that the defendant's act no longer counts, and a two-shift omission of a correct antibiotic does not reach that threshold.",
+        "C": "The chain can be broken by medical treatment which is so grossly negligent and independent that it makes the original injury insignificant, so the defendant's liability is not absolute; the rule is merely a demanding one rather than one that excludes the possibility altogether.",
+        "D": "The 'but for' test alone establishes factual causation only; legal causation also requires the defendant's act to remain an operating and substantial cause of death, so the consequences of the nursing omission must still be assessed.",
+        "E": "The intervening negligence does not downgrade the offence: if the defendant's act remains an operating cause of death, it remains an operating cause whether the charge is murder or manslaughter, and the partial defences alone reduce murder to manslaughter."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "R v Smith [1959] 2 QB 35"
+        },
+        {
+          "type": "case",
+          "cite": "R v Cheshire [1991] 1 WLR 844"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Criminal Law and Practice — causation in criminal law (factual causation and novus actus interveniens in medical treatment)",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-61",
+      "createdAt": "2026-12-12T09:10:00.000Z",
+      "verifiedAt": "2026-12-15T04:53:22.606Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-202",
+          "agent:bharatcode/glm-5.3-flash:verifier-203"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-15T04:49:36.902Z",
         "disputesResolved": 0
       }
     },
@@ -7456,6 +7609,86 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-14T04:30:43.851Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0013",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "breaches-and-remedies"
+      ],
+      "stem": "A four-partner firm in Leeds holds an average of about 300,000 pounds of client money throughout its accounting period, which ended on 31 March. In August a trainee had failed to sign off a five-weekly bank reconciliation, and the COFA corrected the position a week later. Nobody noted the lapse in the firm's central breach register, and nobody told anyone outside the firm about it. The firm then instructed a reporting accountant. That accountant is a member of a chartered accountancy body and works for a registered auditor, and he prepares and signs a report that is unqualified. The partners ask what the Accounts Rules require for this period. Which statement best describes the firm's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No report is needed once the reconciliation has been signed off, so the firm may keep the report as an internal record only."
+        },
+        {
+          "key": "B",
+          "text": "The report must be obtained and delivered to the SRA within six months of the breach, because any missed reconciliation must be reported."
+        },
+        {
+          "key": "C",
+          "text": "The firm must obtain the report within six months of the period end, but since it is unqualified it need not be delivered to the SRA."
+        },
+        {
+          "key": "D",
+          "text": "The firm must deliver the report to the SRA within six months of the period end because it held over 10,000 pounds of client money."
+        },
+        {
+          "key": "E",
+          "text": "The partners may sign the report as unqualified themselves and then deliver a copy to the SRA at the same time."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Rule 12.1 requires a firm that has held or received client money at any time in an accounting period to obtain an accountant's report for that period within six months of the end of the period. Delivery to the SRA within the same six months is required only where the report is qualified to show a failure to comply with the Accounts Rules such that money belonging to clients or third parties is, or has been, or is likely to be, placed at risk. The firm held an average of about 300,000 pounds, so the small-balance exemption in rule 12.2 does not apply: that exemption needs both an average of no more than 10,000 pounds and a maximum of no more than 250,000 pounds. The report was prepared and signed by a chartered accountant who works for a registered auditor, which satisfies rule 12.5, and rule 12.9 requires the accountant to complete and sign it. On these facts the report is unqualified, so the duty is to obtain it and keep it, not to send it. Correcting the lapse did not remove the duty to obtain the report.",
+      "whyWrong": {
+        "A": "Rule 12.1 applies because the firm held client money at some time in the accounting period, and nothing in the rule says that correcting a breach removes the need to obtain a report for the period.",
+        "B": "Rule 12.1 measures the six-month period from the end of the accounting period, not from the date of the breach, and it does not require a qualified report merely because a breach occurred.",
+        "D": "Delivery is not triggered by the size of the holding. Rule 12.1(b) turns on whether the report is qualified to show a failure to comply that puts client money at risk.",
+        "E": "Rule 12.5 requires the report to be prepared and signed by an accountant who is a member of a chartered accountancy body and who is, or works for, a registered auditor, and rule 12.9 requires the accountant to sign it."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rule 12.1",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rules 12.2, 12.5 and 12.9",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rule 8.3 (the five-weekly reconciliation signed off by the COFA or a manager)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "guidance",
+          "cite": "SRA, Planning for and completing an accountant's report (updated 14 September 2020), 'Only qualified reports need to be submitted to us - see Rule 12.1(b)'",
+          "url": "https://www.sra.org.uk/solicitors/guidance/planning-completing-accountants-report/"
+        }
+      ],
+      "lawAsOf": "2026-12-03",
+      "specRef": "FLK2 Solicitors Accounts — accountant's report under rule 12, its signature and the duty to deliver only a qualified report",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-66",
+      "createdAt": "2026-12-12T10:32:48.000Z",
+      "verifiedAt": "2026-12-15T04:53:22.626Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-202",
+          "agent:bharatcode/glm-5.3-flash:verifier-201"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-15T04:49:57.548Z",
         "disputesResolved": 0
       }
     },
