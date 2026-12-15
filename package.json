@@ -24,7 +24,8 @@
     "q:figures": "node scripts/figures.mjs",
     "q:ledger": "node scripts/ledger.mjs",
     "q:review": "node scripts/review.mjs",
-    "q:annotations": "node scripts/annotations.mjs"
+    "q:annotations": "node scripts/annotations.mjs",
+    "q:scenario": "node scripts/scenario-expected.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
