@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0015",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-207",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened the SRA Code of Conduct for Solicitors page and read paras 1.4 and 2.1-2.7 verbatim. Para 2.3 prohibits providing or offering any benefit to a witness dependent on the nature of the evidence or the outcome of the case; the 2000 offer is contingent on winning, so it is prohibited as soon as offered (B fails, since disclosure cures nothing). Para 1.4 catches allowing or being complicit in the acts of others including the client, so C fails. E fails because calling evidence the client has induced is complicity under 2.2/1.4. A fails because the favourable content is irrelevant to 2.3 and pays nothing to 2.4. D correctly requires refusal, explanation and declining to put influenced evidence. I answered D before reading the key. Author is deepseek, I am glm, so this is a different maker.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-15T05:16:33.095Z"
+}

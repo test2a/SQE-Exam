@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-207",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Bocardo SA v Star Energy [2010] UKSC 35. Para 6 holds the tort to be an unjustified intrusion upon land in another's possession, adopting Blackstone Comm vol 3 p 209, and para 35 says the owner's right to object is inherent in ownership even where he makes no use of the land. One correction for the author in any future revision, not material to the answer: the Blackstone passage is at para 6, not para 26 as the reasoning and cite say (para 26 is about the brocard). On the author's flagged point, honest mistake being no defence follows from the definition at para 6 plus standard licence law: a bare licence is revocable at will (Wood v Leadbitter; the principle in Robson v Hallett) and once revoked there is no justification in fact, with the tort indifferent to the entrant's belief. So D fails because Bocardo is authority that subsurface works can be a trespass, B fails because route and gate are irrelevant once the licence ends, C fails because reliance does not turn a bare licence into a proprietary right, and A fails on the mistake point. I answered E before reading the key. Author is deepseek, I am glm.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKSC/2010/35.html"
+  ],
+  "checkedAt": "2026-12-15T05:16:33.580Z"
+}

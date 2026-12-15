@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0011",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-207",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened The Wagon Mound (No 1) [1961] UKPC 2 and confirmed that foreseeability of the kind of damage is the test, which only option C denies; C fails independently because the occupier's liability is admitted but remoteness still limits the recoverable heads. Rechecked the arithmetic: 30000 x 6/12 = 15000, plus 900 = 15900 special damages, with 8000 general, so E and A both mislabel the heads. The key turns on whose loss the 120 is: it is the friend's (res inter alios acta), not the claimant's, so A fails and D holds. Checked A closely as the closest second-correct candidate: it is identical to D save on the 120, and the 120 is not recoverable by this claimant, so no second option is defensible. B fails on the compensatory principle (punitive damages are exceptional). I answered D before reading the key. Author is deepseek, I am glm.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKPC/1961/1961_2.html"
+  ],
+  "checkedAt": "2026-12-15T05:16:33.329Z"
+}

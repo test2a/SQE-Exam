@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0018",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-207",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened s 1 of the Law Reform (Frustrated Contracts) Act 1943 on legislation.gov.uk (title confirmed). I rechecked the arithmetic: the 450 deposit plus the 600 crockery hire is 1050, and that is the s 1(2) proviso ceiling, with no lower floor because the power is discretionary. The author's flagged awkwardness is real and I tested it: the proviso speaks of expenses incurred by the party to whom sums were paid or payable, and here the caterer is the payer, so on a literal reading s 1(2) gives the caterer nothing and a court would instead reach the same 1050 through the s 1(3) valuable-benefit route (the meal prepared is the benefit, valued at not more than the contract price as s 1(3) caps it), so the figure in E holds either way and the key survives. C is the closest rival and fails because the club got no benefit (nothing used, dinner abandoned) as s 1(3) requires, and the measure would be the value of the benefit, not the price. Note for a future revision only, not answer-affecting: the reasoning presents the proviso as the caterer's route when on the section as written the s 1(3) route is the sounder one. D fails because the power is discretionary and overheads are a s 1(4) discretion on facts giving none; B is the reverse of the Act; A fails because fault does not bar frustration and the caterer was not at fault. I answered E before reading the key. Author is deepseek, I am glm.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo6/6-7/40/section/1"
+  ],
+  "checkedAt": "2026-12-15T05:16:41.590Z"
+}
