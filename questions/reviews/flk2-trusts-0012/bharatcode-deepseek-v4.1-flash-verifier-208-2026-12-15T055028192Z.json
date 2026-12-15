@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0012",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-208",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Answered C before reading the key; matched. Opened Haque v Hussain [2024] EWCA Civ 806 (Nugee LJ) and Hanchett-Stamford v AG [2008] EWHC 330 (Ch) (Lewison J) in full. Haque approves the cross-examination of Cross J in Neville Estates v Madden [1962] Ch 832 at 849: a gift to an unincorporated association is usually a gift to the existing members, not as joint tenants, but subject to their respective contractual rights and liabilities towards one another, the share accruing on death or resignation even to members who joined after the gift; Hanchett-Stamford at [28]-[31] restates the same three-fold classification and confirms the members for the time being are beneficially entitled subject to the contractual arrangements. Haque also reproduces the Cross J passage and its rationale, so the (a)/(b)/(c) structure in the reasoning is sound. The closest distractor is D: it names the members alive at death as joint tenants able to sever, whereas both authorities say the gift is not a joint tenancy in the classical sense and that a member cannot sever a share; D also fixes the class at the death, whereas the trust is for the members for the time being. A is the quasi-corporate third category, available only where the terms of the gift or the rules show the property is not at the members' disposal (Neville Estates category 3), and a charitable body is only the category-3 saving; it is not the usual construction. B is wrong because no legal personality is needed: the members as a body hold beneficially (Hanchett-Stamford [31]). E is wrong because the society cannot take legal title and the fund belongs to the members, not the society. Each distractor fails for a different reason and no second answer is defensible. Two small presentational costs a later reviewer may note: the rule is for the members for the time being and the reasoning's phrase 'members at the time of the gift' is the usual shorthand, and the charity point in the stem is a red herring that changes nothing because the rules allow division on dissolution, which Cross J in Neville Estates says defeats charitable character for such a gift. Trusts (purpose trusts and unincorporated associations) within scope; law current at 2026-12-03 and today.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/806",
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2008/330"
+  ],
+  "checkedAt": "2026-12-15T05:50:28.193Z"
+}

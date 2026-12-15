@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-property-practice-0021",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "property-practice",
   "topics": [
@@ -27,16 +27,16 @@
     },
     {
       "key": "E",
-      "text": "Registration was needed but the omission is harmless, because the tenant is in occupation of the whole of the unit and is therefore protected as a person in actual occupation."
+      "text": "Registration was needed but the omission is harmless, because the landlord is the registered proprietor and the tenant has a written contract that would bind the landlord personally in any event."
     }
   ],
   "answer": "C",
-  "reasoning": "Under section 27(2)(b)(i) of the Land Registration Act 2002 the grant of a term of years absolute of more than seven years from the date of the grant is a disposition of a registered estate that is required to be completed by registration, and section 27(1) provides that such a disposition does not operate at law until the relevant registration requirements are met. A ten-year term exceeds seven years, and the lease is granted out of a registered freehold estate, so section 27 applies. Section 7(1) states the consequence of failure: where a disposition under section 4 is not registered, it becomes void as regards the creation of a legal estate and, by section 7(2)(b), the grant has effect as a contract made for valuable consideration to grant the legal estate concerned. The tenant therefore has a contractual right to the lease rather than the legal term, and the landlord should apply to register the lease now. Option A confuses the seven-year line with short leases that override under Schedule 3, and E overlooks that Schedule 3 cannot assist where the lease itself is a registrable disposition.",
+  "reasoning": "The grant is of a term of ten years out of a registered freehold, so it falls within section 27(2)(b)(i) of the Land Registration Act 2002: a term of years absolute granted for a term of more than seven years is a disposition required to be completed by registration. Section 27(1) provides that the disposition does not operate at law until the applicable registration requirements are met, and section 27(2) makes completion by registration the condition of the grant operating at law even between the parties. The tenant therefore does not hold the legal term, whatever the deed says and whatever her occupation. What she holds is the benefit of a contract for valuable consideration to grant the lease, made by the registered proprietor, so she has enforceable rights against the landlord even without a legal estate. The answer to the landlord is that an application must be made now to register the lease; a late application can still complete the grant. Schedule 3, paragraph 1 does not assist the tenant, because it protects leases for seven years or less and expressly excepts a lease whose grant is a registrable disposition. Nothing in the facts protects her by occupation either, since her interest is the very disposition that has not been registered.",
   "whyWrong": {
-    "A": "Schedule 3, paragraph 1 protects leases granted for a term not exceeding seven years from the date of the grant, and expressly excepts a lease whose grant constitutes a registrable disposition. A ten-year grant is neither short nor outside section 27.",
-    "B": "Section 27(1) governs the position as between the parties as well as against third parties: the grant does not operate at law until registered at all, so the lease never took effect as a legal term on completion.",
-    "D": "The consequence of non-registration in section 7(2)(b) is not that the grant has no effect but that it takes effect as a contract for valuable consideration to grant the legal estate, so the tenant keeps enforceable rights against the landlord.",
-    "E": "Schedule 3, paragraph 2 protects an interest belonging to a person in actual occupation, but a lease that is itself a registrable disposition under section 27 is not protected by occupation, and the entry would still be needed to give the tenant a legal term."
+    "A": "Schedule 3, paragraph 1 protects leases granted for a term not exceeding seven years, and expressly excepts a lease whose grant constitutes a registrable disposition. A ten-year grant is neither short nor outside section 27.",
+    "B": "Section 27(1) governs the position as between the parties as well as against third parties: the grant does not operate at law until registered, so it never took effect as a legal term on completion.",
+    "D": "The grant is not void: a registrable disposition that is not completed by registration does not operate at law, but the deed is a contract for valuable consideration to grant the lease, so the tenant has rights against the landlord even though she holds no legal term.",
+    "E": "The landlord being registered is irrelevant to whether the disposition took effect, and a contract binds its parties but not the legal estate. Only completion by registration gives the tenant the term she bargained for."
   },
   "authorities": [
     {
@@ -56,7 +56,7 @@
     }
   ],
   "lawAsOf": "2026-12-03",
-  "specRef": "FLK2 Property Practice - commercial leases: grant of a lease for more than seven years out of a registered estate as a registrable disposition requiring completion by registration (Land Registration Act 2002, ss 7, 27 and Sch 3)",
+  "specRef": "FLK2 Property Law and Practice - registration of a lease granted for more than seven years out of a registered freehold",
   "difficulty": "standard",
   "status": "pending",
   "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-74",

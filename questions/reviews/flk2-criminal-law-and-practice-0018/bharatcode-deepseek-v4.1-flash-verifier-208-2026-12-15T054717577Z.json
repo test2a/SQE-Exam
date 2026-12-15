@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0018",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-208",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Answered E before reading the key; matched. Opened Sentencing Act 2020 s 224 (as in force, amended 18.11.2024), s 14, and S.I. 2024/1067 itself. s 224(1A) now reads: (a) 6 months in the case of a summary offence, or (b) 12 months in the case of an offence triable either way. This is the exact class split the author reported: S.I. 2024/1067 reg 2 substitutes '12 months' for '6 months' only in s 224(1A)(b), reg 1(3) brings it into force on 18 November 2024, and the explanatory note confirms the change applies to the triable-either-way limit alone. So B is a real trap (correct news, wrong offence class) and is why the stem must specify a summary-only offence, which it does. The offence carries a specified maximum of six months, so s 224(1) does not enlarge it; s 14 committal needs a conviction on summary trial of an either-way offence (s 14(1)(a)), so A and D fail, and D also invents a consent requirement (Magistrates' Courts Act 1980 s 17 governs election, not committal after conviction). C is wrong because s 224 caps a power that the offence's own penalty provision confers; nothing makes a fine the only sentence. Each distractor fails for a different reason and no second answer is defensible. Sentencing within the FLK2 Criminal Practice specification. Note the unrelated references in the s 224 page's annotation list (Judicial Review and Courts Act 2022 c. 35) and criminal practice within scope; law current at 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2020/17/section/224",
+    "https://www.legislation.gov.uk/ukpga/2020/17/section/14",
+    "https://www.legislation.gov.uk/uksi/2024/1067/made"
+  ],
+  "checkedAt": "2026-12-15T05:47:17.580Z"
+}

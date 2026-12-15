@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0021",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-208",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "Opened LRA 2002 ss 27, 7 and Sch 3. s 27(2)(b)(i)/27(1) is applied correctly: a 10-year term out of a registered freehold is a registrable disposition that does not operate at law until registered, so C is right on the main point and A, B, D are wrong for distinct reasons. But the reasoning chain fails at SS 7: s 7 is headed Effect of non-compliance with section 6 and bites only where the requirement of registration under s 6(1) (compulsory first registration on a transfer, etc.) is not met; it is not the consequence of failing to register a s 27 disposition. s 7(1) says the transfer, grant or creation 'becomes void as regards the transfer, grant or creation of a legal estate', not that it 'becomes void as regards the creation of a legal estate'. s 7(2)(b) applies only 'in a case falling within section 4(1)(c) to (g)'. The conclusion (the tenant holds an equitable interest, at most a contract under s 7(2)(b) importing the s 2 LP(MP)A 1989 contract) is right, but the route is a misquotation of the very provision relied on; cite s 27(1) plus s 7(2)(b) analogy or Ruoff, not s 7 as if it governed s 27, and quote s 7(1) accurately. Worse, E is not demonstrably wrong: Sch 3 para 2 protects 'an interest belonging at the time of the disposition to a person in actual occupation' and its exceptions ((a) settlement, (b) non-disclosure on inquiry, (c) not obvious/no knowledge, (d) delayed possession) do not include a registrable-disposition exclusion, unlike para 1(b), and the question says the tenant occupies the WHOLE unit (its point). The second reviewer, or a third, can argue the para 2 wording; an SQE answer must not rest on a distinction the statutory text itself draws only in para 1. Fix: drop E, or make the point fall away factually (e.g. tenant not in occupation, or the lease already registered) rather than assert that occupation is defeated. Property Practice within scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/27",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/7",
+    "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3"
+  ],
+  "checkedAt": "2026-12-15T05:45:35.764Z"
+}

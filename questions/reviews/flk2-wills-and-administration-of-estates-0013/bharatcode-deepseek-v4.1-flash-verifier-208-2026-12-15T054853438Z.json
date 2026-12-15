@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0013",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-208",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Answered B before reading the key; matched. Opened Trustee Act 1925 ss 27 and 61. s 27(1) allows advertising in the Gazette and a newspaper circulating in the district where the land is situated (or such other like notices) to distribute 'having regard only to the claims, whether formal or not, of which the trustees or personal representatives then had notice'; s 27(2) protects only against persons 'of whose claim the trustees or personal representatives have not had notice at the time of conveyance or distribution'. The partner's written claim before distribution is therefore notice, and B is right. The closest distractor is A, which reverses the mechanism: the advertisement fixes the time for claims and identifies who is to be regarded, it does not bar a claimant; note also the question says four months before distribution the notices fixed two months, so the statutory minimum is met. C is testably wrong on s 27(2)(b) (the section expressly does not free PRs from searches; the author quoted it accurately). D is wrong because s 27(2) says 'whether formal or not', so a disputed or undocumented claim can still be notice. E is wrong because s 27(2) contemplates distribution without any order and s 61 is discretionary relief after the event. Each distractor fails for a different reason and no second answer is defensible. Note s 27(1) as in force refers to a newspaper circulating in the district in which the land is situated rather than the deceased's residence; on these facts the local paper circulating where he lived is a 'like notice' and the question turns on notice, not on newspaper choice, so the point does not change the answer, but the reasoning's paraphrase 'newspaper circulating where the deceased lived' is looser than the text. Wills and Administration of Estates (estate accounts and distribution) is within scope; law current at 2026-12-03 and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1925/19/section/27",
+    "https://www.legislation.gov.uk/ukpga/1925/19/section/61"
+  ],
+  "checkedAt": "2026-12-15T05:48:53.438Z"
+}
