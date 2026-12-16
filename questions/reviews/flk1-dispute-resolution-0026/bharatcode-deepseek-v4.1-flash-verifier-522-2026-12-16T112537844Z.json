@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0026",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-522",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked SRA Code of Conduct for Solicitors, RELs and RFLs (current version in force from 11 April 2025) para 6.2 and its exceptions. Applied it to adverse defences: each defendant blames the other, so there is a current-client conflict and no substantially common interest; written consent and safeguards cannot cure that. Closest distractor A fails because the conditions only apply once a substantially common interest or same-objective basis exists. C is the single best answer.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-16T11:25:37.845Z"
+}

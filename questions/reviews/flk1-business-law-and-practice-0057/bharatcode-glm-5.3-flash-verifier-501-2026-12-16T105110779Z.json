@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0057",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-501",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened IA 1986 ss 239 and 240 on legislation.gov.uk (both marked up to date at 14 Dec 2026): s 239(4) better-position-in-insolvent-liquidation element, s 239(5) desire to prefer, s 239(6) presumption for connected persons, s 239(2)-(3) office-holder applies to court for a restorative order; s 240(1)(a) two-year period ending with onset of insolvency for a person connected otherwise than as employee (director connected per s 249), s 240(2) requires insolvency at the time, s 240(3)(e) onset for liquidation is commencement of the winding up. Facts satisfy every element. Closest distractor B fails: repayment of a genuine debt at face value is not a transaction at an undervalue under s 238 because the company receives equivalent consideration. Answer C is correct.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1986/45/section/239",
+    "https://www.legislation.gov.uk/ukpga/1986/45/section/240",
+    "https://www.legislation.gov.uk/ukpga/1986/45/section/249"
+  ],
+  "checkedAt": "2026-12-16T10:51:10.779Z"
+}

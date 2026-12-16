@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0024",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-514",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E before reading the key. Opened UCTA 1977 ss 6 and 11 via r.jina.ai (titles confirmed): s 6(1A) provides that liability for breach of SOGA 1979 ss 13-15, including s 14 satisfactory quality and fitness for purpose, cannot be excluded or restricted except in so far as the term satisfies the requirement of reasonableness; s 6(5) excludes consumer contracts, and the printer buys for its trade so is not a consumer. Signature incorporates the terms but the manufacturer dealt on its own written standard terms (s 3), and the property damage claim is also subject to reasonableness (s 2(2)); s 11(1)-(2) and Sch 2 govern. Closest distractor C fails because signature does not displace the reasonableness requirement. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/6",
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/11"
+  ],
+  "checkedAt": "2026-12-16T10:53:09.566Z"
+}

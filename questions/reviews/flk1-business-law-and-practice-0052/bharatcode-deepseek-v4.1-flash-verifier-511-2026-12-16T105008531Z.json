@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0052",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-511",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked s 77 (opened): a company may change its name by special resolution or by a means in its articles; unamended model articles provide none, so C is right. Closest distractor B states the true effect rule but cannot dispense with the member resolution. Defect: reasoning and whyWrong B say s 78 provides the certificate/effect rule; s 78 (opened) is only notice to the registrar after a special resolution. The certificate is s 80 and the change takes effect under s 81(1). Correct those references and add s 81 to the authorities before approval.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/77",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/78",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/81"
+  ],
+  "checkedAt": "2026-12-16T10:50:08.532Z"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0054",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-511",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CA 2006 ss 3 and 5: s 3(3) limits a guarantee company member liability to the amount undertaken to contribute to assets on winding up, and s 5(1) prohibits share capital. A is right. Closest distractor B describes liability limited to unpaid share capital under s 3(2), which is impossible for a company limited by guarantee; C is partnership liability, D requires shares, and E is the s 763 public company fifty thousand pound threshold.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/3",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/5"
+  ],
+  "checkedAt": "2026-12-16T10:50:08.910Z"
+}

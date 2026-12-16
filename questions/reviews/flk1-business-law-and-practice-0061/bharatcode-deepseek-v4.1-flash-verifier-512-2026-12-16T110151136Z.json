@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0061",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-512",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Proceeds of Crime Act 2002 s 333A (tipping off: regulated sector) on legislation.gov.uk. s 333A(1)-(2) criminalises disclosing that a disclosure has been made to the NCA where the disclosure is likely to prejudice an investigation; confirming or denying the SAR to the client risks tipping off, so declining to confirm or deny with a neutral explanation is the best course. Closest distractor A fails because it discloses the report; B fails because expiry of the moratorium period does not permit revealing it. Answer C is correct and the law is current.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/29/section/333A"
+  ],
+  "checkedAt": "2026-12-16T11:01:51.137Z"
+}

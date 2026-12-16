@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0032",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-523",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CPR Part 35 on justice.gov.uk. r 35.4(1) bars calling an expert or putting in a report without the court's permission; r 35.4(3) limits permission to the expert named or field identified; r 35.7 permits a single joint expert even without party agreement. Closest distractor C fails because r 35.7 does not require both parties to agree (r 35.7(2) lets the court select the expert if they cannot agree); D misreads the 28-day period in r 35.6, which concerns written questions to an expert. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part35"
+  ],
+  "checkedAt": "2026-12-16T11:25:49.936Z"
+}

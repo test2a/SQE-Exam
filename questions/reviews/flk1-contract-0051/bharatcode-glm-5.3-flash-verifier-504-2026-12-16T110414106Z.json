@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0051",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-504",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose A. Opened CRA 2015 ss 11, 19 and 22 on legislation.gov.uk: s 11(3) keeps a shop selection a supply by description, s 19(3)(a) gives the short-term right to reject for breach of the ss 9 to 14 terms, and s 22(3) runs 30 days from the first day after delivery, so three weeks is in time for a full refund under s 20; the DMCCA 2024 pending amendments do not touch these provisions. Closest distractor C fails because nothing confines rejection to distance sales, the Chapter applies to any contract to supply goods, and s 31 bars exclusion.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/22",
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/11",
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/19"
+  ],
+  "checkedAt": "2026-12-16T11:04:14.107Z"
+}

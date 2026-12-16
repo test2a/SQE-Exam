@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0029",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "adr-and-mediation"
+  ],
+  "stem": "A supplier sues a retailer for GBP 60,000 in the County Court. At the first case management hearing the judge, noting that the parties had once traded happily for years and that the dispute turns largely on documents, directs the parties to attend a one-day mediation before a named mediator and stays the claim until they have done so. The retailer's managing director objects that she is entitled to have the court decide the case and that the judge has no power to force her to mediate. What is the best advice on the court's power?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The order is unlawful because Halsey v Milton Keynes General NHS Trust establishes that a court can never compel unwilling parties to mediate."
+    },
+    {
+      "key": "B",
+      "text": "The court has power to order the stay, provided the order is proportionate to the legitimate aim of settling the dispute and does not impair the essence of the right of access to a court."
+    },
+    {
+      "key": "C",
+      "text": "The court has power to order mediation only if both parties consent in writing before the order is made."
+    },
+    {
+      "key": "D",
+      "text": "The court may only encourage mediation; its only coercive response is a costs sanction after trial against a party that unreasonably refused to mediate."
+    },
+    {
+      "key": "E",
+      "text": "The order is unlawful because Article 6 of the European Convention on Human Rights prohibits any stay of civil proceedings for non-court dispute resolution."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "In Churchill v Merthyr Tydfil County Borough Council [2023] EWCA Civ 1416 the Court of Appeal held that the statement in Halsey v Milton Keynes General NHS Trust [2004] EWCA Civ 576 that the court cannot compel unwilling parties to mediate was not binding and should not be followed. The court may lawfully stay proceedings for, or order the parties to engage in, a non-court dispute resolution process, provided that the order is proportionate to the legitimate aim of settling the dispute and does not impair the very essence of the parties' right of access to a court. The court cannot force the parties to reach a settlement; it can require them to take part in the process. Active case management includes ordering or encouraging ADR and helping the parties to settle (CPR 1.4(2)(e) and (f)). Here the claim is a commercial debt dispute between parties with a trading history, the mediation is time-limited and the stay is temporary. On those facts the judge's order is within the court's power and proportionate. A, C, D and E are wrong: Halsey does not prohibit compulsion, consent is not required, the court is not confined to costs sanctions, and Article 6 does not bar every stay for ADR.",
+  "whyWrong": {
+    "A": "Halsey's remark that the court could not compel mediation was held in Churchill v Merthyr Tydfil County Borough Council not to be binding; the court may order or stay for proportionate ADR.",
+    "C": "Consent of both parties is not required; Churchill confirms that the court may require unwilling parties to engage in a non-court process, although it cannot force a settlement.",
+    "D": "Costs sanctions are not the court's only response; it may stay proceedings or order participation in ADR where that is proportionate, as active case management permits.",
+    "E": "Article 6 does not prohibit every stay for ADR; an order is lawful if proportionate and it does not impair the very essence of the right of access to a court."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Churchill v Merthyr Tydfil County Borough Council [2023] EWCA Civ 1416",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/1416"
+    },
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules 1998, r 1.4(2)(e)-(f)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part01"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — ADR and mediation",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:49.083Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-522"
+    ],
+    "lawCheckedAt": "2026-12-16T11:25:38.570Z",
+    "disputesResolved": 0
+  }
+}

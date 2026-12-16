@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0016",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-505",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E myself: under the Legal Services Act 2007 Part 6 the Legal Ombudsman resolves consumer complaints about the service provided by lawyers, covering poor service and excessive costs, and can order an apology, a fee refund or reduction and compensation up to the scheme limit, while the SRA regulates professional conduct and standards and alone pursues discipline. I applied settled knowledge of Part 6 and the scheme rules without a fresh fetch; the complainant goes to the Ombudsman after the firm's own procedure, not the SRA first. Closest distractor A fails because the Ombudsman has no disciplinary or strike-off power; that sits with the SRA acting through the Solicitors Disciplinary Tribunal.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/29/part/6"
+  ],
+  "checkedAt": "2026-12-16T11:07:22.705Z"
+}

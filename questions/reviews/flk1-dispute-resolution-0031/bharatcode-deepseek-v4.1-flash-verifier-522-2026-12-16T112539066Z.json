@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0031",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-522",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Arbitration Act 1996 ss 69 and 70 (as amended by Arbitration Act 2025 from 1 August 2025). Answer A is correct: s 69(2) requires agreement or leave, s 69(3)(c) sets the obviously wrong or general public importance test, and s 70(3) with s 70(3A)(b) gives 28 days from the date of a material s 57 correction. Closest distractor B fails because there is no appeal as of right and the 21-day CPR period does not apply. Defect: reasoning cites s 70(3)(b), which does not exist; the applicable-date rule for a material correction is s 70(3A)(b). Fix the pinpoint citation.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1996/23/section/70",
+    "https://www.legislation.gov.uk/ukpga/1996/23/section/69"
+  ],
+  "checkedAt": "2026-12-16T11:25:39.067Z"
+}

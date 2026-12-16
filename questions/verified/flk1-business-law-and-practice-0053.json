@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0053",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-ethics-and-aml"
+  ],
+  "stem": "A solicitor acts for a company on its proposed acquisition of a rival business. In the course of due diligence the solicitor sees a series of payments to an offshore entity with no apparent commercial explanation, and suspects that the target's director is laundering the proceeds of fraud. The solicitor makes a suspicious activity report to the National Crime Agency. The client's finance director presses the solicitor to explain why completion is being delayed and says the board is entitled to know what has been reported. What is the best advice to give the solicitor?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Explain to the finance director that a report has been made to the National Crime Agency, because the client is entitled to know the reason for the delay."
+    },
+    {
+      "key": "B",
+      "text": "Do not reveal that a report has been made or its contents; do not complete the transaction without appropriate consent under Part 7 of the Proceeds of Crime Act 2002."
+    },
+    {
+      "key": "C",
+      "text": "Withdraw from the engagement immediately and tell the client that the withdrawal is because of money laundering concerns."
+    },
+    {
+      "key": "D",
+      "text": "Proceed with completion, because the solicitor's duty of confidentiality to the client overrides the reporting regime once a report has been made."
+    },
+    {
+      "key": "E",
+      "text": "Disclose the report to the company's board in writing, because disclosure to the client's own officers is permitted."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "A solicitor in private practice is in the regulated sector for Part 7 of the Proceeds of Crime Act 2002. Where the solicitor knows or suspects that property is criminal property, s 330 requires a disclosure to the National Crime Agency as soon as practicable, which the solicitor has made. Section 333A makes it an offence to disclose to another person that a disclosure has been made, or information obtained in the course of business, where that disclosure is likely to prejudice a money laundering investigation. Telling the finance director that a report exists, or what it contains, would be exactly such a disclosure. If the solicitor wishes to complete the transaction, appropriate consent must be sought under Part 7 and the transaction should not proceed until it is obtained. Options A, C, D and E are wrong: revealing the report to the finance director would tip off the client, withdrawing and giving money laundering as the reason would do the same, confidentiality does not permit completion once suspicion exists, and disclosing to the company's own board is still a disclosure to another person.",
+  "whyWrong": {
+    "A": "Telling the finance director that a report has been made is a disclosure of the fact of a report that is likely to prejudice an investigation, which is the offence of tipping off under s 333A; the client's wish to know the reason for delay is not a defence.",
+    "C": "Withdrawing and giving money laundering as the reason would itself tip off the client and prejudice any investigation; if the solicitor withdraws, the reason must not be disclosed and the National Crime Agency should be informed of the suspicion.",
+    "D": "The reporting obligations in Part 7 override client confidentiality, and the duty of confidentiality does not permit completion once suspicion exists without appropriate consent.",
+    "E": "Disclosure to the company's own board is still disclosure to another person and is likely to prejudice an investigation; s 333A does not exempt disclosures to the client's officers."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Proceeds of Crime Act 2002, s 330",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/330"
+    },
+    {
+      "type": "statute",
+      "cite": "Proceeds of Crime Act 2002, s 333A",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/333A"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — business ethics and AML",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:48.406Z",
+  "verification": {
+    "approvals": 3,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-511",
+      "agent:bharatcode/glm-5.3-flash:verifier-501"
+    ],
+    "lawCheckedAt": "2026-12-16T10:51:09.822Z",
+    "disputesResolved": 0
+  }
+}

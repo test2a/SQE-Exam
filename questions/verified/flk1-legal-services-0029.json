@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0029",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "sra-standards-and-regulations"
+  ],
+  "stem": "A client paid £40,000 to a firm of solicitors to be held in its client account pending completion of a house purchase. Before completion the sole solicitor transferred the money out of the client account and used it for his own purposes. The money has not been recovered, and the Solicitors Regulation Authority has since intervened into the firm's practice. The client asks whether she can recover the £40,000 from the SRA's Compensation Fund. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She has no claim on the Compensation Fund, because the fund pays only for negligent work and she must instead sue the solicitor in negligence."
+    },
+    {
+      "key": "B",
+      "text": "She may apply to the Compensation Fund, which is discretionary and may compensate a financial loss caused by the dishonesty of an SRA-regulated person, but eligibility does not guarantee payment."
+    },
+    {
+      "key": "C",
+      "text": "She is entitled as of right to the full £40,000 from the Compensation Fund, because theft from a client account is automatically covered."
+    },
+    {
+      "key": "D",
+      "text": "The Compensation Fund is closed to her because the solicitor has been intervened into and the firm no longer exists."
+    },
+    {
+      "key": "E",
+      "text": "The SRA must reimburse her from its own funds, because it regulates the firm and therefore guarantees money held in client account."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The SRA's Compensation Fund is a discretionary fund, maintained under the SRA Compensation Fund Rules (made under section 36 of the Solicitors Act 1974), from which the SRA may make grants to relieve loss suffered as a result of the dishonesty of a solicitor or firm it regulates, or a failure to account for money. Because the fund is discretionary, no applicant is entitled to payment as of right. Here the solicitor misappropriated £40,000 held in client account and has since been intervened into; that is a financial loss caused directly by the dishonesty of a regulated solicitor, which is precisely the kind of loss the fund exists to address. The client may therefore apply for a grant, but eligibility does not guarantee that the fund will pay, and the SRA itself does not guarantee client money. The best answer is therefore B. Options A, C, D and E are wrong: A wrongly confines the fund to negligence, C treats a discretionary grant as an entitlement, D wrongly assumes that intervention closes the fund, and E wrongly asserts that the SRA must reimburse from its own funds.",
+  "whyWrong": {
+    "A": "The fund exists to relieve losses from dishonesty or failure to account; it is not limited to negligence, and a negligence claim would not meet this loss.",
+    "C": "The Compensation Fund is expressly discretionary, so no applicant has a right to payment however clear the dishonesty.",
+    "D": "Intervention does not close the fund; the fund is designed for exactly this situation and claims may be made against it.",
+    "E": "The SRA does not guarantee client money and is not liable to reimburse from its own funds; any payment is a discretionary grant."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Compensation Fund — discretionary grants for losses caused by dishonesty",
+      "url": "https://www.sra.org.uk/consumers/compensation-fund/compensation-fund/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal services — SRA Standards and Regulations framework",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:49.428Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-525"
+    ],
+    "lawCheckedAt": "2026-12-16T11:22:21.025Z",
+    "disputesResolved": 0
+  }
+}

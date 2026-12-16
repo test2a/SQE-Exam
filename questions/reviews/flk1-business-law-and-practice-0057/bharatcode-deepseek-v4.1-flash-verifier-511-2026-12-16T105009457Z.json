@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0057",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-511",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened IA 1986 ss 239, 240 and 249: a preference requires a creditor put in a better position (s 239(4)) and a desire to prefer (s 239(5)), presumed for a connected person (s 239(6)); s 240(1)(a) gives two years for connected persons and s 249(a) makes a director connected. C is right: payment on 20 January 2027 was within two years of the 1 May 2027 CVL and the company was insolvent. Closest distractor A fails because repayment of a genuine debt can still be a preference and dishonesty is not required; B is not s 238, D misstates the period, and E says void or criminal.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1986/45/section/239",
+    "https://www.legislation.gov.uk/ukpga/1986/45/section/240",
+    "https://www.legislation.gov.uk/ukpga/1986/45/section/249"
+  ],
+  "checkedAt": "2026-12-16T10:50:09.457Z"
+}

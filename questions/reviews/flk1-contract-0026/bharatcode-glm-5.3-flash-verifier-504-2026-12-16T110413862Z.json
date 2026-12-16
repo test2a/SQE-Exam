@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0026",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-504",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose E: supervening destruction of the specific subject matter without fault of either party discharges both parties (Taylor v Caldwell). Opened LR(FC)A 1943 s 1(2) on legislation.gov.uk, which matches the reasoning on recovery of sums paid. Closest distractor B fails because the marquee existed at formation, so the doctrine is frustration, not common mistake as to existence; D fails because frustration ends rather than suspends the contract, and C fails because a lightning strike is no breach.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1943/40/section/1"
+  ],
+  "checkedAt": "2026-12-16T11:04:13.862Z"
+}

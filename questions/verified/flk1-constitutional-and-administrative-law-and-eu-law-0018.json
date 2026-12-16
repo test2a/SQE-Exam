@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-constitutional-and-administrative-law-and-eu-law-0018",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "constitutional-and-administrative-law-and-eu-law",
+  "topics": [
+    "judicial-review-grounds"
+  ],
+  "stem": "A county council operates a published policy under which free home-to-school transport is provided only where the nearest suitable school is more than three miles from the child's home. The governing statute confers a discretion to make transport arrangements for eligible children. A mother applies for her son, who has cerebral palsy and cannot walk that distance safely; the nearest suitable school is 2.4 miles away. The council refuses, writing that the policy is clear, applies to everyone and that individual circumstances are not considered. The mother seeks advice on the best ground of judicial review. Which ground is best?",
+  "options": [
+    {
+      "key": "A",
+      "text": "There is no ground of challenge, because the council published the policy in advance and applied it consistently to every applicant."
+    },
+    {
+      "key": "B",
+      "text": "The refusal breaches the mother's legitimate expectation, because the published policy led her to expect that only the distance criterion would be applied."
+    },
+    {
+      "key": "C",
+      "text": "The refusal is procedurally improper, because the council did not offer the mother an oral hearing before deciding the application."
+    },
+    {
+      "key": "D",
+      "text": "The refusal is irrational, because no reasonable council could adopt a three-mile threshold for school transport."
+    },
+    {
+      "key": "E",
+      "text": "The refusal is unlawful because the council treated its policy as a rigid rule and failed to consider whether the child's disability and mobility needs justified a departure from it."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A public authority may adopt a policy to guide the exercise of a statutory discretion, but it must not apply that policy as a rigid rule: it must be willing to consider whether the individual case warrants a departure (British Oxygen Co Ltd v Board of Trade [1971] AC 610), and a statutory discretion must be exercised on relevant considerations and for the statutory purpose (Padfield v Minister of Agriculture, Fisheries and Food [1968] AC 997). Here the statute confers a discretion, yet the council treated its three-mile rule as conclusive and expressly declined to consider the child's disability and mobility needs, which are plainly relevant to whether he can travel safely. That is a failure to exercise the discretion lawfully, and the decision is reviewable for illegality. The defect is not the existence of the policy, which may be rational, but its rigid application. Options A, B, C and D are wrong: consistent application does not cure fettering, no clear representation grounded a legitimate expectation of a particular outcome, there was no duty to hold an oral hearing, and the threshold is not shown to be irrational.",
+  "whyWrong": {
+    "A": "A published and consistently applied policy does not make a decision lawful if the authority has failed to exercise the discretion the statute confers; consistency cannot cure fettering.",
+    "B": "A legitimate expectation requires a clear and unambiguous representation inducing an expectation of a substantive benefit; a general policy about distance does not promise a particular outcome.",
+    "C": "There was no requirement of an oral hearing; the vice is the failure to consider relevant individual circumstances, not the absence of a hearing.",
+    "D": "The three-mile threshold is not necessarily irrational; a policy may be rational in general yet unlawful if applied without regard to exceptions, so irrationality misidentifies the defect."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "British Oxygen Co Ltd v Board of Trade [1971] AC 610",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1970/4.html"
+    },
+    {
+      "type": "case",
+      "cite": "Padfield v Minister of Agriculture, Fisheries and Food [1968] AC 997",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1968/1.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Constitutional and Administrative Law and EU Law — Judicial review: illegality, irrationality, procedural impropriety and proportionality",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:48.661Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-520"
+    ],
+    "lawCheckedAt": "2026-12-16T11:14:18.283Z",
+    "disputesResolved": 0
+  }
+}

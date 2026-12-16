@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0052",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-501",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied CA 2006 s 77(1), opened on legislation.gov.uk via r.jina.ai: change of name by special resolution or by other means provided in the articles; the unamended model articles contain no such procedure, so a special resolution (s 283, 75 percent) of the members is required. Closest distractor B fails because s 78 (also checked) brings a valid change into effect on issue of a new certificate but presupposes and cannot substitute for the special resolution. The 2023 amendment to s 77 only added the s 77(2)(e) director-resolution route for Charity Commission directions, so the law is current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/77",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/78"
+  ],
+  "checkedAt": "2026-12-16T10:51:09.555Z"
+}

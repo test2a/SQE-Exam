@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0057",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-521",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied the Cavendish Square test: a liquidated damages clause is penal if the detriment is out of all proportion to the innocent party's legitimate interest in performance. 50,000 per day against actual loss of 2,000 per day is a 25-fold multiple, extravagant and unconscionable, so the clause is unenforceable and the developer recovers proved actual loss of 20,000 for 10 days. Closest distractor B fails because equal bargaining power does not save a penal clause; D fails because the court does not rewrite the rate; E confuses penalty with uncertainty. Arithmetic (2,000 x 10 = 20,000) checked. Law current at lawAsOf.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2015/67"
+  ],
+  "checkedAt": "2026-12-16T11:09:54.355Z"
+}

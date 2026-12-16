@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0022",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-523",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs paras 1.4, 2.1 and 2.4. Para 1.4 prohibits misleading the court by act or omission or being complicit in a client's acts; para 2.4 limits assertions and submissions to what is properly arguable. A solicitor who believes a date has been altered must not put the document before the court unless satisfied of authenticity. Closest distractor C fails because filing without comment makes the solicitor complicit in misleading the court; E (automatic police report) is not required. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-16T11:25:50.930Z"
+}

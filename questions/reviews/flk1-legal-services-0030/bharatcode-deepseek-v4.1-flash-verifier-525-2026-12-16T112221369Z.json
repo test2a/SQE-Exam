@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0030",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-525",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Solicitors Act 1974 s 70 on legislation.gov.uk. s 70(1) provides that where application is made before expiry of one month from delivery of the bill, the High Court shall without requiring any sum paid into court order assessment and that no action be commenced until assessment is complete. Client is three weeks from delivery and unpaid, so E is right. Closest distractor A fails because payment first is not required within the one-month period; s 70(3)/(4) concern later applications.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1974/47/section/70"
+  ],
+  "checkedAt": "2026-12-16T11:22:21.370Z"
+}

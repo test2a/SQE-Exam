@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0021",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-520",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied R (UNISON) v Lord Chancellor: the constitutional right of access to justice requires that a statutory fee-setting power be exercised so as not to make access to tribunals practically impossible or disproportionately difficult. Fees that deter claims and deny modest-income workers an effective remedy are unlawful, so A is correct. Closest distractor C fails because cost recovery is a legitimate aim but cannot justify a deterrent level; B wrongly treats express authorisation as unlimited; D adds an unnecessary Equality Act condition; E wrongly confines access to justice to ordinary courts. Law current at 2026-12-14.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2017/51"
+  ],
+  "checkedAt": "2026-12-16T11:14:18.953Z"
+}

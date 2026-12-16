@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-business-law-and-practice-0052",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "business-law-and-practice",
   "topics": [
@@ -31,10 +31,10 @@
     }
   ],
   "answer": "C",
-  "reasoning": "Under s 77(1) of the Companies Act 2006 a company may change its name by special resolution or by any other means provided for by its articles. Harbour Loft's articles are the unamended model articles and contain no such alternative procedure, so the only route is a special resolution of the members under s 77(1)(a), which requires a majority of not less than 75 per cent of the votes cast (s 283). The directors' general management power in article 3 is subject to the Act and the articles and cannot supply the missing member resolution. Section 78 provides that a change of name takes effect when the registrar issues a new certificate of incorporation, but that is a consequence of a valid resolution, not a substitute for it. Options A, B, D and E are wrong: article 3 does not override s 77, the registrar's certificate does not cure the absence of a special resolution, an ordinary resolution is insufficient because s 77(1)(a) requires a special resolution, and a change of name does not require unanimous consent.",
+  "reasoning": "Under s 77(1) of the Companies Act 2006 a company may change its name by special resolution or by any other means provided for by its articles. Harbour Loft's articles are the unamended model articles and contain no such alternative procedure, so the only route is a special resolution of the members under s 77(1)(a), which requires a majority of not less than 75 per cent of the votes cast (s 283). The directors' general management power in article 3 is subject to the Act and the articles and cannot supply the missing member resolution. Section 80 requires notice of the change to be given to the registrar, who registers it, and section 81(1) provides that the change takes effect when the registrar issues a new certificate of incorporation; but that is a consequence of a valid resolution, not a substitute for it. Options A, B, D and E are wrong: article 3 does not override s 77, the registrar's certificate does not cure the absence of a special resolution, an ordinary resolution is insufficient because s 77(1)(a) requires a special resolution, and a change of name does not require unanimous consent.",
   "whyWrong": {
     "A": "Article 3 gives the directors general authority to manage the company, but it is expressly subject to the Act and the articles; s 77 requires a special resolution or a procedure in the articles, and neither exists here.",
-    "B": "The registrar's certificate under s 78 is what brings a valid name change into effect; it does not cure the absence of the special resolution required by s 77.",
+    "B": "The registrar's certificate under s 81 is what brings a valid name change into effect; it does not cure the absence of the special resolution required by s 77.",
     "D": "An ordinary resolution requires only a simple majority, but s 77(1)(a) requires a special resolution, which under s 283 needs at least 75 per cent of the votes cast.",
     "E": "A change of name is not an alteration of the constitution requiring unanimous consent; s 77(1)(a) prescribes a special resolution, so a 75 per cent majority suffices."
   },
@@ -46,8 +46,13 @@
     },
     {
       "type": "statute",
-      "cite": "Companies Act 2006, s 78",
-      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/78"
+      "cite": "Companies Act 2006, s 80 (registration of change of name)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/80"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 81 (effect of change of name)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/81"
     }
   ],
   "lawAsOf": "2026-12-14",

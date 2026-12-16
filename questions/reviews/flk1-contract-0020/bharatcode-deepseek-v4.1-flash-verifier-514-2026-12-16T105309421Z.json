@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0020",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-514",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A before reading the key. Opened the Law Reform (Frustrated Contracts) Act 1943 s 1 via r.jina.ai (title confirmed): s 1(2) makes sums paid before discharge recoverable as money had and received, but the proviso lets the court, if just, allow the recipient to retain or recover the whole or part of sums paid, not exceeding expenses incurred in or for the purpose of performance. On the facts the client recovers the 5,000 pounds deposit subject to the supplier retaining up to 1,200 pounds of genuine preparatory expenses; option A matches. Closest distractor C fails because recovery is not automatic in full: the s 1(2) proviso permits retention of the 1,200 pounds. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1943/40/section/1"
+  ],
+  "checkedAt": "2026-12-16T10:53:09.421Z"
+}

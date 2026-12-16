@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0030",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-522",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CPR Part 52: r 52.7(1) requires permission from the Court of Appeal for an appeal from a High Court decision made on appeal, and r 52.7(2) requires a real prospect of success AND an important point of principle or practice, or another compelling reason. E matches. Closest distractor A states the r 52.6 first-appeal test and fails because this is a second appeal. r 52.21 confirms review rather than fresh fact-finding; B, C and D are wrong.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52"
+  ],
+  "checkedAt": "2026-12-16T11:25:38.836Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0025",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-514",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A before reading the key. Opened the Contracts (Rights of Third Parties) Act 1999 s 1 via r.jina.ai (title confirmed): s 1(1)(b) lets a third party enforce a term that purports to confer a benefit on him, subject to s 1(2); s 1(3) requires express identification by name, class or description; s 1(5) gives the third party the same remedies as a party, and no consideration is required because s 1(1) confers the right directly. Ashfield is named and clause 9 requires the 15,000 pounds to be paid to it, so A is right. Closest distractor D fails because s 1(1)(b) does not require an express statement that the third party may enforce; naming the beneficiary is sufficient identification. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1999/31/section/1"
+  ],
+  "checkedAt": "2026-12-16T10:53:09.734Z"
+}

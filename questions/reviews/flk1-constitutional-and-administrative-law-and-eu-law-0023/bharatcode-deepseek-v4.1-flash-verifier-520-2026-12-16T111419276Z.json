@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0023",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-520",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Government of Wales Act 2006 s 112 via r.jina.ai: s 112(1) lets the Counsel General or the Attorney General refer whether a Bill, or any provision, would be within the Senedd's legislative competence to the Supreme Court, and s 112(2)(a) sets the period of four weeks beginning with the passing of the Bill. B matches the statutory text exactly. Closest distractor C fails because s 112 expressly permits pre-Royal-Assent reference; A wrongly requires Secretary of State determination; D wrongly treats Presiding Officer statement as final; E wrongly confines referral to Parliament. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/112"
+  ],
+  "checkedAt": "2026-12-16T11:14:19.276Z"
+}

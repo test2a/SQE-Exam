@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0017",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-505",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "The marked answer D is correct (I chose it independently) and all four distractors fail, but the reasoning and the authorities field cite SRA Principle 2 as integrity. I opened the SRA Principles page (version in effect from 11 April 2025, before the lawAsOf date): Principle 2 is acting in a way that upholds public trust and confidence, integrity is Principle 5, while the cited Principle 7 as best interests of each client is correct. Fix: replace Principle 2 (integrity) with Principle 5 (integrity) in the reasoning and the authorities field; for accuracy the Code is now titled Code of Conduct for Solicitors, RELs, RFLs and RSLs and the conflict provisions are paras 6.1 and 6.2.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/principles/"
+  ],
+  "checkedAt": "2026-12-16T11:07:23.080Z"
+}

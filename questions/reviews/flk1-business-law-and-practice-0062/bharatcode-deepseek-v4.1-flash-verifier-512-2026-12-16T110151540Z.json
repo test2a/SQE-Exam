@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0062",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-512",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Redid the CGT computation: gain 560,000 - 60,000 = 500,000; less the 2026/27 annual exempt amount 3,000 = 497,000; BADR conditions met (10% personal company, director/employee 2+ years, trading company) and s 169N(3) rate 18% from 6 April 2026 (checked on legislation.gov.uk), so 497,000 x 18% = 89,460; answer A is right and B/C/D/E wrong. However the authorities list cites TCGA 1992 s 3 for the annual exempt amount, but s 3 is now 'Gains attributed to UK resident individuals etc' (non-UK resident close companies); the annual exempt amount is s 1K (currently 3,000 pounds). Replace the s 3 citation and URL with s 1K.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1992/12/section/169N",
+    "https://www.legislation.gov.uk/ukpga/1992/12/section/169I",
+    "https://www.legislation.gov.uk/ukpga/1992/12/section/169S",
+    "https://www.legislation.gov.uk/ukpga/1992/12/section/1K",
+    "https://www.legislation.gov.uk/ukpga/1992/12/section/3"
+  ],
+  "checkedAt": "2026-12-16T11:01:51.540Z"
+}

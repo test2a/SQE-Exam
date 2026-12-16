@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0067",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-503",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A myself first, then opened s 176 and s 180 CA 2006. s 176(1) prohibits accepting a benefit from a third party by reason of being a director or doing anything as director; Kestrel is a third party under s 176(2); the s 176(4) exception applies only where acceptance cannot reasonably be regarded as likely to give rise to a conflict, which cannot cover a two-week family holiday from the negotiating counterparty. s 180(1) confirms director authorisation exists only where s 175 is complied with by authorisation or s 177 is complied with, so the board cannot authorise a s 176 benefit and only the members can. Closest distractor D fails twice: the duty engaged is s 176, not s 175, and even an authorised conflict would not excuse the benefit.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/176",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/180"
+  ],
+  "checkedAt": "2026-12-16T11:02:02.870Z"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0059",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-512",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Companies Act 2006 ss 830, 836 and 847 on legislation.gov.uk. s 830(1)-(2) permits distributions only out of accumulated realised profits less accumulated realised losses; s 836 makes the last annual accounts the relevant accounts unless interim accounts justify the distribution, and none were prepared. Closest distractor D fails because s 847(2) makes a member who knows or has reasonable grounds to believe a distribution is unlawful liable to repay it. Answer A is correct and the law is current.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/830",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/836",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/847"
+  ],
+  "checkedAt": "2026-12-16T11:01:50.891Z"
+}

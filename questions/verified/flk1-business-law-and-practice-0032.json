@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0032",
+  "revision": 2,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "company-names-and-disclosure"
+  ],
+  "stem": "A director of a small private company limited by shares wants to use a business name that is not the company's registered name. The proposed name includes the word 'bank'. The company carries on no regulated banking and has no permission from any regulator. What is the legal position on adopting this name?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Any word may be used as a trading name without restriction if the company is private."
+    },
+    {
+      "key": "B",
+      "text": "The name may be used freely because the Companies Act 2006 name controls apply only to the name entered in the register."
+    },
+    {
+      "key": "C",
+      "text": "The name may be used only if the company displays it in full at its registered office in addition to the registered name."
+    },
+    {
+      "key": "D",
+      "text": "The name may be used but only for a period of six months before it must be registered formally."
+    },
+    {
+      "key": "E",
+      "text": "The name is prohibited because certain sensitive words, including 'bank', require approval before they may be used, and other controls apply to misleading trading names."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "The Companies Act 2006 and the Company, Limited Liability Partnership and Business (Sensitive Words and Expressions) Regulations 2014 (SI 2014/3140) restrict the use of sensitive words and expressions in company and business names. The word 'bank' is a sensitive word; it may be used only with the approval of the appropriate body, and for a business that holds no regulatory permission its use would be misleading. Section 1198 of the Companies Act 2006 also allows the Secretary of State to act against a business name that gives a misleading indication of the nature of the business. The controls are therefore not confined to the registered name, and a private company cannot simply adopt 'bank' at will. Option A ignores the sensitive word rules, option B misreads the reach of the regime, option C confuses trading-disclosure signage duties with permission to use the name, and option D invents a six-month grace period.",
+  "whyWrong": {
+    "A": "Sensitive words such as 'bank' are restricted regardless of whether the company is private or public.",
+    "B": "Section 1198 Companies Act 2006 extends controls to business names used by a company beyond the registered name.",
+    "C": "Signage and disclosure duties are separate from the need for approval to use a sensitive word in a business name.",
+    "D": "There is no six-month grace period; use of a sensitive word requires approval before it is used at all."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 55 (sensitive words and expressions in company names) and s 1194 (business names)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/55"
+    },
+    {
+      "type": "regulation",
+      "cite": "Company, Limited Liability Partnership and Business (Sensitive Words and Expressions) Regulations 2014, SI 2014/3140",
+      "url": "https://www.legislation.gov.uk/uksi/2014/3140/contents"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 1198 (misleading indication of activities in a business name)",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/1198"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business law and practice — company names and disclosure",
+  "difficulty": "advanced",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z",
+  "verifiedAt": "2026-12-16T11:51:48.325Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-514"
+    ],
+    "lawCheckedAt": "2026-12-16T10:53:08.756Z",
+    "disputesResolved": 0
+  }
+}

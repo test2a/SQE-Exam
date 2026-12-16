@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0012",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-514",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E before reading the key; E remains the single best answer, but the stem and reasoning still misstate current law. Opened EUWA 2018 s 6 (current revised text), REUL Act 2023 s 6 (marked Prospective), EU(W)A 2020 s 26 and SI 2020/1525 regs 3-5 via r.jina.ai. REUL Act 2023 s 6 (Role of courts) is not in force, so it did not amend the departure framework: the in-force s 6(4)(ba) and (5A)-(5D) come from EU(W)A 2020 s 26, and SI 2020/1525 (in force on IP completion day) has already designated the Court of Appeal in England and Wales, Court Martial Appeal Court, Inner House and others as relevant courts applying the same test as the Supreme Court (reg 5); s 6(5D) bars further regulations after IP completion day and no tribunal is designated. Also the stem premise that a tribunal must decide whether to depart is wrong: under s 6(3)(a) a tribunal is bound by assimilated EU case law. Fix: attribute the framework to EU(W)A 2020 s 26 and SI 2020/1525, drop the claim that REUL Act 2023 amended the departure framework (s 5 only renamed it assimilated law), and reframe the stem around a higher court.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2018/16/section/6",
+    "https://www.legislation.gov.uk/ukpga/2023/28/section/6",
+    "https://www.legislation.gov.uk/uksi/2020/1525/made/data.htm"
+  ],
+  "checkedAt": "2026-12-16T10:53:09.210Z"
+}

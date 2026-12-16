@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0024",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-524",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened the SRA Code of Conduct for Solicitors paras 8.3-8.5 and the Code of Conduct for Firms para 7.1(c) (applying 8.2-8.5 to firms). Para 8.4 requires written notice of the Legal Ombudsman right, time frame and contact details once a complaint is unresolved 8 weeks after being made; 2 May to 20 July 2026 exceeds 8 weeks. D is right. Closest distractor C fails because the duty is automatic, not conditional on a request; B wrongly makes referral the firm's job.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-16T11:29:29.381Z"
+}

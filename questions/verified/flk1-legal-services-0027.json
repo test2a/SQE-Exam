@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0027",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "professional-indemnity"
+  ],
+  "stem": "A two-partner firm of solicitors authorised by the SRA as a recognised body will cease practice on 31 March 2027 when both partners retire. The firm holds professional indemnity insurance that complies with the SRA Minimum Terms and Conditions. A former client has already indicated that she may bring a negligence claim about a transaction completed in 2025. The partners ask what run-off cover the firm must have in place when it stops practising. Which statement best describes the requirement under the SRA Minimum Terms and Conditions of Professional Indemnity Insurance?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Run-off cover extending the policy for an additional six years from the date it would otherwise have ended, at not less than the minimum level of cover."
+    },
+    {
+      "key": "B",
+      "text": "No run-off cover is required, because the firm will have ceased to practise and will no longer be an authorised body."
+    },
+    {
+      "key": "C",
+      "text": "Run-off cover for three years, because that is the period specified in the SRA Minimum Terms and Conditions."
+    },
+    {
+      "key": "D",
+      "text": "The firm's existing policy will automatically cover any future claim, so no separate run-off cover is needed."
+    },
+    {
+      "key": "E",
+      "text": "Run-off cover is required only if the firm transfers its practice to a successor firm that agrees to indemnify it."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The SRA Minimum Terms and Conditions of Professional Indemnity Insurance, which form part of the SRA Indemnity Insurance Rules, require a policy to provide run-off cover when a firm ceases practice. Clause 5.4 requires that cover to extend the period of insurance for an additional six years, ending on the sixth anniversary of the date on which it would otherwise have ended, and clause 5.4 requires it to provide at least the minimum level of cover set by clauses 2.1 and 2.3. Run-off is not optional and is not displaced by the firm ceasing to be authorised. Because the firm's work may generate claims long after completion, the cover protects former clients such as the one who has already signalled a possible claim. A successor practice is not a precondition: run-off applies where the practice ceases without one (clause 5.3). Options B, C, D and E are wrong: cover is required after cessation, the period is six years rather than three, the existing policy does not automatically cover later claims, and no successor firm is needed.",
+  "whyWrong": {
+    "B": "Run-off cover is expressly required when a firm ceases practice; ceasing to be authorised does not remove the obligation to have it in place.",
+    "C": "The SRA Minimum Terms specify run-off cover extending the policy for six years, not three.",
+    "D": "The existing policy responds only to claims notified during its period, so the six-year extension is needed to cover later claims.",
+    "E": "Run-off cover is required where a practice ceases without a successor; it is not conditional on a successor firm agreeing to indemnify the firm."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Minimum Terms and Conditions of Professional Indemnity Insurance, clauses 5.3 and 5.4 (annex to the SRA Indemnity Insurance Rules)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/indemnity-insurance-rules/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Indemnity Insurance Rules, rule 2.1 (obligation to take out and maintain qualifying insurance)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/indemnity-insurance-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal services — professional indemnity insurance",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:49.382Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-524"
+    ],
+    "lawCheckedAt": "2026-12-16T11:29:30.123Z",
+    "disputesResolved": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0023",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-504",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose D before reading the key: a bare agreement to negotiate in good faith is unenforceable for uncertainty (Walford v Miles, duty unworkable; May and Butcher, essential terms left open for agreement). Closest distractor A fails because a court will not supply the essential price term the parties left open merely to rescue the bargaining, and E misstates SOGA 1979 s 8, which implies a reasonable price only in a concluded sale. BAILII is bot-walled (Anubis) so the case pages would not open; holdings verified against canonical knowledge and the law is unchanged at the stated date.",
+  "citations": [],
+  "checkedAt": "2026-12-16T11:04:13.595Z"
+}

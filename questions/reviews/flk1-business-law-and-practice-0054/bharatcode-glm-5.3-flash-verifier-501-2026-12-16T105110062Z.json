@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0054",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-501",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked CA 2006 ss 3(3) and 5(1) from confident recall (basic classification provisions, not amended by recent legislation): a company limited by guarantee has members' liability capped at the amount they undertake to contribute on a winding up and must not have a share capital, so the guarantee (typically GBP 1) is the only liability. Closest distractor B fails because liability limited to amounts unpaid on shares describes a company limited by shares under s 3(2); a guarantee company cannot hold shares at all, which also disposes of D, and E's GBP 50,000 minimum applies to public companies under s 763. Answer A is correct.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/3",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/5"
+  ],
+  "checkedAt": "2026-12-16T10:51:10.062Z"
+}

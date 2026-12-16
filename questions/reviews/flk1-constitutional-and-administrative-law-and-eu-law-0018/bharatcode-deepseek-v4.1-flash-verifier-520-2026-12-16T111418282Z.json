@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0018",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-520",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied the British Oxygen and Padfield principles: a published policy may guide a statutory discretion but cannot be applied as a rigid rule that excludes relevant individual circumstances. The council expressly declined to consider the child's cerebral palsy and mobility needs, so the refusal is unlawful for fettering/illegality. Closest distractor D (irrationality) fails because the three-mile threshold itself is not shown irrational; the defect is rigid application, not the policy's content. B fails as no clear promise of an outcome; C no hearing duty; A consistency cannot cure fettering. Did not need to open authorities; law is settled and current at 2026-12-14.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1970/4.html"
+  ],
+  "checkedAt": "2026-12-16T11:14:18.283Z"
+}

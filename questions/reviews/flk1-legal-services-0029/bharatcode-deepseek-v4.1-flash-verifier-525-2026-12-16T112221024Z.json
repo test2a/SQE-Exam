@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0029",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-525",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened the SRA 'How the compensation fund works' page, which confirms the fund is discretionary, no one is entitled to payment, and it covers financial loss from dishonesty or failure to account by a regulated person. B is correct; closest distractor C fails because even clear dishonesty gives no entitlement as of right, and D fails because intervention is the very trigger for claims.",
+  "citations": [
+    "https://www.sra.org.uk/consumers/compensation-fund/compensation-fund/"
+  ],
+  "checkedAt": "2026-12-16T11:22:21.025Z"
+}

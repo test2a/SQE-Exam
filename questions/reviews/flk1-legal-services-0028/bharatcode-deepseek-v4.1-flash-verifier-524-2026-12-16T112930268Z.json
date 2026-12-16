@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0028",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-524",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Legal Services Act 2007 s 138 (total value of s 137(2)(c)-(e) directions capped at GBP 50,000, including compensation for loss and distress) and the Legal Ombudsman Scheme Rules rr 5.43 and 5.45. D is right: both heads of compensation are within the aggregate GBP 50,000 cap, so the excess over the GBP 62,000 loss needs a negligence claim. Closest distractor A fails because the Ombudsman cannot award the full loss above the cap; C invents a personal-injury exception.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/29/section/138"
+  ],
+  "checkedAt": "2026-12-16T11:29:30.268Z"
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0058",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "partnership-law"
+  ],
+  "stem": "Priya and Rosa have practised as partners in a catering business under a partnership at will. Priya retired on 31 March 2027 by written notice to Rosa and advertised her retirement in the London Gazette, but she did not write to Harbour Foods Ltd, which had supplied the firm for five years and had always dealt with Priya. In May 2027 Harbour, still unaware of the retirement, supplied 20,000 pounds of goods on credit to the continuing firm, which did not pay. Harbour now seeks payment from Priya. Which statement best describes Priya's liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Priya is not liable because a retiring partner is in no circumstances liable for debts contracted after retirement."
+    },
+    {
+      "key": "B",
+      "text": "Priya is not liable because the London Gazette advertisement gave statutory notice of her retirement to every person dealing with the firm."
+    },
+    {
+      "key": "C",
+      "text": "Priya is liable only if she expressly guaranteed the May debt when she retired."
+    },
+    {
+      "key": "D",
+      "text": "Priya remains liable because Harbour had dealt with the firm before her retirement and had no notice of it; the Gazette advertisement is not notice to existing customers."
+    },
+    {
+      "key": "E",
+      "text": "Priya remains liable because a partnership at will cannot be dissolved by notice in writing, so the firm continued unchanged."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 36(1) of the Partnership Act 1890 provides that where a person deals with a firm after a change in its constitution, he is entitled to treat all apparent members of the old firm as still being members until he has notice of the change. Section 36(2) provides that an advertisement in the London Gazette is notice only as to persons who had no dealings with the firm before the date of the change or dissolution advertised. Priya's retirement changed the firm's constitution and Harbour had dealt with the firm, and with Priya personally, for five years. The Gazette advertisement therefore did not give Harbour notice, and Harbour had no actual notice either. Harbour was entitled to treat Priya as an apparent member when it supplied the goods on credit, so Priya is liable for that debt. Section 36(3), protecting only a retiring partner not known to the client to be a partner, does not assist her because Harbour knew her as a partner. Section 32(c) shows that notice in writing may dissolve a partnership at will. Options A, B, C and E are wrong: retirement does not automatically end liability to those without notice, the Gazette is not notice to existing customers, no guarantee is required, and written notice can dissolve a firm at will.",
+  "whyWrong": {
+    "A": "Section 36(1) makes a retiring partner liable as an apparent member to persons who deal with the firm without notice of the retirement, so retirement alone does not end liability for post-retirement debts.",
+    "B": "Section 36(2) treats a London Gazette advertisement as notice only to persons who had no dealings with the firm before the change; Harbour was an existing customer and had dealt with Priya.",
+    "C": "Liability arises by statute as an apparent member under s 36(1); it does not depend on an express guarantee or on Priya agreeing to the May contract.",
+    "E": "Section 32(c) allows a partnership at will to be dissolved by a partner giving notice to the others; a deed is not required, and the reason Priya is liable is her apparent membership under s 36, not the absence of a deed."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Partnership Act 1890, s 36",
+      "url": "https://www.legislation.gov.uk/ukpga/1890/39/section/36"
+    },
+    {
+      "type": "statute",
+      "cite": "Partnership Act 1890, s 32",
+      "url": "https://www.legislation.gov.uk/ukpga/1890/39/section/32"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — partnership law",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:48.525Z",
+  "verification": {
+    "approvals": 3,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/glm-5.3-flash:verifier-502",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-512"
+    ],
+    "lawCheckedAt": "2026-12-16T11:01:50.701Z",
+    "disputesResolved": 0
+  }
+}

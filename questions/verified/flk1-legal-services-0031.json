@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0031",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "code-of-conduct-firms"
+  ],
+  "stem": "Harlow Quinn Ltd is a firm of solicitors authorised by the SRA as a recognised body. Its partners propose to send all client onboarding, identity checks and first-draft document review to a company in another country that is not regulated by the SRA or any approved regulator, and that employs no solicitors. The partners want to know whether they may outsource this work and who is responsible if the outsourced staff mishandle client information or make a mistake. Which statement best describes the firm's position under the SRA Code of Conduct for Firms?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm may outsource the work only if it first obtains the SRA's written approval for the arrangement."
+    },
+    {
+      "key": "B",
+      "text": "The firm may outsource the work, but it remains accountable for compliance with SRA requirements and must have effective oversight and systems in place."
+    },
+    {
+      "key": "C",
+      "text": "Once the work is outsourced, responsibility for compliance with the SRA's requirements passes to the outsourcing company."
+    },
+    {
+      "key": "D",
+      "text": "The firm is prohibited from outsourcing client onboarding and identity checks to a provider that is not itself SRA-regulated."
+    },
+    {
+      "key": "E",
+      "text": "The firm may outsource the work only if the provider becomes an authorised body and its staff are solicitors."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under the SRA Code of Conduct for Firms, a firm must have effective governance structures, arrangements, systems and controls in place (paragraph 2.1). Paragraph 2.3 provides that the firm remains accountable for compliance with the SRA's regulatory arrangements where its work is carried out through others, including those it employs or contracts with. Paragraph 3.3(b) requires that relevant information held by third parties performing functions critical to the delivery of legal services is available for inspection by the SRA. Outsourcing is therefore permitted; there is no rule requiring prior SRA approval or that the provider itself be SRA-regulated. But the firm cannot transfer regulatory responsibility to the provider. Because onboarding, identity checks and document review are central to anti-money-laundering compliance and competent service delivery, the firm must put in place proper oversight, confidentiality and quality controls, and remain answerable to the SRA for the outsourced work. Options A, C, D and E are wrong: approval is not required, responsibility does not pass to the provider, outsourcing is not prohibited, and the provider need not become an authorised body.",
+  "whyWrong": {
+    "A": "No provision of the Code of Conduct for Firms requires the SRA's prior written approval before work is outsourced to a third party.",
+    "C": "Paragraph 2.3 makes the firm remain accountable for compliance where work is carried out through others, so responsibility does not pass to the provider.",
+    "D": "Outsourcing is permitted under the Code; nothing in it prohibits using a provider that is not itself SRA-regulated.",
+    "E": "The Code does not require the provider to become an authorised body or to employ solicitors; the firm remains accountable for the outsourced work."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Firms, paragraphs 2.1 and 2.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Firms, paragraph 3.3(b)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal services — SRA Code of Conduct for Firms",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:49.472Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-525"
+    ],
+    "lawCheckedAt": "2026-12-16T11:22:21.719Z",
+    "disputesResolved": 0
+  }
+}

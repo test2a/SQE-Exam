@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0058",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-521",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened SGA 1979 ss 11 and 35. The 2,400 dpi requirement is a condition (s 11(3)), but Petra's signature and three months' continued use is an act inconsistent with the seller's ownership (s 35(1)(b)) and retention beyond a reasonable time without rejection (s 35(4)), so she has accepted the non-severable sale. Under s 11(4) the breach can then only be treated as a breach of warranty, giving damages, not rejection. Closest distractor A fails because acceptance bars termination under s 11(4); C fails because s 35(2) does not preserve rejection after three months' use; E fails because damages survive. D is correct.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/11",
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/35"
+  ],
+  "checkedAt": "2026-12-16T11:09:54.590Z"
+}

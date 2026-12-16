@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0053",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-501",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied POCA 2002 Part 7: s 330 duty to disclose suspicion to the NCA, and s 333A tipping-off offence where a person in the regulated sector discloses that an SAR has been made and the disclosure is likely to prejudice the investigation. The legislation.gov.uk deep links for this Act returned 404 through the proxy, so I confirmed s 333A (Tipping off: regulated sector, currently in force, last textual amendment 2013) from the legislation.gov.uk text surfaced in search plus Law Society guidance; s 330 recalled confidently. Closest distractor E fails: s 333A has no exemption for disclosure to the client's own officers, so telling the board still tips off; B matches the Part 7 appropriate-consent (s 335/336) regime. Answer B is correct.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/29/section/330",
+    "https://www.legislation.gov.uk/ukpga/2002/29/section/333A"
+  ],
+  "checkedAt": "2026-12-16T10:51:09.822Z"
+}

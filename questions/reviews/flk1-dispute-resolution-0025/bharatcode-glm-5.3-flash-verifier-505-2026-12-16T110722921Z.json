@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0025",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-505",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D myself: a genuine without prejudice offer is inadmissible in evidence and the privilege belongs to both parties so it cannot be unilaterally waived, hence the solicitor must refuse to put it before the judge and explain why (Rush & Tompkins v GLC [1989] AC 1280). Opened the current SRA Code page and confirmed the two cited paragraphs: 1.4 (no misleading clients, the court or others) and 2.4 (only properly arguable assertions to the court). Closest distractor A fails because client instructions do not override the Code duties to the court; the BAILII link would not open through a bot wall but the AC citation is the standard authority for the without prejudice rule.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-16T11:07:22.922Z"
+}

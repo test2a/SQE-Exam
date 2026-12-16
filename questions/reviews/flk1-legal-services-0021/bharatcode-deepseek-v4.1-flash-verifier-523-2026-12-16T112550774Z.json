@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0021",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-523",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs para 1.3 ('You perform all undertakings given by you...'). An undertaking given by a solicitor binds the firm personally and does not depend on the client's authority or consideration. Closest distractor B fails because lack of client authorisation does not void the undertaking (it may ground a claim against the solicitor); E wrongly imports consideration; C and D contradict para 1.3. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-16T11:25:50.775Z"
+}

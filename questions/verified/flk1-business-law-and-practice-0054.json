@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0054",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-vehicles"
+  ],
+  "stem": "A community sports club with sixty members wants to incorporate to obtain limited liability and to hold its ground and equipment. It has no investors, will not issue shares and intends to apply for charitable status. It proposes to register as a private company limited by guarantee, with each member guaranteeing a nominal sum. A member asks what her liability would be if the company were later wound up with unpaid debts. Which statement best describes her position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Her liability is limited to the amount she has undertaken to contribute to the company's assets on winding up, typically a nominal sum such as one pound."
+    },
+    {
+      "key": "B",
+      "text": "Her liability is limited to the amount unpaid on any shares she holds in the company."
+    },
+    {
+      "key": "C",
+      "text": "She is jointly and severally liable with the other members for all the company's unpaid debts, as if she were a partner."
+    },
+    {
+      "key": "D",
+      "text": "She must subscribe for at least one share of one pound, which is held on trust for the company."
+    },
+    {
+      "key": "E",
+      "text": "The company must have a minimum share capital of fifty thousand pounds before it can be registered."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Under s 3(1) and (3) of the Companies Act 2006, a company is limited by guarantee where the liability of its members is limited to such amount as they undertake to contribute to the assets of the company if it is wound up. Section 5(1) provides that a company limited by guarantee cannot have a share capital. The guarantee is usually a nominal sum such as one pound, recorded in the company's constitution, and it is the member's only contribution to the company's debts on winding up; the company itself has separate legal personality and is liable for its own debts. The club's proposed structure therefore gives each member limited liability up to the guaranteed amount. Options B, C, D and E are wrong: limited liability to the amount unpaid on shares describes a company limited by shares, joint and several liability for debts is the position of partners, a company limited by guarantee cannot issue shares, and the fifty thousand pound minimum share capital requirement applies to public companies.",
+  "whyWrong": {
+    "B": "Limited liability to the amount unpaid on shares describes a company limited by shares under s 3(2); a company limited by guarantee has no shares, and s 5(1) prohibits it from having a share capital.",
+    "C": "Joint and several liability for the company's debts is the position of partners under the Partnership Act 1890, not members of a company limited by guarantee, whose liability is capped by their guarantee.",
+    "D": "A company limited by guarantee cannot issue shares, so a member is not required to subscribe for one; the guarantee is a promise to contribute to assets on winding up, not a shareholding.",
+    "E": "The fifty thousand pound minimum share capital requirement applies to public companies under s 763 of the Companies Act 2006, not to a private company limited by guarantee."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 3",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/3"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 5",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/5"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — business vehicles",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:48.433Z",
+  "verification": {
+    "approvals": 3,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-511",
+      "agent:bharatcode/glm-5.3-flash:verifier-501"
+    ],
+    "lawCheckedAt": "2026-12-16T10:51:10.062Z",
+    "disputesResolved": 0
+  }
+}

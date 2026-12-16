@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0068",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-503",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C myself first, then opened ss 127 and 129 IA 1986. s 127(1) renders any disposition of the company's property made after the commencement of the winding up void unless the court otherwise orders, and s 129(2) deems a compulsory winding up to commence at presentation of the petition, so the 3 June sale fell after the 12 May petition and is caught. Closest distractor B fails: full market value and good faith do not validate a post-commencement disposition, they go only to the court's discretion under s 127, which is why the buyer must seek a validation order rather than having title automatically. E fails because s 127 expressly allows the court to order otherwise.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1986/45/section/127",
+    "https://www.legislation.gov.uk/ukpga/1986/45/section/129"
+  ],
+  "checkedAt": "2026-12-16T11:04:39.079Z"
+}

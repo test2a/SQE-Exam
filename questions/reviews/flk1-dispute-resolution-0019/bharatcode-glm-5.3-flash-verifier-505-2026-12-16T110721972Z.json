@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0019",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-505",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B myself before reading the key: under CPR r 26.9(1)(a)(ii)(aa) the small claims track is the normal track for a road traffic accident personal injury claim valued at GBP 8,000 where the pain, suffering and loss of amenity element (damages for personal injuries, r 26.9(2)) is GBP 3,500, within the GBP 5,000 RTA limit. Opened the current CPR Part 26 on justice.gov.uk (the cited legislation.gov.uk URL serves only the unamended 1998 text). Closest distractor C fails because the intermediate track is not automatic for personal injury claims, and the r 26.10 exceptions (vulnerable road users, children, protected parties) are not raised by the stem.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part26"
+  ],
+  "checkedAt": "2026-12-16T11:07:21.973Z"
+}

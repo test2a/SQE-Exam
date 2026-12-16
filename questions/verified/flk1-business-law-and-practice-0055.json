@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0055",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "company-finance-and-charges"
+  ],
+  "stem": "Kestrel Design Ltd is a private company limited by shares with 100,000 one-pound ordinary shares in issue. It wants to raise 80,000 pounds by allotting 100,000 new one-pound ordinary shares to an investor at 80 pence each. The company has only one class of shares, its articles give the directors authority to allot and the members have disapplied pre-emption rights. The board asks whether it may proceed with the allotment on those terms. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The board may proceed because the articles authorise the allotment and pre-emption has been disapplied."
+    },
+    {
+      "key": "B",
+      "text": "The board may proceed if the allottee agrees in writing to pay the twenty pence difference within twelve months."
+    },
+    {
+      "key": "C",
+      "text": "The allotment would be void and the company would have to return the eighty thousand pounds to the investor."
+    },
+    {
+      "key": "D",
+      "text": "The board cannot allot the shares at a discount; if it did, the allottee would be liable to pay the twenty pence per share plus interest."
+    },
+    {
+      "key": "E",
+      "text": "The board may proceed if the members pass an ordinary resolution approving the discount."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 580(1) of the Companies Act 2006 provides that a company's shares must not be allotted at a discount to their nominal value. Each new share has a nominal value of one pound, so allotting it for eighty pence would be an allotment at a discount of twenty pence. The directors' authority to allot and the members' disapplication of pre-emption rights deal with who may issue shares and to whom; neither permits an allotment below nominal value. Section 580(2) provides that if shares are allotted in contravention, the allottee is liable to pay the company the amount of the discount, with interest at the appropriate rate. The allotment is not void, so the company would not simply have to repay the subscription money. Options A, B, C and E are wrong: authority to allot and disapplication of pre-emption do not cure the statutory prohibition, a private agreement to pay the discount later does not make the allotment lawful, the allotment is not void, and an ordinary resolution cannot authorise what s 580(1) prohibits.",
+  "whyWrong": {
+    "A": "The authority to allot and the disapplication of pre-emption deal with the decision to issue shares and the offer to existing members; neither permits an allotment below nominal value, which s 580(1) prohibits.",
+    "B": "A private agreement to pay the discount later does not make the allotment lawful; s 580(2) imposes liability for the discount with interest on the allottee regardless of any such agreement.",
+    "C": "Section 580(2) does not make the allotment void; it makes the allottee liable to pay the company the amount of the discount plus interest, so the company does not simply return the subscription money.",
+    "E": "An ordinary resolution cannot authorise what s 580(1) prohibits; the prohibition is statutory and no member resolution can validate an allotment at a discount."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 580",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/580"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — company finance and charges",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:48.456Z",
+  "verification": {
+    "approvals": 3,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-511",
+      "agent:bharatcode/glm-5.3-flash:verifier-501"
+    ],
+    "lawCheckedAt": "2026-12-16T10:51:10.174Z",
+    "disputesResolved": 0
+  }
+}

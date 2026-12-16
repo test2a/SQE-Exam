@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-constitutional-and-administrative-law-and-eu-law-0019",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "constitutional-and-administrative-law-and-eu-law",
+  "topics": [
+    "judicial-review-procedure-and-remedies"
+  ],
+  "stem": "An Act establishes a statutory tribunal to determine compensation claims and provides that the determination of the tribunal on any application under the Act shall not be called in question in any court of law. The tribunal rejects a company's claim after misconstruing the scope of its own powers under the scheme and applying a condition that the Act does not contain. The company wishes to challenge the rejection. Which statement best describes the effect of the clause?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The clause is conclusive, so the only way to challenge the determination is by petitioning Parliament for an amendment of the Act."
+    },
+    {
+      "key": "B",
+      "text": "The clause does not prevent judicial review of the determination, because a decision reached by misconstruing the tribunal's powers is a nullity and the clause protects only a genuine determination."
+    },
+    {
+      "key": "C",
+      "text": "The clause bars judicial review, but the determination may be reversed on appeal to the Crown Court."
+    },
+    {
+      "key": "D",
+      "text": "The clause is effective unless the tribunal acted in bad faith, and a mere error of law is not enough to escape it."
+    },
+    {
+      "key": "E",
+      "text": "The clause means the tribunal alone may decide whether it has jurisdiction, so its decision on that question is final."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "An ouster clause is construed strictly, and it does not exclude judicial review of a decision that is a nullity. In Anisminic Ltd v Foreign Compensation Commission [1969] 2 AC 147 the House of Lords considered a provision that a determination shall not be called in question in any court of law (Foreign Compensation Act 1950, s 4(4)). The tribunal had misconstrued the scheme and applied a condition the legislation did not contain; the House held that such an error of law took the tribunal outside its jurisdiction, so there was no genuine determination for the clause to protect. The same analysis applies here: because the tribunal misconstrued the scope of its own powers, its decision is a nullity and may be challenged by judicial review. Options A, C, D and E are wrong: the clause does not confine the applicant to petitioning Parliament, there is no appeal to the Crown Court, bad faith is not the test, and a tribunal cannot be the final judge of its own jurisdiction.",
+  "whyWrong": {
+    "A": "An ouster clause is construed strictly and does not leave the aggrieved party without recourse to the courts; a petition to Parliament is not the only or correct route.",
+    "C": "There is no appeal to the Crown Court from such a tribunal, and the effect of the clause is not to bar review of a decision that is a nullity.",
+    "D": "Bad faith is not the test; an error of law that takes the tribunal outside its jurisdiction produces a nullity that the clause does not protect (Anisminic).",
+    "E": "A tribunal cannot be the final judge of the limits of its own jurisdiction; that is a matter for the courts."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Foreign Compensation Act 1950, s 4",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo6/14/12/section/4"
+    },
+    {
+      "type": "case",
+      "cite": "Anisminic Ltd v Foreign Compensation Commission [1969] 2 AC 147",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1968/6.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Constitutional and Administrative Law and EU Law — Judicial review: procedure, standing, remedies and ouster clauses",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:48.686Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-520"
+    ],
+    "lawCheckedAt": "2026-12-16T11:14:18.529Z",
+    "disputesResolved": 0
+  }
+}

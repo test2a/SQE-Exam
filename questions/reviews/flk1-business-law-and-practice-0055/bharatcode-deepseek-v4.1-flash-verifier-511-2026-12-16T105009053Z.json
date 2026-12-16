@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0055",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-511",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CA 2006 s 580: s 580(1) prohibits allotment at a discount to nominal value and s 580(2) makes the allottee liable for the discount plus interest, without avoiding the allotment. D is right: 100,000 one-pound shares at 80p give a 20p per share discount. Closest distractor A fails because directors authority to allot and disapplication of pre-emption do not override s 580; C wrongly says void, B relies on a side agreement, and E on an ordinary resolution.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/580"
+  ],
+  "checkedAt": "2026-12-16T10:50:09.053Z"
+}

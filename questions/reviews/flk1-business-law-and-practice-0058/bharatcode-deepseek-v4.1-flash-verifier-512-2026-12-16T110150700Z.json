@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0058",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-512",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Partnership Act 1890 s 36 on legislation.gov.uk. s 36(1) entitles Harbour, which had dealt with the firm before the change, to treat Priya as an apparent member until notice; s 36(2) makes the London Gazette advertisement notice only as to persons with no prior dealings, so it does not reach Harbour. Closest distractor B fails for that reason; E also fails because s 32(c) allows dissolution of a partnership at will by notice. Answer D is correct and the law is current.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1890/39/section/36"
+  ],
+  "checkedAt": "2026-12-16T11:01:50.701Z"
+}

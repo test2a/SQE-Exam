@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0020",
+  "revision": 2,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "discharge-and-frustration"
+  ],
+  "stem": "A client has paid a 5,000 pound deposit to a supplier under a contract to supply machinery that has since been discharged by frustration before any delivery. The supplier has incurred 1,200 pounds of genuine expenses in preparing to fulfil the contract. What is the position under the Law Reform (Frustrated Contracts) Act 1943?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The client may recover the 5,000 pounds, but the court may permit the supplier to retain or recover a reasonable sum not exceeding its genuine expenses."
+    },
+    {
+      "key": "B",
+      "text": "The supplier may keep the full deposit because frustration leaves all payments where they fall."
+    },
+    {
+      "key": "C",
+      "text": "The client recovers the full 5,000 pounds because all sums paid before frustration must be returned in full."
+    },
+    {
+      "key": "D",
+      "text": "The supplier must return the deposit but may not claim any expenses because the frustration was not its fault."
+    },
+    {
+      "key": "E",
+      "text": "The deposit is forfeited to the Crown because frustration creates a statutory scheme of forfeiture."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 1(2) of the Law Reform (Frustrated Contracts) Act 1943 provides that all sums paid before the parties were discharged are recoverable as money had and received, and all sums payable cease to be payable. However, the same subsection allows the court, where a party incurred expenses before discharge in performing the contract, to permit that party to retain or recover a just sum not exceeding those expenses. The court may also adjust for a valuable benefit under section 1(3). Here the client may recover the 5,000 pounds deposit, but the supplier may be allowed to retain up to 1,200 pounds to cover its genuine preparatory expenses. Option B states the old common law rule that the 1943 Act replaced. Option C ignores the court's discretion on expenses, and option D wrongly denies the expense allowance. Option E invents a forfeiture scheme that does not exist.",
+  "whyWrong": {
+    "B": "The 1943 Act reversed the common law rule; sums paid before discharge are recoverable, subject to the court's allowance for expenses.",
+    "C": "Recovery is not automatic in full; the court may permit the supplier to retain a reasonable sum covering genuine expenses.",
+    "D": "Fault is not the test; the court may allow the recipient to retain expenses incurred in performing the contract before frustration.",
+    "E": "There is no statutory forfeiture to the Crown; the Act provides for restitution and adjustment between the parties."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law Reform (Frustrated Contracts) Act 1943, s 1(2)",
+      "url": "https://www.legislation.gov.uk/ukpga/1943/40/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — discharge and frustration",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z",
+  "verifiedAt": "2026-12-16T11:51:48.793Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-514"
+    ],
+    "lawCheckedAt": "2026-12-16T10:53:09.421Z",
+    "disputesResolved": 0
+  }
+}

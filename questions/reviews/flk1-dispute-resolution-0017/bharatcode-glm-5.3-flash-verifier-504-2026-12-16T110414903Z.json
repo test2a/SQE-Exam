@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0017",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-504",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose C: an applicant for relief without notice owes a full and frank duty to disclose all material facts including adverse ones (Brink's-Mat v Elcombe), and breach lets the court set the order aside and award costs. Opened CPR Part 25 on justice.gov.uk: r 25.3(2)-(3) governs the grant of relief without notice and its evidence; the current sub-heading reads applications and evidence rather than applications without notice, a cosmetic label difference that does not touch the answer, since the doctrine lives in Brink's-Mat. Closest distractor D fails because discharge, not only variation, is available.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+  ],
+  "checkedAt": "2026-12-16T11:04:14.903Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0022",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-520",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied Miller/Cherry [2019] UKSC 41: prorogation is a prerogative power whose existence and limits are justiciable, and it is unlawful if it frustrates Parliament's constitutional functions without reasonable justification. A six-week prorogation before a treaty vote, with no justification given, meets that test, so E is correct. Closest distractor A fails because prerogative is not wholly immune; B wrongly focuses on monarch's personal approval; C treats Commons majority as legally decisive; D wrongly requires dishonesty when the test is objective. Law current at 2026-12-14.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2019/41"
+  ],
+  "checkedAt": "2026-12-16T11:14:19.125Z"
+}

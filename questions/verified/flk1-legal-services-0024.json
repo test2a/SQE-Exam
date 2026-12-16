@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0024",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "complaints-and-remedies"
+  ],
+  "stem": "A client complained in writing to her solicitors on 2 May 2026 about the conduct of her conveyancing matter and the level of the firm's charges. The firm acknowledged the complaint but did not resolve it to her satisfaction. By 20 July 2026 the firm had still not written to her about any further step, and it has not told her about the Legal Ombudsman. The client asks what the firm was required to do. Which statement best describes the firm's obligation under the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm needed to act only when it had completed its investigation, because there is no set time limit for telling the client about the Legal Ombudsman."
+    },
+    {
+      "key": "B",
+      "text": "The firm had to refer the complaint to the Legal Ombudsman itself once eight weeks had passed without resolution."
+    },
+    {
+      "key": "C",
+      "text": "The firm had to tell the client about the Legal Ombudsman only if she asked for the firm's final response."
+    },
+    {
+      "key": "D",
+      "text": "Because the complaint was not resolved to the client's satisfaction within eight weeks, the firm had to inform her in writing of her right to complain to the Legal Ombudsman, the time frame and how to contact it."
+    },
+    {
+      "key": "E",
+      "text": "The firm had to reduce its charges to the client's satisfaction within eight weeks or the complaint is automatically upheld."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Paragraph 8.3 of the SRA Code of Conduct for Solicitors requires a firm to tell clients in writing at the time of engagement about their right to complain and about the Legal Ombudsman. Paragraph 8.4 provides that where a complaint has not been resolved to the client's satisfaction within eight weeks of being made, the firm must inform the client in writing of any right to complain to the Legal Ombudsman, the time frame for doing so and full details of how to contact it; where the firm's complaints procedure is exhausted it must also give alternative dispute resolution information. Paragraph 8.5 requires complaints to be dealt with promptly, fairly and free of charge. Here more than eight weeks passed without resolution, so the firm was bound to send the written notification required by paragraph 8.4, whether or not the client asked for it. It is not the firm's role to refer the complaint to the Legal Ombudsman; that is the client's choice. Options A, B, C and E are wrong: there is a fixed eight-week trigger, the firm does not refer the complaint itself, the information is not conditional on a request, and a complaint is not automatically upheld or charges automatically reduced.",
+  "whyWrong": {
+    "A": "Paragraph 8.4 imposes a fixed eight-week trigger; the firm cannot wait until it has finished investigating before telling the client about the Legal Ombudsman.",
+    "B": "It is the client who decides whether to complain to the Legal Ombudsman; the firm's duty is to give the written information, not to refer the complaint itself.",
+    "C": "The duty to give the Legal Ombudsman information arises automatically after eight weeks; it does not depend on the client requesting a final response.",
+    "E": "Nothing in the Code requires the firm to reduce its charges or treats the complaint as automatically upheld; the duty is to handle it promptly, fairly and free of charge."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, paragraphs 8.3 to 8.5",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Firms, paragraph 7.1(c) (applying paragraphs 8.2 to 8.5 to firms)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal services — complaints and redress",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:49.310Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-524"
+    ],
+    "lawCheckedAt": "2026-12-16T11:29:29.381Z",
+    "disputesResolved": 0
+  }
+}

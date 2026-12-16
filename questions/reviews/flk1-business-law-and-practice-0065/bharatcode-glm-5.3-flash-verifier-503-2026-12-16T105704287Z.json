@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0065",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-503",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D myself first, then opened s 51 CA 2006: a contract purporting to be made by or on behalf of a company before it is formed has effect, subject to any agreement to the contrary, as one made with the person purporting to act for it, who is personally liable. The option's qualifier 'unless the agreement provided otherwise' tracks the statutory words exactly, and nothing in the hire agreement displaces liability. Closest distractor B fails: taking delivery and paying rent are not ratification because a company cannot ratify a pre-incorporation contract; the company becomes bound only by a fresh contract or novation, so there is no joint liability. Law unchanged at lawAsOf.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/51"
+  ],
+  "checkedAt": "2026-12-16T10:57:04.287Z"
+}

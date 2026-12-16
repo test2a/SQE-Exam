@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0021",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-505",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A myself: under CPR Part 73 and the Charging Orders Act 1979 the court first makes an interim charging order which is served on the debtor and may be made final at a hearing or on paper if unopposed; the charge secures the judgment debt against the debtor's interest in the land but realising it needs a separate Part 8 claim for sale under r 73.10C. Opened CPR Part 73 on justice.gov.uk and confirmed the County Court route (r 73.3(2)) and service on the judgment debtor (r 73.7(7)(a)). Closest distractor E fails because the debtor must be served with the interim order and may object before a final order, so the remedy is not a notice-free administrative step.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part73"
+  ],
+  "checkedAt": "2026-12-16T11:07:21.759Z"
+}

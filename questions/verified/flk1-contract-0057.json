@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0057",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "remedies-equitable-and-restituion"
+  ],
+  "stem": "A developer engaged a contractor to build a warehouse. The contract provides that if the contractor is late by even one day it must pay the developer £50,000 for each day of delay, although the developer's actual loss from delay is about £2,000 a day. The contractor is 10 days late and the developer claims £500,000. The contractor accepts that it is liable for the delay but says the clause is unenforceable. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The clause is enforceable as a genuine pre-estimate of the developer's loss."
+    },
+    {
+      "key": "B",
+      "text": "The clause is enforceable because the parties were of equal bargaining power and had agreed the rate."
+    },
+    {
+      "key": "C",
+      "text": "The clause is a penalty and unenforceable, so the developer can recover only its actual loss of £20,000."
+    },
+    {
+      "key": "D",
+      "text": "The clause is enforceable, but the court will reduce the daily rate to the developer's actual loss of £2,000."
+    },
+    {
+      "key": "E",
+      "text": "The clause is void for uncertainty because the daily rate is arbitrary and unrelated to any calculation."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "A clause that provides for a payment on breach is enforceable as liquidated damages only if it is not a penalty. The modern test is whether the impugned provision imposes a detriment on the contract-breaker out of all proportion to any legitimate interest of the innocent party in the performance of the primary obligation: Cavendish Square Holding BV v Talal El Makdessi [2015] UKSC 67, replacing the older 'genuine pre-estimate' test. Here the developer has a legitimate interest in timely completion, but the clause exacts £50,000 for every day of delay when the actual loss is about £2,000 a day. That is a 25-fold multiple and is extravagant and unconscionable in comparison with the interest it seeks to protect. The clause is therefore a penalty and is unenforceable. The developer is thrown back on its actual loss, which on these figures is £20,000 for the 10-day delay. The court does not rewrite the clause to a reasonable rate. A, B, D and E are wrong: the sum is not a genuine pre-estimate, equal bargaining power does not save a penal clause, the clause is not void for uncertainty merely because the rate is high, and it is not saved as a forfeiture provision.",
+  "whyWrong": {
+    "A": "The sum is not a genuine pre-estimate of loss: it is 25 times the actual daily loss and is extravagant in comparison with the developer's interest in timely completion.",
+    "B": "Equal bargaining power does not save a clause that is penal; the test is whether the detriment is out of all proportion to the innocent party's legitimate interest.",
+    "D": "The court does not rewrite a penalty clause to a reasonable rate; if the clause is penal it is unenforceable and the innocent party must prove its actual loss.",
+    "E": "The clause is not void for uncertainty merely because the rate is high; it is unenforceable because it is a penalty, which is a different ground."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Cavendish Square Holding BV v Talal El Makdessi [2015] UKSC 67",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/67"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — remedies: equitable remedies and restitution",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:48.869Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-521"
+    ],
+    "lawCheckedAt": "2026-12-16T11:09:54.355Z",
+    "disputesResolved": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0061",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-502",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key. Tipping off under s 333A Proceeds of Crime Act 2002 criminalises disclosing that a suspicious activity report has been made where the disclosure is likely to prejudice the investigation, and the professional legal adviser exception covers only in-firm disclosure, not telling the client, so the solicitor must neither confirm nor deny and give a neutral explanation. Closest distractor B fails because the seven working day deemed consent moratorium may allow the transaction to proceed but never authorises revealing the report to the client; A is the offence itself, D cannot license a criminal disclosure, and E risks committing a laundering offence. Source note: the fetch of s 333A on legislation.gov.uk returned 404 through the proxy twice, so this review rests on the recalled text of s 333A as corroborated by the reasoning field, and no citation is claimed.",
+  "citations": [],
+  "checkedAt": "2026-12-16T11:05:02.520Z"
+}

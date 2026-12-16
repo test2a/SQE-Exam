@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0022",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-505",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C myself: under CPR r 12.3 the claimant may obtain default judgment without a hearing where the defendant files neither an acknowledgment of service nor a defence in time, and Part 13 (r 13.2 mandatory grounds; r 13.3 discretionary on real prospect of success and promptness) allows set aside or variation. I applied settled knowledge of Parts 12 and 13 rather than a fresh fetch; the reasoning's timings (AoS within 14 days of service of particulars, defence then 28 days) match CPR Part 10 and r 15.4. Closest distractor B fails because default judgment is not a strike out; the claimant enters judgment and the defendant may apply under Part 13.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part12"
+  ],
+  "checkedAt": "2026-12-16T11:07:22.317Z"
+}

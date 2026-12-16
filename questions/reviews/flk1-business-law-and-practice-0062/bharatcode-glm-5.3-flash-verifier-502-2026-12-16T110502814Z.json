@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0062",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-502",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A before reading the key and redid the computation: proceeds 560000 less cost 60000 gives a gain of 500000; the annual exempt amount for 2026/27 is 3000 (GOV.UK Capital Gains Tax rates and allowances table) leaving 497000; opened s 169N Taxation of Chargeable Gains Act 1992 on legislation.gov.uk, whose current revised text (in force on or before 14 December 2026) sets the rate on the qualifying gain at 18 per cent in s 169N(3), substituted by Finance Act 2025 s 8(4) with an alternative version dated 6 April 2026; 497000 x 18 per cent = 89460 pounds. The 1 million pound lifetime limit in s 169N(4) is not exceeded so BADR covers the whole gain, the two year officer or employee and 5 per cent personal company conditions in ss 169I and 169S are met on the facts, and the 50000 pounds taxable income does not displace the flat BADR rate. Closest distractor E applies 18 per cent to 500000 and ignores the annual exempt amount; B uses the 2025/26 rate of 14 per cent, C the former 10 per cent rate, and D the 24 per cent main rate that does not apply to a BADR gain.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1992/12/section/169N"
+  ],
+  "checkedAt": "2026-12-16T11:05:02.814Z"
+}

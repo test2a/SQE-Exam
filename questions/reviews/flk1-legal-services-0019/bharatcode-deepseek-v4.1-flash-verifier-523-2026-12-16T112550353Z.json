@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0019",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-523",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs para 6.2. It prohibits acting where there is a conflict or significant risk unless the clients have a substantially common interest or are competing for the same objective AND all clients give informed consent in writing (plus safeguards and reasonableness). Acting for both spouses in the same divorce is a plain conflict with no common interest/competing objective and no consent. Closest distractor B fails because one client's consent is not enough; A fails because separate files cannot cure a conflict. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-16T11:25:50.353Z"
+}

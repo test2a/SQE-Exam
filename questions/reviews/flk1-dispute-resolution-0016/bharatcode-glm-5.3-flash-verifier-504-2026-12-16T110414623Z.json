@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0016",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-504",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose A: American Cyanamid (serious question to be tried, inadequacy of damages on both sides, balance of convenience). Opened SCA 1981 s 37 on legislation.gov.uk, including s 37(3) which expressly reaches interlocutory injunctions restraining a party from dealing with assets, and CPR Part 25 r 25.1(1)(a) and (f) on justice.gov.uk for the interim remedy. Closest distractor B fails doubly: probability of winning is not the test and adequacy of damages to the claimant defeats rather than supports the injunction.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1981/54/section/37",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+  ],
+  "checkedAt": "2026-12-16T11:04:14.623Z"
+}

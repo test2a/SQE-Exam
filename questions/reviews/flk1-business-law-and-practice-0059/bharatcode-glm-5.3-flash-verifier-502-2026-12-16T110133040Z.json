@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0059",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-502",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A before reading the key. Opened s 830 Companies Act 2006 on legislation.gov.uk: a distribution may be made only out of profits available for the purpose, being accumulated realised profits less accumulated realised losses; with no interim accounts prepared the relevant accounts are the last annual accounts (s 836), which show a 120000 pounds accumulated realised loss and no profits, so the April 2027 interim dividend is unlawful and anticipated future profits are irrelevant. Closest distractor D fails on its second limb: s 847(2) makes a member who knows or has reasonable grounds to believe the distribution unlawful liable to repay it, so shareholder liability is possible. C fails because members approval cannot cure s 830, B because a reasonable expectation of profits is not a realised profit, and E because s 830 applies to interim dividends.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/830"
+  ],
+  "checkedAt": "2026-12-16T11:01:33.040Z"
+}

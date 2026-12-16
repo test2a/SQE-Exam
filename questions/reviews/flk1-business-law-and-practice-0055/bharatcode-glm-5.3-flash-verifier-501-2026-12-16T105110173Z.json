@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0055",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-501",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CA 2006 s 580 on legislation.gov.uk: s 580(1) prohibits allotting shares at a discount and s 580(2) makes the allottee liable to pay the company the amount of the discount with interest at the appropriate rate; the allotment is not void. Allotting GBP 1 nominal shares at 80p is a 20p discount, and neither board authority, disapplication of pre-emption, nor any member resolution can disapply the statutory bar. Closest distractor B fails: a private agreement to pay the 20p difference later does not legalise the allotment, and s 580(2) liability with interest arises regardless. Answer D is correct and current.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/580"
+  ],
+  "checkedAt": "2026-12-16T10:51:10.174Z"
+}

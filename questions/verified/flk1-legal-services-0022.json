@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0022",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "code-of-conduct-solicitors"
+  ],
+  "stem": "A solicitor acts for a client in a litigation matter. The client asks the solicitor to pass on to the court a document that the solicitor believes is misleading because a key date has been altered, but the client insists the alteration is genuine. What is the solicitor's duty under the SRA Code of Conduct when presenting the client's case?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The solicitor must not mislead the court and must not draft or present evidence known to be misleading, and should decline to rely on the altered document if not satisfied of its authenticity."
+    },
+    {
+      "key": "B",
+      "text": "The solicitor must present the case as the client wishes, regardless of personal doubts."
+    },
+    {
+      "key": "C",
+      "text": "The solicitor should simply file the document without comment and let the court decide."
+    },
+    {
+      "key": "D",
+      "text": "The solicitor may destroy the document to avoid the issue."
+    },
+    {
+      "key": "E",
+      "text": "The solicitor should report the client to the police immediately in all cases."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Paragraph 1.4 of the SRA Code of Conduct for Solicitors, RELs and RFLs provides that a solicitor does not mislead or attempt to mislead the court, and paragraph 2.4 requires that only assertions or submissions which are properly arguable are put to the court. A solicitor must not draft or forward a document that they know or suspect is false or misleading. Where a client insists on an altered document, the solicitor should not rely on it unless satisfied of its authenticity; if the client insists, the solicitor may have to cease acting. The solicitor does not present the case regardless of doubts (option B), nor file the document without comment (option C), nor destroy evidence (option D, which would also be improper). Reporting to the police (option E) is not the automatic or required step; the duty is to the court.",
+  "whyWrong": {
+    "B": "The solicitor must not allow the court to be misled, even on instructions.",
+    "C": "Filing the document without comment, knowing it is misleading, would mislead the court.",
+    "D": "Destroying the document is improper and may amount to obstruction or contempt.",
+    "E": "A police report is not the automatic or required response; the core duty is to the court."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, paras 1.4 (not misleading the court) and 2.4 (properly arguable assertions)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — SRA Code of Conduct",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z",
+  "verifiedAt": "2026-12-16T11:51:49.268Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-523"
+    ],
+    "lawCheckedAt": "2026-12-16T11:25:50.930Z",
+    "disputesResolved": 0
+  }
+}

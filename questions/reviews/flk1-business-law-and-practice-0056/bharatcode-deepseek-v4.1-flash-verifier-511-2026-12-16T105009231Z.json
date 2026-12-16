@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0056",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-511",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CA 2006 s 174: s 174(2) sets the dual standard of a reasonably diligent person carrying out the director functions plus the director actual knowledge, skill and experience. E is right; the finance director honest belief does not excuse failure to check invoices and statements. Closest distractor D confines the duty to actual knowledge, contrary to s 174(2)(a); A wrongly imports dishonesty, B ignores the duty to supervise, and C lowers the standard to a lay person.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/174"
+  ],
+  "checkedAt": "2026-12-16T10:50:09.232Z"
+}

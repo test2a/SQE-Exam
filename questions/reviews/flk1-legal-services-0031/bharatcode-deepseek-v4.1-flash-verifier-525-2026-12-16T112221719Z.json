@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0031",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-525",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened the current SRA Code of Conduct for Firms (version in effect from 11 April 2025). Paragraph 2.1 requires effective governance structures, systems and controls; paragraph 2.3 makes the firm remain accountable where work is carried out through others including those contracted with; paragraph 3.3(b) requires information held by third parties performing critical functions to be available for SRA inspection. B is correct. Closest distractor C fails because paragraph 2.3 keeps accountability with the firm; nothing requires prior SRA approval (A) or a prohibition (D).",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
+  ],
+  "checkedAt": "2026-12-16T11:22:21.719Z"
+}

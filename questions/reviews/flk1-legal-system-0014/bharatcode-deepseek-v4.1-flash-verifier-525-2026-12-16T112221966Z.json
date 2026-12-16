@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0014",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-525",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied the well-established common law rule that the trial judge has a discretion to discharge a juror whose conduct (here discussing evidence privately with a witness) raises a risk to trial fairness, and may also discharge the whole jury if fairness cannot be preserved; no statutory text was cited. A is correct. Closest distractor D fails because discharge is discretionary, not automatic; C fails because a judge cannot direct a particular verdict and E because there is no alternate-juror system in the Crown Court.",
+  "citations": [],
+  "checkedAt": "2026-12-16T11:22:21.967Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0069",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-503",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B myself first, then opened s 6 LLPA 2000 in its current revised form. s 6(1) makes every member the agent of the LLP with no ordinary-course limitation, and s 6(2) disapplies liability only where the member in fact has no authority AND the third party knows of the lack of authority or does not know or believe him to be a member, so both limbs must be met. Paperhouse knew Iqbal was a member and had never seen the members' agreement, so the LLP is bound. Closest distractor A fails: lack of actual authority under the internal agreement alone is insufficient because the knowledge limb of s 6(2)(b) is not satisfied. I specifically verified the reasoning's claim that s 6 contains no ordinary-course restriction; it matches the current text (as amended with effect from 2001), which drops the as-enacted usual-way wording.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/12/section/6"
+  ],
+  "checkedAt": "2026-12-16T11:04:39.324Z"
+}

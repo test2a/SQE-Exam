@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0012",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-525",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Magistrates' Courts Act 1980 s 19 on legislation.gov.uk: the court decides suitability for summary trial or indictment, considering adequacy of sentencing powers. Where it accepts jurisdiction the defendant is asked whether he consents to summary trial or elects jury trial (s 20). B correctly states that the magistrates may keep the case but the defendant may elect Crown Court. Closest distractor A overstates the position: summary trial is possible with the defendant's consent and the magistrates may also decline jurisdiction themselves; C wrongly denies the defendant's election.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1980/43/section/19"
+  ],
+  "checkedAt": "2026-12-16T11:22:21.185Z"
+}

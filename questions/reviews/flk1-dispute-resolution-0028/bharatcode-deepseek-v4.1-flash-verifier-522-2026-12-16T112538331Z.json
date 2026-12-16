@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0028",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-522",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CPR r 3.4, especially r 3.4(2)(a): the court may strike out a statement of case disclosing no reasonable grounds; it assumes pleaded facts true but not bare assertions and may allow amendment. A bare negligence assertion with no duty, breach or loss is liable to be struck out. Closest distractor A fails because r 3.4 examines the pleading, not evidence as on summary judgment under Part 24. D is the single best answer.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part03"
+  ],
+  "checkedAt": "2026-12-16T11:25:38.331Z"
+}

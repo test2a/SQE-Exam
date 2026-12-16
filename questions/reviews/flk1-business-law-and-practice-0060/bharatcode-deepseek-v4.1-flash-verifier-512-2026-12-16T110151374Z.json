@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0060",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-512",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Companies Act 2006 ss 188 and 189 on legislation.gov.uk. s 188 prohibits a director's employment contract with a guaranteed term exceeding two years unless approved in advance by a resolution of the members; s 189 makes the offending provision void only to the extent of the contravention and deems the contract to contain a term allowing termination on reasonable notice. Closest distractor B fails because the contract is not wholly void; D fails because the required resolution is ordinary, not special. Answer E is correct and the law is current.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/188",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/189"
+  ],
+  "checkedAt": "2026-12-16T11:01:51.375Z"
+}

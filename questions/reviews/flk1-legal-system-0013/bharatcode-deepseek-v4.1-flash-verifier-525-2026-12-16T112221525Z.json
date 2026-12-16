@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0013",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-525",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Crime and Disorder Act 1998 s 51 on legislation.gov.uk. s 51(1)-(2)(a) requires the magistrates' court to send an adult charged with an offence triable only on indictment forthwith to the Crown Court for trial, with ancillary matters such as bail dealt with at that hearing. D is correct. Closest distractor B fails because trial is in the Crown Court, not the High Court before a single judge; A fails because magistrates have no jurisdiction to try indictable-only offences.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1998/37/section/51"
+  ],
+  "checkedAt": "2026-12-16T11:22:21.525Z"
+}

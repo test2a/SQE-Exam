@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0027",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-522",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Answer A is substantively correct: CPR Part 11 requires an application within 14 days after filing the acknowledgment of service, supported by evidence, and filing the acknowledgment does not waive the right (Part 11(2)-(4)). However, the reasoning and whyWrong cite non-existent rules r 11.1 to r 11.6 and the authority says rr 11.1-11.6. Opened CPR Part 11: it contains a single rule 11 with paragraphs (1)-(10). Closest distractor B fails because the 14-day period runs from the acknowledgment, not the 28-day defence period. Correct the rule references to CPR 11(1)-(6).",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part11"
+  ],
+  "checkedAt": "2026-12-16T11:25:38.095Z"
+}

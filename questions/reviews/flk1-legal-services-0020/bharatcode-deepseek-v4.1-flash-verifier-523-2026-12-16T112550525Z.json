@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0020",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-523",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened MLR 2017 regs 33 and 35 via legislation.gov.uk. Reg 33(1)(d) mandates enhanced CDD and enhanced ongoing monitoring where the customer is a PEP (reg 35), and reg 33(1)(b)/(6) address FATF high-risk country connections; reg 35(5) adds senior management approval, source of wealth/funds and enhanced monitoring. Closest distractor A (standard CDD sufficient) fails because PEP status alone triggers EDD; B wrongly applies simplified measures to a high-risk case. Law current.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/33",
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/35"
+  ],
+  "checkedAt": "2026-12-16T11:25:50.525Z"
+}

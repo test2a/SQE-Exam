@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0063",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-502",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key. Opened s 26 Companies (Audit, Investigations and Community Enterprise) Act 2004 on legislation.gov.uk: s 26(2)(a) expressly permits a company limited by shares to be formed as a community interest company and s 26(3) provides that a CIC established for charitable purposes is not a charity, so distractors D and A fail on the statutory text. B fails because the asset lock and the CIC Regulations dividend cap (currently 35 per cent of distributable profits) limit what investors can take, and E fails because the asset lock survives winding up with surplus assets going to another asset-locked body; Regulator approval, the community interest test and the required name suffix under ss 36A, 35 and 33 complete option C.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2004/27/section/26"
+  ],
+  "checkedAt": "2026-12-16T11:07:32.306Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0059",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-521",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied Marks and Spencer v BNP Paribas [2015] UKSC 72: a term is implied in fact only if necessary for business efficacy or so obvious it goes without saying, judged at contract date; fairness or reasonableness is not enough, and the SC refused to imply rent apportionment for a tenant who exercised a break clause. The lease is workable without apportionment, so no term is implied and the tenant cannot recover the post-break rent. Closest distractor B fails because the officious bystander would not certainly have agreed given the detailed rent and break regime; A fails because fairness alone is insufficient; D asserts a non-existent implied-in-law rule. C is correct.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2015/72"
+  ],
+  "checkedAt": "2026-12-16T11:09:54.753Z"
+}

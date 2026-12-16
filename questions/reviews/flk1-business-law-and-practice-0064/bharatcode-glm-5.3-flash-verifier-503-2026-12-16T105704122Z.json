@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0064",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-503",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B myself first, then opened ss 677, 678, 680 and 682 CA 2006. s 678(1) prohibits a public company giving financial assistance directly or indirectly for the purpose of an acquisition before or at the same time as the acquisition; s 677(1) (current revised text) puts guarantee, security and indemnity in (b) and loans in (c), so the reasoning's citation is correct; s 680(1) makes the company and every officer in default criminally liable, exactly as option B states. Closest distractor E fails: an undiminished-net-assets point matters only inside the s 682(2) transaction list (money-lending in the ordinary course of a lending business, employee share schemes), which cannot cover a loan or guarantee to a third-party buyer, so no exception applies and board or member approval cures nothing.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/678",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/680",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/677",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/682"
+  ],
+  "checkedAt": "2026-12-16T10:57:04.123Z"
+}

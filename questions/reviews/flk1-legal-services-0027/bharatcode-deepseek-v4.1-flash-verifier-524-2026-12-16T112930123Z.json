@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0027",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-524",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened SRA Indemnity Insurance Rules r 2.1 and the Minimum Terms and Conditions clauses 5.3 and 5.4. Clause 5.4(b) requires at least the minimum cover under clauses 2.1 and 2.3 and clause 5.4(d) extends the policy for an additional six years ending on the sixth anniversary of when it would otherwise have ended; run-off applies on cessation without need for a successor (5.3). A is right. Closest distractor C gives three years, contrary to 5.4(d); E wrongly makes run-off conditional on a successor.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/indemnity-insurance-rules/"
+  ],
+  "checkedAt": "2026-12-16T11:29:30.123Z"
+}

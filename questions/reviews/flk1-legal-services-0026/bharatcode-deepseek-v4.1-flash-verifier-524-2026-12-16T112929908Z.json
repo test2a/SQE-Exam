@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0026",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-524",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Equality Act 2010 ss 6 and 39 (s 39(5): the duty to make reasonable adjustments applies to an employer) and SRA Code of Conduct for Firms para 1.6. A trainee is an employee; providing GBP 1,200 screen-reading software and a monitor within budget is plainly a reasonable adjustment, and the cost cannot be passed to her. E is right. Closest distractor C fails because the employer cannot avoid the duty by charging the employee; B wrongly adds written-request and medical-report preconditions.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2010/15/section/39"
+  ],
+  "checkedAt": "2026-12-16T11:29:29.909Z"
+}

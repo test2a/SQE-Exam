@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0053",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-511",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked POCA 2002 Part 7: s 333A tipping off (opened via the inserting SI 2007/3398 Sch 2, as the POCA page itself would not open on legislation.gov.uk) and the s 330 disclosure duty. B is right: the solicitor must not reveal the SAR or its contents to the finance director and must not complete without appropriate consent. Closest distractor E fails because disclosure to the client board is disclosure to another person; the s 333D(2) client exception is only for dissuading the client from offending, and the solicitor is not in the client undertaking for s 333B(1).",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2007/3398/schedule/2/made"
+  ],
+  "checkedAt": "2026-12-16T10:50:08.661Z"
+}

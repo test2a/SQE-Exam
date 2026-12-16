@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0020",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-521",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CPR r 36.17 on legislation.gov.uk. r 36.17(1)(a) applies where the claimant fails to obtain judgment more advantageous than the defendant's Part 36 offer; on a money claim 'more advantageous' is better by any amount (r 36.17(2)). 25,000 is less than 30,000, so r 36.17(3) requires (unless unjust) an order that the defendant is entitled to costs from expiry of the relevant period plus interest on those costs; the enhanced r 36.17(4) consequences apply only to a claimant beating its own offer. E matches. Closest distractor B fails on the start date: it runs from expiry of the relevant period, not the date the offer was made; A ignores the comparison; C and D misstate the rule. Law current.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/1998/3132/article/36.17"
+  ],
+  "checkedAt": "2026-12-16T11:09:54.918Z"
+}

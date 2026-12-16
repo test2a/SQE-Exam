@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0063",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-512",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Companies (Audit, Investigations and Community Enterprise) Act 2004 ss 26, 30, 32, 33, 35, 36 and 36A on legislation.gov.uk. s 26 permits a company limited by shares to be a CIC and s 26(3) treats a CIC as not a charity; s 36A requires the Regulator to decide eligibility against the s 35 community interest test; s 33 requires the 'community interest company' or 'c.i.c.' suffix; ss 30 and 32 impose the dividend cap and asset lock. Closest distractor B fails because s 30 caps distributions; E fails because the asset lock continues on winding up. Answer C is correct and the law is current.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2004/27/section/26",
+    "https://www.legislation.gov.uk/ukpga/2004/27/section/30",
+    "https://www.legislation.gov.uk/ukpga/2004/27/section/32",
+    "https://www.legislation.gov.uk/ukpga/2004/27/section/33",
+    "https://www.legislation.gov.uk/ukpga/2004/27/section/35",
+    "https://www.legislation.gov.uk/ukpga/2004/27/section/36A"
+  ],
+  "checkedAt": "2026-12-16T11:01:51.733Z"
+}

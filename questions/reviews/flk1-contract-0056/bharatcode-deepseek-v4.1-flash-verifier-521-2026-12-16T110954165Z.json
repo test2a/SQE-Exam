@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0056",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-521",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "Opened the cited judgment (UKSC 2017/43). Fulton Shipping holds the opposite of the marked answer: the Supreme Court held the sale of the vessel was not an act of mitigation and the capital benefit from selling before the market fell was not legally caused by the breach (the breach was merely the occasion), so the charterers were NOT entitled to credit for the difference in value and the owners recovered their lost hire without crediting it. E states that the benefit IS credited because the sale was a reasonable mitigating step caused by the breach, which is precisely the Court of Appeal reasoning that the Supreme Court reversed; the reasoning and whyWrong misstate the authority. A (sale benefit ignored, full lost hire recovered) is at least the outcome the SC reached, so E is not the single best answer. Question needs rewriting so the correct option reflects Fulton and the reasoning states the causation rule.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2017/43"
+  ],
+  "checkedAt": "2026-12-16T11:09:54.166Z"
+}

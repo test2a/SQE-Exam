@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0058",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-502",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D before reading the key. Opened s 36 Partnership Act 1890 on legislation.gov.uk via the r.jina.ai proxy (page title confirmed). Section 36(1) lets a person dealing with a firm after a change in constitution treat apparent members as still members until notice, and s 36(2) makes a London Gazette advertisement notice only as to persons who had not dealt with the firm before the dissolution or change advertised; Harbour dealt with the firm and with Priya for five years, so only actual notice discharges Priya and the closest distractor B fails on the express words of s 36(2). A fails because retirement alone does not end liability, C because s 36(1) liability needs no express guarantee, and E because s 32(c) dissolves a partnership at will by written notice. Author is import/verified-100-b, a different maker from glm, so this approval counts.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1890/39/section/36"
+  ],
+  "checkedAt": "2026-12-16T11:01:32.795Z"
+}

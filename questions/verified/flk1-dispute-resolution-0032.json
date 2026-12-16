@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0032",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "disclosure-and-evidence"
+  ],
+  "stem": "Your firm acts for a claimant in a multi-track claim in the Business and Property Courts concerning a defective industrial chiller installed in a food-processing plant. The claimant's solicitor has obtained a report from a refrigeration engineer and wants to rely on it at trial and call the engineer to give oral evidence. The defendant's solicitors object that the case management order is silent about expert evidence. The partner asks whether the claimant needs the court's permission before relying on the report and calling the engineer. Which statement best describes the position under CPR Part 35?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claimant may rely on the report and call the engineer without permission because a party is entitled to adduce any evidence it considers necessary to prove its case."
+    },
+    {
+      "key": "B",
+      "text": "The claimant must obtain the court's permission; permission is limited to the named expert or identified field, and the court may instead direct that the evidence be given by a single joint expert."
+    },
+    {
+      "key": "C",
+      "text": "The claimant must obtain permission, but the court may direct a single joint expert only if both parties agree to that course."
+    },
+    {
+      "key": "D",
+      "text": "The claimant may rely on the report without permission provided it is served on the defendant at least 28 days before trial."
+    },
+    {
+      "key": "E",
+      "text": "The claimant may call the engineer without permission because expert evidence is a matter of right in multi-track claims and permission is needed only in the fast track and small claims track."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "CPR r 35.1 requires expert evidence to be restricted to what is reasonably required to resolve the proceedings. CPR r 35.4(1) is explicit: no party may call an expert or put in evidence an expert's report without the court's permission. An application must estimate the costs and identify the field, the issues and, where practicable, the proposed expert (r 35.4(2)); permission is limited to the named expert or identified field (r 35.4(3)). Where two or more parties wish to submit expert evidence on an issue, the court may direct that the evidence be given by a single joint expert (r 35.7(1)) and, if the parties cannot agree who should act, may select the expert or direct how the expert is to be chosen (r 35.7(2)). The silence of the case management order does not dispense with permission; it simply means no permission has yet been given. The claimant must therefore apply, and the court may permit its engineer or direct a single joint expert. A, C, D and E are wrong: there is no entitlement to adduce expert evidence, agreement is not required for a single joint expert, service of the report does not substitute for permission, and the requirement applies to every track.",
+  "whyWrong": {
+    "A": "There is no general entitlement to adduce expert evidence: CPR r 35.4(1) prohibits calling an expert or putting in an expert's report without the court's permission.",
+    "C": "The court's power to direct a single joint expert under CPR r 35.7 does not depend on the parties' agreement; if they cannot agree who should act, the court may select the expert or direct how the expert is chosen.",
+    "D": "Serving the report 28 days before trial does not dispense with permission; r 35.4(1) requires permission before the report may be put in evidence, and the 28-day period in r 35.6 concerns written questions to an expert.",
+    "E": "The permission requirement in CPR r 35.4(1) applies to all tracks; there is no track in which expert evidence may be adduced as of right."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules, r 35.4",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part35"
+    },
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules, r 35.7",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part35"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute resolution — disclosure, witness and expert evidence",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T11:51:49.137Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-523"
+    ],
+    "lawCheckedAt": "2026-12-16T11:25:49.936Z",
+    "disputesResolved": 0
+  }
+}

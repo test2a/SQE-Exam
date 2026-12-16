@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0021",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "undertakings-and-third-parties"
+  ],
+  "stem": "A solicitor acts for a seller of a house. In correspondence with the buyer's solicitors, the solicitor writes: 'We undertake to redeem the existing mortgage on completion and to send you the discharge of charge within five working days of completion.' The firm's own client, the seller, had not authorised that undertaking, and the seller would not have agreed to it. The buyer's solicitors rely on the undertaking and complete. The seller now refuses to fund the redemption, and the solicitor writes seeking to withdraw the undertaking on the basis that her client never agreed to it. Which statement best describes the solicitor's position under the SRA Code of Conduct?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The undertaking binds the firm, because a solicitor who gives an undertaking is personally bound by it and cannot withdraw it merely because the client did not authorise it."
+    },
+    {
+      "key": "B",
+      "text": "The undertaking is void, because a solicitor cannot give an undertaking on a matter in which the client has not authorised it."
+    },
+    {
+      "key": "C",
+      "text": "The undertaking can be withdrawn unilaterally at any time before completion, because undertakings are not legally enforceable."
+    },
+    {
+      "key": "D",
+      "text": "The undertaking binds only the seller, not the solicitor, because it was given in the course of the seller's transaction."
+    },
+    {
+      "key": "E",
+      "text": "The undertaking binds the firm only if it was supported by consideration from the buyer's solicitors, because otherwise it is a gratuitous promise."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Paragraph 1.3 of the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs requires a solicitor to perform all undertakings given by them, within an agreed timescale or, if none, a reasonable time. An undertaking is a statement, given by or on behalf of a solicitor, that is intended to be relied upon and which binds the person giving it personally; it is not dependent on the authorisation of the client. The solicitor gave the undertaking from the firm in writing and the buyer's solicitors relied on it, so the firm is bound and cannot unilaterally withdraw it because the client did not agree. Option B wrongly treats lack of client authority as making the undertaking void. Option C ignores the requirement to honour undertakings. Options B, C, D and E are all wrong: B wrongly treats lack of client authority as making the undertaking void, C ignores the requirement to honour undertakings, D wrongly limits the binding effect to the client, and E wrongly imports a consideration requirement.",
+  "whyWrong": {
+    "B": "A solicitor's undertaking binds the person giving it personally; lack of client authority does not make it void, though it may give rise to a claim against the solicitor.",
+    "C": "Undertakings are binding professional commitments and cannot be withdrawn unilaterally at will.",
+    "D": "The undertaking was given by the solicitor and binds the firm personally, not merely the client.",
+    "E": "An undertaking does not require consideration; its binding force comes from the professional obligations of the solicitor giving it."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, para 1.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal services — undertakings and third parties",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z",
+  "verifiedAt": "2026-12-16T11:51:49.243Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-523"
+    ],
+    "lawCheckedAt": "2026-12-16T11:25:50.775Z",
+    "disputesResolved": 0
+  }
+}

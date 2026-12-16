@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0041",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-514",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D before reading the key. Recomputed the arithmetic: output tax 48,000 less recoverable input tax 31,000 = 17,000 payable for the prescribed accounting period. Ran npm run q:figures -- --id flk1-business-law-and-practice-0041, no audit problems; option B's 79,000 (48,000 + 31,000) is now accounted for in reasoning and whyWrong. Opened VATA 1994 ss 24 and 25 via r.jina.ai (titles confirmed): s 24(1) defines input tax and s 25(1)-(2) requires VAT to be accounted for per prescribed accounting period with input tax credited against output tax. Closest distractor C fails because it ignores the s 25(2) input-tax credit. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1994/23/section/25",
+    "https://www.legislation.gov.uk/ukpga/1994/23/section/24"
+  ],
+  "checkedAt": "2026-12-16T10:53:09.013Z"
+}

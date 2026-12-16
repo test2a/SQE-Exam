@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-contract-0056",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "contract",
   "topics": [
@@ -11,15 +11,15 @@
   "options": [
     {
       "key": "A",
-      "text": "The sale is a collateral transaction, so the whole of the sale price is ignored and the owner recovers the full lost hire."
+      "text": "The owner recovers the hire for the remaining 18 months without credit for the sale, because the sale was not a step in mitigation and the benefit was not caused by the breach."
     },
     {
       "key": "B",
-      "text": "The owner recovers the full lost hire because the charterer did not require or authorise the sale."
+      "text": "The owner recovers only nominal damages, because by selling the vessel it failed to mitigate its loss."
     },
     {
       "key": "C",
-      "text": "The benefit of the sale is credited only if the purchaser of the vessel knew of the charter and the repudiation."
+      "text": "The benefit of the sale is credited against the lost hire, because the sale was a reasonable response to the repudiation."
     },
     {
       "key": "D",
@@ -27,16 +27,16 @@
     },
     {
       "key": "E",
-      "text": "The benefit obtained by the sale is credited against the lost hire because the sale was a reasonable mitigating step caused by the breach."
+      "text": "The owner recovers the hire only if the purchaser of the vessel knew of the charter and the repudiation."
     }
   ],
-  "answer": "E",
-  "reasoning": "Damages for breach of contract compensate the claimant for the loss caused by the breach, but the claimant must act reasonably to mitigate that loss. Where the claimant takes a reasonable step in mitigation and obtains a benefit as a result, that benefit is brought into account so that the claimant does not recover more than the net loss: Fulton Shipping Inc of Panama v Globalia Business Travel SAU [2017] UKSC 43, applying British Westinghouse Electric and Manufacturing Co Ltd v Underground Electric Railways Co of London Ltd [1912] AC 673. Here the repudiation left the owner with an unchartered vessel in a falling market. Selling the vessel was a reasonable commercial response, and the sale was caused by the breach. The difference between the sale price and the value the vessel would have had at the end of the two-year term is a benefit obtained by mitigation. It must be credited against the lost hire. The owner cannot recover the full hire and keep the whole benefit of the earlier sale. A, B, C and D are wrong: the sale is not a collateral transaction to be ignored, the owner need not show that the charterer required the sale, the buyer's knowledge is irrelevant, and only the net benefit, not the whole price, is credited.",
+  "answer": "A",
+  "reasoning": "Damages for breach of contract compensate the claimant for the loss caused by the breach, and the claimant must act reasonably to mitigate that loss. A benefit obtained by a step in mitigation is brought into account only where the step was taken in mitigation and the benefit was caused by the breach: Fulton Shipping Inc of Panama v Globalia Business Travel SAU [2017] UKSC 43, applying British Westinghouse Electric and Manufacturing Co Ltd v Underground Electric Railways Co of London Ltd [1912] AC 673. In Fulton Shipping the Supreme Court held that the owners' decision to sell the vessel in a falling market was not an act of mitigation: the breach was merely the occasion for the sale, not its cause, and the difference between the sale price and the value at the end of the charter was a capital gain not legally caused by the repudiation. The charterers were therefore not entitled to credit for that benefit, and the owners recovered the lost hire without bringing the sale into account. On these facts the same analysis applies: the owner recovers the hire for the remaining 18 months and no credit is given for the sale. Option A is correct. Options B, C, D and E are wrong: the sale was not a failure to mitigate, the benefit is not credited, the owner does not account for the whole price, and the purchaser's knowledge is irrelevant.",
   "whyWrong": {
-    "A": "The sale was not a collateral transaction; it was a direct response to the loss of the charter in a falling market and was caused by the breach.",
-    "B": "The owner's duty to mitigate does not depend on the charterer requiring or authorising the sale; a reasonable step taken by the owner is enough.",
-    "C": "The purchaser's knowledge is irrelevant to whether the benefit is credited; what matters is whether the sale was a reasonable mitigating step caused by the breach.",
-    "D": "Only the net benefit, being the difference between the sale price and the value at the end of the term, is credited; the owner does not account for the whole price."
+    "B": "Selling the vessel in a falling market was a reasonable response to the repudiation, not a failure to mitigate; the owner's damages are the lost hire, not nominal damages.",
+    "C": "That was the Court of Appeal's view, which the Supreme Court reversed in Fulton Shipping: the benefit was not caused by the breach and was not credited.",
+    "D": "The owner does not account for the whole sale price; the question is whether the capital benefit from the sale is credited at all, and it is not.",
+    "E": "The purchaser's knowledge of the charter and repudiation is irrelevant to whether the sale benefit is credited."
   },
   "authorities": [
     {

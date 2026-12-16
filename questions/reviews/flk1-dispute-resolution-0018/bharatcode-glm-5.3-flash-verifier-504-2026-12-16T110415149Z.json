@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0018",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-504",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose A. Opened CPR r 7.5(1) on legislation.gov.uk: the relevant step for service must be completed before 12.00 midnight on the calendar day four months after the date of issue, so issue on 2 March 2026 gives a last valid day of 2 July 2026, and only a court order under r 7.6 extends it. Closest distractor E fails because the six-month period in r 7.5(2) is for service out of the jurisdiction; the four-month rule binds County Court claims equally, and C confuses claim form service with particulars of claim under r 7.4.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/1998/3132/article/7.5"
+  ],
+  "checkedAt": "2026-12-16T11:04:15.149Z"
+}

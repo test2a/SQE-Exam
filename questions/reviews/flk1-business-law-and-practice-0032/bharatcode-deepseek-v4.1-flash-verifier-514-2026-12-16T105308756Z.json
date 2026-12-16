@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0032",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-514",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E before reading the key. Opened CA 2006 ss 55, 1194 and 1198 and SI 2014/3140 Sch 1 Pt 1 via r.jina.ai (titles confirmed): Bank is listed in Sch 1 Pt 1 for the purposes of ss 55(1) and 1194(1), so Secretary of State approval is needed for both a company name and a business name; s 1194(3) makes contravention an offence, and s 1198 (post-ECCTA wording) bars a business name giving a misleading indication of activities. Closest distractor B fails because s 1194 extends the sensitive-word control to business names beyond the registered name. Non-material slip: the SI short title includes Names, omitted in the authority cite; the URL resolves to the correct SI. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/55",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/1194",
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/1198",
+    "https://www.legislation.gov.uk/uksi/2014/3140/schedule/1"
+  ],
+  "checkedAt": "2026-12-16T10:53:08.756Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0025",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-524",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened SRA Code of Conduct for Solicitors para 6.4 and Code for Firms para 6.4. The duty to make the client aware of all material information applies; the exceptions are exhaustive, and 6.4(b) requires informed consent given or evidenced in writing. The client's oral instruction without knowledge of the information does not satisfy it. C is right. Closest distractor A fails for lack of informed written consent; D fails because third-party confidentiality is not a listed exception.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-16T11:29:29.616Z"
+}
