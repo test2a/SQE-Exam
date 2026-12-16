@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0067",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-513",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked CA 2006 ss 176 and 180 on legislation.gov.uk. Kestrel is a third party and the holiday was conferred because Devenish would sign the contract, engaging s 176(1); the s 176(4) exception does not apply. Closest distractor D fails because the duty engaged is s 176, and board approval cannot authorise a s 176 benefit (s 180(1) covers s 175 conflicts only). Disclosure does not cure the breach; value is accounted for.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/176"
+  ],
+  "checkedAt": "2026-12-16T10:21:20.244Z"
+}

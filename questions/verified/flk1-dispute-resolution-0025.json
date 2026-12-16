@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0025",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "litigation-ethics"
+  ],
+  "stem": "In the course of a commercial dispute, the other side's solicitors send your client's solicitor a without prejudice offer to settle. Before the offer is accepted, the client instructs the solicitor to place it before the trial judge as evidence that the other party thought its own case weak. The offer was genuinely made in an attempt to settle. What is the solicitor's proper response?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Provide the offer to the judge, because the client's instructions are paramount in all litigation decisions."
+    },
+    {
+      "key": "B",
+      "text": "Disclose the offer only if the other party also agrees to disclose its own internal emails."
+    },
+    {
+      "key": "C",
+      "text": "Disclose the offer to the judge but not to the other side, to gain a tactical advantage."
+    },
+    {
+      "key": "D",
+      "text": "Refuse to put the offer before the court, because without prejudice settlement communications are privileged and inadmissible, and explain this to the client."
+    },
+    {
+      "key": "E",
+      "text": "Decline to disclose the offer only if the client pays an additional fee for the advice."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Communications made in a genuine attempt to settle a dispute are protected by without prejudice privilege and are generally inadmissible in the proceedings, a principle established through the case law such as Rush & Tompkins Ltd v Greater London Council and codified in judicial practice. The privilege belongs to both parties and cannot be unilaterally waived. The solicitor must therefore decline to place the offer before the judge, explain the position to the client, and continue to protect the client's interests within the rules. Placing privileged material before the court would be improper and could expose the solicitor to regulatory action. Option A wrongly treats instructions as overriding the privilege. Option B imposes a baseless condition of reciprocity, option C proposes a one-sided disclosure that is itself unfair, and option E makes proper advice conditional on extra payment.",
+  "whyWrong": {
+    "A": "A solicitor must not act on instructions that require a breach of privilege or improper conduct; instructions are not paramount where they conflict with the law.",
+    "B": "Without prejudice privilege does not depend on the other party agreeing to reciprocal disclosure of unrelated material.",
+    "C": "Withholding the offer from the other side while showing the judge is an unfair tactical breach and also puts privileged material before the court.",
+    "E": "Proper ethical advice cannot be made conditional on the payment of an additional fee."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, para 1.4 (not misleading the court) and para 2.4 (only properly arguable assertions), and the without prejudice rule",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    },
+    {
+      "type": "case",
+      "cite": "Rush & Tompkins Ltd v Greater London Council [1989] AC 1280",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1988/7.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute resolution — litigation ethics",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z",
+  "verifiedAt": "2026-12-16T10:47:16.076Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-406",
+      "agent:bharatcode/glm-5.3-flash:verifier-import"
+    ],
+    "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+    "disputesResolved": 0
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0067",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "directors-duties-and-powers"
+  ],
+  "stem": "Devenish is a director of Arden Supplies Ltd, a private company limited by shares. While negotiating a three-year supply contract with Kestrel Packaging Ltd, he is told by Kestrel's sales director that, if the contract is signed, Kestrel will pay for a two-week holiday for Devenish and his family. Devenish signs the contract, accepts the holiday, and mentions it at the next board meeting. The other directors resolve that they are content and record their approval in the minutes. A shareholder has now learned of the payment and asks for advice. Which statement best describes Devenish's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Devenish has breached section 176 of the Companies Act 2006 and must account to the company for the value of the holiday; the board's approval is ineffective because only the members can authorise acceptance of a third-party benefit."
+    },
+    {
+      "key": "B",
+      "text": "Devenish has not breached any duty because he disclosed the benefit to the board and the board approved it."
+    },
+    {
+      "key": "C",
+      "text": "Devenish has not breached any duty because section 176 applies only to benefits provided out of the company's own funds, not to benefits from a supplier."
+    },
+    {
+      "key": "D",
+      "text": "Devenish has breached section 175 rather than section 176, but because he disclosed the interest and the board approved it, he has no liability."
+    },
+    {
+      "key": "E",
+      "text": "Devenish has breached section 176, but his disclosure in the board minutes automatically cures the breach and no repayment is due."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 176(1) of the Companies Act 2006 prohibits a director from accepting a benefit from a third party conferred by reason of being a director or of doing (or not doing) anything as director. Kestrel is a third party within section 176(2), and the holiday was offered because Devenish would sign the supply contract, so the duty is engaged. The prohibition is strict: section 176(4) disapplies it only where acceptance could not reasonably be regarded as likely to give rise to a conflict, which is not the case here. Board approval cannot cure the breach. Section 175(4)(b) and section 180(1) allow the directors to authorise a conflict of interest under section 175, but there is no equivalent power for the board to authorise a benefit under section 176; only the company, through its members, can give that authority. The benefit is therefore held on constructive trust and Devenish must account for its value. Options B, C, D and E wrongly treat disclosure or board approval as sufficient, confine section 176 to company funds, or substitute section 175 and assume the board can authorise the benefit.",
+  "whyWrong": {
+    "B": "Disclosure to the board and the board's approval do not satisfy section 180; the board has no power to authorise acceptance of a third-party benefit under section 176.",
+    "C": "Section 176 applies to benefits from third parties such as Kestrel; it is not limited to benefits paid out of the company's own funds.",
+    "D": "The relevant duty is section 176, not section 175, and even an authorised conflict of interest would not cure the separate breach of section 176.",
+    "E": "Disclosure in the minutes does not automatically cure a breach of section 176, and the value of the benefit must be accounted for."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 176",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/176"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 180",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/180"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — directors' duties, powers and conflicts of interest",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T10:47:15.805Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-513",
+      "agent:bharatcode/glm-5.3-flash:verifier-import"
+    ],
+    "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+    "disputesResolved": 0
+  }
+}

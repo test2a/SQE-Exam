@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0069",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-513",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked LLP Act 2000 s 6 on legislation.gov.uk. Under s 6(1) every member is an agent; s 6(2) disapplies binding effect only where the member lacks authority AND the third party knows of it or does not know or believe the member is a member. Paperhouse knew Iqbal was a member and did not know the restriction, so the LLP is bound. Closest distractor A fails because lack of actual authority alone is insufficient.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/12/section/6"
+  ],
+  "checkedAt": "2026-12-16T10:21:20.735Z"
+}

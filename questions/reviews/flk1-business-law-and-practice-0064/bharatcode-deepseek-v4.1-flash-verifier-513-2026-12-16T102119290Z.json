@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0064",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-513",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked CA 2006 ss 677-678, 680 and 682 on legislation.gov.uk. Orwell Hall plc is a public company; the loan, charge and guarantee are financial assistance for Margaret's share sale under s 678(1) and the s 678(2) principal-purpose exception fails. Closest distractor C fails because the s 681 whitewash is unavailable to public companies; s 680 makes it an offence for the company and every officer in default.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/678"
+  ],
+  "checkedAt": "2026-12-16T10:21:19.292Z"
+}

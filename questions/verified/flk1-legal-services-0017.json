@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0017",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "code-of-conduct-solicitors"
+  ],
+  "stem": "A solicitor is offered a gift of GBP 5,000 by a wealthy client 'for all her hard work' on a completed transaction. The firm's policy prohibits accepting gifts above a modest value without approval. Which statement best describes the solicitor's duty regarding gifts under the SRA Code of Conduct?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The solicitor may accept the gift because a grateful client may give whatever she wishes."
+    },
+    {
+      "key": "B",
+      "text": "The solicitor must accept the gift to avoid offending the client."
+    },
+    {
+      "key": "C",
+      "text": "The solicitor may keep the gift only if she does not tell the firm."
+    },
+    {
+      "key": "D",
+      "text": "The solicitor should decline or seek her firm's approval, because accepting substantial gifts can create a conflict of interest or the appearance of impropriety and must be handled transparently."
+    },
+    {
+      "key": "E",
+      "text": "There is no rule concerning gifts in the SRA Code of Conduct."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Chapter 6 of the SRA Code of Conduct for Solicitors, RELs and RFLs requires a solicitor not to act where there is a conflict of interest or a significant risk of one, and Principle 2 requires a solicitor to act with integrity and Principle 7 to act in the client's best interests. Accepting a substantial personal gift from a client can create a conflict, or the appearance of one, and may undermine independence, particularly if the client may instruct the solicitor again or if the gift is connected to a transaction. The proper course is to decline a large gift or to disclose it and obtain the firm's approval, consistent with firm policy. A solicitor should not accept substantial gifts and should not conceal them. Option A is wrong because a grateful client's wish does not remove the conflict concerns; option B is wrong because she need not accept; option C is wrong because concealing the gift breaches transparency; option E is wrong because the conflict and integrity provisions govern gifts.",
+  "whyWrong": {
+    "A": "A grateful client's wish does not remove the conflict and integrity concerns raised by a substantial gift.",
+    "B": "The solicitor is not obliged to accept a gift to avoid causing offence.",
+    "C": "Concealing the gift from the firm breaches the duty of transparency and the firm's policy.",
+    "E": "The Code's conflict-of-interest and integrity provisions govern gifts even without a specific gift rule."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, Chapter 6 (conflicts of interest) and SRA Principles 2 (integrity) and 7 (best interests)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — SRA Code of Conduct",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z",
+  "verifiedAt": "2026-12-16T10:47:16.123Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-406",
+      "agent:bharatcode/glm-5.3-flash:verifier-import"
+    ],
+    "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+    "disputesResolved": 0
+  }
+}

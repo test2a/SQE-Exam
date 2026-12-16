@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0068",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-513",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked IA 1986 ss 127 and 129 on legislation.gov.uk. A compulsory winding up commences on presentation of the petition (s 129(2)); the 3 June sale of the workshop was after the 12 May petition and is void unless the court orders otherwise under s 127(1). Closest distractor B fails because full market value and good faith do not validate the disposition; they are only relevant to the court discretion.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1986/45/section/127"
+  ],
+  "checkedAt": "2026-12-16T10:21:20.491Z"
+}

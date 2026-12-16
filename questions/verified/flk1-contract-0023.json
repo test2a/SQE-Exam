@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0023",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "intention-and-certainty"
+  ],
+  "stem": "A national supermarket chain is negotiating to buy a farm's entire crop of organic apples for the coming season. To keep the farmer from selling to a rival, the chain signs a short written agreement stating: 'The parties will negotiate in good faith to agree the price and quantity by 30 June, and in the meantime the farmer will not offer the crop to any other buyer.' Talks stall, no price is ever agreed, and the farmer then sells the crop to a competitor. The chain sues, relying on the good-faith negotiation clause and the exclusivity term. Which statement best describes the enforceability of the clause?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The negotiation clause is enforceable because the parties intended it to be legally binding and a court will simply fix a reasonable price."
+    },
+    {
+      "key": "B",
+      "text": "The negotiation clause is enforceable because agreements to negotiate in good faith are always upheld in English law where parties act commercially."
+    },
+    {
+      "key": "C",
+      "text": "The negotiation clause is enforceable because the supermarket's commercial status removes any need for certain terms."
+    },
+    {
+      "key": "D",
+      "text": "The negotiation clause is unenforceable for uncertainty, being an agreement to agree that the courts will not police, although any concluded contract may still be reached and enforced on separate certain terms."
+    },
+    {
+      "key": "E",
+      "text": "The negotiation clause is void only if it omits a price, because quantity terms are always supplied by the Sale of Goods Act 1979."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "A bare agreement to agree or to negotiate in good faith is unenforceable for uncertainty: Walford v Miles [1992] 2 AC 128 held that a duty to negotiate in good faith is unworkable because it lacks the certainty the courts can assess. May & Butcher Ltd v R [1934] 2 KB 17n is to the same effect where essential terms remain to be agreed. Here the price and quantity were expressly left to future negotiation, so the clause cannot be enforced and the court will not substitute a reasonable price for an essential term the parties left open. The supermarket cannot sue on the negotiation promise. Option D correctly states both limbs. Options A, B, C and E are wrong: A wrongly assumes a court will fix a term and resurrect the bargain; B states a rule that English law rejects; C wrongly suggests commercial parties need no certain terms; and E misstates the Sale of Goods Act 1979, which permits a reasonable price to be implied only where the parties have actually concluded a contract of sale with no price fixed, not where they are still only negotiating.",
+  "whyWrong": {
+    "A": "A court will not fix an essential price the parties left open merely to rescue a non-binding negotiating agreement.",
+    "B": "English law does not enforce a bare agreement to negotiate in good faith; Walford v Miles denies it as unworkable.",
+    "C": "Commercial status does not dispense with the need for certain, agreed essential terms.",
+    "E": "The Sale of Goods Act 1979 implies a reasonable price only in a concluded sale with no price fixed, not in stalled negotiations."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Walford v Miles [1992] 2 AC 128",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1992/1.html"
+    },
+    {
+      "type": "case",
+      "cite": "May & Butcher Ltd v R [1934] 2 KB 17n",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1934/1.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — intention to create legal relations and certainty of terms",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z",
+  "verifiedAt": "2026-12-16T10:47:15.865Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-404",
+      "agent:bharatcode/glm-5.3-flash:verifier-import"
+    ],
+    "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+    "disputesResolved": 0
+  }
+}

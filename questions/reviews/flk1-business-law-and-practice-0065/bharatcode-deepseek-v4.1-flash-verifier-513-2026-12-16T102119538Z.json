@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0065",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-513",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked CA 2006 s 51(1) on legislation.gov.uk: a pre-incorporation contract has effect as one made with the person purporting to act for the company, who is personally liable subject to agreement to the contrary. Closest distractor B fails because a company cannot ratify a pre-incorporation contract; only a fresh contract or novation binds it. Delivery and rent payments do not release Priya.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/51"
+  ],
+  "checkedAt": "2026-12-16T10:21:19.539Z"
+}

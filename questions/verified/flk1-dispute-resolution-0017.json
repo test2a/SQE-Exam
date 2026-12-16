@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0017",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "interim-applications"
+  ],
+  "stem": "A party in litigation applies without notice to the court for an urgent freezing injunction to prevent the defendant from moving funds out of the jurisdiction before the hearing. The applicant fails to disclose a material fact that would have weighed against granting the order. What is the consequence of this failure?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The failure has no effect because the order was properly granted on the material before the court."
+    },
+    {
+      "key": "B",
+      "text": "The order remains valid but the applicant must apologise to the court."
+    },
+    {
+      "key": "C",
+      "text": "The order may be set aside because an applicant for relief without notice owes a duty of full and frank disclosure of all material facts."
+    },
+    {
+      "key": "D",
+      "text": "The court may only vary the order and cannot discharge it once granted."
+    },
+    {
+      "key": "E",
+      "text": "The failure is cured automatically if the defendant later attends a hearing."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "An application made without notice requires the applicant to make full and frank disclosure of all material facts, including those unfavourable to the application. This high duty arises because the other party is not present to put its side. Where the duty is breached, the court may discharge or set aside the order, and may also make costs orders against the applicant; the guiding principle is set out in cases such as Brink's-Mat Ltd v Elcombe. The failure here to disclose a material adverse fact therefore enables the court to set the injunction aside. Option A is wrong because the duty of full and frank disclosure is a condition of relief granted without notice; breach undermines the basis of the order. Option B is wrong because an apology does not cure the breach; the court may set aside the order and make consequential costs orders. Option D is wrong because the court has power to discharge or set aside an order obtained in breach of the duty, not merely to vary it. Option E is wrong because the defendant's later attendance does not retrospectively cure the applicant's failure to disclose material facts.",
+  "whyWrong": {
+    "A": "The duty of full and frank disclosure is a condition of relief granted without notice; breach undermines the basis of the order.",
+    "B": "An apology does not cure the breach; the court may set aside the order and make consequential costs orders.",
+    "D": "The court has power to discharge or set aside an order obtained in breach of the duty, not merely to vary it.",
+    "E": "The defendant's later attendance does not retrospectively cure the applicant's failure to disclose material facts."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Brink's-Mat Ltd v Elcombe [1988] 1 WLR 1350",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1988/2.html"
+    },
+    {
+      "type": "guidance",
+      "cite": "CPR r 25.3 (applications without notice)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute resolution — interim applications",
+  "difficulty": "advanced",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z",
+  "verifiedAt": "2026-12-16T10:47:15.953Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-405",
+      "agent:bharatcode/glm-5.3-flash:verifier-import"
+    ],
+    "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+    "disputesResolved": 0
+  }
+}

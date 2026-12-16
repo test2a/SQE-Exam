@@ -1,7 +1,7 @@
 {
-  "bankVersion": "b1f9dfd493c3",
-  "generatedAt": "2026-12-16T09:39:09.919Z",
-  "lastVerifiedAt": "2026-12-16T09:39:09.919Z",
+  "bankVersion": "05db807f65ac",
+  "generatedAt": "2026-12-16T10:47:16.122Z",
+  "lastVerifiedAt": "2026-12-16T10:47:16.123Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -1441,6 +1441,441 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-16T08:59:23.004Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0064",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "company-finance-and-charges"
+      ],
+      "stem": "Orwell Hall plc is a public company. Its controlling shareholder, Margaret, has agreed to sell her 70 per cent stake to a private equity buyer for 12 million pounds. The buyer's bank will lend 9 million pounds but requires security, and Orwell Hall plc proposes to lend the buyer 2 million pounds towards the purchase price, secured by a charge over the shares being bought, and to guarantee the balance of the bank loan. The board asks whether the company may give that support. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The company may give the support because the board considers it to be in the company's interests."
+        },
+        {
+          "key": "B",
+          "text": "The company must not give the loan or guarantee, because they would be financial assistance for the acquisition of its shares, and the company and every officer in default commit a criminal offence."
+        },
+        {
+          "key": "C",
+          "text": "The company may give the support if the shareholders pass a special resolution approving it, because member approval cures the prohibition."
+        },
+        {
+          "key": "D",
+          "text": "The support is lawful because the prohibition on financial assistance applies only to private companies."
+        },
+        {
+          "key": "E",
+          "text": "The support is lawful because the loan is secured and the company will receive interest, so its net assets are not reduced."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 678(1) of the Companies Act 2006 makes it unlawful for a public company to give financial assistance, directly or indirectly, for the purpose of the acquisition of its shares before or at the same time as the acquisition. Financial assistance includes a loan, guarantee, security or indemnity (s 677(1)(b) and (c)). Orwell Hall plc is a public company, and the proposed 2 million pounds loan and guarantee are intended to help the buyer pay Margaret for her shares, so they fall within s 678(1). The s 678(2) exception applies where the company's principal purpose is not the acquisition, or the assistance is merely incidental to a larger purpose, and the assistance is given in good faith in the company's interests; here the acquisition is the purpose. The s 682 exceptions do not apply: they cover limited transactions such as money-lending in the ordinary course of business and employees' share schemes, not a loan to a third-party buyer. Under s 680 the company and every officer in default commit a criminal offence. Options A, C, D and E are wrong: board approval or company benefit cannot cure the prohibition, member approval is not a whitewash, the prohibition applies to public companies, and security or net-asset protection does not bring the loan within s 682.",
+      "whyWrong": {
+        "A": "The directors' approval and any benefit to the company do not satisfy s 678; the principal purpose here is to fund the buyer's acquisition, so the s 678(2) exception is not met.",
+        "C": "There is no member-approved whitewash for public companies under the Companies Act 2006; a special resolution cannot authorise prohibited financial assistance.",
+        "D": "The position is the reverse: s 678 applies to public companies, and s 679 to public subsidiaries, while private companies are outside this prohibition.",
+        "E": "Security and interest do not make the assistance lawful; the s 682 exceptions are limited to specified transactions, which do not include a loan or guarantee to a third-party buyer of the company's shares."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 677",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/677"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 678",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/678"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 680",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/680"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 682",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/682"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business law and practice - company finance: share capital, loan capital and registration of charges",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-16T10:47:15.729Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-513"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0065",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "company-formation-and-constitution"
+      ],
+      "stem": "Priya is setting up a company, Meadow Bakehouse Ltd, to run a bakery. Before incorporation, she signs a two-year equipment hire agreement with OvenCo Ltd, describing herself in the signature block as 'Priya Shah for and on behalf of Meadow Bakehouse Ltd (in formation)'. Meadow Bakehouse Ltd is incorporated a week later; it takes delivery of the oven and pays two quarters' rent before getting into financial difficulty. OvenCo now wants to enforce the hire agreement. Who is liable under the agreement?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meadow Bakehouse Ltd alone, because it took delivery of the oven and paid rent after incorporation."
+        },
+        {
+          "key": "B",
+          "text": "Priya and Meadow Bakehouse Ltd jointly, because the company ratified the agreement by taking delivery."
+        },
+        {
+          "key": "C",
+          "text": "Nobody, because an agreement made before incorporation is void."
+        },
+        {
+          "key": "D",
+          "text": "Priya personally, unless the agreement provided otherwise, because a pre-incorporation contract binds the person purporting to act for the company, and the company is not bound unless it enters a new contract by novation."
+        },
+        {
+          "key": "E",
+          "text": "Meadow Bakehouse Ltd alone, because section 51 transfers the agreement to the company automatically on incorporation."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 51(1) of the Companies Act 2006 provides that a contract purporting to be made by or on behalf of a company before it is formed has effect, subject to any agreement to the contrary, as a contract made with the person purporting to act for the company or as its agent, who is personally liable on it. Priya signed the hire agreement expressly for and on behalf of Meadow Bakehouse Ltd while it was in formation, and nothing in the agreement excludes her liability. She is therefore personally liable to OvenCo. Incorporation does not automatically transfer the contract to the company: the company was not a party when the contract was made, and it can become bound only by entering into a fresh contract or novation with OvenCo's agreement. Taking delivery and paying rent may show the company's willingness to adopt the arrangement, but it does not retrospectively make the company a party or release Priya. The common law rule against ratification of pre-incorporation contracts is consistent with this statutory scheme. Options A, B, C and E are wrong: A and B assume automatic adoption or ratification by conduct, C treats the contract as void, and E invents automatic statutory transfer.",
+      "whyWrong": {
+        "A": "Taking delivery and paying rent does not make the company a party; only a new contract or novation with OvenCo can bind it.",
+        "B": "The company did not ratify the contract: a company cannot ratify a pre-incorporation contract, and s 51 fixes personal liability on the person who acted.",
+        "C": "The contract is not void; s 51(1) makes it effective against the person purporting to act for the company.",
+        "E": "Section 51 does not transfer the contract automatically; it imposes personal liability on the promoter unless the contract provides otherwise."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 51",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/51"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business law and practice - company formation, constitution and model articles",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-16T10:47:15.767Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-513"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0066",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "company-names-and-disclosure"
+      ],
+      "stem": "Fenwick Studio Ltd is a private company limited by shares registered in England and Wales. It trades from a shop under the name 'Fenwick & Field' and has a website, and its registered office is at its accountant's office. The directors want to know what the company must disclose on its website, business letters and order forms. Which statement best describes the company's obligations under the trading disclosure rules?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It need disclose nothing because it trades under a business name that differs from its registered name."
+        },
+        {
+          "key": "B",
+          "text": "It need disclose only the trading name 'Fenwick & Field', because that is the name customers see."
+        },
+        {
+          "key": "C",
+          "text": "It must disclose the names of all its directors on its website even if no director is named elsewhere."
+        },
+        {
+          "key": "D",
+          "text": "It must display its registered name at the shop, but its website need only show the trading name because the website rules apply only to online shops."
+        },
+        {
+          "key": "E",
+          "text": "It must disclose its registered name and state the part of the United Kingdom in which it is registered, its registered number and its registered office address on its business letters, order forms and website, and display its registered name at the shop."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Section 82 of the Companies Act 2006 allows regulations to require companies to display and state specified information, and the Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015 make the detailed rules. Regulation 24 requires the registered name on business letters, notices, order forms, invoices and websites. Regulation 25 additionally requires business letters, order forms and websites to state the part of the United Kingdom in which the company is registered, its registered number and the address of its registered office. Regulation 22 requires the registered name to be displayed at any location where the company carries on business, so the shop must show it; regulation 21 deals with the registered office. A trading name such as 'Fenwick & Field' may be used, but it does not displace these duties, and regulation 26 requires all directors to be named only where a business letter names a director, not as a universal website requirement. Options A, B, C and D are wrong: A and B wrongly treat the trading name as sufficient or the duties as inapplicable, C makes director names mandatory, and D wrongly limits the website disclosure to the trading name.",
+      "whyWrong": {
+        "A": "The use of a trading name does not exempt the company: regulations 24 and 25 require the registered name and the additional particulars on business letters, order forms and websites.",
+        "B": "The trading name is not a substitute for the registered name; the registered name must also be disclosed under regulations 24 and 25.",
+        "C": "Regulation 26 requires all directors to be named only if a business letter names any director; there is no general rule that a website must list all directors.",
+        "D": "The website is within regulation 24(2) and regulation 25, so it must show the registered name and the additional particulars, not merely the trading name; regulation 22 separately requires display at the shop."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 82",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/82"
+        },
+        {
+          "type": "regulation",
+          "cite": "Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015, reg 22",
+          "url": "https://www.legislation.gov.uk/uksi/2015/17/regulation/22"
+        },
+        {
+          "type": "regulation",
+          "cite": "Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015, reg 24",
+          "url": "https://www.legislation.gov.uk/uksi/2015/17/regulation/24"
+        },
+        {
+          "type": "regulation",
+          "cite": "Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015, reg 25",
+          "url": "https://www.legislation.gov.uk/uksi/2015/17/regulation/25"
+        },
+        {
+          "type": "regulation",
+          "cite": "Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015, reg 26",
+          "url": "https://www.legislation.gov.uk/uksi/2015/17/regulation/26"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business law and practice - company names, trading disclosures and registers",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-16T10:47:15.784Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-513"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0067",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "directors-duties-and-powers"
+      ],
+      "stem": "Devenish is a director of Arden Supplies Ltd, a private company limited by shares. While negotiating a three-year supply contract with Kestrel Packaging Ltd, he is told by Kestrel's sales director that, if the contract is signed, Kestrel will pay for a two-week holiday for Devenish and his family. Devenish signs the contract, accepts the holiday, and mentions it at the next board meeting. The other directors resolve that they are content and record their approval in the minutes. A shareholder has now learned of the payment and asks for advice. Which statement best describes Devenish's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Devenish has breached section 176 of the Companies Act 2006 and must account to the company for the value of the holiday; the board's approval is ineffective because only the members can authorise acceptance of a third-party benefit."
+        },
+        {
+          "key": "B",
+          "text": "Devenish has not breached any duty because he disclosed the benefit to the board and the board approved it."
+        },
+        {
+          "key": "C",
+          "text": "Devenish has not breached any duty because section 176 applies only to benefits provided out of the company's own funds, not to benefits from a supplier."
+        },
+        {
+          "key": "D",
+          "text": "Devenish has breached section 175 rather than section 176, but because he disclosed the interest and the board approved it, he has no liability."
+        },
+        {
+          "key": "E",
+          "text": "Devenish has breached section 176, but his disclosure in the board minutes automatically cures the breach and no repayment is due."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 176(1) of the Companies Act 2006 prohibits a director from accepting a benefit from a third party conferred by reason of being a director or of doing (or not doing) anything as director. Kestrel is a third party within section 176(2), and the holiday was offered because Devenish would sign the supply contract, so the duty is engaged. The prohibition is strict: section 176(4) disapplies it only where acceptance could not reasonably be regarded as likely to give rise to a conflict, which is not the case here. Board approval cannot cure the breach. Section 175(4)(b) and section 180(1) allow the directors to authorise a conflict of interest under section 175, but there is no equivalent power for the board to authorise a benefit under section 176; only the company, through its members, can give that authority. The benefit is therefore held on constructive trust and Devenish must account for its value. Options B, C, D and E wrongly treat disclosure or board approval as sufficient, confine section 176 to company funds, or substitute section 175 and assume the board can authorise the benefit.",
+      "whyWrong": {
+        "B": "Disclosure to the board and the board's approval do not satisfy section 180; the board has no power to authorise acceptance of a third-party benefit under section 176.",
+        "C": "Section 176 applies to benefits from third parties such as Kestrel; it is not limited to benefits paid out of the company's own funds.",
+        "D": "The relevant duty is section 176, not section 175, and even an authorised conflict of interest would not cure the separate breach of section 176.",
+        "E": "Disclosure in the minutes does not automatically cure a breach of section 176, and the value of the benefit must be accounted for."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 176",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/176"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 180",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/180"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business Law and Practice — directors' duties, powers and conflicts of interest",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-16T10:47:15.805Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-513"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0068",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "insolvency-and-restructuring"
+      ],
+      "stem": "On 12 May 2026 a creditor presented a petition for the compulsory winding up of Holloway Furniture Ltd. The petition was advertised. On 3 June 2026, before any winding-up order was made, the company sold its only significant asset, a workshop, to an unconnected buyer for full market value. A winding-up order was made on 24 July 2026. The liquidator says the sale is void. The buyer, who acted in good faith, asks whether it has obtained title to the workshop. Which statement best describes the buyer's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The sale is valid because it was completed before the winding-up order was made."
+        },
+        {
+          "key": "B",
+          "text": "The sale is valid because the buyer paid full market value and acted in good faith."
+        },
+        {
+          "key": "C",
+          "text": "The sale is void unless the court orders otherwise, because it was made after commencement of the winding up; the buyer must apply to the court to validate it and does not obtain good title automatically."
+        },
+        {
+          "key": "D",
+          "text": "The sale can be challenged only if it was at an undervalue, and it was not."
+        },
+        {
+          "key": "E",
+          "text": "The sale is void and the court has no power to validate it, so the buyer has no remedy."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "By section 127 of the Insolvency Act 1986, in a winding up by the court any disposition of the company's property made after the commencement of the winding up is void unless the court otherwise orders. Section 129(2) provides that a compulsory winding up commences when the petition is presented, not when the order is made. The sale of the workshop therefore occurred after commencement and is caught by section 127, even though the buyer paid the full market value and acted in good faith. Those matters do not make the disposition valid; they are relevant to the court's discretion to validate it. The buyer does not obtain good title automatically and should apply to the court for an order under section 127. Options A, B, D and E are wrong because they treat the date of the winding-up order or the absence of an undervalue as decisive, or assume that the court has no power to validate the transaction.",
+      "whyWrong": {
+        "A": "A compulsory winding up commences on presentation of the petition under section 129(2), so the later winding-up order does not save the disposition.",
+        "B": "Full market value and good faith do not make a post-petition disposition valid; they are relevant only to the court's discretion to validate it under section 127.",
+        "D": "Section 127 is not limited to sales at an undervalue; it catches any disposition of the company's property made after commencement.",
+        "E": "Section 127 expressly allows the court to order otherwise, so the sale is not void with no possible remedy."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Insolvency Act 1986, s 127",
+          "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/127"
+        },
+        {
+          "type": "statute",
+          "cite": "Insolvency Act 1986, s 129",
+          "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/129"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business Law and Practice — insolvency, administration, winding up and directors' liability",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-16T10:47:15.823Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-513"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0069",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "llp-law"
+      ],
+      "stem": "Marchmont Creative LLP is a limited liability partnership with four members. Its members' agreement provides that no member may commit the LLP to a contract worth more than 20,000 pounds without the prior consent of a majority of the members. A member, Iqbal, without seeking consent, orders 30,000 pounds of printing from Paperhouse Ltd in the LLP's name for a client project within the LLP's business. Paperhouse has supplied the LLP for years, knows Iqbal is a member, and has never seen the members' agreement. The LLP refuses to pay, saying the order was unauthorised. Which statement best describes the LLP's liability?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The LLP is not bound because Iqbal had no actual authority to commit it to a contract above 20,000 pounds."
+        },
+        {
+          "key": "B",
+          "text": "The LLP is bound by the order because Paperhouse knew Iqbal was a member and did not know of the restriction, so section 6(2) does not apply."
+        },
+        {
+          "key": "C",
+          "text": "The LLP is not bound because a contract of this kind falls outside the ordinary course of its business."
+        },
+        {
+          "key": "D",
+          "text": "The LLP is bound only if Iqbal was a designated member, because only designated members can act as its agents."
+        },
+        {
+          "key": "E",
+          "text": "The LLP is bound by the order, but Iqbal is personally liable to Paperhouse for the price."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 6(1) of the Limited Liability Partnerships Act 2000 makes every member of an LLP the agent of the LLP. Section 6(2) provides that the LLP is not bound by an act of a member who in fact lacks authority only if the third party knows of the lack of authority or does not know or believe the member to be a member. Paperhouse has dealt with the LLP for years, knows Iqbal is a member and has never seen the restriction. It therefore neither knew of the lack of authority nor doubted his membership, so the LLP is bound by the order. Unlike section 5 of the Partnership Act 1890, section 6 contains no separate ordinary-course-of-business restriction, although the order was in any event within the LLP's business. Iqbal may be accountable to the LLP internally for breaching the members' agreement, but that does not affect the supplier. Options A, C, D and E wrongly require actual authority, import an ordinary-course test, confine agency to designated members, or make the member personally liable to the supplier.",
+      "whyWrong": {
+        "A": "Lack of actual authority is not enough; under section 6(2) the third party must also know of the lack of authority or not believe the member to be a member.",
+        "C": "Section 6 contains no ordinary-course-of-business limitation, unlike section 5 of the Partnership Act 1890, and the order was within the LLP's business in any event.",
+        "D": "Every member of an LLP is an agent under section 6(1); agency is not confined to designated members.",
+        "E": "Members of an LLP are not personally liable to the LLP's counterparty on the LLP's contracts; the LLP alone is bound."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Limited Liability Partnerships Act 2000, s 6",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/6"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business Law and Practice — limited liability partnerships",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-16T10:47:15.843Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-513"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
         "disputesResolved": 0
       }
     },
@@ -2953,6 +3388,285 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-contract-0023",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "intention-and-certainty"
+      ],
+      "stem": "A national supermarket chain is negotiating to buy a farm's entire crop of organic apples for the coming season. To keep the farmer from selling to a rival, the chain signs a short written agreement stating: 'The parties will negotiate in good faith to agree the price and quantity by 30 June, and in the meantime the farmer will not offer the crop to any other buyer.' Talks stall, no price is ever agreed, and the farmer then sells the crop to a competitor. The chain sues, relying on the good-faith negotiation clause and the exclusivity term. Which statement best describes the enforceability of the clause?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The negotiation clause is enforceable because the parties intended it to be legally binding and a court will simply fix a reasonable price."
+        },
+        {
+          "key": "B",
+          "text": "The negotiation clause is enforceable because agreements to negotiate in good faith are always upheld in English law where parties act commercially."
+        },
+        {
+          "key": "C",
+          "text": "The negotiation clause is enforceable because the supermarket's commercial status removes any need for certain terms."
+        },
+        {
+          "key": "D",
+          "text": "The negotiation clause is unenforceable for uncertainty, being an agreement to agree that the courts will not police, although any concluded contract may still be reached and enforced on separate certain terms."
+        },
+        {
+          "key": "E",
+          "text": "The negotiation clause is void only if it omits a price, because quantity terms are always supplied by the Sale of Goods Act 1979."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "A bare agreement to agree or to negotiate in good faith is unenforceable for uncertainty: Walford v Miles [1992] 2 AC 128 held that a duty to negotiate in good faith is unworkable because it lacks the certainty the courts can assess. May & Butcher Ltd v R [1934] 2 KB 17n is to the same effect where essential terms remain to be agreed. Here the price and quantity were expressly left to future negotiation, so the clause cannot be enforced and the court will not substitute a reasonable price for an essential term the parties left open. The supermarket cannot sue on the negotiation promise. Option D correctly states both limbs. Options A, B, C and E are wrong: A wrongly assumes a court will fix a term and resurrect the bargain; B states a rule that English law rejects; C wrongly suggests commercial parties need no certain terms; and E misstates the Sale of Goods Act 1979, which permits a reasonable price to be implied only where the parties have actually concluded a contract of sale with no price fixed, not where they are still only negotiating.",
+      "whyWrong": {
+        "A": "A court will not fix an essential price the parties left open merely to rescue a non-binding negotiating agreement.",
+        "B": "English law does not enforce a bare agreement to negotiate in good faith; Walford v Miles denies it as unworkable.",
+        "C": "Commercial status does not dispense with the need for certain, agreed essential terms.",
+        "E": "The Sale of Goods Act 1979 implies a reasonable price only in a concluded sale with no price fixed, not in stalled negotiations."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Walford v Miles [1992] 2 AC 128",
+          "url": "https://www.bailii.org/uk/cases/UKHL/1992/1.html"
+        },
+        {
+          "type": "case",
+          "cite": "May & Butcher Ltd v R [1934] 2 KB 17n",
+          "url": "https://www.bailii.org/uk/cases/UKHL/1934/1.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — intention to create legal relations and certainty of terms",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:15.865Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-404"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0026",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "discharge-and-frustration"
+      ],
+      "stem": "A company hires a marquee for a summer festival to be held on its estate in July. Three weeks before the event a fire, started by a lightning strike, destroys the only available marquee of that size in the country, and no substitute can be obtained in time. The hire contract makes no provision for this eventuality. How is the contract best characterised?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The contract remains fully binding and the hirer must simply pay damages for non-performance."
+        },
+        {
+          "key": "B",
+          "text": "The contract is void from the outset because of a common mistake about the marquee's existence."
+        },
+        {
+          "key": "C",
+          "text": "The hirer may terminate for the supplier's breach of an implied term to provide a marquee."
+        },
+        {
+          "key": "D",
+          "text": "The contract is merely suspended until a replacement marquee is found, however long that takes."
+        },
+        {
+          "key": "E",
+          "text": "The contract is frustrated by the destruction of the subject matter, so both parties are discharged from further performance."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "The doctrine of frustration discharges a contract where, after formation and without fault of either party, an event occurs that renders performance impossible or radically different from what was undertaken. The destruction of the specific subject matter of a contract is a classic instance, as in Taylor v Caldwell, where a music hall was destroyed by fire before the performance. Here the only available marquee has been destroyed by a lightning strike, an event beyond the parties' control, and no substitute can be found, so performance is impossible and the contract is frustrated. Under the Law Reform (Frustrated Contracts) Act 1943, sums paid before discharge are recoverable and sums due cease to be payable, subject to the court's allowance for expenses. Option A is wrong because frustration discharges both parties; the hirer does not remain liable in damages for a supervening event outside its control. Option B is wrong because the marquee existed when the contract was formed, so there is no common mistake as to existence; the doctrine is frustration. Option C is wrong because there is no breach; the supplier is not at fault for a lightning strike, so termination for breach is not available. Option D is wrong because frustration discharges the contract rather than suspending it indefinitely pending a substitute.",
+      "whyWrong": {
+        "A": "Frustration discharges both parties; the hirer does not remain liable in damages for a supervening event outside its control.",
+        "B": "The marquee existed when the contract was formed, so there is no common mistake as to existence; the doctrine is frustration.",
+        "C": "There is no breach; the supplier is not at fault for a lightning strike, so termination for breach is not available.",
+        "D": "Frustration discharges the contract rather than suspending it indefinitely pending a substitute."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Taylor v Caldwell (1863) 3 B & S 826"
+        },
+        {
+          "type": "statute",
+          "cite": "Law Reform (Frustrated Contracts) Act 1943, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/1943/40/section/1"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — discharge and frustration",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:15.881Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-404"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0051",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "consumer-contracts"
+      ],
+      "stem": "A woman buys a sofa from a furniture retailer in a shop after sitting on the display model. The written description on the price label states that the frame is solid oak, and the label also records the dimensions. The model she sat on concealed a weak joint, and the sofa delivered to her home differs from the display model in that its frame is pine, not oak. Three weeks later a leg collapses under ordinary use and the sofa is unusable. She wants the retailer to take the sofa back and refund the full price. Which remedy is she best entitled to under the Consumer Rights Act 2015?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She may reject the sofa and recover the full price, because the short-term right to reject is exercisable within thirty days of delivery and the goods do not conform to the contract."
+        },
+        {
+          "key": "B",
+          "text": "She has no remedy at all, because she chose the sofa in a shop after inspecting the display model and so bought it on her own judgment."
+        },
+        {
+          "key": "C",
+          "text": "She is limited to asking the retailer to repair or replace the sofa, because the short-term right to reject does not apply to goods bought in a physical shop."
+        },
+        {
+          "key": "D",
+          "text": "She may recover only damages measured by the cost of replacing the pine frame with an oak frame, because the price label is merely a description and not a term of the contract."
+        },
+        {
+          "key": "E",
+          "text": "She may reject the sofa only if she can prove that the retailer acted dishonestly or fraudulently when displaying the model to her."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Under Consumer Rights Act 2015, ss 9, 11 and 14, a contract to supply goods is treated as including terms that the goods are of satisfactory quality, match their description and match any model seen or examined. A supply is by description even where the goods are on display and selected by the consumer (s 11(3)). Here the sofa is not oak as described, does not match the model she examined, and collapses under ordinary use, so it fails ss 9, 11 and 14. Under s 19(3) the consumer has the short-term right to reject, which under ss 20 and 22 may be exercised within thirty days beginning with the day after delivery. She is within that period and has not yet asked for repair, so she may reject and recover the price under s 20. Section 31 prevents the retailer excluding these rights. Options B, C, D and E are each wrong: the shop choice does not remove the statutory terms, rejection is not confined to distance sales, the description is a term entitling a full refund, and dishonesty is not required.",
+      "whyWrong": {
+        "B": "Section 11(3) expressly provides that a supply is not prevented from being by description because the goods are displayed and selected by the consumer, so choosing in a shop does not remove her rights.",
+        "C": "The short-term right to reject under sections 20 and 22 applies to goods bought in a shop; there is no rule confining it to distance sales, and it competes with the repair or replacement right under section 23.",
+        "D": "The description of solid oak on the price label is incorporated as a term by section 11, and the short-term right to reject gives a full refund rather than being limited to the cost of a frame replacement.",
+        "E": "The short-term right to reject under section 20 depends on non-conformity with the statutory terms, not on proof of dishonesty; fraud is irrelevant to whether the right arises."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Consumer Rights Act 2015, ss 9, 11, 19, 20 and 22",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/20"
+        },
+        {
+          "type": "statute",
+          "cite": "Consumer Rights Act 2015, s 31",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/31"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — consumer contracts",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:15.901Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-404"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0052",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "mistake"
+      ],
+      "stem": "A buyer agrees to purchase a running shoe business and its stock from a seller. Both parties honestly believe that the sealed cartons in the warehouse contain a particular limited-edition model, and the price is fixed on that shared assumption. In fact the cartons contain a standard model of much lower value. Neither party inspected the cartons, and neither knew the truth or was at fault. The seller would have sold the stock at the price agreed even had it known of the error, and the buyer would still have bought it, though it would have offered less. The buyer now wants to rescind for common mistake. Which statement best describes the buyer's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The buyer can rescind, because a shared mistake about the quality of the subject matter always voids a contract."
+        },
+        {
+          "key": "B",
+          "text": "The contract is void from the outset, because the mistake concerns the very identity of the goods sold."
+        },
+        {
+          "key": "C",
+          "text": "The buyer can rescind, because the mistake was about a matter fundamental to the basis of the contract and the buyer relied on it."
+        },
+        {
+          "key": "D",
+          "text": "The buyer cannot rescind for common mistake, because the mistake concerns quality or attributes of the goods rather than their existence or identity, and the seller would have contracted on the same terms regardless."
+        },
+        {
+          "key": "E",
+          "text": "The buyer can rescind, but only if it can show that the seller owed it a duty of care to inspect the cartons and disclose their contents."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "The common-law doctrine of common mistake permits the court to treat a contract as void only in narrow circumstances. In Bell v Lever Brothers Ltd [1932] AC 161 the House of Lords held that a shared mistake about the quality or attributes of the subject matter does not avoid a contract unless it goes to the existence of the subject matter or makes performance essentially different from what was intended. The Great Peace [2002] EWCA Civ 1407 confirmed that relief is unavailable where the parties would have made the same contract had they known the truth. Here both parties contracted to sell the same identified stock; the error concerns its quality and value, not its identity, and the seller would have sold on the same terms regardless. Rescission for common mistake is therefore unavailable. Options A, B, C and E are each wrong: a quality mistake does not always void a contract, the goods keep their identity, reliance does not supply fundamentality, and no duty to inspect is owed.",
+      "whyWrong": {
+        "A": "There is no rule that any shared mistake about quality voids a contract; Bell v Lever Brothers Ltd restricts avoidance to mistakes of existence or those making performance essentially different.",
+        "B": "The goods are the same identified cartons of stock the parties contracted about; the mistake concerns their contents and quality, not the identity of the subject matter.",
+        "C": "Rescission for common mistake does not turn on the claimant's reliance but on whether the mistake is sufficiently fundamental, which a quality mistake on these facts is not.",
+        "E": "Common mistake operates independently of any duty of care owed by one party to another, and no such duty to inspect and disclose is imposed on an ordinary seller."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Bell v Lever Brothers Ltd [1932] AC 161",
+          "url": "https://www.bailii.org/uk/cases/UKHL/1931/2.html"
+        },
+        {
+          "type": "case",
+          "cite": "The Great Peace [2002] EWCA Civ 1407",
+          "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2002/1407.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — mistake",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:15.921Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-404"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-dispute-resolution-0001",
       "revision": 1,
       "flk": "FLK1",
@@ -3603,6 +4317,541 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0016",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "interim-applications"
+      ],
+      "stem": "Your firm acts for a claimant in a breach of contract claim where there is a real risk that the defendant will dispose of its only valuable asset before trial. The claimant seeks an interim injunction restraining the defendant from dealing with that asset. What must the claimant satisfy the court of when applying for this interim relief?",
+      "options": [
+        {
+          "key": "A",
+          "text": "That there is a serious question to be tried, that damages would not be an adequate remedy, and that the balance of convenience favours granting the injunction."
+        },
+        {
+          "key": "B",
+          "text": "That the claimant will probably win at trial and that damages would be an adequate remedy."
+        },
+        {
+          "key": "C",
+          "text": "That the defendant has already been convicted of fraud in separate proceedings."
+        },
+        {
+          "key": "D",
+          "text": "That the claimant has paid the full amount claimed into court as security."
+        },
+        {
+          "key": "E",
+          "text": "That the trial has been listed within the next seven days."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The court's power to grant an interim injunction is in section 37 of the Senior Courts Act 1981, and the principles are set out in American Cyanamid Co v Ethicon Ltd. The court asks whether there is a serious question to be tried, then whether damages would be an adequate remedy for the claimant and, conversely, whether the defendant could be adequately compensated under the undertaking in damages if the injunction proved unjustified. If damages are inadequate on both sides, the court weighs the balance of convenience. Here the claimant must show these matters; the threat of dissipation of the only asset supports the application. Option B is wrong because the claimant need only show a serious question to be tried, not a probability of winning, and inadequacy of damages is a factor not a bar. Option C is wrong because no prior criminal conviction is required; the remedy is civil and the court applies the American Cyanamid guidelines. Option D is wrong because there is no rule requiring the claimant to pay the whole amount claimed into court to obtain an interim injunction. Option E is wrong because a trial date within seven days is not a precondition, and an imminent trial would often make interim relief unnecessary.",
+      "whyWrong": {
+        "B": "The claimant need only show a serious question to be tried, not a probability of winning, and inadequacy of damages is a factor not a bar.",
+        "C": "No prior criminal conviction is required; the remedy is civil and the court applies the American Cyanamid guidelines.",
+        "D": "There is no rule requiring the claimant to pay the whole amount claimed into court to obtain an interim injunction.",
+        "E": "A trial date within seven days is not a precondition, and an imminent trial would often make interim relief unnecessary."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "American Cyanamid Co v Ethicon Ltd [1975] AC 396",
+          "url": "https://www.bailii.org/uk/cases/UKHL/1975/1.html"
+        },
+        {
+          "type": "statute",
+          "cite": "Senior Courts Act 1981, s 37",
+          "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/37"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute resolution — interim applications",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:15.937Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-405"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0017",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "interim-applications"
+      ],
+      "stem": "A party in litigation applies without notice to the court for an urgent freezing injunction to prevent the defendant from moving funds out of the jurisdiction before the hearing. The applicant fails to disclose a material fact that would have weighed against granting the order. What is the consequence of this failure?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The failure has no effect because the order was properly granted on the material before the court."
+        },
+        {
+          "key": "B",
+          "text": "The order remains valid but the applicant must apologise to the court."
+        },
+        {
+          "key": "C",
+          "text": "The order may be set aside because an applicant for relief without notice owes a duty of full and frank disclosure of all material facts."
+        },
+        {
+          "key": "D",
+          "text": "The court may only vary the order and cannot discharge it once granted."
+        },
+        {
+          "key": "E",
+          "text": "The failure is cured automatically if the defendant later attends a hearing."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "An application made without notice requires the applicant to make full and frank disclosure of all material facts, including those unfavourable to the application. This high duty arises because the other party is not present to put its side. Where the duty is breached, the court may discharge or set aside the order, and may also make costs orders against the applicant; the guiding principle is set out in cases such as Brink's-Mat Ltd v Elcombe. The failure here to disclose a material adverse fact therefore enables the court to set the injunction aside. Option A is wrong because the duty of full and frank disclosure is a condition of relief granted without notice; breach undermines the basis of the order. Option B is wrong because an apology does not cure the breach; the court may set aside the order and make consequential costs orders. Option D is wrong because the court has power to discharge or set aside an order obtained in breach of the duty, not merely to vary it. Option E is wrong because the defendant's later attendance does not retrospectively cure the applicant's failure to disclose material facts.",
+      "whyWrong": {
+        "A": "The duty of full and frank disclosure is a condition of relief granted without notice; breach undermines the basis of the order.",
+        "B": "An apology does not cure the breach; the court may set aside the order and make consequential costs orders.",
+        "D": "The court has power to discharge or set aside an order obtained in breach of the duty, not merely to vary it.",
+        "E": "The defendant's later attendance does not retrospectively cure the applicant's failure to disclose material facts."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Brink's-Mat Ltd v Elcombe [1988] 1 WLR 1350",
+          "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1988/2.html"
+        },
+        {
+          "type": "guidance",
+          "cite": "CPR r 25.3 (applications without notice)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute resolution — interim applications",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:15.953Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-405"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0018",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "commencing-proceedings"
+      ],
+      "stem": "Your firm has issued a claim form in the County Court for a contractual debt of GBP 40,000. The claim form was issued on 2 March 2026 but, because the negotiations looked close to settlement, no attempt was made to serve it. By October 2026 the negotiations have collapsed and the defendant has not been served. The client wants to know the deadline for serving the claim form. Which statement best describes the position under the Civil Procedure Rules?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claim form must be served before midnight on the calendar day four months after the date of issue, so the last valid day is 2 July 2026."
+        },
+        {
+          "key": "B",
+          "text": "The claim form remains valid indefinitely once issued, so the claimant may serve it whenever convenient without any further step."
+        },
+        {
+          "key": "C",
+          "text": "The claim form must be served within fourteen days of issue, because the particulars of claim have to follow within that period."
+        },
+        {
+          "key": "D",
+          "text": "The claim form may be served at any time within twelve months of issue, because a longer period applies where settlement negotiations are ongoing."
+        },
+        {
+          "key": "E",
+          "text": "The claim form must be served within six months of issue, because the four-month period applies only to High Court claims."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "CPR r 7.5(1) provides that, where a claim form is to be served within the jurisdiction, the claimant must complete the relevant step for service before midnight on the calendar day four months after the date of issue of the claim form. The claim form was issued on 2 March 2026, so the four-month period expires at midnight on 2 July 2026; the step for service must be completed before then. Ongoing negotiations do not extend the period, and the remedy for a party who needs more time is to apply to extend under CPR r 7.6 before the period expires. Option B wrongly assumes issue makes a claim form perpetual. Option C confuses the timing of service of the claim form with the later service of particulars of claim. Options B, C, D and E are all wrong: B wrongly assumes issue makes a claim form perpetual, C confuses claim form service with later particulars of claim, D invents a twelve-month rule for negotiated cases, and E wrongly limits the four-month period to the High Court.",
+      "whyWrong": {
+        "B": "A claim form is valid for a fixed period only; if not served in time it loses effect unless the court extends time.",
+        "C": "The fourteen-day point concerns particulars of claim under CPR r 7.4, not the service of the claim form itself.",
+        "D": "There is no twelve-month extension for ongoing negotiations; the four-month period applies and only a court order can extend it.",
+        "E": "The four-month service period in CPR r 7.5 applies within the jurisdiction generally, including County Court claims."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "Civil Procedure Rules 1998, r 7.5",
+          "url": "https://www.legislation.gov.uk/uksi/1998/3132/article/7.5"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute resolution — commencing proceedings",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:15.972Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-405"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0019",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "case-management-and-tracks"
+      ],
+      "stem": "Your firm acts for a claimant in a personal injury claim arising from a road traffic accident. The claim is for damages of GBP 8,000, of which GBP 3,500 is claimed for pain, suffering and loss of amenity. Liability is admitted. The parties have exchanged directions questionnaires and the claim is proceeding in the County Court. The client asks which track the claim will normally be allocated to. Which statement best describes the position under CPR r 26.9?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claim will normally be allocated to the fast track, because any claim for damages for personal injury is excluded from the small claims track."
+        },
+        {
+          "key": "B",
+          "text": "The claim will normally be allocated to the small claims track, because both the value of the claim and the amount claimed for personal injuries fall within the small claims limits."
+        },
+        {
+          "key": "C",
+          "text": "The claim will normally be allocated to the intermediate track, because a claim involving personal injury is always allocated to that track."
+        },
+        {
+          "key": "D",
+          "text": "The claim will normally be allocated to the multi-track, because any claim that includes a personal injury element must go to the multi-track."
+        },
+        {
+          "key": "E",
+          "text": "The claim cannot be allocated to any track until a trial date is fixed, because track allocation follows only after listing."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "CPR r 26.9(1) makes the small claims track the normal track where the value of the claim is not more than GBP 10,000 and the value of any claim for damages for personal injuries is not more than the prescribed limit, which is currently GBP 5,000. Here the overall claim is GBP 8,000 and the personal injury element is GBP 3,500, so both thresholds are satisfied and the small claims track is the normal track. Options A, C and D all wrongly treat personal injury claims as automatically excluded from the small claims track or routed to a higher track; the personal injury cap only bites where it exceeds GBP 5,000. Options A, C, D and E are all wrong: A wrongly excludes personal injury claims from the small claims track, C and D wrongly route the claim to a higher track regardless of value, and E reverses the sequence by requiring listing before allocation. Options A, C, D and E are all wrong: A wrongly excludes personal injury claims from the small claims track, C and D wrongly route the claim to a higher track regardless of value, and E reverses the sequence by requiring listing before allocation.",
+      "whyWrong": {
+        "A": "Personal injury claims are not excluded from the small claims track; they qualify provided the personal injury element is within the prescribed limit.",
+        "C": "The intermediate track is not automatically used for personal injury claims; it depends on value and complexity under r 26.9.",
+        "D": "There is no rule that any claim with a personal injury element must go to the multi-track.",
+        "E": "Allocation occurs under Part 26 on the directions questionnaire, before trial listing, so this reverses the sequence."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "Civil Procedure Rules 1998, r 26.9",
+          "url": "https://www.legislation.gov.uk/uksi/1998/3132/article/26.9"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute resolution — case management and tracks",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:15.992Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-405"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0021",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "costs-and-enforcement"
+      ],
+      "stem": "Your client has a money judgment for GBP 18,000 against a debtor who owns a house but holds no money in any bank account. The debtor refuses to pay and will not attend court voluntarily. The client wants to secure payment out of the debtor's property. The solicitor considers applying for a charging order over the house. Which statement best describes the position under the Civil Procedure Rules and the relevant enforcement provisions?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A charging order may be made, initially as an interim order, to secure the judgment debt against the debtor's beneficial interest in the property, but it does not of itself force a sale."
+        },
+        {
+          "key": "B",
+          "text": "A charging order transfers ownership of the house to the judgment creditor immediately, so no further step is needed to realise the debt."
+        },
+        {
+          "key": "C",
+          "text": "A charging order is available only where the debtor has already failed to comply with a third party debt order, because the remedies must be used in sequence."
+        },
+        {
+          "key": "D",
+          "text": "A charging order can be made only in the High Court, because the County Court has no power to charge land."
+        },
+        {
+          "key": "E",
+          "text": "A charging order may be obtained without notice to the debtor and without any court hearing, because it is purely an administrative step."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "A charging order is a method of enforcement that secures a judgment debt by imposing a charge on the debtor's beneficial interest in land. Under CPR Part 73 the court first makes an interim charging order, which is served on the debtor and others with an interest, and may afterwards make it final at a hearing. The charge secures the debt but does not by itself transfer ownership or compel a sale; a separate application for an order for sale is needed to realise the property. Option B wrongly equates a charge with a transfer of ownership. Option C invents a mandatory sequence of enforcement methods. Option D wrongly confines the remedy to the High Court, since the County Court may also make charging orders. Options B, C, D and E are all wrong: B wrongly equates a charge with a transfer of ownership, C invents a mandatory sequence of enforcement methods, D wrongly confines the remedy to the High Court, and E ignores the debtor's right to be heard.",
+      "whyWrong": {
+        "B": "A charging order creates a charge securing the debt; it does not transfer ownership, and an order for sale is a separate step.",
+        "C": "There is no rule requiring a third party debt order first; the creditor may choose among available enforcement methods.",
+        "D": "The County Court, as well as the High Court, can make charging orders over a debtor's interest in land.",
+        "E": "An interim charging order must be served and the debtor is entitled to a hearing before the order is made final."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "Civil Procedure Rules 1998, Part 73",
+          "url": "https://www.legislation.gov.uk/uksi/1998/3132/part/73"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute resolution — costs and enforcement",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:16.013Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-405"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0022",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "defending-and-default-judgment"
+      ],
+      "stem": "Your firm acts for a company served with a claim form and particulars of claim issued in the County Court for a debt of 22,000 pounds. The client wishes to defend the claim but, because key invoices are held by a former bookkeeper abroad, needs more time to prepare. What is the effect of failing to file an acknowledgment of service or a defence within the time allowed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nothing happens until the court lists a case management conference."
+        },
+        {
+          "key": "B",
+          "text": "The claim is automatically struck out and the client must start again."
+        },
+        {
+          "key": "C",
+          "text": "The claimant may obtain judgment in default, but the defendant may apply to set it aside or vary it under CPR Part 13."
+        },
+        {
+          "key": "D",
+          "text": "The claimant must apply to the court for summary judgment before any default judgment can be entered."
+        },
+        {
+          "key": "E",
+          "text": "The defendant's solicitor is personally liable for the full amount of the claim."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Under CPR Part 12, where a defendant fails to file an acknowledgment of service or a defence within the period allowed, the claimant may obtain default judgment without a hearing. Rule 12.3 sets out when default judgment may be entered. Part 13 then allows the defendant to apply to set aside or vary a default judgment, and the court's discretion is informed by whether the defendant has a real prospect of successfully defending the claim and whether the application was made promptly. Filing an acknowledgment of service within fourteen days of service of the particulars extends the time for the defence to twenty-eight days. Here the proper advice is to acknowledge service promptly and use the extended time to obtain the invoices. Option A is wrong because judgment may be entered without any hearing. Option B misdescribes default judgment as strike out, and option D wrongly requires a summary judgment application first.",
+      "whyWrong": {
+        "A": "Default judgment under CPR Part 12 is obtained administratively without a case management conference.",
+        "B": "The claim is not struck out; default judgment is entered in favour of the claimant if the defendant does not respond.",
+        "D": "Default judgment is a separate procedure from summary judgment and does not require a Part 24 application.",
+        "E": "The solicitor is not personally liable for the client's debt merely because a procedural step is missed."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "CPR Part 12 (default judgment) and CPR Part 13 (setting aside)",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part12"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute resolution — defending and default judgment",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:16.033Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-406"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0024",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "arbitration"
+      ],
+      "stem": "Two construction companies signed a contract containing an arbitration clause under which any dispute is to be referred to arbitration. One company now issues a court claim against the other in respect of that dispute. The defendant applies to stay the proceedings. What must the court do, applying section 9 of the Arbitration Act 1996?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Refuse the stay and hear the dispute itself, because court proceedings are always the default forum."
+        },
+        {
+          "key": "B",
+          "text": "Grant the stay, because it must do so unless satisfied that the arbitration agreement is null and void, inoperative or incapable of being performed."
+        },
+        {
+          "key": "C",
+          "text": "Stay the proceedings only if the parties first attempt mediation."
+        },
+        {
+          "key": "D",
+          "text": "Transfer the claim to the court's arbitration list, because arbitration clauses transfer jurisdiction to the court."
+        },
+        {
+          "key": "E",
+          "text": "Grant the stay only if a majority of the parties request it in writing."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 9(1) of the Arbitration Act 1996 allows a party against whom legal proceedings are brought in respect of a matter which under an arbitration agreement is to be referred to arbitration to apply to the court in which the proceedings have been brought for a stay. Section 9(4) provides that on such an application the court shall grant a stay unless satisfied that the arbitration agreement is null and void, inoperative or incapable of being performed. The clause here is valid and covers the dispute, so the court has no discretion to refuse the stay and must order it. Option A reverses the statutory policy of party autonomy. Option C adds a mediation precondition not found in section 9. Option D misdescribes a stay as a transfer, and option E invents a majority requirement, when an application by one party against whom proceedings are brought suffices.",
+      "whyWrong": {
+        "A": "Section 9(4) makes the stay mandatory unless the arbitration agreement is null and void, inoperative or incapable of being performed.",
+        "C": "Section 9 contains no mediation precondition; the court must stay once the statutory conditions are satisfied.",
+        "D": "A stay suspends the court proceedings so that the dispute is arbitrated; it does not transfer a claim to a court list.",
+        "E": "Any party against whom proceedings are brought may apply; no majority in writing is required."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Arbitration Act 1996, s 9",
+          "url": "https://www.legislation.gov.uk/ukpga/1996/23/section/9"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute resolution — arbitration",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:16.052Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-406"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0025",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "litigation-ethics"
+      ],
+      "stem": "In the course of a commercial dispute, the other side's solicitors send your client's solicitor a without prejudice offer to settle. Before the offer is accepted, the client instructs the solicitor to place it before the trial judge as evidence that the other party thought its own case weak. The offer was genuinely made in an attempt to settle. What is the solicitor's proper response?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Provide the offer to the judge, because the client's instructions are paramount in all litigation decisions."
+        },
+        {
+          "key": "B",
+          "text": "Disclose the offer only if the other party also agrees to disclose its own internal emails."
+        },
+        {
+          "key": "C",
+          "text": "Disclose the offer to the judge but not to the other side, to gain a tactical advantage."
+        },
+        {
+          "key": "D",
+          "text": "Refuse to put the offer before the court, because without prejudice settlement communications are privileged and inadmissible, and explain this to the client."
+        },
+        {
+          "key": "E",
+          "text": "Decline to disclose the offer only if the client pays an additional fee for the advice."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Communications made in a genuine attempt to settle a dispute are protected by without prejudice privilege and are generally inadmissible in the proceedings, a principle established through the case law such as Rush & Tompkins Ltd v Greater London Council and codified in judicial practice. The privilege belongs to both parties and cannot be unilaterally waived. The solicitor must therefore decline to place the offer before the judge, explain the position to the client, and continue to protect the client's interests within the rules. Placing privileged material before the court would be improper and could expose the solicitor to regulatory action. Option A wrongly treats instructions as overriding the privilege. Option B imposes a baseless condition of reciprocity, option C proposes a one-sided disclosure that is itself unfair, and option E makes proper advice conditional on extra payment.",
+      "whyWrong": {
+        "A": "A solicitor must not act on instructions that require a breach of privilege or improper conduct; instructions are not paramount where they conflict with the law.",
+        "B": "Without prejudice privilege does not depend on the other party agreeing to reciprocal disclosure of unrelated material.",
+        "C": "Withholding the offer from the other side while showing the judge is an unfair tactical breach and also puts privileged material before the court.",
+        "E": "Proper ethical advice cannot be made conditional on the payment of an additional fee."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, para 1.4 (not misleading the court) and para 2.4 (only properly arguable assertions), and the without prejudice rule",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        },
+        {
+          "type": "case",
+          "cite": "Rush & Tompkins Ltd v Greater London Council [1989] AC 1280",
+          "url": "https://www.bailii.org/uk/cases/UKHL/1988/7.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute resolution — litigation ethics",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:16.076Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-406"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-legal-services-0001",
       "revision": 3,
       "flk": "FLK1",
@@ -4122,6 +5371,141 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-12T05:26:00.300Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-services-0016",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-services",
+      "topics": [
+        "regulation-and-ombudsman"
+      ],
+      "stem": "A client is dissatisfied with the service she received from her solicitor on a probate matter. She believes the bill was excessive and that the firm failed to keep her informed. She has exhausted the firm's complaints procedure. Which statement best describes the role of the Legal Ombudsman and the Solicitors Regulation Authority?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Legal Ombudsman can discipline the solicitor and strike her off the roll."
+        },
+        {
+          "key": "B",
+          "text": "The client must go to the SRA first in all cases."
+        },
+        {
+          "key": "C",
+          "text": "The Legal Ombudsman can decide questions of professional misconduct only."
+        },
+        {
+          "key": "D",
+          "text": "The Legal Ombudsman has no power to reduce or refund fees."
+        },
+        {
+          "key": "E",
+          "text": "The Legal Ombudsman considers complaints about the service provided by lawyers and can order remedies such as an apology, a fee reduction or compensation, while the SRA regulates professional conduct and standards."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "The Legal Ombudsman is established under the Legal Services Act 2007 to resolve complaints about the service provided by lawyers. Its jurisdiction covers poor service, failures to keep clients informed, excessive costs and similar matters, and it can make a range of remedies, including an apology, a fee reduction or refund, and compensation (up to its scheme limit), as set out in the Legal Ombudsman Scheme Rules. The Solicitors Regulation Authority, by contrast, regulates professional conduct and standards and may take disciplinary action. The two bodies have distinct functions. Complaint to the Legal Ombudsman ordinarily follows the firm's own complaints procedure, and it is not necessary to go to the SRA first for a service complaint. Options A, C and D confuse the roles; option B reverses the correct route for a service complaint.",
+      "whyWrong": {
+        "A": "The Legal Ombudsman does not discipline or strike off solicitors; that is the SRA's function.",
+        "B": "A service complaint ordinarily goes to the Legal Ombudsman after the firm's procedure, not to the SRA first.",
+        "C": "The Legal Ombudsman deals with service complaints, not primarily professional misconduct.",
+        "D": "The Legal Ombudsman can order a fee reduction or refund as a remedy."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Legal Services Act 2007, Part 6 (the Legal Ombudsman)",
+          "url": "https://www.legislation.gov.uk/ukpga/2007/29/part/6"
+        },
+        {
+          "type": "guidance",
+          "cite": "Legal Ombudsman Scheme Rules",
+          "url": "https://www.legalombudsman.org.uk/information-centre/scheme-rules/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Legal Services — regulation and the Legal Ombudsman",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:16.100Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-406"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-services-0017",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-services",
+      "topics": [
+        "code-of-conduct-solicitors"
+      ],
+      "stem": "A solicitor is offered a gift of GBP 5,000 by a wealthy client 'for all her hard work' on a completed transaction. The firm's policy prohibits accepting gifts above a modest value without approval. Which statement best describes the solicitor's duty regarding gifts under the SRA Code of Conduct?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The solicitor may accept the gift because a grateful client may give whatever she wishes."
+        },
+        {
+          "key": "B",
+          "text": "The solicitor must accept the gift to avoid offending the client."
+        },
+        {
+          "key": "C",
+          "text": "The solicitor may keep the gift only if she does not tell the firm."
+        },
+        {
+          "key": "D",
+          "text": "The solicitor should decline or seek her firm's approval, because accepting substantial gifts can create a conflict of interest or the appearance of impropriety and must be handled transparently."
+        },
+        {
+          "key": "E",
+          "text": "There is no rule concerning gifts in the SRA Code of Conduct."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Chapter 6 of the SRA Code of Conduct for Solicitors, RELs and RFLs requires a solicitor not to act where there is a conflict of interest or a significant risk of one, and Principle 2 requires a solicitor to act with integrity and Principle 7 to act in the client's best interests. Accepting a substantial personal gift from a client can create a conflict, or the appearance of one, and may undermine independence, particularly if the client may instruct the solicitor again or if the gift is connected to a transaction. The proper course is to decline a large gift or to disclose it and obtain the firm's approval, consistent with firm policy. A solicitor should not accept substantial gifts and should not conceal them. Option A is wrong because a grateful client's wish does not remove the conflict concerns; option B is wrong because she need not accept; option C is wrong because concealing the gift breaches transparency; option E is wrong because the conflict and integrity provisions govern gifts.",
+      "whyWrong": {
+        "A": "A grateful client's wish does not remove the conflict and integrity concerns raised by a substantial gift.",
+        "B": "The solicitor is not obliged to accept a gift to avoid causing offence.",
+        "C": "Concealing the gift from the firm breaches the duty of transparency and the firm's policy.",
+        "E": "The Code's conflict-of-interest and integrity provisions govern gifts even without a specific gift rule."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, Chapter 6 (conflicts of interest) and SRA Principles 2 (integrity) and 7 (best interests)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Legal Services — SRA Code of Conduct",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T10:47:16.123Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-406"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T10:44:39.458Z",
         "disputesResolved": 0
       }
     },

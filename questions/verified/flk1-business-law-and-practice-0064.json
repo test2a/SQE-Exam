@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0064",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "company-finance-and-charges"
+  ],
+  "stem": "Orwell Hall plc is a public company. Its controlling shareholder, Margaret, has agreed to sell her 70 per cent stake to a private equity buyer for 12 million pounds. The buyer's bank will lend 9 million pounds but requires security, and Orwell Hall plc proposes to lend the buyer 2 million pounds towards the purchase price, secured by a charge over the shares being bought, and to guarantee the balance of the bank loan. The board asks whether the company may give that support. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The company may give the support because the board considers it to be in the company's interests."
+    },
+    {
+      "key": "B",
+      "text": "The company must not give the loan or guarantee, because they would be financial assistance for the acquisition of its shares, and the company and every officer in default commit a criminal offence."
+    },
+    {
+      "key": "C",
+      "text": "The company may give the support if the shareholders pass a special resolution approving it, because member approval cures the prohibition."
+    },
+    {
+      "key": "D",
+      "text": "The support is lawful because the prohibition on financial assistance applies only to private companies."
+    },
+    {
+      "key": "E",
+      "text": "The support is lawful because the loan is secured and the company will receive interest, so its net assets are not reduced."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 678(1) of the Companies Act 2006 makes it unlawful for a public company to give financial assistance, directly or indirectly, for the purpose of the acquisition of its shares before or at the same time as the acquisition. Financial assistance includes a loan, guarantee, security or indemnity (s 677(1)(b) and (c)). Orwell Hall plc is a public company, and the proposed 2 million pounds loan and guarantee are intended to help the buyer pay Margaret for her shares, so they fall within s 678(1). The s 678(2) exception applies where the company's principal purpose is not the acquisition, or the assistance is merely incidental to a larger purpose, and the assistance is given in good faith in the company's interests; here the acquisition is the purpose. The s 682 exceptions do not apply: they cover limited transactions such as money-lending in the ordinary course of business and employees' share schemes, not a loan to a third-party buyer. Under s 680 the company and every officer in default commit a criminal offence. Options A, C, D and E are wrong: board approval or company benefit cannot cure the prohibition, member approval is not a whitewash, the prohibition applies to public companies, and security or net-asset protection does not bring the loan within s 682.",
+  "whyWrong": {
+    "A": "The directors' approval and any benefit to the company do not satisfy s 678; the principal purpose here is to fund the buyer's acquisition, so the s 678(2) exception is not met.",
+    "C": "There is no member-approved whitewash for public companies under the Companies Act 2006; a special resolution cannot authorise prohibited financial assistance.",
+    "D": "The position is the reverse: s 678 applies to public companies, and s 679 to public subsidiaries, while private companies are outside this prohibition.",
+    "E": "Security and interest do not make the assistance lawful; the s 682 exceptions are limited to specified transactions, which do not include a loan or guarantee to a third-party buyer of the company's shares."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 677",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/677"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 678",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/678"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 680",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/680"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 682",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/682"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business law and practice - company finance: share capital, loan capital and registration of charges",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z",
+  "verifiedAt": "2026-12-16T10:47:15.729Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-513",
+      "agent:bharatcode/glm-5.3-flash:verifier-import"
+    ],
+    "lawCheckedAt": "2026-12-16T10:44:39.458Z",
+    "disputesResolved": 0
+  }
+}
