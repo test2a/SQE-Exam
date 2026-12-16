@@ -1,7 +1,7 @@
 {
-  "bankVersion": "d23a495d9c80",
-  "generatedAt": "2026-12-15T04:53:22.625Z",
-  "lastVerifiedAt": "2026-12-15T04:53:22.626Z",
+  "bankVersion": "b1f9dfd493c3",
+  "generatedAt": "2026-12-16T09:39:09.919Z",
+  "lastVerifiedAt": "2026-12-16T09:39:09.919Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -1031,6 +1031,421 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0031",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "company-names-and-disclosure"
+      ],
+      "stem": "Sunrise Kitchens Ltd has traded under that name for several years. A new company is now incorporated at Companies House under the name Sunrise Kitchen Ltd. The directors of Sunrise Kitchens Ltd complain that the new name is confusingly close to their own. Which action is available to them under the Companies Act 2006?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They may apply to the Secretary of State, who may direct the new company to change its name if it is the same as or too like their registered name."
+        },
+        {
+          "key": "B",
+          "text": "They may apply to the High Court for an order that automatically voids the new company's incorporation."
+        },
+        {
+          "key": "C",
+          "text": "They may take no action, because once a name has been registered by Companies House it cannot be challenged."
+        },
+        {
+          "key": "D",
+          "text": "They may require Companies House to strike the new company off the register within seven days of a complaint."
+        },
+        {
+          "key": "E",
+          "text": "They may only sue the new company for trade mark infringement if the name is identical, never if merely similar."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 67(1) of the Companies Act 2006 empowers the Secretary of State to direct a company to change its name if it has been registered in a name that is the same as, or in the Secretary of State's opinion too like, a name in which another company is registered. Since Sunrise Kitchen Ltd is confusingly close to Sunrise Kitchens Ltd, the established company may draw the matter to the attention of the Secretary of State, who has a discretion to direct a change. The registrar also has powers under the Act to direct a change where registration was obtained improperly. Option B is wrong because incorporation is not a nullity that the court voids merely for a close name; the remedy is a name-change direction, not annulment. Option C ignores this statutory machinery, and option D invents a seven-day compulsory strike-off. Option E confines the remedy to identical names, which misstates both company name and passing off principles.",
+      "whyWrong": {
+        "B": "The court does not void incorporation for a similar name; the statutory route is a Secretary of State direction to change the name under s 67.",
+        "C": "Section 67 expressly allows a registered name that is too like another to be challenged and changed.",
+        "D": "Companies House has no power to strike a company off on seven days' notice merely because a name is objected to.",
+        "E": "Similarity can support a complaint about company names and passing off; identity is not required."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 67",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/67"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 53",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/53"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business law and practice — company names and disclosure",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.689Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-401",
+          "agent:bharatcode/glm-5.3-flash:verifier-301"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:36:37.585Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0038",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "llp-law"
+      ],
+      "stem": "A design LLP incorporated two years ago has three members. One member, a software developer, has never taken part in the management of the business and gives no personal guarantee to the firm's suppliers. When the LLP later becomes insolvent a supplier of office equipment argues that this member should personally pay part of the unpaid debt because every partner in a partnership is fully liable. How should the member's personal liability for the LLP's debts be described?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The member must pay the debt in full because each member of an LLP is jointly and severally liable for its trading debts."
+        },
+        {
+          "key": "B",
+          "text": "The member must pay the debt because all members of an LLP are treated as partners under the Partnership Act 1890."
+        },
+        {
+          "key": "C",
+          "text": "The member has no personal liability for the LLP's debts beyond any capital she agreed to contribute, and the LLP is a body corporate with legal personality separate from its members."
+        },
+        {
+          "key": "D",
+          "text": "The member must pay the debt only if she personally signed the order for the equipment."
+        },
+        {
+          "key": "E",
+          "text": "The member's liability is limited to a fixed statutory maximum of ten thousand pounds for every LLP debt."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 1(2) of the Limited Liability Partnerships Act 2000 provides that an LLP is a body corporate with legal personality separate from that of its members. Section 1(5) goes on to state that, except as otherwise provided, the law relating to partnerships does not apply to an LLP. The members' liability is therefore not the joint and several liability of partnership; under section 1(4) a member is liable only to contribute to the LLP's assets to the extent provided on a winding up, which in practice is limited to any capital they have agreed to contribute. The member who was passive and signed nothing still incurs no personal responsibility for the LLP's trading debt. Option A is wrong because joint and several liability is the rule for ordinary partnership; s 1(5) LLP Act 2000 excludes partnership law from LLPs. Option B is wrong because section 1(5) of the LLP Act 2000 expressly provides that partnership law, including the Partnership Act 1890, does not apply to an LLP. Option D is wrong because the LLP as a separate legal person contracted with the supplier, so the member's signature on the order is irrelevant to personal liability. Option E is wrong because no such fixed statutory cap exists; member liability arises only from the undertaking to contribute to the LLP's assets, as s 1(4) provides.",
+      "whyWrong": {
+        "A": "Joint and several liability is the rule for ordinary partnership; s 1(5) LLP Act 2000 excludes partnership law from LLPs.",
+        "B": "Section 1(5) of the LLP Act 2000 expressly provides that partnership law, including the Partnership Act 1890, does not apply to an LLP.",
+        "D": "The LLP as a separate legal person contracted with the supplier, so the member's signature on the order is irrelevant to personal liability.",
+        "E": "No such fixed statutory cap exists; member liability arises only from the undertaking to contribute to the LLP's assets, as s 1(4) provides."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Limited Liability Partnerships Act 2000, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business law and practice — LLP law",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.745Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-411",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-401"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:56:13.689Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0039",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "llp-law"
+      ],
+      "stem": "A newly incorporated LLP has not made any agreement between its members about how internal decisions are taken. Two of the three members want to admit a fourth member, but the third member objects. Under the default provisions that apply where the members have made no agreement, how may the decision to admit the new member be taken?",
+      "options": [
+        {
+          "key": "A",
+          "text": "By a simple majority of the members voting, so the two in favour may admit the new member."
+        },
+        {
+          "key": "B",
+          "text": "By the designated member alone, who may admit members in a matter of routine administration."
+        },
+        {
+          "key": "C",
+          "text": "By a majority of at least seventy-five per cent of the members, treating the matter as a special resolution."
+        },
+        {
+          "key": "D",
+          "text": "By the unanimous agreement of the existing members, because no member may be admitted without the consent of every member."
+        },
+        {
+          "key": "E",
+          "text": "By an ordinary resolution at a general meeting convened with fourteen days' notice to all members."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "The default provisions for LLPs are in the Limited Liability Partnerships Regulations 2001, SI 2001/1090. Regulation 7(5) provides that no person may be introduced as a member, or voluntarily assign an interest in a limited liability partnership, without the consent of all existing members. Regulation 7(6) provides that differences on ordinary matters connected with the business may be decided by a majority of the members, but that no change may be made in the nature of the business without the consent of all the members. The admission of a new member therefore falls within reg 7(5), the unanimity rule, and not the general majority rule. Because the LLP has no members' agreement displacing the default rules, all three existing members must consent, so the objection of the third member blocks the admission. Option A states the general majority rule but overlooks the unanimity requirement for admitting members in reg 7(5). Options B, C and E invent decision procedures, including a designated-member power, a seventy-five per cent threshold and a general-meeting notice requirement, that do not apply to an LLP's internal admission decision.",
+      "whyWrong": {
+        "A": "The general majority rule is expressly subject to the requirement that no person be introduced as a member without the consent of all existing members.",
+        "B": "The designated member has administrative functions such as filings, not a power to admit members against the wishes of the others.",
+        "C": "There is no seventy-five per cent special-resolution threshold for admitting members under the default LLP provisions.",
+        "E": "General meeting procedure with fourteen days' notice belongs to company law and does not govern LLP admission under the default rules."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "Limited Liability Partnerships Regulations 2001, SI 2001/1090, reg 7(5) and (6) (default provisions: admission of members and majority voting)",
+          "url": "https://www.legislation.gov.uk/uksi/2001/1090/regulation/7"
+        },
+        {
+          "type": "statute",
+          "cite": "Partnership Act 1890, s 24(7) (no new partner without consent of all existing partners, the analogue for general partnerships)",
+          "url": "https://www.legislation.gov.uk/ukpga/1890/39/section/24"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business law and practice — LLP law",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.758Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-411",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-401"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:56:13.928Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0040",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "business-taxation-cgt-vat-and-paye"
+      ],
+      "stem": "A client has traded as a sole trader since 2016 and now wishes to incorporate her business. In 2026/27 she will transfer the trade to a new company in exchange for shares in that company. She then gives her entire holding of those shares to her adult daughter for no payment. She realises no cash proceeds. What is the consequence for the client's liability to capital gains tax in 2026/27 on the gift of the shares?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No gain arises because she received no consideration in money for the shares."
+        },
+        {
+          "key": "B",
+          "text": "The transfer is a disposal for capital gains tax at market value, and hold-over relief under section 165 of the Taxation of Chargeable Gains Act 1992 may be claimed, so that no immediate gain arises for the client in 2026/27."
+        },
+        {
+          "key": "C",
+          "text": "A gain arises only if the company pays her a dividend within the same tax year."
+        },
+        {
+          "key": "D",
+          "text": "The transfer is wholly exempt because gifts between family members are outside capital gains tax."
+        },
+        {
+          "key": "E",
+          "text": "The gain is automatically deferred without any claim, because incorporation relief always applies when a business is transferred to a company."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "A gift is a disposal for capital gains tax, and section 17 of the Taxation of Chargeable Gains Act 1992 requires the disposal to be treated as made at market value even though the donor receives nothing. So the client makes a chargeable gain on the value of the shares in 2026/27. However, a gift of unquoted shares in a trading company qualifies for hold-over relief under section 165 of the same Act, which allows the gain to be held over if a joint claim is made by donor and donee, so that no immediate gain is charged to the client. Option A is wrong because section 17 TCGA 1992 treats a gift as a disposal at market value regardless of whether money consideration is received. Option C is wrong because dividends are income; the capital gains charge arises on the disposal of the shares, not on a later dividend. Option D is wrong because gifts to family members are not exempt disposals; market value consideration is imputed. Option E is wrong because incorporation relief under section 162 applies where the business is transferred to a company in exchange for shares issued to the transferor, and it does not cover the later gift of those shares to a third party.",
+      "whyWrong": {
+        "A": "Section 17 TCGA 1992 treats a gift as a disposal at market value regardless of whether money consideration is received.",
+        "C": "Dividends are income; the capital gains charge arises on the disposal of the shares, not on a later dividend.",
+        "D": "Gifts to family members are not exempt disposals; market value consideration is imputed.",
+        "E": "Incorporation relief requires a claim and applies where the whole business is transferred with shares issued to the transferor, not to a third party."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Taxation of Chargeable Gains Act 1992, s 165",
+          "url": "https://www.legislation.gov.uk/ukpga/1992/12/section/165"
+        },
+        {
+          "type": "statute",
+          "cite": "Taxation of Chargeable Gains Act 1992, s 17",
+          "url": "https://www.legislation.gov.uk/ukpga/1992/12/section/17"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business law and practice — business taxation (CGT, VAT and PAYE)",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.774Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-411",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-401"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:56:14.198Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0042",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "business-ethics-and-aml"
+      ],
+      "stem": "A solicitor acts for a company on the sale of a commercial property. The buyer proposes to pay a substantial deposit from a third party's offshore account in a jurisdiction unconnected with the transaction, and the buyer's director cannot explain the source of the funds. What must the solicitor do under the money laundering regime?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Apply enhanced customer due diligence and, if suspicion remains that the funds are criminal property, make a suspicious activity report to the National Crime Agency and seek consent before proceeding."
+        },
+        {
+          "key": "B",
+          "text": "Complete the transaction promptly to avoid delaying the client's sale, provided the money reaches the client account."
+        },
+        {
+          "key": "C",
+          "text": "Report the buyer to the estate agent handling the sale and take no further steps, since the solicitor is not in the regulated sector."
+        },
+        {
+          "key": "D",
+          "text": "Return the funds to the buyer's director without recording the matter, as this avoids any obligation to report."
+        },
+        {
+          "key": "E",
+          "text": "Proceed if the buyer signs a written statement that the funds are legitimate, because such a statement discharges the solicitor's duties."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Solicitors are in the regulated sector under Part 7 of the Proceeds of Crime Act 2002. Regulation 33 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 requires enhanced customer due diligence where there is a higher risk, including unusual transactions and payments from unconnected third parties. Section 330 of the Proceeds of Crime Act 2002 imposes an obligation on a person in the regulated sector to disclose knowledge or suspicion of money laundering to the National Crime Agency as soon as practicable. Where the solicitor wishes to continue acting, consent should be sought so that the transaction is not completed while the suspicion persists. Option B is wrong because speed cannot override the duty to conduct enhanced due diligence and to disclose suspicion under POCA 2002 s 330. Option C is wrong because solicitors are within the regulated sector; reporting is to the National Crime Agency, not to the estate agent. Option D is wrong because quietly returning funds may itself amount to an offence of tipping off or permit laundering to continue, and the suspicion must be reported. Option E is wrong because a client's written assurance does not discharge statutory duties; source of funds must be verified independently.",
+      "whyWrong": {
+        "B": "Speed cannot override the duty to conduct enhanced due diligence and to disclose suspicion under POCA 2002 s 330.",
+        "C": "Solicitors are within the regulated sector; reporting is to the National Crime Agency, not to the estate agent.",
+        "D": "Quietly returning funds may itself amount to an offence of tipping off or permit laundering to continue, and the suspicion must be reported.",
+        "E": "A client's written assurance does not discharge statutory duties; source of funds must be verified independently."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Proceeds of Crime Act 2002, s 330",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/330"
+        },
+        {
+          "type": "regulation",
+          "cite": "Money Laundering Regulations 2017, SI 2017/692, reg 33",
+          "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/33"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business law and practice — business ethics and anti-money laundering",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.792Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-402",
+          "agent:bharatcode/glm-5.3-flash:verifier-412"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:59:22.805Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-business-law-and-practice-0051",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "business-law-and-practice",
+      "topics": [
+        "company-formation-and-constitution"
+      ],
+      "stem": "Two individuals wish to start a software business. They sign a memorandum of association and deliver an application for registration to Companies House with bespoke articles. The bespoke articles adopt the model articles except where they are inconsistent, and contain a clause on how directors are appointed that conflicts with the model articles. A dispute arises about which provision governs the appointment of directors. Which statement best describes the effect of the company's constitution?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The bespoke articles govern, and to the extent they conflict the model articles are displaced, because the constitution operates as a contract binding the company and its members."
+        },
+        {
+          "key": "B",
+          "text": "The model articles always prevail, because they are prescribed by statute and cannot be displaced by bespoke provisions."
+        },
+        {
+          "key": "C",
+          "text": "Neither provision governs, because the conflicting articles make the constitution void and the company cannot be registered."
+        },
+        {
+          "key": "D",
+          "text": "The bespoke articles bind only the directors personally and have no effect on the company or its members."
+        },
+        {
+          "key": "E",
+          "text": "The bespoke articles govern only if they are separately registered at Companies House as a special resolution."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "A company's constitution comprises its articles and any applicable resolutions and agreements (Companies Act 2006, s 17). Section 33(1) provides that the provisions of a company's constitution bind the company and its members to the same extent as if there were covenants on the part of the company and of each member to observe them. Where bespoke articles are adopted and the model articles are incorporated only to the extent that they are not modified or excluded, the bespoke provision prevails over a conflicting model provision. Here the bespoke articles expressly state that the model articles apply except where inconsistent, so the bespoke appointment clause governs. Registration with a memorandum under ss 7 and 8 forms the company, and s 33 gives the constitution contractual force. Options B, C, D and E are each wrong: the model articles are defaults, a conflict does not void the constitution, the articles bind the company and members not only the directors, and no separate registration as a special resolution is required.",
+      "whyWrong": {
+        "B": "The model articles are default provisions that apply only so far as they are not modified or excluded by bespoke articles; they are not a mandatory statutory code.",
+        "C": "A conflict between adopted articles does not render the constitution void, and the company is validly formed under sections 7 and 8; the bespoke provision simply prevails.",
+        "D": "Section 33(1) makes the constitution bind the company and its members, not merely the directors personally, so the articles have full constitutional effect.",
+        "E": "The articles take effect as part of the constitution on adoption; there is no separate requirement to register them as a special resolution for them to bind the company and members."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, ss 17 and 33",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/33"
+        },
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, ss 7 and 8",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/8"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Business Law and Practice — company formation and constitution",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.810Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-402",
+          "agent:bharatcode/glm-5.3-flash:verifier-412"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:59:23.004Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-constitutional-and-administrative-law-and-eu-law-0001",
       "revision": 3,
       "flk": "FLK1",
@@ -1260,6 +1675,400 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-11T10:48:48.057Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0010",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "constitutional-and-administrative-law-and-eu-law",
+      "topics": [
+        "prerogative-and-conventions"
+      ],
+      "stem": "Following a political controversy, a minister is asked whether a prerogative power, rather than a statutory power, should be used to take a particular action affecting individual rights. What is the principle governing the use of prerogative powers where a statute has also made provision?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Where a statute regulates a matter, the prerogative power is suspended or curtailed to the extent that it is inconsistent with the statute."
+        },
+        {
+          "key": "B",
+          "text": "The prerogative may always be used in preference to a statute at the minister's choice."
+        },
+        {
+          "key": "C",
+          "text": "The prerogative is the same as a statutory power and can be exercised interchangeably."
+        },
+        {
+          "key": "D",
+          "text": "The prerogative may be used only if the monarch personally consents."
+        },
+        {
+          "key": "E",
+          "text": "The prerogative has been abolished entirely and no prerogative powers remain."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The leading authority is Attorney General v De Keyser's Royal Hotel Ltd, where the House of Lords held that where a statute encompasses the same subject matter as a prerogative power, the prerogative is superseded to the extent of the inconsistency, since Parliament's will expressed in statute prevails. The prerogative is not abolished but is displaced so far as the statutory scheme covers the field. This principle protects the rule of law and parliamentary sovereignty, ensuring that ministers cannot bypass statutory safeguards by resorting to the prerogative. Option B is wrong because the minister cannot prefer the prerogative where a statute regulates the same matter; statutory will prevails. Option C is wrong because the prerogative and statutory powers are distinct sources of authority and cannot be used interchangeably. Option D is wrong because prerogative powers are generally exercised by ministers on the monarch's behalf, not with personal consent on each occasion. Option E is wrong because prerogative powers still exist in areas not covered by statute; they are displaced only to the extent of inconsistency.",
+      "whyWrong": {
+        "B": "The minister cannot prefer the prerogative where a statute regulates the same matter; statutory will prevails.",
+        "C": "The prerogative and statutory powers are distinct sources of authority and cannot be used interchangeably.",
+        "D": "Prerogative powers are generally exercised by ministers on the monarch's behalf, not with personal consent on each occasion.",
+        "E": "Prerogative powers still exist in areas not covered by statute; they are displaced only to the extent of inconsistency."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Attorney General v De Keyser's Royal Hotel Ltd [1920] AC 508",
+          "url": "https://www.bailii.org/uk/cases/UKHL/1920/1.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Constitutional and administrative law — prerogative and conventions",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.823Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-402",
+          "agent:bharatcode/glm-5.3-flash:verifier-412"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:59:23.222Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0011",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "constitutional-and-administrative-law-and-eu-law",
+      "topics": [
+        "retained-eu-law"
+      ],
+      "stem": "A client asks whether EU law still has effect in England and Wales after the UK's withdrawal from the European Union. Which statement best summarises the position on retained EU law following the European Union (Withdrawal) Act 2018 and later reforms?",
+      "options": [
+        {
+          "key": "A",
+          "text": "All EU law ceased to have effect immediately on exit day."
+        },
+        {
+          "key": "B",
+          "text": "EU law continues to apply with the same supremacy as before withdrawal, including the Charter of Fundamental Rights."
+        },
+        {
+          "key": "C",
+          "text": "EU-derived law that was preserved as retained EU law continues to have effect as part of domestic law, subject to changes made by later legislation such as the Retained EU Law (Revocation and Reform) Act 2023."
+        },
+        {
+          "key": "D",
+          "text": "Retained EU law applies only in Scotland and Northern Ireland."
+        },
+        {
+          "key": "E",
+          "text": "The Charter of Fundamental Rights of the EU remains directly applicable in the UK courts."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "The European Union (Withdrawal) Act 2018 preserved a body of existing EU-derived domestic legislation and directly applicable EU law as retained EU law, so that it continues to form part of UK law after exit day. The Retained EU Law (Revocation and Reform) Act 2023 subsequently reformed the status of retained EU law, enabling modification, repeal and the assimilation of relevant rules into domestic law. The principle of EU supremacy no longer applies, and the Charter of Fundamental Rights of the EU was not retained. Option A is wrong because exit did not abolish all EU-derived law; a large body of it was preserved as retained EU law. Option B is wrong because eU supremacy has ended and the Charter of Fundamental Rights was not retained. Option D is wrong because retained EU law is part of the law of England and Wales, not confined to Scotland and Northern Ireland. Option E is wrong because the Charter of Fundamental Rights was expressly excluded from retention under the 2018 Act.",
+      "whyWrong": {
+        "A": "Exit did not abolish all EU-derived law; a large body of it was preserved as retained EU law.",
+        "B": "EU supremacy has ended and the Charter of Fundamental Rights was not retained.",
+        "D": "Retained EU law is part of the law of England and Wales, not confined to Scotland and Northern Ireland.",
+        "E": "The Charter of Fundamental Rights was expressly excluded from retention under the 2018 Act."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "European Union (Withdrawal) Act 2018, s 2 (saving for EU-derived domestic legislation)",
+          "url": "https://www.legislation.gov.uk/ukpga/2018/16/section/2"
+        },
+        {
+          "type": "statute",
+          "cite": "Retained EU Law (Revocation and Reform) Act 2023, s 4",
+          "url": "https://www.legislation.gov.uk/ukpga/2023/28/section/4"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Constitutional and administrative law — retained EU law",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.838Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-402",
+          "agent:bharatcode/glm-5.3-flash:verifier-412"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:59:23.431Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0013",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "constitutional-and-administrative-law-and-eu-law",
+      "topics": [
+        "eu-law-principles"
+      ],
+      "stem": "Before the UK's withdrawal, the principle of direct effect allowed individuals to rely on certain provisions of EU law in national courts. Which statement best captures the classical requirements for direct effect of a Treaty provision?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Any Treaty provision has direct effect regardless of its wording."
+        },
+        {
+          "key": "B",
+          "text": "A Treaty provision has direct effect if it is sufficiently clear and precise, unconditional, and leaves no significant discretion to member states or EU institutions."
+        },
+        {
+          "key": "C",
+          "text": "Direct effect applies only to directives, never to Treaty articles."
+        },
+        {
+          "key": "D",
+          "text": "Direct effect requires the national court to obtain a reference to the European Court of Justice in every case."
+        },
+        {
+          "key": "E",
+          "text": "Direct effect applies only where a member state has expressly agreed to be bound."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "The principle of direct effect was established in Van Gend en Loos, where the Court held that a Treaty provision may be relied on by individuals before national courts where it is clear and precise, unconditional, and leaves no room for discretion in implementation. Once those conditions are satisfied, the provision becomes part of the legal order and can be invoked directly. This doctrine was central to the development of EU law and, before withdrawal, applied in the UK courts through the European Communities Act 1972. Option A is too broad, because not every provision meets the criteria. Option C is wrong because Treaty articles can have direct effect; directives are a separate instrument with their own rules. Option D wrongly makes a reference mandatory, and option E invents a consent requirement, since direct effect arises from the nature of the provision, not from member state agreement in each case.",
+      "whyWrong": {
+        "A": "Not every Treaty provision qualifies; the Van Gend en Loos criteria must be met.",
+        "C": "Treaty articles can have direct effect, and the criteria for directives differ but directives may also be relied on in certain circumstances.",
+        "D": "A reference to the ECJ is not required in every case; the national court applies the criteria itself.",
+        "E": "Direct effect is a matter of the provision's legal character, not of express agreement by the member state."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "NV Algemene Transport- en Expeditie Onderneming van Gend en Loos v Nederlandse Administratie der Belastingen (Case 26/62)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61962CJ0026"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Constitutional and administrative law — EU law principles",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.850Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-402",
+          "agent:bharatcode/glm-5.3-flash:verifier-412"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:59:23.774Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0014",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "constitutional-and-administrative-law-and-eu-law",
+      "topics": [
+        "eu-law-principles"
+      ],
+      "stem": "A client asks about the principle that a member state which fails to implement a directive may be liable to individuals who suffer loss as a result. Which statement best describes this principle?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A member state may be liable in damages where it fails to implement a directive and the resulting breach is sufficiently serious, the directive confers rights on individuals, and there is a causal link between the breach and the loss."
+        },
+        {
+          "key": "B",
+          "text": "State liability arises only where the directive has been expressly incorporated into national law."
+        },
+        {
+          "key": "C",
+          "text": "State liability is available only against the EU institutions, never against member states."
+        },
+        {
+          "key": "D",
+          "text": "Individuals may rely on a directive against another private party in all circumstances."
+        },
+        {
+          "key": "E",
+          "text": "State liability replaces the need for any national remedy and is automatic whenever a directive exists."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The principle of state liability was established in Francovich and confirmed in Brasserie du Pecheur and Factortame (No 3). A member state is liable to compensate individuals for loss caused by its failure to implement a directive where the directive confers rights on individuals, the content of those rights is identifiable from the directive, and there is a causal link between the breach and the loss. Where the state has a wide discretion, the breach must also be sufficiently serious. Option B is wrong because state liability addresses the failure to implement a directive, so express incorporation is not a precondition. Option C is wrong because state liability operates against member states, as established in Francovich and Brasserie du Pecheur. Option D is wrong because directives generally lack horizontal direct effect against private parties, which is the rationale for state liability. Option E is wrong because state liability is not automatic; the Francovich conditions, including a causal link and often a sufficiently serious breach, must be met.",
+      "whyWrong": {
+        "B": "State liability addresses the failure to implement a directive, so express incorporation is not a precondition.",
+        "C": "State liability operates against member states, as established in Francovich and Brasserie du Pecheur.",
+        "D": "Directives generally lack horizontal direct effect against private parties, which is the rationale for state liability.",
+        "E": "State liability is not automatic; the Francovich conditions, including a causal link and often a sufficiently serious breach, must be met."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Francovich and Bonifaci v Italy (Cases C-6/90 and C-9/90)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61990CJ0006"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Constitutional and administrative law — EU law principles",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.862Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-413",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-403"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:36:23.655Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0015",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "constitutional-and-administrative-law-and-eu-law",
+      "topics": [
+        "constitution-and-sovereignty"
+      ],
+      "stem": "A pressure group argues that an Act of Parliament should be disregarded by the courts because it was passed using a procedure the group says was constitutionally improper. The Act was duly passed by both Houses and received Royal Assent. What is the courts' constitutional position on the validity of the Act?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The courts may strike down the Act if they consider the procedure improper."
+        },
+        {
+          "key": "B",
+          "text": "The courts may refer the Act to the monarch for a decision on its validity."
+        },
+        {
+          "key": "C",
+          "text": "The courts may declare the Act invalid if it conflicts with an earlier statute."
+        },
+        {
+          "key": "D",
+          "text": "The courts may suspend the Act pending a referendum."
+        },
+        {
+          "key": "E",
+          "text": "The courts will not question the validity of an Act of Parliament duly passed and given Royal Assent, recognising parliamentary sovereignty."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Parliamentary sovereignty is a foundational principle of the UK constitution. Dicey described it as the right of Parliament to make or unmake any law, and no person or body recognised by the law can override or set aside legislation of Parliament. In practice, the courts accept that an Act that has passed both Houses and received Royal Assent is valid law, and they do not inquire into the propriety of parliamentary procedure or strike down statutes as unconstitutional. The case of Pickin v British Railways Board confirms that a court cannot go behind an enrolled Act. Option A wrongly assumes a power of judicial review over the content or procedure of primary legislation. Option B confuses the monarch's formal assent with a right to adjudicate validity. Option C misstates the effect of later and earlier statutes, and option D invents a referendum power the courts do not possess.",
+      "whyWrong": {
+        "A": "The courts have no power to strike down a validly enacted Act of Parliament on grounds of procedural impropriety.",
+        "B": "Royal Assent is a formal stage of enactment; the monarch does not adjudicate on the validity of legislation.",
+        "C": "Parliamentary sovereignty means a later Act may impliedly repeal an earlier one, but the courts do not invalidate the later Act.",
+        "D": "There is no judicial power to suspend an Act pending a referendum."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Pickin v British Railways Board [1974] AC 765",
+          "url": "https://www.bailii.org/uk/cases/UKHL/1974/1.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Constitutional and administrative law — constitution and sovereignty",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.875Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-413",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-403"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:36:23.834Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-constitutional-and-administrative-law-and-eu-law-0016",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "constitutional-and-administrative-law-and-eu-law",
+      "topics": [
+        "prerogative-and-conventions"
+      ],
+      "stem": "A minister proposes to exercise a prerogative power to ratify an international treaty. A constitutional convention requires that Parliament be given an opportunity to scrutinise the treaty before ratification. What is the legal status of the convention in the courts?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Conventions are legally enforceable in the courts and their breach can be restrained by injunction."
+        },
+        {
+          "key": "B",
+          "text": "Conventions are statutes and are therefore binding on the minister."
+        },
+        {
+          "key": "C",
+          "text": "Conventions are irrelevant to the exercise of prerogative powers."
+        },
+        {
+          "key": "D",
+          "text": "Conventions are not directly enforceable by the courts, although courts may recognise their existence and their breach has political consequences."
+        },
+        {
+          "key": "E",
+          "text": "Conventions can be enforced only by the monarch personally, not by Parliament."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Constitutional conventions are rules of political practice that are binding in a political but not a legal sense. Dicey explained that conventions are not enforced by the courts; their sanction is political. That said, courts may recognise the existence of a convention as part of the background against which to interpret the constitution, as seen in Attorney General v Jonathan Cape Ltd, where the court acknowledged a convention of collective ministerial responsibility. The convention requiring parliamentary scrutiny of treaties is therefore not directly enforceable by injunction, but its breach carries political consequences and may inform the court's understanding of the constitutional context. Option A is wrong because conventions are not enforced by the courts; their sanction is political, not legal. Option B is wrong because conventions are not statutes; they are unwritten rules of practice. Option C is wrong because conventions are highly relevant to how prerogative powers are exercised, even if not legally enforceable. Option E is wrong because conventions bind the political actors concerned and are enforced through political accountability, not by the monarch.",
+      "whyWrong": {
+        "A": "Conventions are not enforced by the courts; their sanction is political, not legal.",
+        "B": "Conventions are not statutes; they are unwritten rules of practice.",
+        "C": "Conventions are highly relevant to how prerogative powers are exercised, even if not legally enforceable.",
+        "E": "Conventions bind the political actors concerned and are enforced through political accountability, not by the monarch."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Attorney General v Jonathan Cape Ltd [1976] QB 752"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Constitutional and administrative law — prerogative and conventions",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.888Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-413",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-403"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:36:23.987Z",
         "disputesResolved": 0
       }
     },
@@ -2004,6 +2813,141 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-11T07:19:09.112Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0019",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "discharge-and-frustration"
+      ],
+      "stem": "A shipping company agrees to carry a cargo of grain to a port on the understanding, shared by both parties, that the voyage will proceed through a particular canal. Before loading, the canal is closed indefinitely by a blockade in circumstances that make the intended route impossible and any alternative route commercially impracticable. What is the effect on the contract?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The shipper may sue for damages because the carrier promised to use that canal."
+        },
+        {
+          "key": "B",
+          "text": "The contract is discharged by frustration, because the closure renders performance fundamentally different from what was agreed."
+        },
+        {
+          "key": "C",
+          "text": "The contract is unaffected because the carrier must simply use the longer alternative route."
+        },
+        {
+          "key": "D",
+          "text": "The contract is void for illegality because the blockade is unlawful."
+        },
+        {
+          "key": "E",
+          "text": "The carrier may perform only at a much higher freight rate, which the shipper must pay."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "This mirrors the reasoning of The Sea Angel, which restated the modern test: frustration occurs where, without fault, a supervening event renders performance impossible or radically different from that which was undertaken, having regard to the contract's terms and the parties' contemplation. The case of Tsakiroglou & Co Ltd v Noblee Thorl illustrates that a mere increase in cost or a longer route does not necessarily frustrate. Here, however, the agreed route is closed indefinitely by a blockade and any alternative is commercially impracticable, so performance of the contemplated voyage is rendered impossible in substance rather than merely more expensive. The contract is therefore discharged by frustration. Option A is wrong because a supervening blockade outside the carrier's control prevents a claim based on an absolute promise to use that canal. Option C is wrong because where the alternative route is commercially impracticable, the court may find performance fundamentally different, not merely a route change. Option D is wrong because frustration arises from impossibility, not from the unlawfulness of the blockade; illegality concerns performance that is legally prohibited. Option E is wrong because neither party may unilaterally impose a higher freight rate; frustration or breach would be the relevant analysis.",
+      "whyWrong": {
+        "A": "A supervening blockade outside the carrier's control prevents a claim based on an absolute promise to use that canal.",
+        "C": "Where the alternative route is commercially impracticable, the court may find performance fundamentally different, not merely a route change.",
+        "D": "Frustration arises from impossibility, not from the unlawfulness of the blockade; illegality concerns performance that is legally prohibited.",
+        "E": "Neither party may unilaterally impose a higher freight rate; frustration or breach would be the relevant analysis."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "The Sea Angel [2007] EWCA Civ 547",
+          "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2007/547.html"
+        },
+        {
+          "type": "case",
+          "cite": "Tsakiroglou & Co Ltd v Noblee Thorl GmbH [1962] AC 93",
+          "url": "https://www.bailii.org/uk/cases/UKHL/1961/5.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — discharge and frustration",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.901Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-413",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-403"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:37:54.171Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0021",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "formation-offer-and-acceptance"
+      ],
+      "stem": "A commercial buyer for a bicycle retailer emails a frame maker: 'We would like to order 300 steel road frames at £150 each for delivery by 1 September.' The maker replies the same day: 'We can supply 300 frames at £165 each, delivery by 1 September.' The buyer answers: 'Agreed, please proceed at £165.' The maker begins production. The buyer's printed purchase order, which arrives by post afterwards, has a clause on its back referring disputes to arbitration. The maker never returns or signs the order. A defect in the frames sparks a dispute about price. Which statement best describes whether the maker is bound to arbitrate?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The maker is bound, because it accepted the buyer's order by starting production, which incorporates all the buyer's printed terms."
+        },
+        {
+          "key": "B",
+          "text": "The maker is bound, because the buyer's order is the last document in the exchange and the last shot wins the battle of the forms in every case."
+        },
+        {
+          "key": "C",
+          "text": "The maker is not bound, because the buyer accepted the maker's counter-offer at £165 before the printed order arrived, so the order's arbitration clause was never incorporated."
+        },
+        {
+          "key": "D",
+          "text": "The maker is bound, because a course of dealing between the parties means every printed condition is automatically incorporated."
+        },
+        {
+          "key": "E",
+          "text": "The maker is not bound, because a contract for the sale of goods is unenforceable unless the parties sign a single written document."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "A reply that varies the terms of an offer is a counter-offer, which kills the original offer and cannot be accepted so as to revive it: Hyde v Wrench (1840) 3 Beav 334. Here the maker's £165 email was a counter-offer; the buyer's 'agreed, please proceed at £165' was an unqualified acceptance, so the contract was formed on those terms before the printed purchase order ever arrived. A document sent after formation cannot introduce terms: the order is no more than a post-contractual record. The maker's production merely performed an existing contract and neither accepted the order nor incorporated its arbitration clause. A battle of the forms is resolved by traditional offer-and-acceptance analysis, not by a rule that the last document always prevails. Nor does mere past dealing make an unsigned post-formation document binding. Option C correctly concludes that no arbitration clause was agreed. Options A, B, D and E are wrong: A mistakes performance for acceptance of the order; B invokes a last-shot rule that does not exist; D relies on a course of dealing that never incorporated this document; and E wrongly asserts contracts of sale must be in a signed writing.",
+      "whyWrong": {
+        "A": "Performance of the already-formed contract was not an acceptance of the later purchase order, so its terms are not incorporated.",
+        "B": "There is no rule that the last document always wins; here the contract had already concluded, so the order came too late.",
+        "D": "A course of dealing only incorporates terms known and consistently used; a single post-contractual document does not.",
+        "E": "A contract for the sale of goods is enforceable without any signed document; writing is not generally required."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Hyde v Wrench (1840) 3 Beav 334",
+          "url": "https://www.bailii.org/ew/cases/EWHC/Ch/1840/J71.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — formation, offer and acceptance (counter-offer and the battle of the forms)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-16T09:39:09.919Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-413",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-403"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-16T08:37:54.468Z",
         "disputesResolved": 0
       }
     },
