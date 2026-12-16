@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0016",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "registered-land-priority-and-protection"
+  ],
+  "stem": "A writer owns the registered freehold of a rural cottage. Two years ago she granted her neighbour, a landscape gardener, a right to park two vehicles on the driveway of the cottage for a term of five years, in return for an annual fee. The grant was made by deed but no notice of it has ever been entered on the register. The gardener uses the driveway occasionally to park, and there is nothing on the land to show the arrangement. The writer has now sold and transferred the cottage to a buyer for full value, and the buyer did not inspect the neighbour's paperwork. The gardener claims he may still park. Which statement best describes whether the gardener's right binds the buyer?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The right does not bind the buyer, because the buyer purchased in good faith for value and the gardener's failure to register notice defeats him."
+    },
+    {
+      "key": "B",
+      "text": "The right cannot bind the buyer, because an easement for a term of years cannot be a legal interest and so is unenforceable against a successor."
+    },
+    {
+      "key": "C",
+      "text": "The right binds the buyer, because a deed creating a legal easement automatically overrides a registered disposition under Schedule 3."
+    },
+    {
+      "key": "D",
+      "text": "The right binds the buyer only if the gardener can show he has used the driveway for at least twenty years, so as to acquire a prescriptive easement."
+    },
+    {
+      "key": "E",
+      "text": "The right binds the buyer, because a right granted for a term of years over registered land takes effect as a registrable lease of the parking space and is overriding."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A right to park granted by deed for a term of years is, in substance, either a legal easement or a leasehold interest; on either view it must be protected on the register to bind a purchaser for value. Under section 29 of the Land Registration Act 2002 a registered disposition for value binds the transferee only subject to interests that are registered, overriding, or within the transferee's actual knowledge. A term-of-years parking right is not listed in Schedule 3, so it is not overriding: it is a minor interest that had to be protected by notice under section 32, and failure to enter notice means the buyer takes free. Occasional parking is not actual occupation of the land, so the Schedule 3 paragraph 2 exception does not apply either. The gardener has used the driveway only two years, so no prescriptive easement has arisen. The buyer's good faith is irrelevant where the interest is unprotected, and a deed of easement does not override a registered disposition merely because it is a deed. Option C wrongly treats a deed as self-protecting, and B, D and E each misapply the term-of-years, prescription, or lease analysis. The right therefore does not bind the buyer.",
+  "whyWrong": {
+    "B": "A term of years can create a legal interest, so the reason given is wrong even though the conclusion (it fails to bind) happens to match one route.",
+    "C": "A deed alone does not make an easement overriding; Schedule 3 lists the interests that override and a term-of-years parking right is not among them.",
+    "D": "Two years' use is far short of the twenty years needed for a prescriptive easement, so this gives the gardener no route to bind the buyer.",
+    "E": "A parking right of this kind is not a registrable lease of land and is not overriding under Schedule 3."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 29",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 32 and Sch 3",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/32"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land — registered land: priority and protection",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

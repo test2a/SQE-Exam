@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0027",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "property-ethics-and-aml"
+  ],
+  "stem": "A solicitor acts for a client on the cash purchase of a London flat. The client asks the solicitor to hold GBP 300,000 of the purchase price in the firm's client account pending completion, explaining that the funds come from an offshore company. The solicitor is unable to verify the source of the funds, and the client becomes evasive when asked for documentation. The solicitor nonetheless accepts the money and completes the purchase without making any report. Which statement best describes the solicitor's position under the money laundering regime?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The solicitor may proceed because client account funds are not subject to source-of-funds checks."
+    },
+    {
+      "key": "B",
+      "text": "The solicitor has no obligation because a conveyancing transaction is not a regulated activity under the money laundering regulations."
+    },
+    {
+      "key": "C",
+      "text": "The solicitor has committed a criminal offence by failing to make a suspicious activity report where the knowledge or suspicion thresholds under POCA 2002 are met."
+    },
+    {
+      "key": "D",
+      "text": "The solicitor may rely entirely on the client's oral assurance that the money is legitimate."
+    },
+    {
+      "key": "E",
+      "text": "The solicitor's only duty is to inform the lender, and no reporting obligation arises."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "A solicitor acting in a property transaction is a relevant person under the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 and must carry out customer due diligence, including verifying source of funds. Where the solicitor knows or suspects, or has reasonable grounds to suspect, that funds are proceeds of crime, Proceeds of Crime Act 2002, s 330 imposes a duty to disclose to a nominated officer, and s 328 prohibits entering into an arrangement facilitating the acquisition of criminal property. On these facts the unverifiable offshore source and evasive conduct give reasonable grounds for suspicion, so accepting the money without a suspicious activity report breaches both the 2017 Regulations and POCA. Option A ignores the enhanced due diligence required for high-risk or overseas sources; option B is wrong because conveyancing is a regulated activity; option D is insufficient because oral assurance does not satisfy verification; option E wrongly confines the duty to informing the lender.",
+  "whyWrong": {
+    "A": "Client account funds are precisely where source-of-funds checks are required; the 2017 Regulations do not exempt them.",
+    "B": "Conveyancing is a regulated activity under the 2017 Regulations, so the obligations apply.",
+    "D": "An oral assurance is not adequate verification of source of funds under the 2017 Regulations.",
+    "E": "The duty to report a suspicion under POCA 2002, s 330 arises independently of any lender."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Proceeds of Crime Act 2002, ss 328 and 330",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/330"
+    },
+    {
+      "type": "regulation",
+      "cite": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regs 27-28",
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/27"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice — ethics, undertakings and AML",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

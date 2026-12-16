@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0015",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "sources-of-law"
+  ],
+  "stem": "A client runs a chain of dry-cleaning shops. Parliament passed the Clean Air (Retail Premises) Act 2026, which contains a power for the Secretary of State to make regulations. The Act received Royal Assent on 1 March 2026 and states that it 'comes into force on such day as the Secretary of State may by regulations appoint'; no commencement regulations have yet been made. The Secretary of State has nonetheless made the operative regulations on 1 May 2026, and a local authority has served the client with a notice relying on them. The client asks from what date the Act's regulation-making power took legal effect. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The Act took effect on the day it received Royal Assent, because an Act that provides for commencement by appointed day is still in force from Royal Assent for all purposes."
+    },
+    {
+      "key": "B",
+      "text": "The Act has not taken effect at all, because a power to make regulations cannot be exercised until the first commencement regulations are made bringing the whole Act into force."
+    },
+    {
+      "key": "C",
+      "text": "The Act took effect on 1 May 2026, because that is the date the Secretary of State chose to exercise the regulation-making power."
+    },
+    {
+      "key": "D",
+      "text": "The Act took effect at the beginning of the day on which commencement is appointed, and until such a day is appointed no provision of the Act, including the regulation-making power, operates."
+    },
+    {
+      "key": "E",
+      "text": "The Act took effect on the date of the first reading in the House of Commons, because that is when Parliament is taken to have approved its content."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 4 of the Interpretation Act 1978 governs when an Act comes into force: it comes into force on the day on which it receives Royal Assent unless the contrary intention appears, and the common law rule is that this is the beginning of that day. Where an Act provides for commencement on an appointed day, it comes into force at the beginning of the appointed day. Here the 2026 Act makes express provision for commencement by appointed day and none has been appointed. The Act is therefore not yet in force, and its regulation-making power cannot be exercised until commencement brings the relevant provision into operation; the regulations purportedly made on 1 May 2026 are premature and cannot validate the notice. Option A is wrong because the Royal Assent default applies only where the Act is silent on commencement. Option B overstates the matter by saying the Act never takes effect, when commencement is merely awaited. Options A, B, C and E are all wrong: A applies the Royal Assent default that section 4 reserves for Acts silent on commencement, B overstates the matter by saying the Act never takes effect, C confuses the exercise of the power with the time the power exists, and E has no basis in law.",
+  "whyWrong": {
+    "A": "The Royal Assent rule in section 4 applies only where no commencement provision is made; this Act expressly provides for commencement by appointed day.",
+    "B": "The Act will take effect when commencement is appointed; it is dormant rather than permanently ineffective, so this overstates the position.",
+    "C": "The date the Secretary of State chooses to act is not the commencement date; commencement depends on an appointed day under the Act.",
+    "E": "First reading in the Commons has no legal significance for commencement; an Act is not in force from parliamentary stages."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Interpretation Act 1978, s 4",
+      "url": "https://www.legislation.gov.uk/ukpga/1978/30/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal system — sources of law",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

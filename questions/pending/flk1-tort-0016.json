@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0016",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "negligence-remoteness-and-defences"
+  ],
+  "stem": "A lorry driver negligently fails to secure a heavy load, which topples onto a pedestrian and pins him by the arm on a quiet residential street. A nearby shopkeeper sees the accident and, seeing that the pedestrian may be crushed further by the shifting load, runs across the road to pull him free and is struck and injured by a passing car whose driver was driving carefully within the speed limit. The shopkeeper sues the lorry driver for her injuries. The lorry driver argues that the car driver's act broke the chain of causation and that the shopkeeper was a stranger who assumed her own risk. Which statement best describes the lorry driver's liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The lorry driver is not liable because the car driver, being an independent actor, is the sole legal cause of the shopkeeper's injuries."
+    },
+    {
+      "key": "B",
+      "text": "The lorry driver is not liable because a rescuer always assumes the risk of injury by choosing to enter a dangerous scene."
+    },
+    {
+      "key": "C",
+      "text": "The lorry driver is liable because the shopkeeper's conduct in attempting a rescue was a foreseeable response to the danger the driver created, and it does not break the chain of causation."
+    },
+    {
+      "key": "D",
+      "text": "The lorry driver is liable for the shopkeeper's injuries only if the shopkeeper was under a legal duty to attempt the rescue."
+    },
+    {
+      "key": "E",
+      "text": "The lorry driver is liable only if the car driver was also negligent and is sued first."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "A defendant who creates a dangerous situation may owe a duty to those who foreseeably attempt a rescue. In Haynes v Harwood [1935] 1 KB 146 the courts held that a rescuer's intervention does not break the chain of causation where the defendant's negligence has created the very danger the rescuer confronts. Baker v T E Hopkins & Son Ltd [1959] 1 WLR 966 applied the same principle to rescuers. Rescue is a foreseeable consequence of exposing others to danger, so the shopkeeper's reasonable response is not treated as a novus actus interveniens; and a rescuer does not volenti accept the risk merely by attempting a rescue, as the 1984 Act and the common law make explicit. Option C correctly states the law. Options A, B, D and E are wrong: A treats the foreseeable, non-negligent car driver's involvement as a sole cause, which it is not; B wrongly elevates rescue into assumption of risk; D invents a requirement of a legal duty to rescue; and E wrongly makes liability depend on the car being negligent and sued first.",
+  "whyWrong": {
+    "A": "A foreseeable response to the driver's danger, including the passing car, does not make the car driver the sole legal cause.",
+    "B": "Rescuers do not assume the risk merely by rescuing; volenti requires a real, freely accepted risk, absent here.",
+    "D": "There is no requirement of a legal duty to rescue; a reasonable voluntary rescue is enough to preserve causation.",
+    "E": "Liability does not depend on the car driver being negligent or on the order in which parties are sued."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Haynes v Harwood [1935] 1 KB 146",
+      "url": "https://www.bailii.org/ew/cases/EWHC/KB/1935/1.html"
+    },
+    {
+      "type": "case",
+      "cite": "Baker v T E Hopkins & Son Ltd [1959] 1 WLR 966",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1959/1.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — negligence: remoteness, novus actus and defences",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

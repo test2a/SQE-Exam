@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0019",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "trespass"
+  ],
+  "stem": "A landowner has repeatedly warned a neighbour that he may not use a track across her field. Ignoring the warnings, the neighbour drives his tractor across the field to reach his own property. The landowner has suffered no actual damage to the field or crops. Can the landowner bring a claim in trespass to land?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because she has suffered no physical damage to the land."
+    },
+    {
+      "key": "B",
+      "text": "No, because the neighbour owns an easement of necessity over the track."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because trespass to land is actionable without proof of damage, being an intentional and direct entry onto land in another's possession."
+    },
+    {
+      "key": "D",
+      "text": "Yes, but only if she first obtains an injunction from the court."
+    },
+    {
+      "key": "E",
+      "text": "No, because trespass is a crime and not a civil wrong."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Trespass to land is an intentional, direct and unauthorised entry onto land in the possession of another. It is actionable per se, meaning that the claimant need not prove any actual loss or damage to succeed; this distinguishes it from nuisance and negligence, where damage is part of the cause of action. Here the neighbour intentionally drove onto the field knowing he was forbidden, so the elements of direct entry and intention are satisfied, and the absence of damage does not defeat the claim. Option A wrongly imports a need for damage. Option B is unsupported on the facts: an easement of necessity arises only where access would otherwise be impossible, and the neighbour's own property is merely reached via the track, not landlocked by the field. Option D confuses the remedy with the cause of action, and option E ignores that trespass to land is primarily a civil wrong.",
+  "whyWrong": {
+    "A": "Trespass to land is actionable per se; proof of damage is not required.",
+    "B": "An easement of necessity is not established on these facts and would need to be a legal right, not a mere wish to shorten a route.",
+    "D": "An injunction is a remedy; it is not a precondition to bringing the claim in trespass.",
+    "E": "Trespass to land is a civil tort, only exceptionally giving rise to criminal liability for aggravated trespass."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Bocardo SA v Star Energy Weald Basin Ltd [2010] UKSC 35 (trespass is an unjustified intrusion on land in the possession of another)",
+      "url": "https://www.bailii.org/uk/cases/UKSC/2010/35.html"
+    },
+    {
+      "type": "guidance",
+      "cite": "Common law: trespass to land is actionable per se and does not require proof of damage"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — trespass",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

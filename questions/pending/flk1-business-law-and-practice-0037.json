@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0037",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "A client has traded alone as a landscape gardener for three years, and his taxable trading profit for 2026/27 is 70,000 pounds. In the same year he is also employed part time, one day a week, at a fixed salary of 20,000 pounds, from which tax and contributions are deducted through the payroll, and he has no benefits in kind. He sells photographs from an online shop that he runs as a pastime and makes 1,000 pounds, withdraws 3,000 pounds of tax-free interest from an ISA, and receives 500 pounds of dividends from shares held outside an ISA. A friend has told him that everything he earns is charged to national insurance on the same terms. He asks which of his sources of income attract contributions and which do not. Which statement is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "90,000 pounds, because contributions follow income tax and so arise on the profit and salary together."
+    },
+    {
+      "key": "B",
+      "text": "70,000 pounds, because Class 4 is charged at 6 per cent on all of the trading profit from the first pound."
+    },
+    {
+      "key": "C",
+      "text": "3,500 pounds, because neither of those sums bears income tax, and so they attract the contributions instead."
+    },
+    {
+      "key": "D",
+      "text": "70,000 pounds, because Class 4 arises only on the trading profit, at 6 per cent between the two limits and 2 per cent above them."
+    },
+    {
+      "key": "E",
+      "text": "91,500 pounds, because the dividends bear contributions at the same rates as the rest of his income."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Class 4 national insurance is charged on the profits of a trade, profession or vocation, so it attaches only to the 70,000 pounds of trading profit. For 2026/27 the lower profits limit is 12,570 pounds and the upper profits limit is 50,270 pounds, so 50,270 minus 12,570, which is 37,700 pounds, is charged at 6 per cent, giving 2,262 pounds, and 70,000 minus 50,270, which is 19,730 pounds, is charged at 2 per cent, giving 394.60 pounds. Class 4 is therefore 2,656.60 pounds, and the 70,000 pounds of profit is the only part of his income from which it is charged: the 20,000 pounds of salary bears employee Class 1 instead, at 8 per cent between the primary threshold and the upper earnings limit, which is 594.40 pounds. No other source attracts contributions. The 3,000 pounds of ISA interest is exempt from income tax and the 500 pounds of dividends falls within the 500 pound dividend allowance for 2026/27, and neither is a trading profit. The 1,000 pounds from the pastime is outside income tax only because the trading allowance covers it, which does not turn the pastime into a trade. Income tax on the profit, the salary and the pastime is 91,000 minus 12,570, which is 78,430 pounds, charged as 37,700 at 20 per cent (7,540 pounds) plus 40,730 at 40 per cent (16,292 pounds), which is 23,832 pounds. Option B is the closest distractor: it applies 6 per cent from the first pound, which turns the 70,000 pounds into 4,200 pounds of contributions, because the 12,570 pound lower profits limit is not taken off.",
+  "whyWrong": {
+    "A": "National insurance does not follow the income tax total. The 20,000 pounds of salary is charged to employee Class 1 through the payroll, not to Class 4, so a base of 90,000 pounds would charge contributions twice on the same pay.",
+    "B": "The lower profits limit of 12,570 pounds applies to every self-employed person in 2026/27 and is not lost because the trade has been running for a while. Charging 6 per cent from the first pound gives 4,200 pounds of contributions, which adds 1,543.40 pounds to the correct Class 4 charge.",
+    "C": "Being outside income tax does not bring a sum into Class 4. ISA interest is exempt from both taxes and dividends are charged to income tax at the dividend rates, but neither is a trading profit, so the 3,500 pounds in the figure offered can bear no contributions at all.",
+    "E": "The dividends are not trading profits and do not bear Class 4 at all. A base of 91,500 pounds applies the Class 4 rates to the pastime profit and the dividends as well as the trading profit, and contributions arise only on the 70,000 pounds."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Self-employed National Insurance rates (Class 4 for 2026 to 2027: 6 per cent on profits over 12,570 pounds up to 50,270 pounds and 2 per cent on profits over 50,270 pounds; Class 2 is treated as paid where profits are 7,105 pounds or more)",
+      "url": "https://www.gov.uk/self-employed-national-insurance-rates"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, Rates and allowances: National Insurance contributions (2026 to 2027: Class 4 lower profits limit 12,570 pounds and upper profits limit 50,270 pounds; employee Class 1 at 8 per cent between the primary threshold and upper earnings limit and at 2 per cent above)",
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Tax on dividends (dividend allowance of 500 pounds for 2026 to 2027; dividends are charged to Income Tax only)",
+      "url": "https://www.gov.uk/tax-on-dividends"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax: introduction (the first 1,000 pounds of income from self-employment is covered by the trading allowance, and the first 1,000 pounds of savings interest is covered by the personal savings allowance)",
+      "url": "https://www.gov.uk/income-tax/overview"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business law and practice - business taxation: national insurance compared with income tax, the classes of contribution and the profits each is charged on (2026/27)",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-76",
+  "createdAt": "2026-12-15T10:19:59.631Z"
+}

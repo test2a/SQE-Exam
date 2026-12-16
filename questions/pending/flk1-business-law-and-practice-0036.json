@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0036",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "A client runs a joinery business as a sole trader and his taxable trading profit for 2026/27 is 45,000 pounds. He also receives 30,000 pounds of interest from a savings account, paid gross, and dividends of 3,000 pounds from a portfolio of shares held outside an ISA. He has no other income, makes no pension contributions and no Gift Aid donations, and does not claim the trading allowance. He has read that the three kinds of income are charged in a particular order and that the nil-rate allowances bite at different points. He asks what his total income tax liability for 2026/27 is, before national insurance. Which figure is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "18,873.25 pounds, because the starting rate for savings shelters 5,000 pounds of interest and the rest is lightly taxed in the higher band."
+    },
+    {
+      "key": "B",
+      "text": "18,225.75 pounds, because the trading profit is charged first, the savings income second, and the dividends last above the allowance."
+    },
+    {
+      "key": "C",
+      "text": "18,463.25 pounds, because the dividends are charged before the savings income and take the dividend basic rate within the band."
+    },
+    {
+      "key": "D",
+      "text": "21,652.75 pounds, because the personal allowance is set against the savings income first and the trading profit is then charged in full."
+    },
+    {
+      "key": "E",
+      "text": "16,816.75 pounds, because each of the three kinds of income gets its own personal savings allowance of 1,000 pounds."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The personal allowance of 12,570 pounds is set against the trading profit, which is charged first: 45,000 minus 12,570 is 32,430 pounds, all within the 37,700 pound basic limit, and 32,430 at 20 per cent is 6,486 pounds. Savings income comes next. Total income of 78,000 pounds is below 100,000 pounds, so the allowance is intact, and the starting rate for savings is exhausted because 32,430 pounds of non-savings taxable income is above 5,000 pounds. The 1,000 pound personal savings allowance for a basic rate taxpayer covers the first 1,000 pounds of the 30,000 pounds, the basic band has 5,270 pounds left, and the other 23,730 pounds falls in the higher band. Savings tax is 5,270 at 20 per cent, which is 1,054 pounds, plus 23,730 at 40 per cent, which is 9,492 pounds. Dividends come last as the top slice: 500 pounds sits within the dividend allowance and 2,500 pounds bears 35.75 per cent, which is 893.75 pounds. The liability is 6,486 plus 1,054 plus 9,492 plus 893.75, which is 18,225.75 pounds. Option A is the closest distractor: it gives the interest a 5,000 pound starting rate slice as well as the 1,000 pound personal savings allowance, so the interest charge falls and the total comes out lower than the answer.",
+  "whyWrong": {
+    "A": "This allows 5,000 pounds of interest at nil as though the starting rate survived, but the starting rate is cut by the 32,430 pounds of non-savings taxable income above the personal allowance, so only the 1,000 pound personal savings allowance is left. With 6,000 pounds of interest at nil instead of 1,000 pounds, the tax is 647.50 pounds lower than 18,225.75 pounds, and the liability is 17,578.25 pounds.",
+    "C": "Savings income is charged before dividends, not after them, because dividends are the top slice of income. Charging the 3,000 pounds of dividends first takes only 178.75 pounds of the basic band, so the 30,000 pounds of interest is then charged as 1,000 pounds at nil, 5,770 pounds at 20 per cent and 23,230 pounds at 40 per cent, which is 10,446 pounds, giving 17,110.75 pounds and not 18,463.25 pounds.",
+    "D": "The personal allowance is set against income in the way that gives the smallest liability, which means against the trading profit first. Setting it against the interest charges the whole trading profit at 20 per cent and pushes interest into the higher band, and the correct total of 18,225.75 pounds cannot become 21,652.75 pounds on those facts.",
+    "E": "There is one personal savings allowance for the year, not one for each kind of income. Giving each kind of income its own 1,000 pounds allowance takes 800 pounds off the savings tax, and the savings tax is 8,692 pounds, so the total is 762.50 pounds below 18,225.75 pounds, not 16,816.75 pounds."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "HMRC, Change to tax rates for property, savings and dividend income: technical note (26 November 2025) (order of taxation: income that is not property, savings or dividend income; then property; then savings; then dividends; allowances are set against income so as to minimise the liability)",
+      "url": "https://www.gov.uk/government/publications/changes-to-tax-rates-for-property-savings-and-dividend-income/change-to-tax-rates-for-property-savings-and-dividend-income-technical-note"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Tax on dividends (dividend allowance of 500 pounds; dividends are the top slice and bear 10.75 per cent, 35.75 per cent or 39.35 per cent according to the band for 2026/27)",
+      "url": "https://www.gov.uk/tax-on-dividends"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Tax on savings interest: how much is tax free (personal savings allowance of 1,000 pounds for a basic rate taxpayer and 500 pounds for a higher rate taxpayer; the band is fixed by adding the interest to the other income)",
+      "url": "https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and allowances for current and previous tax years (2026 to 2027: personal allowance 12,570 pounds, basic rate 20 per cent to 37,700 pounds, higher rate 40 per cent to 125,140 pounds)",
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business law and practice - business taxation: the order in which non-savings, savings and dividend income are charged and where the nil-rate allowances bite (2026/27)",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-76",
+  "createdAt": "2026-12-15T10:19:59.631Z"
+}

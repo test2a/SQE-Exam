@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0020",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "investment-and-delegation"
+  ],
+  "stem": "A charitable trust holds a substantial investment portfolio. One of its trustees is a professional investment manager employed by a firm that manages the trust's assets. He is a trustee and also a beneficiary of a separate discretionary trust set up by the same principal donor. The trustees want to delegate their asset management functions to the investment manager's firm under the Trustee Act 2000. They intend to do so orally, without any written policy statement, relying on the manager's professional judgement. The other trustees ask whether this plan is lawful and what safeguards the Act requires for delegation of asset management. Which statement best describes the requirements?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The trustees may delegate asset management orally, because the Act imposes no formalities for delegation of investment functions."
+    },
+    {
+      "key": "B",
+      "text": "The trustees cannot delegate asset management at all if any trustee is connected with the investment firm."
+    },
+    {
+      "key": "C",
+      "text": "Delegation of asset management requires an agreement in or evidenced in writing and a written policy statement giving guidance to the agent, which the agreement must require the agent to follow; the trustees must also keep the arrangement under review."
+    },
+    {
+      "key": "D",
+      "text": "The trustees may delegate only if the settlor or the court consents, because investment is a non-delegable fiduciary function."
+    },
+    {
+      "key": "E",
+      "text": "The trustees may delegate asset management by a simple board resolution, provided the manager is authorised and regulated, and no written agreement is needed."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Part IV of the Trustee Act 2000 allows trustees to delegate their delegable functions to agents, but the delegation of asset management functions is subject to special restrictions. Section 15 provides that trustees may not authorise a person to exercise any of their asset management functions except by an agreement which is in or evidenced in writing, and only if they have prepared a written policy statement giving guidance as to how the functions should be exercised, the agreement requiring the agent to secure compliance with that statement. The trustees must also keep the arrangement under review and may intervene if appropriate. These formalities cannot be satisfied by an oral arrangement. The fact that the proposed agent is connected to a trustee does not create an absolute bar, though the conflict and the trustee's separate interest must be managed. The investment function is delegable under the Act, so no court or settlor consent is needed. Options A, B, D and E each misstate the statutory scheme.",
+  "whyWrong": {
+    "A": "Section 15 requires a written (or written-evidenced) agreement and a written policy statement; oral delegation of asset management is not permitted.",
+    "B": "A connection with the firm is not an absolute bar; conflicts must be managed, but the Act does not prohibit the delegation outright.",
+    "D": "Investment is a delegable function under s 11, and the special rules in s 15 apply; neither settlor nor court consent is required.",
+    "E": "A mere resolution is insufficient; the Act requires a written agreement and a written policy statement, not just regulation of the manager."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, s 15",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/15"
+    },
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, s 11",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/11"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — investment and delegation",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

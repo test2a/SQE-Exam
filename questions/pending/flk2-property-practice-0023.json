@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0023",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "stamp-duty-land-tax"
+  ],
+  "stem": "In November 2026 two joint buyers, neither of whom has ever owned a home, complete the purchase of their first property for GBP 500,000. They are UK resident and buy as joint tenants, and the purchase is not linked. What stamp duty land tax is payable for the 2026/27 tax year, applying first-time buyer relief?",
+  "options": [
+    {
+      "key": "A",
+      "text": "GBP 0"
+    },
+    {
+      "key": "B",
+      "text": "GBP 5,000"
+    },
+    {
+      "key": "C",
+      "text": "GBP 15,000"
+    },
+    {
+      "key": "D",
+      "text": "GBP 20,000"
+    },
+    {
+      "key": "E",
+      "text": "GBP 10,000"
+    }
+  ],
+  "answer": "E",
+  "reasoning": "First-time buyer relief under Finance Act 2003, Sch 4ZA paras 4 to 6 applies where all purchasers are first-time buyers and the price does not exceed GBP 500,000. For 2026/27 the relief sets the nil-rate threshold at GBP 300,000 and charges 5 per cent on the portion from GBP 300,001 to GBP 500,000. Because the price is exactly GBP 500,000 the relief is still available (it is lost only if the price exceeds that figure). Both buyers are first-time buyers. The tax is 0 per cent on the first GBP 300,000 = GBP 0 and 5 per cent on the remaining GBP 200,000 = GBP 10,000, giving GBP 10,000. Option A wrongly assumes full exemption above GBP 300,000; option B applies 1 per cent; options C and D apply standard or surcharge rates.",
+  "whyWrong": {
+    "A": "Relief does not exempt the portion above GBP 300,000; it is taxed at 5 per cent.",
+    "B": "GBP 5,000 applies 1 per cent rather than the correct 5 per cent to the taxable slice.",
+    "C": "GBP 15,000 overstates the taxable slice or uses the wrong rate.",
+    "D": "GBP 20,000 applies standard rates and ignores first-time buyer relief."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Finance Act 2003, Sch 4ZA paras 4-6 (first-time buyer relief)",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/14/schedule/4ZA"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, SDLT first-time buyers (2026/27)",
+      "url": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice — stamp duty land tax",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

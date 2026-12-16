@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0023",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "defending-and-default-judgment"
+  ],
+  "stem": "A default judgment for 40,000 pounds has been entered against your client, a builder, after his office failed to pass on the claim. He has a detailed email trail showing that the work was completed and paid, and he applies to set the judgment aside four months after it was entered. In deciding whether to set aside the judgment under CPR Part 13, which factor is the court most likely to weigh against him?",
+  "options": [
+    {
+      "key": "A",
+      "text": "That he has a real prospect of successfully defending the claim."
+    },
+    {
+      "key": "B",
+      "text": "That the claim is for a sum of money rather than an injunction."
+    },
+    {
+      "key": "C",
+      "text": "That the judgment was entered in the County Court rather than the High Court."
+    },
+    {
+      "key": "D",
+      "text": "That he is a litigant in person without legal representation."
+    },
+    {
+      "key": "E",
+      "text": "That he delayed for four months before applying to set the judgment aside."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Where default judgment is entered, CPR Part 13 allows the defendant to apply to set it aside or vary it. Rule 13.3 applies where the judgment was entered in the County Court for a sum of money and the defendant has a real prospect of defending, or there is some other good reason. In exercising its discretion the court weighs whether the application was made promptly, whether there is a defence with a real prospect of success, and the interests of justice. Here the substantial four-month delay before applying is the factor that counts against the builder, even though his email trail suggests a strong defence. Option A would actually assist him, not count against him. Option B is irrelevant to setting aside, and so is the choice between County Court and High Court in option C. Option D is neutral; being unrepresented does not itself prejudice the application.",
+  "whyWrong": {
+    "A": "A real prospect of defending is a factor favouring the application, not one counting against the defendant.",
+    "B": "The monetary nature of the claim does not count against setting aside; it is the delay that matters.",
+    "C": "Whether the judgment was entered in the County Court or High Court is not a factor weighing against the defendant.",
+    "D": "Acting without representation is not itself a ground for opposing the application to set aside."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "CPR r 13.3 (setting aside default judgment)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part13"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute resolution — defending and default judgment",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

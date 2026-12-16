@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0013",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "freehold-covenants"
+  ],
+  "stem": "In 2015 the owner of a plot divided it into two registered freehold titles, North and South, in a single transfer. The buyer of North covenanted to keep North residential only and not to build more than one house on it. The seller retained South. In 2026 the current owner of North is proposing to build four houses and the owner of South wishes to stop this. The covenant is negative in substance and was registered against the North title. Which statement best describes whether the owner of South can enforce the covenant against the current owner of North?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The covenant can be enforced at law against the current owner of North because the burden runs with the freehold."
+    },
+    {
+      "key": "B",
+      "text": "The covenant cannot be enforced because a covenant is always personal to the original parties."
+    },
+    {
+      "key": "C",
+      "text": "The covenant can be enforced in equity, because it is negative in substance, the burden has passed with the registered title and the benefit was intended to and did pass to the owner of South."
+    },
+    {
+      "key": "D",
+      "text": "The covenant can only be enforced if the current owner of North signed the original covenant."
+    },
+    {
+      "key": "E",
+      "text": "The covenant binds only if a rentcharge was created to secure it."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "The burden of a freehold covenant does not run at law (Austerberry v Corporation of Oldham), but a negative covenant can bind successors in equity under the rule in Tulk v Moxhay where it is negative, the original parties intended the burden to run, the successor took with notice, and the benefit is annexed to land. Here the covenant is negative in substance (a restriction on building), the transfer intended the burden to run, and registration of the covenant against the North title, together with registration of the two titles, gives notice to later owners. The benefit passed to the owner of South because the covenant touched and concerned South. The current owner of North therefore takes subject to it in equity. Option A is wrong because the burden does not run at law; option B is too broad; options D and E add requirements that do not exist.",
+  "whyWrong": {
+    "A": "The burden of a freehold covenant does not run at law; Austerberry v Corporation of Oldham confirms it binds only in equity.",
+    "B": "Negative covenants can bind successors under the rule in Tulk v Moxhay, so they are not always personal.",
+    "D": "The successor need not have signed; taking with notice is sufficient for equity to enforce the burden.",
+    "E": "No rentcharge is needed for a negative covenant to bind in equity."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Tulk v Moxhay (1848) 2 Ph 774",
+      "url": "https://www.bailii.org/ew/cases/EWHC/Ch/1848/J76.html"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 79 (intention to run with land)",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/20/section/79"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — freehold covenants",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

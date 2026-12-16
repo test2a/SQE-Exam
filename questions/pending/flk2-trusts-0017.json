@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0017",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "tracing-and-following"
+  ],
+  "stem": "A trustee misappropriates trust money and uses it to pay off part of a mortgage secured on his own house. The lender, a bank, did not know the source of the funds. The beneficiaries seek to trace the trust money into the house. Which statement best describes the beneficiaries' position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The beneficiaries cannot trace because the trust money reached the lender."
+    },
+    {
+      "key": "B",
+      "text": "The beneficiaries may trace only if they can show the trustee was solvent."
+    },
+    {
+      "key": "C",
+      "text": "Tracing into the house is impossible because the money paid off a debt rather than buying an asset."
+    },
+    {
+      "key": "D",
+      "text": "The beneficiaries may trace into the house and assert a charge to the extent the trust money reduced the mortgage debt, because the lender was not a purchaser of the trust money in good faith for value without notice."
+    },
+    {
+      "key": "E",
+      "text": "The beneficiaries must take the house entirely, free of the remaining mortgage."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Trust money may be traced into assets purchased with it and into the discharge of a debt secured on land. Where a trustee uses trust money to reduce a mortgage on his own property, the beneficiaries may assert an equitable charge over the property to the extent of the trust money used, following the principle in Foskett v McKeown and Re Tilley's Will Trusts. Paying off the mortgage is treated as an acquisition of an interest in the property, so the beneficiaries are not limited to a claim against the mortgagee. The bank here was not a bona fide purchaser of the trust money for value without notice, so it cannot defeat the tracing claim, and the beneficiaries' charge takes priority subject to the bank's prior registered charge. Option A confuses the routing of the money with the tracing right; option B introduces a solvency requirement that does not exist; options C and E misstate the remedy.",
+  "whyWrong": {
+    "A": "The fact that money reached the lender does not defeat tracing into the mortgage reduction.",
+    "B": "Tracing does not depend on the trustee's solvency.",
+    "C": "Paying off a secured debt is treated as acquiring an interest in the property for tracing purposes.",
+    "E": "The beneficiaries' charge is limited to the trust money used, not the whole unencumbered house."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Foskett v McKeown [2000] UKHL 29",
+      "url": "https://www.bailii.org/uk/cases/UKHL/2000/29.html"
+    },
+    {
+      "type": "case",
+      "cite": "Re Tilley's Will Trusts [1967] Ch 1179",
+      "url": "https://www.bailii.org/ew/cases/EWHC/Ch/1967/J15.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — tracing and following",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

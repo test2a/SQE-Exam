@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0051",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "actus-reus-and-mens-rea"
+  ],
+  "stem": "A man throws a stone at a glass bus shelter to impress his friends. As he releases the stone he realises that it may well smash the glass, but he decides to throw it anyway. The glass shatters and the shelter is damaged. He is charged with criminal damage. He says that he did not want to break the glass and had hoped that the stone would miss the shelter. Which statement best describes his liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "He is not guilty, because he did not intend to damage the glass."
+    },
+    {
+      "key": "B",
+      "text": "He is guilty only if a reasonable person in his position would have foreseen that the glass might break."
+    },
+    {
+      "key": "C",
+      "text": "He is guilty, because he foresaw that the glass might break and chose to throw the stone anyway."
+    },
+    {
+      "key": "D",
+      "text": "He is not guilty, because he hoped that the stone would miss the shelter."
+    },
+    {
+      "key": "E",
+      "text": "He is guilty only if he was virtually certain that the glass would break."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Under section 1(1) of the Criminal Damage Act 1971, a person commits criminal damage if, without lawful excuse, he destroys or damages property belonging to another intending to do so or being reckless as to whether it would be damaged. Recklessness here is subjective: the defendant must personally foresee a risk that the property would be damaged and nevertheless take that risk (R v G [2003] UKHL 50, which rejected the objective Caldwell test). On the facts, the man realised as he released the stone that it might well smash the glass, yet he chose to throw it. That is foresight of a risk and an unjustified taking of it, so the mens rea of recklessness is established even though he did not desire the damage and hoped the stone would miss. His hope goes to motive or wish, not to whether he foresaw the risk. The act of throwing the stone is a voluntary act causing the damage. He is therefore guilty of criminal damage. Options A, B, D and E are wrong: intention is not required for section 1(1), the test is not objective, his hope does not negate foresight of the risk, and virtual certainty is not the test for recklessness.",
+  "whyWrong": {
+    "A": "Intention is not the only form of mens rea for criminal damage; section 1(1) is satisfied by recklessness, which he plainly had.",
+    "B": "This is the objective Caldwell test, which the House of Lords rejected in R v G [2003] UKHL 50; the question is what he himself foresaw.",
+    "D": "Hoping the stone would miss does not negate recklessness where he foresaw the risk that it might hit and threw it regardless.",
+    "E": "Virtual certainty is the test for oblique intent in murder (R v Woollin), not the subjective foresight of risk required for recklessness."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Criminal Damage Act 1971, s 1(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/1971/48/section/1"
+    },
+    {
+      "type": "case",
+      "cite": "R v G [2003] UKHL 50",
+      "url": "https://www.bailii.org/uk/cases/UKHL/2003/50.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law and Practice — actus reus and mens rea",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

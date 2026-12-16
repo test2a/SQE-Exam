@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0020",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "adverse-possession"
+  ],
+  "stem": "A small builder has occupied a strip of a registered freehold garden belonging to an absent owner for thirteen years. He fenced it, mowed it and stored materials there openly, paying no rent and never seeking permission. His occupation began in 2008. In 2009 the then owner granted him a short written licence to use the strip 'until further notice' to resolve a boundary dispute; the licence was never revoked. The builder has now applied to the registrar under the Land Registration Act 2002 to be registered as proprietor. The registered proprietor objects and points to the licence. Which statement best describes the builder's position on an adverse possession application?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The builder will succeed because thirteen years of open occupation always entitles an applicant to be registered as proprietor of registered land."
+    },
+    {
+      "key": "B",
+      "text": "The builder will succeed automatically after twelve years because adverse possession of registered land is still governed by the old Limitation Act rules."
+    },
+    {
+      "key": "C",
+      "text": "The builder's application is unlikely to succeed, because time does not run while the occupation is with the proprietor's permission, so the years under the licence do not count."
+    },
+    {
+      "key": "D",
+      "text": "The builder will fail only if the proprietor can prove he also occupied the neighbouring plot, because a single encroachment is lawful."
+    },
+    {
+      "key": "E",
+      "text": "The builder will succeed because the fencing alone, without any use, is sufficient to establish adverse possession of registered land."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Adverse possession of registered land is governed by the Land Registration Act 2002, Schedule 6, which replaced the old Limitation Act regime for registered titles. Time runs only where possession is adverse, that is, without the proprietor's consent. In 2009 the owner granted the builder a licence to use the strip 'until further notice'. That licence was never revoked, so the builder's occupation thereafter was with permission and was not adverse: the period under the licence does not count towards any application. The builder may have had about one year of adverse use before the licence in 2009, far short of the ten years of adverse possession needed before a Schedule 6 application may be made. Under Schedule 6 the registrar rejects the application where the registered proprietor objects and none of the statutory exceptions applies. Option B misstates the regime, and A and D are simply incorrect statements of the law. E is wrong because mere fencing without sufficient physical use is inadequate.",
+  "whyWrong": {
+    "A": "Thirteen years of occupation does not by itself give a right to registration; the occupation must be adverse and meet the Schedule 6 conditions.",
+    "B": "Adverse possession of registered land has been governed by the Land Registration Act 2002 since 2003, not the old Limitation Act rules.",
+    "D": "Adverse possession of another's registered land is unlawful regardless of whether he also occupies elsewhere; this is no answer to the objection.",
+    "E": "Fencing is evidence of possession but does not by itself establish sufficiently adverse possession of registered land."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, Sch 6",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/6"
+    },
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 15",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/15"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land — adverse possession",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

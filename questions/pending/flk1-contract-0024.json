@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0024",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "exemption-clauses-and-ucta"
+  ],
+  "stem": "A small printing business buys a digital press from a manufacturer for use in its trade. The manufacturer's standard written terms, which the printer's director signs without reading, state on the reverse: 'The seller excludes all liability for any defect in the goods, including any breach of the implied terms as to quality and fitness for purpose.' Twelve months later the press fails catastrophically because of a latent manufacturing fault, destroying a large stock of finished print and damaging the printer's premises. The manufacturer relies on the clause to defeat all the printer's claims. Which statement best describes the effect of the clause?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The clause is automatically void as against the printer because the printer is a small business, and small businesses are treated as consumers under UCTA 1977."
+    },
+    {
+      "key": "B",
+      "text": "The clause excludes liability only for defects of which the printer was actually aware before signing, and so is irrelevant here."
+    },
+    {
+      "key": "C",
+      "text": "The clause wholly succeeds, because a signed exclusion clause is always binding regardless of its reasonableness when both parties trade."
+    },
+    {
+      "key": "D",
+      "text": "The clause replaces the manufacturer's liability with a duty to repair or refund the purchase price automatically."
+    },
+    {
+      "key": "E",
+      "text": "The clause cannot exclude liability for breach of the implied terms as to quality and fitness, and any attempt to exclude liability for the property damage is subject to the separate reasonableness requirement of UCTA 1977."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Under UCTA 1977, s 6(1A), liability for breach of the implied terms as to satisfactory quality and fitness for purpose in a business-to-business sale cannot be excluded at all. Section 5 likewise bars exclusion of liability for death or personal injury from negligence; here the damage is property loss, which turns on the general reasonableness test under sections 3 and 11 and Schedule 2. The manufacturer dealt on its own written standard terms under section 3, so its attempt to exclude liability for the destruction of stock and premises must satisfy the requirement of reasonableness set out in section 11, judged as a fair and reasonable term having regard to the circumstances known when the contract was made. It is not automatically void merely because the printer is small, nor automatically valid because the terms were signed. Option E correctly captures both effects. Options A, B, C and D are wrong: A wrongly treats small firms as consumers; B invents a knowledge requirement; C ignores UCTA entirely; and D invents a repair-and-refund substitute the statute does not impose.",
+  "whyWrong": {
+    "A": "Small businesses are not consumers under UCTA; the printer is a business, so reasonableness applies rather than automatic voidness.",
+    "B": "UCTA imposes no requirement that the buyer actually knew of the defect before signing; that test does not exist.",
+    "C": "Signing does not make an exclusion clause automatically valid; the reasonableness requirement still applies, and s 6(1A) bars it outright for quality and fitness.",
+    "D": "UCTA does not substitute a repair-or-refund duty; it renders the exclusion ineffective or subject to reasonableness."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Unfair Contract Terms Act 1977, s 6(1A)",
+      "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/6"
+    },
+    {
+      "type": "statute",
+      "cite": "Unfair Contract Terms Act 1977, s 11",
+      "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/11"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — exemption clauses and UCTA 1977",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

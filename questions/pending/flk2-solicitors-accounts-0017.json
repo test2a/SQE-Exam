@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0017",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "accountant-reports-and-compliance"
+  ],
+  "stem": "A firm's reporting accountant prepares the annual accountant's report under the SRA Accounts Rules. The accountant qualifies the report because the firm was unable to produce bank statements for one client account for a two-month period. The firm's compliance officer for finance and administration asks what the firm must do with a qualified report. Which statement best describes the firm's obligation?",
+  "options": [
+    {
+      "key": "A",
+      "text": "It may withhold the qualified report from the SRA if it fixes the underlying records."
+    },
+    {
+      "key": "B",
+      "text": "It need only keep the report on file; delivery to the SRA is optional."
+    },
+    {
+      "key": "C",
+      "text": "It may substitute a self-written statement in place of the accountant's report."
+    },
+    {
+      "key": "D",
+      "text": "It must deliver the report, including any qualification, to the SRA and address the matters raised in it."
+    },
+    {
+      "key": "E",
+      "text": "A qualified report automatically means the firm must close its client account."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Rule 12 of the SRA Accounts Rules 2019 requires the firm to deliver the accountant's report to the SRA within six months of the end of the reporting period, whether or not it is qualified. A qualification indicates that the accountant could not satisfy themselves that the firm complied with the Accounts Rules in a particular respect, here the missing bank statements, and the firm must investigate and remedy the underlying record-keeping failure, which also engages rule 8 (records) and rule 4 (client money must be kept safe). Withholding the report or substituting the firm's own statement would breach rule 12 and the duty of candour to the regulator. Options A and B wrongly make delivery optional; option C is not permitted; option E overstates the consequence, since a qualification does not automatically trigger closure of the client account.",
+  "whyWrong": {
+    "A": "The report must be delivered even if the firm later fixes the records; withholding it breaches rule 12.",
+    "B": "Delivery to the SRA is mandatory, not optional, within the six-month period.",
+    "C": "The firm cannot substitute its own statement for the accountant's report.",
+    "E": "A qualification does not automatically require closure of the client account."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rules 4, 8 and 12",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — accountant's reports and compliance",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

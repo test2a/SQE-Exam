@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0035",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "An employee is paid a salary of 120,000 pounds for 2026/27. She is not a member of her employer pension scheme, so she pays 4,000 pounds of her own money into a personal pension arranged on a relief at source basis, and the provider claims basic rate relief and adds it to her pot. She has no other income, makes no Gift Aid donations and does not use salary sacrifice. She sends a tax return and asks what her income tax liability for the year is after the contribution, national insurance aside. She has heard that the contribution does more than the 1,000 pounds of relief the provider adds. Which figure is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "35,030 pounds, because the contribution comes off total income and the whole 4,000 pounds is relieved at 40 per cent."
+    },
+    {
+      "key": "B",
+      "text": "36,432 pounds, because the provider claims basic rate relief and no higher rate relief at all can be claimed here."
+    },
+    {
+      "key": "C",
+      "text": "36,632 pounds, because only the 4,000 pounds paid is grossed up and the allowance is left to taper on the salary."
+    },
+    {
+      "key": "D",
+      "text": "37,240 pounds, because the gross 5,000 pounds widens both rate limits but leaves the tapered allowance untouched."
+    },
+    {
+      "key": "E",
+      "text": "37,432 pounds, because the gross payment widens both rate limits, cuts the allowance taper and is relieved at 40 per cent."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "The 4,000 pounds paid net is grossed up by 1.25 to 5,000 pounds, the amount on which the provider has claimed 1,000 pounds of basic rate relief. Adjusted net income of 120,000 minus 5,000 is 115,000 pounds, so the personal allowance tapers to 12,570 minus half of 15,000, which is 5,070 pounds, and taxable income is 120,000 minus 5,070, which is 114,930 pounds. Both rate limits are extended by the gross contribution, so the basic limit is 37,700 plus 5,000, which is 42,700 pounds, and the higher limit is 125,140 plus 5,000, which is 130,140 pounds. Tax is 42,700 at 20 per cent, which is 8,540 pounds, plus 72,230 at 40 per cent, which is 28,892 pounds, giving 37,432 pounds. Without the contribution the allowance is 2,570 pounds and the tax is 45,420 pounds, so the contribution saves 7,988 pounds against the 1,000 pounds the provider put in the pot. Option B is the closest distractor: allowing only the 1,000 pounds of relief already in the pot charges 38,432 pounds on the same tapered allowance of 5,070 pounds.",
+  "whyWrong": {
+    "A": "This treats the whole 4,000 pounds as relieved in full at 40 per cent: deducting 4,000 pounds from the salary leaves 116,000 pounds, and the higher rate then gives 1,600 pounds of relief, with no account taken of the grossed up 5,000 pounds or of the allowance taper, and the tax would fall by 1,600 pounds, not to 35,030 pounds.",
+    "B": "The basic rate relief claimed by the provider is not the end of the relief. The taxpayer claims the rest through Self Assessment, and the gross contribution also trims the taper and widens the 37,700 pound and 125,140 pound limits, so the tax is 8,540 pounds on the basic slice plus 28,892 pounds on the higher slice, not 36,432 pounds.",
+    "C": "This grosses up only the 4,000 pounds actually paid and leaves the allowance tapering on the whole salary, which loses the relief that the taper gives. The gross amount is 5,000 pounds and the allowance tapers to 5,070 pounds, so the tax is 37,432 pounds and not 36,632 pounds.",
+    "D": "The gross 5,000 pounds widens both limits, so the basic limit becomes 42,700 pounds and the higher limit 130,140 pounds, and it also cuts the tapered allowance to 5,070 pounds. Missing the taper leaves the tax too high at 37,240 pounds rather than the correct 37,432 pounds."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Tax on your private pension contributions: tax relief (relief at source, the provider claims relief at 20 per cent, and higher-rate relief is claimed through Self Assessment)",
+      "url": "https://www.gov.uk/tax-on-your-private-pension/pension-tax-relief"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, Personal Allowances: adjusted net income (the grossed-up amount of a relief at source pension contribution is deducted in arriving at adjusted net income)",
+      "url": "https://www.gov.uk/guidance/adjusted-net-income"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and Personal Allowances (2026 to 2027: personal allowance 12,570 pounds tapering above 100,000 pounds; basic 20 per cent to 50,270 pounds, higher 40 per cent to 125,140 pounds, additional 45 per cent above)",
+      "url": "https://www.gov.uk/income-tax-rates"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, Change to tax rates for property, savings and dividend income: technical note (26 November 2025) (rate bands for 2026/27: basic 37,700 pounds and higher 87,440 pounds of taxable income; the savings and property rates change only from 6 April 2027)",
+      "url": "https://www.gov.uk/government/publications/changes-to-tax-rates-for-property-savings-and-dividend-income/change-to-tax-rates-for-property-savings-and-dividend-income-technical-note"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business law and practice - business taxation: relief at source on a pension contribution, the extension of the rate limits and the effect on the personal allowance taper (2026/27)",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-76",
+  "createdAt": "2026-12-15T10:19:59.631Z"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0018",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "creation-and-three-certainties"
+  ],
+  "stem": "A testator's will provided: 'I give the sum of GBP 200,000 to my trustees to be divided among such of my old friends and former colleagues as they shall in their absolute discretion think deserving.' The testator had worked for one employer for forty years and moved house repeatedly over five decades. Those who knew him cannot say with any confidence which circle of people he intended, and the class is not tied to any named organisation, date or identifiable group. The residuary beneficiary disputes the gift and says the whole GBP 200,000 falls into residue. Which statement best describes whether the trust over the GBP 200,000 is valid?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The trust is valid, because a power or trust for distribution among a class is always sufficiently certain so long as the trustees act honestly."
+    },
+    {
+      "key": "B",
+      "text": "The trust is void for uncertainty of objects, because 'old friends and former colleagues' is too vague to define a class from which the trustees must choose; the gift falls into residue."
+    },
+    {
+      "key": "C",
+      "text": "The trust is valid because certainty of objects is satisfied whenever at least one person can be shown to answer the description."
+    },
+    {
+      "key": "D",
+      "text": "The trust fails only for uncertainty of subject matter, because the testator did not say how the sum should be split among the recipients."
+    },
+    {
+      "key": "E",
+      "text": "The trust is void as a purpose trust, because distributing money to friends is not a recognised charitable or non-charitable purpose."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "For a trust to be valid the three certainties must be satisfied: intention, subject matter and objects. Where the beneficiaries are a class, the test is whether it is possible to say of any given individual whether or not they fall within the class; for a fixed trust the complete list must be ascertainable, and for a discretionary trust the 'is or is not' test applies (McPhail v Doulton, approved in Re Baden's Deed Trusts (No 2)). Here the objects are 'old friends and former colleagues' of a man who worked for one employer but moved repeatedly over fifty years. 'Old friends' is a notoriously vague description with no objective boundary, and the class is untethered to any named body, period or place. A court cannot determine who is or is not an old friend, so the objects are uncertain and the trust is void, the fund falling into residue. The subject matter (a fixed GBP 200,000 sum) and intention are clear; the defect is certainty of objects. Options A, C and E misidentify or misapply the test, and D confuses certainty of objects with certainty of subject matter, which is satisfied here.",
+  "whyWrong": {
+    "A": "Certainty of objects is a precondition of validity for a discretionary trust; honest trustees cannot cure an objectively uncertain class.",
+    "C": "The 'is or is not' test requires that a court be able to decide of any individual whether they are in the class, not merely that at least one does.",
+    "D": "The subject matter is certain because a fixed sum of GBP 200,000 is given; the split is left to trustees' discretion, which is permissible.",
+    "E": "This is a trust for persons (a class of beneficiaries), not a trust for purposes, so the purpose-trust rules are irrelevant."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "McPhail v Doulton [1971] AC 424",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1970/1.html"
+    },
+    {
+      "type": "case",
+      "cite": "Re Baden's Deed Trusts (No 2) [1973] Ch 9",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1972/10.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — creation and three certainties",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

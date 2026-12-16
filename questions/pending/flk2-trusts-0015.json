@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0015",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "breach-of-trust-and-remedies"
+  ],
+  "stem": "A trustee invested trust funds in a speculative unquoted company without taking advice, contrary to the trust instrument and the statutory duty of care. The investment has lost GBP 100,000. The trustee acted honestly and in the genuine, but mistaken, belief that the investment was authorised. The beneficiaries wish to claim against the trustee. Which statement best describes the measure of the trustee's liability for breach of trust?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The trustee is liable only if the beneficiaries prove dishonesty or fraud."
+    },
+    {
+      "key": "B",
+      "text": "The trustee is liable to make good the loss to the trust, because liability for breach of trust is strict and does not depend on dishonesty."
+    },
+    {
+      "key": "C",
+      "text": "The trustee is never liable for an honest mistake."
+    },
+    {
+      "key": "D",
+      "text": "The trustee is liable only up to the amount actually received as a fee."
+    },
+    {
+      "key": "E",
+      "text": "The trustee is liable only if the unquoted company is proven to have been fraudulent."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "A trustee who commits a breach of trust is liable to make good the loss to the trust estate and to account for any profit, applying the principle in Target Holdings Ltd v Redferns that compensation restores the trust fund to the position it would have been in but for the breach. Liability in equity for breach of trust is strict: it is not fault-based, and an honest belief that the investment was authorised is no defence, although honesty is relevant to the court's discretion to relieve a trustee under the Trustee Act 1925, s 61, which allows relief where the trustee acted honestly and reasonably and ought fairly to be excused. Here the breach of an express restriction and the failure to take advice make relief unlikely, and the measure is the GBP 100,000 loss. Option A is wrong because dishonesty is not the touchstone; options C, D and E misstate the measure of liability.",
+  "whyWrong": {
+    "A": "Liability for breach of trust does not require proof of dishonesty; it is strict.",
+    "C": "An honest mistake that breaches the trust still gives rise to liability, subject to s 61 relief.",
+    "D": "Liability is measured by the loss to the trust, not by the trustee's fees.",
+    "E": "Liability arises from the trustee's unauthorised investment, not from any fraud by the company."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Target Holdings Ltd v Redferns [1996] AC 421",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1995/19.html"
+    },
+    {
+      "type": "statute",
+      "cite": "Trustee Act 1925, s 61 (relief of trustee)",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/19/section/61"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — breach of trust and remedies",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

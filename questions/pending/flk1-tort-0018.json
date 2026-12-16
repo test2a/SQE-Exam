@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0018",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "employers-and-vicarious-liability"
+  ],
+  "stem": "A care-home company employs a night-shift support worker whose duties are to assist residents with washing, dressing and moving. His conduct is closely supervised. One night he uses an approved hoist to lift a frail resident from a wheelchair; he uses it negligently, without the second carer the procedure requires, and the resident falls and fractures a hip. The company accepts the worker was its employee but denies vicarious liability, arguing that the worker's duties involved no deliberate wrongdoing and that the Act does not make it answerable for mere careless performance. Which statement best describes the company's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The company is not vicariously liable because vicarious liability only covers a servant's deliberate torts, not negligent ones."
+    },
+    {
+      "key": "B",
+      "text": "The company is not vicariously liable because the worker's negligence fell outside the scope of his employment, being a private act."
+    },
+    {
+      "key": "C",
+      "text": "The company is vicariously liable only if the resident can show the company itself was directly negligent in failing to supervise."
+    },
+    {
+      "key": "D",
+      "text": "The company is vicariously liable, because the worker's negligent hoisting of a resident was an act done in the course of carrying out the very task he was employed to perform."
+    },
+    {
+      "key": "E",
+      "text": "The company is not vicariously liable because the worker used the hoist without a second carer, which the employer had expressly forbidden."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Vicarious liability arises where an employee commits a tort in the course of employment. In Century Insurance Co Ltd v Northern Ireland Road Transport Board [1942] AC 509, and in the classic statement in Lister v Hesley Hall Ltd [2002] 1 AC 215, the question is whether the employee's act is so closely connected with his employment that it is fair and just to hold the employer liable. Here the worker was doing exactly the task he was employed to do, moving a resident, and did it negligently; he did not step outside his employment into some independent private activity. Negligent performance is the paradigm case of vicarious liability, not a reason to deny it. Option D correctly states the position. Options A, B, C and E are wrong: A limits vicarious liability to deliberate torts when negligence is its core; B wrongly characterises a task-related error as private; C confuses vicarious with direct employer liability, which must be shown separately only if pleaded; and E wrongly treats breach of an internal instruction as taking the act outside the course of employment.",
+  "whyWrong": {
+    "A": "Vicarious liability covers negligent performance of duties as well as deliberate wrongs; negligence is its central instance.",
+    "B": "Hoisting a resident was the very task the worker was employed to do, so it was not a private, independent activity.",
+    "C": "Vicarious and direct employer liability are distinct; a claimant need not prove the employer's own negligence to hold it vicariously liable.",
+    "E": "Breach of an internal instruction does not necessarily take an act outside the course of employment if it remains closely connected to the job."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Lister v Hesley Hall Ltd [2002] 1 AC 215",
+      "url": "https://www.bailii.org/uk/cases/UKHL/2001/22.html"
+    },
+    {
+      "type": "case",
+      "cite": "Century Insurance Co Ltd v Northern Ireland Road Transport Board [1942] AC 509",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1942/1.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — employers' liability and vicarious liability",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0014",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "negligence-duty-of-care"
+  ],
+  "stem": "A woman attends an accident-and-emergency department as a patient, complaining of severe abdominal pain. A junior doctor, employed by the hospital trust, examines her but mistakes a serious internal injury for a minor muscular strain, tells her to go home and take painkillers, and discharges her without referral. The next day she collapses and needs emergency surgery for a ruptured organ that competent assessment would have detected. She sues the trust in negligence. The trust denies that any duty was owed, arguing that she must prove each of the three Caparo factors before a duty can arise. Which statement best describes the correct position on the duty of care?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A duty of care was owed because a doctor and patient fall within an established category where a duty arises, so the Caparo three-stage test need not be applied afresh."
+    },
+    {
+      "key": "B",
+      "text": "No duty was owed because the doctor did not foresee that her injury was serious enough to cause harm."
+    },
+    {
+      "key": "C",
+      "text": "Duty can only arise once the patient proves that a reasonable alternative treatment was actually available."
+    },
+    {
+      "key": "D",
+      "text": "A duty arises only where the doctor expressly assumed responsibility to the patient in writing."
+    },
+    {
+      "key": "E",
+      "text": "There is no duty of care in a hospital because the National Health Service owes no duty to individual patients."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Where the parties fall within an established category of relationship in which a duty is recognised, the court applies that category and generally does not run the full Caparo v Dickman [1990] 2 AC 605 three-stage inquiry afresh: Robinson v Chief Constable of West Yorkshire [2018] UKSC 4 stresses that the Caparo test is a toolkit for novel situations, not a formula to be re-applied to settled ones. A doctor owes a patient a duty to exercise reasonable care and skill in diagnosis and treatment, so the trust is prima facie liable to its patient as the doctor's employer. Option A correctly states the approach. Options B, C, D and E are wrong: B wrongly demands proof of foresight as a separate threshold when an established duty already exists; C invents an availability-of-treatment condition; D wrongly requires a written assumption of responsibility, which is unnecessary for a doctor-patient duty; and E falsely asserts that the trust owes no duty to individual patients, which is plainly wrong.",
+  "whyWrong": {
+    "B": "Foresight is not a separate precondition where the doctor-patient category already imposes a duty of reasonable care.",
+    "C": "There is no rule making a duty depend on proving an alternative treatment was available.",
+    "D": "A written assumption of responsibility is not required; a doctor-patient relationship gives rise to the duty of itself.",
+    "E": "A hospital trust owes a duty of care to its individual patients through its clinical staff; this is a settled category."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Caparo Industries plc v Dickman [1990] 2 AC 605",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1990/2.html"
+    },
+    {
+      "type": "case",
+      "cite": "Robinson v Chief Constable of West Yorkshire [2018] UKSC 4",
+      "url": "https://www.bailii.org/uk/cases/UKSC/2018/4.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — negligence: duty of care and the Caparo test",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

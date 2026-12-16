@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0014",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "mortgages"
+  ],
+  "stem": "A borrower defaulted on a legal charge over her registered freehold home in 2021. The mortgagee has not taken possession and the property is empty. The arrears are now substantial and the borrower has not responded to any correspondence. The mortgagee wishes to sell and has identified a buyer at market value. Which statement best describes the mortgagee's power of sale?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The power of sale arises as soon as the borrower misses a single monthly payment."
+    },
+    {
+      "key": "B",
+      "text": "The mortgagee must always obtain a court order before selling."
+    },
+    {
+      "key": "C",
+      "text": "The power of sale cannot be exercised because the property is empty."
+    },
+    {
+      "key": "D",
+      "text": "The power of sale has arisen because the mortgage term has become due and the borrower has defaulted, but the mortgagee must give the borrower notice or wait the statutory period before exercising it if the power arose under the Law of Property Act 1925 default limb."
+    },
+    {
+      "key": "E",
+      "text": "The mortgagee may sell without any notice in every case because the power arises automatically on default."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Under the Law of Property Act 1925, s 101 a mortgagee has a power of sale once the mortgage money has become due, and the power is exercisable under s 103 when the borrower is in default either having failed to pay principal or interest for three months, or validly served notice requiring payment and not complied within three months, or having breached a provision of the mortgage. A single missed payment does not make the power exercisable; the three-month default limb or a s 103 notice must be satisfied. Once exercisable, s 104 allows the mortgagee to sell, and s 105 requires the sale to be in good faith and for the best price reasonably obtainable. No court order is required for the statutory power of sale, unlike possession (subject to Pre-Action Protocol for Possession Claims by Residential Mortgagees). Option A understates the default requirement; option B wrongly requires a court order for sale; option C is irrelevant to the power of sale; option E wrongly dispenses with notice.",
+  "whyWrong": {
+    "A": "A single missed payment is not sufficient; s 103 requires three months default or a notice.",
+    "B": "A court order is required for possession, not for exercising the statutory power of sale.",
+    "C": "The property being empty does not prevent sale and may support a possession claim.",
+    "E": "Notice and the statutory conditions must be satisfied; the power is not exercisable without them."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, ss 101, 103 and 105",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/20/section/103"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — mortgages and the mortgagee's remedies",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

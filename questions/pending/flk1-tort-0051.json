@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0051",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "economic-loss-and-psychiatric-injury"
+  ],
+  "stem": "An accountant prepares the annual accounts of a small manufacturing company. The company's bank, which the accountant knows will rely on the accounts when deciding whether to renew an overdraft facility, suffers a substantial loss when it renews the facility and the company later fails. The bank was not a client of the accountant and there was no contract between them; the accountant knew the accounts would be shown to the bank for this purpose. The bank sues the accountant in negligence for its pure financial loss. Which statement best describes whether the accountant owes the bank a duty of care?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No duty is owed, because pure economic loss is never recoverable in negligence."
+    },
+    {
+      "key": "B",
+      "text": "A duty is owed, because the accountant assumed responsibility to the bank by knowing that the accounts would be relied upon for the very transaction the bank entered."
+    },
+    {
+      "key": "C",
+      "text": "A duty is owed only if the bank can show that the accountant acted fraudulently, since negligent misstatement to a non-client is otherwise not actionable."
+    },
+    {
+      "key": "D",
+      "text": "A duty is owed, because the bank is a foreseeable claimant and foreseeability of loss alone establishes a duty of care for economic loss."
+    },
+    {
+      "key": "E",
+      "text": "No duty is owed, because the accountant's only duty is to the company that engaged it and duties cannot extend to third parties."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Pure economic loss caused by negligent misstatement is recoverable in tort where the defendant assumed responsibility towards the claimant and the claimant reasonably relied on the statement. In Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465 the House of Lords held that a duty arises where there is a special relationship founded on an assumption of responsibility. Caparo Industries plc v Dickman [1990] 2 AC 605 confirms that a duty to a third party depends on the purpose for which the statement was made and the relationship between the parties. Here the accountant knew the accounts would be shown to the bank for the very purpose of the overdraft decision, so it assumed responsibility to the bank and the bank reasonably relied. A duty of care is therefore owed. Options A, C, D and E are each wrong: pure economic loss is not categorically excluded, fraud is not required, foreseeability alone is insufficient, and duties can extend beyond the client.",
+  "whyWrong": {
+    "A": "Pure economic loss is not categorically irrecoverable; Hedley Byrne and subsequent cases recognise liability for negligent misstatement where responsibility is assumed.",
+    "C": "The duty for negligent misstatement arises from an assumption of responsibility, not from fraud; a negligent (not fraudulent) misstatement to a known non-client can be actionable.",
+    "D": "Foreseeability of loss is necessary but not sufficient for economic loss; Caparo and Hedley Byrne require an assumption of responsibility and known reliance on the statement for the relevant purpose.",
+    "E": "The scope of a professional's duty is not confined to the client; Hedley Byrne permits duties to extend to third parties who reasonably rely where responsibility is assumed."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1963/4.html"
+    },
+    {
+      "type": "case",
+      "cite": "Caparo Industries plc v Dickman [1990] 2 AC 605",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1990/2.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — economic loss and psychiatric injury",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

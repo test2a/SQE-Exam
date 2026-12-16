@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0023",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "financial-services"
+  ],
+  "stem": "A solicitor's firm wishes to arrange investments for a client as part of its private client work. The partner asks whether the firm needs authorisation to carry on regulated activities under the Financial Services and Markets Act 2000. Which statement best describes the firm's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Solicitors are exempt from FSMA 2000 in all circumstances."
+    },
+    {
+      "key": "B",
+      "text": "Any firm of solicitors is automatically authorised by the SRA to arrange investments."
+    },
+    {
+      "key": "C",
+      "text": "The firm may carry on regulated activities only if it is authorised or exempt, for example through the SRA's designated professional body arrangements or an FCA authorisation, and must comply with the financial promotion and client money rules."
+    },
+    {
+      "key": "D",
+      "text": "FSMA 2000 applies only to banks and insurers."
+    },
+    {
+      "key": "E",
+      "text": "The firm may evade authorisation by describing the activity as 'incidental'."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Under the Financial Services and Markets Act 2000, s 19, a person may not carry on a regulated activity in the United Kingdom unless authorised or exempt. Solicitors are supervised for certain regulated activities under the designated professional body regime (now reflected in the SRA's financial services guidance), which permits limited activities such as arranging or advising on investments as an incidental part of professional services, subject to the SRA's Financial Services (Scope) Rules and Conduct of Business Rules. Anything beyond the permitted scope requires FCA authorisation. The firm must also comply with the financial promotion restriction in s 21 and the client money rules. Option A ignores the limits of the DPB exemption; option B wrongly assumes automatic authorisation; option D misstates the scope; option E ignores that the exemption has defined limits.",
+  "whyWrong": {
+    "A": "Solicitors are not exempt in all circumstances; the DPB regime is limited in scope.",
+    "B": "The SRA does not automatically authorise all firms to arrange investments.",
+    "D": "FSMA 2000 applies to any person carrying on regulated activities, not only banks and insurers.",
+    "E": "Describing an activity as incidental does not bring it within the permitted scope if it exceeds the rules."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Financial Services and Markets Act 2000, ss 19 and 21",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/19"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Financial Services (Scope) Rules",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/financial-services-scope-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — financial services regulation",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

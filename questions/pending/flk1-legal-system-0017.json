@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0017",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "funding-legal-services"
+  ],
+  "stem": "A client has a strong claim for personal injury. She enters a damages-based agreement with her solicitors under which the firm will be paid 25 per cent of any damages recovered, inclusive of VAT. The claim succeeds and the client is awarded GBP 80,000 in damages. Her solicitors also hold a separate, valid conditional fee agreement for the same work and propose to take a success fee of GBP 10,000 on top of the 25 per cent, and the firm seeks both sums from the damages. The client asks whether the firm may recover both a share of damages under the DBA and a success fee under the CFA. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm may recover both, because a DBA and a CFA are separate arrangements that address different elements of the solicitors' remuneration."
+    },
+    {
+      "key": "B",
+      "text": "The firm may recover both only if the combined total does not exceed the damages recovered, because the cap in the DBA regime governs all funding together."
+    },
+    {
+      "key": "C",
+      "text": "The firm may not recover both, because a damages-based agreement and a conditional fee agreement may not be used together in the same matter, and recovery from damages is confined to the single permitted arrangement."
+    },
+    {
+      "key": "D",
+      "text": "The firm may choose whichever arrangement is more valuable and recover that sum, because the client is free to fund the claim in any way she wishes."
+    },
+    {
+      "key": "E",
+      "text": "The firm may recover the success fee but not the DBA share, because a CFA always takes priority over a damages-based agreement in the same proceedings."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Damages-based agreements are governed by section 58AA of the Courts and Legal Services Act 1990 and the Damages-Based Agreements Regulations 2013. A DBA caps the solicitor's payment at a percentage of the sum ultimately recovered, and the regulations proceed on the basis that the DBA is the single arrangement under which the representative's fee is taken from the damages. A CFA success fee is a distinct uplift governed by section 58 of the same Act. The two regimes may not be combined so as to take both a DBA percentage and a CFA success fee out of the same damages; that would exceed what the DBA regime permits and double-count the contingency risk. The client may therefore refuse the CFA success fee and is liable only under the DBA. Options A, B, D and E are all wrong: A wrongly assumes the regimes can be layered, B invents a combined cap, D ignores the regulatory limits on funding, and E reverses the position by preferring the CFA.",
+  "whyWrong": {
+    "A": "The DBA and CFA regimes are alternative statutory funding routes; they are not cumulative elements that can be layered on the same damages.",
+    "B": "There is no provision combining the DBA cap with a CFA success fee; the cap applies to the DBA payment itself.",
+    "D": "The client's freedom to fund litigation is constrained by the statutory and regulatory limits on each arrangement, not left at large.",
+    "E": "There is no rule giving a CFA priority over a DBA; the point is that both cannot be charged from the same damages."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Courts and Legal Services Act 1990, s 58AA",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/41/section/58AA"
+    },
+    {
+      "type": "regulation",
+      "cite": "Damages-Based Agreements Regulations 2013, SI 2013/609",
+      "url": "https://www.legislation.gov.uk/uksi/2013/609/contents"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal system — funding legal services",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

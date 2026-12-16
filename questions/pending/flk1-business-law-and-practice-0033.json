@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0033",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "A client trades alone as a mobile bicycle mechanic, and her taxable trading profit for the year to 5 April 2027 is 15,000 pounds. She makes no pension contributions, no Gift Aid donations and does not claim the trading allowance. In the same year she receives 9,300 pounds of bank interest, paid gross, and has no dividends and no other savings income. Her accountant says the starting rate for savings does part of the work here before the personal savings allowance is reached. She asks what her total income tax liability for 2026/27 is, leaving national insurance out of account. Which figure is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "3,030 pounds, because the interest is charged at the savings basic rate of 22 per cent for 2026/27 above the personal allowance."
+    },
+    {
+      "key": "B",
+      "text": "2,488 pounds, because the personal savings allowance covers 1,000 pounds of the interest and the rest is charged at the basic rate."
+    },
+    {
+      "key": "C",
+      "text": "1,632 pounds, because the starting rate for savings shelters 2,570 pounds of the interest and the allowance covers a further 1,000 pounds."
+    },
+    {
+      "key": "D",
+      "text": "2,146 pounds, because the personal allowance and the personal savings allowance are the only reliefs and the rest is charged at the basic rate."
+    },
+    {
+      "key": "E",
+      "text": "2,592 pounds, because the interest is treated as ordinary income in a single charge at 20 per cent after the personal allowance."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "The personal allowance of 12,570 pounds comes off the trading profit first, so non-savings taxable income is 15,000 minus 12,570, which is 2,430 pounds. The starting rate for savings is cut by that 2,430 pounds, leaving 5,000 minus 2,430, which is 2,570 pounds, and that slice of the 9,300 pounds of interest is charged at 0 per cent. Total income of 24,300 pounds is far below 50,270 pounds, so the rest of the interest is in the basic band, and the personal savings allowance of 1,000 pounds covers the first 1,000 pounds of it at 0 per cent. The charge falls on 2,430 pounds of profit and on 9,300 minus 2,570 minus 1,000, which is 5,730 pounds of interest, all at 20 per cent: 486 pounds on the profit and 1,146 pounds on the interest, which is 1,632 pounds. The starting rate matters because it covers 1,570 pounds of interest that the 1,000 pound personal savings allowance could not reach. Option B is the closest distractor: it applies the personal allowance and the 1,000 pound allowance but loses the starting rate, so 7,300 pounds of interest is charged at 20 per cent, which is 1,460 pounds, and the total is 1,460 pounds plus 486 pounds.",
+  "whyWrong": {
+    "A": "The 22 per cent savings basic rate of 2026/27 takes effect only on 6 April 2027 and does not apply here, when interest in the basic band is charged at 20 per cent. Charging the 5,730 pounds of chargeable interest at 22 per cent gives 1,260.60 pounds of tax on the interest, and adding the 486 pounds on the profit gives 1,746.60 pounds, so a figure above 2,000 pounds cannot follow.",
+    "B": "This ignores the starting rate for savings, which is available because the non-savings taxable income of 2,430 pounds is below 5,000 pounds. Losing it charges 7,300 pounds of interest at 20 per cent, which is 1,460 pounds instead of 1,146 pounds, and adds 486 pounds of tax on the profit, which is not 2,488 pounds.",
+    "D": "This ignores the starting rate, exactly as option B does. The interest is then 7,300 pounds at 20 per cent, which is 1,460 pounds, the profit is 486 pounds, and the answer is 1,632 pounds rather than 2,146 pounds.",
+    "E": "Treating the interest as ordinary income charges all 9,300 pounds at 20 per cent, which is 1,860 pounds, and adds 486 pounds of tax on the profit, as though the personal allowance had not been set against the interest at all. The starting rate and the savings allowance are also ignored, and the chargeable interest is only 5,730 pounds."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Tax on savings interest: how much is tax free (starting rate for savings of 5,000 pounds, reduced by 1 pound for every 1 pound of other income above the personal allowance; personal savings allowance of 1,000 pounds, 500 pounds or nil)",
+      "url": "https://www.gov.uk/apply-tax-free-interest-on-savings/how-much-is-tax-free"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and allowances for current and previous tax years (2026 to 2027: personal allowance 12,570 pounds; starting rate for savings 0 per cent up to 5,000 pounds; basic rate 20 per cent up to 37,700 pounds)",
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, Change to tax rates for property, savings and dividend income: technical note (26 November 2025) (the 22 per cent savings basic rate takes effect from 6 April 2027; the starting rate for savings and the personal savings allowance are unchanged)",
+      "url": "https://www.gov.uk/government/publications/changes-to-tax-rates-for-property-savings-and-dividend-income/change-to-tax-rates-for-property-savings-and-dividend-income-technical-note"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business law and practice - business taxation: savings income, the starting rate for savings and the personal savings allowance in the income tax computation (2026/27)",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-76",
+  "createdAt": "2026-12-15T10:19:59.631Z"
+}

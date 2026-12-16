@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0040",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-cgt-vat-and-paye"
+  ],
+  "stem": "A client has traded as a sole trader since 2016 and now wishes to incorporate her business. In 2026/27 she will transfer the trade to a new company in exchange for shares in that company. She then gives her entire holding of those shares to her adult daughter for no payment. She realises no cash proceeds. What is the consequence for the client's liability to capital gains tax in 2026/27 on the gift of the shares?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No gain arises because she received no consideration in money for the shares."
+    },
+    {
+      "key": "B",
+      "text": "The transfer is a disposal for capital gains tax at market value, and hold-over relief under section 165 of the Taxation of Chargeable Gains Act 1992 may be claimed, so that no immediate gain arises for the client in 2026/27."
+    },
+    {
+      "key": "C",
+      "text": "A gain arises only if the company pays her a dividend within the same tax year."
+    },
+    {
+      "key": "D",
+      "text": "The transfer is wholly exempt because gifts between family members are outside capital gains tax."
+    },
+    {
+      "key": "E",
+      "text": "The gain is automatically deferred without any claim, because incorporation relief always applies when a business is transferred to a company."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "A gift is a disposal for capital gains tax, and section 17 of the Taxation of Chargeable Gains Act 1992 requires the disposal to be treated as made at market value even though the donor receives nothing. So the client makes a chargeable gain on the value of the shares in 2026/27. However, a gift of unquoted shares in a trading company qualifies for hold-over relief under section 165 of the same Act, which allows the gain to be held over if a joint claim is made by donor and donee, so that no immediate gain is charged to the client. Option A is wrong because section 17 TCGA 1992 treats a gift as a disposal at market value regardless of whether money consideration is received. Option C is wrong because dividends are income; the capital gains charge arises on the disposal of the shares, not on a later dividend. Option D is wrong because gifts to family members are not exempt disposals; market value consideration is imputed. Option E is wrong because incorporation relief under section 162 applies where the business is transferred to a company in exchange for shares issued to the transferor, and it does not cover the later gift of those shares to a third party.",
+  "whyWrong": {
+    "A": "Section 17 TCGA 1992 treats a gift as a disposal at market value regardless of whether money consideration is received.",
+    "C": "Dividends are income; the capital gains charge arises on the disposal of the shares, not on a later dividend.",
+    "D": "Gifts to family members are not exempt disposals; market value consideration is imputed.",
+    "E": "Incorporation relief requires a claim and applies where the whole business is transferred with shares issued to the transferor, not to a third party."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Taxation of Chargeable Gains Act 1992, s 165",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/12/section/165"
+    },
+    {
+      "type": "statute",
+      "cite": "Taxation of Chargeable Gains Act 1992, s 17",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/12/section/17"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business law and practice — business taxation (CGT, VAT and PAYE)",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0013",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "criminal-justice-system"
+  ],
+  "stem": "An adult defendant is arrested and charged with an indictable-only offence. He is brought before the magistrates' court. What is the correct course for the magistrates to take at this first appearance?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Hold a full trial of the offence in the magistrates' court."
+    },
+    {
+      "key": "B",
+      "text": "Commit the defendant to the High Court for trial before a single judge."
+    },
+    {
+      "key": "C",
+      "text": "Discharge the defendant because the magistrates have no power to deal with indictable-only offences."
+    },
+    {
+      "key": "D",
+      "text": "Send the case to the Crown Court, dealing with any bail and representation matters at that hearing."
+    },
+    {
+      "key": "E",
+      "text": "Refer the case to the Court of Appeal for directions on venue."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Under the Crime and Disorder Act 1998, where an adult is charged with an indictable-only offence, the magistrates' court must send the case to the Crown Court without considering allocation. At the first appearance the court deals with the sending, and may address bail, legal representation and other ancillary matters before the Crown Court hears the case. The defendant does not have a choice of venue, and the magistrates do not conduct a trial of an indictable-only offence. Option A is wrong because magistrates have no jurisdiction to try an indictable-only offence; it must be sent to the Crown Court. Option B is wrong because the Crown Court, not a single High Court judge, tries the case; committal to the High Court is not the procedure. Option C is wrong because the court does not discharge the defendant; it sends the case to the Crown Court for trial. Option E is wrong because venue for an indictable-only offence is determined by statute, not by a reference to the Court of Appeal.",
+  "whyWrong": {
+    "A": "Magistrates have no jurisdiction to try an indictable-only offence; it must be sent to the Crown Court.",
+    "B": "The Crown Court, not a single High Court judge, tries the case; committal to the High Court is not the procedure.",
+    "C": "The court does not discharge the defendant; it sends the case to the Crown Court for trial.",
+    "E": "Venue for an indictable-only offence is determined by statute, not by a reference to the Court of Appeal."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Crime and Disorder Act 1998, s 51 (sending cases to the Crown Court)",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/37/section/51"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal system — criminal justice system",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

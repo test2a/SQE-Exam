@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0025",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "stamp-duty-land-tax"
+  ],
+  "stem": "In September 2026 a buyer completes the purchase of a freehold house in Bristol for GBP 640,000. She is resident in the UK and has never owned any property before, and she is buying with no other purchaser. The purchase is not linked to any other transaction. What is the stamp duty land tax payable on the transaction for the 2026/27 tax year?",
+  "options": [
+    {
+      "key": "A",
+      "text": "GBP 22,000"
+    },
+    {
+      "key": "B",
+      "text": "GBP 7,000"
+    },
+    {
+      "key": "C",
+      "text": "GBP 12,000"
+    },
+    {
+      "key": "D",
+      "text": "GBP 17,000"
+    },
+    {
+      "key": "E",
+      "text": "GBP 32,000"
+    }
+  ],
+  "answer": "A",
+  "reasoning": "For 2026/27 the residential SDLT bands in England (Finance Act 2003, s 55 and Sch 4ZA) are 0 per cent on the first GBP 125,000, 2 per cent to GBP 250,000, 5 per cent to GBP 925,000, 10 per cent to GBP 1.5 million and 12 per cent above. First-time buyer relief under Sch 4ZA raises the nil band to GBP 300,000 and charges 5 per cent up to GBP 500,000, but it is withdrawn entirely if the price exceeds GBP 500,000. Because this buyer pays GBP 640,000 the relief is unavailable and standard bands apply. Tax is 0 per cent on GBP 125,000 = GBP 0; 2 per cent on the next GBP 125,000 = GBP 2,500; and 5 per cent on the slice from GBP 250,000 to GBP 640,000 (GBP 390,000) = GBP 19,500. The total is GBP 0 + GBP 2,500 + GBP 19,500 = GBP 22,000. Option C wrongly assumes first-time buyer relief survives above the GBP 500,000 cap, and option E wrongly adds the additional-property surcharge.",
+  "whyWrong": {
+    "B": "GBP 7,000 omits the 2 per cent band and miscalculates the 5 per cent slice.",
+    "C": "GBP 12,000 wrongly applies first-time buyer relief to a price above the GBP 500,000 cap.",
+    "D": "GBP 17,000 ignores the second band and understates the 5 per cent slice.",
+    "E": "GBP 32,000 wrongly adds the 5 per cent additional-property surcharge the buyer does not owe."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Finance Act 2003, s 55 and Sch 4ZA",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/14/section/55"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, Stamp Duty Land Tax: residential property rates (2026/27)",
+      "url": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice — stamp duty land tax",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0014",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "tracing-and-following"
+  ],
+  "stem": "A trustee misappropriates GBP 50,000 of trust money and pays it into her personal bank account, which already contained GBP 10,000 of her own money. She then buys a car for GBP 20,000 and jewellery for GBP 15,000, both of which she still owns. The beneficiaries wish to trace the trust money into these assets. Which statement best describes the beneficiaries' tracing claim?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The beneficiaries have no claim once the money is mixed in the trustee's personal account."
+    },
+    {
+      "key": "B",
+      "text": "The beneficiaries may trace only if the trustee is declared bankrupt."
+    },
+    {
+      "key": "C",
+      "text": "Tracing is available only against the original trustee, never against third parties."
+    },
+    {
+      "key": "D",
+      "text": "The beneficiaries must trace the whole GBP 50,000 into the car, regardless of its value."
+    },
+    {
+      "key": "E",
+      "text": "The beneficiaries may trace into both the car and the jewellery because, the account being a mixed fund, the trustee is presumed to have spent her own money first under the lowest intermediate balance rule."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Where a trustee mixes trust money with her own in a bank account, equity presumes, in the beneficiaries' favour, that she spent her own money first and preserved the trust money, applying the rule in Re Hallett's Estate. To the extent the trust money remains, the beneficiaries may trace it into assets purchased with the mixed fund, subject to the lowest intermediate balance rule, which caps the claim at the lowest balance the account reached. Applying that rule here, the account fell from GBP 60,000 to GBP 25,000 after the purchases (60,000 - 35,000), so trust money of at least GBP 25,000 is treated as remaining. The car and jewellery were bought from the mixed fund and still exist, so the beneficiaries may trace into them, and may elect to take a proportionate share or assert a charge. Option A is wrong because mixing does not destroy the claim; option B imposes a bankruptcy condition that does not exist; option C wrongly limits tracing to the original trustee; option D ignores the lowest intermediate balance cap.",
+  "whyWrong": {
+    "A": "Mixing money in a personal account does not extinguish the equitable tracing claim; Re Hallett's Estate applies.",
+    "B": "Tracing does not depend on the trustee's bankruptcy.",
+    "C": "Tracing may continue against third-party recipients who are not bona fide purchasers for value without notice.",
+    "D": "The claim is limited by the value of the asset and the lowest intermediate balance, not the full sum regardless."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Re Hallett's Estate (1880) 13 Ch D 696",
+      "url": "https://www.bailii.org/ew/cases/EWHC/Ch/1880/J81.html"
+    },
+    {
+      "type": "case",
+      "cite": "Boscawen v Bajwa [1995] EWCA Civ 15",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1995/15.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — tracing and following",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

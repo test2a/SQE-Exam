@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0018",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "easements-and-profits"
+  ],
+  "stem": "The owner of a farm has for twelve years drawn water from a spring on his neighbour's registered land to supply his house and livestock, openly and without permission. There is no deed granting the right and never has been. A newly appointed solicitor for the farmer asks whether he can rely on that use as a prescriptive easement if the neighbour now blocks the supply. The farmer cannot produce any lost grant or old conveyance, and the twelve years of use is the only evidence. Which statement best describes the position on prescription?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The farmer has a good prescriptive claim, because any continuous use for more than ten years establishes an easement by prescription."
+    },
+    {
+      "key": "B",
+      "text": "The farmer's claim is weak, because prescription at common law, by lost modern grant or under the Prescription Act 1832 requires at least twenty years' use of the right, and twelve years falls short of that period."
+    },
+    {
+      "key": "C",
+      "text": "Speculation about lost modern grant can supply the missing grant, so the farmer need only show recent use without permission."
+    },
+    {
+      "key": "D",
+      "text": "The farmer automatically acquires the right after twelve years because the use is open and without permission."
+    },
+    {
+      "key": "E",
+      "text": "The farmer's use creates no easement at all, because drawing water is a profit à prendre and cannot be acquired by prescription."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Easements may be acquired by prescription at common law, by the fiction of lost modern grant, or under the Prescription Act 1832. Under s 2 of the Prescription Act 1832 a claim to a way or other easement (including the use of water) by as-of-right use requires twenty years' actual enjoyment without interruption (forty years making the right absolute), and the lost modern grant fiction in practice also requires about twenty years of use before a grant will be presumed. Twelve years falls short of both periods, so no prescriptive right has yet accrued. Open use without permission is a necessary ingredient of 'as of right' use, but it does not of itself create the right before the required period has run. The farmer's lack of any deed or lost grant matters because no express or implied grant supports him. Options A and D misstate the required period, C wrongly treats lost modern grant as available on recent use alone, and E confuses an easement with a profit. On these facts the prescriptive claim is weak.",
+  "whyWrong": {
+    "A": "Twelve years, and certainly ten, is below the twenty-year period required for prescription of an easement on the usual bases.",
+    "C": "Lost modern grant requires a long period of proven use before the court will presume a grant; it cannot be invoked on the strength of recent use alone.",
+    "D": "There is no automatic acquisition at twelve years; the required prescriptive periods are longer.",
+    "E": "A right to take water for domestic and agricultural needs can operate as an easement or profit, but the objection here is the period of use, and in any event drawing water can be prescriptively acquired."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Prescription Act 1832, s 1 and s 2",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4/2-3/71"
+    },
+    {
+      "type": "case",
+      "cite": "Dalton v Angus (1881) 6 App Cas 740 (lost modern grant)",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1881/J55.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land — easements and profits",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

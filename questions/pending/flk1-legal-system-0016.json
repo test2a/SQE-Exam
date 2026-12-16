@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0016",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "precedent-and-courts"
+  ],
+  "stem": "A solicitor is advising on a commercial dispute about the meaning of a clause in a standard form contract. The Court of Appeal has twice decided the point in a way favourable to the solicitor's client. The Supreme Court has since, in an unrelated case, made observations that cast doubt on the reasoning of those Court of Appeal decisions but has not expressly overruled or departed from them. A High Court judge is now hearing the client's case. The client asks whether the judge is bound to follow the Court of Appeal decisions. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The judge must follow the Court of Appeal decisions, because a High Court judge is bound by the decisions of a superior court even where the Supreme Court has cast doubt on their reasoning."
+    },
+    {
+      "key": "B",
+      "text": "The judge is bound by the Court of Appeal decisions only if they were decided after the Supreme Court's observations, because later cases always prevail over earlier ones."
+    },
+    {
+      "key": "C",
+      "text": "The judge may decline to follow the Court of Appeal decisions because they are only persuasive authority for a court of co-ordinate jurisdiction."
+    },
+    {
+      "key": "D",
+      "text": "The judge must follow the Supreme Court's observations as if they were a binding ruling, because any statement by the Supreme Court binds all lower courts."
+    },
+    {
+      "key": "E",
+      "text": "The judge is entirely free to disregard all prior authority and decide the point afresh, because questions of contractual interpretation are always matters of fact for each court."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The doctrine of precedent means that a High Court judge is bound by decisions of the Court of Appeal on the same point of law, a hierarchy reflected in the appellate structure confirmed by section 40 of the Constitutional Reform Act 2005. That binding force is not displaced merely because the Supreme Court has, in an unrelated case, expressed doubts about the reasoning: only a decision of the Supreme Court that overrules or departs from the Court of Appeal authority, or distinguishes it, removes the binding effect. Observations that fall short of overruling leave the Court of Appeal decisions intact, and a first-instance judge must apply them. Option A is correct. Options B, C, D and E are wrong: B invents a rule that a later case always prevails, C wrongly treats Court of Appeal decisions as merely persuasive, D mistakes obiter observations for a binding overruling, and E ignores the hierarchy of authority for questions of law.",
+  "whyWrong": {
+    "B": "There is no rule that a later decision always prevails; binding force depends on the hierarchy of courts, not the chronological order of cases.",
+    "C": "Court of Appeal decisions are binding on the High Court, not merely persuasive; co-ordinate jurisdiction applies between courts at the same level.",
+    "D": "Doubts expressed by the Supreme Court in an unrelated case are observations, not a binding ruling that overrules the Court of Appeal.",
+    "E": "Contractual interpretation is a question of law constrained by precedent; a judge is not free to disregard binding authority."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Constitutional Reform Act 2005, s 40",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/40"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal system — precedent and the courts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

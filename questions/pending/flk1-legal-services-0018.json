@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0018",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "financial-services"
+  ],
+  "stem": "A solicitor advises a client on a mortgage-backed investment product, a regulated activity beyond the scope permitted under the firm's designated professional body arrangements. The firm is not FCA-authorised. What is the consequence of the firm carrying on that regulated activity?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm commits a criminal offence under FSMA 2000, s 19 by carrying on a regulated activity without authorisation or exemption, and any agreement may be unenforceable."
+    },
+    {
+      "key": "B",
+      "text": "There is no consequence because solicitors may advise on any financial product."
+    },
+    {
+      "key": "C",
+      "text": "The firm is merely liable to a small administrative fine."
+    },
+    {
+      "key": "D",
+      "text": "The client's transaction is automatically valid with no regulatory issue."
+    },
+    {
+      "key": "E",
+      "text": "The SRA will always authorise the activity retrospectively."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Under the Financial Services and Markets Act 2000, s 19, no person may carry on a regulated activity in the United Kingdom unless authorised or exempt. Carrying on a regulated activity without authorisation is an offence under s 23, punishable by imprisonment or a fine, and the general prohibition in s 19 also renders certain agreements unenforceable under s 26 and gives the client a right to recover money or property under s 30, together with the ability to apply to the court to unwind the transaction. The designated professional body regime permits only activities within the SRA's Financial Services (Scope) Rules; advising on a product outside that scope requires FCA authorisation. Options B, C, D and E misstate the consequence; the offence is criminal and the regulatory and civil consequences are significant.",
+  "whyWrong": {
+    "B": "Solicitors may not advise on any financial product; the DPB regime is limited in scope.",
+    "C": "The consequence is a criminal offence, not merely a small administrative fine.",
+    "D": "The agreement may be unenforceable and the client may have statutory remedies.",
+    "E": "The SRA does not retrospectively authorise regulated activities."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Financial Services and Markets Act 2000, ss 19, 23, 26 and 30",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/19"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — financial services regulation",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

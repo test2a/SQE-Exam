@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0051",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "company-formation-and-constitution"
+  ],
+  "stem": "Two individuals wish to start a software business. They sign a memorandum of association and deliver an application for registration to Companies House with bespoke articles. The bespoke articles adopt the model articles except where they are inconsistent, and contain a clause on how directors are appointed that conflicts with the model articles. A dispute arises about which provision governs the appointment of directors. Which statement best describes the effect of the company's constitution?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The bespoke articles govern, and to the extent they conflict the model articles are displaced, because the constitution operates as a contract binding the company and its members."
+    },
+    {
+      "key": "B",
+      "text": "The model articles always prevail, because they are prescribed by statute and cannot be displaced by bespoke provisions."
+    },
+    {
+      "key": "C",
+      "text": "Neither provision governs, because the conflicting articles make the constitution void and the company cannot be registered."
+    },
+    {
+      "key": "D",
+      "text": "The bespoke articles bind only the directors personally and have no effect on the company or its members."
+    },
+    {
+      "key": "E",
+      "text": "The bespoke articles govern only if they are separately registered at Companies House as a special resolution."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A company's constitution comprises its articles and any applicable resolutions and agreements (Companies Act 2006, s 17). Section 33(1) provides that the provisions of a company's constitution bind the company and its members to the same extent as if there were covenants on the part of the company and of each member to observe them. Where bespoke articles are adopted and the model articles are incorporated only to the extent that they are not modified or excluded, the bespoke provision prevails over a conflicting model provision. Here the bespoke articles expressly state that the model articles apply except where inconsistent, so the bespoke appointment clause governs. Registration with a memorandum under ss 7 and 8 forms the company, and s 33 gives the constitution contractual force. Options B, C, D and E are each wrong: the model articles are defaults, a conflict does not void the constitution, the articles bind the company and members not only the directors, and no separate registration as a special resolution is required.",
+  "whyWrong": {
+    "B": "The model articles are default provisions that apply only so far as they are not modified or excluded by bespoke articles; they are not a mandatory statutory code.",
+    "C": "A conflict between adopted articles does not render the constitution void, and the company is validly formed under sections 7 and 8; the bespoke provision simply prevails.",
+    "D": "Section 33(1) makes the constitution bind the company and its members, not merely the directors personally, so the articles have full constitutional effect.",
+    "E": "The articles take effect as part of the constitution on adoption; there is no separate requirement to register them as a special resolution for them to bind the company and members."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 17 and 33",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/33"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 7 and 8",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/8"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — company formation and constitution",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

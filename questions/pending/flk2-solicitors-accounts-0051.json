@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0051",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "interest"
+  ],
+  "stem": "Your firm acts for a client on the sale of her house. On 1 March the net proceeds of sale are received into the firm's client account, and completion of her purchase is delayed until 1 August. The firm's signed retainer contains a clause, initialled by the client after the solicitor had explained it, that no interest is paid on client money held for less than six months. The client now asks for interest for the five months during which the money was held. Which statement best describes the firm's position under the SRA Accounts Rules?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No interest is payable, because rule 7.2 permits a written agreement for a different arrangement where the client has sufficient information for informed consent, and the clause was explained and initialled."
+    },
+    {
+      "key": "B",
+      "text": "A fair sum of interest must be paid, because rule 7.1 imposes a duty that cannot be varied by agreement."
+    },
+    {
+      "key": "C",
+      "text": "The firm must pay the interest it actually earned on the money, because client money is held on trust."
+    },
+    {
+      "key": "D",
+      "text": "The clause is ineffective because a client cannot agree in advance to waive interest on money not yet received."
+    },
+    {
+      "key": "E",
+      "text": "The firm must pay interest because the SRA Accounts Rules require interest on all client money held for more than three months."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Rule 7.1 of the SRA Accounts Rules 2019 requires a firm to account to clients or third parties for a fair sum of interest on client money held on their behalf. Rule 7.2 allows the firm and the client to come to a different arrangement by a written agreement as to the payment of interest, provided the firm gives sufficient information to enable the client to give informed consent. Here the retainer was in writing, the no-interest clause was explained by the solicitor and initialled by the client, and the money was held for five months, within the six-month period in the clause. The client therefore gave informed consent to the different arrangement, and no interest is payable under rule 7.2. The firm should keep evidence of the explanation and the client's agreement. Had there been no effective agreement, the firm would have had to account for a fair sum under rule 7.1, but that is not the position on these facts. Options B, C, D and E are wrong: rule 7.2 permits a written variation, the duty is for a fair sum rather than actual earnings, advance agreements are permitted, and there is no three-month rule.",
+  "whyWrong": {
+    "B": "Rule 7.2 expressly permits a written agreement for a different arrangement as to interest, provided sufficient information is given for informed consent.",
+    "C": "The duty under rule 7.1 is to account for a fair sum of interest, not merely interest actually earned; in any event rule 7.2 permits a different arrangement here.",
+    "D": "Rule 7.2 contains no prohibition on agreeing in advance; the agreement may be made in the retainer if informed consent is established.",
+    "E": "There is no three-month rule in the SRA Accounts Rules; the obligation is for a fair sum under rule 7.1 or a valid written agreement under rule 7.2."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 7",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — interest",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

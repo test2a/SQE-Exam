@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0020",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "money-laundering-and-sanctions"
+  ],
+  "stem": "A solicitor acts for a client on the purchase of a company that owns a chain of retail stores. The client is a politically exposed person within the meaning of the Money Laundering Regulations, and the purchase is being funded from a bank in a country identified by the Financial Action Task Force as having serious strategic deficiencies. The solicitor's firm is a relevant person for anti-money-laundering purposes. The solicitor asks what level of customer due diligence the firm must apply. Which statement best describes the position under the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Standard customer due diligence is sufficient, because the client is buying a company rather than residential property."
+    },
+    {
+      "key": "B",
+      "text": "Simplified due diligence may be applied, because the client is a business purchaser and the transaction is commercial."
+    },
+    {
+      "key": "C",
+      "text": "The firm must apply enhanced customer due diligence and enhanced ongoing monitoring, because the client is a politically exposed person and is connected with a high-risk jurisdiction."
+    },
+    {
+      "key": "D",
+      "text": "No customer due diligence is required, because the client is a company and not an individual."
+    },
+    {
+      "key": "E",
+      "text": "The firm may rely entirely on the foreign bank's own due diligence and need not carry out any checks itself."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Regulation 33 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 requires a relevant person to apply enhanced customer due diligence measures and enhanced ongoing monitoring where the risk of money laundering or terrorist financing is high. That includes cases where the customer is a politically exposed person (regulation 35) and where the customer or transaction is connected with a country identified by credible sources such as the Financial Action Task Force as having deficient anti-money-laundering systems. Both features are present here, so enhanced measures and enhanced ongoing monitoring are mandatory. Option A applies only standard measures. Option B wrongly applies simplified measures to a high-risk case. Options A, B, D and E are all wrong: A applies only standard measures, B wrongly applies simplified measures to a high-risk case, D ignores that companies are customers requiring due diligence, and E wrongly permits total reliance without the firm's own checks.",
+  "whyWrong": {
+    "A": "The corporate nature of the purchase does not lower the risk; the PEP status and high-risk jurisdiction trigger enhanced measures.",
+    "B": "Simplified due diligence is not available where the risk is high; regulation 33 mandates enhanced measures.",
+    "D": "Customer due diligence is required for corporate customers as well as individuals, and this client carries high-risk features.",
+    "E": "Reliance on a third party does not remove the firm's own obligation to apply due diligence, especially in a high-risk case."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, reg 33",
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/33"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal services — money laundering and sanctions",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

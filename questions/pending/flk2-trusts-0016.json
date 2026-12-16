@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0016",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "breach-of-trust-and-remedies"
+  ],
+  "stem": "A trust has two trustees. The first trustee dishonestly transferred GBP 60,000 of trust money to a friend as a gift, knowing it was a breach of trust. The second trustee, who was not party to the transfer and did not authorise it, only later discovered the breach but took no steps to recover the money once fully aware of it. The beneficiaries bring a claim. Which statement best describes the second trustee's potential liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The second trustee may be liable for breach of fiduciary duty if, knowing of the breach, she failed to take reasonable steps to recover the trust money, but she is not automatically liable for the first trustee's dishonesty."
+    },
+    {
+      "key": "B",
+      "text": "The second trustee is liable only if she personally benefited from the transfer."
+    },
+    {
+      "key": "C",
+      "text": "The second trustee is automatically liable for the full GBP 60,000 because all trustees are jointly and severally liable for any breach."
+    },
+    {
+      "key": "D",
+      "text": "The second trustee has no liability because she did not make the transfer."
+    },
+    {
+      "key": "E",
+      "text": "The second trustee is liable only to the first trustee."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A trustee is not liable for another trustee's breach merely because she is a co-trustee; the principle in Townley v Sherborne is that trustees are not insurers of each other, particularly where a breach is committed by a co-trustee acting alone. However, a trustee who becomes aware of a breach has a duty to take reasonable steps to protect the trust and recover trust property, and a failure to act once fully aware can itself constitute a breach of fiduciary duty (see the accessory principles in Barnes v Addy and the duty to act in Williams v Byron). The second trustee is therefore potentially liable for her own failure to act, but not automatically for the first trustee's dishonesty where she did not participate or authorise it. Option B ignores her independent duty to act; option C wrongly imposes automatic joint liability; options D and E misstate the position.",
+  "whyWrong": {
+    "B": "Personal benefit is not the only route to liability; a failure to act on a known breach can itself be a breach.",
+    "C": "Trustees are not automatically liable for a co-trustee's dishonesty; Townley v Sherborne applies.",
+    "D": "A failure to take steps after discovering a breach can itself constitute a breach of duty.",
+    "E": "The claim belongs to the beneficiaries, not to the first trustee."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Townley v Sherborne (1634) J Bridg 35",
+      "url": "https://www.bailii.org/ew/cases/EWHC/Ch/1634/J16.html"
+    },
+    {
+      "type": "case",
+      "cite": "Barnes v Addy (1874) LR 9 Ch App 244",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1874/J1.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — breach of trust and remedies",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

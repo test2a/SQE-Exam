@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0015",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "inheritance-tax-reliefs"
+  ],
+  "stem": "A widow dies in May 2026 leaving an estate worth GBP 900,000. Her will leaves her entire estate to her two children equally. Her husband died in 2015 and left all of his estate to her, so none of his nil rate band or residence nil rate band was used. She owned and lived in her home, worth GBP 600,000, until her death. Ignoring any other reliefs, what inheritance tax is payable on death for the 2026/27 tax year?",
+  "options": [
+    {
+      "key": "A",
+      "text": "GBP 140,000"
+    },
+    {
+      "key": "B",
+      "text": "GBP 400,000"
+    },
+    {
+      "key": "C",
+      "text": "GBP 220,000"
+    },
+    {
+      "key": "D",
+      "text": "GBP 160,000"
+    },
+    {
+      "key": "E",
+      "text": "Nil"
+    }
+  ],
+  "answer": "E",
+  "reasoning": "For 2026/27 the inheritance tax nil rate band is GBP 325,000 and the residence nil rate band is GBP 175,000 (both frozen by Finance Act 2021 at current levels until at least 5 April 2031). Where a spouse dies not using their nil rate band, the survivor's available band is increased by the unused percentage under Inheritance Tax Act 1984, s 8A. Here the husband used none of his bands, so the widow may claim 100 per cent of his nil rate band (an extra GBP 325,000) and 100 per cent of his residence nil rate band (an extra GBP 175,000). Her total threshold is GBP 325,000 + GBP 325,000 + GBP 175,000 + GBP 175,000 = GBP 1,000,000. Because the estate of GBP 900,000 is below that threshold, no tax is payable. Option B ignores both transferable bands; options A, C and D wrongly assume some tax applies and misallocate which band is transferable.",
+  "whyWrong": {
+    "A": "GBP 140,000 wrongly assumes only the residence nil rate band is transferable and ignores the transferable nil rate band.",
+    "B": "GBP 400,000 ignores both transferable bands and the residence nil rate band entirely.",
+    "C": "GBP 220,000 ignores the transferable residence nil rate band and miscalculates the nil band.",
+    "D": "GBP 160,000 ignores the transferable nil rate band and the full residence nil rate band."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, ss 8A and 8G (transferable nil rate band and residence nil rate band)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/8G"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, Inheritance Tax thresholds and rates (2026/27)",
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-inheritance-tax-thresholds-and-interest-rates"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — inheritance tax reliefs",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0034",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-income-and-corporation-tax"
+  ],
+  "stem": "A client runs an architectural practice as a sole trader. Her trading profit for the year to 5 April 2027 is 110,000 pounds and she has no other income, no savings and no dividends. She makes no pension contributions and no Gift Aid donations, so her adjusted net income is 110,000 pounds. She has read that an extra 2 pounds of profit in this range costs 1.20 pounds and asks why the rate is said to be 60 per cent when the higher rate is 40 per cent. Her accountant agrees to work the liability for 2026/27, before national insurance, so that the point can be shown. Which figure is right?",
+  "options": [
+    {
+      "key": "A",
+      "text": "33,432 pounds, because the allowance tapers above 100,000 pounds and the higher rate then runs over the withdrawn slice."
+    },
+    {
+      "key": "B",
+      "text": "31,432 pounds, because the personal allowance survives in full and income above the basic rate limit bears 40 per cent."
+    },
+    {
+      "key": "C",
+      "text": "29,432 pounds, because the taper is ignored and the whole profit above the personal allowance bears the higher rate."
+    },
+    {
+      "key": "D",
+      "text": "36,472 pounds, because the allowance is kept in full and the whole of her income above it bears the higher rate."
+    },
+    {
+      "key": "E",
+      "text": "41,888.60 pounds, because the profit is charged to income tax and to Class 4 national insurance as well."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The personal allowance for 2026/27 is 12,570 pounds and falls by 1 pound for every 2 pounds of adjusted net income above 100,000 pounds. With adjusted net income of 110,000 pounds the excess is 10,000 pounds, so the allowance drops by 5,000 pounds to 7,570 pounds and taxable income is 110,000 minus 7,570, which is 102,430 pounds. The basic rate of 20 per cent takes the first 37,700 pounds, which is 7,540 pounds, and the higher rate of 40 per cent takes the remaining 64,730 pounds, which is 25,892 pounds, giving 33,432 pounds. That is where the 60 per cent comes from. Two more pounds of profit withdraw 1 pound of allowance, so the extra 2 pounds produce 2 pounds of taxable income instead of one, and both are taxed at 40 per cent: the pound of extra profit is charged, and the pound of income the withdrawn allowance used to cover is charged as well. The extra tax is 80 pence on 2 pounds, which is 60 per cent within the zone. Option D is the closest distractor: on an allowance of 12,570 pounds the taxable income is 97,430 pounds, and charging 20 per cent only to the basic rate limit and 40 per cent above it on that basis gives 7,540 pounds plus 28,932 pounds.",
+  "whyWrong": {
+    "B": "This keeps the 12,570 pound allowance, which is wrong above 100,000 pounds, and then charges the higher rate to all of the taxable income above 37,700 pounds: 7,540 pounds plus 23,892 pounds is 31,432 pounds, which is the full-allowance answer and not 33,432 pounds.",
+    "C": "Ignoring the taper keeps the full allowance, and then taxing all of the 97,430 pounds of taxable income at 40 per cent gives 38,972 pounds. A figure of 29,432 pounds cannot follow from that mistake, and the higher rate applies only above the 37,700 pound basic limit.",
+    "D": "This keeps the full allowance and then charges all of the income above it at 40 per cent, which gives 38,972 pounds rather than 36,472 pounds. The basic rate still takes the first 37,700 pounds of taxable income at 20 per cent.",
+    "E": "This adds Class 4 national insurance of 8,456.60 pounds to the 33,432 pounds of income tax, giving 41,888.60 pounds, but the question asks for income tax alone. Class 4 is charged at 6 per cent between 12,570 and 50,270 pounds and at 2 per cent above 50,270 pounds."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and Personal Allowances (2026 to 2027: personal allowance 12,570 pounds reduced by 1 pound for every 2 pounds of adjusted net income above 100,000 pounds, nil at 125,140 pounds)",
+      "url": "https://www.gov.uk/income-tax-rates"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Income Tax rates and allowances for current and previous tax years (basic rate 20 per cent up to 37,700 pounds, higher rate 40 per cent to 125,140 pounds, additional rate 45 per cent above)",
+      "url": "https://www.gov.uk/government/publications/rates-and-allowances-income-tax/income-tax-rates-and-allowances-current-and-past"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, Personal Allowances: adjusted net income (adjusted net income is total taxable income before personal allowances, less trading losses, grossed-up Gift Aid and grossed-up relief-at-source pension contributions)",
+      "url": "https://www.gov.uk/guidance/adjusted-net-income"
+    }
+  ],
+  "lawAsOf": "2026-12-03",
+  "specRef": "FLK1 Business law and practice - business taxation: the personal allowance taper above 100,000 pounds and the effective marginal rate in the taper zone (2026/27)",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:bharatcode/deepseek-v4.1-flash:author-76",
+  "createdAt": "2026-12-15T10:19:59.631Z"
+}

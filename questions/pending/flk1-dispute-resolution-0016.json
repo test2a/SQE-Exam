@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0016",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "interim-applications"
+  ],
+  "stem": "Your firm acts for a claimant in a breach of contract claim where there is a real risk that the defendant will dispose of its only valuable asset before trial. The claimant seeks an interim injunction restraining the defendant from dealing with that asset. What must the claimant satisfy the court of when applying for this interim relief?",
+  "options": [
+    {
+      "key": "A",
+      "text": "That there is a serious question to be tried, that damages would not be an adequate remedy, and that the balance of convenience favours granting the injunction."
+    },
+    {
+      "key": "B",
+      "text": "That the claimant will probably win at trial and that damages would be an adequate remedy."
+    },
+    {
+      "key": "C",
+      "text": "That the defendant has already been convicted of fraud in separate proceedings."
+    },
+    {
+      "key": "D",
+      "text": "That the claimant has paid the full amount claimed into court as security."
+    },
+    {
+      "key": "E",
+      "text": "That the trial has been listed within the next seven days."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The court's power to grant an interim injunction is in section 37 of the Senior Courts Act 1981, and the principles are set out in American Cyanamid Co v Ethicon Ltd. The court asks whether there is a serious question to be tried, then whether damages would be an adequate remedy for the claimant and, conversely, whether the defendant could be adequately compensated under the undertaking in damages if the injunction proved unjustified. If damages are inadequate on both sides, the court weighs the balance of convenience. Here the claimant must show these matters; the threat of dissipation of the only asset supports the application. Option B is wrong because the claimant need only show a serious question to be tried, not a probability of winning, and inadequacy of damages is a factor not a bar. Option C is wrong because no prior criminal conviction is required; the remedy is civil and the court applies the American Cyanamid guidelines. Option D is wrong because there is no rule requiring the claimant to pay the whole amount claimed into court to obtain an interim injunction. Option E is wrong because a trial date within seven days is not a precondition, and an imminent trial would often make interim relief unnecessary.",
+  "whyWrong": {
+    "B": "The claimant need only show a serious question to be tried, not a probability of winning, and inadequacy of damages is a factor not a bar.",
+    "C": "No prior criminal conviction is required; the remedy is civil and the court applies the American Cyanamid guidelines.",
+    "D": "There is no rule requiring the claimant to pay the whole amount claimed into court to obtain an interim injunction.",
+    "E": "A trial date within seven days is not a precondition, and an imminent trial would often make interim relief unnecessary."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "American Cyanamid Co v Ethicon Ltd [1975] AC 396",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1975/1.html"
+    },
+    {
+      "type": "statute",
+      "cite": "Senior Courts Act 1981, s 37",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/37"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute resolution — interim applications",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z"
+}
