@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0054",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "tort-defences-and-limitation"
+  ],
+  "stem": "In 2009 a firm of architects designed and supervised the construction of an extension to a hotel owned by a client. The works were completed in 2010. In March 2024 the client discovered extensive cracking caused by the architects' negligent design of the foundations, a defect that could not reasonably have been discovered earlier. In January 2026 the client issued proceedings for damages for negligence, claiming the cost of repairs. The architects admit the negligence but plead limitation. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claim is barred, because section 14B of the Limitation Act 1980 imposes a longstop of fifteen years from the negligent act or omission, which expired before the claim was issued."
+    },
+    {
+      "key": "B",
+      "text": "The claim is in time, because the three-year period in section 14A runs from the date the damage was discovered, and that period had not expired."
+    },
+    {
+      "key": "C",
+      "text": "The claim is in time, because the ordinary six-year period in section 2 runs from the date the damage occurred, which was 2024."
+    },
+    {
+      "key": "D",
+      "text": "The claim is barred, because a claim in tort arising from building works must be brought within twelve years of completion under the Limitation Act 1980."
+    },
+    {
+      "key": "E",
+      "text": "The claim is in time, because the fifteen-year longstop runs from the date the claimant discovered the damage, not from the negligent act."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The Limitation Act 1980, section 14A, gives a claimant three years from the date of knowledge for a negligence claim where the damage is latent, but section 14B imposes an overriding longstop: no such action may be brought more than fifteen years after the act or omission alleged to constitute the negligence. The longstop runs from the defendant's conduct, not from the date the damage is discovered. Here the negligent design and supervision occurred in 2009 and 2010, so the fifteen-year period expired in 2025. The client discovered the cracking in March 2024 and issued proceedings in January 2026, within three years of knowledge but after the longstop. The claim is therefore statute-barred, and the architects' admission of negligence does not assist. Options B, C, D and E are wrong: B relies on section 14A while ignoring the section 14B longstop, C applies the ordinary six-year period, D invents a twelve-year period, and E wrongly runs the longstop from discovery.",
+  "whyWrong": {
+    "B": "Section 14A is subject to the fifteen-year longstop in section 14B, which had already expired before the claim was issued.",
+    "C": "Section 14A(2) disapplies the ordinary six-year period in section 2 for latent damage claims of this kind.",
+    "D": "The Limitation Act 1980 contains no twelve-year period for building negligence; twelve years applies to actions on a specialty under section 8.",
+    "E": "Section 14B runs the fifteen-year longstop from the negligent act or omission, not from the date the claimant discovered the damage."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 14B",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/14B"
+    },
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 14A",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/14A"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — defences and limitation in tort",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0021",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "formation-offer-and-acceptance"
+  ],
+  "stem": "A commercial buyer for a bicycle retailer emails a frame maker: 'We would like to order 300 steel road frames at £150 each for delivery by 1 September.' The maker replies the same day: 'We can supply 300 frames at £165 each, delivery by 1 September.' The buyer answers: 'Agreed, please proceed at £165.' The maker begins production. The buyer's printed purchase order, which arrives by post afterwards, has a clause on its back referring disputes to arbitration. The maker never returns or signs the order. A defect in the frames sparks a dispute about price. Which statement best describes whether the maker is bound to arbitrate?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The maker is bound, because it accepted the buyer's order by starting production, which incorporates all the buyer's printed terms."
+    },
+    {
+      "key": "B",
+      "text": "The maker is bound, because the buyer's order is the last document in the exchange and the last shot wins the battle of the forms in every case."
+    },
+    {
+      "key": "C",
+      "text": "The maker is not bound, because the buyer accepted the maker's counter-offer at £165 before the printed order arrived, so the order's arbitration clause was never incorporated."
+    },
+    {
+      "key": "D",
+      "text": "The maker is bound, because a course of dealing between the parties means every printed condition is automatically incorporated."
+    },
+    {
+      "key": "E",
+      "text": "The maker is not bound, because a contract for the sale of goods is unenforceable unless the parties sign a single written document."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "A reply that varies the terms of an offer is a counter-offer, which kills the original offer and cannot be accepted so as to revive it: Hyde v Wrench (1840) 3 Beav 334. Here the maker's £165 email was a counter-offer; the buyer's 'agreed, please proceed at £165' was an unqualified acceptance, so the contract was formed on those terms before the printed purchase order ever arrived. A document sent after formation cannot introduce terms: the order is no more than a post-contractual record. The maker's production merely performed an existing contract and neither accepted the order nor incorporated its arbitration clause. A battle of the forms is resolved by traditional offer-and-acceptance analysis, not by a rule that the last document always prevails. Nor does mere past dealing make an unsigned post-formation document binding. Option C correctly concludes that no arbitration clause was agreed. Options A, B, D and E are wrong: A mistakes performance for acceptance of the order; B invokes a last-shot rule that does not exist; D relies on a course of dealing that never incorporated this document; and E wrongly asserts contracts of sale must be in a signed writing.",
+  "whyWrong": {
+    "A": "Performance of the already-formed contract was not an acceptance of the later purchase order, so its terms are not incorporated.",
+    "B": "There is no rule that the last document always wins; here the contract had already concluded, so the order came too late.",
+    "D": "A course of dealing only incorporates terms known and consistently used; a single post-contractual document does not.",
+    "E": "A contract for the sale of goods is enforceable without any signed document; writing is not generally required."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Hyde v Wrench (1840) 3 Beav 334",
+      "url": "https://www.bailii.org/ew/cases/EWHC/Ch/1840/J71.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — formation, offer and acceptance (counter-offer and the battle of the forms)",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z",
+  "verifiedAt": "2026-12-16T09:39:09.919Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-403",
+      "agent:bharatcode/glm-5.3-flash:verifier-413"
+    ],
+    "lawCheckedAt": "2026-12-16T08:37:54.468Z",
+    "disputesResolved": 0
+  }
+}

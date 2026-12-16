@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0055",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "inheritance-tax-lifetime-and-death"
+  ],
+  "stem": "A man died on 1 December 2026 domiciled in England and Wales. On 1 May 2021 he had given GBP 400,000 to his son. He had used his annual exemption in full in every year and made no other lifetime transfers. By his will he left his entire estate, worth GBP 600,000, to his wife, who survived him. The estate consists of cash and quoted shares and includes no residential property. Ignoring the residence nil rate band, what inheritance tax is payable as a result of his death in the 2026/27 tax year?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Nil, because the gift was a potentially exempt transfer and more than three years had passed by the date of death."
+    },
+    {
+      "key": "B",
+      "text": "GBP 30,000, being 40 per cent of the GBP 75,000 by which the gift exceeded the nil rate band."
+    },
+    {
+      "key": "C",
+      "text": "GBP 12,000, being 40 per cent of the GBP 30,000 tax on the GBP 75,000 excess, reflecting taper relief for a transfer made more than five but not more than six years before death."
+    },
+    {
+      "key": "D",
+      "text": "GBP 18,000, being 60 per cent of the GBP 30,000 tax, reflecting taper relief for a transfer made more than four but not more than five years before death."
+    },
+    {
+      "key": "E",
+      "text": "GBP 24,000, being 80 per cent of the GBP 30,000 tax, reflecting taper relief for a transfer made more than three but not more than four years before death."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "The GBP 400,000 gift to the son in May 2021 was a potentially exempt transfer. Because the donor died within seven years (on 1 December 2026, about five years and seven months later), it fails and becomes chargeable: Inheritance Tax Act 1984, s 3A. The death estate passes to the wife and is wholly exempt under s 18, so it bears no tax. The chargeable transfer is taxed using the nil rate band of GBP 325,000 (s 7 and Sch 1): GBP 400,000 less GBP 325,000 = GBP 75,000. At the death rate of 40 per cent the tax would be GBP 30,000. Because the transfer was made more than five but not more than six years before death, s 7(4)(c) charges tax at 40 per cent of that rate, so the tax is GBP 30,000 times 40 per cent = GBP 12,000. Options A, B, D and E are wrong: A treats the failed transfer as exempt, B omits taper relief, D applies the four-to-five-year band, and E applies the three-to-four-year band.",
+  "whyWrong": {
+    "A": "A potentially exempt transfer fails if the donor dies within seven years; the gift here was made about five years and seven months before death, so it is chargeable, subject only to taper relief.",
+    "B": "GBP 30,000 is the tax before taper relief; s 7(4) reduces the rate because the transfer was made more than five years before death.",
+    "D": "GBP 18,000 applies the 60 per cent rate for a transfer more than four but not more than five years before death; this transfer was more than five years before death, so the 40 per cent rate applies.",
+    "E": "GBP 24,000 applies the 80 per cent rate for a transfer more than three but not more than four years before death; the transfer here falls in the five-to-six-year band."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 7(4) and Sch 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/7"
+    },
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 18 (transfers between spouses)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/18"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and administration of estates — inheritance tax on lifetime transfers and death",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0041",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-401",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened VATA 1994 s 25 via r.jina.ai: s 25(1)-(2) requires VAT to be accounted for per prescribed accounting period with input tax credited against output tax. Arithmetic: 48,000 - 31,000 = 17,000, so D is correct; closest distractor C fails because it ignores the s 25(2) input-tax credit. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1994/23/section/25"
+  ],
+  "checkedAt": "2026-12-16T08:36:38.455Z"
+}

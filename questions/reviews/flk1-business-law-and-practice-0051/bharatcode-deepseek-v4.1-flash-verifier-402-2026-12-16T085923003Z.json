@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0051",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-402",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Companies Act 2006 s 33 (title confirmed): s 33(1) binds the company and its members to observe the constitution as if covenants. Bespoke articles displace inconsistent model articles, so A is correct. Closest distractor E fails because articles are delivered with the application under s 9 and take effect on registration; no separate registration as a special resolution is required (special resolution is the amendment route under s 21). B fails because model articles are defaults, C because conflict does not void the constitution, and D because s 33 binds the company and members, not only directors personally.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/33"
+  ],
+  "checkedAt": "2026-12-16T08:59:23.004Z"
+}

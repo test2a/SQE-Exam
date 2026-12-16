@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0019",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-403",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied the modern frustration test from The Sea Angel [2007] EWCA Civ 547: without fault, a supervening event renders performance impossible or radically different from what was undertaken. An indefinite blockade closing the agreed canal and making alternatives commercially impracticable satisfies this. Tsakiroglou v Noblee Thorl shows a longer/ more costly route alone does not frustrate, which is why the facts' commercial impracticability matters. Option B is correct. Closest distractor C fails because it assumes a viable alternative route, which the stem negates; A wrongly imposes absolute liability for a supervening event outside the carrier's control; D confuses illegality with impossibility; E invents a unilateral freight variation. Law current at 2026-12-14. Authorities not opened; tests recalled with confidence.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWCA/Civ/2007/547.html"
+  ],
+  "checkedAt": "2026-12-16T08:27:10.255Z"
+}

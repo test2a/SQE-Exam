@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0023",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-404",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied Walford v Miles [1992] 2 AC 128 and May & Butcher Ltd v R: a bare agreement to agree or negotiate in good faith is unenforceable for uncertainty, so D is right. Closest distractor A fails because a court will not fix an essential price the parties left open; B states a rule English law rejects; C wrongly says commercial parties need no certain terms; E misstates SOGA 1979 s 8 (reasonable price implied only in a concluded sale with no price agreed, not stalled negotiations).",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1992/1.html"
+  ],
+  "checkedAt": "2026-12-16T08:42:30.195Z"
+}

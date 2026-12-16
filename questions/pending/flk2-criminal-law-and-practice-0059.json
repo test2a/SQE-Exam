@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0059",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "involuntary-manslaughter"
+  ],
+  "stem": "Malik is a self-employed gas engineer contracted to service the boiler in a rented flat. While cleaning the flue he reconnects the flue pipe incorrectly, does not carry out the required flue-flow test and leaves without checking for carbon monoxide. The following week the tenant is found dead in the flat. Expert evidence is that the incorrect connection allowed carbon monoxide to escape into the room, that this created a serious and obvious risk of death, and that any competent engineer would have detected and prevented it. Malik accepts he was careless but says he believed the job had been done properly and never intended any harm. Which statement best describes his liability for the tenant's death?",
+  "options": [
+    {
+      "key": "A",
+      "text": "He is guilty of unlawful act manslaughter, because carrying out gas work without the required test is itself an unlawful act."
+    },
+    {
+      "key": "B",
+      "text": "He is not guilty of manslaughter, because involuntary manslaughter requires proof that he intended or foresaw the death."
+    },
+    {
+      "key": "C",
+      "text": "He is guilty of gross negligence manslaughter, because he owed the tenant a duty of care, his breach caused the death and the negligence was so serious as to be criminal."
+    },
+    {
+      "key": "D",
+      "text": "He is guilty of murder, because a reasonable person would have foreseen that the tenant might die."
+    },
+    {
+      "key": "E",
+      "text": "He is not guilty of manslaughter, because the duty to keep the flat safe rests on the landlord and not on the engineer."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Involuntary manslaughter by gross negligence is proved where the defendant owed the deceased a duty of care, breached that duty, the breach caused death, and the breach was so gross as to amount to a crime: R v Adomako [1995] 1 AC 171. The jury asks whether the conduct departed from the proper standard of care, involving a risk of death, to such an extent that it should be judged criminal. Malik, as the engineer servicing the appliance, owed a duty to the occupier to work competently and to test the flue. His misconnection and failure to test were a plain breach, and the expert evidence establishes that the breach caused the death and that it created a serious and obvious risk of death. A reasonable jury could readily find that departure gross enough to be criminal, so he is liable. Options A, B, D and E are wrong: there was no separate criminal act, intention or foresight is not required, murder requires intent, and the engineer's own duty is not displaced by the landlord's.",
+  "whyWrong": {
+    "A": "Unlawful act manslaughter requires an unlawful criminal act; a negligent failure to test during otherwise lawful work is an omission, not a criminal act, and the case is one of gross negligence.",
+    "B": "Gross negligence manslaughter is involuntary; it does not require intention or foresight of death, only a grossly negligent breach that causes death.",
+    "D": "Murder requires an intention to kill or cause really serious harm (malice aforethought); a foreseeable risk of death is not enough, so this is not murder.",
+    "E": "The servicing engineer owes an independent duty of care to the occupier; the landlord's duty does not remove the engineer's liability."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "R v Adomako [1995] 1 AC 171",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1994/6.html"
+    },
+    {
+      "type": "guidance",
+      "cite": "Crown Prosecution Service, Gross Negligence Manslaughter",
+      "url": "https://www.cps.gov.uk/prosecution-guidance/gross-negligence-manslaughter"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law - involuntary manslaughter",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

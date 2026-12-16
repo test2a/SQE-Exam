@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0062",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "police-investigation-and-pace"
+  ],
+  "stem": "A man is arrested for common assault after a fight outside a nightclub and taken to the police station. Common assault is a summary-only offence. He asks to speak to his solicitor. The superintendent authorises a twelve-hour delay in allowing him access to legal advice, recording that the solicitor acts for the man's associates and might tip them off about the investigation. The man is not charged until the following day. Which statement best describes the lawfulness of the delay?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The delay is lawful, because a superintendent authorised it and twelve hours is within the maximum period permitted."
+    },
+    {
+      "key": "B",
+      "text": "The delay is lawful, because the superintendent had reasonable grounds to believe the solicitor might tip off associates."
+    },
+    {
+      "key": "C",
+      "text": "The delay is lawful, because the right to legal advice does not arise until the person has been charged."
+    },
+    {
+      "key": "D",
+      "text": "The delay is unlawful, because the power to delay access to a solicitor applies only to a person detained for an indictable offence, and common assault is summary only."
+    },
+    {
+      "key": "E",
+      "text": "The delay is lawful, because access to a solicitor may be delayed for any offence if the investigation is serious."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Under section 58 of the Police and Criminal Evidence Act 1984 a person in police detention who asks for legal advice must be allowed to consult a solicitor as soon as practicable. Delay is permitted only in the limited circumstances set out in section 58(6): the person must be detained for an indictable offence and an officer of at least the rank of superintendent must authorise the delay. Even then the officer must have reasonable grounds for believing that access would, for example, lead to interference with evidence or harm to others under section 58(8). Common assault is a summary-only offence under section 39 of the Criminal Justice Act 1988, so the threshold condition in section 58(6)(a) cannot be met. The superintendent's rank and the twelve-hour period are irrelevant if the offence is not indictable, and a belief that a solicitor might tip off associates cannot supply the missing statutory precondition. Options A, B, C and E are wrong: rank and duration do not cure the defect, the reasonable-grounds power depends on an indictable offence, the right arises on detention and not only on charge, and seriousness alone does not permit delay.",
+  "whyWrong": {
+    "A": "Rank and the twelve-hour period are not enough; section 58(6) also requires that the person be detained for an indictable offence.",
+    "B": "The reasonable-grounds power in section 58(8) operates only where the section 58(6) threshold of an indictable offence is met; common assault is summary only.",
+    "C": "The right to consult a solicitor arises when the person is in police detention and asks, not only after charge.",
+    "E": "Delay is not available for every serious offence; the statutory precondition is detention for an indictable offence."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Police and Criminal Evidence Act 1984, s 58",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/60/section/58"
+    },
+    {
+      "type": "statute",
+      "cite": "Criminal Justice Act 1988, s 39",
+      "url": "https://www.legislation.gov.uk/ukpga/1988/33/section/39"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law - police investigation and PACE",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

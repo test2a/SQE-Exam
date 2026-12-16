@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0024",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-406",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Arbitration Act 1996 s 9: s 9(4) provides the court shall grant a stay unless satisfied the arbitration agreement is null and void, inoperative or incapable of being performed. B matches this. Closest distractor C adds a mediation precondition absent from s 9 (s 9(2) only addresses exhaustion of other procedures before arbitration); A, D and E are wrong for distinct reasons.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1996/23/section/9"
+  ],
+  "checkedAt": "2026-12-16T08:51:57.635Z"
+}

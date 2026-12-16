@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0042",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-412",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A before reading the key. Opened MLR 2017 reg 33 via r.jina.ai: page is current to 16 Dec 2026 and shows EDD required where a case is high-risk under reg 33(1)(a), for unusually complex or large transactions under reg 33(1)(f) with background and purpose checks under reg 33(4), and payments from unknown or unassociated third parties as a listed risk factor under reg 33(6)(b)(iv), matching the reasoning. POCA 2002 s 330 would not open: legislation.gov.uk serves its own 404 page for every route tried on that act, so I decided on confident recall that s 330 is the regulated-sector failure-to-disclose offence requiring disclosure as soon as practicable, and solicitors are plainly in the regulated sector. Closest distractor C fails because its premise is false: solicitors are in the regulated sector and report through the nominated officer to the NCA, never to an estate agent. B, D and E each fail for distinct reasons (speed, tipping off, client assurance discharging nothing).",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/33"
+  ],
+  "checkedAt": "2026-12-16T08:45:14.892Z"
+}

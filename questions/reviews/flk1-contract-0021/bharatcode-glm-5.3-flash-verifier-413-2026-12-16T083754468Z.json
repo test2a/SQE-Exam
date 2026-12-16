@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0021",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-413",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose C: the maker's 165-pound reply varies the terms and is a counter-offer (Hyde v Wrench), which the buyer's unqualified 'Agreed, please proceed at 165' concludes before the printed order arrives, so the arbitration clause was never incorporated - doctrine recalled, no text needing opening. Closest distractor A fails because starting production merely performs the already-formed contract and cannot import terms from a later unsigned document; B also fails since no last-shot-always-wins rule exists, and here the order postdates formation.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWHC/Ch/1840/J71.html"
+  ],
+  "checkedAt": "2026-12-16T08:37:54.468Z"
+}

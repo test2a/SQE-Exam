@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0025",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "confidentiality-and-disclosure"
+  ],
+  "stem": "A solicitor acts for a client buying a controlling stake in a manufacturing company. During due diligence the solicitor learns from a reliable source that the target's largest customer has given notice terminating its contract, a fact that will materially reduce the value of the business. The client, who is anxious to complete, tells the solicitor orally that he does not want to be told anything that might put him off and that the solicitor should 'just get the deal done'. The client has not given any written consent and does not know what the information is. What is the solicitor's duty under the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The solicitor may withhold the information because the client has instructed her not to disclose it to him."
+    },
+    {
+      "key": "B",
+      "text": "The solicitor must withdraw from the matter because a conflict of interest has arisen."
+    },
+    {
+      "key": "C",
+      "text": "The solicitor must make the client aware of the information because it is material to the matter and none of the exceptions applies."
+    },
+    {
+      "key": "D",
+      "text": "The solicitor may withhold the information because it comes from a third party and is confidential to that third party."
+    },
+    {
+      "key": "E",
+      "text": "The solicitor need disclose the information only if the client later asks for a written report on the due diligence."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Paragraph 6.4 of the SRA Code of Conduct for Solicitors requires a solicitor acting for a client to make the client aware of all information material to the matter of which the solicitor has knowledge. That duty is subject to narrow exceptions: disclosure prohibited by legal restrictions imposed for national security or the prevention of crime; the client's informed consent, given or evidenced in writing, to non-disclosure; a risk of serious physical or mental injury if the information is disclosed; and privileged material known only through mistaken disclosure. The termination notice is plainly material to a purchase whose value depends on the customer contract. The client's oral request is not informed consent in writing and he does not know what the information is, so the exception is not engaged. The solicitor must therefore tell him, even though he would rather not hear it, and should explain its effect on the transaction. Options A, B, D and E are wrong: an oral instruction does not satisfy the written-consent exception, no conflict of interest arises merely because the news is unwelcome, confidentiality owed to a third party does not override the duty to the client, and disclosure is not deferred until a report is requested.",
+  "whyWrong": {
+    "A": "An oral instruction not to be told bad news is not the client's informed consent, given or evidenced in writing, so the exception to paragraph 6.4 does not apply.",
+    "B": "Learning unwelcome information about the target does not create an own-interest or client conflict; the solicitor can and must continue to act and inform the client.",
+    "D": "The duty under paragraph 6.4 is owed to the client; confidentiality owed to a third party does not displace the solicitor's duty to inform her own client of material information.",
+    "E": "The duty to inform the client arises as soon as the solicitor has knowledge of material information; it is not postponed until the client asks for a report."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, paragraph 6.4",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Firms, paragraph 6.4",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal services — confidentiality and disclosure",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

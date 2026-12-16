@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0040",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-411",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened TCGA 1992 s 165 and s 162 (latest revised). s 165(1)(b) requires a joint claim by transferor and transferee and s 165(2)(b)(i) covers shares in a trading company not listed on a recognised stock exchange, so B is right: the gift is a disposal deemed at market value under s 17(1), cross-referenced in s 165(7), with the gain held over on a joint claim. Closest distractor E fails twice under current law: s 162(1)(b) inserted by Finance Act 2026 s 39 now requires a claim for incorporation relief, so deferral is not automatic, and in any event s 162 covers the business-to-company transfer, not the later gift of the shares to a third party.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1992/12/section/162"
+  ],
+  "checkedAt": "2026-12-16T08:56:14.198Z"
+}

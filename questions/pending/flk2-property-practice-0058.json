@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0058",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "pre-completion"
+  ],
+  "stem": "Your firm acts for the buyer of a registered freehold house in England. On 1 September 2026 the buyer's solicitor obtained an official search of the registered title with priority on Form OS1. Completion was delayed and took place 40 working days later, and the buyer's application to register the transfer was lodged the following day. A third party's notice had been entered against the title on the twentieth working day after the search. The buyer asks whether the official search protects the purchase against that notice. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The search protects the buyer indefinitely, because a priority period continues until the buyer is registered as proprietor."
+    },
+    {
+      "key": "B",
+      "text": "The search protects the buyer because contracts had been exchanged before the notice was entered."
+    },
+    {
+      "key": "C",
+      "text": "The search does not protect the buyer, because the priority period expired before the application to register was made and the notice therefore ranks ahead."
+    },
+    {
+      "key": "D",
+      "text": "The search protects the buyer because the notice was entered during the 30-working-day priority period."
+    },
+    {
+      "key": "E",
+      "text": "The search protects only against registered charges, so a notice is unaffected one way or the other."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "An official search with priority is governed by section 72 of the Land Registration Act 2002 and Part 13 of the Land Registration Rules 2003. Section 72(1) protects an application for an entry in the register only if a priority period relates to it and it is made before that period ends; by section 72(2), entries made during the priority period are then postponed to the protected application. Rule 131 defines the priority period as beginning when the search is entered on the day list and ending at midnight on the thirtieth working day afterwards. Here the search was entered on 1 September 2026, so the priority period expired at midnight on the thirtieth working day thereafter. Completion occurred 40 working days later and the application to register was lodged the next day, long after the period had ended. The third party's notice was therefore not postponed and ranks ahead of the buyer's transfer; the solicitor should have renewed the official search before completing. Options A, B, D and E are wrong because the period is not indefinite, exchange alone does not protect, the buyer's late application defeats the section 72 protection, and the protection is not confined to charges.",
+  "whyWrong": {
+    "A": "A priority period is finite; under rule 131 of the Land Registration Rules 2003 it ends at midnight on the thirtieth working day after the search is entered on the day list, not on registration.",
+    "B": "Exchange of contracts creates only a contract interest; it does not postpone a later registered entry. Protection against registered dispositions comes from the priority period under section 72 of the Land Registration Act 2002.",
+    "D": "Section 72 protects the buyer's application only if it is made before the end of the priority period; because the application was lodged later, an entry made even during the period is not postponed.",
+    "E": "An official search with priority protects a registrable disposition against all entries made during the priority period, not only registered charges."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 72",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/72"
+    },
+    {
+      "type": "regulation",
+      "cite": "Land Registration Rules 2003, rr 131 and 147",
+      "url": "https://www.legislation.gov.uk/uksi/2003/1417/article/131"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice - pre-completion steps and requisitions",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

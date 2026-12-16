@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0025",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-406",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened SRA Code of Conduct (1.4 not misleading the court, 2.4 properly arguable assertions). A genuine without prejudice settlement offer is privileged and inadmissible, and privilege belongs to both parties; D correctly requires refusing to place it before the judge and explaining why. Closest distractor A wrongly treats client instructions as overriding the privilege and duty to the court; B, C and E are wrong for distinct reasons.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-16T08:51:57.256Z"
+}

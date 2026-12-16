@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0060",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "title-investigation-registered"
+  ],
+  "stem": "Your firm acts for the buyer of a registered freehold house in England. The official copies show the title registered with absolute title. The proprietorship register contains a restriction: 'No disposition of the registered estate by the proprietor is to be registered without the written consent of Margaret Hughes of 14 Mill Lane.' Contracts have been exchanged and completion is due in two weeks. Margaret Hughes has refused to give her consent and will not discuss the matter. The buyer asks whether he will obtain a clean registered title on completion. Which statement best describes the effect of the restriction?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The restriction protects only Margaret Hughes's personal right and does not affect the buyer, who will be registered free of it on completion."
+    },
+    {
+      "key": "B",
+      "text": "The buyer will take free of the restriction because section 29 of the Land Registration Act 2002 protects a purchaser for value on registration."
+    },
+    {
+      "key": "C",
+      "text": "The transfer cannot be registered without Margaret Hughes's written consent, so the buyer should apply to the registrar for an order under section 41(2) disapplying or modifying the restriction if consent is refused."
+    },
+    {
+      "key": "D",
+      "text": "The restriction is ineffective because it was not created by deed or registered as a charge, so it cannot prevent registration of the transfer."
+    },
+    {
+      "key": "E",
+      "text": "The buyer will be registered automatically on completion, and the restriction will be removed when the transfer is registered."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 40 of the Land Registration Act 2002 defines a restriction as an entry in the register regulating the circumstances in which a disposition of a registered estate may be the subject of an entry in the register. Section 41(1) provides that where a restriction is entered, no entry in respect of a disposition to which it applies may be made otherwise than in accordance with the terms of the restriction, subject to any order under section 41(2). A restriction is therefore different from a notice: it does not protect a proprietary interest but controls whether a disposition can be registered. Here the proprietorship register requires Margaret Hughes's written consent before any disposition by the proprietor is registered. Contracts have been exchanged, but completion will not give the buyer a registered title unless she consents. Section 41(2) allows the registrar, on the application of a person with a sufficient interest, to disapply the restriction or modify its effect. The buyer should obtain the consent or apply to the registrar under that provision before completion. Options A, B, D and E are wrong because a restriction is not a mere personal right, section 29 does not override section 41, no deed is needed to create it, and registration does not automatically remove it.",
+  "whyWrong": {
+    "A": "A restriction is not a personal right that disappears on transfer; section 41(1) prevents registration of a disposition except in accordance with its terms.",
+    "B": "A restriction is not a notice, and the section 29 protection for a purchaser does not override the separate registration bar in section 41.",
+    "D": "A restriction is created by an entry in the register, not by deed or by registration as a charge, so it is not ineffective for want of a deed.",
+    "E": "Registration of the transfer does not automatically remove the restriction; the registrar may not register the disposition unless the restriction is complied with or an order is made under section 41(2)."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, ss 40 and 41",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/41"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice - title investigation: registered title",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

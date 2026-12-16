@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0015",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-403",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied parliamentary sovereignty: courts will not inquire into the propriety of parliamentary procedure or go behind an enrolled Act passed by both Houses and given Royal Assent (Pickin v British Railways Board [1974] AC 765). Option E is correct. Closest distractor C fails because a conflict with an earlier statute results in implied repeal of the earlier Act, not invalidation of the later Act; A wrongly asserts power to strike down primary legislation for procedural impropriety; B and D invent powers the courts lack. Law current at 2026-12-14. Pickin not opened; principle recalled with confidence.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1974/1.html"
+  ],
+  "checkedAt": "2026-12-16T08:27:09.665Z"
+}

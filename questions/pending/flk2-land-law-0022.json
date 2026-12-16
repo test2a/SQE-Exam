@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0022",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "leases-and-leasehold-covenants"
+  ],
+  "stem": "In 2019 a landlord granted a commercial tenant a ten-year lease of a shop at a yearly rent. The lease contained a qualified covenant against assignment and a tenant covenant to pay the rent. In 2022 the tenant, with the landlord's written consent, assigned the whole lease to a buyer. The landlord did not require the tenant to enter into any guarantee of the buyer's performance. In 2026 the buyer stopped paying the rent and has disappeared. The landlord now wants to recover the arrears from the original tenant. Which statement best describes the original tenant's liability for rent falling due after the assignment?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The original tenant remains liable for all of it, because privity of contract survives the assignment."
+    },
+    {
+      "key": "B",
+      "text": "The original tenant is liable only because the buyer has become insolvent, on the principle of privity of estate."
+    },
+    {
+      "key": "C",
+      "text": "The original tenant remains liable because the landlord consented to the assignment in writing."
+    },
+    {
+      "key": "D",
+      "text": "The original tenant is liable for the whole term because the lease contained a qualified covenant against assignment."
+    },
+    {
+      "key": "E",
+      "text": "The original tenant is not liable, because on assignment the tenant is released from the tenant covenants by section 5 of the Landlord and Tenant (Covenants) Act 1995 and no authorised guarantee agreement was taken."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "The lease was granted in 2019, so it is a new tenancy governed by the Landlord and Tenant (Covenants) Act 1995. Section 5 provides that where a tenant assigns the demised premises, the tenant is released from the tenant covenants of the tenancy, and ceases to be entitled to the benefit of the landlord covenants, as from the assignment. The landlord may preserve the original tenant's liability only by requiring an authorised guarantee agreement under section 16, typically as a condition of a licence to assign. Here the tenant assigned the whole lease with the landlord's written consent, and the landlord did not require any guarantee. The original tenant was therefore released from the covenant to pay rent for the period after the assignment, and the landlord must look to the assignee. Options A, B, C and D are wrong: privity of contract no longer fixes liability for a post-1995 lease, the assignee's insolvency does not revive it, written consent does not preserve it, and a qualified covenant controls consent to assignment rather than continuing liability.",
+  "whyWrong": {
+    "A": "For a tenancy granted on or after 1 January 1996, section 5 releases the original tenant on assignment; privity of contract no longer keeps the tenant liable.",
+    "B": "Privity of estate governs the current tenant and assignee, and the assignee's insolvency does not by itself revive the released original tenant's liability.",
+    "C": "The landlord's written consent to the assignment is not a guarantee; only an authorised guarantee agreement under section 16 could preserve the original tenant's liability.",
+    "D": "A qualified covenant against assignment regulates whether consent may be withheld; it does not keep the original tenant liable for rent after a lawful assignment."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant (Covenants) Act 1995, ss 5 and 16",
+      "url": "https://www.legislation.gov.uk/ukpga/1995/30/section/5"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law - leases and leasehold covenants",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

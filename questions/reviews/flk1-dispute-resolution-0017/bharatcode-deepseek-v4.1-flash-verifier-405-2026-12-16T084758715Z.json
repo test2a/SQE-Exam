@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0017",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-405",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked the without-notice duty of full and frank disclosure (Brink's-Mat v Elcombe) and CPR r 25.3(2) (power to grant without notice; note the rule titled Applications without notice is now r 25.8). C is right: breach allows the court to set aside or discharge the order. Closest distractor B fails because an apology does not cure the breach; A and E deny any consequence; D wrongly bars discharge.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/1998/3132/article/25.3",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25"
+  ],
+  "checkedAt": "2026-12-16T08:47:58.715Z"
+}

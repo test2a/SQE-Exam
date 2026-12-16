@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0056",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "intestacy"
+  ],
+  "stem": "A man died intestate on 1 March 2026 domiciled in England and Wales. He had been married to his wife for twelve years and they had no children. His father died in 2020 and his mother is still alive; he also has one sister. His net estate is GBP 480,000, all in cash and quoted shares. His wife died on 21 March 2026, twenty days after him, without making a will. Who is entitled to the man's estate?",
+  "options": [
+    {
+      "key": "A",
+      "text": "His mother takes the whole estate, because his wife is treated as having predeceased him, so he left no spouse and no issue and his surviving parent takes absolutely."
+    },
+    {
+      "key": "B",
+      "text": "His wife's estate takes the whole GBP 480,000, because she survived him, even though only for twenty days."
+    },
+    {
+      "key": "C",
+      "text": "The estate is divided equally between his wife's estate and his mother."
+    },
+    {
+      "key": "D",
+      "text": "His sister takes the whole estate, because his wife is treated as having predeceased him and he had no issue."
+    },
+    {
+      "key": "E",
+      "text": "The estate passes to the Crown as bona vacantia, because his wife is treated as having predeceased him and he had no issue."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Because the wife survived the man but died before the end of the period of 28 days beginning with the day of his death, s 46(2A) of the Administration of Estates Act 1925 requires the intestacy rules to be applied as if she had not survived him. The man therefore left no spouse and no issue. His father is dead and his mother survives, so s 46(1)(iv) applies: the residuary estate is held in trust for the surviving parent absolutely. The man's mother therefore takes the whole GBP 480,000. The sister takes nothing, because siblings are only reached under s 46(1)(v) if there is no spouse, no issue and no parent. Options B, C, D and E are wrong: B and C give effect to the wife's brief survival, D passes the estate to a sibling who ranks after a surviving parent, and E wrongly treats the estate as bona vacantia when a parent survives.",
+  "whyWrong": {
+    "B": "Section 46(2A) disregards a spouse who dies within 28 days of the intestate, so the wife's estate takes nothing from the man's estate.",
+    "C": "There is no equal division: the 28-day rule removes the wife entirely, and the surviving parent then takes the whole estate.",
+    "D": "A sister is only entitled under s 46(1)(v) if there is no spouse, no issue and no parent; the mother survives and takes before the sister.",
+    "E": "Bona vacantia arises only if no relative takes an absolute interest; here the surviving mother takes the whole estate under s 46(1)(iv)."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, s 46(1)(iv) and (2A)",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/23/section/46"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and administration of estates — intestacy",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0022",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-406",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CPR Parts 12 and 13. CPR 12.1/12.3 allow default judgment where no acknowledgment of service or defence is filed, and Part 13 permits set-aside. Closest distractor D fails because default judgment requires no Part 24 summary judgment application; A, B and E are wrong for distinct reasons. The 14-day acknowledgment and 28-day defence periods are correct.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part12",
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part13"
+  ],
+  "checkedAt": "2026-12-16T08:51:56.660Z"
+}

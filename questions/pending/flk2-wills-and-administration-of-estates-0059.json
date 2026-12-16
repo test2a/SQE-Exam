@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0059",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "revocation-and-alteration"
+  ],
+  "stem": "A client made a valid will in 2023. In 2026, after signing it, he crossed out the words 'twenty thousand pounds' in a legacy to his nephew and wrote 'five thousand pounds' in their place, then initialled and dated the change. No witness saw him make the change and no one attested it. The original figure of twenty thousand pounds is still clearly legible beneath the crossing-out. He has now died. What is the effect of the change on the legacy?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The legacy is reduced to five thousand pounds because the testator's initials and date show his intention to alter it."
+    },
+    {
+      "key": "B",
+      "text": "The legacy fails entirely because the obliteration revoked the original gift."
+    },
+    {
+      "key": "C",
+      "text": "The whole will is revoked by the alteration, so the estate passes on intestacy."
+    },
+    {
+      "key": "D",
+      "text": "The alteration is ineffective and the legacy remains twenty thousand pounds, because the original words are still apparent and the alteration was not executed as a will."
+    },
+    {
+      "key": "E",
+      "text": "The legacy is reduced to five thousand pounds only if the change is later confirmed by a codicil executed as a will."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 21 of the Wills Act 1837 provides that no alteration made in a will after execution has any effect unless it is executed in the manner required for a will by section 9, that is signed by the testator and attested by two witnesses present at the same time. If the alteration is not validly executed, the original words continue to take effect so long as they remain apparent; only where an obliteration makes the original words not apparent does the will operate as if they had been omitted. Here the testator crossed out one figure and wrote another, then merely initialled and dated the change; no witness attested it. Because the original words 'twenty thousand pounds' are still clearly legible, the unattested alteration is ineffective and the legacy remains at twenty thousand pounds. Initialling and dating may evidence intention but cannot satisfy section 21. The gift is not revoked, and the will as a whole is unaffected. Options A, B, C and E are wrong.",
+  "whyWrong": {
+    "A": "Initialling and dating show intention only; section 21 requires the alteration to be executed with the formalities for a will, including two attesting witnesses.",
+    "B": "The original gift is not revoked because the original words remain apparent; the will operates on the words as originally executed.",
+    "C": "An ineffective alteration does not revoke the will; revocation requires one of the modes in section 20, such as a later will or destruction with intent.",
+    "E": "No later codicil is needed or relevant; the question is whether the alteration itself was executed as a will, which it was not."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 21",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/21"
+    },
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 9",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and administration of estates - revocation and alteration",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

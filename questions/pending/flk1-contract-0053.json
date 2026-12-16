@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0053",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "agency"
+  ],
+  "stem": "Marlowe Interiors Ltd is negotiating a large client job. Its operations manager, who has no authority to buy stock, signs a purchase order for £80,000 of fabric with a supplier, signing 'for and on behalf of Marlowe Interiors Ltd', although the board had not approved the order. When the fabric arrives the board is angry, but it decides to use the fabric on the client job and pays the supplier £20,000 on account. The supplier now sues for the balance. Which statement best describes the company's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The company is not bound because the operations manager had no actual authority and a company can ratify only by deed."
+    },
+    {
+      "key": "B",
+      "text": "The company is bound for the balance because, with knowledge of the order, it ratified the contract by using the fabric and paying part of the price."
+    },
+    {
+      "key": "C",
+      "text": "The company is not bound because ratification requires the supplier to have known that the manager lacked authority."
+    },
+    {
+      "key": "D",
+      "text": "The company is bound only for the £20,000 paid, because it ratified the contract only to that extent."
+    },
+    {
+      "key": "E",
+      "text": "The company is not bound because the manager failed to disclose his lack of authority to the supplier."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Ratification occurs where a principal, with knowledge of the material facts, adopts a transaction purportedly made on its behalf by an agent who lacked authority. Ratification may be express or implied from conduct, and the adoption of part of a transaction operates as ratification of the whole: Smith v Henniker-Major & Co [2002] EWCA Civ 762, applying Re Mawcon Ltd [1969] 1 WLR 78. Once ratified, the contract is treated as having been authorised from the outset: Bolton Partners v Lambert (1889) 41 Ch D 295. Here the operations manager signed the purchase order expressly 'for and on behalf of' Marlowe Interiors Ltd, so the company was the purported principal. The board knew of the order when the fabric arrived. By deciding to use the fabric on a client job and paying £20,000 on account, the company did an unequivocal act adopting the transaction with knowledge of the facts. It cannot take the benefit of part and reject the burden of the rest. The company is therefore bound to pay the balance. A, C, D and E are wrong: ratification need not be by deed, does not depend on the supplier knowing of the lack of authority, is not limited to the amount paid, and does not require the manager to disclose his lack of authority.",
+  "whyWrong": {
+    "A": "Ratification by a company may be implied from conduct and need not be by deed; the company's later acts can adopt the manager's unauthorised order.",
+    "C": "There is no requirement that the supplier knew of the manager's lack of authority; ratification is the principal's adoption of the transaction, not the third party's knowledge.",
+    "D": "Adopting part of a transaction ratifies the whole; a principal cannot take the benefit of the fabric and pay only part of the price.",
+    "E": "The manager's failure to disclose his lack of authority does not prevent the company from ratifying; the company's own knowledge and conduct are what matter."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Smith v Henniker-Major & Co [2002] EWCA Civ 762",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2002/762.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — agency",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

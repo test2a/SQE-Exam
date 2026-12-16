@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0065",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "voluntary-manslaughter"
+  ],
+  "stem": "A man suffers from a recognised depressive illness. On the night of the killing he drank heavily. Two psychiatrists agree that at the time he had an abnormality of mental functioning arising from the depressive illness, that it substantially impaired his ability to form a rational judgment, and that it was a significant contributory factor in causing him to kill his wife. They also agree that he would probably not have killed had he been sober. He is charged with murder and relies on diminished responsibility. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The defence must fail, because he had voluntarily consumed alcohol and self-induced intoxication cannot support diminished responsibility."
+    },
+    {
+      "key": "B",
+      "text": "The defence may succeed, because the medical evidence establishes an abnormality of mental functioning that substantially impaired his ability and was a significant contributory factor, and his voluntary drinking does not defeat the defence unless the abnormality played no part in the killing."
+    },
+    {
+      "key": "C",
+      "text": "The defence must fail, because diminished responsibility requires a total loss of the ability to control his actions."
+    },
+    {
+      "key": "D",
+      "text": "He is guilty of murder, because a person who chooses to drink must take the consequences of what he does while drunk."
+    },
+    {
+      "key": "E",
+      "text": "The defence may succeed only if the abnormality of mental functioning was the sole cause of the killing, with no other contributing factor."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 2 of the Homicide Act 1957, as substituted by section 52 of the Coroners and Justice Act 2009, provides that a person is not guilty of murder if he was suffering from an abnormality of mental functioning which arose from a recognised medical condition, substantially impaired his ability to understand his conduct, form a rational judgment or exercise self-control, and provides an explanation for his conduct. By section 2(1B) the abnormality provides an explanation if it causes, or is a significant contributory factor in causing, the killing. The psychiatrists' agreed evidence satisfies each element. Voluntary intoxication does not automatically negate the defence: in R v Dietschmann the House of Lords held that where an abnormality and drink both contribute, the jury must ask whether the abnormality substantially impaired the defendant's responsibility, and the defence fails only if the abnormality played no part in the killing. Here it plainly did. Options A, C, D and E are wrong: drink is not an automatic bar, total loss of control is not required, the intoxication rules do not displace section 2, and the abnormality need not be the sole cause.",
+  "whyWrong": {
+    "A": "Voluntary intoxication is not an automatic bar to diminished responsibility; the jury must assess the effect of the underlying abnormality even where drink also contributed (R v Dietschmann).",
+    "C": "Diminished responsibility requires substantial impairment of one of the abilities listed in section 2(1A), not a total loss of control.",
+    "D": "The 'must take the consequences' reasoning belongs to the intoxication defence to specific intent; it does not displace the statutory defence where the section 2 elements are proved.",
+    "E": "Section 2(1B) requires only that the abnormality be a cause or a significant contributory factor, not the sole cause, of the killing."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Homicide Act 1957, s 2",
+      "url": "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/11/section/2"
+    },
+    {
+      "type": "case",
+      "cite": "R v Dietschmann [2003] UKHL 10",
+      "url": "https://www.bailii.org/uk/cases/UKHL/2003/10.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law - voluntary manslaughter",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

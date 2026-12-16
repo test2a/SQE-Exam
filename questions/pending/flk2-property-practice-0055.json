@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0055",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "leasehold-transactions"
+  ],
+  "stem": "A landlord granted a tenant a fifteen-year lease of a shop in 2021. The lease contains a qualified covenant against assignment requiring the landlord's consent, such consent not to be unreasonably withheld, but it contains no provision requiring an authorised guarantee agreement. In 2024 the tenant obtained the landlord's written consent and assigned the whole lease to a new occupier by deed. The assignee has now stopped paying the rent, and the landlord wants to recover the arrears that have accrued since the assignment from the original tenant. The original tenant asks whether she remains liable. Which statement best describes her position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She remains liable for the arrears because privity of contract survives an assignment and only a deed of release can end it."
+    },
+    {
+      "key": "B",
+      "text": "She remains liable only if the landlord serves a notice under section 17 of the Landlord and Tenant (Covenants) Act 1995 within six months of the assignment."
+    },
+    {
+      "key": "C",
+      "text": "She is liable for the arrears only because no authorised guarantee agreement was entered into on the assignment."
+    },
+    {
+      "key": "D",
+      "text": "She was released from the tenant covenants on the assignment and cannot be pursued for arrears accruing afterwards."
+    },
+    {
+      "key": "E",
+      "text": "She and the assignee are jointly and severally liable for the whole term because the lease was granted for more than ten years."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Under the Landlord and Tenant (Covenants) Act 1995 the old privity rule was abolished for tenancies granted on or after 1 January 1996. Section 5(2) provides that where a tenant assigns the whole of the demised premises, the tenant is released from the tenant covenants and ceases to be entitled to the benefit of the landlord covenants as from the assignment. That release is automatic; it does not depend on the landlord's consent or on any deed. The landlord's protection instead lies in an authorised guarantee agreement under section 16, but only where the lease requires one, and this lease has no such provision. Here the lease was granted in 2021, so the 1995 Act applies, and the tenant assigned the whole shop with the landlord's written consent in 2024. She was therefore released from the rent covenant when she assigned and cannot be sued for arrears accruing after that date; the landlord must look to the assignee, who is bound by privity of estate. Options A, B, C and E are wrong because privity of contract does not survive, a section 17 notice cannot revive a released liability, the absence of an authorised guarantee agreement confirms release, and the length of the term is irrelevant.",
+  "whyWrong": {
+    "A": "Privity of contract for tenancies granted on or after 1 January 1996 was abolished by the Landlord and Tenant (Covenants) Act 1995, so the original tenant does not remain liable for post-assignment arrears and no deed of release is needed.",
+    "B": "A section 17 notice restricts how a landlord may recover fixed charges from a former tenant; it does not create or preserve liability, because the original tenant was already released by section 5.",
+    "C": "The absence of an authorised guarantee agreement produces the opposite result: without an agreement permitted by section 16 the assigning tenant is released and cannot be made liable.",
+    "E": "The length of the term is irrelevant, and there is no joint and several liability for the whole term; after a post-1995 assignment the assignee alone bears the tenant covenants."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant (Covenants) Act 1995, ss 5 and 16",
+      "url": "https://www.legislation.gov.uk/ukpga/1995/30/section/5"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice - leasehold transactions: assignment, underletting and licences",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0025",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-404",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Contracts (Rights of Third Parties) Act 1999 s 1. Answer A is correct: Ashfield is expressly identified by name (s 1(3)) and clause 9 purports to confer the payment benefit on it (s 1(1)(b)); closest distractor D fails because an express right to enforce is not required. However the reasoning and whyWrong C wrongly say s 1(5) dispenses with consideration; s 1(5) actually provides that the third party has the same remedies as a party. No consideration is required because s 1(1) confers the right directly on the third party in his own right. Correct the citation in reasoning and whyWrong C.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1999/31/section/1"
+  ],
+  "checkedAt": "2026-12-16T08:42:30.535Z"
+}

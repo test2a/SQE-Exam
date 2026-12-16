@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0023",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-406",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Answer E is right (r 13.3(2) requires regard to whether the set-aside application was made promptly; four-month delay counts against him), and distractors are wrong. But the reasoning misstates r 13.3(1): it says r 13.3 applies only where judgment was entered in the County Court for a sum of money. Opened CPR Part 13: r 13.3(1) applies 'in any other case' to any judgment entered under Part 12, not only County Court money judgments. Delete that limitation.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part13"
+  ],
+  "checkedAt": "2026-12-16T08:51:56.992Z"
+}

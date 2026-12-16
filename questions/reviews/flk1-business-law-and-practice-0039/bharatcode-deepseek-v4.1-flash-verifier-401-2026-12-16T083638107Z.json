@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0039",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-401",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened SI 2001/1090 reg 7 via r.jina.ai: reg 7(5) requires the consent of all existing members to introduce a new member, and reg 7(6) only allows majority voting on ordinary matters. D is correct; closest distractor A fails because the reg 7(6) majority rule is subject to the reg 7(5) unanimity requirement. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2001/1090/regulation/7"
+  ],
+  "checkedAt": "2026-12-16T08:36:38.108Z"
+}

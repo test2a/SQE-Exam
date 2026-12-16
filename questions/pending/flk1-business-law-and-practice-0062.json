@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0062",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-cgt-vat-and-paye"
+  ],
+  "stem": "Ravindra has been a director and employee of Larkspur Components Ltd, an unquoted trading company, since 2022. Throughout that time he has held 10 per cent of its ordinary shares, carrying 10 per cent of the voting rights and rights to 10 per cent of profits and assets on winding up. In September 2026 he sells his entire holding for 560,000 pounds; the shares cost him 60,000 pounds in 2022. His taxable income for 2026/27 is 50,000 pounds, he has no allowable losses and has made no other disposals, and he claims business asset disposal relief. What is his capital gains tax liability for 2026/27?",
+  "options": [
+    {
+      "key": "A",
+      "text": "89,460 pounds."
+    },
+    {
+      "key": "B",
+      "text": "69,580 pounds."
+    },
+    {
+      "key": "C",
+      "text": "49,700 pounds."
+    },
+    {
+      "key": "D",
+      "text": "119,280 pounds."
+    },
+    {
+      "key": "E",
+      "text": "90,000 pounds."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Business asset disposal relief is available on a material disposal of shares where, throughout the two years ending with the disposal, the company is the individual's personal company and a trading company and the individual is an officer or employee (Taxation of Chargeable Gains Act 1992, ss 169I(2)(c) and (6), 169S(3)). Ravindra holds 10 per cent of the ordinary shares, voting rights, profits and assets, so the 5 per cent personal-company test is met, and he has been a director and employee for more than two years. The gain is 560,000 pounds less 60,000 pounds = 500,000 pounds. After the 2026/27 annual exempt amount of 3,000 pounds, 497,000 pounds is chargeable. Section 169N(3) sets the rate for qualifying gains at 18 per cent from 6 April 2026, so the tax is 497,000 pounds x 18 per cent = 89,460 pounds; his 50,000 pounds of taxable income does not displace that flat BADR rate. Options B, C, D and E are wrong: 69,580 pounds uses 14 per cent, 49,700 pounds uses 10 per cent, 119,280 pounds uses 24 per cent, and 90,000 pounds applies 18 per cent to 500,000 pounds without deducting the annual exempt amount.",
+  "whyWrong": {
+    "B": "69,580 pounds is 14 per cent of 497,000 pounds, the BADR rate for disposals between 6 April 2025 and 5 April 2026, not the 18 per cent rate for 2026/27.",
+    "C": "49,700 pounds is 10 per cent of 497,000 pounds, the former BADR rate that applied to disposals on or before 5 April 2025.",
+    "D": "119,280 pounds is 24 per cent of 497,000 pounds, the main higher CGT rate, which does not apply to a gain that qualifies for business asset disposal relief.",
+    "E": "90,000 pounds is 18 per cent of 500,000 pounds and ignores the 3,000 pounds annual exempt amount, which reduces the chargeable gain to 497,000 pounds."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Taxation of Chargeable Gains Act 1992, s 169H",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/12/section/169H"
+    },
+    {
+      "type": "statute",
+      "cite": "Taxation of Chargeable Gains Act 1992, s 169I",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/12/section/169I"
+    },
+    {
+      "type": "statute",
+      "cite": "Taxation of Chargeable Gains Act 1992, s 169N",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/12/section/169N"
+    },
+    {
+      "type": "statute",
+      "cite": "Taxation of Chargeable Gains Act 1992, s 169S",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/12/section/169S"
+    },
+    {
+      "type": "statute",
+      "cite": "Taxation of Chargeable Gains Act 1992, s 3",
+      "url": "https://www.legislation.gov.uk/ukpga/1992/12/section/3"
+    },
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Business Asset Disposal Relief",
+      "url": "https://www.gov.uk/business-asset-disposal-relief"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business law and practice - business taxation: CGT, VAT, PAYE and stamp taxes",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

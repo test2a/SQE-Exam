@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0058",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "terms-conditions-and-warranties"
+  ],
+  "stem": "Petra runs a commercial printing business. She buys a new digital press from a trade supplier for GBP 48,000, having told the supplier that she needs it to print at 2,400 dpi. The written contract states that the press is sold subject to an annexed specification requiring 2,400 dpi. On delivery the press reaches only 1,200 dpi. Petra signs the delivery note, keeps the press and uses it for three months, then writes rejecting it and demanding the return of the price. What is her best legal position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Petra may reject the press and recover the full price because the 2,400 dpi requirement was a condition, and breach of a condition always permits termination."
+    },
+    {
+      "key": "B",
+      "text": "Petra may rescind the contract and recover the price because the press's failure to print at 2,400 dpi is a total failure of consideration."
+    },
+    {
+      "key": "C",
+      "text": "Petra may reject the press because she signed the delivery note before she had a reasonable opportunity to test it, so she has not accepted the goods."
+    },
+    {
+      "key": "D",
+      "text": "Petra cannot reject the press because she has accepted it, and the breach must be treated as a breach of warranty, giving a right to damages only."
+    },
+    {
+      "key": "E",
+      "text": "Petra has no remedy because by keeping and using the press for three months she affirmed the contract and lost any claim for damages."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Under the Sale of Goods Act 1979, where a seller sells goods in the course of a business there is an implied condition that they are of satisfactory quality (ss 14(2) and 14(6)). Breach of condition ordinarily entitles the buyer to reject the goods and treat the contract as repudiated (s 11(3)). Section 11(4), however, qualifies that right: where a contract of sale is not severable and the buyer has accepted the goods, the breach can only be treated as a breach of warranty, so the remedy is damages and rejection is unavailable. Acceptance occurs where the buyer intimates acceptance or does an act inconsistent with the seller's ownership (s 35(1)), or after a reasonable time retains the goods without rejecting them (s 35(4)). Petra signed for the press and used it continuously for three months, conduct inconsistent with the supplier's ownership and a clear lapse of reasonable time. Having accepted the press, she cannot reject it; she may claim damages for the shortfall in resolution. A, B, C and E are wrong: acceptance prevents rejection even for breach of condition, the press was not valueless so there is no total failure of consideration, she had and used the press for months, and keeping the goods does not waive damages.",
+  "whyWrong": {
+    "A": "A breach of condition does not always permit termination: once a non-severable sale has been accepted, s 11(4) of the Sale of Goods Act 1979 requires the breach to be treated as a breach of warranty.",
+    "B": "There was no total failure of consideration: Petra received a working press and used it for three months, so rescission and recovery of the whole price are not available.",
+    "C": "The facts show she signed for the press and then used it for three months; that is acceptance by conduct and lapse of reasonable time under s 35, not a case of having no opportunity to test it.",
+    "E": "Affirmation by keeping the goods does not extinguish the right to damages for breach of warranty; it only bars inconsistent remedies such as rejection."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Sale of Goods Act 1979, s 11",
+      "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/11"
+    },
+    {
+      "type": "statute",
+      "cite": "Sale of Goods Act 1979, s 14",
+      "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/14"
+    },
+    {
+      "type": "statute",
+      "cite": "Sale of Goods Act 1979, s 35",
+      "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/35"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — conditions, warranties and innominate terms",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

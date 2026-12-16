@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0024",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "constructive-trusts"
+  ],
+  "stem": "Your client has exchanged contracts to buy a freehold shop from a seller for 400,000 pounds, with completion due in four weeks. The contract incorporates the Standard Commercial Property Conditions. One week after exchange, before completion, the seller tells your client that he has changed his mind and will not complete, asserting that your client 'has nothing but a right to sue for damages'. Your client asks whether he has any interest in the property itself. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The client has only a contractual right to damages until completion is registered, so he has no interest in the property itself."
+    },
+    {
+      "key": "B",
+      "text": "On exchange the seller became a constructive trustee of the legal estate for the client, who thereby acquired a beneficial interest in the property that supports a claim for specific performance."
+    },
+    {
+      "key": "C",
+      "text": "The client acquired the legal estate on exchange, so the seller now holds no interest capable of being sold or mortgaged."
+    },
+    {
+      "key": "D",
+      "text": "The client has a beneficial interest arising under a resulting trust, because he has paid a deposit under the contract."
+    },
+    {
+      "key": "E",
+      "text": "The client has an interest only if the contract is specifically enforceable and he has already paid the whole purchase price."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The moment a valid contract for the sale of land is made, the seller becomes in equity a trustee of the legal estate for the buyer, and the buyer acquires the beneficial interest: Lysaght v Edwards (1876) 2 Ch D 499, confirmed in Jerome v Kelly [2004] UKHL 25, where the House of Lords held that beneficial ownership passes on exchange rather than completion. The trust is a constructive trust, imposed because the seller's conscience is bound by the specifically enforceable contract. It arose here on exchange, so the client has far more than a right to damages: he holds a beneficial interest and can seek specific performance. The legal estate, however, remains with the seller until completion and, for registered land, registration. The client therefore holds an equitable interest from the date of exchange. Options A, C, D and E are wrong: A denies any proprietary interest before completion, C wrongly passes the legal estate on exchange, D mislabels the trust as resulting and founds it on the deposit, and E wrongly requires that the whole price has been paid.",
+  "whyWrong": {
+    "A": "A right to damages is not the buyer's only remedy: on exchange the seller holds the legal estate on constructive trust, giving the buyer a beneficial interest well before completion.",
+    "C": "The legal estate does not pass on exchange; it stays with the seller and vests in the buyer only on completion and, for registered land, on registration.",
+    "D": "The trust is constructive, arising from the specifically enforceable contract, not a resulting trust, and it does not depend on any deposit paid.",
+    "E": "Payment of the whole price is not required: the beneficial interest arises on exchange because the contract is specifically enforceable, not because the price has been paid."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Jerome v Kelly [2004] UKHL 25",
+      "url": "https://www.bailii.org/uk/cases/UKHL/2004/25.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — constructive trusts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0061",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "title-investigation-unregistered"
+  ],
+  "stem": "Your firm acts for the buyer of an unregistered freehold house in England. The epitome of title begins with a conveyance of the freehold dated 12 June 1985, in which the purchaser covenanted for himself and his successors not to use the house otherwise than as a single private dwelling. The seller and earlier owners have always complied with the covenant. The buyer is paying the full purchase price from his own funds. The buyer's solicitor searches the register of land charges and finds no entry relating to the covenant. The seller's solicitor says the covenant binds the buyer because it appears in the title deeds and the buyer has notice of it. Which statement best describes whether the covenant binds the buyer?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The covenant binds the buyer because it is a restrictive covenant that runs with the land in equity."
+    },
+    {
+      "key": "B",
+      "text": "The covenant binds the buyer because it appears in the chain of title and the buyer has actual notice of it."
+    },
+    {
+      "key": "C",
+      "text": "The covenant binds the buyer because the seller and earlier owners have always complied with it, so it has not been abandoned."
+    },
+    {
+      "key": "D",
+      "text": "The covenant is void only if the buyer is a purchaser in good faith without notice of it."
+    },
+    {
+      "key": "E",
+      "text": "The covenant does not bind the buyer because it was not registered as a Class D(ii) land charge before completion, so it is void against him as a purchaser for money or money's worth."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A restrictive covenant affecting unregistered land must be registered as a Class D(ii) land charge to bind a purchaser for money or money's worth. Section 2(5)(ii) of the Land Charges Act 1972 defines a Class D(ii) charge as a covenant restrictive of the user of land, other than a covenant between lessor and lessee, entered into on or after 1 January 1926. Section 4(6) provides that a land charge of Class D is void against a purchaser for money or money's worth of a legal estate in the land unless it is registered in the appropriate register before completion of the purchase. The 1985 covenant not to use the house other than as a single private dwelling is a restrictive covenant within section 2(5)(ii), and the buyer is a purchaser for money or money's worth of the freehold legal estate. Because the land charges search reveals no registration, the covenant is void against him, however clearly it appears in the deeds and however long it has been observed. Reliance on notice is misplaced: notice is irrelevant because registration is the statutory test. Options A, B, C and D are wrong because the covenant cannot run against this purchaser without registration, notice and past compliance do not cure non-registration, and the test is not good faith without notice.",
+  "whyWrong": {
+    "A": "A restrictive covenant can run with unregistered land in equity, but it is void against a purchaser for money or money's worth unless registered as a Class D(ii) land charge.",
+    "B": "Notice of the covenant in the deeds is irrelevant for unregistered land; the covenant is void against this buyer because it was not registered under the Land Charges Act 1972.",
+    "C": "Past compliance with the covenant does not preserve it; non-registration makes it void against a purchaser for money or money's worth whether or not it has been observed.",
+    "D": "The statutory test is whether the buyer is a purchaser for money or money's worth, not whether he acted in good faith without notice; this buyer is such a purchaser and the covenant is void."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Charges Act 1972, ss 2(5)(ii) and 4(6)",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice - title investigation: unregistered title and root of title",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

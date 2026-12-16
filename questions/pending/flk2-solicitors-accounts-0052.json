@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0052",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "client-money-and-third-party-money"
+  ],
+  "stem": "Your firm acts for a landlord on the grant of a lease of a commercial unit in England. The lease requires the tenant to pay a rent deposit of £30,000, which the firm is to hold as stakeholder and repay to the tenant at the end of the term if the tenant has performed its obligations. The tenant, who is not your client, has paid £30,000 to the firm. The firm holds no other money for the landlord in this matter. A partner asks how the £30,000 must be treated under the SRA Accounts Rules 2019. Which statement best describes the firm's obligation?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The £30,000 is not client money because it belongs to the tenant rather than to the landlord, so it may be paid into the business account."
+    },
+    {
+      "key": "B",
+      "text": "The £30,000 is client money under rule 2.1(b) and must be paid promptly into a client account, because it is held on behalf of a third party in relation to regulated services delivered to the client."
+    },
+    {
+      "key": "C",
+      "text": "The £30,000 may be held in the business account provided it is recorded on a separate ledger in the tenant's name."
+    },
+    {
+      "key": "D",
+      "text": "The £30,000 may be held outside a client account because it is the only client money the firm holds in the matter."
+    },
+    {
+      "key": "E",
+      "text": "The £30,000 must be returned to the tenant at once, because a solicitor may not hold money on behalf of a person who is not a client."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Rule 2.1 of the SRA Accounts Rules 2019 defines client money to include money held or received on behalf of a third party in relation to regulated services delivered by the firm, such as money held as agent, stakeholder or to the sender's order. The £30,000 is a rent deposit paid by the tenant, who is not the client, but the firm holds it as stakeholder in connection with the lease, which is regulated services delivered to the landlord. It is therefore client money under rule 2.1(b) even though it belongs beneficially to the tenant. Rule 2.3 requires client money to be paid promptly into a client account. The rule 2.2 exception applies only where the only client money falls within rule 2.1(d) (fees and unpaid disbursements held before a bill) and the other conditions are met; it does not extend to third-party money within rule 2.1(b). The firm must therefore pay the deposit into a client account, record it on a ledger for the tenant, and repay it as the lease requires. Options A, C, D and E are wrong because the money is client money, it may not be kept in the business account, the rule 2.2 exception does not apply, and a firm may hold money for a non-client.",
+  "whyWrong": {
+    "A": "Money is client money under rule 2.1(b) precisely because it is held on behalf of a third party in relation to regulated services; it must not be paid into the business account.",
+    "C": "Recording the deposit on a separate ledger does not make it permissible to hold client money in the business account; rules 2.1(b) and 2.3 require a client account.",
+    "D": "The rule 2.2 exception is confined to money within rule 2.1(d) held before a bill; it does not permit third-party money under rule 2.1(b) to be held outside a client account.",
+    "E": "A firm may hold money on behalf of a person who is not a client; rule 2.1(b) expressly covers third-party money held as stakeholder."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rules 2.1(b), 2.2 and 2.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts - client money and third-party money",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

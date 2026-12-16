@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0013",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-402",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied Van Gend en Loos (Case 26/62): a Treaty provision has direct effect where it is sufficiently clear and precise, unconditional, and leaves no significant discretion to member states or EU institutions. B is correct. Closest distractor C fails because Treaty articles themselves can have direct effect; A is too broad; D wrongly makes an ECJ reference mandatory; E invents a member-state consent requirement. The stem is expressly historical (before withdrawal), so the post-Brexit abolition of general principles of EU law does not affect it; the point is within FLK1 EU law principles.",
+  "citations": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61962CJ0026"
+  ],
+  "checkedAt": "2026-12-16T08:59:23.774Z"
+}

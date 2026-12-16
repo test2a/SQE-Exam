@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0057",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "planning-and-environmental"
+  ],
+  "stem": "A developer was granted full planning permission on 1 March 2023 to erect an office building on a site in England. The permission contained no condition extending or shortening the statutory period. The developer did nothing on the site until early February 2026, when it began digging trenches for the foundations and laying an underground drainage pipe. The local planning authority has now written saying the permission has lapsed and that the works are unlawful. The developer asks whether the permission is still valid. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The permission remains valid indefinitely because it has not been revoked by the local planning authority."
+    },
+    {
+      "key": "B",
+      "text": "The permission lapsed on 1 March 2025, because all planning permissions must be implemented within two years."
+    },
+    {
+      "key": "C",
+      "text": "The permission lapsed at the end of February 2026, because digging foundation trenches is not a material operation and so did not begin development."
+    },
+    {
+      "key": "D",
+      "text": "The permission lapsed at the end of February 2026, because only completion of the building counts as beginning development."
+    },
+    {
+      "key": "E",
+      "text": "The permission remains valid because the works begun in February 2026 were material operations carried out before the three-year period expired."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 91(1) of the Town and Country Planning Act 1990 deems every planning permission to be subject to a condition that development be begun within the applicable period running from the date of grant. Section 91(5)(a) fixes that period at three years in England (five years in Wales). Section 56(2) provides that development is begun on the earliest date on which any material operation comprised in the development begins to be carried out, and section 56(4) defines a material operation to include any work of construction in the erection of a building and the digging of a trench to contain foundations. Here the permission was granted on 1 March 2023, so the three-year period expired at the end of February 2026 unless development had begun. In early February 2026 the developer dug foundation trenches and laid an underground pipe, both of which are material operations within section 56(4). Development was therefore begun in time and the permission remains valid. Options A, B, C and D are wrong because permission is not indefinite, the period is three rather than two years, foundation trenches are material operations, and completion of the building is not required.",
+  "whyWrong": {
+    "A": "Planning permission is not indefinite; section 91 of the Town and Country Planning Act 1990 imposes a condition that development must be begun within the applicable period, which in England is three years.",
+    "B": "The applicable period in England is three years under section 91(5)(a), not two years, so the permission did not lapse on 1 March 2025.",
+    "C": "Digging a trench for foundations is expressly a material operation under section 56(4)(b) of the Town and Country Planning Act 1990, so it does begin development.",
+    "D": "Beginning development does not require completion of the building; section 56(2) treats development as begun when any material operation begins, including foundation works."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Town and Country Planning Act 1990, ss 56 and 91",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/91"
+    },
+    {
+      "type": "statute",
+      "cite": "Town and Country Planning Act 1990, s 56",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/8/section/56"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice - planning, environmental and building regulation issues",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

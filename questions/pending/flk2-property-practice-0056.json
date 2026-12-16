@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0056",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "mortgages-and-lenders"
+  ],
+  "stem": "A borrower granted a legal charge by deed over her registered house to a bank to secure a repayment loan. The charge incorporates the powers of the Law of Property Act 1925 and contains no contrary provision. The borrower has fallen into arrears: one monthly interest payment is four weeks overdue, and no notice requiring payment of the mortgage money has been served. The bank now wants to sell the house without going to court. Which statement best describes whether the bank may exercise its power of sale?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The power of sale has arisen on the granting of the charge but is not yet exercisable, because no section 103 default condition is satisfied."
+    },
+    {
+      "key": "B",
+      "text": "The power of sale has not arisen at all, because a mortgagee cannot sell until it has obtained a court order for possession."
+    },
+    {
+      "key": "C",
+      "text": "The power of sale is exercisable immediately, because the charge was made by deed and incorporates the statutory powers."
+    },
+    {
+      "key": "D",
+      "text": "The power of sale is exercisable only after the bank has appointed a receiver and waited six months."
+    },
+    {
+      "key": "E",
+      "text": "The power of sale has arisen and is exercisable, because one month's arrears of interest is sufficient under section 103."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A legal charge by deed made by an individual carries the powers set out in section 101 of the Law of Property Act 1925, including the power of sale. That power arises once the mortgage money has become due, which occurred when the loan was advanced. Arising is not the same as being exercisable: section 103 restricts exercise of the power of sale until one of three default conditions is met. The first is service of a notice requiring payment followed by three months' default; the second is interest in arrear and unpaid for two months after it became due; the third is breach of some other provision of the mortgage deed. Here no notice has been served and the only default is one month's interest, so neither the first nor the second condition is satisfied, and no other breach is mentioned. The bank may therefore not yet sell, although it could serve a notice under section 103(i) or await two months of arrears. Options B, C, D and E are wrong because no court order is needed, a deed alone does not make the power exercisable, a receiver is not a precondition, and four weeks falls short of the two months required.",
+  "whyWrong": {
+    "B": "A mortgagee does not need a court order or possession before selling; the power of sale under section 101 arises once the mortgage money has become due and is exercised out of court under section 101(1)(i).",
+    "C": "Incorporating the statutory powers by deed gives the bank the power, but section 103 still regulates its exercise; the power is not exercisable merely because the charge is by deed.",
+    "D": "Appointing a receiver is a separate remedy under section 101(1)(iii) and is not a precondition to sale; there is no six-month waiting requirement.",
+    "E": "Section 103(ii) requires interest to be in arrear and unpaid for two months after it became due; four weeks is insufficient, and no section 103(i) notice has been served."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, ss 101 and 103",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/20/section/103"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 101",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/20/section/101"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice - mortgages, lender requirements and protected tenancies",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

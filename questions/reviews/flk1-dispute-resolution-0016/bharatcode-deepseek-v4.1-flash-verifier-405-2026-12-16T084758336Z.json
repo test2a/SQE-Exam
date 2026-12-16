@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0016",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-405",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied the American Cyanamid guidelines under s 37 Senior Courts Act 1981: serious question to be tried, inadequacy of damages, balance of convenience; A states the test. Closest distractor B wrongly demands a probability of success and treats damages as adequate; C, D and E add requirements with no legal basis. Law current at lawAsOf.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1981/54/section/37"
+  ],
+  "checkedAt": "2026-12-16T08:47:58.337Z"
+}

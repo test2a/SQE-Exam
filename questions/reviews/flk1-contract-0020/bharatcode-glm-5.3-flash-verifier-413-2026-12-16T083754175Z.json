@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0020",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-413",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose A before reading the key; the answer turns on the proviso, so I opened s 1(2) of the Law Reform (Frustrated Contracts) Act 1943 via r.jina.ai (page title confirmed): sums paid are recoverable as money had and received, but the court may, if just, allow the recipient to retain or recover up to the amount of expenses incurred in or for the performance of the contract - exactly option A, so the supplier may keep up to its 1,200 pounds. Closest distractor C fails because recovery is not unconditional in full: the proviso operates, and the reasoning states this.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1943/40/section/1"
+  ],
+  "checkedAt": "2026-12-16T08:37:54.175Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0010",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-402",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied the De Keyser principle (Attorney General v De Keyser's Royal Hotel Ltd [1920] AC 508): where a statute covers the same ground as a prerogative power, the prerogative is suspended or curtailed to the extent of the inconsistency. A is correct. Closest distractor B fails because a minister cannot prefer the prerogative over a governing statute; C wrongly treats the two sources as interchangeable; D wrongly requires personal monarch consent; E wrongly says the prerogative is abolished entirely. Principle and citation are standard and current; no statutory text was in issue.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1920/1.html"
+  ],
+  "checkedAt": "2026-12-16T08:59:23.222Z"
+}

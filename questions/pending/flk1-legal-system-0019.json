@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0019",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "civil-justice-system"
+  ],
+  "stem": "A claimant brings a claim for £120,000 arising from a supply contract. Before trial she serves a valid Part 36 offer to accept £90,000, which the defendant does not accept within the relevant period. At trial the court awards the claimant £130,000. The claimant's solicitor asks what costs and interest consequences may follow from the defendant's failure to accept the offer. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The court may order indemnity-basis costs from the expiry of the relevant period, enhanced interest on damages of up to 10 per cent above base rate, and an additional amount of up to £75,000."
+    },
+    {
+      "key": "B",
+      "text": "Because the claimant has done better than her offer, she is automatically entitled to all her costs on the indemnity basis, and the court has no discretion."
+    },
+    {
+      "key": "C",
+      "text": "The only consequence is that the defendant must pay the claimant's costs on the standard basis, as would have been ordered in any event."
+    },
+    {
+      "key": "D",
+      "text": "The enhanced consequences apply only where the offer was made by the defendant, not where it was made by the claimant."
+    },
+    {
+      "key": "E",
+      "text": "The court must award the claimant an additional sum of exactly 25 per cent of her damages as a penalty, and interest is limited to the judgment rate."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Under CPR rule 36.17, where a Part 36 offer is not accepted and the court gives judgment that is at least as advantageous to the offeror as the proposal, the court must, unless it considers it unjust to do so, apply the prescribed consequences. By rule 36.17(4) these are: interest on damages at up to 10 per cent above base rate from the date the relevant period expired; costs on the indemnity basis from that date; interest on those costs at up to 10 per cent above base rate; and an additional amount capped at £75,000, calculated at 10 per cent of damages up to £500,000. Here the claimant offered to accept £90,000 and recovered £130,000, so she has done better than her offer and the regime is engaged, subject to the court's discretion to disapply it if unjust. The best answer is therefore A. Options B, C, D and E are wrong: B makes the relief automatic and removes the court's discretion, C ignores the enhanced regime, D wrongly limits the rule to offers made by defendants, and E misstates the additional sum and the permissible rate of interest.",
+  "whyWrong": {
+    "B": "The consequences are not automatic; rule 36.17(4) applies unless the court considers it unjust, so the court retains a discretion.",
+    "C": "The rule provides enhanced consequences beyond standard-basis costs, including indemnity costs, enhanced interest and an additional amount.",
+    "D": "Rule 36.17 applies to a claimant's offer as well as a defendant's; the enhanced regime is not confined to defendant offers.",
+    "E": "The additional amount is calculated at the prescribed percentage (10 per cent up to £500,000, capped at £75,000), not a fixed 25 per cent, and interest may exceed the judgment rate."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules 1998, rule 36.17",
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/article/36.17"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal system — the civil justice system",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

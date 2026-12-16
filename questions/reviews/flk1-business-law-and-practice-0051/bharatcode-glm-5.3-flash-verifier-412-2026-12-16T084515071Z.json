@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0051",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-412",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A before reading the key. Opened Companies Act 2006 s 33 via r.jina.ai: no outstanding effects, and s 33(1) verbatim binds the company and its members to the same extent as if there were covenants, exactly as the reasoning states. The model articles under SI 2008/3229 are defaults applying only so far as not excluded or modified by the companys articles, so the bespoke appointment clause prevails on conflict and a conflict does not void the constitution or prevent registration under ss 7 and 8. Closest distractor B fails because the model articles are a default code, not a mandatory statutory regime that overrides bespoke articles. C, D and E each fail for distinct reasons (void constitution, directors only, special-resolution registration). Law current at the stated date and today.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/33"
+  ],
+  "checkedAt": "2026-12-16T08:45:15.072Z"
+}

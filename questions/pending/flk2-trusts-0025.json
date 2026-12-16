@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0025",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "purpose-trusts-and-unincorporated-associations"
+  ],
+  "stem": "A local club, the Riverside Wildlife Group, was formed in 1998 as an unincorporated association with a written constitution and its own bank account. Its objects combined social meetings with political campaigning, and it was never a charity. Over the years members died or left, and by last year only two remained, Alan and his wife Barbara. Alan has just died, leaving Barbara as the only surviving member. The club has ceased all activity. Its account holds 48,000 pounds, raised from members' subscriptions and a legacy. Barbara claims the money. The Treasury Solicitor says it is bona vacantia belonging to the Crown. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The 48,000 pounds belongs to the Crown as bona vacantia, because the association has dissolved and has no members able to receive it."
+    },
+    {
+      "key": "B",
+      "text": "The 48,000 pounds is held on a charitable trust for wildlife purposes, so it must be applied cy-pres and cannot go to Barbara."
+    },
+    {
+      "key": "C",
+      "text": "The 48,000 pounds is shared equally between Barbara and the estate of Alan as the last two members at dissolution."
+    },
+    {
+      "key": "D",
+      "text": "Barbara, as the sole surviving member, is absolutely entitled to the association's assets, which are not bona vacantia."
+    },
+    {
+      "key": "E",
+      "text": "The 48,000 pounds is held on a resulting trust for all those who subscribed over the years, in proportion to their subscriptions."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "An unincorporated association has no legal personality; its property is owned by its members for the time being, subject to the contract between them contained in the constitution, the contract-holding theory. When the association dissolves because its membership ceases, its assets are distributed among the members; where membership has shrunk to one, that sole surviving member is absolutely entitled: Hanchett-Stamford v Attorney General [2008] EWHC 330 (Ch). The judge there rejected both the view that the assets were shared with the estate of the member whose death caused the dissolution and the view that they were bona vacantia. Because this club was never charitable, its funds are not subject to any charitable trust or cy-pres scheme. Barbara therefore takes the 48,000 pounds. Options A, B, C and E are wrong: A wrongly treats the funds as ownerless, B wrongly assumes a charitable trust, C wrongly shares the assets with Alan's estate, and E wrongly imposes a resulting trust for past subscribers.",
+  "whyWrong": {
+    "A": "The assets of a dissolved association are not ownerless: where one member survives, that member is absolutely entitled and the Crown takes nothing as bona vacantia.",
+    "B": "The club was never charitable, so no charitable trust or cy-pres scheme applies; its assets belong to its members, not to charity.",
+    "C": "Hanchett-Stamford rejected sharing the assets with the estate of the member whose death caused the dissolution; the sole survivor takes all.",
+    "E": "The contract-holding theory gives the assets to the members, not to past subscribers; a resulting trust for contributors was rejected."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Hanchett-Stamford v Attorney General [2008] EWHC 330 (Ch)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2008/330"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — purpose trusts and unincorporated associations",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

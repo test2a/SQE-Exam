@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-dispute-resolution-0020",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "dispute-resolution",
   "topics": [
@@ -27,21 +27,21 @@
     },
     {
       "key": "E",
-      "text": "Unless it considers it unjust, the court must order that the defendant is entitled to its costs on the indemnity basis from the date the relevant period expired, together with interest and an additional amount, because the claimant failed to do better than the offer."
+      "text": "Unless it considers it unjust, the court must order that the defendant is entitled to its costs from the date the relevant period expired, together with interest on those costs, because the claimant failed to do better than the offer."
     }
   ],
   "answer": "E",
-  "reasoning": "CPR r 36.17(1)(a) applies where a claimant fails to obtain a judgment more advantageous than a defendant's Part 36 offer. Under r 36.17(4), subject to the court's discretion to find it unjust, the court must order that the defendant is entitled to costs on the indemnity basis from the date the relevant period expired, interest on those costs at an enhanced rate, and an additional amount calculated under the rule. The claimant recovered GBP 25,000, less than the GBP 30,000 offer, and the court has found rejection unreasonable and that it would not be unjust to make the orders. The enhanced consequences therefore follow. Option A ignores the comparison between judgment and offer. Option B uses the wrong basis and period. Option C is wrong because r 36.17 expressly deals with costs after judgment following a rejected offer. Options A, B, C and D are all wrong: A ignores the comparison between judgment and offer, B uses the wrong basis and period, C wrongly says Part 36 has no post-judgment effect, and D invents a split-costs rule the rule does not contain.",
+  "reasoning": "CPR r 36.17(1)(a) applies where a claimant fails to obtain a judgment more advantageous than a defendant's Part 36 offer. Under r 36.17(3), subject to the court's discretion to find it unjust, the court must order that the defendant is entitled to costs from the date on which the relevant period expired, together with interest on those costs. The enhanced consequences in r 36.17(4) — indemnity costs, interest on damages and an additional amount — apply only where the claimant beats its own offer under r 36.17(1)(b), not where the claimant fails to beat a defendant's offer. The claimant recovered GBP 25,000, less than the GBP 30,000 offer, and the court has found rejection unreasonable and that it would not be unjust to make the orders. The defendant is therefore entitled to its costs from expiry of the relevant period, with interest. Option A ignores the comparison between judgment and offer. Option B uses the wrong start date: the entitlement runs from expiry of the relevant period, not from the date the offer was made. Option C is wrong because r 36.17 expressly deals with costs after judgment following a rejected offer. Option D invents a split-costs rule the rule does not contain.",
   "whyWrong": {
     "A": "Success in recovering something does not defeat the rule; what matters is whether the claimant did better than the offer.",
-    "B": "The rule awards indemnity-basis costs from expiry of the relevant period, not standard-basis costs from the date of the offer.",
+    "B": "The defendant's entitlement runs from expiry of the relevant period, not from the date the offer was made.",
     "C": "Part 36 costs consequences apply precisely where an offer is not accepted and judgment follows, under r 36.17.",
     "D": "There is no rule limiting the defendant to costs up to the date of the offer with each side bearing its own costs thereafter."
   },
   "authorities": [
     {
       "type": "regulation",
-      "cite": "Civil Procedure Rules 1998, r 36.17",
+      "cite": "Civil Procedure Rules 1998, r 36.17(1)(a) and (3)",
       "url": "https://www.legislation.gov.uk/uksi/1998/3132/article/36.17"
     }
   ],

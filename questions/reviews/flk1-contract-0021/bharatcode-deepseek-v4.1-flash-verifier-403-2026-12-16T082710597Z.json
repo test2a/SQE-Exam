@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0021",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-403",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied Hyde v Wrench (1840) 3 Beav 334: a counter-offer destroys the original offer. The maker's 165 pound reply was a counter-offer; the buyer's 'Agreed, please proceed at 165' was an unqualified acceptance, so the contract formed before the printed purchase order arrived, and a post-formation document cannot introduce an arbitration clause. Option C is correct. Closest distractor A fails because starting production performed the existing contract and was not acceptance of the later order's terms; B invokes a last-shot rule that does not exist; D relies on a course of dealing not established on the facts; E wrongly requires signed writing for a sale of goods contract. Law current at 2026-12-14. Hyde v Wrench not opened; rule recalled with confidence.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWHC/Ch/1840/J71.html"
+  ],
+  "checkedAt": "2026-12-16T08:27:10.597Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0056",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "fraud"
+  ],
+  "stem": "A woman is office manager of a small building firm. Her contract authorises her to approve and pay supplier invoices up to GBP 10,000 and requires her to act in the firm's financial interests. Over eight months she uses that authority to make online payments totalling GBP 46,000 to an account controlled by her partner, recording them in the ledger as sundry materials although no work was done. She made no statement about the payments to any director or to the bank. She is charged under the Fraud Act 2006. Which statement best describes her liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She is not liable because fraud requires a false representation and she made no statement to any person."
+    },
+    {
+      "key": "B",
+      "text": "She is not liable because her failure to tell the directors about the payments was an omission, and omissions cannot found liability under the Act."
+    },
+    {
+      "key": "C",
+      "text": "She is not liable because the firm's loss was only a risk of loss rather than an actual loss."
+    },
+    {
+      "key": "D",
+      "text": "Her only liability is for theft, because the money belonged to the firm and she appropriated it; abuse of position is not a separate offence."
+    },
+    {
+      "key": "E",
+      "text": "She is liable for fraud by abuse of position, because she occupied a position in which she was expected to safeguard the firm's financial interests, dishonestly abused it and intended to make a gain for her partner."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 4(1) of the Fraud Act 2006 provides that a person commits fraud if she occupies a position in which she is expected to safeguard, or not to act against, the financial interests of another person, dishonestly abuses that position, and intends by the abuse to make a gain for herself or another or to cause loss to another or expose another to a risk of loss. Section 4(2) makes clear that the abuse may consist of an omission rather than an act. The office manager's authority over supplier payments placed her in precisely such a position; she used it to divert GBP 46,000 to her partner while hiding the payments in the ledger. The intended gain for her partner falls within 'another', and no false representation or completed loss is needed. The offence overlaps with theft but is distinct. Options A, B, C and D are wrong: A imports the section 2 requirement of a representation, B overlooks section 4(2), C confuses a risk of loss with the statutory alternatives, and D treats theft as exhaustive when section 4 creates a separate offence.",
+  "whyWrong": {
+    "A": "Fraud by abuse of position under section 4 does not require any representation; the dishonest abuse of the position is the conduct element.",
+    "B": "Section 4(2) expressly provides that the abuse may consist of an omission rather than an act.",
+    "C": "Section 4(1)(c)(ii) is satisfied by an intention to expose another to a risk of loss; an actual loss is not required.",
+    "D": "Section 4 creates a distinct offence of fraud by abuse of position; it is not displaced because the conduct may also amount to theft."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Fraud Act 2006, s 4",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/35/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law and Practice - fraud and related offences",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

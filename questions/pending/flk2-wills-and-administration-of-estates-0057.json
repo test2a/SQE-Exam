@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0057",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "post-death-variations"
+  ],
+  "stem": "A woman died in January 2026 leaving a valid will under which her entire estate of GBP 700,000 passes to her son. Ten months after her death, the son and the deceased's daughter, who received nothing under the will, signed a deed by which the son redirects GBP 200,000 of his inheritance to the daughter. The deed is in writing, is signed by both of them, and is otherwise valid. It contains no statement that they intend section 142 of the Inheritance Tax Act 1984 to apply. The estate has not yet been fully distributed. What is the effect of the deed for inheritance tax?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The deed is void for inheritance tax purposes because a variation must be made within six months of the grant of probate."
+    },
+    {
+      "key": "B",
+      "text": "The deed takes effect for inheritance tax as if the deceased had left GBP 200,000 to the daughter, because it was made in writing within two years of death."
+    },
+    {
+      "key": "C",
+      "text": "The deed has no effect for inheritance tax because a post-death variation must be made by the personal representatives rather than by the beneficiaries."
+    },
+    {
+      "key": "D",
+      "text": "The deed is void because the daughter gave no consideration, and a variation requires consideration."
+    },
+    {
+      "key": "E",
+      "text": "The deed is effective at general law to redirect the GBP 200,000, but because it lacks the required statement the son is treated as making a transfer of value of GBP 200,000 to the daughter."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 142 of the Inheritance Tax Act 1984 allows the beneficiaries, within two years of death, to vary dispositions taking effect on death so that the variation is treated as made by the deceased. But s 142(2) provides that the section does not apply to a variation unless the instrument contains a statement, made by all the relevant persons, that they intend the subsection to apply. The deed here was made in time and in writing, but it contains no such statement. It is therefore effective at general law to redirect the GBP 200,000, yet it is not read back into the will for inheritance tax. Instead the son is treated as making a transfer of value, a potentially exempt transfer, of GBP 200,000 to his sister when he executes the deed. Options A, B, C and D are wrong: A applies a six-month probate deadline, B ignores the missing statement, C wrongly says personal representatives must make the variation, and D wrongly requires consideration.",
+  "whyWrong": {
+    "A": "The time limit for a variation is two years from the date of death, not six months from the grant of probate, and the deed was made within that period.",
+    "B": "Section 142(2) makes the statement a condition of the special inheritance tax treatment; without it the variation is not read back as a disposition by the deceased.",
+    "C": "A variation under s 142 is made by the persons who benefit under the dispositions, not by the personal representatives, whose involvement is required only where additional tax is payable.",
+    "D": "No consideration is required for a variation; s 142(3) only prevents the special treatment where the variation is made for consideration in money or money's worth."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 142(2)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/142"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and administration of estates — post-death variations",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

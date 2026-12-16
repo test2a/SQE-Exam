@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0058",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "inchoate-offences"
+  ],
+  "stem": "A man agrees to buy a laptop from a stranger in a car park for GBP 150, saying that he knows it is nicked and does not care. He hands over the money and takes the laptop. The stranger is an undercover police officer and the laptop is police property that has never been stolen. The man is charged with attempting to handle stolen goods. Which statement best describes his liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "He is not guilty, because the laptop was not in fact stolen and the completed offence could not be committed."
+    },
+    {
+      "key": "B",
+      "text": "He is guilty of handling stolen goods rather than the attempt, because he received the laptop and believed it was stolen."
+    },
+    {
+      "key": "C",
+      "text": "He is guilty of the attempt, because the Criminal Attempts Act 1981 provides that a person may be guilty of an attempt even though the facts are such that the commission of the offence is impossible."
+    },
+    {
+      "key": "D",
+      "text": "He is guilty only of conspiracy, because he agreed with the officer to acquire the laptop."
+    },
+    {
+      "key": "E",
+      "text": "He is not guilty, because the officer did not share his intention that the laptop be stolen property."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 1(1) of the Criminal Attempts Act 1981 makes a person guilty of an attempt where, with intent to commit an offence, he does an act which is more than merely preparatory to its commission. Section 1(2) provides that a person may be guilty of an attempt even though the facts are such that the commission of the offence is impossible, and section 1(3) treats his intention as an intent to commit the offence if the facts had been as he believed them to be. The man intended to handle goods that he believed were stolen, and paying for and taking delivery of the laptop went beyond mere preparation. The fact that the laptop was not stolen makes the completed offence impossible but is expressly irrelevant to the attempt. Attempt liability is unilateral, so the officer's own lack of intent does not assist him, and the officer's intention also prevents any conspiracy based on a shared criminal purpose. Options A, B, D and E are wrong: A denies section 1(2), B asserts a completed offence that is impossible, D misapplies conspiracy, and E wrongly requires a shared intention.",
+  "whyWrong": {
+    "A": "Section 1(2) of the Criminal Attempts Act 1981 expressly preserves liability where commission of the completed offence is impossible.",
+    "B": "Handling stolen goods requires the goods to be stolen; because they were not, only the attempt can be made out.",
+    "D": "Conspiracy requires an agreement to commit an offence, and the undercover officer did not intend that any offence be carried out.",
+    "E": "Attempt is a unilateral offence; the defendant's own intention and acts suffice, and the other party need not share his intention."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Criminal Attempts Act 1981, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/47/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law and Practice - inchoate offences",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

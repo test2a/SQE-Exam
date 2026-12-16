@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0054",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "estate-accounts-and-distribution"
+  ],
+  "stem": "Your client is the sole executor of her father's estate. She paid all the debts of which she was aware and, before distributing the residue to the three beneficiaries, placed a notice in the London Gazette and in a local newspaper circulating in the district where her father's house is situated. The notice required anyone with a claim against the estate to notify her within two months. No one responded. She waited a further month and then distributed the residue. Six months later a builder produces an unpaid invoice for work done for her father two years before his death; she had no knowledge of the invoice or any dispute about it. The builder threatens to sue her personally. What is the best advice?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She is personally liable, because an executor who distributes before every creditor is paid commits a devastavit and must repay the builder from her own funds."
+    },
+    {
+      "key": "B",
+      "text": "She is protected from personal liability because she advertised in the Gazette and a local newspaper, allowed the two-month period to expire, and had no notice of the builder's claim when she distributed."
+    },
+    {
+      "key": "C",
+      "text": "She is protected by the advertisement only if she also gave notice in the Gazette alone, so the newspaper notice is ineffective and she remains liable."
+    },
+    {
+      "key": "D",
+      "text": "She remains liable because she knew the builder had done work for her father, and that knowledge is notice of the claim."
+    },
+    {
+      "key": "E",
+      "text": "She is protected only if the beneficiaries agree to indemnify her, because the section protects trustees but not personal representatives."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 27 of the Trustee Act 1925 allows personal representatives, before conveying or distributing property, to advertise in the Gazette and in a newspaper circulating in the district in which the land is situated, requiring claimants to give particulars within a period of not less than two months. If they then distribute, having regard only to claims of which they actually had notice at that time, they are not liable to a person of whose claim they had no notice: s 27(2). The executor did what the section requires: she advertised in both places, waited more than two months, and had no notice of the builder's invoice when she distributed. She is therefore not personally liable to the builder, whose remedy, if any, lies against the recipients of the estate. Options A, C, D and E are wrong: A ignores s 27, C reverses the dual advertisement requirement, D treats knowledge of the work as notice of the claim when the section requires notice of the claim itself, and E wrongly says the section does not apply to personal representatives.",
+  "whyWrong": {
+    "A": "Section 27 provides a defence to exactly this kind of claim; a distribution made after proper advertisement and without notice of the claim is not a devastavit.",
+    "C": "Section 27 requires advertisement in the Gazette and in a newspaper circulating in the district; the executor did both, so the newspaper notice was necessary and effective.",
+    "D": "The section protects against claims of which the personal representative had no notice; knowing that a builder had done work is not the same as having notice of an unpaid invoice or a claim.",
+    "E": "Section 27 expressly applies to personal representatives as well as trustees, and no beneficiary indemnity is required for its protection."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Trustee Act 1925, s 27",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/19/section/27"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and administration of estates — estate accounts and distribution",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

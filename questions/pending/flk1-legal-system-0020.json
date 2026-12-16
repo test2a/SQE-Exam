@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0020",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "human-rights"
+  ],
+  "stem": "A man's home was searched by a police force on 1 February 2026 in a way that he says breached his right to respect for private life under Article 8 of the European Convention on Human Rights. He wishes to claim damages against the force under the Human Rights Act 1998. He was seriously ill for much of the following year and only learned recently of his right to bring a claim; he consults a solicitor on 20 March 2027. He asks whether he can still bring the claim. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claim is time-barred after one year with no possibility of extension, so he cannot proceed."
+    },
+    {
+      "key": "B",
+      "text": "There is no time limit for a claim for damages under the Human Rights Act 1998, so he may bring it at any time."
+    },
+    {
+      "key": "C",
+      "text": "The claim is subject to a one-year period under section 7(5), but the court may extend it if it considers that equitable having regard to all the circumstances, so he may still be allowed to proceed."
+    },
+    {
+      "key": "D",
+      "text": "The limitation period is six years, as for a claim in tort, so his claim is well within time."
+    },
+    {
+      "key": "E",
+      "text": "The limitation period is three months, as for judicial review, because every Human Rights Act claim follows the judicial review time limit."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 7(5) of the Human Rights Act 1998 provides that proceedings under section 7(1)(a) must be brought before the end of one year beginning with the date on which the act complained of took place, or such longer period as the court or tribunal considers equitable having regard to all the circumstances, subject to any stricter time limit applicable to the procedure in question. The one-year period is therefore not absolute: the court retains a discretion to extend it where it is equitable to do so. Here the search occurred on 1 February 2026 and the client consulted a solicitor only on 20 March 2027, so a claim brought now is outside the one-year period. Whether it may proceed depends on the court's exercise of that equitable discretion, to which his serious illness and late knowledge of his rights are potentially relevant, though not decisive. The best answer is therefore C. Options A, B, D and E are wrong: A treats the one-year period as an absolute bar, B asserts there is no time limit at all, D wrongly imports the six-year limitation for tort, and E wrongly applies the three-month judicial review limit to every HRA claim.",
+  "whyWrong": {
+    "A": "Section 7(5)(b) allows a longer period where the court considers it equitable, so the one-year period can be extended.",
+    "B": "Section 7(5) imposes a one-year period (subject to any stricter applicable rule); there is no open-ended right to claim.",
+    "D": "Human Rights Act damages claims are governed by the one-year period in section 7(5), not the six-year limitation for tort.",
+    "E": "The three-month limit applies only where the claim is brought by judicial review; a damages claim is governed by the one-year period in section 7(5)."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Human Rights Act 1998, section 7(5)",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/7"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal system — human rights",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

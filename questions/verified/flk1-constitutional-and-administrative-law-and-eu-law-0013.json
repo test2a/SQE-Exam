@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-constitutional-and-administrative-law-and-eu-law-0013",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "constitutional-and-administrative-law-and-eu-law",
+  "topics": [
+    "eu-law-principles"
+  ],
+  "stem": "Before the UK's withdrawal, the principle of direct effect allowed individuals to rely on certain provisions of EU law in national courts. Which statement best captures the classical requirements for direct effect of a Treaty provision?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Any Treaty provision has direct effect regardless of its wording."
+    },
+    {
+      "key": "B",
+      "text": "A Treaty provision has direct effect if it is sufficiently clear and precise, unconditional, and leaves no significant discretion to member states or EU institutions."
+    },
+    {
+      "key": "C",
+      "text": "Direct effect applies only to directives, never to Treaty articles."
+    },
+    {
+      "key": "D",
+      "text": "Direct effect requires the national court to obtain a reference to the European Court of Justice in every case."
+    },
+    {
+      "key": "E",
+      "text": "Direct effect applies only where a member state has expressly agreed to be bound."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The principle of direct effect was established in Van Gend en Loos, where the Court held that a Treaty provision may be relied on by individuals before national courts where it is clear and precise, unconditional, and leaves no room for discretion in implementation. Once those conditions are satisfied, the provision becomes part of the legal order and can be invoked directly. This doctrine was central to the development of EU law and, before withdrawal, applied in the UK courts through the European Communities Act 1972. Option A is too broad, because not every provision meets the criteria. Option C is wrong because Treaty articles can have direct effect; directives are a separate instrument with their own rules. Option D wrongly makes a reference mandatory, and option E invents a consent requirement, since direct effect arises from the nature of the provision, not from member state agreement in each case.",
+  "whyWrong": {
+    "A": "Not every Treaty provision qualifies; the Van Gend en Loos criteria must be met.",
+    "C": "Treaty articles can have direct effect, and the criteria for directives differ but directives may also be relied on in certain circumstances.",
+    "D": "A reference to the ECJ is not required in every case; the national court applies the criteria itself.",
+    "E": "Direct effect is a matter of the provision's legal character, not of express agreement by the member state."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "NV Algemene Transport- en Expeditie Onderneming van Gend en Loos v Nederlandse Administratie der Belastingen (Case 26/62)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61962CJ0026"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Constitutional and administrative law — EU law principles",
+  "difficulty": "advanced",
+  "status": "verified",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T06:01:19.958Z",
+  "verifiedAt": "2026-12-16T09:39:09.850Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-412",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-402"
+    ],
+    "lawCheckedAt": "2026-12-16T08:59:23.774Z",
+    "disputesResolved": 0
+  }
+}

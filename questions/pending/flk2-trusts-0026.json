@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0026",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "resulting-trusts"
+  ],
+  "stem": "Your client, a private investor, agreed to lend 250,000 pounds to a trading company. The written loan agreement stated that the money was to be used solely to pay a dividend to the company's shareholders and for no other purpose, and that it was to be kept in a separate designated account until then. Your client paid the money into that account. Before any dividend was paid, the company went into insolvent liquidation. The liquidator claims the 250,000 pounds as an asset of the company available to its creditors. Your client asks whether she can recover the money in priority to the general creditors. Which statement best describes her position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She is an unsecured creditor only, because once the loan was paid the money became the company's property and is available to its creditors."
+    },
+    {
+      "key": "B",
+      "text": "She has a floating charge over the company's assets, which entitles her to be paid before the general creditors."
+    },
+    {
+      "key": "C",
+      "text": "She can recover only if she proves the company was dishonest when it accepted the loan, since otherwise no trust arises."
+    },
+    {
+      "key": "D",
+      "text": "The arrangement is a bare licence to use the money, which ended on liquidation and revives her right to repayment."
+    },
+    {
+      "key": "E",
+      "text": "The money was held on a Quistclose trust; because the stated purpose has failed, it is held on resulting trust for her, so she may recover it ahead of the general creditors."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Where money is lent for a specific purpose and is not to become part of the borrower's general assets, the lender retains the beneficial interest: the borrower holds the money on trust to apply it for that purpose, and if the purpose fails the money is held on resulting trust for the lender (Barclays Bank Ltd v Quistclose Investments Ltd [1970] AC 567). Twinsectra Ltd v Yardley [2002] UKHL 12 restated the doctrine as an orthodox resulting trust, the borrower having only a power to apply the fund for the stated purpose. The agreement here ring-fenced the money for the dividend and required a separate designated account, so the client kept her beneficial interest; when liquidation made the purpose impossible, the fund resulted back to her, giving her a proprietary claim ahead of the company's general creditors. The mere fact that money was lent does not reduce her to an unsecured creditor. Options A, B, C and D are wrong: A ignores the trust, B invents a charge, C wrongly requires dishonesty, and D misdescribes the arrangement as a licence.",
+  "whyWrong": {
+    "A": "Once money is lent on a Quistclose basis the borrower does not own it beneficially; the lender keeps the beneficial interest, so she is not merely an unsecured creditor.",
+    "B": "No charge, fixed or floating, was created; the client's priority rests on her beneficial ownership under a trust, not on any security.",
+    "C": "A Quistclose resulting trust does not depend on the borrower's dishonesty; it arises from the purpose restriction and the failure of that purpose.",
+    "D": "A licence is a permission relating to land and confers no proprietary interest; the arrangement created a trust of the money, not a licence."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Twinsectra Ltd v Yardley [2002] UKHL 12",
+      "url": "https://www.bailii.org/uk/cases/UKHL/2002/12.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — resulting trusts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

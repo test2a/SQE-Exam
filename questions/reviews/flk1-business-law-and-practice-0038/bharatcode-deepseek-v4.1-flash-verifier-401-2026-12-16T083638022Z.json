@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0038",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-401",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened LLP Act 2000 s 1 via r.jina.ai: s 1(2) makes an LLP a body corporate with separate legal personality and s 1(4)-(5) limit members to contribution on winding up and exclude partnership law. C is correct; closest distractor A fails because joint and several partnership liability does not apply, and D fails because the LLP (not the member) contracted. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/12/section/1"
+  ],
+  "checkedAt": "2026-12-16T08:36:38.023Z"
+}

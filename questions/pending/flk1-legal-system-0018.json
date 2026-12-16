@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0018",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "access-to-justice"
+  ],
+  "stem": "A woman wishes to challenge a public authority's withdrawal of support for her disabled child. The kind of proceedings involved falls outside the matters listed in Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012, and she cannot afford to pay for representation. Her solicitor considers that, without representation at the hearing, there is a real risk that her right to respect for private and family life under Article 8 of the European Convention on Human Rights would be breached. She asks whether civil legal aid can nonetheless be granted for the case. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Legal aid can never be granted for a matter outside Schedule 1, so her only option is to find pro bono representation."
+    },
+    {
+      "key": "B",
+      "text": "Legal aid will be granted automatically because any claim concerning a child falls within the scope of civil legal aid."
+    },
+    {
+      "key": "C",
+      "text": "The court, not the Director, decides whether to grant legal aid for an out-of-scope case, by making a funding order."
+    },
+    {
+      "key": "D",
+      "text": "She may obtain legal aid only if she first persuades the Legal Ombudsman that her solicitor's fees would otherwise be unaffordable."
+    },
+    {
+      "key": "E",
+      "text": "The Director may make an exceptional case determination where failure to fund would breach, or risk breaching, her Convention rights, and funding may then be granted if she also qualifies."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Civil legal aid is generally confined to the matters listed in Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012. Section 10, however, allows civil legal services outside that Schedule to be funded where the Director of Legal Aid Casework makes an exceptional case determination. Under section 10(3) such a determination is made where funding is necessary because failure to provide it would breach the individual's Convention rights (paragraph (a)), or is appropriate having regard to any risk of such a breach (paragraph (b)); the individual must also qualify under Part 1 (section 10(2)(b)). Here the case type is out of scope, but the solicitor considers there is a real risk that, without representation, the client's Article 8 rights would be breached. That engages the exceptional-case route, the decision resting with the Director, and funding is not automatic. The best answer is therefore E. Options A, B, C and D are wrong: A treats Schedule 1 as an absolute bar, B invents automatic scope for any child case, C wrongly assigns the funding decision to the court, and D invents a role for the Legal Ombudsman.",
+  "whyWrong": {
+    "A": "Section 10 LASPO allows funding outside Schedule 1 through an exceptional case determination, so Schedule 1 is not an absolute bar.",
+    "B": "There is no automatic scope for child cases; eligibility requires an exceptional case determination and satisfaction of the means and merits tests.",
+    "C": "The funding decision is for the Director of Legal Aid Casework, not the court, which cannot make a legal aid funding order.",
+    "D": "The Legal Ombudsman has no role in granting legal aid; the exceptional case determination is made by the Director."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Legal Aid, Sentencing and Punishment of Offenders Act 2012, section 10",
+      "url": "https://www.legislation.gov.uk/ukpga/2012/10/section/10"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal system — access to justice",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

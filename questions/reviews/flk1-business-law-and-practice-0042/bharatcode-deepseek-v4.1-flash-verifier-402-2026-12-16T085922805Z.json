@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0042",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-402",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened MLR 2017 reg 33 (title confirmed): reg 33(1)(f) requires EDD for unusually complex/large or unusual-pattern transactions, and reg 33(6)(b)(iv) lists payments from unknown or unassociated third parties as a risk factor. POCA 2002 s 330 (r.jina.ai returned 404 for the URL; content confirmed via official search snippet) creates the regulated-sector failure-to-disclose offence to the NCA; solicitors are relevant persons under MLR reg 3. Closest distractor C fails because solicitors are in the regulated sector and reporting to the estate agent is not a disclosure to the NCA. B (speed), D (quiet return of funds does not avoid the s 330 duty) and E (client assurance cannot replace independent source-of-funds verification) each fail for a distinct reason. A is correct.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/33",
+    "https://www.legislation.gov.uk/ukpga/2002/29/section/330"
+  ],
+  "checkedAt": "2026-12-16T08:59:22.805Z"
+}

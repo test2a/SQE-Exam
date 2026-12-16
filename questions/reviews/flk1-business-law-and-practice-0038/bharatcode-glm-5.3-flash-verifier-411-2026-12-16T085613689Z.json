@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0038",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-411",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened LLP Act 2000 s 1 on legislation.gov.uk (latest revised). Verified verbatim: s 1(2) an LLP is a body corporate with legal personality separate from its members; s 1(4) members liability to contribute arises only on winding up as provided by the Act; s 1(5) excludes the law relating to partnerships except as otherwise provided. Answer C follows. Closest distractor A fails because joint and several liability is ordinary partnership law, excluded by s 1(5); D also fails because the LLP as a separate legal person is the contracting party, so a member signing as its agent incurs no personal liability.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/12/section/1"
+  ],
+  "checkedAt": "2026-12-16T08:56:13.689Z"
+}

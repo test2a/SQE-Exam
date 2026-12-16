@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0012",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-412",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided E before reading the key and answerCorrect still passes: option E itself names no court and remains the single best answer. But the reasoning is defective: it says the higher courts, including the Supreme Court and the Court of Appeal, have the principal role in deciding whether to depart from retained EU case law. I opened EUWA 2018 s 6 as amended via r.jina.ai: departure powers now sit only with the Supreme Court under s 6(4)(a) applying its own case law test under s 6(5), the High Court of Justiciary in the settings listed in s 6(4)(b), and any relevant court or tribunal designated by regulations under s 6(4)(ba) and s 6(5A). The Court of Appeal holds no departure power; the clause granting one to higher courts was dropped during the 2023 Act passage. Fix: delete the Court of Appeal from the reasoning and state the s 6(4)(a), (4)(b) and (5) allocation, with other courts and tribunals remaining bound unless regulations under s 6(5A) provide otherwise.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2018/16/section/6"
+  ],
+  "checkedAt": "2026-12-16T08:45:15.952Z"
+}

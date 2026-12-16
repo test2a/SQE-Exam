@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0024",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-404",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "Opened UCTA 1977 s 6. Section 6(1A) provides that in a business-to-business sale liability for breach of SOGA 1979 ss 13-15 cannot be excluded except in so far as the term satisfies the requirement of reasonableness, so it is NOT automatically void. Option E's first limb ('cannot exclude liability for breach of the implied terms as to quality and fitness') is therefore wrong, and no option is correct; the clause is subject to reasonableness throughout (s 6(1A) for quality/fitness, ss 3 and 2(2)/11 for the property damage). The reasoning also wrongly says s 5 bars exclusion for death/personal injury from negligence; that is s 2(1), while s 5 is the manufacturer's guarantee. Redraft E and the reasoning to say the exclusion of quality/fitness is subject to reasonableness, not prohibited.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/6"
+  ],
+  "checkedAt": "2026-12-16T08:42:29.992Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0020",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-403",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened the Law Reform (Frustrated Contracts) Act 1943, s 1 via r.jina.ai/legislation.gov.uk and confirmed the page title and s 1(2): sums paid before discharge are recoverable as money had and received, but the proviso lets the court, if just, allow the payee to retain or recover the whole or part of the sums paid, not exceeding expenses incurred in performance. On the facts the client recovers the 5,000 pounds subject to the supplier retaining up to 1,200 pounds. Option A matches. Closest distractor C fails because recovery is not automatic in full: the s 1(2) proviso permits retention of the genuine 1,200 pounds expenses. B states the pre-1943 common-law rule, D wrongly denies the expense allowance, E invents forfeiture. Reasoning contains a minor duplicated 'Option B' label where C was meant, but whyWrong C correctly disposes of it. Law current.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1943/40/section/1"
+  ],
+  "checkedAt": "2026-12-16T08:27:10.451Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0020",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-405",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "Opened CPR r 36.17. Where a claimant fails to beat a defendant's Part 36 offer (r 36.17(1)(a)), r 36.17(3) entitles the defendant to costs from expiry of the relevant period and interest on those costs; the indemnity basis and additional amount in r 36.17(4) apply only where the claimant beats its own offer under r 36.17(1)(b). E wrongly imports r 36.17(4) into a r 36.17(3) case, and B is also wrong because costs run from expiry of the relevant period, not the date of the offer. No option states r 36.17(3) correctly; the keyed answer and reasoning must be rewritten (e.g. make E the standard-basis costs from expiry of the relevant period, or reframe the offer as the claimant's).",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/1998/3132/article/36.17"
+  ],
+  "checkedAt": "2026-12-16T08:48:00.071Z"
+}

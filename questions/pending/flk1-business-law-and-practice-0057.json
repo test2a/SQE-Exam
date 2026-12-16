@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0057",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "insolvency-and-restructuring"
+  ],
+  "stem": "Halden Joinery Ltd has traded at a loss for two years. Its sole director, Marta, was owed 60,000 pounds under a written director's loan. On 20 January 2027 the company paid her the full 60,000 pounds, at a time when it could not pay its trade debts as they fell due. On 1 May 2027 the company entered creditors' voluntary liquidation. The liquidator is reviewing the payment and asks whether it can be recovered. Which statement best describes the liquidator's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The payment cannot be challenged because it discharged a genuine debt and Marta did not act dishonestly."
+    },
+    {
+      "key": "B",
+      "text": "The payment can only be challenged as a transaction at an undervalue under section 238 of the Insolvency Act 1986, because Marta was a director."
+    },
+    {
+      "key": "C",
+      "text": "The payment may be challenged as a preference under section 239 of the Insolvency Act 1986; it was made within two years of the onset of insolvency and Marta's desire to prefer is presumed because she was a connected person."
+    },
+    {
+      "key": "D",
+      "text": "The payment is safe because preferences may only be challenged if made within six months of insolvency and no preference to a director is ever caught."
+    },
+    {
+      "key": "E",
+      "text": "The payment is automatically void, so the liquidator need not apply to court, and Marta commits a criminal offence if she retains the money."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Under s 239 of the Insolvency Act 1986, where a company gives a preference at a relevant time, the office-holder may apply for an order restoring the position. A preference is given where the company acts so as to put a creditor in a better position in insolvent liquidation than otherwise (s 239(4)). Under s 240 the time is relevant if the preference was given within two years of the onset of insolvency to a person connected with the company otherwise than merely as its employee, and the company was then insolvent (s 240(1)(a), (2)). Marta, a director, is connected with the company under s 249. The company was insolvent on 20 January 2027, the payment was made about three months before the winding up commenced on 1 May 2027, and it paid Marta in full while trade creditors went unpaid. A connected person is presumed to have been influenced by a desire to prefer unless the contrary is shown (s 239(6)), so the liquidator may seek an order. Options A, B, D and E are wrong: a genuine debt and absence of dishonesty do not prevent a preference, s 238 is not the applicable route, the connected-person period is two years not six months, and the payment is not automatically void or a criminal offence.",
+  "whyWrong": {
+    "A": "Section 239 looks to the effect of the payment and a desire to prefer, not dishonesty; repaying a genuine debt can still be a preference if the elements of ss 239 and 240 are met, and absence of dishonesty is no defence.",
+    "B": "A repayment of an existing debt at face value is not a transaction at an undervalue under s 238, which requires the company to receive consideration significantly less in value than it provides; the correct route is s 239.",
+    "D": "The relevant period for a preference to a connected person such as a director is two years under s 240(1)(a), not six months; the six-month period applies only to preferences not given to connected persons, and this payment falls within both periods.",
+    "E": "A preference is not automatically void. The liquidator must apply to the court under s 239(2), and the court has a discretion to make an order under s 241 to restore the position; the transaction is not per se a criminal offence."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Insolvency Act 1986, s 239",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/239"
+    },
+    {
+      "type": "statute",
+      "cite": "Insolvency Act 1986, s 240",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/240"
+    },
+    {
+      "type": "statute",
+      "cite": "Insolvency Act 1986, s 249",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/249"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — insolvency and restructuring",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0054",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "lease-covenants-and-breach"
+  ],
+  "stem": "A landlord owns the freehold of a shop let to a tenant for ten years under a lease containing a tenant covenant not to use the premises for any purpose other than a retail shop and a proviso allowing re-entry on breach. The tenant has begun operating a hot-food takeaway from the rear of the shop, and the landlord wants to forfeit. The landlord serves a notice stating: 'You are in breach of the user covenant. The lease is forfeited and you must vacate within 14 days,' but the notice neither identifies the particular use complained of nor requires the tenant to remedy the breach or pay compensation. Which statement best describes the validity of the notice and the landlord's ability to forfeit?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The notice is valid because the lease contains a proviso for re-entry, which displaces the statutory requirements for a forfeiture notice."
+    },
+    {
+      "key": "B",
+      "text": "The notice is valid because the breach is incapable of remedy, so no requirement to remedy it was needed before forfeiture could proceed."
+    },
+    {
+      "key": "C",
+      "text": "The notice is invalid because it neither specified the particular breach nor required remedy and compensation, so the landlord cannot forfeit on it."
+    },
+    {
+      "key": "D",
+      "text": "The notice is valid because section 146 requires a minimum of 14 days to vacate, which the notice gives before possession is demanded."
+    },
+    {
+      "key": "E",
+      "text": "No notice was required because the breach is of a user covenant rather than a failure to pay rent, so the landlord may re-enter immediately."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 146(1) of the Law of Property Act 1925 restricts a landlord's right to forfeit for breach of covenant. Before re-entering or issuing proceedings, the landlord must serve a notice on the tenant which specifies the particular breach complained of, and which, if the breach is capable of remedy, requires the tenant to remedy it, and which in any case requires compensation in money. The tenant must then fail, within a reasonable time, to remedy the breach and pay reasonable compensation. The notice here merely asserts a breach of the user covenant, declares the lease forfeited and demands vacant possession within 14 days. It does not identify the particular use complained of (the takeaway operation), does not require the tenant to cease that use, and does not require compensation. Using the rear of the shop as a takeaway is capable of remedy by stopping the use, so the requirement to remedy applied. The notice is therefore invalid and cannot found forfeiture, even though the lease contains a proviso for re-entry. A, B, D and E are wrong: a proviso does not displace section 146, the breach is remediable, there is no fixed 14-day statutory period, and the non-payment of rent exception in section 146(8) does not apply.",
+  "whyWrong": {
+    "A": "A proviso for re-entry does not displace section 146; the statutory notice requirements still apply.",
+    "B": "The takeaway use can be stopped, so the breach is capable of remedy and the notice had to require remedy.",
+    "D": "Section 146 sets no fixed 14-day period; it requires a reasonable time after a compliant notice.",
+    "E": "Only non-payment of rent is excepted by section 146(8); a user covenant breach requires a section 146 notice."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 146",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/20/section/146"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice: lease covenants and breach",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

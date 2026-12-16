@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0030",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "client-care-and-costs"
+  ],
+  "stem": "A firm of solicitors acted for a client in contentious litigation and has delivered a statute bill for 18,000 pounds, which the client received three weeks ago and has not paid. The client believes the bill is excessive and wants to challenge it. She has not yet complained to the firm or the Legal Ombudsman. She asks what she can do to have the bill independently assessed. Which statement best describes her position under the Solicitors Act 1974?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She must pay the bill before she can apply for assessment, and must then apply within 12 months of payment."
+    },
+    {
+      "key": "B",
+      "text": "Her only remedy is to complain to the Legal Ombudsman, which can reduce the firm's fees."
+    },
+    {
+      "key": "C",
+      "text": "She has no right to assessment because she agreed the firm's hourly rates in the retainer."
+    },
+    {
+      "key": "D",
+      "text": "She must apply for assessment within 14 days of delivery of the bill, after which the bill becomes conclusive."
+    },
+    {
+      "key": "E",
+      "text": "If she applies within one month of delivery of the bill, the court must order assessment without requiring payment into court, and no action may be brought on the bill until the assessment is complete."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 70 of the Solicitors Act 1974 governs assessment of a solicitor's bill on the application of the party chargeable. Where the application is made before the expiration of one month from delivery of the bill, the High Court must, without requiring any sum to be paid into court, order that the bill be assessed and that no action be commenced on the bill until the assessment is complete (s 70(1)). After that month the court may still order assessment on such terms as it thinks fit (s 70(2)), but where more than 12 months have passed since payment no order may be made except in special circumstances (s 70(4)). The client received the bill three weeks ago and has not paid, so she is within the one-month period. The bill is for 18,000 pounds, above the 5,000 pound limit for county court assessment, so the High Court is the relevant court. She should apply now for assessment; the firm cannot sue on the bill while assessment is pending. A, B, C and D are wrong: payment first is unnecessary within the month, assessment is a court remedy independent of the Ombudsman, agreed rates do not bar assessment, and the period is one month, not 14 days.",
+  "whyWrong": {
+    "A": "Within one month of delivery the court must order assessment without requiring payment into court under s 70(1); paying first is unnecessary, and the 12-month limit in s 70(4) applies to applications made after payment.",
+    "B": "A complaint to the Legal Ombudsman is a separate remedy; s 70 of the Solicitors Act 1974 gives the client a right to apply to the court for assessment of the bill.",
+    "C": "An agreement as to rates does not remove the court's power to order assessment of the bill; the retainer does not make the bill conclusive.",
+    "D": "The period is one month from delivery of the bill, not 14 days, and expiry of the period does not make the bill conclusive; the court may still order assessment under s 70(2)."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Solicitors Act 1974, s 70",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/47/section/70"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal services — client care, costs information and retainers",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

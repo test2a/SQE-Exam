@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0058",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "probate-and-letters-of-administration"
+  ],
+  "stem": "Your client's aunt died last month domiciled in England and Wales. Her will, duly executed in 2022, appointed her brother, Michael, as sole executor and left the whole of her estate to your client. Michael had died in 2020. The estate is solvent and no other executor is named in the will. Your client asks what grant is needed and who should apply for it. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Michael's own executor may take probate of the aunt's will as Michael's personal representative, because the right to probate passes to him."
+    },
+    {
+      "key": "B",
+      "text": "A grant of letters of administration with the will annexed is required, and your client, as residuary legatee, is entitled to apply."
+    },
+    {
+      "key": "C",
+      "text": "The will fails for want of an executor, so the estate passes on intestacy and letters of administration must be granted to the next of kin."
+    },
+    {
+      "key": "D",
+      "text": "Your client may take a grant of probate as executor because the will gives her the whole estate."
+    },
+    {
+      "key": "E",
+      "text": "A grant of letters of administration pendente lite must be obtained until the court appoints a permanent administrator."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Where a will names an executor, probate is granted to that executor; if the named executor dies before the testator, he never acquired the right to probate and the will must be proved by a grant of letters of administration with the will annexed. The chain of representation under section 7 of the Administration of Estates Act 1925 applies only where an executor has actually taken a grant and then dies, so it cannot assist Michael's personal representative here. The will itself remains valid, so the estate does not pass on intestacy. By rule 20 of the Non-Contentious Probate Rules 1987 the person entitled to a grant with the will annexed is determined by an order of priority in which a residuary legatee ranks highly. Your client takes the whole residue and is therefore entitled to apply. A grant pendente lite is available only while contentious proceedings are pending, which is not the case. Options A, C, D and E are wrong.",
+  "whyWrong": {
+    "A": "The chain of representation requires the executor to have actually taken a grant before dying; Michael died first, so no right passed to his executor.",
+    "C": "The will remains valid despite the executor's death; the estate does not pass on intestacy and a grant with the will annexed is available.",
+    "D": "A beneficiary under the will is not thereby an executor; probate is confined to persons appointed as executor in the will.",
+    "E": "A grant pendente lite is made only while contentious probate proceedings are pending, and none are on foot here."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, s 5",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/5"
+    },
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, s 7",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/7"
+    },
+    {
+      "type": "regulation",
+      "cite": "Non-Contentious Probate Rules 1987, r 20",
+      "url": "https://www.legislation.gov.uk/uksi/1987/2024/rule/20"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and administration of estates - probate and letters of administration",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

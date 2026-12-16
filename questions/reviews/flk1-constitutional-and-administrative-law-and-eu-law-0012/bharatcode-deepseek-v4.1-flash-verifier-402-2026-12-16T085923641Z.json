@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0012",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-402",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened EUWA 2018 s 6 and REUL Act 2023 s 6. REUL Act 2023 s 6 (Role of courts) is marked Prospective and is not in force: s 22(3) leaves it to commencement regulations, and the EUWA s 6 page lists its amendments as yet to be applied. Current law is EUWA s 6(4)-(5): only the Supreme Court (and the High Court of Justiciary in Scotland) is not bound by assimilated EU case law, and it applies the same test as departing from its own case law. The reasoning wrongly says the 2023 Act amended the framework, that the Court of Appeal has a principal role, and that the test turns on factors such as desirability of consistency; the stem also wrongly assumes a tribunal can decide to depart. E remains the best option (A is false because the Supreme Court can depart), but reasoning and law currency fail. Fix by recasting to the current s 6(4)-(5) position or revisit once s 6 of the 2023 Act is commenced.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2018/16/section/6",
+    "https://www.legislation.gov.uk/ukpga/2023/28/section/6"
+  ],
+  "checkedAt": "2026-12-16T08:59:23.641Z"
+}

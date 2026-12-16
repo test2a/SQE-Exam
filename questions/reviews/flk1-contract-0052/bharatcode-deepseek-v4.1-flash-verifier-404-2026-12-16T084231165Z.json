@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0052",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-404",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied Bell v Lever Brothers Ltd [1932] AC 161 and Great Peace Shipping v Tsavliris [2002] EWCA Civ 1407: common mistake avoids a contract only where the mistake goes to existence or makes performance essentially different, not a mistake about quality or attributes, and not where the parties would have contracted on the same terms. D is correct. Closest distractor C fails because reliance does not supply fundamentality and this quality mistake is not fundamental; A states too broad a rule, B wrongly calls it identity, and E invents a duty to inspect and disclose.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWCA/Civ/2002/1407.html"
+  ],
+  "checkedAt": "2026-12-16T08:42:31.166Z"
+}

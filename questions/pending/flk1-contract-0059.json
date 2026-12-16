@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0059",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "terms-express-and-implied"
+  ],
+  "stem": "A dentist grants another dentist a ten-year lease of part of her practice premises at an annual rent payable quarterly in advance. The lease contains a break clause allowing the tenant to end the lease on the fifth anniversary by six months' notice, but says nothing about rent for the period after the break. The tenant pays the quarter's rent due on the quarter day before the break date and then validly exercises the break. The tenant asks whether she can recover the rent attributable to the weeks after the break, arguing that a term should be implied that rent is apportionable. What is the best advice?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A term will be implied because it is fair and reasonable that rent is apportioned when the lease ends before the end of a quarter."
+    },
+    {
+      "key": "B",
+      "text": "A term will be implied because the officious bystander would certainly have agreed to apportionment if asked."
+    },
+    {
+      "key": "C",
+      "text": "No term will be implied: the lease is workable without one, and a term is not implied merely because apportionment would be fair or reasonable."
+    },
+    {
+      "key": "D",
+      "text": "A term will be implied in law into every lease that rent is apportionable from day to day."
+    },
+    {
+      "key": "E",
+      "text": "No term can ever be implied into a carefully drafted commercial lease, so the tenant cannot recover the rent."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "A term will only be implied into a contract in fact where it is necessary to give business efficacy to the bargain or where it is so obvious that it goes without saying; the court does not imply a term merely because it would be fair or reasonable: Marks and Spencer plc v BNP Paribas Securities Services Trust Co (Jersey) Ltd [2015] UKSC 72. The officious bystander and business efficacy tests remain strict and are judged at the date the contract was made. In that case the Supreme Court refused to imply a term allowing a tenant who had exercised a break clause to recover rent paid in advance for the period after the lease ended. Here the lease is complete and workable without any apportionment provision. The tenant took the benefit of the break clause and chose the payment structure; necessity or obviousness is not shown, and a desire to undo a bad bargain is not enough. No term will therefore be implied, and the tenant cannot recover the rent for the weeks after the break. A, B, D and E are wrong: fairness alone does not justify implication, the bystander test is not satisfied, there is no general implied-in-law rule apportioning rent, and a term may be implied into a commercial lease where the strict test is met.",
+  "whyWrong": {
+    "A": "Fairness and reasonableness are not enough; a term is implied only where necessary for business efficacy or so obvious it goes without saying, and the court will not improve the bargain.",
+    "B": "The officious bystander test is not met: it is not obvious that the parties would have agreed apportionment, and the lease contains a detailed rent and break regime.",
+    "D": "There is no general rule of law implying daily apportionment into every lease; rent is payable according to the express terms, and no implied term arises merely from the class of contract.",
+    "E": "The test is strict but not impossible: a term may be implied into a commercial lease where it is necessary for business efficacy or so obvious that it goes without saying."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Marks and Spencer plc v BNP Paribas Securities Services Trust Co (Jersey) Ltd [2015] UKSC 72",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/72"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — express and implied terms",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

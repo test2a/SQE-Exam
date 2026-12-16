@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0021",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "estates-and-interests"
+  ],
+  "stem": "By his will, Tom left his freehold cottage 'to my wife, Sarah, for life, and after her death to my daughter, Emma, absolutely.' Tom has died and his estate has been administered; the cottage is now held by trustees. Sarah still lives in the cottage and Emma is an adult. A dispute has arisen about the nature of the interests the will created. Which statement best describes Sarah's and Emma's interests in the cottage?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Sarah has an equitable life interest and Emma an equitable interest in remainder, while the legal fee simple is held on trust."
+    },
+    {
+      "key": "B",
+      "text": "Sarah has a legal life estate and Emma a legal remainder in fee simple."
+    },
+    {
+      "key": "C",
+      "text": "Sarah has a legal fee simple limited to her life, and Emma has no interest until Sarah dies."
+    },
+    {
+      "key": "D",
+      "text": "Sarah has only a licence to occupy the cottage for life, and Emma holds the legal fee simple now."
+    },
+    {
+      "key": "E",
+      "text": "Sarah and Emma hold the legal fee simple as joint tenants in equal shares."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 1(1) of the Law of Property Act 1925 provides that the only estates in land capable of subsisting at law are a fee simple absolute in possession and a term of years absolute. By section 1(3) all other estates, interests and charges take effect as equitable interests. A life estate therefore cannot exist as a legal estate; since 1926 a gift for life takes effect behind a trust. The legal fee simple in the cottage is vested in the trustees, while Sarah's interest for life and Emma's remainder are equitable interests under the trust of land. Sarah is not a mere licensee, because a grant of an interest for life creates a proprietary equitable interest, and the interests here are successive rather than concurrent. Options B, C, D and E are wrong: a legal life estate cannot subsist, a fee simple cannot be limited to a life, a life interest is more than a licence, and successive beneficiaries are not joint tenants.",
+  "whyWrong": {
+    "B": "A life estate cannot subsist as a legal estate after 1925; Sarah's life interest is equitable and the legal fee simple is held on trust.",
+    "C": "There is no such thing as a legal fee simple limited to a life; a fee simple is a perpetual estate, and the gift for life creates an equitable interest.",
+    "D": "A gift of an interest for life creates a proprietary equitable interest, not a mere personal licence to occupy.",
+    "E": "The gifts are successive, not concurrent; Sarah takes for life with Emma taking the remainder, so they are not joint tenants."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law - estates and interests in land",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

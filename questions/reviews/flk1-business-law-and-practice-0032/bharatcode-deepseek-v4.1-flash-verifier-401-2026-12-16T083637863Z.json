@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0032",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-401",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Answer E is right: Bank is a sensitive word in Sch 1 Pt 1 of the Company, LLP and Business Names (Sensitive Words and Expressions) Regulations 2014 (SI 2014/3140), made under CA 2006 ss 55 and 1194, and s 1198 CA 2006 (as amended by ECCTA 2023) prohibits misleading business names. But the reasoning wrongly attributes the sensitive-word regime to the 2015 Trading Disclosures Regulations (SI 2015/17), which do not contain it, and wrongly says s 1197 allows the Secretary of State to act against a misleading business name: s 1197 concerns inappropriate indication of company type or legal form. Fix reasoning and authorities to cite ss 1194/1198 and SI 2014/3140.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2014/3140/schedule/1"
+  ],
+  "checkedAt": "2026-12-16T08:36:37.864Z"
+}

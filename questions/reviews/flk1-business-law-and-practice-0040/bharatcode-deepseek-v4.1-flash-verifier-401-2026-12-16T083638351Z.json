@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0040",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-401",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened TCGA 1992 ss 17 and 165 via r.jina.ai: s 17(1) treats a gift as a disposal at market value, and s 165(1)-(2)(b)(i) gives hold-over relief on a joint claim for gifts of unlisted shares in a trading company. B is correct; closest distractor E fails because s 162 incorporation relief requires a claim and applies to the business transfer, not the later gift of shares. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1992/12/section/165"
+  ],
+  "checkedAt": "2026-12-16T08:36:38.352Z"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0061",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-ethics-and-aml"
+  ],
+  "stem": "A solicitor acts for a client on the purchase of a residential property. While checking the source of the purchase funds, the solicitor forms a suspicion that part of the money is the proceeds of fraud. She makes a suspicious activity report to the National Crime Agency and does not complete the purchase. The client telephones, angry about the delay, and asks directly whether the solicitor has reported him and why the transaction has stopped. What is the solicitor's best course of action?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Tell the client that a report has been made, because a client is entitled to know the reason for any delay in the transaction."
+    },
+    {
+      "key": "B",
+      "text": "Tell the client only after seven working days have passed, when the report is deemed to have been consented to."
+    },
+    {
+      "key": "C",
+      "text": "Decline to confirm or deny that any report has been made and give a neutral explanation for the delay, because disclosing the report would amount to tipping off."
+    },
+    {
+      "key": "D",
+      "text": "Ask the client to sign a confidentiality agreement and then explain that a report has been made."
+    },
+    {
+      "key": "E",
+      "text": "Complete the purchase without telling the client about the report, so as not to alert him."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Under the Proceeds of Crime Act 2002 a solicitor who suspects that funds are the proceeds of crime must make an authorised disclosure, normally to the firm's money laundering reporting officer or the National Crime Agency. Section 333A then makes it a criminal offence to disclose to any other person information that is likely to prejudice a money laundering investigation, which is known as tipping off. Confirming to the client that a suspicious activity report has been made, or explaining that the transaction has stopped because of that suspicion, would risk exactly that. The solicitor should therefore neither confirm nor deny that a report exists and should give a neutral, non-prejudicial explanation for the delay, while taking care not to encourage the client to move the funds. Consent to proceed is not obtained merely by the passage of a fixed number of days, and no confidentiality agreement can authorise disclosure. Options A, B, D and E are wrong.",
+  "whyWrong": {
+    "A": "Disclosing that a report has been made is likely to prejudice the investigation and is the very conduct prohibited by section 333A of the Proceeds of Crime Act 2002.",
+    "B": "The passage of the notice period may allow a transaction to proceed, but it never permits the solicitor to reveal that a report exists or that suspicion is held.",
+    "D": "A confidentiality agreement cannot licence a disclosure that statute criminalises; the tipping off offence applies notwithstanding any private agreement.",
+    "E": "Completing the purchase while suspicion remains, without appropriate consent, risks committing a money laundering offence rather than protecting the client."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Proceeds of Crime Act 2002, s 333A",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/333A"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA, Money laundering and terrorist financing - warning notice",
+      "url": "https://www.sra.org.uk/solicitors/guidance/money-laundering-terrorist-financing/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business law and practice - business ethics and anti-money laundering",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0053",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "rylands-v-fletcher"
+  ],
+  "stem": "A garden nursery stores about forty tonnes of wooden pallets and several drums of flammable weedkiller in a shed close to its boundary. An electrical fault in the shed starts a fire, which spreads across the boundary and burns down the neighbouring joinery workshop. None of the pallets or drums left the nursery's land. The workshop owner wants to claim against the nursery under the rule in Rylands v Fletcher. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claim will succeed, because storing that quantity of pallets and flammable weedkiller was a non-natural use of land and fire is a dangerous thing."
+    },
+    {
+      "key": "B",
+      "text": "The claim will succeed, because the escape of the fire is treated in law as the escape of the material that fed it."
+    },
+    {
+      "key": "C",
+      "text": "The claim will fail, because only the fire, and not the pallets or drums, left the nursery's land, and the rule requires the thing accumulated to escape."
+    },
+    {
+      "key": "D",
+      "text": "The claim will fail, because Rylands v Fletcher requires proof of negligence and the nursery was not negligent."
+    },
+    {
+      "key": "E",
+      "text": "The claim will fail, because an electrical fault is an act of God for which an occupier is never liable."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "The rule in Rylands v Fletcher, as restated by the Court of Appeal in Stannard (t/a Wyvern Tyres) v Gore [2012] EWCA Civ 1248, requires the defendant to have brought onto the land something exceptionally dangerous which escapes and causes damage to the claimant's land. The thing accumulated must itself escape; where a fire starts on the defendant's premises and spreads, it is the fire, not the stored material, that has escaped, and that does not satisfy the rule. Here the pallets and drums stayed on the nursery's land; only the fire crossed the boundary and burned the workshop. The claim under Rylands v Fletcher therefore fails, although the neighbour may still sue in negligence or nuisance if fault can be shown. Options A, B, D and E are wrong: A ignores the escape requirement, B treats fire as the accumulated thing, D wrongly says the rule requires negligence, and E mislabels an electrical fault as an act of God.",
+  "whyWrong": {
+    "A": "Non-natural use alone is not enough; the accumulated thing must itself escape, and here the pallets and drums did not leave the nursery's land.",
+    "B": "Stannard v Gore confirms that the fire is not treated as the thing accumulated; the material brought onto the land must escape.",
+    "D": "Rylands v Fletcher is a strict liability rule; proof of negligence is not required, so this is not the reason the claim fails.",
+    "E": "An electrical fault is not an act of God, which requires an event so exceptional that no human foresight could reasonably anticipate it."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Stannard (t/a Wyvern Tyres) v Gore [2012] EWCA Civ 1248",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2012/1248"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — Rylands v Fletcher and strict liability",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

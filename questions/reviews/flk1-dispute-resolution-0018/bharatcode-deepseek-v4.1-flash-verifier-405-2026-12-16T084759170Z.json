@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0018",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-405",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CPR r 7.5(1): within the jurisdiction the step for service must be completed before midnight four months after issue. Issued 2 March 2026, so 2 July 2026 is the last valid day; A is correct. Closest distractor E wrongly confines the four-month period to the High Court; B, C and D invent indefinite, 14-day and 12-month periods. Reasoning repeats one sentence (editorial only, no legal gap).",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/1998/3132/article/7.5"
+  ],
+  "checkedAt": "2026-12-16T08:47:59.172Z"
+}

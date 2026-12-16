@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0070",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "partnership-law"
+  ],
+  "stem": "Harrow and Finch practise as consulting structural engineers in partnership under the Partnership Act 1890. Harrow prepares a structural report for a client, omitting a load-bearing calculation, and the client's floor later fails, causing loss. The client sues the firm. Finch did no work on the report and did not know of the error, and says that the firm is not liable because the negligence was Harrow's alone. Which statement best describes the firm's liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm is not liable, because the negligence was Harrow's alone and Finch took no part in the report."
+    },
+    {
+      "key": "B",
+      "text": "The firm is liable only if Finch authorised Harrow to prepare the report."
+    },
+    {
+      "key": "C",
+      "text": "The firm is liable, but Finch's liability is limited to the amount of capital he contributed to the firm."
+    },
+    {
+      "key": "D",
+      "text": "The firm is liable for Harrow's negligence because it was committed in the ordinary course of the firm's business, and Finch is liable as a partner without limit."
+    },
+    {
+      "key": "E",
+      "text": "The firm is liable only to a client who contracted with the firm, not to any other person who suffers loss."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 10 of the Partnership Act 1890 provides that where a partner acting in the ordinary course of the firm's business, or with the authority of the co-partners, causes loss or injury to a person who is not a partner by a wrongful act or omission, the firm is liable to the same extent as that partner. Harrow's negligent report was prepared for a client in the course of the firm's professional business, so the ordinary-course limb is satisfied without any need for Finch's authorisation or knowledge. The firm is therefore liable to the client. Section 9 makes every partner liable, jointly with the others, for the debts and obligations of the firm incurred while he is a partner, and a partner's liability is unlimited; Finch cannot limit his exposure to his capital contribution. Options A, B, C and E are wrong because they exonerate the firm, require Finch's authorisation, cap Finch's liability, or restrict recovery to persons in contract with the firm.",
+  "whyWrong": {
+    "A": "Section 10 makes the firm liable for a partner's wrongful act in the ordinary course of business; the negligence was not Harrow's alone in law.",
+    "B": "The ordinary-course limb of section 10 applies without any need for the co-partner's authorisation.",
+    "C": "A partner's liability for the firm's obligations is unlimited; it is not capped at his capital contribution.",
+    "E": "Section 10 protects any person who suffers loss, not only a person who contracted with the firm."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Partnership Act 1890, s 10",
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/10"
+    },
+    {
+      "type": "statute",
+      "cite": "Partnership Act 1890, s 9",
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/9"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — partnership law: formation, authority, liability and dissolution",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

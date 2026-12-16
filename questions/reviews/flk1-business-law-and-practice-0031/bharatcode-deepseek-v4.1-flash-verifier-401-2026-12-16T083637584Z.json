@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0031",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-401",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CA 2006 s 67 via r.jina.ai: s 67(1) empowers the Secretary of State to direct a change of name where the registered name is the same as or too like a name in the registrar index. A matches; closest distractor B fails because incorporation is not voided by the court for a similar name, and C, D and E invent rules (no seven-day strike-off; identity not required). Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/67"
+  ],
+  "checkedAt": "2026-12-16T08:36:37.585Z"
+}

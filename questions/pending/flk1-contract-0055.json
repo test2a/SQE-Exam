@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0055",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "misrepresentation"
+  ],
+  "stem": "Dr Shah is selling his dental practice. In March he tells a buyer that the practice has 2,000 registered NHS patients and monthly takings of £40,000, which is true at the time, but by May 900 patients have transferred to a new practice and takings have fallen to £18,000 a month, and Dr Shah knows this yet says nothing. The buyer completes in June, relying on the March figures, and later discovers the position. The buyer wants to rescind and recover the price. Which statement best describes the buyer's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Dr Shah's failure to correct the March statement after the practice declined was a continuing misrepresentation, so the buyer may rescind and claim damages."
+    },
+    {
+      "key": "B",
+      "text": "There was no misrepresentation because the statement was true when it was made and silence cannot amount to a misrepresentation."
+    },
+    {
+      "key": "C",
+      "text": "The buyer can recover damages only, because rescission is unavailable for an innocent misrepresentation."
+    },
+    {
+      "key": "D",
+      "text": "The buyer's remedy is limited to damages because the contract has already been completed."
+    },
+    {
+      "key": "E",
+      "text": "The buyer cannot rescind because he could have checked the patient list for himself before completing."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A representation made to induce a contract is treated as continuing until the contract is made. If it becomes false before completion and the representor knows of the change, the representor is under a duty to correct it; silence then amounts to a misrepresentation: With v O'Flanagan [1936] Ch 575, applied in Inclusive Technology Ltd v Williamson [2009] EWCA Civ 718. Here Dr Shah's March statement about the patient list and takings was true when made, but by May the practice had lost 900 patients and its takings had halved. He knew that. The buyer completed in June on the faith of the March figures, and Dr Shah never corrected them. His failure to speak is therefore an actionable misrepresentation, not mere non-disclosure of an independent fact. The buyer was induced to contract by the continuing representation and may rescind and claim damages; the misrepresentation was at least negligent, and on these facts knowingly false. B, C, D and E are wrong: the statement was not a spent, one-off assertion, silence is not always immune, rescission is not limited to fraudulent cases, and completion does not bar rescission where the representee has not affirmed.",
+  "whyWrong": {
+    "B": "A statement that was true when made can become a misrepresentation if it is continuing and the representor fails to correct it when it becomes false to his knowledge.",
+    "C": "Rescission is available for an innocent misrepresentation under section 1 of the Misrepresentation Act 1967, and here Dr Shah knew of the change, so the representation was not innocent.",
+    "D": "Completion does not automatically bar rescission; the right can survive completion unless the buyer has affirmed or a third party has acquired rights.",
+    "E": "The buyer was entitled to rely on the statement and was not obliged to check the patient list; the representor's duty to correct is not displaced by the buyer's failure to investigate."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "With v O'Flanagan [1936] Ch 575"
+    },
+    {
+      "type": "case",
+      "cite": "Inclusive Technology Ltd v Williamson [2009] EWCA Civ 718",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2009/718"
+    },
+    {
+      "type": "statute",
+      "cite": "Misrepresentation Act 1967, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Misrepresentation Act 1967, s 2(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — misrepresentation",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

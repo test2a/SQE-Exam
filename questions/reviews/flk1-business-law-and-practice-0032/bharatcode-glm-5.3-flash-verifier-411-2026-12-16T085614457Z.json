@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0032",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-411",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Answer E is substantively the best: the FCA sensitive business names guidance (last updated August 2026) confirms bank requires an FCA view and Secretary of State approval before use in a company or business name. But the reasoning misstates the cited law. Opened s 1197 CA 2006: it is the regulation-making power over names containing inappropriate indications of company type or legal form, not a power to act against a business name giving a misleading indication of the nature of the business, which is s 1198 (also opened, post-ECCTA wording). Opened the SI 2015/17 contents: it contains no sensitive word regime at all, its Part 5 on business names covering only legal form words and public authority names, so attributing the sensitive word restriction to the 2015 Regulations is wrong. Per the FCA guidance the sensitive word regime is CA 2006 s 55 with the Company, LLP and Business Names (Sensitive Words and Expressions) Regulations 2014. Fix: describe s 1198 for the misleading name control, cite s 55 and the 2014 Regulations for sensitive words, and drop the 2015 Regulations attribution.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2015/17/contents"
+  ],
+  "checkedAt": "2026-12-16T08:56:14.457Z"
+}

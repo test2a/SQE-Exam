@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0014",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-403",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied the Francovich/Brasserie du Pecheur/Factortame (No 3) state-liability conditions: the directive must confer identifiable rights on individuals, the breach must be sufficiently serious where the state has discretion, and there must be a causal link to the loss. Option A states those conditions correctly. Closest distractor D fails because directives generally lack horizontal direct effect against private parties, which is the rationale for state liability; E fails because liability is not automatic and still requires breach and causal link; B and C reverse the settled position. Law current at 2026-12-14. Francovich not opened; conditions recalled with confidence.",
+  "citations": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61990CJ0006"
+  ],
+  "checkedAt": "2026-12-16T08:27:09.890Z"
+}

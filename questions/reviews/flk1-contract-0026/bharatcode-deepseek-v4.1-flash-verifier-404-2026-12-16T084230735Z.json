@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0026",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-404",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied Taylor v Caldwell and the frustration doctrine: destruction of the specific subject matter by lightning without fault renders performance impossible and discharges both parties, so E is right; the Law Reform (Frustrated Contracts) Act 1943 s 1 governs restitution. Closest distractor B fails because the marquee existed at formation, so there is no common mistake as to existence; A wrongly leaves damages, C wrongly finds breach, and D wrongly treats discharge as indefinite suspension.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1943/40/section/1"
+  ],
+  "checkedAt": "2026-12-16T08:42:30.736Z"
+}

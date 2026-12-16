@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0053",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "receipts-and-payments"
+  ],
+  "stem": "Your firm holds £9,000 in its client account for a client, being the balance of a settlement paid to her in litigation. The client has instructed the firm in writing to pay £3,500 of that money to her adult son as a gift. The firm is satisfied as to the client's identity, the source of the funds and the genuineness of the instruction, and no one disputes the money. The firm has not delivered any bill to the client in the matter. The cashier asks whether the firm may make the payment. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm may pay only if it first delivers a bill of costs for £3,500, because no money may leave a client account without a bill."
+    },
+    {
+      "key": "B",
+      "text": "The firm may pay only with the SRA's prior written authorisation, because the payment is to a third party."
+    },
+    {
+      "key": "C",
+      "text": "The firm must not pay, because client money may be paid only to the client or to a person to whom the client is legally indebted."
+    },
+    {
+      "key": "D",
+      "text": "The firm may pay the £3,500 to the son, because rule 5.1(b) permits a withdrawal from a client account following receipt of instructions from the client."
+    },
+    {
+      "key": "E",
+      "text": "The firm must first transfer the £3,500 to the business account and pay the son from there."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Rule 5.1 of the SRA Accounts Rules 2019 permits a firm to withdraw client money from a client account only for the purpose for which it is held, following receipt of instructions from the client or the third party for whom it is held, or on the SRA's prior written authorisation. These are alternatives, not cumulative requirements. The client has given written instructions to pay £3,500 of her own money to her son, and the firm is satisfied about her identity and the source of the funds. Rule 5.1(b) therefore authorises the payment. Rule 5.3 requires sufficient funds to be held for that specific client: the firm holds £9,000 for her, and £9,000 minus £3,500 leaves £5,500, so that condition is met and no other client's money is used. A bill is relevant only where client money pays the firm's own costs under rule 4.3; it is not required for paying the client's money to a third party at her direction. There is no need for SRA authorisation because rule 5.1(b) applies. Options A, B, C and E are wrong because a bill is not required, SRA authorisation is only an alternative route, there is no rule confining payment to the client or a creditor, and the money need not be routed through the business account.",
+  "whyWrong": {
+    "A": "Rule 4.3 requires a bill or written notification before client money is used to pay the firm's own costs; it does not prevent the client's money being paid to a third party on her instructions under rule 5.1(b).",
+    "B": "SRA prior written authorisation is an alternative route in rule 5.1(c); it is not required where the withdrawal is made following the client's instructions under rule 5.1(b).",
+    "C": "Rule 5.1(b) permits payment to a third party on the client's instructions; there is no requirement that the recipient be the client or a person to whom the client is indebted.",
+    "E": "There is no need to transfer the money to the business account; doing so would mix client money with the firm's money and would itself breach the separation requirement."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rules 5.1 and 5.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts - receipts and payments",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

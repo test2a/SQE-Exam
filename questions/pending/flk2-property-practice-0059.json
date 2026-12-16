@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0059",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "security-of-tenure-lta-1954"
+  ],
+  "stem": "A landlord purchased the freehold of a shop in 2023 and let it to a tenant for a term of five years, which ends on 31 December 2026. The tenant has traded from the shop throughout, and the tenancy is a business tenancy to which Part II of the Landlord and Tenant Act 1954 applies. On 1 March 2026 the landlord served a section 25 notice stating that it opposed the grant of a new tenancy on the ground in section 30(1)(g), namely that it intended to occupy the shop for its own business. The tenant wishes to stay. Which statement best describes the landlord's ability to rely on that ground?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The landlord can rely on the ground because it genuinely intends to occupy the shop for its own business."
+    },
+    {
+      "key": "B",
+      "text": "The landlord cannot rely on the ground because it purchased its interest within the five years ending with the termination of the tenancy."
+    },
+    {
+      "key": "C",
+      "text": "The landlord cannot rely on the ground because a section 25 notice can never be used to oppose a new tenancy."
+    },
+    {
+      "key": "D",
+      "text": "The landlord can rely on the ground, but only if it pays the tenant compensation under section 37."
+    },
+    {
+      "key": "E",
+      "text": "The landlord cannot rely on the ground because the tenant has traded from the shop for the whole term."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Part II of the Landlord and Tenant Act 1954 gives a business tenant security of tenure. A landlord may oppose a new tenancy only on one of the grounds in section 30(1), stated in its section 25 notice. Ground (g) is that the landlord intends to occupy the holding for its own business or as its residence. Section 30(2), however, bars reliance on ground (g) where the landlord's interest was purchased or created after the beginning of the five-year period ending with the termination of the current tenancy, provided the holding has throughout been let as a business tenancy. Here the landlord bought the freehold in 2023 and the tenancy terminates on 31 December 2026, so the purchase falls within the five years ending with termination. The holding has been let as a business tenancy throughout. Although the landlord may genuinely intend to occupy, the statutory bar in section 30(2) prevents it from relying on ground (g), and the court would not be obliged to refuse a new tenancy on that ground. Options A, C, D and E are wrong because intention alone is insufficient, section 25 is the correct notice, compensation does not cure the bar, and continuous trading is not the operative obstacle.",
+  "whyWrong": {
+    "A": "A genuine intention to occupy is not enough where section 30(2) applies; the ground is unavailable because the landlord bought the reversion within the five-year period.",
+    "C": "Section 25 is precisely the notice by which a landlord may terminate a business tenancy and state opposition grounds; the notice is valid in form, but this particular ground is barred.",
+    "D": "Compensation under section 37 is payable in certain cases where a new tenancy is refused, but it does not make a barred ground available; the ground cannot be relied on at all.",
+    "E": "The tenant's continuous trading supports the existence of a business tenancy; it is not the reason the ground fails, which is the five-year ownership bar in section 30(2)."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant Act 1954, ss 25 and 30(1)(g), 30(2)",
+      "url": "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/section/30"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice - security of tenure under the Landlord and Tenant Act 1954 Part II",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0051",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-404",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CRA 2015 ss 11 and 22. Section 11(3) confirms a supply is not prevented from being by description because goods are displayed and selected by the consumer, and s 22(3) gives 30 days beginning with the first day after delivery, so the rejection three weeks later is in time and A is correct. Closest distractor C fails because the short-term right to reject applies to shop purchases and is not limited to repair/replacement; B ignores the statutory terms, D wrongly treats the description as non-binding and limits recovery, and E wrongly requires dishonesty.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/22"
+  ],
+  "checkedAt": "2026-12-16T08:42:31.027Z"
+}

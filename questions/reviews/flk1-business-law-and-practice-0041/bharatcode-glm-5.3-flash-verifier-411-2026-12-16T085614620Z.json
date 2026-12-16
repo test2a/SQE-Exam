@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-business-law-and-practice-0041",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/glm-5.3-flash:verifier-411",
+  "model": "bharatcode/glm-5.3-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Arithmetic rechecked: 48,000 output tax less 31,000 recoverable input tax = 17,000 payable, matching s 25(2) VATA 1994 (opened, latest revised), so D is correct and the four distractors are wrong. However npm run q:figures -- --id flk1-business-law-and-practice-0041 fails: option B figure 79,000 (48,000 plus 31,000) is not accounted for in the reasoning or whyWrong, contrary to AGENTS.md non-negotiable 9. Fix by accounting for it, e.g. whyWrong B: adding them would give 79,000 but the figures are netted, not added. Also fix the vAT typo in whyWrong E.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1994/23/section/25"
+  ],
+  "checkedAt": "2026-12-16T08:56:14.620Z"
+}

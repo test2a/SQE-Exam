@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0016",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-406",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Legal Services Act 2007 Part 6: s 113(2)(b) bars disciplinary action under the ombudsman scheme, and s 137(2) empowers directions including an apology, fee limitation/refund and compensation; the SRA remains the conduct regulator. E is correct. Closest distractor A fails because the Legal Ombudsman cannot discipline or strike off; B, C and D are wrong for distinct reasons.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/29/part/6"
+  ],
+  "checkedAt": "2026-12-16T08:51:57.455Z"
+}

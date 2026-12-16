@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0017",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-406",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened SRA Code of Conduct: Chapter 6 (6.1 own interest conflict, 6.2 conflicts) and Principle 2 integrity / Principle 7 best interests, plus the firm's approval policy. D is the best answer: decline the substantial gift or seek firm approval transparently. Closest distractor A fails because the client's gratitude does not remove conflict and integrity concerns; B, C and E are wrong for distinct reasons.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-16T08:51:57.892Z"
+}

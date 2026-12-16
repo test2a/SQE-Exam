@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0060",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "will-validity-and-formalities"
+  ],
+  "stem": "A client signed her will at home in the presence of two friends, Ruth and Paul. Paul is left a legacy of ten thousand pounds in the same will. Both friends watched the client sign and then signed the will as witnesses in her presence. After the client's death, her son says the will is invalid because a beneficiary witnessed it. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The will was validly executed, but the legacy to Paul is void, and the rest of the will stands."
+    },
+    {
+      "key": "B",
+      "text": "The whole will is invalid because a beneficiary is not permitted to witness a will."
+    },
+    {
+      "key": "C",
+      "text": "The legacy to Paul is valid because he is not a relative of the testator."
+    },
+    {
+      "key": "D",
+      "text": "The legacy to Paul is valid because two witnesses signed and only one of them was interested."
+    },
+    {
+      "key": "E",
+      "text": "The will is invalid because a witness who takes a benefit cannot prove the execution of the will."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 9 of the Wills Act 1837 requires a will to be signed by the testator, or by someone in his presence and at his direction, and the signature to be made or acknowledged in the presence of two witnesses present at the same time, who then attest and sign. Those requirements were met here, so the will was validly executed, and it does not matter that Paul is also a beneficiary. Section 15 of the Wills Act 1837 provides that where a person attests a will and the will gives that person a beneficial legacy, the gift is void so far as it concerns the witness, or the witness's spouse or civil partner, but the witness remains competent to prove the will. The consequence is that the will stands and Paul's legacy of ten thousand pounds fails, while the rest of the will takes effect. The provision does not avoid the whole will, and it is irrelevant that Paul is unrelated to the testator. Options B, C, D and E are wrong.",
+  "whyWrong": {
+    "B": "Section 15 voids only the witness's gift; it expressly preserves the will and allows the witness to prove its execution.",
+    "C": "Section 15 applies to any attesting witness who takes a benefit, whether or not there is any family relationship with the testator.",
+    "D": "The number of witnesses is irrelevant to section 15; the interested witness's own gift is void even though the will is duly attested.",
+    "E": "Section 15 expressly provides that the interested witness is admitted to prove the execution or validity of the will."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 9",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/9"
+    },
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 15",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/15"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and administration of estates - will validity and formalities",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

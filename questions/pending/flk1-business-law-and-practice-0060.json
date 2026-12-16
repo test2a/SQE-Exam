@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0060",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "board-and-shareholder-decisions"
+  ],
+  "stem": "Ridgeway Analytics Ltd is a private company limited by shares. In March 2027 its board appointed Nadia, one of its directors, as chief executive on a fixed four-year contract of employment with no break clause, so her employment was guaranteed for a term exceeding two years. The directors did not put the contract to the members, and no members' resolution was passed. A shareholder has now discovered this and asks whether the contract can be enforced against the company. Which statement best describes the effect of the lack of members' approval?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The contract is valid because the board's power to manage the company's business includes engaging senior staff on whatever terms it chooses."
+    },
+    {
+      "key": "B",
+      "text": "The whole contract is void, and Nadia can recover nothing for the work she has already done."
+    },
+    {
+      "key": "C",
+      "text": "The contract is valid provided the members ratify it at the next annual general meeting."
+    },
+    {
+      "key": "D",
+      "text": "The contract required a special resolution, and without one it is unenforceable in full."
+    },
+    {
+      "key": "E",
+      "text": "The provision guaranteeing employment beyond two years is void to the extent of the contravention, and the contract is deemed to include a term allowing termination on reasonable notice."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 188 of the Companies Act 2006 provides that a company may not agree a provision in a director's employment contract under which the director's employment is to be, or may be, for a guaranteed term exceeding two years unless the provision is first approved by a resolution of the members. The required resolution is an ordinary resolution under section 281. Where approval is not obtained, section 189 provides that the offending provision is void to the extent of the contravention, and the contract is deemed to contain a term entitling the company to terminate it at any time on reasonable notice. It does not invalidate the whole contract. Applying that here, the four-year fixed guarantee exceeds two years and no members' resolution was passed, so the guarantee is void beyond two years and the company may terminate on reasonable notice; the remaining terms survive. The board's general management power cannot displace the statutory requirement. Options A, B, C and D are wrong.",
+  "whyWrong": {
+    "A": "The directors' general authority to manage the business does not override the specific statutory requirement for members' approval of guaranteed terms over two years.",
+    "B": "Section 189 voids the offending provision only to the extent of the contravention, not the whole contract, so accrued rights for work done are unaffected.",
+    "C": "There is no provision for later ratification at an annual general meeting to cure the contravention; approval must be given before the company agrees the provision.",
+    "D": "The approval required is an ordinary resolution of the members, not a special resolution, and the sanction is partial voidness rather than total unenforceability."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 188",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/188"
+    },
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 189",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/189"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business law and practice - board and shareholder decisions",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0011",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-402",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened EUWA 2018 s 2 (saving for EU-derived domestic legislation), s 5 (EU supremacy not part of domestic law; Charter not part of domestic law under s 5(4)) and REUL Act 2023 s 4 (abolition of general principles of EU law from 1 Jan 2024); titles confirmed. C accurately states that preserved EU-derived law continues as part of domestic law subject to later statutory reform. Closest distractor B fails because supremacy has ended and the Charter was not retained; E repeats the Charter error; A wrongly says all EU law ceased on exit; D wrongly confines retained EU law to Scotland and Northern Ireland. Note s 4 itself abolishes general principles, but C does not misstate the effect of the reforms.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2018/16/section/2",
+    "https://www.legislation.gov.uk/ukpga/2018/16/section/5",
+    "https://www.legislation.gov.uk/ukpga/2023/28/section/4"
+  ],
+  "checkedAt": "2026-12-16T08:59:23.431Z"
+}

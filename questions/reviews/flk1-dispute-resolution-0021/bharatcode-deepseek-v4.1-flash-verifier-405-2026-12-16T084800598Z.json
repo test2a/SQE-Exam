@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0021",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-405",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened CPR Part 73: an application may be made without notice (r 73.3(1)) and initially dealt with without a hearing (r 73.4(2)), but the interim order must be served (r 73.7), objections trigger a hearing (r 73.10) and sale requires a separate order (r 73.10C). A is correct. Closest distractor E fails because it calls the process purely administrative and denies any hearing; B, C and D wrongly assert transfer of ownership, a mandatory enforcement sequence, or High Court exclusivity.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/1998/3132/part/73"
+  ],
+  "checkedAt": "2026-12-16T08:48:00.599Z"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0025",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "unregistered-land-and-land-charges"
+  ],
+  "stem": "In 2019 the owner of an unregistered freehold house granted a first legal mortgage to Bank A, which took the title deeds, and in 2024 borrowed £60,000 from Bank B, granting Bank B a legal charge by deed. Bank B did not register the charge as a land charge and did not obtain the deeds. In 2026 the owner sold the house to a buyer for £450,000, and although the buyer's solicitor's land charges search revealed nothing, the buyer completed without actual knowledge of Bank B's charge. Bank B now claims that its charge binds the buyer. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Bank B's charge binds the buyer because it was created by deed and is a legal interest that does not need protection by registration."
+    },
+    {
+      "key": "B",
+      "text": "Bank B's charge binds the buyer because a purchaser of unregistered land takes subject to all mortgages, whether registered or not, unless the deeds are handed over."
+    },
+    {
+      "key": "C",
+      "text": "Bank B's charge is void against the buyer only if the buyer can show that it had no notice of the charge at the date of completion."
+    },
+    {
+      "key": "D",
+      "text": "Bank B's charge binds the buyer because the buyer paid full market value and the charge is an overriding interest that binds without registration."
+    },
+    {
+      "key": "E",
+      "text": "Bank B's charge is void against the buyer because it was not registered as a Class C(i) land charge before completion, though the borrower remains personally liable."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Bank B's mortgage is a puisne mortgage. Section 2(4)(i) of the Land Charges Act 1972 defines a puisne mortgage as a legal mortgage which is not protected by a deposit of documents relating to the legal estate. Because Bank A held the deeds, Bank B's later legal charge fell within Class C(i) and was registrable. Section 4(5) provides that a Class C land charge, other than an estate contract, is void as against a purchaser of the land charged, or of any interest in it, unless it is registered in the appropriate register before the completion of the purchase. Registration is the decisive test; the purchaser's actual or constructive notice does not save an unregistered charge, and the charge is not an overriding interest in unregistered land. Here Bank B did not register before the buyer completed, so the charge is void against the buyer and the buyer takes the house free of it. Bank B is not without a remedy: the borrower remains personally liable on the covenant to repay the £60,000, although that claim is unsecured. A, B, C and D are wrong: a deed does not make a registrable charge bind, unregistered mortgages do not bind all purchasers, notice is irrelevant, and the charge is not overriding.",
+  "whyWrong": {
+    "A": "A legal charge created by deed is still registrable as a Class C(i) land charge and is void against the buyer if unregistered.",
+    "B": "A purchaser of unregistered land is not bound by every mortgage; registrable land charges must be registered to bind.",
+    "C": "Notice is irrelevant: section 4(5) makes an unregistered Class C charge void against a purchaser regardless of notice.",
+    "D": "A Class C(i) charge is not an overriding interest; protection depends on registration in the land charges register."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Charges Act 1972, s 2(4)(i)",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/2"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Charges Act 1972, s 4(5)",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law: unregistered land and land charges",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100-b:author",
+  "createdAt": "2026-12-16T09:55:26.842Z"
+}
