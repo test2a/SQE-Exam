@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0016",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "inheritance-tax-reliefs"
+  ],
+  "stem": "A testator dies in July 2026 leaving an estate of GBP 650,000, which includes a gift of GBP 40,000 to a registered charity and GBP 10,000 to a political party. His will leaves the residue to his children. He made no lifetime gifts. Ignoring the residence nil rate band, what inheritance tax is payable on death for the 2026/27 tax year?",
+  "options": [
+    {
+      "key": "A",
+      "text": "GBP 104,000"
+    },
+    {
+      "key": "B",
+      "text": "GBP 99,000"
+    },
+    {
+      "key": "C",
+      "text": "GBP 130,000"
+    },
+    {
+      "key": "D",
+      "text": "GBP 260,000"
+    },
+    {
+      "key": "E",
+      "text": "GBP 0"
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Gifts to charities and to qualifying political parties are exempt from inheritance tax under Inheritance Tax Act 1984, s 23 (charity) and s 24 (political parties). On these facts the GBP 40,000 charity gift and the GBP 10,000 qualifying political party gift are exempt, so the chargeable estate is GBP 650,000 minus GBP 40,000 minus GBP 10,000 = GBP 600,000. The nil rate band for 2026/27 is GBP 325,000, leaving GBP 275,000 chargeable at the standard 40 per cent rate: GBP 275,000 x 0.40 = GBP 110,000. The reduced 36 per cent rate under IHTA 1984 Sch 1A applies if the charitable donation is at least 10 per cent of the baseline amount. The baseline amount is the chargeable transfer (GBP 600,000) less the nil rate band (GBP 325,000), plus the charity exemption added back (GBP 40,000), which is GBP 315,000. Ten per cent of that is GBP 31,500, and the donation of GBP 40,000 exceeds it, so the charitable giving condition is met and the reduced rate of 36 per cent applies. Tax is GBP 275,000 x 0.36 = GBP 99,000. Option A (GBP 104,000) miscalculates the deductions; option C (GBP 130,000) ignores both exemptions; option D (GBP 260,000) applies 40 per cent to the whole estate with no nil rate band; option E wrongly assumes no tax.",
+  "whyWrong": {
+    "A": "GBP 104,000 is wrong: after both exemptions the chargeable estate is GBP 600,000, and GBP 275,000 at the reduced 36 per cent rate gives GBP 99,000.",
+    "C": "GBP 130,000 applies 40 per cent to the estate less the nil rate band without deducting the charity and political party exemptions (GBP 650,000 - GBP 325,000 = GBP 325,000; 40 per cent = GBP 130,000).",
+    "D": "GBP 260,000 applies 40 per cent to the whole GBP 650,000 estate without any nil rate band or exemptions.",
+    "E": "The chargeable estate of GBP 600,000 exceeds the GBP 325,000 nil rate band, so tax is payable; the donation also qualifies for the reduced 36 per cent rate."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, ss 8, 23 and 24",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/23"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, Inheritance Tax thresholds and rates (2026/27)",
+      "url": "https://www.gov.uk/inheritance-tax"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — inheritance tax reliefs",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T07:16:00.543Z"
+}

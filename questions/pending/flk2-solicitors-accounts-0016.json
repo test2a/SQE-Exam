@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0016",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "accountant-reports-and-compliance"
+  ],
+  "stem": "A firm of solicitors holds client money. A partner is reviewing the firm's accountant's reporting obligations under the SRA Accounts Rules. Which statement best describes when a firm that holds client money must obtain an accountant's report?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A report is required every six months in all cases."
+    },
+    {
+      "key": "B",
+      "text": "A report is required only when the firm's annual turnover exceeds GBP 1 million."
+    },
+    {
+      "key": "C",
+      "text": "A report is required annually if the firm holds client money, unless an exemption applies, and the accounting period is ordinarily a 12-month accounting period."
+    },
+    {
+      "key": "D",
+      "text": "A report is never required if the firm uses a third-party managed account for all client money."
+    },
+    {
+      "key": "E",
+      "text": "A report is required only when the SRA specifically asks for one."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Under rule 12 of the SRA Accounts Rules 2019 a firm must obtain an accountant's report on its compliance with the rules, qualifying rules and record-keeping requirements, covering an accounting period of not more than 12 months, generally once every 12 months (often referred to as annually), and must deliver it to the SRA within six months of the end of that reporting period. Rule 12.7 and following set out limited exemptions, for example where the firm holds only very small amounts of client money for a short time or is a recognised body complying with certain conditions. A firm that holds client money must therefore obtain a report unless an exemption applies; it cannot wait to be asked. Option A is wrong because six-monthly reports are not required generally; option B invents a turnover threshold; option D is wrong because use of a third-party managed account does not by itself remove the reporting duty; option E is wrong because the duty is a positive one.",
+  "whyWrong": {
+    "A": "Reports are not generally required every six months under the Accounts Rules 2019.",
+    "B": "There is no GBP 1 million turnover condition for the reporting duty.",
+    "D": "Using a third-party managed account does not automatically remove the duty to obtain a report where client money is held.",
+    "E": "The duty to obtain a report is a positive obligation and does not depend on the SRA asking."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "SRA Accounts Rules 2019, rule 12 (accountant's reports)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — accountant's reports and compliance",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-100:author",
+  "createdAt": "2026-12-16T07:16:00.543Z"
+}
