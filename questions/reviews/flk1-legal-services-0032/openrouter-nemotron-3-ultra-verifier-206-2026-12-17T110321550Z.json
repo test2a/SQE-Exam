@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0032",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-206",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified SRA guidance 'Capping your liability to the client': SRA authorised body not allowed to cap liability below minimum level under MTC. Code para 1.2 prohibits taking unfair advantage of clients; para 8.6 requires information clients can understand. £1,000 cap far below minimum cover. Answer B correct. Option A wrong because written agreement doesn't cure regulatory breach; C wrong because regulatory not commercial; D wrong because explanation doesn't cure impermissible cap; E wrong because liability can't be capped below minimum by agreement. Closest distractor A fails on regulatory override of agreement.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/guidance/adequate-and-appropriate-indemnity-insurance/"
+  ],
+  "checkedAt": "2026-12-17T11:03:21.551Z"
+}

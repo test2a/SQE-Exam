@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0044",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-206",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified CPR 52.3(1)(a) requires permission to appeal from County Court decisions; CPR 52.12(2)(b) sets default 21-day limit for appellant's notice. Answer B correctly states both requirements. Option A wrong on appeal as of right and 14 days; C wrong on appeal as of right and 28 days; D wrong on permission from trial judge only and no time limit; E wrong on six-year period. Closest distractor A fails on both permission and time limit.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52"
+  ],
+  "checkedAt": "2026-12-17T11:02:40.492Z"
+}

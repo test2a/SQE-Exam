@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0045",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-206",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified Arbitration Act 1996 s.9: court shall grant stay if application made before taking step to answer substantive claim (s.9(3)) and agreement not null/void/inoperable/incapable (s.9(4)). Answer B correctly states both requirements. Option A wrong on automatic dismissal; C wrong on applying to arbitrator; D wrong on clause being void; E wrong on ignoring proceedings. Closest distractor A fails because stay must be applied for, not automatic.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1996/23/section/9"
+  ],
+  "checkedAt": "2026-12-17T11:02:51.334Z"
+}

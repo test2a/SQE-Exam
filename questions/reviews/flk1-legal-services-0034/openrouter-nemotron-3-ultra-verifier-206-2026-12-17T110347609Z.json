@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0034",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-206",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified SRA Code of Conduct para 6.3(1): 'You keep the affairs of current and former clients confidential unless disclosure is required or permitted by law or the client consents.' Duty survives retainer end. Answer B correct. Option A wrong because duty doesn't end with retainer; C wrong because final bill payment doesn't end duty; D wrong because no six-year limit; E wrong because duty covers oral and written info. Closest distractor A fails on survival of duty after retainer.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-17T11:03:47.610Z"
+}

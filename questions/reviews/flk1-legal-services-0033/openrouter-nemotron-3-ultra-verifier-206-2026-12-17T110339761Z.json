@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-services-0033",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-206",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified Legal Services Act 2007 s.113 and Legal Ombudsman Scheme Rules: client must complain to firm first, allow 8 weeks; Legal Ombudsman handles service complaints and can direct remedies including apology, fee reduction/refund, compensation up to £50,000. Answer B correct. Option A wrong because SRA regulates conduct not compensation; C wrong because striking off is SDT not Ombudsman; D wrong because LSB oversees regulators not individual complaints; E wrong because court doesn't automatically assess bills. Closest distractor A fails on SRA's role vs Ombudsman's role.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2007/29/section/113"
+  ],
+  "checkedAt": "2026-12-17T11:03:39.762Z"
+}
