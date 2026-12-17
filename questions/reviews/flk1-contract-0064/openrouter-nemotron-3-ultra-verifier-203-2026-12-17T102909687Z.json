@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0064",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-203",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Correct UCTA 1977 s 2(1) analysis. Clause 12 restricts liability for personal injury from negligence to £5,000. s 2(1) absolutely prohibits excluding OR restricting such liability — not subject to reasonableness (s 11 applies only to s 2(2) other loss/damage). Negligence includes breach of contractual duty of care (s 1(1)). Marcus was in course of business, so UCTA applies. A misses 'or restrict'; C applies wrong test (reasonableness); D confuses incorporation with statutory control; E misstates UCTA scope (B2B covered). Closest distractor A fails because limitation = restriction, caught by s 2(1) absolute bar.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1977/50/section/2"
+  ],
+  "checkedAt": "2026-12-17T10:29:09.687Z"
+}

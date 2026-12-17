@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0062",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-203",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Correct CRA 2015 analysis. Machine delivered/installed 1 March; fault at 6 weeks (42 days) — 30-day short-term right to reject under s 22(3) expired. s 19(14) deems non-conformity within 6 months but does not revive the short-term right or grant automatic refund; it supports remaining remedies. Consumer must allow repair/replacement under s 23; final right to reject/price reduction under s 24(5) only after failed repair, impossibility, or unreasonable delay. A misuses s 19(14); B ignores s 24(5) preconditions; C overlooks s 19(3) other remedies; E wrongly says refund permanently lost. Closest distractor A fails because s 19(14) is an evidential presumption, not a refund trigger.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2015/15/section/19"
+  ],
+  "checkedAt": "2026-12-17T10:28:50.516Z"
+}

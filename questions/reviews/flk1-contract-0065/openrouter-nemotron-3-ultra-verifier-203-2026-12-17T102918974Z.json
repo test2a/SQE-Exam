@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0065",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-203",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Correct offer/revocation analysis. Offer revocable anytime before acceptance (Dickinson v Dodds); revocation effective on communication (telephone Thursday). Promise to keep open until Friday unsupported by consideration, thus not binding (Routledge v Grant). Customer's Friday acceptance came after revocation — no contract. A treats gratuitous promise as binding; C ignores communicated revocation; D overstates (offers can be accepted until revoked); E wrongly requires writing for revocation. Closest distractor A fails because consideration is required for an option agreement.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1828/4-bing-653"
+  ],
+  "checkedAt": "2026-12-17T10:29:18.975Z"
+}

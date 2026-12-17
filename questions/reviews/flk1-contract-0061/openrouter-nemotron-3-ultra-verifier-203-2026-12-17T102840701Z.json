@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0061",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-203",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Correct application of promissory estoppel (High Trees, Collier v Wright). Priya's clear promise to accept reduced rent was relied on by the tenant (did not seek alternative premises); estoppel suspends full rent claim for the 8-month period, not extinguish it, and resumption requires reasonable notice. Arithmetic checked: 8 months x £500 = £4,000. A ignores estoppel; B treats as extinguishment; C reverses shield/sword; D wrongly requires separate detriment beyond reliance. Closest distractor A fails because consideration is not required for estoppel defence.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWCA/Civ/2007/1329.html"
+  ],
+  "checkedAt": "2026-12-17T10:28:40.702Z"
+}

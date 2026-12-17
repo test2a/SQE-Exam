@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0063",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-203",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Correct economic duress analysis (Kolmar Group). Bexley's threat to withhold contracted delivery unless price increased 20% = illegitimate pressure (threat to breach, not hard bargaining). Ardent had binding sub-sale, no practical alternative, paid under protest reserving rights — variation voidable, £40,000 recoverable as money paid under duress. B mischaracterises threat to breach as legitimate; C ignores protest/reservation; D wrongly says duress renders void (voidable); E confines duress to physical harm. Closest distractor B fails because a threat to break an existing contract is prima facie illegitimate pressure.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2010/113"
+  ],
+  "checkedAt": "2026-12-17T10:28:59.935Z"
+}

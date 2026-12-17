@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0066",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-203",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Correct certainty/intention analysis. Agreement to negotiate in good faith unenforceable for uncertainty (Walford v Miles — no enforceable content). Agreement to agree leaves essential terms (price, duration, scope) undecided; court will not make contract (May & Butcher). Written/signed form does not cure uncertainty. Commercial parties presumed to intend legal relations, so D wrong. A wrongly asserts good-faith negotiation enforceable; B wrongly thinks form cures missing terms; E wrongly assumes court fills gaps. Closest distractor A fails because Walford v Miles is binding authority that such clauses are unenforceable.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWCA/Civ/1934/2.html"
+  ],
+  "checkedAt": "2026-12-17T10:29:26.950Z"
+}

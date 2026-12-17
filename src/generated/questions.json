@@ -1,7 +1,7 @@
 {
-  "bankVersion": "2552b5bdfffb",
-  "generatedAt": "2026-12-17T09:55:43.419Z",
-  "lastVerifiedAt": "2026-12-17T09:55:43.419Z",
+  "bankVersion": "5326a03d7187",
+  "generatedAt": "2026-12-17T10:36:17.249Z",
+  "lastVerifiedAt": "2026-12-17T10:36:17.249Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -5377,6 +5377,427 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-16T11:09:54.753Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0061",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "consideration-and-estoppel"
+      ],
+      "stem": "Priya owns a shop unit which she leases to a tenant at £2,000 a month. In January, after the tenant says that takings have fallen, Priya writes: 'To help you through this difficult period I will accept £1,500 a month instead of £2,000 until I tell you otherwise.' The tenant pays £1,500 each month for eight months and, relying on the promise, does not seek alternative premises or take other steps to reduce her costs; Priya has never given notice ending the arrangement. In September Priya demands the £4,000 shortfall for those eight months. Which statement best describes Priya's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Priya can recover the £4,000 because the tenant gave no consideration for her promise to accept reduced rent, so the promise is unenforceable."
+        },
+        {
+          "key": "B",
+          "text": "Priya can never recover the £500 monthly difference again because her promise permanently extinguished that part of the rent."
+        },
+        {
+          "key": "C",
+          "text": "Priya can recover the £4,000 because promissory estoppel operates only as a cause of action and cannot be used as a defence to a claim for rent."
+        },
+        {
+          "key": "D",
+          "text": "Priya can recover the £4,000 because the tenant did not alter her position to her detriment, having merely paid the reduced rent Priya offered."
+        },
+        {
+          "key": "E",
+          "text": "Priya cannot recover the shortfall for the eight months: her clear promise was intended to affect legal relations and was relied on, so promissory estoppel bars her from enforcing the full rent for that period, though the estoppel suspends rather than extinguishes her right and she may resume the full rent prospectively on reasonable notice."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Promissory estoppel operates where a party makes a clear promise or representation intended to affect the parties' legal relations, the promisee relies on it, and it would be inequitable for the promisor to resile: Central London Property Trust Ltd v High Trees House Ltd [1947] KB 130; Collier v P & M J Wright (Holdings) Ltd [2007] EWCA Civ 1329. The doctrine may be relied on as a defence even though the promisee gave no consideration, and it suspends the promisor's strict rights while the promise stands rather than extinguishing them; the promisor may resume those rights prospectively on reasonable notice. The rent was £2,000 a month and Priya agreed to accept £1,500, a reduction of £500 a month; over eight months the shortfall claimed is 8 x £500 = £4,000. Here Priya's written promise was clear and intended to be binding, the tenant paid £1,500 for eight months and, relying on the promise, did not seek alternative premises, and Priya never gave notice ending the arrangement. It would be inequitable to allow her to claim the shortfall for that period now. She may, however, claim the full rent in future after reasonable notice. A, B, C and D are wrong: A ignores estoppel, B treats the promise as extinguishing rather than suspending the rent, C reverses the shield-and-sword rule, and D wrongly requires detrimental reliance.",
+      "whyWrong": {
+        "A": "Although the tenant gave no consideration, promissory estoppel can be relied on as a defence to prevent Priya enforcing the full rent for the period covered by her clear promise.",
+        "B": "Promissory estoppel suspends the promisor's strict rights while the promise stands; it does not permanently extinguish the right to the £500 difference, which Priya may resume prospectively on reasonable notice.",
+        "C": "The doctrine operates as a shield rather than a sword: it cannot found a cause of action, but it can be used as a defence to a claim, which is exactly how the tenant relies on it here.",
+        "D": "Reliance, not a separate requirement of detriment, is required; the tenant relied on the promise by not seeking alternative premises, and it would be inequitable for Priya to resile."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Collier v P & M J Wright (Holdings) Ltd [2007] EWCA Civ 1329",
+          "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2007/1329.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — consideration and promissory estoppel",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:36:16.894Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-203",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:28:40.702Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0062",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "consumer-contracts"
+      ],
+      "stem": "A woman buys a washing machine from a retailer for £650 for use in her home. The retailer delivers and installs it on 1 March. Six weeks later, during an ordinary wash, the drum fails. She telephones the retailer that day demanding a full refund and refuses to allow any repair. Which statement best describes her position under the Consumer Rights Act 2015?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She is entitled to reject the machine and recover the full price because goods that fail within six months of delivery are deemed not to have conformed at delivery."
+        },
+        {
+          "key": "B",
+          "text": "She is entitled to exercise the final right to reject because she rejected the machine within six months of delivery."
+        },
+        {
+          "key": "C",
+          "text": "She has no remedy because she did not exercise the short-term right to reject within 30 days and that is her only remedy for a defect present on delivery."
+        },
+        {
+          "key": "D",
+          "text": "The short-term right to reject has expired, so she must first require the retailer to repair or replace the machine; she may claim a price reduction or exercise the final right to reject only if a repair or replacement fails, is impossible or disproportionate, or is not carried out within a reasonable time."
+        },
+        {
+          "key": "E",
+          "text": "The retailer may choose to repair the machine, and if that repair fails she can never require a refund."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Under the Consumer Rights Act 2015, where goods do not conform to the contract the consumer has the short-term right to reject, the right to repair or replacement, and the right to a price reduction or the final right to reject: s 19(3). The short-term right must be exercised within 30 days beginning with the first day after delivery and, where installation is required, the trader's notification that installation is complete: s 22(3). Here the machine was delivered and installed on 1 March and the fault appeared six weeks later, so the 30-day period had expired and the short-term right was lost. Section 19(14) deems goods that fail within six months not to have conformed at delivery, but that provision supports the remaining remedies; it does not revive the short-term right or entitle her to an immediate refund. She must therefore allow the retailer to repair or replace the machine under s 23. A price reduction or the final right to reject becomes available only in the circumstances in s 24(5), for example after one failed repair or replacement. A, B, C and E are wrong: A misuses s 19(14), B ignores s 24(5), C overlooks the other remedies in s 19(3), and E ignores s 24(5)(a).",
+      "whyWrong": {
+        "A": "Section 19(14) deems goods failing within six months not to have conformed at delivery for the purposes of the remaining remedies; it does not revive the 30-day short-term right to reject or give an automatic refund.",
+        "B": "The final right to reject is not available simply because rejection occurs within six months; s 24(5) requires, for example, a failed repair or replacement, impossibility of either remedy, or the trader's breach of the s 23(2)(a) time requirement.",
+        "C": "The short-term right to reject is only one of the remedies in s 19(3); the right to repair or replacement, and then a price reduction or the final right to reject, remain available after the 30-day period.",
+        "E": "After one repair or replacement the consumer may exercise the final right to reject or claim a price reduction if the goods still do not conform, under s 24(5)(a); the right to a refund is not permanently lost."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Consumer Rights Act 2015, s 19(3) and (14)",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19"
+        },
+        {
+          "type": "statute",
+          "cite": "Consumer Rights Act 2015, s 22(3)",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22"
+        },
+        {
+          "type": "statute",
+          "cite": "Consumer Rights Act 2015, s 23",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23"
+        },
+        {
+          "type": "statute",
+          "cite": "Consumer Rights Act 2015, s 24(5)",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — consumer contracts",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:36:17.129Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-203",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:28:50.516Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0063",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "duress-undue-influence-and-illegality"
+      ],
+      "stem": "Ardent Ltd agrees in writing to buy 5,000 steel components from Bexley Engineering Ltd at £40 each, for delivery by 30 June. On 20 June Bexley says it will not deliver unless Ardent agrees to pay £48 each. Ardent has a binding sub-sale of the components to a major customer and cannot obtain replacement components in time, so it agrees in writing and pays the higher price under protest, reserving its rights. Ardent later sues to recover the extra £40,000. Which statement best describes Ardent's position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ardent can recover the extra £40,000 because Bexley's threat to withhold delivery was illegitimate pressure that caused the payment, and Ardent had no practical alternative; the variation is voidable for economic duress."
+        },
+        {
+          "key": "B",
+          "text": "Ardent cannot recover because a threat to break a contract is legitimate commercial pressure and the variation was agreed in writing."
+        },
+        {
+          "key": "C",
+          "text": "Ardent cannot recover because its payment of the higher price affirmed the variation, notwithstanding its protest."
+        },
+        {
+          "key": "D",
+          "text": "Ardent can recover only damages for breach of the original contract, because economic duress renders a contract void rather than voidable."
+        },
+        {
+          "key": "E",
+          "text": "Ardent cannot recover because economic duress requires a threat of physical harm to persons or property."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Economic duress arises where illegitimate pressure induces a party to enter a contract or make a payment, and the pressure is a but-for cause of that decision; the court asks whether the victim had a real choice or practical alternative and whether it protested: Kolmar Group AG v Traxpo Enterprises Pvt Ltd [2010] EWHC 113 (Comm). A threat to break a contract will generally be illegitimate, particularly where the party making it knows it would be in breach. Here Bexley threatened to withhold delivery unless Ardent paid 20 per cent more. That was a threat to breach the existing contract, not ordinary hard bargaining. Ardent had a binding sub-sale and could not obtain replacement components in time, so it had no practical alternative to paying, and it paid under protest, reserving its rights. The variation was therefore obtained by economic duress and is voidable, and Ardent may recover the £40,000 as money paid under duress. B, C, D and E are wrong: B mischaracterises a threat to breach as legitimate, C ignores the protest and the absence of affirmation, D wrongly says duress renders a contract void, and E confines duress to threats of physical harm.",
+      "whyWrong": {
+        "B": "A threat to withhold performance that the supplier is contractually bound to provide is generally illegitimate pressure, not ordinary commercial bargaining, even where the variation is recorded in writing.",
+        "C": "Payment under protest, with rights expressly reserved, is not the unequivocal affirmation required to validate a variation; it indicates that Ardent was submitting to pressure while preserving its claim.",
+        "D": "Economic duress renders the contract or variation voidable, not void, and the victim may recover money paid under duress rather than being confined to damages for the original breach.",
+        "E": "Economic duress is not limited to threats of physical harm; illegitimate commercial pressure, including a threat to break a contract, can amount to duress where it leaves the victim no practical alternative."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Kolmar Group AG v Traxpo Enterprises Pvt Ltd [2010] EWHC 113 (Comm)",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2010/113"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — duress, undue influence and illegality",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:36:17.160Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-203",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:28:59.935Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0064",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "exemption-clauses-and-ucta"
+      ],
+      "stem": "Marcus, a sole trader who runs an online bookshop, stores his business archive in Harlow Storage Ltd's warehouse under a written contract on Harlow's standard terms, which Marcus signs. Clause 12 provides: 'Harlow's liability for any loss, injury or damage howsoever caused is limited to £5,000.' A Harlow employee drives a forklift negligently and seriously injures Marcus, who is visiting the warehouse. Marcus claims damages for his injury, and Harlow relies on clause 12. Which statement best describes the effect of clause 12 in respect of Marcus's injury?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Clause 12 is valid because it is a limitation of liability rather than a total exclusion, and section 2(1) of the Unfair Contract Terms Act 1977 prohibits only total exclusions."
+        },
+        {
+          "key": "B",
+          "text": "Clause 12 is void in so far as it restricts liability for Marcus's injury, because section 2(1) of the Unfair Contract Terms Act 1977 prohibits excluding or restricting liability for death or personal injury resulting from negligence, and the reasonableness requirement does not apply."
+        },
+        {
+          "key": "C",
+          "text": "Clause 12 is effective if it satisfies the reasonableness requirement in section 11 of the Unfair Contract Terms Act 1977, which is the only control on a clause in a commercial contract."
+        },
+        {
+          "key": "D",
+          "text": "Clause 12 is effective because the contract was signed by Marcus and both parties were businesses of equal bargaining power."
+        },
+        {
+          "key": "E",
+          "text": "Clause 12 is effective because the Unfair Contract Terms Act 1977 applies only where the injured person is a consumer."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 2(1) of the Unfair Contract Terms Act 1977 provides that a person cannot by reference to any contract term or notice exclude or restrict liability for death or personal injury resulting from negligence. The prohibition is absolute: unlike the exclusion of liability for other loss or damage under s 2(2), it is not subject to the requirement of reasonableness in s 11. Negligence includes a breach of a contractual obligation to take reasonable care or exercise reasonable skill: s 1(1). Here Harlow owed Marcus a contractual duty of care in storing his archive, and its employee's negligent forklift driving caused his injury. Clause 12 purports to restrict Harlow's liability for that injury to £5,000 and is therefore void to that extent. Marcus was dealing in the course of his business, so this is not a consumer contract and UCTA applies. The clause is not saved by being a limitation rather than an exclusion, by the parties' bargaining power, or by Marcus's signature. A, C, D and E are wrong: A overlooks the words 'or restrict', C applies the wrong test, D confuses incorporation with statutory control, and E misstates the reach of the Act.",
+      "whyWrong": {
+        "A": "Section 2(1) prohibits terms that 'exclude or restrict' liability for death or personal injury caused by negligence; a limitation to £5,000 is a restriction and is caught just as much as a total exclusion.",
+        "C": "The reasonableness requirement in s 11 does not apply to s 2(1); it governs the exclusion of liability for other loss or damage under s 2(2) and other provisions, not death or personal injury from negligence.",
+        "D": "A signed term between commercial parties is not automatically effective; UCTA imposes a statutory control, and s 2(1) makes the clause void regardless of the parties' bargaining power or agreement.",
+        "E": "UCTA 1977 applies to business-to-business contracts; it is the Consumer Rights Act 2015 that governs consumer contracts, and Marcus was acting in the course of his business, so UCTA applies here."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Unfair Contract Terms Act 1977, s 2(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2"
+        },
+        {
+          "type": "statute",
+          "cite": "Unfair Contract Terms Act 1977, s 1(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/1"
+        },
+        {
+          "type": "statute",
+          "cite": "Unfair Contract Terms Act 1977, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/11"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — exemption clauses and UCTA",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:36:17.190Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-203",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:29:09.687Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0065",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "formation-offer-and-acceptance"
+      ],
+      "stem": "A car dealer offers to sell a classic car to a customer for 20,000 pounds and says the offer will remain open until Friday. On Thursday the dealer sells the car to another buyer and telephones the customer to say the car is no longer available. On Friday the customer sends a text message saying that he accepts the dealer's offer. What is the best advice on whether a contract has been formed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A contract was formed on Friday because the dealer promised to keep the offer open until then."
+        },
+        {
+          "key": "B",
+          "text": "No contract was formed because the offer had been revoked before the customer accepted it, and the promise to keep it open was unsupported by consideration."
+        },
+        {
+          "key": "C",
+          "text": "A contract was formed because the customer accepted before the stated deadline of Friday."
+        },
+        {
+          "key": "D",
+          "text": "No contract was formed because an offer can never be accepted once the offeror has made it."
+        },
+        {
+          "key": "E",
+          "text": "A contract was formed because a revocation of an offer must be in writing to be effective."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "An offer may be revoked at any time before it is accepted, provided the revocation is communicated to the offeree: Dickinson v Dodds (1876) 2 Ch D 463. A promise to keep an offer open is not binding unless supported by consideration, since it is merely a gratuitous assurance: Routledge v Grant (1828) 4 Bing 653. Here the dealer sold the car and told the customer by telephone on Thursday that it was no longer available, so the offer was effectively revoked and communicated before the customer's Friday text. Nothing was given for the promise to keep the offer open until Friday, so that promise does not bind the dealer. The customer's text therefore came too late to create a contract. Option A treats the deadline promise as binding although it lacked consideration; option C ignores that the revocation had already been communicated; option D overstates the rule, since offers can be accepted until revoked; and option E is wrong because a revocation need not be in writing.",
+      "whyWrong": {
+        "A": "A promise to keep an offer open is unenforceable without consideration (Routledge v Grant), so the Friday deadline did not bind the dealer.",
+        "C": "The customer accepted only after the dealer had revoked the offer and communicated that revocation, so acceptance came too late.",
+        "D": "An offer can be accepted at any time before it is revoked; there is no rule preventing acceptance after the offer is made.",
+        "E": "Revocation of an offer is effective when communicated; no writing is required."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Dickinson v Dodds (1876) 2 Ch D 463"
+        },
+        {
+          "type": "case",
+          "cite": "Routledge v Grant (1828) 4 Bing 653"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — formation: offer, acceptance and revocation",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:36:17.223Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-203",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:29:18.975Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0066",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "intention-and-certainty"
+      ],
+      "stem": "Two companies sign a written memorandum recording that they will negotiate in good faith towards a joint venture, but they do not agree the price, the duration or the scope of the venture. Before those terms are settled, one company breaks off negotiations. The other claims that the memorandum is a binding contract. What is the best advice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The memorandum is binding because a duty to negotiate in good faith is legally enforceable."
+        },
+        {
+          "key": "B",
+          "text": "The memorandum is binding because it is in writing and signed by both companies."
+        },
+        {
+          "key": "C",
+          "text": "The memorandum is not binding because an agreement to negotiate in good faith is too uncertain to be enforced."
+        },
+        {
+          "key": "D",
+          "text": "The memorandum is not binding because commercial agreements are presumed to lack intention to create legal relations."
+        },
+        {
+          "key": "E",
+          "text": "The memorandum is binding because the court will supply the missing price and duration."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "An agreement to negotiate in good faith is unenforceable for uncertainty: Walford v Miles [1992] 2 AC 128, where the House of Lords held that a duty to carry on negotiations in good faith has no content the court can enforce. An agreement to agree leaves essential terms undecided and the court will not make a contract for the parties: May & Butcher Ltd v R [1934] 2 KB 17. Here the memorandum records only a willingness to negotiate and leaves the price, duration and scope unsettled, so there is no certain agreement capable of enforcement. The fact that it is written and signed does not cure the uncertainty, and commercial parties are presumed to intend legal relations, so option D is wrong. Option E wrongly assumes the court will fill the gaps. Option A is wrong because good-faith negotiation clauses are not enforceable, and option B is wrong because form cannot supply missing terms.",
+      "whyWrong": {
+        "A": "A duty to negotiate in good faith is not enforceable (Walford v Miles).",
+        "B": "Being in writing and signed does not cure the absence of agreed essential terms.",
+        "D": "Commercial agreements are presumed to have intention to create legal relations; the defect here is uncertainty, not intention.",
+        "E": "The court will not make a contract for the parties by supplying an agreed price and duration."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Walford v Miles [1992] 2 AC 128"
+        },
+        {
+          "type": "case",
+          "cite": "May & Butcher Ltd v R [1934] 2 KB 17"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — intention and certainty: agreements to negotiate",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:36:17.249Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-203",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:29:26.950Z",
         "disputesResolved": 0
       }
     },
