@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0067",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "appeals-and-youth-justice"
+  ],
+  "stem": "A defendant is convicted in the Crown Court and wishes to appeal against conviction. To which court does the appeal lie, and within what period must the application be made?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The Supreme Court, within 14 days."
+    },
+    {
+      "key": "B",
+      "text": "The Court of Appeal (Criminal Division), within 28 days of conviction."
+    },
+    {
+      "key": "C",
+      "text": "The High Court, within 21 days."
+    },
+    {
+      "key": "D",
+      "text": "The Court of Appeal (Civil Division), within 28 days."
+    },
+    {
+      "key": "E",
+      "text": "The Crown Court itself, within 7 days."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "An appeal against conviction from the Crown Court lies to the Court of Appeal (Criminal Division). Section 18(2) of the Criminal Appeal Act 1968 requires the appellant to give notice of appeal within 28 days of conviction, and leave to appeal is required unless the trial judge grants a certificate. Here the defendant wishes to appeal against conviction, so the appeal lies to the Court of Appeal (Criminal Division) and the application must be made within 28 days of conviction. Option A is wrong because the Supreme Court is not the first appellate court and the period is different; option C is wrong because the High Court is not the appellate court from the Crown Court on conviction; option D is wrong because the Civil Division does not hear criminal appeals; and option E is wrong because the Crown Court cannot hear an appeal from its own conviction.",
+  "whyWrong": {
+    "A": "The Supreme Court is not the first appellate court from the Crown Court on conviction, and 14 days is not the period.",
+    "C": "The High Court is not the appellate court from a Crown Court conviction.",
+    "D": "The Civil Division of the Court of Appeal does not hear criminal appeals.",
+    "E": "The Crown Court does not hear an appeal from its own conviction."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Criminal Appeal Act 1968, s 18",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/18"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — appeals: conviction appeals from the Crown Court",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0072",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "terms-conditions-and-warranties"
+  ],
+  "stem": "A hotel contracts in writing with a commercial laundry to wash, press and return its bed linen and towels each week for two years. The contract states that linens will be returned 'folded and wrapped in protective covers'. After six months the laundry begins returning the linens clean and undamaged but unfolded and without covers. This causes the hotel some minor extra handling cost and a few customer complaints, but the service continues to be usable and the hotel loses no bookings. The hotel wants to terminate the contract immediately. Which statement best describes its right to terminate?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The term is a condition, so the hotel may terminate for any breach of it."
+    },
+    {
+      "key": "B",
+      "text": "The term is a warranty, so the hotel may terminate only if the breach is substantial."
+    },
+    {
+      "key": "C",
+      "text": "The term is an innominate term, and the hotel may terminate only if the breach deprives it of substantially the whole benefit of the contract; here it does not, so damages are the only remedy."
+    },
+    {
+      "key": "D",
+      "text": "The term is an innominate term, and the hotel may terminate because every breach of an innominate term is repudiatory."
+    },
+    {
+      "key": "E",
+      "text": "The term is a condition precedent, so the hotel may terminate only if it first gives written notice of the breach."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "A term that is neither expressly classified as a condition nor as a warranty is an innominate term. Whether breach of such a term entitles the innocent party to terminate depends on the gravity of the breach: the question is whether the breach deprives the innocent party of substantially the whole benefit which it was intended that it should obtain from the contract, as explained in Hongkong Fir Shipping Co Ltd v Kawasaki Kisen Kaisha Ltd [1962] 2 QB 26 and applied in Ampurius Nu Homes Holdings Ltd v Telford Homes (Creekside) Ltd [2013] EWCA Civ 577. The words 'folded and wrapped in protective covers' do not go to the root of the two-year laundry contract; the essential benefit is clean, undamaged linen returned on time. The failure to fold and wrap causes minor extra cost and complaints but leaves the hotel with that benefit, so the breach is not repudiatory and the hotel cannot terminate; it may claim damages. Options A, B, D and E are wrong: A treats the term as a condition without support, B misclassifies it as a warranty, D wrongly treats every breach of an innominate term as repudiatory, and E invents a notice requirement for a condition precedent.",
+  "whyWrong": {
+    "A": "The express words do not make folding and wrapping a condition, and a term is not a condition merely because it is written into the contract.",
+    "B": "A warranty is a term whose breach sounds in damages only; classifying this term as a warranty would be wrong because it is not merely collateral and the analysis is whether the breach is repudiatory.",
+    "D": "An innominate term is precisely one where breach does not automatically entitle termination; termination depends on whether the breach substantially deprives the innocent party of the contract's benefit.",
+    "E": "A condition precedent governs whether a contract comes into existence or an obligation arises; it is not the correct analysis of a continuing service term and no notice requirement is stated in the contract."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Ampurius Nu Homes Holdings Ltd v Telford Homes (Creekside) Ltd [2013] EWCA Civ 577",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2013/577"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — terms: conditions and warranties",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

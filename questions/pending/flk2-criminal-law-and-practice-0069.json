@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0069",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "causation"
+  ],
+  "stem": "The defendant stabs the victim. The victim is taken to hospital where medical staff negligently treat him, and he dies. Is the defendant liable for the death?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because the medical treatment was an intervening act."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because negligent medical treatment does not break the chain of causation unless it is so independent and potent that the original wound is no longer an operating and substantial cause."
+    },
+    {
+      "key": "C",
+      "text": "No, because the victim's death was not foreseeable."
+    },
+    {
+      "key": "D",
+      "text": "Yes, but only if the defendant intended to kill."
+    },
+    {
+      "key": "E",
+      "text": "No, because the hospital is solely liable."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The defendant's act need not be the sole cause of death; it is enough that it was an operating and substantial cause. Negligent medical treatment does not normally break the chain of causation unless it is so independent and potent that the original wound is no longer an operating and substantial cause: R v Jordan (1956) 40 Cr App R 152; R v Cheshire [1991] 1 WLR 844. Here the victim died after negligent hospital treatment, and the defendant remains liable because negligent treatment does not usually break the chain of causation. Option A is wrong because the medical treatment was not so independent and potent as to break the chain; option C is wrong because foreseeability is not the test for causation; option D is wrong because liability for the death does not require intent to kill; and option E is wrong because the hospital's negligence does not automatically relieve the defendant.",
+  "whyWrong": {
+    "A": "Negligent medical treatment does not automatically break the chain of causation; it must be so independent and potent as to make the original wound no longer an operating and substantial cause.",
+    "C": "Foreseeability is not the test for causation in this context.",
+    "D": "Liability for the death does not require an intention to kill.",
+    "E": "The hospital's negligence does not automatically relieve the defendant of liability."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "R v Cheshire [1991] 1 WLR 844"
+    },
+    {
+      "type": "case",
+      "cite": "R v Jordan (1956) 40 Cr App R 152"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — causation: medical treatment and the chain of causation",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

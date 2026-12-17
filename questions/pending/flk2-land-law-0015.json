@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0015",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "proprietary-estoppel"
+  ],
+  "stem": "A homeowner told her sister that if the sister gave up her secure tenancy and moved in to care for their elderly mother, she could live in the spare annexe for as long as she wished. The sister did so, spending GBP 30,000 converting the annexe and caring for their mother for six years. The annexe is reached only through the main house, and the sister moved out two weeks before the sale; her occupation was not apparent on a reasonably careful inspection of the property. The homeowner has now sold the house to a buyer who knew nothing of the arrangement, and the sister has been told to leave. Which statement best describes the sister's claim?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The sister has a proprietary estoppel claim, but it will not bind the purchaser because her interest was not protected by notice on the register and, her occupation not being apparent on a reasonably careful inspection, it is not an overriding interest under Schedule 3 to the Land Registration Act 2002."
+    },
+    {
+      "key": "B",
+      "text": "The sister has no claim because there was no written contract."
+    },
+    {
+      "key": "C",
+      "text": "The sister's estoppel interest automatically binds all purchasers of registered land regardless of registration."
+    },
+    {
+      "key": "D",
+      "text": "The sister may only claim in contract for the GBP 30,000."
+    },
+    {
+      "key": "E",
+      "text": "The sister must show that the homeowner intended to create a legal lease."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A proprietary estoppel arises where A makes a representation or assurance, B reasonably relies on it to B's detriment, and it would be unconscionable for A to resile (Thorner v Major; Gillett v Holt). Here the assurance of accommodation for life, the sister's giving up her tenancy, her GBP 30,000 expenditure and six years of care plainly establish an equity. However, under section 29 of the Land Registration Act 2002 a purchaser for value of a registered estate takes the estate free of interests that are neither protected on the register nor overriding. The sister's equity was not protected by a notice. It could override only if, among other things, she was in actual occupation and that occupation was apparent on a reasonably careful inspection of the land at the time of the disposition, or the buyer had actual knowledge of it (Schedule 3, paragraph 2). The sister had moved out before completion, her occupation was not apparent on a reasonably careful inspection, and the buyer knew nothing of the arrangement, so the equity does not override and does not bind the buyer. The sister's remedy lies against the homeowner, typically in money. Option B ignores the reliance-based equity; option C wrongly assumes automatic binding; options D and E misstate the requirements.",
+  "whyWrong": {
+    "B": "A proprietary estoppel does not require a written contract.",
+    "C": "An estoppel equity binds a purchaser of registered land only if protected by notice on the register or overriding under Schedule 3, not automatically.",
+    "D": "The claim is in equity, not contract, and may exceed or differ from the sum spent.",
+    "E": "No intention to create a legal lease is required; the equity arises from assurance and detrimental reliance."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Thorner v Major [2009] UKHL 18",
+      "url": "https://www.bailii.org/uk/cases/UKHL/2009/18.html"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 29 and Sch 3, para 2",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — proprietary estoppel",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0042",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "summary-judgment-and-strike-out"
+  ],
+  "stem": "A claimant applies for summary judgment on the basis that the defendant has no real prospect of successfully defending the claim. On what basis may the court give summary judgment under CPR 24.3?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Where the claimant is likely to succeed at trial."
+    },
+    {
+      "key": "B",
+      "text": "Where the respondent has no real prospect of successfully defending the claim and there is no other compelling reason why the case should be disposed of at trial."
+    },
+    {
+      "key": "C",
+      "text": "Where the claim is worth more than 25,000 pounds."
+    },
+    {
+      "key": "D",
+      "text": "Where the defendant has not filed a defence."
+    },
+    {
+      "key": "E",
+      "text": "Where the claimant proves his case beyond reasonable doubt."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "CPR 24.3 provides that the court may give summary judgment against a claimant or defendant on the whole of a claim or on a particular issue if it considers that the claimant has no real prospect of succeeding on the claim or issue, or the defendant has no real prospect of successfully defending the claim or issue, and there is no other compelling reason why the case or issue should be disposed of at trial. The test is whether the respondent has a realistic, as opposed to fanciful, prospect of success. Here the court may give summary judgment where the defendant has no real prospect of successfully defending and there is no other compelling reason for a trial. Option A is wrong because the test is not whether the claimant is likely to succeed; option C is wrong because the value of the claim, even if more than 25,000 pounds, is irrelevant; option D is wrong because failure to file a defence is dealt with by default judgment, not summary judgment; and option E applies the criminal standard of proof.",
+  "whyWrong": {
+    "A": "The test is whether the respondent has no real prospect of success, not whether the claimant is likely to succeed at trial.",
+    "C": "The value of the claim is irrelevant to summary judgment.",
+    "D": "Failure to file a defence is a matter for default judgment, not summary judgment.",
+    "E": "The criminal standard of proof has no application to summary judgment."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules 1998, r 24.3",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part24"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — summary judgment: the CPR 24.2 test",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

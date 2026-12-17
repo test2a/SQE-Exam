@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0039",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "pre-action-protocols-and-limitation"
+  ],
+  "stem": "A claimant wishes to bring a claim for damages for personal injury. What is the limitation period under the Limitation Act 1980?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Six years from the date the injury was suffered."
+    },
+    {
+      "key": "B",
+      "text": "Three years from the date the cause of action accrued or, if later, the date of knowledge of the claimant."
+    },
+    {
+      "key": "C",
+      "text": "Twelve years from the date of the injury."
+    },
+    {
+      "key": "D",
+      "text": "Two years from the date of the accident."
+    },
+    {
+      "key": "E",
+      "text": "There is no limitation period for personal injury claims."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 11 of the Limitation Act 1980 provides that an action for damages for personal injuries may not be brought after the expiration of three years from the date on which the cause of action accrued or the date of knowledge of the person injured, if later. The date of knowledge is defined in section 14. Here the claimant wishes to bring a personal injury claim, so the applicable period is three years from accrual or, if later, the date of knowledge. Option A applies the six-year period for claims in contract or tort not involving personal injury; option C states a twelve-year period that does not apply; option D states a two-year period, which is not the personal injury limitation; and option E is wrong because personal injury claims are subject to a limitation period, subject to the court's discretion to extend under section 33.",
+  "whyWrong": {
+    "A": "Six years is the period for many contract and tort claims, but personal injury claims are subject to a three-year period.",
+    "C": "There is no twelve-year limitation period for personal injury claims.",
+    "D": "The period is three years, not two years.",
+    "E": "Personal injury claims are subject to limitation under s 11, subject to the court's discretion to extend under s 33."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 11",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/11"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — limitation: personal injury claims",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

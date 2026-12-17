@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0070",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "remedies-damages"
+  ],
+  "stem": "A food wholesaler contracts in writing to buy a new blast chiller from a refrigeration supplier for £50,000, delivery to be on 1 September. On 20 August the supplier repudiates the contract. At that date, and on 1 September, an equivalent chiller could be bought on the open market for £60,000. The wholesaler does nothing, hoping the supplier will change its mind; by 1 November the market price has risen to £75,000, and the wholesaler then buys an equivalent machine for £75,000. It claims £25,000 from the supplier. What is the maximum sum recoverable as damages?",
+  "options": [
+    {
+      "key": "A",
+      "text": "£25,000"
+    },
+    {
+      "key": "B",
+      "text": "£10,000"
+    },
+    {
+      "key": "C",
+      "text": "£15,000"
+    },
+    {
+      "key": "D",
+      "text": "£0"
+    },
+    {
+      "key": "E",
+      "text": "£60,000"
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Where a seller wrongfully refuses to deliver goods, the buyer's damages are governed by section 51 of the Sale of Goods Act 1979. Section 51(2) measures the estimated loss directly and naturally resulting from the breach, and section 51(3) provides that where there is an available market the prima facie measure is the difference between the contract price and the market or current price at the time the goods ought to have been delivered. Here delivery was due on 1 September, when the market price was £60,000, so the prima facie measure is £10,000. The buyer was also under a duty to mitigate its loss: in British Westinghouse Electric Co Ltd v Underground Electric Railways Co of London Ltd [1912] AC 673 a claimant cannot recover loss which reasonable steps would have avoided. By waiting until November the wholesaler allowed an additional £15,000 of loss to accrue which it could have avoided by buying a replacement on 1 September. The wholesaler claims £25,000 (£75,000 - £50,000 = £25,000), but the recoverable measure is £60,000 - £50,000 = £10,000, because the £15,000 rise from £60,000 to £75,000 was avoidable; damages are not £0. Options A, C, D and E are wrong: A uses the eventual purchase price and ignores mitigation, C claims the avoidable rise between September and November, D wrongly denies any substantial loss, and E would put the buyer in a new chiller without paying the contract price.",
+  "whyWrong": {
+    "A": "This measures the loss by reference to the November purchase price of £75,000, but it ignores the statutory date of assessment and the buyer's failure to mitigate the avoidable rise after 1 September.",
+    "C": "The £15,000 increase between the September market price of £60,000 and the November price of £75,000 was avoidable by buying a substitute in September and is not recoverable.",
+    "D": "A breach of the seller's obligation to deliver sound goods in a market where replacement cost £10,000 more than the contract price causes substantial loss; damages are not nil.",
+    "E": "The buyer cannot recover the whole £60,000 cost of a replacement machine, because it must account for the £50,000 contract price it has not paid; damages compensate for the difference."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Sale of Goods Act 1979, s 51",
+      "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/51"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — remedies: damages",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

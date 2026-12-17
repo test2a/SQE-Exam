@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0062",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "consumer-contracts"
+  ],
+  "stem": "A woman buys a washing machine from a retailer for £650 for use in her home. The retailer delivers and installs it on 1 March. Six weeks later, during an ordinary wash, the drum fails. She telephones the retailer that day demanding a full refund and refuses to allow any repair. Which statement best describes her position under the Consumer Rights Act 2015?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She is entitled to reject the machine and recover the full price because goods that fail within six months of delivery are deemed not to have conformed at delivery."
+    },
+    {
+      "key": "B",
+      "text": "She is entitled to exercise the final right to reject because she rejected the machine within six months of delivery."
+    },
+    {
+      "key": "C",
+      "text": "She has no remedy because she did not exercise the short-term right to reject within 30 days and that is her only remedy for a defect present on delivery."
+    },
+    {
+      "key": "D",
+      "text": "The short-term right to reject has expired, so she must first require the retailer to repair or replace the machine; she may claim a price reduction or exercise the final right to reject only if a repair or replacement fails, is impossible or disproportionate, or is not carried out within a reasonable time."
+    },
+    {
+      "key": "E",
+      "text": "The retailer may choose to repair the machine, and if that repair fails she can never require a refund."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Under the Consumer Rights Act 2015, where goods do not conform to the contract the consumer has the short-term right to reject, the right to repair or replacement, and the right to a price reduction or the final right to reject: s 19(3). The short-term right must be exercised within 30 days beginning with the first day after delivery and, where installation is required, the trader's notification that installation is complete: s 22(3). Here the machine was delivered and installed on 1 March and the fault appeared six weeks later, so the 30-day period had expired and the short-term right was lost. Section 19(14) deems goods that fail within six months not to have conformed at delivery, but that provision supports the remaining remedies; it does not revive the short-term right or entitle her to an immediate refund. She must therefore allow the retailer to repair or replace the machine under s 23. A price reduction or the final right to reject becomes available only in the circumstances in s 24(5), for example after one failed repair or replacement. A, B, C and E are wrong: A misuses s 19(14), B ignores s 24(5), C overlooks the other remedies in s 19(3), and E ignores s 24(5)(a).",
+  "whyWrong": {
+    "A": "Section 19(14) deems goods failing within six months not to have conformed at delivery for the purposes of the remaining remedies; it does not revive the 30-day short-term right to reject or give an automatic refund.",
+    "B": "The final right to reject is not available simply because rejection occurs within six months; s 24(5) requires, for example, a failed repair or replacement, impossibility of either remedy, or the trader's breach of the s 23(2)(a) time requirement.",
+    "C": "The short-term right to reject is only one of the remedies in s 19(3); the right to repair or replacement, and then a price reduction or the final right to reject, remain available after the 30-day period.",
+    "E": "After one repair or replacement the consumer may exercise the final right to reject or claim a price reduction if the goods still do not conform, under s 24(5)(a); the right to a refund is not permanently lost."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, s 19(3) and (14)",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19"
+    },
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, s 22(3)",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22"
+    },
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, s 23",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/23"
+    },
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, s 24(5)",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/24"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — consumer contracts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

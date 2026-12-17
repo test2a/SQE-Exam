@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0044",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "client-care-and-costs"
+  ],
+  "stem": "A client receives a solicitor's bill and disputes its amount. Within what period after delivery of the bill may the client apply to the court for an assessment of the bill under section 70 of the Solicitors Act 1974?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Within one month of delivery of the bill."
+    },
+    {
+      "key": "B",
+      "text": "Within three months of delivery of the bill."
+    },
+    {
+      "key": "C",
+      "text": "Within six months of delivery of the bill."
+    },
+    {
+      "key": "D",
+      "text": "Within one year of delivery of the bill."
+    },
+    {
+      "key": "E",
+      "text": "There is no time limit before payment."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 70(1) of the Solicitors Act 1974 provides that where a client has been delivered a solicitor's bill, the client may apply to the court for an assessment of the bill within one month of delivery. Other time limits apply after payment or with the court's permission, but before payment the basic period is one month from delivery of the bill. Here the client has received the bill and disputes its amount, so the client may apply for an assessment within one month of delivery of the bill. Options B, C and D state longer periods that do not apply to an application made before payment without special circumstances, and option E is wrong because the one-month period applies before payment.",
+  "whyWrong": {
+    "B": "The period before payment is one month, not three months.",
+    "C": "The period before payment is one month, not six months.",
+    "D": "The period before payment is one month, not one year.",
+    "E": "There is a time limit: one month from delivery of the bill."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Solicitors Act 1974, s 70",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/47/section/70"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — client care and costs: assessment of bills",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

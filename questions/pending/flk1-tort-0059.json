@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0059",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "negligence-remoteness-and-defences"
+  ],
+  "stem": "A defendant admits negligence but argues that the claimant's injuries were aggravated because the claimant had an unusually fragile skull. Can the defendant rely on this?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the claimant's unusual fragility was not foreseeable."
+    },
+    {
+      "key": "B",
+      "text": "No, because the defendant must take the victim as found; the eggshell skull rule means the defendant is liable for the full extent of the injury even if the claimant's vulnerability was unforeseeable."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because the claimant failed to mitigate his loss."
+    },
+    {
+      "key": "D",
+      "text": "No, because contributory negligence applies automatically."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because the injury was too remote."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The eggshell skull rule provides that a defendant must take the victim as found, so the defendant is liable for the full extent of the injury even if the claimant's unusual vulnerability was not foreseeable: Smith v Leech Brain & Co Ltd [1962] 2 QB 405. Here the claimant's unusually fragile skull aggravated the injuries, but the defendant cannot rely on that because the eggshell skull rule makes the defendant liable for the full extent of the harm. Option A is wrong because the unforeseeability of the vulnerability does not reduce liability; option C is wrong because the rule is not about mitigation; option D is wrong because contributory negligence does not apply automatically and is not in issue; and option E is wrong because the injuries are not too remote under the eggshell skull rule.",
+  "whyWrong": {
+    "A": "The unforeseeability of the claimant's unusual vulnerability does not reduce the defendant's liability.",
+    "C": "The eggshell skull rule is not a rule about mitigation of loss.",
+    "D": "Contributory negligence does not apply automatically and is not engaged on these facts.",
+    "E": "The injuries are not too remote; the eggshell skull rule makes the defendant liable for the full extent of the harm."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Smith v Leech Brain & Co Ltd [1962] 2 QB 405"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — remoteness: the eggshell skull rule",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

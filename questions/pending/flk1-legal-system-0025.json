@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0025",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "criminal-justice-system"
+  ],
+  "stem": "In a criminal trial in the Crown Court, what is the standard of proof required for the prosecution to secure a conviction?",
+  "options": [
+    {
+      "key": "A",
+      "text": "On the balance of probabilities."
+    },
+    {
+      "key": "B",
+      "text": "Beyond reasonable doubt."
+    },
+    {
+      "key": "C",
+      "text": "On a preponderance of evidence."
+    },
+    {
+      "key": "D",
+      "text": "To the criminal standard of clear and convincing evidence."
+    },
+    {
+      "key": "E",
+      "text": "On a prima facie basis."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "In a criminal trial the prosecution bears the burden of proving the defendant's guilt to the criminal standard, which is proof beyond reasonable doubt, as explained in Woolmington v DPP [1935] AC 462. The standard applies to each element of the offence. Here the prosecution must prove the case beyond reasonable doubt to secure a conviction. Option A is wrong because the balance of probabilities is the civil standard; option C is wrong because it describes a civil standard in different words; option D is wrong because there is no 'clear and convincing evidence' standard in English criminal law; and option E is wrong because a prima facie case is only sufficient to commit for trial, not to convict.",
+  "whyWrong": {
+    "A": "The balance of probabilities is the civil standard of proof, not the criminal standard.",
+    "C": "A preponderance of evidence is a civil standard, not the criminal standard.",
+    "D": "English criminal law does not recognise a 'clear and convincing evidence' standard.",
+    "E": "A prima facie case may justify committal for trial but is not the standard for conviction."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Woolmington v DPP [1935] AC 462"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — criminal justice system: standard of proof",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

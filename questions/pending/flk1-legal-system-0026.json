@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0026",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "funding-legal-services"
+  ],
+  "stem": "A solicitor enters into a conditional fee agreement with a client under which the solicitor will be paid a success fee only if the claim succeeds. What is the defining feature of a conditional fee agreement?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The solicitor charges a fixed fee regardless of outcome."
+    },
+    {
+      "key": "B",
+      "text": "The solicitor's fee is payable only if the client wins, and a success fee may be charged on success."
+    },
+    {
+      "key": "C",
+      "text": "The client pays the opponent's costs regardless of outcome."
+    },
+    {
+      "key": "D",
+      "text": "The solicitor is paid by the state in all cases."
+    },
+    {
+      "key": "E",
+      "text": "The solicitor takes a share of the damages awarded."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "A conditional fee agreement is a funding arrangement under which the solicitor's fees are reduced or not payable if the client loses, and a success fee is payable if the client wins. It is regulated by the Courts and Legal Services Act 1990, as amended. A damages-based agreement, by contrast, provides for the solicitor to be paid a percentage of the damages recovered. Here the defining feature of a conditional fee agreement is that the solicitor's fee is payable only on success, with a success fee on winning. Option A is wrong because a fixed fee regardless of outcome is not a conditional fee agreement; option C is wrong because it describes the normal costs rule, not a CFA; option D is wrong because the state does not fund CFAs; and option E is wrong because a share of damages describes a damages-based agreement.",
+  "whyWrong": {
+    "A": "A fixed fee regardless of outcome is not a conditional fee agreement.",
+    "C": "The liability of the losing party for the winner's costs is the general costs rule, not the definition of a CFA.",
+    "D": "Conditional fee agreements are not funded by the state.",
+    "E": "A share of the damages recovered describes a damages-based agreement, not a conditional fee agreement."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Courts and Legal Services Act 1990, s 58",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/41/section/58"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — funding legal services: conditional fee agreements",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

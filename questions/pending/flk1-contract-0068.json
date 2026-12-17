@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0068",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "mistake"
+  ],
+  "stem": "A collector agrees to buy a painting from a gallery for 50,000 pounds. Both parties believe the painting is by a celebrated artist and that it is worth far more than the price. After the sale it emerges that the painting is by an unknown imitator and is worth only a fraction of that sum. The buyer seeks to have the contract declared void for common mistake. What is the best advice?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The contract is void because both parties shared the same mistaken belief about the painting."
+    },
+    {
+      "key": "B",
+      "text": "The contract is voidable at the buyer's option because the mistake relates to the painting's value."
+    },
+    {
+      "key": "C",
+      "text": "The contract is void because the mistake concerns the quality of the subject matter."
+    },
+    {
+      "key": "D",
+      "text": "The contract is not void because a common mistake as to quality does not avoid a contract unless it makes the subject matter essentially different from what was believed."
+    },
+    {
+      "key": "E",
+      "text": "The contract is unenforceable because the price was based on a false premise."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "A common mistake as to the quality of the subject matter does not render a contract void unless it renders the subject matter essentially different from what the parties believed it to be: Bell v Lever Bros Ltd [1932] AC 161 and Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407. In the Great Peace case the Court of Appeal confirmed that the doctrine is narrow and that a mistake about attributes or value will not avoid the contract. Here both parties were mistaken about the artist and the value of the painting, but the painting itself was the thing they intended to buy; the mistake goes to quality and value, not to identity or existence. The contract therefore stands. Option A is too broad, since shared mistake alone does not void a contract; option B confuses voidness with voidability; option C states the wrong test; and option E wrongly treats the mistake as making the contract unenforceable when the law leaves it binding.",
+  "whyWrong": {
+    "A": "A shared mistake does not by itself avoid a contract; the mistake must render the subject matter essentially different.",
+    "B": "Common mistake renders a contract void, not voidable, and only in narrow circumstances that are not met here.",
+    "C": "A mistake as to quality alone is insufficient; it must make the subject matter essentially different from what was believed.",
+    "E": "The contract is binding; a false premise about value does not make it unenforceable."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Bell v Lever Bros Ltd [1932] AC 161"
+    },
+    {
+      "type": "case",
+      "cite": "Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — mistake: common mistake as to quality",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

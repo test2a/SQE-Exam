@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0035",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "conflicts-of-interest"
+  ],
+  "stem": "A firm acts for a buyer in a property purchase. The seller is also an existing client of the firm. The buyer and seller have opposing interests in the transaction. May the firm act for both?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because both clients can consent in writing to the firm acting for both."
+    },
+    {
+      "key": "B",
+      "text": "No, because the buyer and seller have conflicting interests in the same transaction, and neither limited exception (a substantially common interest or competing for the same objective) applies."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because the firm is not acting in a contentious matter."
+    },
+    {
+      "key": "D",
+      "text": "No, because a solicitor may never act for both parties in any transaction."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because the firm can use separate teams with an information barrier."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Paragraph 6.2 of the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs provides that a solicitor must not act for a client where there is a conflict of interest or a significant risk of one. That prohibition is subject to two alternative gateways: the clients have a substantially common interest in relation to the matter or aspect, or the clients are competing for the same objective. In either case the conditions are that all clients have given informed consent, given or evidenced in writing; that where appropriate effective safeguards are in place to protect clients' confidential information; and that the solicitor is satisfied it is reasonable to act for all the clients. Here the firm would be acting for the buyer and the seller in the same transaction, whose interests are directly opposed; they do not have a substantially common interest and are not competing for the same objective, so the exception does not apply and the firm must not act for both. Option A is wrong because consent alone is insufficient; option C is wrong because the rule applies to non-contentious as well as contentious matters; option D is too absolute, since the limited exception can apply in some cases; and option E is wrong because separate teams or information barriers do not cure a conflict of interest.",
+  "whyWrong": {
+    "A": "Consent alone is insufficient outside the two limited exceptions in paragraph 6.2.",
+    "C": "The conflict rule applies to non-contentious as well as contentious matters.",
+    "D": "The rule is not absolute; the limited exceptions in paragraph 6.2 can apply where their conditions are met.",
+    "E": "Separate teams or information barriers do not cure a conflict of interest under the Code."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, paragraph 6.2",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — conflicts of interest",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

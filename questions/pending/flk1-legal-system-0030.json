@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0030",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "precedent-and-courts"
+  ],
+  "stem": "Under the doctrine of precedent, which court is bound by decisions of the Supreme Court?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The Supreme Court itself, which can never depart from its own decisions."
+    },
+    {
+      "key": "B",
+      "text": "The Court of Appeal, which is bound by decisions of the Supreme Court."
+    },
+    {
+      "key": "C",
+      "text": "The European Court of Human Rights."
+    },
+    {
+      "key": "D",
+      "text": "The Judicial Committee of the Privy Council."
+    },
+    {
+      "key": "E",
+      "text": "No court is bound by the Supreme Court."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under the doctrine of precedent, decisions of the Supreme Court bind all lower courts in England and Wales, including the Court of Appeal, the High Court and the County Court. The Court of Appeal is bound by the Supreme Court and generally by its own previous decisions, subject to the exceptions in Young v Bristol Aeroplane Co Ltd [1944] KB 718. Here the Court of Appeal is bound by decisions of the Supreme Court. Option A is wrong because the Supreme Court can depart from its own previous decisions under the Practice Statement 1966; option C is wrong because the European Court of Human Rights is not part of the domestic hierarchy; option D is wrong because the Privy Council is not a court in the domestic hierarchy binding the Court of Appeal; and option E is wrong because the Supreme Court's decisions are binding on lower courts.",
+  "whyWrong": {
+    "A": "The Supreme Court can depart from its own previous decisions under the Practice Statement 1966.",
+    "C": "The European Court of Human Rights is not part of the domestic court hierarchy and does not bind the Court of Appeal.",
+    "D": "The Privy Council is not a court in the domestic hierarchy that binds the Court of Appeal.",
+    "E": "Decisions of the Supreme Court bind lower courts in England and Wales."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Young v Bristol Aeroplane Co Ltd [1944] KB 718"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — precedent and courts: binding precedent",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0064",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "exemption-clauses-and-ucta"
+  ],
+  "stem": "Marcus, a sole trader who runs an online bookshop, stores his business archive in Harlow Storage Ltd's warehouse under a written contract on Harlow's standard terms, which Marcus signs. Clause 12 provides: 'Harlow's liability for any loss, injury or damage howsoever caused is limited to £5,000.' A Harlow employee drives a forklift negligently and seriously injures Marcus, who is visiting the warehouse. Marcus claims damages for his injury, and Harlow relies on clause 12. Which statement best describes the effect of clause 12 in respect of Marcus's injury?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Clause 12 is valid because it is a limitation of liability rather than a total exclusion, and section 2(1) of the Unfair Contract Terms Act 1977 prohibits only total exclusions."
+    },
+    {
+      "key": "B",
+      "text": "Clause 12 is void in so far as it restricts liability for Marcus's injury, because section 2(1) of the Unfair Contract Terms Act 1977 prohibits excluding or restricting liability for death or personal injury resulting from negligence, and the reasonableness requirement does not apply."
+    },
+    {
+      "key": "C",
+      "text": "Clause 12 is effective if it satisfies the reasonableness requirement in section 11 of the Unfair Contract Terms Act 1977, which is the only control on a clause in a commercial contract."
+    },
+    {
+      "key": "D",
+      "text": "Clause 12 is effective because the contract was signed by Marcus and both parties were businesses of equal bargaining power."
+    },
+    {
+      "key": "E",
+      "text": "Clause 12 is effective because the Unfair Contract Terms Act 1977 applies only where the injured person is a consumer."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 2(1) of the Unfair Contract Terms Act 1977 provides that a person cannot by reference to any contract term or notice exclude or restrict liability for death or personal injury resulting from negligence. The prohibition is absolute: unlike the exclusion of liability for other loss or damage under s 2(2), it is not subject to the requirement of reasonableness in s 11. Negligence includes a breach of a contractual obligation to take reasonable care or exercise reasonable skill: s 1(1). Here Harlow owed Marcus a contractual duty of care in storing his archive, and its employee's negligent forklift driving caused his injury. Clause 12 purports to restrict Harlow's liability for that injury to £5,000 and is therefore void to that extent. Marcus was dealing in the course of his business, so this is not a consumer contract and UCTA applies. The clause is not saved by being a limitation rather than an exclusion, by the parties' bargaining power, or by Marcus's signature. A, C, D and E are wrong: A overlooks the words 'or restrict', C applies the wrong test, D confuses incorporation with statutory control, and E misstates the reach of the Act.",
+  "whyWrong": {
+    "A": "Section 2(1) prohibits terms that 'exclude or restrict' liability for death or personal injury caused by negligence; a limitation to £5,000 is a restriction and is caught just as much as a total exclusion.",
+    "C": "The reasonableness requirement in s 11 does not apply to s 2(1); it governs the exclusion of liability for other loss or damage under s 2(2) and other provisions, not death or personal injury from negligence.",
+    "D": "A signed term between commercial parties is not automatically effective; UCTA imposes a statutory control, and s 2(1) makes the clause void regardless of the parties' bargaining power or agreement.",
+    "E": "UCTA 1977 applies to business-to-business contracts; it is the Consumer Rights Act 2015 that governs consumer contracts, and Marcus was acting in the course of his business, so UCTA applies here."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Unfair Contract Terms Act 1977, s 2(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2"
+    },
+    {
+      "type": "statute",
+      "cite": "Unfair Contract Terms Act 1977, s 1(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/1"
+    },
+    {
+      "type": "statute",
+      "cite": "Unfair Contract Terms Act 1977, s 11",
+      "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/11"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — exemption clauses and UCTA",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

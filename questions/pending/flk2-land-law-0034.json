@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0034",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "registration-formalities-and-overriding-interests"
+  ],
+  "stem": "A seller transfers registered freehold land to a buyer. The transfer is executed and the buyer takes possession, but the transfer is not registered. What is the effect?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The buyer becomes the legal owner on taking possession."
+    },
+    {
+      "key": "B",
+      "text": "The transfer does not take effect at law until it is registered; the buyer has only an equitable interest until then."
+    },
+    {
+      "key": "C",
+      "text": "The transfer is void and the buyer has no interest."
+    },
+    {
+      "key": "D",
+      "text": "The buyer becomes the legal owner on payment of the price."
+    },
+    {
+      "key": "E",
+      "text": "The transfer takes effect at law on execution of the deed."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 27 of the Land Registration Act 2002 provides that a disposition of a registered estate must be completed by registration if it is to take effect at law. A transfer of registered freehold land therefore does not operate at law until the transfer is registered, and until then the buyer holds only an equitable interest. Here the transfer was executed and possession taken, but it was not registered, so it has not taken effect at law. Option A is wrong because taking possession does not complete the transfer at law; option C is wrong because the buyer does acquire an equitable interest, so the transfer is not void; option D is wrong because payment of the price does not complete the transfer at law; and option E is wrong because execution of the deed alone does not complete the disposition at law.",
+  "whyWrong": {
+    "A": "Taking possession does not complete the transfer at law; registration is required under s 27.",
+    "C": "The buyer acquires an equitable interest pending registration, so the transfer is not void.",
+    "D": "Payment of the price does not complete the transfer at law; registration is required.",
+    "E": "Execution of the deed does not by itself complete the disposition at law; registration is required."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 27",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/27"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — registration formalities: dispositions requiring registration",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0033",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "complaints-and-remedies"
+  ],
+  "stem": "A client is dissatisfied with the service provided by her solicitor. She has complained to the firm and eight weeks have passed without a response. To whom may she take her complaint, and what can that body do?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The Solicitors Regulation Authority, which can award compensation of up to 50,000 pounds."
+    },
+    {
+      "key": "B",
+      "text": "The Legal Ombudsman, which can direct remedies such as an apology, a fee reduction or compensation of up to 50,000 pounds."
+    },
+    {
+      "key": "C",
+      "text": "The Legal Ombudsman, which can strike the solicitor off the roll."
+    },
+    {
+      "key": "D",
+      "text": "The Legal Services Board, which can order the firm to refund the client's fees."
+    },
+    {
+      "key": "E",
+      "text": "The High Court, which will automatically assess the bill."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The Legal Ombudsman is the independent scheme for resolving complaints about the service provided by lawyers in England and Wales. A client must generally first complain to the firm and allow it up to eight weeks to respond before the Legal Ombudsman will consider the complaint. Where the Ombudsman upholds a complaint, it may direct remedies including an apology, a reduction or refund of fees, and compensation for distress or inconvenience of up to 50,000 pounds. Here the client has complained to the firm and eight weeks have passed, so she may take her complaint to the Legal Ombudsman, which can award compensation up to 50,000 pounds and other remedies. Option A is wrong because the SRA regulates conduct and does not award compensation; option C is wrong because striking off is a matter for the Solicitors Disciplinary Tribunal, not the Ombudsman; option D is wrong because the Legal Services Board oversees regulators and does not handle individual complaints; and option E is wrong because the court does not automatically assess bills on a complaint about service.",
+  "whyWrong": {
+    "A": "The SRA regulates conduct and does not award compensation to clients.",
+    "C": "Striking off is a matter for the Solicitors Disciplinary Tribunal, not the Legal Ombudsman.",
+    "D": "The Legal Services Board oversees the regulators and does not deal with individual complaints.",
+    "E": "The court does not automatically assess the bill; the Legal Ombudsman deals with complaints about service."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Legal Services Act 2007, s 113",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/29/section/113"
+    },
+    {
+      "type": "guidance",
+      "cite": "Legal Ombudsman Scheme Rules",
+      "url": "https://www.legalombudsman.org.uk/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — complaints: the Legal Ombudsman",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

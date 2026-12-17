@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0045",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "code-of-conduct-firms"
+  ],
+  "stem": "A partner at a law firm discovers that the firm has failed to comply with the SRA Accounts Rules in a way that puts client money at risk. What must the firm do under the SRA Code of Conduct for Firms?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Nothing, provided the client has not suffered loss."
+    },
+    {
+      "key": "B",
+      "text": "Report the material or serious breach promptly to the SRA."
+    },
+    {
+      "key": "C",
+      "text": "Report the breach only at the next annual accounting period."
+    },
+    {
+      "key": "D",
+      "text": "Report the breach to the Legal Ombudsman."
+    },
+    {
+      "key": "E",
+      "text": "Report the breach to the firm's bank only."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Paragraph 3.9 of the SRA Code of Conduct for Firms requires a firm to report promptly to the SRA any facts or matters that it reasonably believes are capable of amounting to a serious breach of the SRA's regulatory arrangements, and paragraph 9.2(b) requires the COFA to ensure that a prompt report is made to the SRA of any facts or matters that the firm reasonably believes are capable of amounting to a serious breach of the SRA Accounts Rules. The duty applies even where no loss has yet been suffered, because the purpose is to protect clients and the public. Here the firm has discovered a failure to comply with the SRA Accounts Rules that puts client money at risk, which is a serious breach, so the firm must report it promptly to the SRA. Option A is wrong because the duty is not limited to cases of loss; option C is wrong because the report must be prompt, not deferred to the annual accounting period; option D is wrong because the report is made to the SRA, not the Legal Ombudsman; and option E is wrong because the bank is not the regulator.",
+  "whyWrong": {
+    "A": "The duty to report is not limited to cases where a client has suffered loss.",
+    "C": "The report must be made promptly, not deferred to the annual accounting period.",
+    "D": "The report is made to the SRA, not to the Legal Ombudsman.",
+    "E": "The report is made to the SRA, not merely to the firm's bank."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Code of Conduct for Firms, paragraphs 3.9 and 9.2(b)",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — code of conduct for firms: reporting breaches",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

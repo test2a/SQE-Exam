@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0033",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "commencing-proceedings"
+  ],
+  "stem": "A claimant wishes to begin proceedings to recover a debt of 8,000 pounds. What is the correct way to commence the claim?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Issue a claim form; particulars of claim must be served within 14 days after service of the claim form."
+    },
+    {
+      "key": "B",
+      "text": "Issue a writ of summons and serve a statement of case within 28 days."
+    },
+    {
+      "key": "C",
+      "text": "Send a letter before claim; that itself commences proceedings."
+    },
+    {
+      "key": "D",
+      "text": "File particulars of claim only; a claim form is unnecessary for debts."
+    },
+    {
+      "key": "E",
+      "text": "Issue a claim form; there is no requirement to serve particulars of claim."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Under CPR Part 7, proceedings are started when the court issues a claim form at the request of the claimant, and the claim form must contain or be accompanied by particulars of claim or the particulars must follow. CPR 7.4 requires particulars of claim to be served within 14 days after service of the claim form, and in any event within four months of the date of issue of the claim form. Here the claimant wishes to recover an 8,000 pound debt, so the correct course is to issue a claim form and serve particulars of claim within 14 days after service of the claim form. Option B is wrong because the writ of summons has been abolished and there is no 28-day period of that kind; option C is wrong because a letter before claim is a pre-action step and does not commence proceedings; option D is wrong because a claim form is required; and option E is wrong because particulars of claim must be served.",
+  "whyWrong": {
+    "B": "The writ of summons has been abolished; proceedings are started by a claim form, and particulars follow within 14 days of service of the claim form.",
+    "C": "A letter before claim is a pre-action step; it does not commence proceedings.",
+    "D": "A claim form is required to commence proceedings; particulars of claim alone are insufficient.",
+    "E": "Particulars of claim must be served; they cannot be omitted."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules 1998, r 7.2 and r 7.4",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — commencing proceedings: claim form and particulars",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

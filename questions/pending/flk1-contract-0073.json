@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0073",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "terms-express-and-implied"
+  ],
+  "stem": "A barge operator contracts with a wharf owner to discharge a cargo of gravel at the wharf. Both parties know that at low tide the barge will settle on the river bed alongside the wharf. The written contract is silent about the condition of the berth. The wharf owner makes no check, and a submerged steel pile, which a reasonable inspection would have revealed, holed the barge during discharge. The barge operator claims that the wharf owner was in breach of an implied term to take reasonable care to ascertain that the berth was safe. Which statement best describes the law?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No term can be implied because the written contract is complete and silent on the condition of the berth."
+    },
+    {
+      "key": "B",
+      "text": "A term is implied in law that every wharf owner warrants the absolute safety of the berth."
+    },
+    {
+      "key": "C",
+      "text": "A term is implied that the wharf owner will indemnify the barge owner against all damage, because that is an obvious incident of the contract."
+    },
+    {
+      "key": "D",
+      "text": "A term is implied by statute that the berth is of satisfactory quality."
+    },
+    {
+      "key": "E",
+      "text": "A term is implied in fact that the wharf owner will take reasonable care to ascertain that the berth is safe, because the implication is necessary to give the contract business efficacy."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Terms may be implied in fact to give effect to the parties' presumed intention, but a term is implied only where it is necessary to give the contract business efficacy or is so obvious that it goes without saying; the court does not imply a term merely because it is reasonable: Marks and Spencer plc v BNP Paribas Securities Services Trust Co (Jersey) Ltd [2015] UKSC 72. The classic illustration is The Moorcock (1889) 14 PD 64, where a wharf owner who knew a vessel would ground at low tide was held subject to an implied term to take reasonable care to ascertain that the berth was safe. The implication was necessary because neither party could use the wharf safely for its intended purpose without it, and it was not an absolute warranty of safety. Here the same reasoning applies: both parties knew the barge would settle on the river bed, the contract said nothing about the berth, and an inspection would have revealed the pile. A term of reasonable care is therefore implied, and the wharf owner is in breach. Options A, B, C and D are wrong: A wrongly treats a written contract as incapable of supplementation, B imposes an absolute warranty, C implies an unjustified indemnity, and D applies a statutory quality term to a berth.",
+  "whyWrong": {
+    "A": "A written contract is not automatically exhaustive; a term may be implied in fact where necessary to give business efficacy, as in The Moorcock.",
+    "B": "The implied term in The Moorcock was to take reasonable care to ascertain that the berth was safe, not an absolute warranty that the berth was safe in all circumstances.",
+    "C": "An indemnity covering all damage is not necessary to give the contract business efficacy and would shift the whole risk to the wharf owner beyond the parties' presumed intention.",
+    "D": "The statutory implied terms as to satisfactory quality apply to goods supplied under a sale or supply contract; a berth is land or a facility and no such statutory term applies."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Marks and Spencer plc v BNP Paribas Securities Services Trust Co (Jersey) Ltd [2015] UKSC 72",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/72"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — terms: express and implied",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0040",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "regulation-and-ombudsman"
+  ],
+  "stem": "A client wishes to complain about a solicitor's alleged dishonesty. Which body is responsible for investigating allegations of professional misconduct by a solicitor?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The Legal Ombudsman."
+    },
+    {
+      "key": "B",
+      "text": "The Solicitors Regulation Authority."
+    },
+    {
+      "key": "C",
+      "text": "The Legal Services Board."
+    },
+    {
+      "key": "D",
+      "text": "The Solicitors Disciplinary Tribunal, which investigates and prosecutes."
+    },
+    {
+      "key": "E",
+      "text": "The High Court."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The Solicitors Regulation Authority is the regulator of solicitors in England and Wales and is responsible for investigating allegations of professional misconduct, such as dishonesty. The Legal Ombudsman deals with complaints about the service provided to clients, not allegations of misconduct. The Solicitors Disciplinary Tribunal adjudicates on disciplinary charges brought by the SRA. Here the client alleges dishonesty, which is a matter of professional conduct, so the complaint should be directed to the Solicitors Regulation Authority. Option A is wrong because the Legal Ombudsman deals with service complaints; option C is wrong because the Legal Services Board oversees regulators rather than investigating individual solicitors; option D is wrong because the Solicitors Disciplinary Tribunal adjudicates charges brought by the SRA rather than investigating complaints itself; and option E is wrong because the High Court is not the regulator.",
+  "whyWrong": {
+    "A": "The Legal Ombudsman deals with complaints about service, not allegations of professional misconduct.",
+    "C": "The Legal Services Board oversees the regulators and does not investigate individual solicitors.",
+    "D": "The Solicitors Disciplinary Tribunal adjudicates charges brought by the SRA; it does not itself investigate complaints.",
+    "E": "The High Court is not the body that investigates allegations of professional misconduct."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA — reporting a solicitor",
+      "url": "https://www.sra.org.uk/consumers/problems/report-solicitor/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — regulation and the Ombudsman: conduct complaints",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

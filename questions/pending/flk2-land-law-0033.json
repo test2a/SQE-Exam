@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0033",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "registered-land-priority-and-protection"
+  ],
+  "stem": "A purchaser buys registered land for value. Which of the following interests will bind the purchaser even though it is not entered on the register?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A restrictive covenant entered as a notice on the register."
+    },
+    {
+      "key": "B",
+      "text": "An overriding interest, such as an interest of a person in actual occupation under Schedule 3 paragraph 2."
+    },
+    {
+      "key": "C",
+      "text": "A charge registered against the title."
+    },
+    {
+      "key": "D",
+      "text": "An equitable easement protected by notice."
+    },
+    {
+      "key": "E",
+      "text": "A lease registered against the title."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under section 29 of the Land Registration Act 2002, a registered disposition for value takes effect subject to the interests that are protected on the register and to overriding interests listed in Schedule 3, but takes free of unprotected interests. An interest of a person in actual occupation is an overriding interest under Schedule 3 paragraph 2, subject to the exceptions in that paragraph. Here an overriding interest, such as the interest of a person in actual occupation, binds the purchaser even though it is not entered on the register. Option A is wrong because a restrictive covenant entered as a notice is a protected registered interest, not an overriding interest; option C is wrong because a registered charge is on the register; option D is wrong because an equitable easement protected by notice is protected on the register; and option E is wrong because a registered lease is entered on the register.",
+  "whyWrong": {
+    "A": "A restrictive covenant entered as a notice is protected on the register, not an overriding interest.",
+    "C": "A registered charge is entered on the register and binds the purchaser as a registered interest.",
+    "D": "An equitable easement protected by notice is protected on the register.",
+    "E": "A registered lease is entered on the register and is not an overriding interest."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 29",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — registered land: overriding interests",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

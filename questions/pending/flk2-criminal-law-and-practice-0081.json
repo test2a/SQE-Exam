@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0081",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "voluntary-manslaughter"
+  ],
+  "stem": "A man discovers that his business partner has secretly transferred £180,000 from their company's account to pay gambling debts, and confronts him. The partner admits the theft, laughs, and says he will do it again. The man says nothing, returns home, and over the next two days buys a kitchen knife and tells a friend he intends to 'make him pay'. On the third evening he goes to the partner's office and stabs him once in the chest, killing him. The man accepts that he intended to kill and has no mental disorder; he relies on loss of control. What is the best advice on that defence?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The defence is available because the partner's admission of theft was a thing said or done of an extremely grave character that caused a justifiable sense of being seriously wronged."
+    },
+    {
+      "key": "B",
+      "text": "The defence is available because section 54(2) of the Coroners and Justice Act 2009 removes any requirement that the loss of control be sudden, so the two-day delay cannot prevent it."
+    },
+    {
+      "key": "C",
+      "text": "The defence is available because, once sufficient evidence is raised, the prosecution must disprove it beyond reasonable doubt."
+    },
+    {
+      "key": "D",
+      "text": "The defence is unavailable because the killing was done in a considered desire for revenge, which section 54(4) of the Coroners and Justice Act 2009 excludes."
+    },
+    {
+      "key": "E",
+      "text": "The defence is available because the objective test is judged by the defendant's own standard of tolerance and self-restraint."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Loss of control is a partial defence under section 54 of the Coroners and Justice Act 2009. It requires that the killing resulted from an actual loss of self-control, that the loss had a qualifying trigger, and that a person of the defendant's sex and age with a normal degree of tolerance and self-restraint might have reacted similarly. Section 54(2) confirms that the loss need not be sudden, but section 54(4) provides that the defence does not apply if the defendant acted in a considered desire for revenge. Here the man did not react in the heat of the confrontation: he went home, deliberated for two days, bought a knife, told a friend he intended to make the partner pay, and then went to the office. That is a considered desire for revenge, and it undermines any suggestion of an actual loss of control at the time. Even if the admission could be a qualifying trigger, it cannot make the defence available. Options A, B, C and E are wrong: A treats a trigger as sufficient despite the revenge; B misreads section 54(2) as curing the deliberate delay; C states the burden rule but does not establish the defence; and E misstates the objective test, which is judged by a person of the defendant's sex and age with a normal degree of tolerance and self-restraint, not by the defendant's own standard.",
+  "whyWrong": {
+    "A": "Even if the admission was a qualifying trigger, section 54(4) excludes the defence where the killing was done in a considered desire for revenge.",
+    "B": "Section 54(2) removes any requirement of suddenness, but it does not displace section 54(4) or the need for an actual loss of control at the time.",
+    "C": "The prosecution's duty to disprove the defence beyond reasonable doubt arises only if sufficient evidence raises it; it does not make the defence available on these facts.",
+    "E": "The objective test is not judged by the defendant's own standard; section 54(1)(c) requires a person of the same sex and age with a normal degree of tolerance and self-restraint, and section 54(4) excludes revenge."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Coroners and Justice Act 2009, s 54",
+      "url": "https://www.legislation.gov.uk/ukpga/2009/25/section/54"
+    },
+    {
+      "type": "statute",
+      "cite": "Coroners and Justice Act 2009, s 55",
+      "url": "https://www.legislation.gov.uk/ukpga/2009/25/section/55"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — voluntary manslaughter: loss of control and revenge",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

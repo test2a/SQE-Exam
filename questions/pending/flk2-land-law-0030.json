@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0030",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "leases-and-leasehold-covenants"
+  ],
+  "stem": "A tenant assigns a lease granted in 2010. What is the tenant's position in relation to the leasehold covenants after the assignment?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The tenant remains liable for the covenants throughout the term."
+    },
+    {
+      "key": "B",
+      "text": "The tenant is released from the covenants on assignment under section 5 of the Landlord and Tenant (Covenants) Act 1995."
+    },
+    {
+      "key": "C",
+      "text": "The tenant remains liable only if the landlord does not consent to the assignment."
+    },
+    {
+      "key": "D",
+      "text": "The tenant is released only if the lease is granted for less than seven years."
+    },
+    {
+      "key": "E",
+      "text": "The tenant remains liable but can claim an indemnity from the assignee."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 5 of the Landlord and Tenant (Covenants) Act 1995 provides that a tenant of a lease granted after the Act came into force (1 January 1996) is released from the tenant's covenants on assignment; the assignee becomes bound by the covenants to the landlord by virtue of privity of estate on assignment. This abolished the previous rule under which the original tenant remained liable on the covenants throughout the term. Here the lease was granted in 2010, so on assignment the tenant is released from the covenants under section 5. Option A is wrong because the tenant does not remain liable throughout the term; option C is wrong because the release is automatic and does not depend on the landlord's consent; option D is wrong because the length of the lease is irrelevant; and option E is wrong because the tenant is released, not merely entitled to an indemnity.",
+  "whyWrong": {
+    "A": "The tenant is released from the covenants on assignment for post-1995 leases.",
+    "C": "The release on assignment is automatic and does not depend on the landlord's consent.",
+    "D": "The length of the lease does not affect the release on assignment.",
+    "E": "The tenant is released from liability, not merely entitled to an indemnity from the assignee."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Landlord and Tenant (Covenants) Act 1995, s 5",
+      "url": "https://www.legislation.gov.uk/ukpga/1995/30/section/5"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — leasehold covenants: release on assignment",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

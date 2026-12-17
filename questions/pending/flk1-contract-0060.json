@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0060",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "agency"
+  ],
+  "stem": "A wine producer appoints a self-employed commercial agent, with continuing authority to negotiate sales of wine in Wales, under a written agency contract, and the agent obtains a written order from a hotel group in February 2025. On 1 March 2025 the producer terminates the agency, and on 15 April 2025 it accepts the hotel group's order and ships the wine. The agent first demands commission on 20 June 2026, and the producer replies that any claim is too late because more than a year has passed since termination. Which statement best describes the agent's entitlement to commission?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The agent has lost the right to commission because he did not notify the producer of an intention to claim within one year of termination."
+    },
+    {
+      "key": "B",
+      "text": "The agent is not entitled to commission because the sale was concluded after the agency contract had ended."
+    },
+    {
+      "key": "C",
+      "text": "The agent is entitled to commission because the hotel group's order reached him before termination and the sale was concluded within a reasonable period, and the one-year notification requirement does not apply to commission under regulation 8."
+    },
+    {
+      "key": "D",
+      "text": "The agent is entitled to commission only if the producer made a profit on the sale."
+    },
+    {
+      "key": "E",
+      "text": "The agent is entitled to commission only if the sale was concluded within 30 days of termination."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "The Commercial Agents (Council Directive) Regulations 1993 govern a self-employed commercial agent with continuing authority to negotiate sales of goods. Regulation 8 provides that, subject to regulation 9, the agent is entitled to commission on a commercial transaction concluded after the agency contract has terminated if the transaction is mainly attributable to the agent's efforts during the agency and was entered into within a reasonable period after termination (reg 8(a)), or if the third party's order reached the principal or the agent before termination (reg 8(b), applying the regulation 7 conditions). Here the hotel group's written order reached the agent before the agency ended, and the producer accepted it six weeks later, which was a reasonable period. The agent is therefore entitled to commission on the sale. The one-year notification requirement in regulation 17(9) applies only to the indemnity or compensation payable under regulation 17; it does not apply to commission under regulation 8, so the demand made in June 2026 is not defeated by that provision. A, B, D and E are wrong: A wrongly extends regulation 17(9) to regulation 8 commission, B ignores regulation 8, D adds a profitability condition, and E imposes a 30-day limit where regulation 8(a) requires only a reasonable period.",
+  "whyWrong": {
+    "A": "Regulation 17(9) of the Commercial Agents Regulations 1993 requires notification within one year only for the indemnity or compensation under regulation 17; it does not apply to commission under regulation 8.",
+    "B": "Regulation 8 expressly entitles a commercial agent to commission on transactions concluded after termination where the order reached the agent before termination or the sale is mainly attributable to the agent's efforts.",
+    "D": "Neither regulation 8 nor regulation 7 makes commission depend on the principal's profitability; entitlement turns on the agent's contribution and the timing of the order.",
+    "E": "Regulation 8(a) requires only that the transaction be entered into within a reasonable period after termination, not within 30 days; here six weeks was reasonable."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Commercial Agents (Council Directive) Regulations 1993, SI 1993/3053, reg 8",
+      "url": "https://www.legislation.gov.uk/uksi/1993/3053/regulation/8"
+    },
+    {
+      "type": "statute",
+      "cite": "Commercial Agents (Council Directive) Regulations 1993, SI 1993/3053, reg 17(9)",
+      "url": "https://www.legislation.gov.uk/uksi/1993/3053/regulation/17"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — agency",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

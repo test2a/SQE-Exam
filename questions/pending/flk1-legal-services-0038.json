@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0038",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "money-laundering-and-sanctions"
+  ],
+  "stem": "A solicitor acting in a property transaction suspects that the client's funds are the proceeds of crime. What must the solicitor do?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Continue the transaction but keep a note on file."
+    },
+    {
+      "key": "B",
+      "text": "Make a suspicious activity report to the National Crime Agency as soon as practicable, and avoid tipping off the client."
+    },
+    {
+      "key": "C",
+      "text": "Tell the client about the suspicion and ask for an explanation."
+    },
+    {
+      "key": "D",
+      "text": "Report the matter to the SRA."
+    },
+    {
+      "key": "E",
+      "text": "Only report if the client is convicted of an offence."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 330 of the Proceeds of Crime Act 2002 requires a person in the regulated sector who knows or suspects, or has reasonable grounds to know or suspect, that another person is engaged in money laundering to disclose the information to the National Crime Agency as soon as practicable. A solicitor acting in a property transaction is in the regulated sector. The solicitor must not proceed with the transaction without appropriate consent and must not tip off the client, which is an offence under section 333A. Here the solicitor suspects that the client's funds are the proceeds of crime, so the solicitor must make a suspicious activity report to the National Crime Agency as soon as practicable and avoid tipping off the client. Option A is wrong because continuing without a report may itself be an offence; option C is wrong because telling the client may amount to tipping off; option D is wrong because the report goes to the NCA, not the SRA; and option E is wrong because the duty arises on suspicion, not on conviction.",
+  "whyWrong": {
+    "A": "Continuing the transaction without reporting may itself be an offence; the solicitor must report to the NCA.",
+    "C": "Telling the client about the suspicion may amount to tipping off, which is an offence.",
+    "D": "The suspicious activity report is made to the National Crime Agency, not the SRA.",
+    "E": "The duty arises on knowledge or suspicion, not only on conviction."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Proceeds of Crime Act 2002, s 330",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/330"
+    },
+    {
+      "type": "statute",
+      "cite": "Proceeds of Crime Act 2002, s 333A",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/333A"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — money laundering: disclosure and tipping off",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0044",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "appeals"
+  ],
+  "stem": "A party loses a claim at trial in the County Court and wishes to challenge the decision. What must the losing party do to appeal?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Appeal as of right by filing an appellant's notice within 14 days of the decision."
+    },
+    {
+      "key": "B",
+      "text": "Obtain permission to appeal and file an appellant's notice within 21 days of the decision being appealed."
+    },
+    {
+      "key": "C",
+      "text": "Appeal as of right within 28 days of the decision."
+    },
+    {
+      "key": "D",
+      "text": "Obtain permission from the trial judge only, and there is no time limit."
+    },
+    {
+      "key": "E",
+      "text": "File a notice of appeal at any time within six years of the decision."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under CPR 52.3 an appellant must obtain permission to appeal, and under CPR 52.12 an appellant's notice must be filed within 21 days of the decision being appealed. Permission is required for appeals to the County Court or High Court from a lower court. Here the party lost at trial in the County Court and wishes to challenge the decision, so the correct course is to apply for permission and file an appellant's notice within 21 days of the decision. Option A is wrong because there is no appeal as of right and the time limit is 21 days, not 14; option C is wrong because permission is needed and the period is 21 days; option D wrongly says permission comes only from the trial judge, when it may be granted by the lower court or the appeal court, and ignores the time limit; and option E wrongly imports a six-year limitation period.",
+  "whyWrong": {
+    "A": "There is no appeal as of right; permission is required, and the notice must be filed within 21 days, not 14.",
+    "C": "Permission is required and the time limit is 21 days, not an appeal as of right within 28 days.",
+    "D": "Permission may be granted by the lower court or the appeal court, and the 21-day time limit applies.",
+    "E": "There is no six-year period; the appellant's notice must be filed within 21 days of the decision."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules 1998, r 52.3 and r 52.12",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — appeals: permission and time limit",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

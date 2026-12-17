@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0063",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "duress-undue-influence-and-illegality"
+  ],
+  "stem": "Ardent Ltd agrees in writing to buy 5,000 steel components from Bexley Engineering Ltd at £40 each, for delivery by 30 June. On 20 June Bexley says it will not deliver unless Ardent agrees to pay £48 each. Ardent has a binding sub-sale of the components to a major customer and cannot obtain replacement components in time, so it agrees in writing and pays the higher price under protest, reserving its rights. Ardent later sues to recover the extra £40,000. Which statement best describes Ardent's position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Ardent can recover the extra £40,000 because Bexley's threat to withhold delivery was illegitimate pressure that caused the payment, and Ardent had no practical alternative; the variation is voidable for economic duress."
+    },
+    {
+      "key": "B",
+      "text": "Ardent cannot recover because a threat to break a contract is legitimate commercial pressure and the variation was agreed in writing."
+    },
+    {
+      "key": "C",
+      "text": "Ardent cannot recover because its payment of the higher price affirmed the variation, notwithstanding its protest."
+    },
+    {
+      "key": "D",
+      "text": "Ardent can recover only damages for breach of the original contract, because economic duress renders a contract void rather than voidable."
+    },
+    {
+      "key": "E",
+      "text": "Ardent cannot recover because economic duress requires a threat of physical harm to persons or property."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Economic duress arises where illegitimate pressure induces a party to enter a contract or make a payment, and the pressure is a but-for cause of that decision; the court asks whether the victim had a real choice or practical alternative and whether it protested: Kolmar Group AG v Traxpo Enterprises Pvt Ltd [2010] EWHC 113 (Comm). A threat to break a contract will generally be illegitimate, particularly where the party making it knows it would be in breach. Here Bexley threatened to withhold delivery unless Ardent paid 20 per cent more. That was a threat to breach the existing contract, not ordinary hard bargaining. Ardent had a binding sub-sale and could not obtain replacement components in time, so it had no practical alternative to paying, and it paid under protest, reserving its rights. The variation was therefore obtained by economic duress and is voidable, and Ardent may recover the £40,000 as money paid under duress. B, C, D and E are wrong: B mischaracterises a threat to breach as legitimate, C ignores the protest and the absence of affirmation, D wrongly says duress renders a contract void, and E confines duress to threats of physical harm.",
+  "whyWrong": {
+    "B": "A threat to withhold performance that the supplier is contractually bound to provide is generally illegitimate pressure, not ordinary commercial bargaining, even where the variation is recorded in writing.",
+    "C": "Payment under protest, with rights expressly reserved, is not the unequivocal affirmation required to validate a variation; it indicates that Ardent was submitting to pressure while preserving its claim.",
+    "D": "Economic duress renders the contract or variation voidable, not void, and the victim may recover money paid under duress rather than being confined to damages for the original breach.",
+    "E": "Economic duress is not limited to threats of physical harm; illegitimate commercial pressure, including a threat to break a contract, can amount to duress where it leaves the victim no practical alternative."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Kolmar Group AG v Traxpo Enterprises Pvt Ltd [2010] EWHC 113 (Comm)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2010/113"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — duress, undue influence and illegality",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

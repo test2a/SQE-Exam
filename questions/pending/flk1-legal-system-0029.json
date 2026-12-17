@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0029",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "juries-magistrates-and-tribunals"
+  ],
+  "stem": "In a Crown Court trial, what is the minimum number of jurors who must agree for a majority verdict to be returned where the jury consists of twelve?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Nine."
+    },
+    {
+      "key": "B",
+      "text": "Ten."
+    },
+    {
+      "key": "C",
+      "text": "Eleven."
+    },
+    {
+      "key": "D",
+      "text": "Twelve."
+    },
+    {
+      "key": "E",
+      "text": "Seven."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 17 of the Juries Act 1974 provides that the verdict of a jury in criminal proceedings need not be unanimous if at least ten of the twelve jurors agree, provided the jury has deliberated for at least two hours. The minimum number for a majority verdict where the jury consists of twelve is therefore ten. Here the question asks for the minimum number of jurors who must agree for a majority verdict, which is ten. Option A is wrong because nine is insufficient; option C is wrong because eleven is not the minimum; option D is wrong because a unanimous verdict is not required; and option E is wrong because seven is far below the statutory minimum.",
+  "whyWrong": {
+    "A": "Nine jurors is below the statutory minimum for a majority verdict of a jury of twelve.",
+    "C": "Eleven is not the minimum number for a majority verdict.",
+    "D": "A unanimous verdict is not required; a majority verdict of at least ten is permitted.",
+    "E": "Seven is far below the statutory minimum of ten."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Juries Act 1974, s 17",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/23/section/17"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — juries: majority verdicts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

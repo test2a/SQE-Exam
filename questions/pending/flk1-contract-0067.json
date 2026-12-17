@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0067",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "misrepresentation"
+  ],
+  "stem": "Before selling her business to a buyer, the seller states that the business has no outstanding liabilities. The statement is false, and the seller had not checked the accounts before making it. The buyer relies on the statement and completes the purchase. The seller cannot show that she had reasonable grounds to believe the statement was true. What is the buyer's best remedy?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The buyer cannot claim damages because the seller made the statement honestly."
+    },
+    {
+      "key": "B",
+      "text": "The buyer may claim rescission only, because damages are not available for a false statement made without intent to deceive."
+    },
+    {
+      "key": "C",
+      "text": "The buyer may claim damages under section 2(1) of the Misrepresentation Act 1967 unless the seller proves she had reasonable grounds to believe, and did believe, the statement was true."
+    },
+    {
+      "key": "D",
+      "text": "The buyer may claim damages only if the buyer proves the seller intended to deceive."
+    },
+    {
+      "key": "E",
+      "text": "The buyer has no remedy because the buyer could have inspected the accounts before completing."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 2(1) of the Misrepresentation Act 1967 provides that where a person has entered into a contract after a misrepresentation has been made to him, and as a result thereof he has suffered loss, damages are recoverable as if the misrepresentation had been made fraudulently, unless the person making it proves that he had reasonable grounds to believe and did believe up to the time the contract was made that the facts represented were true. The burden therefore rests on the representor. Here the statement that the business had no outstanding liabilities was false and induced the purchase, and the seller cannot show reasonable grounds for her belief, having made it without checking. The buyer may therefore claim damages under section 2(1). Option A is wrong because honesty is not a complete defence where reasonable grounds cannot be shown; option B wrongly confines the remedy to rescission; option D wrongly requires proof of deceit, which section 2(1) displaces; and option E is no answer, since a failure to inspect does not by itself bar relief.",
+  "whyWrong": {
+    "A": "Honesty is not a complete defence under s 2(1) where the representor cannot prove reasonable grounds for the belief.",
+    "B": "Damages are available under s 2(1) Misrepresentation Act 1967 without proof of intent to deceive, so rescission is not the only remedy.",
+    "D": "Section 2(1) removes the need to prove deceit; the representor must prove reasonable grounds instead.",
+    "E": "The buyer's failure to inspect the accounts does not by itself defeat the claim, as the buyer relied on the seller's statement."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Misrepresentation Act 1967, s 2(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — misrepresentation: damages under s 2(1)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0034",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "costs-and-enforcement"
+  ],
+  "stem": "A claimant has obtained a county court judgment for 6,000 pounds against an individual who is employed and refuses to pay. The claimant wants a regular deduction from the defendant's wages. Which enforcement method is most appropriate?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A charging order over the defendant's home."
+    },
+    {
+      "key": "B",
+      "text": "A third-party debt order against the defendant's bank."
+    },
+    {
+      "key": "C",
+      "text": "An attachment of earnings order, under which the court orders the employer to deduct regular amounts from the defendant's earnings."
+    },
+    {
+      "key": "D",
+      "text": "A warrant of control to seize the defendant's goods."
+    },
+    {
+      "key": "E",
+      "text": "A statutory demand leading to bankruptcy."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Where a judgment debtor is employed and the creditor wants regular payments from the debtor's wages, the appropriate enforcement method is an attachment of earnings order under the Attachment of Earnings Act 1971. The court orders the debtor's employer to deduct specified amounts from the debtor's earnings and pay them to the court. Here the defendant is employed and refuses to pay a 6,000 pound judgment, and the claimant wants a regular deduction from wages, which is precisely what an attachment of earnings order achieves. Option A is wrong because a charging order charges the debtor's land and does not produce regular payments from wages; option B is wrong because a third-party debt order attaches a debt owed to the debtor, such as a bank balance, not future wages; option D is wrong because a warrant of control seizes goods and does not deduct from wages; and option E is wrong because a statutory demand is a step towards bankruptcy, not a means of regular wage deduction.",
+  "whyWrong": {
+    "A": "A charging order secures the judgment against the debtor's land; it does not deduct regular amounts from wages.",
+    "B": "A third-party debt order attaches a debt owed to the debtor (such as a bank account), not the debtor's future earnings.",
+    "D": "A warrant of control authorises seizure of goods; it does not order deductions from earnings.",
+    "E": "A statutory demand is a precursor to bankruptcy, not a method of obtaining regular deductions from wages."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Attachment of Earnings Act 1971, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1971/32/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — enforcement: attachment of earnings",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

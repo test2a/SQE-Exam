@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0036",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "disclosure-and-evidence"
+  ],
+  "stem": "In a claim allocated to the fast track, what is the scope of a party's duty of standard disclosure under CPR Part 31?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Only the documents that support the party's own case."
+    },
+    {
+      "key": "B",
+      "text": "All documents in the party's possession, regardless of relevance."
+    },
+    {
+      "key": "C",
+      "text": "Documents on which the party relies, documents that adversely affect his own case, documents that adversely affect another party's case, and documents that support another party's case."
+    },
+    {
+      "key": "D",
+      "text": "Only the documents that the court specifically orders to be disclosed."
+    },
+    {
+      "key": "E",
+      "text": "Only documents that are not privileged."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "CPR 31.6 defines standard disclosure as requiring a party to disclose the documents on which he relies; the documents that adversely affect his own case; the documents that adversely affect another party's case; and the documents that support another party's case, together with any documents he is required to disclose by a relevant practice direction. The duty is therefore wider than the party's own supporting documents and includes material that undermines his case. Here the scope of standard disclosure is the four categories in CPR 31.6. Option A is too narrow because a party must also disclose documents that harm his own case and those that help the other side; option B is too wide because standard disclosure is limited to relevant categories, not every document; option D wrongly restricts disclosure to specific orders; and option E is wrong because privilege governs whether a document must be produced, not the scope of the duty of disclosure itself.",
+  "whyWrong": {
+    "A": "A party must also disclose documents that adversely affect his own case and those that support another party's case.",
+    "B": "Standard disclosure is limited to the relevant categories in CPR 31.6, not every document in the party's possession.",
+    "D": "Standard disclosure does not depend on a specific order; the duty is defined by CPR 31.6.",
+    "E": "Privilege governs production; the scope of the duty of standard disclosure is set by CPR 31.6."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules 1998, r 31.6",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part31"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — disclosure: standard disclosure",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

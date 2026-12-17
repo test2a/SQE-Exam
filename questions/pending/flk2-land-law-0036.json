@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0036",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "unregistered-land-and-land-charges"
+  ],
+  "stem": "A restrictive covenant over unregistered land is not registered as a Class D(ii) land charge. What is the effect against a purchaser for value of the legal estate?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The covenant binds the purchaser regardless of registration."
+    },
+    {
+      "key": "B",
+      "text": "The covenant is void against a purchaser for value because it was not registered as a Class D(ii) land charge."
+    },
+    {
+      "key": "C",
+      "text": "The covenant binds the purchaser only if the purchaser had notice."
+    },
+    {
+      "key": "D",
+      "text": "The covenant is voidable at the purchaser's option."
+    },
+    {
+      "key": "E",
+      "text": "The covenant becomes an overriding interest."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under the Land Charges Act 1972, a restrictive covenant over unregistered land is a Class D(ii) land charge. Section 4 provides that a land charge of Class D is void against a purchaser for value of the legal estate unless it is registered in the register of land charges. Here the covenant was not registered, so it is void against a purchaser for value of the legal estate. Option A is wrong because registration is required to bind a purchaser for value; option C is wrong because actual notice does not save an unregistered land charge; option D is wrong because the consequence is that the charge is void, not voidable; and option E is wrong because unregistered land charges do not become overriding interests.",
+  "whyWrong": {
+    "A": "An unregistered land charge does not bind a purchaser for value of the legal estate.",
+    "C": "Actual notice does not save an unregistered land charge; registration is required.",
+    "D": "The consequence is that the unregistered charge is void against a purchaser for value, not merely voidable.",
+    "E": "Unregistered land charges do not become overriding interests."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Charges Act 1972, s 4",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — unregistered land: land charges",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

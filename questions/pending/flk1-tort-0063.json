@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0063",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "tort-defences-and-limitation"
+  ],
+  "stem": "A claimant wishes to bring a claim for negligence causing damage to property, not personal injury. What is the limitation period under the Limitation Act 1980?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Three years from the date of damage."
+    },
+    {
+      "key": "B",
+      "text": "Six years from the date the cause of action accrued."
+    },
+    {
+      "key": "C",
+      "text": "Twelve years from the date of damage."
+    },
+    {
+      "key": "D",
+      "text": "Two years from the date of damage."
+    },
+    {
+      "key": "E",
+      "text": "There is no limitation period."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 2 of the Limitation Act 1980 provides that an action founded on tort may not be brought after the expiration of six years from the date on which the cause of action accrued. Personal injury claims are subject to a different, three-year period under section 11. Here the claim is for property damage caused by negligence, not personal injury, so the limitation period is six years from the date the cause of action accrued. Option A is wrong because three years is the period for personal injury claims, not property damage; option C is wrong because twelve years applies to certain actions on specialty or to recovery of land, not to this claim; option D is wrong because two years is not the relevant period; and option E is wrong because the claim is subject to a limitation period.",
+  "whyWrong": {
+    "A": "Three years is the period for personal injury claims, not for property damage.",
+    "C": "Twelve years is not the period for a negligence claim for property damage.",
+    "D": "Two years is not the relevant limitation period.",
+    "E": "The claim is subject to a six-year limitation period under section 2."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 2",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — limitation: claims founded on tort",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0028",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "easements-and-profits"
+  ],
+  "stem": "Amara owns a farm and in 2020 sold a cottage at the rear of the farm to Ben. The cottage has no frontage on any road and can be reached only by a track across Amara's retained farmyard. The transfer contained no express grant of a right of way and did not mention the track. Ben has used the track since completion, but Amara has now locked a gate across it and says Ben has no right because nothing was registered against her title, so Ben asks whether he can enforce a right of way. What is the best advice?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Ben has no right because an easement must be created expressly by deed and registered against the servient title."
+    },
+    {
+      "key": "B",
+      "text": "Ben has a prescriptive easement because he has used the track since 2020, and six years' use is sufficient."
+    },
+    {
+      "key": "C",
+      "text": "Ben has an easement of necessity over the track, implied because the cottage would otherwise be landlocked; it binds Amara and is not a mere licence."
+    },
+    {
+      "key": "D",
+      "text": "Ben has a public right of way because the track connects the cottage to a public road."
+    },
+    {
+      "key": "E",
+      "text": "Ben has only a personal licence from Amara, which she may revoke at will."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Where an owner sells part of land and the sold part has no access to a highway except over the land retained by the seller, the law implies a grant of a right of way of necessity. The implication arises from the severance of the land and is not defeated by the absence of an express grant in the transfer (Nickerson v Barraclough). The right is a legal easement, not a mere licence, and it binds the seller and those claiming under her. Here the cottage has no road frontage and the track across Amara's farmyard is the only route, so the cottage would be inaccessible without the right. Amara's complaint that nothing was registered does not assist her against the buyer to whom she sold: the easement arose on the sale and she cannot revoke it. Options A, B, D and E are wrong: A ignores implied easements; B misstates the twenty-year period required for prescription; D assumes a public right of way without any dedication or statutory creation; and E wrongly reduces the right to a revocable licence.",
+  "whyWrong": {
+    "A": "An easement of necessity is implied by law on the severance of the land; it does not require an express deed or registration to bind the seller.",
+    "B": "A prescriptive right of way requires twenty years' use under the Prescription Act 1832 or lost modern grant; six years is far too short.",
+    "D": "The facts show a private track, not a highway dedicated to the public or created by statute.",
+    "E": "A right of way arising by necessity is a legal easement, not a personal licence, and it cannot be revoked at will by the seller."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Nickerson v Barraclough [1981] Ch 426 (CA)",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1981/3.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — easements and profits: easement of necessity",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0040",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "service-and-jurisdiction"
+  ],
+  "stem": "A claim form is issued in the County Court and is to be served on a defendant within England and Wales. Within what period must the claim form be served?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Within 14 days of issue."
+    },
+    {
+      "key": "B",
+      "text": "Within four months after the date of issue."
+    },
+    {
+      "key": "C",
+      "text": "Within six months after the date of issue."
+    },
+    {
+      "key": "D",
+      "text": "Within 28 days of issue."
+    },
+    {
+      "key": "E",
+      "text": "There is no time limit for service."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under CPR 7.5(1), a claim form must be served within four months after the date of issue, or six months if it is to be served out of the jurisdiction. The date of issue is the date shown on the claim form. Here the claim form is issued in the County Court and is to be served within England and Wales, so it must be served within four months after the date of issue. Option A is wrong because there is no 14-day period for service of a claim form; option C applies the six-month period that applies only where the claim form is served out of the jurisdiction; option D is wrong because 28 days is not the period; and option E is wrong because service is subject to a fixed time limit, and failure to serve in time may lead to the claim being struck out.",
+  "whyWrong": {
+    "A": "There is no 14-day period for serving a claim form; the period is four months.",
+    "C": "Six months applies only where the claim form is to be served out of the jurisdiction.",
+    "D": "28 days is not the period for service of a claim form.",
+    "E": "A claim form must be served within four months; there is a fixed time limit."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules 1998, r 7.5",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — service: time for serving a claim form",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

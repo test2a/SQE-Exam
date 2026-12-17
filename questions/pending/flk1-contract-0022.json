@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0022",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "consideration-and-estoppel"
+  ],
+  "stem": "A property developer owes its main contractor £80,000 for completed works. Facing a cash-flow crisis, the developer tells the contractor in writing: 'We cannot pay the £80,000 now; if you accept £50,000 in full settlement this month we will not dispute it.' The contractor, anxious to keep the developer's future work and to avoid a costly delay, agrees in writing, is paid £50,000 and gives a written discharge. The developer's finances recover and it now sues the contractor to recover the £30,000 balance, arguing the contractor's promise to forgo it lacked consideration. Which statement best describes the legal position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The contractor can keep the £50,000 and resist the claim, because the developer's written promise created an estoppel that bars it from going back on the settlement."
+    },
+    {
+      "key": "B",
+      "text": "The contractor must repay the £30,000, because a promise to accept part payment of an undisputed debt is never binding without consideration or a deed."
+    },
+    {
+      "key": "C",
+      "text": "The contractor must repay the £30,000, because a written discharge is invalid unless the debtor also signs a deed of release."
+    },
+    {
+      "key": "D",
+      "text": "The contractor can keep the £50,000 only if it can show it suffered financial detriment, because estoppel requires proof of actual loss to bite."
+    },
+    {
+      "key": "E",
+      "text": "The contractor must repay the £30,000, because the developer's recovery of its finances revives the original debt automatically."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Part payment of a debt is not good consideration for a promise to forgo the balance: Foakes v Beer (1884) 9 App Cas 605. Pinnel's Case (1602) 5 Co Rep 117a confirms the same rule. But the doctrine of promissory estoppel, recognised in Central London Property Trust Ltd v High Trees House Ltd [1947] KB 130, can make such a promise binding where it is a clear and unequivocal representation intended to be relied on, and the promisee acts on it. Estoppel is a shield, not a sword: it suspends or extinguishes the promisor's right rather than creating a new cause of action. The developer originally owed £80,000; the contractor agreed to accept £50,000 in full settlement, leaving a balance of £80,000 - £50,000 = £30,000 that the developer now claims. Here the developer made a clear written promise, intended to be relied on, and the contractor acted on it, so the developer is estopped from recovering the £30,000 balance. Option A correctly states this. Options B, C, D and E are wrong: B ignores the estoppel that displaces the part-payment rule on these facts; C wrongly requires a deed when a written discharge founded on estoppel suffices; D wrongly demands proof of loss, when reliance on a clear promise is enough; and E wrongly asserts that improved finances revive the debt automatically.",
+  "whyWrong": {
+    "B": "The part-payment rule in Foakes v Beer is displaced here by promissory estoppel, which binds the developer to its clear promise.",
+    "C": "A deed is not required; a written discharge supported by estoppel is effective without one.",
+    "D": "Estoppel does not demand proof of loss; reliance on a clear promise is enough, and the contractor so relied.",
+    "E": "The developer's recovery of finances does not automatically revive a debt it is estopped from enforcing."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Foakes v Beer (1884) 9 App Cas 605",
+      "url": "https://www.bailii.org/uk/cases/UKHL/1884/1.html"
+    },
+    {
+      "type": "case",
+      "cite": "Central London Property Trust Ltd v High Trees House Ltd [1947] KB 130",
+      "url": "https://www.bailii.org/ew/cases/EWHC/KB/1947/1.html"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — consideration and promissory estoppel",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

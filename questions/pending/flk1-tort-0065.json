@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0065",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "trespass"
+  ],
+  "stem": "A neighbour repeatedly walks across a landowner's garden without permission. The landowner suffers no damage. Can the landowner bring a claim in trespass to land?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because the landowner has suffered no damage."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because trespass to land is actionable per se and does not require proof of damage."
+    },
+    {
+      "key": "C",
+      "text": "No, because the neighbour did not intend to cause harm."
+    },
+    {
+      "key": "D",
+      "text": "Yes, but only if the landowner has previously obtained an injunction."
+    },
+    {
+      "key": "E",
+      "text": "No, because walking is not a trespass."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Trespass to land consists of an unjustified interference with land in the possession of another, such as entering without permission. It is actionable per se, meaning that the claimant need not prove any actual damage: the interference itself gives rise to a cause of action. Here the neighbour walked across the garden without permission, and the absence of damage does not prevent the landowner from claiming. Option A is wrong because trespass does not require proof of damage; option C is wrong because intention to cause harm is not required, only intentional entry; option D is wrong because an injunction is a remedy, not a precondition to a claim; and option E is wrong because unauthorised walking over land is a form of entry and can be a trespass.",
+  "whyWrong": {
+    "A": "Trespass to land is actionable per se, so proof of damage is not required.",
+    "C": "Intention to cause harm is not required; intentional entry is sufficient.",
+    "D": "An injunction is a remedy, not a precondition to bringing a claim in trespass.",
+    "E": "Unauthorised walking over land is an entry and can amount to trespass."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Entick v Carrington (1765) 19 St Tr 1030"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — trespass to land: actionable per se",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

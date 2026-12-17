@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0037",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "interim-applications"
+  ],
+  "stem": "A claimant seeks an interim injunction to restrain a defendant from disposing of assets pending trial. What is the test the court will apply?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Whether the claimant will probably succeed at trial and whether the defendant can pay damages."
+    },
+    {
+      "key": "B",
+      "text": "Whether there is a serious question to be tried, whether damages would be an adequate remedy for either party, and where the balance of convenience lies."
+    },
+    {
+      "key": "C",
+      "text": "Whether the claimant can prove his case beyond reasonable doubt."
+    },
+    {
+      "key": "D",
+      "text": "Whether the defendant consents to the injunction."
+    },
+    {
+      "key": "E",
+      "text": "Whether the claim is worth more than 25,000 pounds."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The court applies the test in American Cyanamid Co v Ethicon Ltd [1975] AC 396: whether there is a serious question to be tried; whether damages would be an adequate remedy for either party if the claimant succeeds or the defendant succeeds; and, if damages would not be adequate, where the balance of convenience lies. The court does not conduct a mini-trial or require the claimant to show a probable success. Here the claimant seeks an interim injunction to restrain the disposal of assets, so the court will apply the American Cyanamid test. Option A wrongly raises the threshold to probable success; option C applies the criminal standard of proof, which is irrelevant; option D is wrong because the defendant's consent is not the test; and option E is wrong because the value of the claim, even if more than 25,000 pounds, does not determine whether an injunction should be granted.",
+  "whyWrong": {
+    "A": "The court requires a serious question to be tried, not a probability of success, and considers the adequacy of damages and the balance of convenience.",
+    "C": "The criminal standard of proof has no application to an application for an interim injunction.",
+    "D": "The defendant's consent is not the test; the court applies the American Cyanamid principles.",
+    "E": "The value of the claim is not the test for granting an interim injunction."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "American Cyanamid Co v Ethicon Ltd [1975] AC 396"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — interim applications: interim injunctions",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

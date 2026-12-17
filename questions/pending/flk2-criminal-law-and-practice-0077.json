@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0077",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "parties-to-offences"
+  ],
+  "stem": "A defendant lends a friend a car, knowing that the friend intends to use it in a robbery. What is the defendant's potential liability as an accessory?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The defendant is liable as a principal offender for the robbery."
+    },
+    {
+      "key": "B",
+      "text": "The defendant may be liable as an accessory for aiding, abetting, counselling or procuring the robbery, provided the robbery is committed."
+    },
+    {
+      "key": "C",
+      "text": "The defendant is not liable because he did not participate in the robbery itself."
+    },
+    {
+      "key": "D",
+      "text": "The defendant is liable only for a separate offence of conspiracy."
+    },
+    {
+      "key": "E",
+      "text": "The defendant is liable only if he was physically present at the robbery."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under section 8 of the Accessories and Abettors Act 1861, a person who aids, abets, counsels or procures the commission of an indictable offence is liable to be tried and punished as a principal offender, provided the offence is actually committed by the principal. Liability as an accessory requires intentional assistance or encouragement and knowledge of the essential matters of the offence. Here the defendant lent the car knowing the friend intended to use it in a robbery, which may amount to aiding the offence if the robbery is committed. Option A is wrong because the defendant did not personally commit the robbery and is liable as an accessory rather than as the principal; option C is wrong because an accessory can be liable without participating in the offence itself; option D is wrong because the question concerns accessory liability, and conspiracy is a separate offence; and option E is wrong because physical presence is not required for accessory liability.",
+  "whyWrong": {
+    "A": "The defendant did not personally commit the robbery and is liable, if at all, as an accessory.",
+    "C": "An accessory can be liable for aiding an offence without participating in the offence itself.",
+    "D": "The question concerns accessory liability for the robbery; conspiracy is a separate offence.",
+    "E": "Physical presence at the robbery is not required for accessory liability."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Accessories and Abettors Act 1861, s 8",
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/24-25/94/section/8"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — parties to offences: aiding and abetting",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

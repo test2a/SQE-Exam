@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0065",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "formation-offer-and-acceptance"
+  ],
+  "stem": "A car dealer offers to sell a classic car to a customer for 20,000 pounds and says the offer will remain open until Friday. On Thursday the dealer sells the car to another buyer and telephones the customer to say the car is no longer available. On Friday the customer sends a text message saying that he accepts the dealer's offer. What is the best advice on whether a contract has been formed?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A contract was formed on Friday because the dealer promised to keep the offer open until then."
+    },
+    {
+      "key": "B",
+      "text": "No contract was formed because the offer had been revoked before the customer accepted it, and the promise to keep it open was unsupported by consideration."
+    },
+    {
+      "key": "C",
+      "text": "A contract was formed because the customer accepted before the stated deadline of Friday."
+    },
+    {
+      "key": "D",
+      "text": "No contract was formed because an offer can never be accepted once the offeror has made it."
+    },
+    {
+      "key": "E",
+      "text": "A contract was formed because a revocation of an offer must be in writing to be effective."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "An offer may be revoked at any time before it is accepted, provided the revocation is communicated to the offeree: Dickinson v Dodds (1876) 2 Ch D 463. A promise to keep an offer open is not binding unless supported by consideration, since it is merely a gratuitous assurance: Routledge v Grant (1828) 4 Bing 653. Here the dealer sold the car and told the customer by telephone on Thursday that it was no longer available, so the offer was effectively revoked and communicated before the customer's Friday text. Nothing was given for the promise to keep the offer open until Friday, so that promise does not bind the dealer. The customer's text therefore came too late to create a contract. Option A treats the deadline promise as binding although it lacked consideration; option C ignores that the revocation had already been communicated; option D overstates the rule, since offers can be accepted until revoked; and option E is wrong because a revocation need not be in writing.",
+  "whyWrong": {
+    "A": "A promise to keep an offer open is unenforceable without consideration (Routledge v Grant), so the Friday deadline did not bind the dealer.",
+    "C": "The customer accepted only after the dealer had revoked the offer and communicated that revocation, so acceptance came too late.",
+    "D": "An offer can be accepted at any time before it is revoked; there is no rule preventing acceptance after the offer is made.",
+    "E": "Revocation of an offer is effective when communicated; no writing is required."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Dickinson v Dodds (1876) 2 Ch D 463"
+    },
+    {
+      "type": "case",
+      "cite": "Routledge v Grant (1828) 4 Bing 653"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — formation: offer, acceptance and revocation",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

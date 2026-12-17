@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0032",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "code-of-conduct-solicitors"
+  ],
+  "stem": "A solicitor in an SRA-authorised firm asks a client to sign a retainer clause limiting the firm's liability for negligence to 1,000 pounds. The firm holds the minimum cover required by the SRA's minimum terms and conditions. Is the clause permissible under the SRA Code of Conduct for Solicitors?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The clause is permissible because the client agreed to it in writing."
+    },
+    {
+      "key": "B",
+      "text": "The clause is not permissible: an SRA-authorised firm may not cap its liability to clients below the minimum level of cover required by the SRA's minimum terms and conditions, and a cap at this level would also risk taking unfair advantage of the client under paragraph 1.2."
+    },
+    {
+      "key": "C",
+      "text": "The clause is permissible because it is a commercial matter for the client."
+    },
+    {
+      "key": "D",
+      "text": "The clause is permissible if the solicitor explains it in plain language."
+    },
+    {
+      "key": "E",
+      "text": "The clause is permissible because liability can always be limited by agreement."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The SRA's guidance on adequate and appropriate indemnity insurance states that an SRA-authorised body is not allowed to cap its liability to clients below the minimum level of cover required by the SRA's minimum terms and conditions, because doing so would defeat the purpose of that level. Any cap must also be fair and reasonable in the circumstances of the client and the case, reflect the balance of power and knowledge between the firm and the client, take account of the client's best interests, and be communicated in a way the client can understand; paragraph 1.2 of the SRA Code of Conduct for Solicitors prohibits abusing the solicitor's position by taking unfair advantage of clients, and paragraph 8.6 requires clients to be given information they can understand so that they can make informed decisions. A cap of 1,000 pounds falls far below the minimum level of cover and cannot be justified. The clause is therefore not permissible. Option A is wrong because the client's written agreement does not make an impermissible cap acceptable; option C is wrong because the duty is regulatory, not merely commercial; option D is wrong because explaining the clause does not cure it; and option E is wrong because liability to clients cannot be capped below the minimum cover by agreement.",
+  "whyWrong": {
+    "A": "The client's written agreement does not make a cap below the minimum required cover acceptable.",
+    "C": "The restriction is a regulatory requirement, not merely a commercial matter for the client.",
+    "D": "Explaining the clause in plain language does not make an impermissible cap acceptable.",
+    "E": "Liability to clients cannot be capped below the minimum level of cover required by the SRA's minimum terms and conditions by agreement."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA, Adequate and appropriate indemnity insurance: capping your liability to the client",
+      "url": "https://www.sra.org.uk/solicitors/guidance/adequate-and-appropriate-indemnity-insurance/"
+    },
+    {
+      "type": "regulation",
+      "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, paragraphs 1.2 and 8.6",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — code of conduct for solicitors: limiting liability",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}

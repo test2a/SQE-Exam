@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0061",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "inheritance-tax-reliefs"
+  ],
+  "stem": "A farmer dies in June 2026 owning a working farm valued at GBP 2,000,000, together with unquoted shares worth GBP 500,000 in a trading company. The farm has been farmed by him for 30 years and he owned it throughout. He leaves everything to his son. Ignoring his nil rate band and any other reliefs, what inheritance tax is payable on death for the 2026/27 tax year, after applying agricultural property relief and business relief?",
+  "options": [
+    {
+      "key": "A",
+      "text": "GBP 800,000"
+    },
+    {
+      "key": "B",
+      "text": "GBP 400,000"
+    },
+    {
+      "key": "C",
+      "text": "GBP 200,000"
+    },
+    {
+      "key": "D",
+      "text": "GBP 0"
+    },
+    {
+      "key": "E",
+      "text": "GBP 600,000"
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Agricultural property relief under the Inheritance Tax Act 1984, s 116, and business property relief under s 104, are available at 100 per cent, but for transfers on or after 6 April 2026 the 100 per cent relief is subject to a combined 100 per cent relief allowance of GBP 2.5 million (ss 104(1A), 116(1A) and 124D, inserted by the Finance Act 2026); value above the allowance is relieved at 50 per cent. The allowance is reduced by the value of other property that qualified for 100 per cent relief in the preceding seven years. The farm is agricultural property occupied by the transferor for the required period and satisfies the transferor's interest condition in s 116(2), so it qualifies for agricultural property relief. The unquoted shares in a trading company qualify for business property relief under s 105(1)(bb). The combined value of the farm and shares is GBP 2,500,000, exactly the amount of the 100 per cent allowance, so the whole value is relieved and no inheritance tax is payable on these assets. Option D is correct. Options A, B, C and E apply 40 per cent to a chargeable amount that ignores the reliefs: A is 40 per cent of the GBP 2,000,000 farm, B is 40 per cent of GBP 1,000,000, C is 40 per cent of the GBP 500,000 shares, and E is 40 per cent of GBP 1,500,000.",
+  "whyWrong": {
+    "A": "GBP 800,000 is 40 per cent of the GBP 2,000,000 farm and ignores agricultural property relief.",
+    "B": "GBP 400,000 is 40 per cent of GBP 1,000,000 and treats half the value as chargeable, ignoring the 100 per cent relief allowance.",
+    "C": "GBP 200,000 is 40 per cent of the GBP 500,000 shares and wrongly denies business relief on unquoted trading-company shares.",
+    "E": "GBP 600,000 is 40 per cent of GBP 1,500,000 and does not reflect the 100 per cent reliefs available on these assets."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, ss 104, 105, 116 and 124D (business and agricultural property relief; 100% relief allowance)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/124D"
+    },
+    {
+      "type": "guidance",
+      "cite": "HMRC, Inheritance Tax reliefs",
+      "url": "https://www.gov.uk/inheritance-tax/business-relief"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — inheritance tax reliefs",
+  "difficulty": "advanced",
+  "status": "pending",
+  "createdBy": "agent:import/verified-300:author",
+  "createdAt": "2026-12-17T07:23:25.414Z"
+}
