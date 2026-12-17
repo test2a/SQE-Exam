@@ -44,6 +44,10 @@ export default defineConfig(({ command }) => {
         },
         workbox: {
           globPatterns: ['**/*.{js,css,html,svg,png,json,ico,webmanifest,woff2}'],
+          // The whole verified bank is bundled into one offline-first JS chunk. It passed the 2 MiB
+          // default when the bank held ~130 questions and crossed it at 200, so give the precache
+          // room to grow while staying well short of a size that would be unreasonable to download.
+          maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
           navigateFallback: 'index.html',
           cleanupOutdatedCaches: true,
           clientsClaim: false,
