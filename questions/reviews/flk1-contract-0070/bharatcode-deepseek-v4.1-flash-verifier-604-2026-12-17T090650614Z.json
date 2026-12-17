@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0070",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Sale of Goods Act 1979 s 51 via r.jina.ai: s 51(3) prima facie measure for non-delivery in an available market is contract price versus market price at the time delivery ought to have occurred. Delivery due 1 September at market £60,000 against contract £50,000 gives £10,000 (60,000 - 50,000). Waiting until November and buying at £75,000 added an avoidable £15,000 (75,000 - 60,000) which mitigation (British Westinghouse [1912] AC 673) denies. Closest distractor A (£25,000) uses the actual November price and ignores the statutory date and mitigation; C (£15,000) is only the avoidable rise; D and E are wrong. Arithmetic rechecked. Law current; in scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1979/54/section/51"
+  ],
+  "checkedAt": "2026-12-17T09:06:50.614Z"
+}

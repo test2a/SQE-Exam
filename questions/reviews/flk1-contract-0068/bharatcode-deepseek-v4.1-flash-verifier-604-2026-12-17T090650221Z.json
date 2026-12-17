@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0068",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Applied Bell v Lever Bros [1932] AC 161 and Great Peace Shipping [2002] EWCA Civ 1407: a common mistake as to quality or attributes avoids a contract only if it renders the subject matter essentially different from what the parties believed. The painting was the very thing bargained for; the error as to artist and value goes to quality/value, so the contract stands and D is right. Closest distractor C states the wrong test (quality alone is insufficient); A overstates the effect of shared mistake; B wrongly says voidable; E wrongly says unenforceable. Law current at 2026-12-14; in scope.",
+  "citations": [],
+  "checkedAt": "2026-12-17T09:06:50.221Z"
+}

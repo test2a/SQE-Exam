@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0069",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Contracts (Rights of Third Parties) Act 1999 s 1 via r.jina.ai: s 1(1)(b) lets a third party enforce a term purporting to confer a benefit on him unless s 1(2) shows the parties did not intend enforceability, and s 1(3) requires identification by name, class or description. The architect is identified as 'the homeowner's architect', the £5,000 payment term purports to confer a benefit, and the contract neither excludes the Act nor shows contrary intent, so B is right. Closest distractor D (no consideration) fails because s 1 requires none from the third party; A ignores the Act; C confuses contract with negligence; E wrongly requires party status. Law current; in scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1999/31/section/1"
+  ],
+  "checkedAt": "2026-12-17T09:06:50.413Z"
+}

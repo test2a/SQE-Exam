@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0071",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Senior Courts Act 1981 s 37 via r.jina.ai and applied Lumley v Wagner (1852) 1 De GM & G 604 and Warner Bros Pictures Inc v Nelson [1937] 1 Ch 630: specific performance of personal services is refused, but an express negative covenant may be restrained by injunction where just and equitable and it does not indirectly compel performance. Elena's promise not to sing for a rival opera company during the season is enforceable without ordering her to sing for the theatre, and her separate concert/recording career means the injunction leaves her able to earn, so A is right. Closest distractor D (damages only because injunction compels performance) fails on these facts; B and E seek personal service; C wrongly says injunctions never available. Law current; in scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1981/54/section/37"
+  ],
+  "checkedAt": "2026-12-17T09:06:50.845Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0067",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Misrepresentation Act 1967 s 2(1) via r.jina.ai: where a misrepresentation induces a contract and causes loss the representor is liable in damages as if fraudulent unless he proves reasonable ground to believe and did believe the facts were true up to contract. The seller made the false no-liabilities statement without checking the accounts and cannot discharge that burden, so C is right. Closest distractor A (honesty) fails because non-fraudulence is not a defence where the statutory burden is unmet; B wrongly limits the remedy to rescission; D wrongly requires proof of deceit; E wrongly treats failure to inspect as a bar. Law current at 2026-12-14; in scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1967/7/section/2"
+  ],
+  "checkedAt": "2026-12-17T09:06:49.979Z"
+}

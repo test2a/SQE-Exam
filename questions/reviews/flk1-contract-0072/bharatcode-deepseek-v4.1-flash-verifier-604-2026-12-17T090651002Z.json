@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0072",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Opened Telford Homes (Creekside) Ltd v Ampurius Nu Homes Holdings Ltd [2013] EWCA Civ 577 on Find Case Law (title confirmed) and applied Hongkong Fir [1962] 2 QB 26: a term neither condition nor warranty is innominate and termination depends on whether the breach deprives the innocent party of substantially the whole benefit. 'Folded and wrapped in protective covers' is ancillary to the two-year laundry service; clean undamaged linen continues to be supplied with only minor handling cost and complaints, so there is no repudiation and C is right. Closest distractor A (condition) has no express or statutory classification; B misclassifies it as a warranty; D wrongly makes every breach of an innominate term repudiatory; E invents a notice requirement. Law current; in scope.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2013/577"
+  ],
+  "checkedAt": "2026-12-17T09:06:51.003Z"
+}

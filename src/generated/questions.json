@@ -1,7 +1,7 @@
 {
-  "bankVersion": "d3b6d5319702",
-  "generatedAt": "2026-12-16T11:51:49.520Z",
-  "lastVerifiedAt": "2026-12-16T11:51:49.520Z",
+  "bankVersion": "2552b5bdfffb",
+  "generatedAt": "2026-12-17T09:55:43.419Z",
+  "lastVerifiedAt": "2026-12-17T09:55:43.419Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -5377,6 +5377,399 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-16T11:09:54.753Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0067",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "misrepresentation"
+      ],
+      "stem": "Before selling her business to a buyer, the seller states that the business has no outstanding liabilities. The statement is false, and the seller had not checked the accounts before making it. The buyer relies on the statement and completes the purchase. The seller cannot show that she had reasonable grounds to believe the statement was true. What is the buyer's best remedy?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The buyer cannot claim damages because the seller made the statement honestly."
+        },
+        {
+          "key": "B",
+          "text": "The buyer may claim rescission only, because damages are not available for a false statement made without intent to deceive."
+        },
+        {
+          "key": "C",
+          "text": "The buyer may claim damages under section 2(1) of the Misrepresentation Act 1967 unless the seller proves she had reasonable grounds to believe, and did believe, the statement was true."
+        },
+        {
+          "key": "D",
+          "text": "The buyer may claim damages only if the buyer proves the seller intended to deceive."
+        },
+        {
+          "key": "E",
+          "text": "The buyer has no remedy because the buyer could have inspected the accounts before completing."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 2(1) of the Misrepresentation Act 1967 provides that where a person has entered into a contract after a misrepresentation has been made to him, and as a result thereof he has suffered loss, damages are recoverable as if the misrepresentation had been made fraudulently, unless the person making it proves that he had reasonable grounds to believe and did believe up to the time the contract was made that the facts represented were true. The burden therefore rests on the representor. Here the statement that the business had no outstanding liabilities was false and induced the purchase, and the seller cannot show reasonable grounds for her belief, having made it without checking. The buyer may therefore claim damages under section 2(1). Option A is wrong because honesty is not a complete defence where reasonable grounds cannot be shown; option B wrongly confines the remedy to rescission; option D wrongly requires proof of deceit, which section 2(1) displaces; and option E is no answer, since a failure to inspect does not by itself bar relief.",
+      "whyWrong": {
+        "A": "Honesty is not a complete defence under s 2(1) where the representor cannot prove reasonable grounds for the belief.",
+        "B": "Damages are available under s 2(1) Misrepresentation Act 1967 without proof of intent to deceive, so rescission is not the only remedy.",
+        "D": "Section 2(1) removes the need to prove deceit; the representor must prove reasonable grounds instead.",
+        "E": "The buyer's failure to inspect the accounts does not by itself defeat the claim, as the buyer relied on the seller's statement."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Misrepresentation Act 1967, s 2(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/2"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — misrepresentation: damages under s 2(1)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T09:55:42.958Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T09:06:49.979Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0068",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "mistake"
+      ],
+      "stem": "A collector agrees to buy a painting from a gallery for 50,000 pounds. Both parties believe the painting is by a celebrated artist and that it is worth far more than the price. After the sale it emerges that the painting is by an unknown imitator and is worth only a fraction of that sum. The buyer seeks to have the contract declared void for common mistake. What is the best advice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The contract is void because both parties shared the same mistaken belief about the painting."
+        },
+        {
+          "key": "B",
+          "text": "The contract is voidable at the buyer's option because the mistake relates to the painting's value."
+        },
+        {
+          "key": "C",
+          "text": "The contract is void because the mistake concerns the quality of the subject matter."
+        },
+        {
+          "key": "D",
+          "text": "The contract is not void because a common mistake as to quality does not avoid a contract unless it makes the subject matter essentially different from what was believed."
+        },
+        {
+          "key": "E",
+          "text": "The contract is unenforceable because the price was based on a false premise."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "A common mistake as to the quality of the subject matter does not render a contract void unless it renders the subject matter essentially different from what the parties believed it to be: Bell v Lever Bros Ltd [1932] AC 161 and Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407. In the Great Peace case the Court of Appeal confirmed that the doctrine is narrow and that a mistake about attributes or value will not avoid the contract. Here both parties were mistaken about the artist and the value of the painting, but the painting itself was the thing they intended to buy; the mistake goes to quality and value, not to identity or existence. The contract therefore stands. Option A is too broad, since shared mistake alone does not void a contract; option B confuses voidness with voidability; option C states the wrong test; and option E wrongly treats the mistake as making the contract unenforceable when the law leaves it binding.",
+      "whyWrong": {
+        "A": "A shared mistake does not by itself avoid a contract; the mistake must render the subject matter essentially different.",
+        "B": "Common mistake renders a contract void, not voidable, and only in narrow circumstances that are not met here.",
+        "C": "A mistake as to quality alone is insufficient; it must make the subject matter essentially different from what was believed.",
+        "E": "The contract is binding; a false premise about value does not make it unenforceable."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Bell v Lever Bros Ltd [1932] AC 161"
+        },
+        {
+          "type": "case",
+          "cite": "Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — mistake: common mistake as to quality",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T09:55:43.288Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T09:06:50.221Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0069",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "privity-and-third-party-rights"
+      ],
+      "stem": "A builder contracts with a homeowner to carry out renovation work for 40,000 pounds. The written contract states that the builder will pay 5,000 pounds to the homeowner's architect for design work. The contract does not say that the architect may enforce it and does not exclude the Contracts (Rights of Third Parties) Act 1999. The builder refuses to pay the architect. Can the architect enforce the payment?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, because the doctrine of privity of contract prevents a third party from enforcing a contract to which he is not a party, and the 1999 Act never applies."
+        },
+        {
+          "key": "B",
+          "text": "Yes, because the contract purports to confer a benefit on the architect and, on a proper construction of the contract, it does not appear that the parties did not intend the term to be enforceable by him: section 1(1)(b) and 1(2) of the Contracts (Rights of Third Parties) Act 1999."
+        },
+        {
+          "key": "C",
+          "text": "Yes, because the architect can sue the builder in negligence for economic loss."
+        },
+        {
+          "key": "D",
+          "text": "No, because the architect gave no consideration for the builder's promise."
+        },
+        {
+          "key": "E",
+          "text": "Yes, but only if the architect is named as a party to the contract."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "The Contracts (Rights of Third Parties) Act 1999 allows a third party to enforce a term of a contract where the contract expressly provides that he may, or where the term purports to confer a benefit on him and, on a proper construction of the contract, it does not appear that the parties did not intend the term to be enforceable by him: section 1(1)(a), (1)(b) and (2). The third party must be expressly identified in the contract by name, as a member of a class or as answering a particular description (section 1(3)); the architect is identified. Here the written contract requires the builder to pay the architect 5,000 pounds, which purports to confer a benefit on him, and nothing in the contract suggests that the parties did not intend him to be able to enforce it. The architect may therefore enforce the promise under section 1(1)(b). Option A ignores the 1999 Act; option C confuses a contractual claim with a tortious one; option D is answered by the Act, which does not require consideration from the third party; and option E wrongly adds a requirement of being named as a party.",
+      "whyWrong": {
+        "A": "The Contracts (Rights of Third Parties) Act 1999 displaces the privity rule in these circumstances, so the architect can enforce.",
+        "C": "The claim is contractual under the 1999 Act, not a negligence claim for economic loss.",
+        "D": "The 1999 Act permits enforcement by a third party who gave no consideration.",
+        "E": "Being named as a party is not required; s 1(1)(b) applies where the term purports to confer a benefit and s 1(2) is not engaged."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Contracts (Rights of Third Parties) Act 1999, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/1999/31/section/1"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — privity and third-party rights",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T09:55:43.322Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T09:06:50.413Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0070",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "remedies-damages"
+      ],
+      "stem": "A food wholesaler contracts in writing to buy a new blast chiller from a refrigeration supplier for £50,000, delivery to be on 1 September. On 20 August the supplier repudiates the contract. At that date, and on 1 September, an equivalent chiller could be bought on the open market for £60,000. The wholesaler does nothing, hoping the supplier will change its mind; by 1 November the market price has risen to £75,000, and the wholesaler then buys an equivalent machine for £75,000. It claims £25,000 from the supplier. What is the maximum sum recoverable as damages?",
+      "options": [
+        {
+          "key": "A",
+          "text": "£25,000"
+        },
+        {
+          "key": "B",
+          "text": "£10,000"
+        },
+        {
+          "key": "C",
+          "text": "£15,000"
+        },
+        {
+          "key": "D",
+          "text": "£0"
+        },
+        {
+          "key": "E",
+          "text": "£60,000"
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Where a seller wrongfully refuses to deliver goods, the buyer's damages are governed by section 51 of the Sale of Goods Act 1979. Section 51(2) measures the estimated loss directly and naturally resulting from the breach, and section 51(3) provides that where there is an available market the prima facie measure is the difference between the contract price and the market or current price at the time the goods ought to have been delivered. Here delivery was due on 1 September, when the market price was £60,000, so the prima facie measure is £10,000. The buyer was also under a duty to mitigate its loss: in British Westinghouse Electric Co Ltd v Underground Electric Railways Co of London Ltd [1912] AC 673 a claimant cannot recover loss which reasonable steps would have avoided. By waiting until November the wholesaler allowed an additional £15,000 of loss to accrue which it could have avoided by buying a replacement on 1 September. The wholesaler claims £25,000 (£75,000 - £50,000 = £25,000), but the recoverable measure is £60,000 - £50,000 = £10,000, because the £15,000 rise from £60,000 to £75,000 was avoidable; damages are not £0. Options A, C, D and E are wrong: A uses the eventual purchase price and ignores mitigation, C claims the avoidable rise between September and November, D wrongly denies any substantial loss, and E would put the buyer in a new chiller without paying the contract price.",
+      "whyWrong": {
+        "A": "This measures the loss by reference to the November purchase price of £75,000, but it ignores the statutory date of assessment and the buyer's failure to mitigate the avoidable rise after 1 September.",
+        "C": "The £15,000 increase between the September market price of £60,000 and the November price of £75,000 was avoidable by buying a substitute in September and is not recoverable.",
+        "D": "A breach of the seller's obligation to deliver sound goods in a market where replacement cost £10,000 more than the contract price causes substantial loss; damages are not nil.",
+        "E": "The buyer cannot recover the whole £60,000 cost of a replacement machine, because it must account for the £50,000 contract price it has not paid; damages compensate for the difference."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sale of Goods Act 1979, s 51",
+          "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/51"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — remedies: damages",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T09:55:43.356Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T09:06:50.614Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0071",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "remedies-equitable-and-restituion"
+      ],
+      "stem": "A theatre company engages a soprano, Elena, under a written contract to perform the lead role in a new opera for a ten-week season. Elena expressly promises that she will not perform for any other opera company during the season. She has a substantial separate career giving concerts and recording, which the contract does not restrict. Shortly before rehearsals she accepts a more lucrative engagement with a rival opera house for the same ten weeks and tells the theatre she will not perform for it. The theatre wants to stop her performing for the rival. Which statement best describes the remedy the court is likely to grant?",
+      "options": [
+        {
+          "key": "A",
+          "text": "An injunction restraining Elena from performing for the rival, because the negative covenant can be enforced without compelling her to perform for the theatre."
+        },
+        {
+          "key": "B",
+          "text": "Specific performance requiring Elena to perform the lead role for the ten-week season."
+        },
+        {
+          "key": "C",
+          "text": "No injunction, because contracts of personal service are never enforceable by injunction."
+        },
+        {
+          "key": "D",
+          "text": "Damages only, because an injunction would necessarily compel Elena to perform for the theatre."
+        },
+        {
+          "key": "E",
+          "text": "A mandatory injunction ordering Elena to attend rehearsals and perform the lead role."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Equity will not grant specific performance of a contract for personal services, because the court cannot supervise performance and an order to perform would be an order for personal service. However, where the contract contains a negative covenant, the court may grant an injunction to restrain its breach if it is just and equitable to do so and the injunction does not amount indirectly to specific performance: Lumley v Wagner (1852) 1 De GM & G 604; Warner Bros Pictures Inc v Nelson [1937] 1 Ch 630. The jurisdiction is exercised under section 37 of the Senior Courts Act 1981. Here Elena's express promise not to perform for another opera company during the season is a negative covenant capable of being enforced without ordering her to sing for the theatre. Because she retains a separate career in concerts and recording, an injunction restraining the rival engagement would not leave her with no means of earning a living or compel her to perform for the theatre. Options B, C, D and E are wrong: B and E would require personal performance and court supervision, C wrongly treats the negative covenant as unenforceable, and D wrongly assumes the injunction would compel performance.",
+      "whyWrong": {
+        "B": "Specific performance of a contract for personal services is refused because the court cannot supervise performance and it would amount to an order for personal service.",
+        "C": "Although specific performance of personal services is refused, the court can enforce a negative covenant by injunction if just and equitable and not indirectly compelling performance.",
+        "D": "Damages are not the only remedy; on these facts an injunction against the rival engagement would not compel Elena to perform for the theatre because she has other work.",
+        "E": "A mandatory injunction requiring Elena to rehearse and perform would in substance be specific performance of a personal service contract and would not be granted."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Senior Courts Act 1981, s 37",
+          "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/37"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — remedies: equitable and restitution",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T09:55:43.388Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T09:06:50.845Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-contract-0072",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "terms-conditions-and-warranties"
+      ],
+      "stem": "A hotel contracts in writing with a commercial laundry to wash, press and return its bed linen and towels each week for two years. The contract states that linens will be returned 'folded and wrapped in protective covers'. After six months the laundry begins returning the linens clean and undamaged but unfolded and without covers. This causes the hotel some minor extra handling cost and a few customer complaints, but the service continues to be usable and the hotel loses no bookings. The hotel wants to terminate the contract immediately. Which statement best describes its right to terminate?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The term is a condition, so the hotel may terminate for any breach of it."
+        },
+        {
+          "key": "B",
+          "text": "The term is a warranty, so the hotel may terminate only if the breach is substantial."
+        },
+        {
+          "key": "C",
+          "text": "The term is an innominate term, and the hotel may terminate only if the breach deprives it of substantially the whole benefit of the contract; here it does not, so damages are the only remedy."
+        },
+        {
+          "key": "D",
+          "text": "The term is an innominate term, and the hotel may terminate because every breach of an innominate term is repudiatory."
+        },
+        {
+          "key": "E",
+          "text": "The term is a condition precedent, so the hotel may terminate only if it first gives written notice of the breach."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "A term that is neither expressly classified as a condition nor as a warranty is an innominate term. Whether breach of such a term entitles the innocent party to terminate depends on the gravity of the breach: the question is whether the breach deprives the innocent party of substantially the whole benefit which it was intended that it should obtain from the contract, as explained in Hongkong Fir Shipping Co Ltd v Kawasaki Kisen Kaisha Ltd [1962] 2 QB 26 and applied in Ampurius Nu Homes Holdings Ltd v Telford Homes (Creekside) Ltd [2013] EWCA Civ 577. The words 'folded and wrapped in protective covers' do not go to the root of the two-year laundry contract; the essential benefit is clean, undamaged linen returned on time. The failure to fold and wrap causes minor extra cost and complaints but leaves the hotel with that benefit, so the breach is not repudiatory and the hotel cannot terminate; it may claim damages. Options A, B, D and E are wrong: A treats the term as a condition without support, B misclassifies it as a warranty, D wrongly treats every breach of an innominate term as repudiatory, and E invents a notice requirement for a condition precedent.",
+      "whyWrong": {
+        "A": "The express words do not make folding and wrapping a condition, and a term is not a condition merely because it is written into the contract.",
+        "B": "A warranty is a term whose breach sounds in damages only; classifying this term as a warranty would be wrong because it is not merely collateral and the analysis is whether the breach is repudiatory.",
+        "D": "An innominate term is precisely one where breach does not automatically entitle termination; termination depends on whether the breach substantially deprives the innocent party of the contract's benefit.",
+        "E": "A condition precedent governs whether a contract comes into existence or an obligation arises; it is not the correct analysis of a continuing service term and no notice requirement is stated in the contract."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Ampurius Nu Homes Holdings Ltd v Telford Homes (Creekside) Ltd [2013] EWCA Civ 577",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2013/577"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — terms: conditions and warranties",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T09:55:43.419Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-604",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T09:06:51.003Z",
         "disputesResolved": 0
       }
     },
