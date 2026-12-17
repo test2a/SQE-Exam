@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0036",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-204",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified CPR 31.6: standard disclosure requires (a) documents on which party relies; (b)(i) adversely affecting own case, (ii) adversely affecting another's case, (iii) supporting another's case; (c) documents required by practice direction. Answer C correctly lists all four categories. A too narrow (only supporting own case); B too wide (all documents); D requires specific order; E confuses privilege (governs production) with scope of duty. All six gates pass. Checked CPR Part 31 on justice.gov.uk.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part31"
+  ],
+  "checkedAt": "2026-12-17T10:43:08.619Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0034",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-204",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified Attachment of Earnings Act 1971 s 1(2)(b): county court may make attachment of earnings order to secure payment of a judgment debt. This is the correct enforcement method for regular deductions from an employed debtor's wages. Answer C correctly identifies this. A charging order secures against land, not wages; B third-party debt order attaches bank balance/debt owed to debtor; D warrant of control seizes goods; E statutory demand is bankruptcy precursor. All six gates pass. Checked legislation.gov.uk for s 1.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1971/32/section/1"
+  ],
+  "checkedAt": "2026-12-17T10:42:38.285Z"
+}

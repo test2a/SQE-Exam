@@ -1,7 +1,7 @@
 {
-  "bankVersion": "5326a03d7187",
-  "generatedAt": "2026-12-17T10:36:17.249Z",
-  "lastVerifiedAt": "2026-12-17T10:36:17.249Z",
+  "bankVersion": "ddf115906b34",
+  "generatedAt": "2026-12-17T10:51:15.953Z",
+  "lastVerifiedAt": "2026-12-17T10:51:15.953Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -6196,6 +6196,71 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-contract-0073",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "contract",
+      "topics": [
+        "terms-express-and-implied"
+      ],
+      "stem": "A barge operator contracts with a wharf owner to discharge a cargo of gravel at the wharf. Both parties know that at low tide the barge will settle on the river bed alongside the wharf. The written contract is silent about the condition of the berth. The wharf owner makes no check, and a submerged steel pile, which a reasonable inspection would have revealed, holed the barge during discharge. The barge operator claims that the wharf owner was in breach of an implied term to take reasonable care to ascertain that the berth was safe. Which statement best describes the law?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No term can be implied because the written contract is complete and silent on the condition of the berth."
+        },
+        {
+          "key": "B",
+          "text": "A term is implied in law that every wharf owner warrants the absolute safety of the berth."
+        },
+        {
+          "key": "C",
+          "text": "A term is implied that the wharf owner will indemnify the barge owner against all damage, because that is an obvious incident of the contract."
+        },
+        {
+          "key": "D",
+          "text": "A term is implied by statute that the berth is of satisfactory quality."
+        },
+        {
+          "key": "E",
+          "text": "A term is implied in fact that the wharf owner will take reasonable care to ascertain that the berth is safe, because the implication is necessary to give the contract business efficacy."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Terms may be implied in fact to give effect to the parties' presumed intention, but a term is implied only where it is necessary to give the contract business efficacy or is so obvious that it goes without saying; the court does not imply a term merely because it is reasonable: Marks and Spencer plc v BNP Paribas Securities Services Trust Co (Jersey) Ltd [2015] UKSC 72. The classic illustration is The Moorcock (1889) 14 PD 64, where a wharf owner who knew a vessel would ground at low tide was held subject to an implied term to take reasonable care to ascertain that the berth was safe. The implication was necessary because neither party could use the wharf safely for its intended purpose without it, and it was not an absolute warranty of safety. Here the same reasoning applies: both parties knew the barge would settle on the river bed, the contract said nothing about the berth, and an inspection would have revealed the pile. A term of reasonable care is therefore implied, and the wharf owner is in breach. Options A, B, C and D are wrong: A wrongly treats a written contract as incapable of supplementation, B imposes an absolute warranty, C implies an unjustified indemnity, and D applies a statutory quality term to a berth.",
+      "whyWrong": {
+        "A": "A written contract is not automatically exhaustive; a term may be implied in fact where necessary to give business efficacy, as in The Moorcock.",
+        "B": "The implied term in The Moorcock was to take reasonable care to ascertain that the berth was safe, not an absolute warranty that the berth was safe in all circumstances.",
+        "C": "An indemnity covering all damage is not necessary to give the contract business efficacy and would shift the whole risk to the wharf owner beyond the parties' presumed intention.",
+        "D": "The statutory implied terms as to satisfactory quality apply to goods supplied under a sale or supply contract; a berth is land or a facility and no such statutory term applies."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Marks and Spencer plc v BNP Paribas Securities Services Trust Co (Jersey) Ltd [2015] UKSC 72",
+          "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/72"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Contract — terms: express and implied",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:51:15.849Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-204",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:42:20.876Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-dispute-resolution-0001",
       "revision": 1,
       "flk": "FLK1",
@@ -7854,6 +7919,330 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-16T11:25:49.936Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0033",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "commencing-proceedings"
+      ],
+      "stem": "A claimant wishes to begin proceedings to recover a debt of 8,000 pounds. What is the correct way to commence the claim?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Issue a claim form; particulars of claim must be served within 14 days after service of the claim form."
+        },
+        {
+          "key": "B",
+          "text": "Issue a writ of summons and serve a statement of case within 28 days."
+        },
+        {
+          "key": "C",
+          "text": "Send a letter before claim; that itself commences proceedings."
+        },
+        {
+          "key": "D",
+          "text": "File particulars of claim only; a claim form is unnecessary for debts."
+        },
+        {
+          "key": "E",
+          "text": "Issue a claim form; there is no requirement to serve particulars of claim."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Under CPR Part 7, proceedings are started when the court issues a claim form at the request of the claimant, and the claim form must contain or be accompanied by particulars of claim or the particulars must follow. CPR 7.4 requires particulars of claim to be served within 14 days after service of the claim form, and in any event within four months of the date of issue of the claim form. Here the claimant wishes to recover an 8,000 pound debt, so the correct course is to issue a claim form and serve particulars of claim within 14 days after service of the claim form. Option B is wrong because the writ of summons has been abolished and there is no 28-day period of that kind; option C is wrong because a letter before claim is a pre-action step and does not commence proceedings; option D is wrong because a claim form is required; and option E is wrong because particulars of claim must be served.",
+      "whyWrong": {
+        "B": "The writ of summons has been abolished; proceedings are started by a claim form, and particulars follow within 14 days of service of the claim form.",
+        "C": "A letter before claim is a pre-action step; it does not commence proceedings.",
+        "D": "A claim form is required to commence proceedings; particulars of claim alone are insufficient.",
+        "E": "Particulars of claim must be served; they cannot be omitted."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "Civil Procedure Rules 1998, r 7.2 and r 7.4",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute Resolution — commencing proceedings: claim form and particulars",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:51:15.870Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-204",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:42:31.030Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0034",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "costs-and-enforcement"
+      ],
+      "stem": "A claimant has obtained a county court judgment for 6,000 pounds against an individual who is employed and refuses to pay. The claimant wants a regular deduction from the defendant's wages. Which enforcement method is most appropriate?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A charging order over the defendant's home."
+        },
+        {
+          "key": "B",
+          "text": "A third-party debt order against the defendant's bank."
+        },
+        {
+          "key": "C",
+          "text": "An attachment of earnings order, under which the court orders the employer to deduct regular amounts from the defendant's earnings."
+        },
+        {
+          "key": "D",
+          "text": "A warrant of control to seize the defendant's goods."
+        },
+        {
+          "key": "E",
+          "text": "A statutory demand leading to bankruptcy."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Where a judgment debtor is employed and the creditor wants regular payments from the debtor's wages, the appropriate enforcement method is an attachment of earnings order under the Attachment of Earnings Act 1971. The court orders the debtor's employer to deduct specified amounts from the debtor's earnings and pay them to the court. Here the defendant is employed and refuses to pay a 6,000 pound judgment, and the claimant wants a regular deduction from wages, which is precisely what an attachment of earnings order achieves. Option A is wrong because a charging order charges the debtor's land and does not produce regular payments from wages; option B is wrong because a third-party debt order attaches a debt owed to the debtor, such as a bank balance, not future wages; option D is wrong because a warrant of control seizes goods and does not deduct from wages; and option E is wrong because a statutory demand is a step towards bankruptcy, not a means of regular wage deduction.",
+      "whyWrong": {
+        "A": "A charging order secures the judgment against the debtor's land; it does not deduct regular amounts from wages.",
+        "B": "A third-party debt order attaches a debt owed to the debtor (such as a bank account), not the debtor's future earnings.",
+        "D": "A warrant of control authorises seizure of goods; it does not order deductions from earnings.",
+        "E": "A statutory demand is a precursor to bankruptcy, not a method of obtaining regular deductions from wages."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Attachment of Earnings Act 1971, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/1971/32/section/1"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute Resolution — enforcement: attachment of earnings",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:51:15.892Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-204",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:42:38.285Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0035",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "defending-and-default-judgment"
+      ],
+      "stem": "A defendant is served with a claim form and particulars of claim. He files an acknowledgment of service indicating that he intends to defend the claim. Within what period after service of the particulars of claim must he file his defence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Within 14 days after service of the particulars of claim."
+        },
+        {
+          "key": "B",
+          "text": "Within 28 days after service of the particulars of claim."
+        },
+        {
+          "key": "C",
+          "text": "Within 7 days after service of the particulars of claim."
+        },
+        {
+          "key": "D",
+          "text": "There is no fixed period; the defendant may file a defence at any time before judgment."
+        },
+        {
+          "key": "E",
+          "text": "Within 3 months after service of the claim form."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Under CPR 15.4(1)(b), where the defendant files an acknowledgment of service, the defence must be filed within 28 days after service of the particulars of claim. If no acknowledgment of service is filed, the defence must be filed within 14 days after service of the particulars of claim. Filing an acknowledgment of service therefore extends the time for filing the defence from 14 days to 28 days. Here the defendant has filed an acknowledgment of service, so the defence must be filed within 28 days after service of the particulars of claim. Option A states the period that applies when no acknowledgment of service is filed; option C has no basis in the rules; option D is wrong because there is a fixed period and a defence filed late may lead to judgment in default; and option E confuses the four-month period for serving the claim form with the period for filing the defence.",
+      "whyWrong": {
+        "A": "Fourteen days is the period when no acknowledgment of service is filed; filing one extends the time to 28 days.",
+        "C": "There is no seven-day period for filing a defence under CPR 15.",
+        "D": "The period is fixed; a late defence may result in judgment in default.",
+        "E": "Three months is not the period; the four-month period relates to service of the claim form, not filing a defence."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "Civil Procedure Rules 1998, r 15.4",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part15"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute Resolution — defending claims: time for filing a defence",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:51:15.914Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-204",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:42:48.499Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0036",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "disclosure-and-evidence"
+      ],
+      "stem": "In a claim allocated to the fast track, what is the scope of a party's duty of standard disclosure under CPR Part 31?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only the documents that support the party's own case."
+        },
+        {
+          "key": "B",
+          "text": "All documents in the party's possession, regardless of relevance."
+        },
+        {
+          "key": "C",
+          "text": "Documents on which the party relies, documents that adversely affect his own case, documents that adversely affect another party's case, and documents that support another party's case."
+        },
+        {
+          "key": "D",
+          "text": "Only the documents that the court specifically orders to be disclosed."
+        },
+        {
+          "key": "E",
+          "text": "Only documents that are not privileged."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "CPR 31.6 defines standard disclosure as requiring a party to disclose the documents on which he relies; the documents that adversely affect his own case; the documents that adversely affect another party's case; and the documents that support another party's case, together with any documents he is required to disclose by a relevant practice direction. The duty is therefore wider than the party's own supporting documents and includes material that undermines his case. Here the scope of standard disclosure is the four categories in CPR 31.6. Option A is too narrow because a party must also disclose documents that harm his own case and those that help the other side; option B is too wide because standard disclosure is limited to relevant categories, not every document; option D wrongly restricts disclosure to specific orders; and option E is wrong because privilege governs whether a document must be produced, not the scope of the duty of disclosure itself.",
+      "whyWrong": {
+        "A": "A party must also disclose documents that adversely affect his own case and those that support another party's case.",
+        "B": "Standard disclosure is limited to the relevant categories in CPR 31.6, not every document in the party's possession.",
+        "D": "Standard disclosure does not depend on a specific order; the duty is defined by CPR 31.6.",
+        "E": "Privilege governs production; the scope of the duty of standard disclosure is set by CPR 31.6."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "Civil Procedure Rules 1998, r 31.6",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part31"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute Resolution — disclosure: standard disclosure",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:51:15.934Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-204",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:43:08.619Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-dispute-resolution-0037",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "dispute-resolution",
+      "topics": [
+        "interim-applications"
+      ],
+      "stem": "A claimant seeks an interim injunction to restrain a defendant from disposing of assets pending trial. What is the test the court will apply?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Whether the claimant will probably succeed at trial and whether the defendant can pay damages."
+        },
+        {
+          "key": "B",
+          "text": "Whether there is a serious question to be tried, whether damages would be an adequate remedy for either party, and where the balance of convenience lies."
+        },
+        {
+          "key": "C",
+          "text": "Whether the claimant can prove his case beyond reasonable doubt."
+        },
+        {
+          "key": "D",
+          "text": "Whether the defendant consents to the injunction."
+        },
+        {
+          "key": "E",
+          "text": "Whether the claim is worth more than 25,000 pounds."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "The court applies the test in American Cyanamid Co v Ethicon Ltd [1975] AC 396: whether there is a serious question to be tried; whether damages would be an adequate remedy for either party if the claimant succeeds or the defendant succeeds; and, if damages would not be adequate, where the balance of convenience lies. The court does not conduct a mini-trial or require the claimant to show a probable success. Here the claimant seeks an interim injunction to restrain the disposal of assets, so the court will apply the American Cyanamid test. Option A wrongly raises the threshold to probable success; option C applies the criminal standard of proof, which is irrelevant; option D is wrong because the defendant's consent is not the test; and option E is wrong because the value of the claim, even if more than 25,000 pounds, does not determine whether an injunction should be granted.",
+      "whyWrong": {
+        "A": "The court requires a serious question to be tried, not a probability of success, and considers the adequacy of damages and the balance of convenience.",
+        "C": "The criminal standard of proof has no application to an application for an interim injunction.",
+        "D": "The defendant's consent is not the test; the court applies the American Cyanamid principles.",
+        "E": "The value of the claim is not the test for granting an interim injunction."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "American Cyanamid Co v Ethicon Ltd [1975] AC 396"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Dispute Resolution — interim applications: interim injunctions",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-17T10:51:15.953Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:openrouter/nemotron-3-ultra:verifier-204",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-17T10:43:15.784Z",
         "disputesResolved": 0
       }
     },

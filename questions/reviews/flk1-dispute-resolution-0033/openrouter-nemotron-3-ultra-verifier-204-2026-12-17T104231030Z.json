@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0033",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-204",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified CPR 7.2 and 7.4: proceedings commenced by court issuing claim form; particulars of claim must be served within 14 days after service of claim form (or contained in/served with claim form). Answer A correctly states this. B wrongly references abolished writ of summons and 28-day period; C confuses pre-action letter before claim with commencement; D omits required claim form; E wrongly says particulars need not be served. All six gates pass. Checked CPR Part 7 on justice.gov.uk.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+  ],
+  "checkedAt": "2026-12-17T10:42:31.030Z"
+}

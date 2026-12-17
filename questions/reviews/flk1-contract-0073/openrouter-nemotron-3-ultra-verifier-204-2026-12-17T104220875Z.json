@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0073",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-204",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified The Moorcock (1889) 14 PD 64 scenario: both parties know barge grounds at low tide, contract silent on berth condition, submerged pile discoverable by reasonable inspection. Implied term in fact for reasonable care to ascertain safety is necessary for business efficacy, per Marks and Spencer v BNP Paribas [2015] UKSC 72. Answer E correctly states this. A wrongly treats written contract as exhaustive; B imposes absolute warranty; C implies unjustified indemnity; D misapplies statutory satisfactory-quality term (goods only). All six gates pass. Checked CPR and case law authorities.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2015/72"
+  ],
+  "checkedAt": "2026-12-17T10:42:20.876Z"
+}

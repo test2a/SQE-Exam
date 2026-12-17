@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0035",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-204",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified CPR 15.4(1)(b): where defendant files acknowledgment of service, defence must be filed within 28 days after service of particulars of claim. Without acknowledgment, 14 days applies per 15.4(1)(a). Answer B correctly states 28 days. A states 14-day period (no acknowledgment filed); C invents 7-day period; D wrongly says no fixed period; E confuses with 4-month claim form service period. All six gates pass. Checked CPR Part 15 on justice.gov.uk.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part15"
+  ],
+  "checkedAt": "2026-12-17T10:42:48.499Z"
+}

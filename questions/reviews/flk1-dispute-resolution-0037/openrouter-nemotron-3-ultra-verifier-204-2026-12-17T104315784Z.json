@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0037",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-204",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified American Cyanamid Co v Ethicon Ltd [1975] AC 396 test for interim injunctions: (1) serious question to be tried; (2) adequacy of damages for either party; (3) balance of convenience. Answer B correctly states this three-stage test. A raises threshold to probable success; C applies criminal standard; D makes defendant consent the test; E makes claim value determinative. All six gates pass. Case law authority confirmed.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ukhl/1975/1"
+  ],
+  "checkedAt": "2026-12-17T10:43:15.784Z"
+}
