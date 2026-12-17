@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0060",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-602",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Commercial Agents (Council Directive) Regulations 1993 regs 7, 8 and 17(9): reg 8(b) entitles the agent to commission on a transaction concluded after termination where the third-party order reached the agent before termination and the reg 7 conditions are met; reg 17(9)'s one-year notification requirement applies only to indemnity or compensation, not reg 8 commission. C is correct; closest distractor A wrongly extends reg 17(9) to commission, and E invents a 30-day limit.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/1993/3053/regulation/8",
+    "https://www.legislation.gov.uk/uksi/1993/3053/regulation/17"
+  ],
+  "checkedAt": "2026-12-17T10:59:13.786Z"
+}

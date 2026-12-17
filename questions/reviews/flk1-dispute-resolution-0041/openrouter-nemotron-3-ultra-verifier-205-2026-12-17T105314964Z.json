@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0041",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-205",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified CPR 36.17(4): where claimant's Part 36 offer not accepted and claimant obtains judgment at least as advantageous, court must (unless unjust) order defendant to pay: costs on indemnity basis from end of relevant period; interest on those costs; interest on damages up to 10% above base rate; additional amount (up to 75k). Option B correctly summarises. Option A (standard basis only) wrong - indemnity basis applies; C (claimant pays) wrong - claimant beat offer; D (each bears own) wrong - costs consequences triggered; E (standard basis no interest/additional) wrong - all three available. Closest distractor A fails on basis of assessment. Law current at lawAsOf 2026-12-14 per justice.gov.uk CPR. Spec in scope: FLK1 Part 36.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+  ],
+  "checkedAt": "2026-12-17T10:53:14.965Z"
+}

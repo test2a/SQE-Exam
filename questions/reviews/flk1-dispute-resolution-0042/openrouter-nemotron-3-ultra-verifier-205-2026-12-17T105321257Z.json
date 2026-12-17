@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0042",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-205",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified CPR 24.3: court may give summary judgment if (a) party has no real prospect of succeeding on claim/defence/issue AND (b) no other compelling reason for trial. Option B correctly states the two-limbed test. Option A (claimant likely to succeed) wrong - test is no real prospect for respondent; C (value >25k) irrelevant; D (no defence filed) is default judgment not summary judgment; E (beyond reasonable doubt) criminal standard. Closest distractor A fails because it misstates the test direction. Law current at lawAsOf 2026-12-14 per justice.gov.uk CPR. Spec in scope: FLK1 summary judgment.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part24"
+  ],
+  "checkedAt": "2026-12-17T10:53:21.258Z"
+}

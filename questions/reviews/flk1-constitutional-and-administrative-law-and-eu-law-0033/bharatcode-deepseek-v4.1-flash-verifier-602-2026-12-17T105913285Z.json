@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0033",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-602",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Government of Wales Act 2006 s 108A (as substituted by the Wales Act 2017) and Sch 7A: the reserved-powers model makes an Act of the Senedd outside competence so far as it relates to a reserved matter or breaches other limits such as Convention rights. Education and school meals are not reserved, so D is correct; closest distractor B misunderstands reservation, and A states the superseded conferred-powers model.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/32/section/108A",
+    "https://www.legislation.gov.uk/ukpga/2006/32/schedule/7A"
+  ],
+  "checkedAt": "2026-12-17T10:59:13.285Z"
+}

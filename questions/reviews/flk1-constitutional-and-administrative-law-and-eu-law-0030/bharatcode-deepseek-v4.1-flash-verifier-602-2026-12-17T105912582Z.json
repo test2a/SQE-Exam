@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0030",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-602",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Retained EU Law (Revocation and Reform) Act 2023 s 4 (in force 1 January 2024): it inserts s 5(A4) into the European Union (Withdrawal) Act 2018 providing that no general principle of EU law is part of domestic law after the end of 2023, and removes the former savings. B is correct; closest distractor C fails because there is no transitional saving preserving the general principles for claims commenced before 2024, while A and D assert the opposite of the amendment. Equivalent domestic public law principles remain available.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2023/28/section/4"
+  ],
+  "checkedAt": "2026-12-17T10:59:12.582Z"
+}

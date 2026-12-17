@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0039",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-205",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified Limitation Act 1980 s 11(4): personal injury claims 3 years from accrual or date of knowledge (if later). s 11(1A) excludes Protection from Harassment Act 1997 claims but general PI remains 3 years. Option B correctly states the rule. Option A (6 years) applies to non-PI tort/contract; C (12 years) no such period; D (2 years) wrong; E (no limit) wrong - s 33 gives court discretion to extend but period exists. Closest distractor A fails because it applies the general tort period not the special PI period. Law current at lawAsOf 2026-12-14 per legislation.gov.uk. Spec in scope: FLK1 limitation.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1980/58/section/11"
+  ],
+  "checkedAt": "2026-12-17T10:52:47.764Z"
+}

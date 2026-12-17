@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0038",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-205",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified SRA Code of Conduct para 6.2: solicitor must not act where significant risk of conflict unless substantially common interest or competing for same objective exceptions apply and conditions met (informed consent in writing, safeguards, reasonable to act). Co-defendants with diverging defences not competing for same objective; written consent alone insufficient. Closest distractor A fails because consent alone does not cure conflict outside exceptions. Law current at lawAsOf 2026-12-14 per SRA Code made 16 Dec 2024. Spec in scope: FLK1 litigation ethics.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-17T10:52:31.391Z"
+}

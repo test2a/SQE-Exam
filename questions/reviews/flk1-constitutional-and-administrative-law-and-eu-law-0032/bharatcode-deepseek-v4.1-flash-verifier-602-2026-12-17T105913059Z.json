@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0032",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-602",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Parliament Act 1911 s 2 and Parliament Act 1949 s 1: a public Bill passed by the Commons in two successive sessions, sent up at least one month before the end of each session and rejected by the Lords in both may be presented for Royal Assent once one year has elapsed between second reading in the first session and passing in the second. All conditions are met on the facts, so B is correct; closest distractor C confuses the separate Money Bill route in s 1, and A ignores the statutory exception to Lords consent.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1911/13/section/2",
+    "https://www.legislation.gov.uk/ukpga/Geo6/12-13-14/103/section/1"
+  ],
+  "checkedAt": "2026-12-17T10:59:13.059Z"
+}

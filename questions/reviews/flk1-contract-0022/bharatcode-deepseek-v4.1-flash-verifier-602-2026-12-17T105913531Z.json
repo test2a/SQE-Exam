@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-contract-0022",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-602",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Foakes v Beer (1884) 9 App Cas 605 and Central London Property Trust Ltd v High Trees House Ltd [1947] KB 130: part payment is not good consideration, but a clear promise intended to be relied on and acted on raises promissory estoppel as a defence, barring the developer from claiming the balance (80,000 - 50,000 = 30,000). A is correct; closest distractor D wrongly requires proof of actual loss when reliance suffices, and B ignores the estoppel.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1884/1.html",
+    "https://www.bailii.org/ew/cases/EWHC/KB/1947/1.html"
+  ],
+  "checkedAt": "2026-12-17T10:59:13.531Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0043",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-205",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified HGCRA 1996 s 108(3): contract must provide in writing that adjudicator's decision is binding until dispute finally determined by legal proceedings, arbitration, or agreement. Parties may agree to accept decision as finally determining. Decision is immediately enforceable but temporarily binding. Option D correctly states: developer must comply now, decision binding until final determination, but may challenge later in court/arbitration. Option A wrong - no court confirmation needed for binding effect; B wrong - not final, only until final determination; C wrong - binding by default, separate agreement needed only to make it final; E wrong - no court proceedings needed before enforcement. Closest distractor A fails on immediate binding effect. Law current at lawAsOf 2026-12-14 per legislation.gov.uk. Spec in scope: FLK1 ADR/mediation (construction adjudication).",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1996/53/section/108"
+  ],
+  "checkedAt": "2026-12-17T10:53:29.041Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-constitutional-and-administrative-law-and-eu-law-0031",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-602",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Constitutional Reform Act 2005 s 1 and the rule-of-law principle in Entick v Carrington (1765) 19 St Tr 1030: entry and seizure without positive legal authority are trespass, and a general ministerial licence is not a source of power. E is correct; closest distractor A fails because no prerogative power to enter homes and seize property is established, and B inverts the rule of law since the absence of a statutory prohibition is not authority.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/1"
+  ],
+  "checkedAt": "2026-12-17T10:59:12.819Z"
+}

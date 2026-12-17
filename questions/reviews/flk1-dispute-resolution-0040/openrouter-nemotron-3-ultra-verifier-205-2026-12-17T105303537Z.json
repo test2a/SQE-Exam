@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-dispute-resolution-0040",
+  "revision": 1,
+  "reviewer": "agent:openrouter/nemotron-3-ultra:verifier-205",
+  "model": "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified CPR 7.5(1): claim form served within jurisdiction must be served within 4 months after date of issue. 7.5(2): 6 months for out of jurisdiction. Option B correctly states 4 months for service within England and Wales. Option A (14 days) no such period; C (6 months) applies only out of jurisdiction; D (28 days) no such period; E (no limit) wrong - fixed time limit with strike-out risk. Closest distractor C fails because it conflates the out-of-jurisdiction period. Law current at lawAsOf 2026-12-14 per justice.gov.uk CPR. Spec in scope: FLK1 service.",
+  "citations": [
+    "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07"
+  ],
+  "checkedAt": "2026-12-17T10:53:03.538Z"
+}
