@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-contract-0114",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "contract",
   "topics": [
@@ -15,11 +15,11 @@
     },
     {
       "key": "B",
-      "text": "Yes, because the contract can always be varied by the original parties before the third party relies on it."
+      "text": "Yes, because the lender has neither communicated assent to the term nor relied on it, and the contract does not provide otherwise, so section 2(1) of the Contracts (Rights of Third Parties) Act 1999 does not prevent variation without the lender's consent."
     },
     {
       "key": "C",
-      "text": "No, because section 2(1) of the Contracts (Rights of Third Parties) Act 1999 prevents the parties from varying or rescinding the contract in a way that extinguishes or alters the third party's right without the third party's consent, unless the contract provides otherwise or the third party has not relied and the parties have notified the third party."
+      "text": "No, because section 2(1) of the Contracts (Rights of Third Parties) Act 1999 always prevents the parties from varying or rescinding the contract in a way that extinguishes or alters the third party's right without the third party's consent."
     },
     {
       "key": "D",
@@ -30,11 +30,11 @@
       "text": "Yes, because the lender must have given consideration for the right to be enforceable."
     }
   ],
-  "answer": "C",
-  "reasoning": "Section 1 of the Contracts (Rights of Third Parties) Act 1999 allows a third party to enforce a term of a contract where the contract expressly provides that they may do so, or where the term purports to confer a benefit on them. Section 2 protects the third party's right against variation or rescission by the original parties. Under section 2(1), the parties cannot vary or rescind the contract in a way that extinguishes or alters the third party's right without the third party's consent, unless the contract contains a provision allowing variation without consent, or the third party has not relied on the right and the parties have given notice to the third party. Here the contract expressly confers a right on the named lender, so the lender is a third-party beneficiary, and the developer and builder cannot simply vary the contract to remove that right without complying with section 2. Option A is wrong because the Act gives the lender enforceable rights; option B is wrong because section 2 restricts variation once the right is conferred; option D is wrong because variation is possible with the third party's consent; and option E is wrong because consideration is not required for a third-party right under the Act.",
+  "answer": "B",
+  "reasoning": "Section 1 of the Contracts (Rights of Third Parties) Act 1999 allows a third party to enforce a term of a contract where the contract expressly provides that they may do so, or where the term purports to confer a benefit on them. Section 2 protects the third party's right against variation or rescission by the original parties. Under section 2(1), the parties may not by agreement rescind the contract or vary it in a way that extinguishes or alters the third party's entitlement without the third party's consent if (a) the third party has communicated assent to the term to the promisor, (b) the promisor is aware that the third party has relied on the term, or (c) the promisor can reasonably be expected to have foreseen that the third party would rely on the term and the third party has in fact relied on it. Section 2(3) also allows the contract to provide expressly that the parties may rescind or vary without the third party's consent. Here the contract expressly confers a right on the named lender, but the lender has not communicated assent to the term and has not yet relied on it, and nothing shows the promisor is aware of or could reasonably expect reliance. The developer and builder may therefore vary the contract to remove the lender's right without the lender's consent. Option A is wrong because the Act gives the lender enforceable rights; option C is wrong because section 2(1) restricts variation only in the stated circumstances and does not prevent variation where none applies; option D is wrong because variation is possible with the third party's consent; and option E is wrong because consideration is not required for a third-party right under the Act.",
   "whyWrong": {
     "A": "The Act allows a third party to enforce an express term, so the lender does have rights.",
-    "B": "Section 2 restricts the original parties' ability to vary the contract once the third-party right is conferred.",
+    "C": "Section 2(1) does not impose an absolute bar; it restricts variation only where the third party has communicated assent, the promisor is aware of or could reasonably foresee reliance, or the contract so provides.",
     "D": "The third party's right can be varied or rescinded with the third party's consent.",
     "E": "Consideration from the third party is not required under the Contracts (Rights of Third Parties) Act 1999."
   },

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-solicitors-accounts-0063",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "solicitors-accounts",
   "topics": [
@@ -23,7 +23,7 @@
     },
     {
       "key": "D",
-      "text": "Correct the breach promptly, record it in the breaches log, and report material breaches to the compliance officer for finance and administration, notifying the SRA where required."
+      "text": "Correct the breach promptly, record it, and report any serious breach to the compliance officer for finance and administration or the SRA as required."
     },
     {
       "key": "E",
@@ -31,18 +31,23 @@
     }
   ],
   "answer": "D",
-  "reasoning": "Rule 6 of the SRA Accounts Rules 2019 requires a firm to record any breaches of the Rules in a breaches log, to rectify breaches promptly, and to report material breaches to the compliance officer for finance and administration (COFA) or, where the firm does not have a COFA, to the compliance officer for legal practice. The firm must also notify the SRA of certain breaches, for example where the breach involves a loss of client money or is otherwise serious or material, in accordance with the Rules and SRA guidance. Where client money has been lost or misapplied, the firm must replace it promptly from its own resources. The breaches log should record the breach, the cause, the action taken and the date of rectification. Here the firm must correct the breach, record it and report it as required. Option A is wrong because breaches must be addressed regardless of complaint; option B is wrong because breaches must be rectified promptly, not deferred to the accountant's report; option C is wrong because lost client money must be replaced promptly; and option E is wrong because closing the client account and transferring client money to the business account would itself breach the Rules.",
+  "reasoning": "Rule 6.1 of the SRA Accounts Rules 2019 requires a firm to correct any breaches of the Rules promptly upon discovery, and any money improperly withheld or withdrawn from a client account must be immediately paid into the account or replaced as appropriate. The SRA Accounts Rules 2019 do not themselves require a breaches log; however, the SRA Code of Conduct for Firms requires a firm to have effective systems and controls (paragraph 2.2), and the compliance officer for finance and administration (COFA) must report serious breaches of the Accounts Rules to the SRA promptly (paragraph 9.2). The firm should therefore record the breach, correct it promptly and replace any lost client money from its own resources. Here the firm must correct the breach and report it as required. Option A is wrong because breaches must be addressed regardless of complaint; option B is wrong because breaches must be corrected promptly, not deferred to the accountant's report; option C is wrong because lost client money must be replaced promptly; and option E is wrong because closing the client account and transferring client money to the business account would itself breach the Rules.",
   "whyWrong": {
-    "A": "Breaches must be recorded and rectified regardless of whether a client complains.",
-    "B": "Breaches must be rectified promptly and recorded; they cannot simply be left until the accountant's report.",
+    "A": "Breaches must be corrected promptly regardless of whether a client complains, and serious breaches reported as required.",
+    "B": "Breaches must be corrected promptly; they cannot simply be left until the accountant's report.",
     "C": "Lost client money must be replaced promptly from the firm's own resources, not only if the client threatens legal action.",
     "E": "Closing the client account and transferring client money to the business account would itself breach the Rules."
   },
   "authorities": [
     {
       "type": "guidance",
-      "cite": "SRA Accounts Rules 2019, r 6",
+      "cite": "SRA Accounts Rules 2019, r 6.1",
       "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA Code of Conduct for Firms 2019, paras 2.2 and 9.2",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
     }
   ],
   "lawAsOf": "2026-12-14",

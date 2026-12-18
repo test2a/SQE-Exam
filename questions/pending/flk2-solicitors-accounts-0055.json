@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-solicitors-accounts-0055",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "solicitors-accounts",
   "topics": [
@@ -27,11 +27,11 @@
     },
     {
       "key": "E",
-      "text": "Correct the breach promptly by paying £2,000 into the client account (or replacing it as appropriate) and record and report the breach in accordance with the rules."
+      "text": "Correct the breach promptly by paying £2,000 into the client account (or replacing it as appropriate) and record and report the breach as required by the SRA Code of Conduct for Firms, including notifying the SRA of any serious breach."
     }
   ],
   "answer": "E",
-  "reasoning": "Rule 6.1 of the SRA Accounts Rules 2019 provides that you correct any breaches of the rules promptly upon discovery, and any money improperly withheld or withdrawn from a client account must be immediately paid into the account or replaced as appropriate. The firm must therefore restore the £2,000 to the client account promptly. Rule 8 requires accurate and contemporaneous records of client money transactions, and the breach must be recorded and reported in accordance with the rules, including to the firm's compliance officer for finance and administration, with notification to the SRA where the breach is material. Here the firm must correct the breach promptly and record and report it. Option B is wrong because correction must be prompt, not deferred to the accountant's report; option C is wrong because client money must not be used for the firm's own purposes; option D is wrong because the client does not need to complain first; and option A is wrong because the firm cannot retain client money in its business account.",
+  "reasoning": "Rule 6.1 of the SRA Accounts Rules 2019 provides that you correct any breaches of the rules promptly upon discovery, and any money improperly withheld or withdrawn from a client account must be immediately paid into the account or replaced as appropriate. The firm must therefore restore the £2,000 to the client account promptly. Rule 8 requires accurate and contemporaneous records of client money transactions, but it does not itself require a breaches log or reporting. Recording and reporting obligations instead arise under the SRA Code of Conduct for Firms: paragraph 2.2 requires effective systems and controls, and paragraph 9.2 requires the compliance officer for finance and administration (COFA) to report serious breaches of the Accounts Rules to the SRA promptly. Here the firm must correct the breach promptly and record and report it as required. Option B is wrong because correction must be prompt, not deferred to the accountant's report; option C is wrong because client money must not be used for the firm's own purposes; option D is wrong because the client does not need to complain first; and option A is wrong because the firm cannot retain client money in its business account.",
   "whyWrong": {
     "B": "Correction must be prompt upon discovery, not deferred to the annual accountant's report.",
     "C": "Client money must not be kept or used for the firm's own purposes; it must be restored to the client account.",
@@ -41,8 +41,13 @@
   "authorities": [
     {
       "type": "guidance",
-      "cite": "SRA Accounts Rules 2019, rules 6 and 8",
+      "cite": "SRA Accounts Rules 2019, rr 6.1 and 8",
       "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    },
+    {
+      "type": "guidance",
+      "cite": "SRA Code of Conduct for Firms 2019, paras 2.2 and 9.2",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/"
     }
   ],
   "lawAsOf": "2026-12-14",

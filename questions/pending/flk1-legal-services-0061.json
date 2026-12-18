@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-legal-services-0061",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "legal-services",
   "topics": [
@@ -15,7 +15,7 @@
     },
     {
       "key": "B",
-      "text": "No, unless the former client gives informed consent in writing, because the firm holds confidential information material to the matter and the new client's interests are adverse to the former client."
+      "text": "No, unless the former client gives informed consent in writing, or effective measures are taken which result in there being no real risk of disclosure, because the firm holds confidential information material to the matter and the new client's interests are adverse to the former client."
     },
     {
       "key": "C",
@@ -23,7 +23,7 @@
     },
     {
       "key": "D",
-      "text": "Yes, provided the firm uses a Chinese wall and does not tell the former client."
+      "text": "Yes, provided the firm uses a Chinese wall and does not tell the former client, because a Chinese wall always prevents any risk of disclosure."
     },
     {
       "key": "E",
@@ -31,17 +31,17 @@
     }
   ],
   "answer": "B",
-  "reasoning": "Paragraph 6.4 of the SRA Code of Conduct for Solicitors provides that a solicitor must not act for a client in a matter where that client has an interest adverse to the interest of another current or former client for whom the solicitor holds confidential information which is material to that matter, unless the current or former client has given informed consent in writing. The duty of confidentiality continues after the retainer ends. The passage of time does not automatically remove the conflict, and a Chinese wall does not generally cure a conflict between current and former clients in the same or a related matter. Here the firm holds relevant confidential information and the new client's interests are adverse to the former client, so the firm should not act without the former client's informed written consent. Option A is wrong because the former client relationship continues for conflict purposes; option C is wrong because two years does not automatically cure the conflict; option D is wrong because a Chinese wall does not generally cure this conflict; and option E is wrong because a firm may act for a former client again or against a former client where no relevant confidential information is held or informed consent is given.",
+  "reasoning": "Paragraph 6.5 of the SRA Code of Conduct for Solicitors provides that a solicitor must not act for a client in a matter where that client has an interest adverse to the interest of another current or former client for whom the solicitor holds confidential information which is material to that matter, unless (a) effective measures have been taken which result in there being no real risk of disclosure of the confidential information, or (b) the current or former client has given informed consent in writing. The duty of confidentiality continues after the retainer ends. The passage of time does not automatically remove the conflict. A Chinese wall alone does not suffice unless the measures taken result in there being no real risk of disclosure of the confidential information. Here the firm holds relevant confidential information and the new client's interests are adverse to the former client, so the firm should not act unless it takes effective measures resulting in no real risk of disclosure or obtains the former client's informed written consent. Option A is wrong because the former client relationship continues for conflict purposes; option C is wrong because two years does not automatically cure the conflict; option D is wrong because a Chinese wall is not a guaranteed cure and the measures must result in there being no real risk of disclosure; and option E is wrong because a firm may act for a former client again or against a former client where no relevant confidential information is held or an exception applies.",
   "whyWrong": {
     "A": "The end of the retainer does not eliminate the duty of confidentiality or the former client conflict rules.",
     "C": "The passage of two years does not automatically remove the conflict where relevant confidential information is held.",
-    "D": "A Chinese wall does not generally cure a conflict involving adverse interests and material confidential information from a former client.",
+    "D": "A Chinese wall only cures the conflict where the effective measures taken result in there being no real risk of disclosure of the confidential information.",
     "E": "The rule does not prohibit acting for a former client again; it restricts acting against a former client in defined circumstances."
   },
   "authorities": [
     {
       "type": "guidance",
-      "cite": "SRA Code of Conduct for Solicitors 2019, para 6.4",
+      "cite": "SRA Code of Conduct for Solicitors 2019, para 6.5",
       "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
     }
   ],

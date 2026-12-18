@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-solicitors-accounts-0068",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "solicitors-accounts",
   "topics": [
@@ -23,7 +23,7 @@
     },
     {
       "key": "D",
-      "text": "Only where a bill has been issued and the client has agreed the amount, the bill has been assessed, or the prescribed period has elapsed without objection."
+      "text": "Only where the firm has given the client or paying party a bill of costs or other written notification of the costs incurred, the payment is for the specific sum identified in that bill or notification, and the money held for that client or third party covers the sum."
     },
     {
       "key": "E",
@@ -31,17 +31,17 @@
     }
   ],
   "answer": "D",
-  "reasoning": "Rule 5 of the SRA Accounts Rules 2019 restricts withdrawals from a client account. A firm may withdraw client money to pay its own fees only in limited circumstances: the firm must first issue a bill to the client, and either the client has agreed the amount, the bill has been assessed, or the firm has given the client a bill and the client has not objected within the prescribed period. The transfer must be recorded on the client ledger, and the firm must not transfer money to the business account before a bill has been issued. The firm must also ensure that the amount transferred does not exceed the amount properly due. Here a transfer to pay the firm's fees is permitted only after a bill has been issued and the client has agreed the amount, the bill has been assessed, or the prescribed period has elapsed without objection. Option A is wrong because a transfer cannot be made at any time; option B is wrong because a bill must have been issued; option C is wrong because oral consent without a bill is not sufficient; and option E is wrong because the transfer may be made once the bill has been issued and agreed, without waiting for the client to collect papers.",
+  "reasoning": "Rule 4.3 of the SRA Accounts Rules 2019 permits a firm to transfer client money to its business account to pay its own fees once the firm has given the client or paying party a bill of costs or other written notification of the costs incurred, provided the payment is for the specific sum identified in the bill or notification and is covered by the amount held for that particular client or third party. The transfer must be recorded on the client ledger, and the firm must not transfer money to the business account before a bill or written notification has been given. The firm must also ensure that the amount transferred does not exceed the sum properly due. Here a transfer to pay the firm's fees is permitted only where the firm has given a bill or written notification identifying the specific sum and the money held for that client covers it. Option A is wrong because a transfer cannot be made at any time; option B is wrong because a bill or written notification must have been given; option C is wrong because oral consent without a bill is not sufficient; and option E is wrong because the transfer may be made once the rule 4.3 conditions are met, without waiting for the client to collect papers.",
   "whyWrong": {
-    "A": "A firm cannot transfer client money to its business account at any time; the conditions in rule 5 must be met.",
-    "B": "A bill must be issued before client money can be transferred to pay the firm's fees.",
-    "C": "Oral consent without a bill does not satisfy rule 5.",
-    "E": "The transfer may be made once the bill has been issued and agreed; the firm does not have to wait for the client to collect papers."
+    "A": "A firm cannot transfer client money to its business account at any time; the conditions in rule 4.3 must be met.",
+    "B": "A bill or written notification must be given before client money can be transferred to pay the firm's fees.",
+    "C": "Oral consent without a bill or written notification does not satisfy rule 4.3.",
+    "E": "The transfer may be made once the rule 4.3 conditions are met; the firm does not have to wait for the client to collect papers."
   },
   "authorities": [
     {
       "type": "guidance",
-      "cite": "SRA Accounts Rules 2019, r 5",
+      "cite": "SRA Accounts Rules 2019, r 4.3",
       "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
     }
   ],
