@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0045",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "registered-land-priority-and-protection"
+  ],
+  "stem": "Under section 29 of the Land Registration Act 2002, when does a registered disposition for value take effect subject to an interest affecting the registered estate?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Always, because a purchaser for value is bound by every interest affecting the estate."
+    },
+    {
+      "key": "B",
+      "text": "Never, because registration guarantees that the purchaser takes free of all third-party interests."
+    },
+    {
+      "key": "C",
+      "text": "Only if the interest is an equitable interest, regardless of whether it is protected on the register."
+    },
+    {
+      "key": "D",
+      "text": "Only if the purchaser has actual knowledge of the interest."
+    },
+    {
+      "key": "E",
+      "text": "If the interest is protected by a notice in the register, is an overriding interest, or is a registered charge or other interest that is not overridden, and otherwise the disposition takes effect free of unprotected interests."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 29 of the Land Registration Act 2002 governs the priority of interests on a registered disposition for value. A registered disposition for value takes effect subject to interests that are protected in the register, such as a notice or restriction, to overriding interests listed in Schedule 3, and to certain other interests such as registered charges, but free of other minor interests that are not protected. The principle is that a purchaser for value can rely on the register, subject to overriding interests, and unprotected equitable interests are overreached or defeated. Section 30 makes similar provision for dispositions not for value, and section 28 governs priority between competing interests. Here the purchaser takes subject to protected interests and overriding interests, and free of unprotected minor interests. Option A is wrong because the purchaser is not bound by every interest; option B is wrong because overriding interests and protected interests still bind; option C is wrong because protection on the register matters; and option D is wrong because actual knowledge is not the test under section 29.",
+  "whyWrong": {
+    "A": "A purchaser for value is not bound by every interest; unprotected minor interests may be defeated.",
+    "B": "Registration does not guarantee that the purchaser takes free of all third-party interests; protected and overriding interests still bind.",
+    "C": "Protection on the register matters; an unprotected equitable interest may not bind the purchaser.",
+    "D": "Actual knowledge is not the test for priority under section 29; protection on the register and overriding status are relevant."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 29",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — registered land: priority and protection under section 29",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0060",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "unregistered-land-and-land-charges"
+  ],
+  "stem": "A buyer signs a written contract to buy an unregistered freehold house. The contract is not registered as a land charge. Before completion, the seller sells and conveys the house to a second buyer for full value, who has no notice of the first contract. Who has priority?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The first buyer, because the contract was signed first."
+    },
+    {
+      "key": "B",
+      "text": "The first buyer, because the second buyer had no notice."
+    },
+    {
+      "key": "C",
+      "text": "The second buyer, because the first buyer's contract is an estate contract that is void against a purchaser for value unless registered."
+    },
+    {
+      "key": "D",
+      "text": "Neither buyer, because the contract was not completed."
+    },
+    {
+      "key": "E",
+      "text": "The first buyer, because an estate contract is not registrable against unregistered land."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "An estate contract, such as a contract to buy a freehold or leasehold estate in land, is a Class C(iv) land charge under section 2(4) of the Land Charges Act 1972. Section 4 of the Act provides that a land charge of Class C is void against a purchaser for value of the legal estate unless it is registered in the register of land charges. The purpose of the register is to protect purchasers by allowing them to discover interests affecting unregistered land. If the first buyer's contract is not registered, it is void against the second buyer who purchases the legal estate for value, even if the second buyer had no notice of it; registration is the mechanism that gives notice. The first buyer may have a claim against the seller for breach of contract, but cannot assert priority over the second buyer. Here the first contract was not registered, so the second buyer takes priority. Option A is wrong because priority depends on registration, not on the order of contracts; option B is wrong because the absence of notice does not save an unregistered land charge; option D is wrong because completion by the second buyer is sufficient to engage the priority rule; and option E is wrong because estate contracts are registrable as Class C(iv) land charges.",
+  "whyWrong": {
+    "A": "Priority does not depend simply on the order in which contracts are signed; registration of the land charge is decisive.",
+    "B": "The second buyer's lack of notice does not prevent the unregistered land charge from being void against him.",
+    "D": "The first contract was not completed, but the second buyer's completed conveyance engages the priority rule.",
+    "E": "Estate contracts are registrable as Class C(iv) land charges against unregistered land."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Charges Act 1972, ss 2(4) and 4",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/61/section/4"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — unregistered land and land charges: estate contracts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0097",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "misrepresentation"
+  ],
+  "stem": "A buyer discovers that the seller made a false statement of fact that induced the contract, but continues to perform the contract for several months before seeking to rescind. What is the likely effect?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Rescission remains available indefinitely because the misrepresentation was fraudulent."
+    },
+    {
+      "key": "B",
+      "text": "The buyer can rescind and claim damages as of right."
+    },
+    {
+      "key": "C",
+      "text": "Rescission is automatically lost only if the buyer has paid the full price."
+    },
+    {
+      "key": "D",
+      "text": "The buyer's continued performance may amount to affirmation, barring rescission, although damages for misrepresentation may still be available."
+    },
+    {
+      "key": "E",
+      "text": "The contract becomes void automatically on discovery."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Rescission for misrepresentation is an equitable remedy and may be lost in several circumstances, including affirmation, lapse of time, the acquisition of third-party rights and the impossibility of restoring the parties to their original positions. Affirmation occurs where the representee, with full knowledge of the misrepresentation and the right to rescind, unequivocally continues with the contract or acts in a way that shows an intention to affirm it. In Long v Lloyd [1958] 1 WLR 753 continued use of goods after discovering defects was held to amount to affirmation. Even where rescission is barred, the buyer may still claim damages for misrepresentation, depending on whether the statement was fraudulent, negligent or innocent. Here the buyer's continued performance after discovery may amount to affirmation, preventing rescission, although damages may remain available. Option A is wrong because even fraudulent misrepresentation can be affirmed; option B is wrong because rescission is not available as of right after affirmation; option C is wrong because payment of the price is not the test for affirmation; and option E is wrong because the contract is voidable, not automatically void.",
+  "whyWrong": {
+    "A": "Even fraudulent misrepresentation can be affirmed, and rescission is not available indefinitely.",
+    "B": "Rescission is an equitable remedy and may be barred; damages are not available as of right in every case.",
+    "C": "Affirmation depends on knowledge and conduct, not simply on whether the price has been paid.",
+    "E": "A contract induced by misrepresentation is voidable, not automatically void."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Long v Lloyd [1958] 1 WLR 753; Leaf v International Galleries [1950] 2 KB 86"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — misrepresentation: affirmation and loss of rescission",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

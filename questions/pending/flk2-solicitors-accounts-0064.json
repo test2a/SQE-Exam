@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0064",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "client-and-business-accounts"
+  ],
+  "stem": "Which statement correctly describes the operation of a client account under the SRA Accounts Rules 2019?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Client money may be kept in the firm's business account provided it is recorded separately in the ledger."
+    },
+    {
+      "key": "B",
+      "text": "Client money must be kept in a client account at a bank or building society, the account name must include the word 'client', and the firm must not use client money for its own business purposes."
+    },
+    {
+      "key": "C",
+      "text": "The firm may use client money temporarily to pay its own office expenses if it repays the money within 30 days."
+    },
+    {
+      "key": "D",
+      "text": "A client account need not be at a bank or building society and may be held in cash in the firm's safe."
+    },
+    {
+      "key": "E",
+      "text": "Client money may be transferred to the business account as soon as the firm issues a bill, even before the client agrees the amount."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Rule 2.1 of the SRA Accounts Rules 2019 requires client money to be kept in a client account at a bank or building society, and rule 2.3 requires the account name to include the word 'client'. Rule 3.1 provides that a firm must not use client money for its own business purposes or for any purpose other than the client's matter. The firm must keep client money separate from its own money, maintain accurate accounting records and reconcile the client account regularly. Where client money is received for a matter, it must be allocated to the correct client ledger, and any unused client money must be returned to the client promptly. Here client money must be kept in a client account, the account name must include 'client', and the firm must not use it for its own purposes. Option A is wrong because client money must not be kept in the business account; option C is wrong because client money must not be used to pay office expenses; option D is wrong because client money must be held at a bank or building society; and option E is wrong because client money may only be transferred to the business account to pay a bill that has been properly issued and agreed or settled.",
+  "whyWrong": {
+    "A": "Client money must be kept in a client account, not in the firm's business account.",
+    "C": "Client money must not be used to pay the firm's office expenses, even temporarily.",
+    "D": "Client money must be kept at a bank or building society, not in cash in the firm's safe.",
+    "E": "Client money may be transferred to the business account to pay a bill, but only once the bill has been properly issued and the client has agreed it or it has been assessed."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Accounts Rules 2019, rr 2.1, 2.3 and 3.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — client and business accounts: operation of client account",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

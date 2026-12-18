@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0075",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "consideration-and-estoppel"
+  ],
+  "stem": "A creditor agrees to accept £500 in full satisfaction of a £1,000 debt, and the debtor pays £500 as agreed. Can the creditor later claim the remaining £500?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because part payment of a debt is not good consideration for the creditor's promise to accept less."
+    },
+    {
+      "key": "B",
+      "text": "No, because part payment is sufficient consideration for the promise."
+    },
+    {
+      "key": "C",
+      "text": "No, because promissory estoppel always prevents the creditor from claiming the balance."
+    },
+    {
+      "key": "D",
+      "text": "No, because any promise by a creditor is binding without consideration."
+    },
+    {
+      "key": "E",
+      "text": "Yes, but only if the creditor did not sign a written receipt."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The general rule is that part payment of a debt is not good consideration for a creditor's promise to accept the lesser sum in full satisfaction, because the debtor is only doing what he is already bound to do: Pinnel's Case (1602) 5 Co Rep 117a. In Foakes v Beer (1884) 9 App Cas 605 the House of Lords confirmed the rule. The creditor can therefore later claim the balance unless the debtor provided something extra, such as payment earlier, at a different place, or with additional goods or services. Promissory estoppel may provide a defence in some circumstances, but it is not automatically available in every case of part payment. Here the creditor can claim the remaining £500 because part payment alone is not good consideration. Option B is wrong because part payment is not sufficient consideration; option C is wrong because promissory estoppel does not always apply; option D is wrong because a promise generally needs consideration; and option E is wrong because a receipt does not change the consideration analysis.",
+  "whyWrong": {
+    "B": "Part payment of a debt is not sufficient consideration for a promise to accept less.",
+    "C": "Promissory estoppel does not always prevent the creditor from claiming the balance.",
+    "D": "A promise by a creditor is not binding without consideration or a valid estoppel.",
+    "E": "A written receipt does not change the rule that part payment is not good consideration."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Foakes v Beer (1884) 9 App Cas 605; Pinnel's Case (1602) 5 Co Rep 117a"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — consideration and estoppel: part payment of a debt",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

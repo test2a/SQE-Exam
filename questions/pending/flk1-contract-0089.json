@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0089",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "agency"
+  ],
+  "stem": "A principal appoints an agent to sell goods on its behalf. The principal later terminates the agency but does not notify a third party who has previously dealt with the agent and who relies on the agent's continuing authority. The agent then sells goods to the third party. Is the principal bound?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because termination of the agency automatically ends all apparent authority."
+    },
+    {
+      "key": "B",
+      "text": "No, unless the agent had actual authority to make the sale."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because an agent's authority is irrevocable once conferred."
+    },
+    {
+      "key": "D",
+      "text": "No, because the third party must always check the principal's records."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because the third party can rely on the agent's apparent authority where the principal has represented that the agent continues to act and has not given notice of termination."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A principal may be bound by the acts of an agent who has apparent, or ostensible, authority even where the agent's actual authority has been terminated. Apparent authority arises where the principal makes a representation to a third party that the agent has authority to act, and the third party relies on that representation. Where an agency is terminated, the principal should notify third parties who have dealt with the agent, because a failure to give notice may lead the third party reasonably to believe that the agent's authority continues. In Freeman & Lockyer v Buckhurst Park Properties (Mangal) Ltd [1964] 2 QB 480 the court explained the principles of apparent authority. Termination is effective as between the principal and agent, but it does not necessarily protect the principal against a third party who relied on the principal's representation. Here the third party may rely on apparent authority, so the principal may be bound. Option A is wrong because termination does not automatically end apparent authority as against third parties; option B is wrong because actual authority is not required where apparent authority applies; option C is wrong because agency authority is generally revocable; and option D is wrong because the third party is not required to check the principal's records.",
+  "whyWrong": {
+    "A": "Termination does not automatically eliminate apparent authority as against third parties who relied on the principal's representation.",
+    "B": "Actual authority is not required where the agent acted with apparent authority.",
+    "C": "An agent's authority is generally revocable, not irrevocable once conferred.",
+    "D": "A third party dealing with an agent is not always required to check the principal's records; reliance on the principal's representation may suffice."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Freeman & Lockyer v Buckhurst Park Properties (Mangal) Ltd [1964] 2 QB 480"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — agency: apparent authority after termination",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

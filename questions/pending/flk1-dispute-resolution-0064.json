@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0064",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "disclosure-and-evidence"
+  ],
+  "stem": "A client sends a solicitor a confidential email seeking legal advice about a dispute. The opponent later seeks disclosure of the email in litigation. Is the email protected from disclosure?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because all communications between a solicitor and client are disclosable once litigation begins."
+    },
+    {
+      "key": "B",
+      "text": "No, because the email was sent by email rather than on paper."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because legal advice privilege protects confidential communications between a solicitor and client made for the dominant purpose of obtaining or giving legal advice, even if litigation is not yet contemplated."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because legal advice privilege protects every document held by a solicitor, including documents obtained from third parties."
+    },
+    {
+      "key": "E",
+      "text": "No, because privilege applies only to communications with counsel."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Legal advice privilege protects confidential communications between a client and a legal adviser made for the dominant purpose of obtaining or giving legal advice. The privilege applies even where litigation is not contemplated, and it extends to communications in any form, including emails. In Three Rivers District Council v Governor and Company of the Bank of England (No 6) [2004] UKHL 48 the House of Lords explained that the privilege attaches to communications between the client and the lawyer, but not necessarily to all documents in the lawyer's possession or to communications with third parties. Litigation privilege is a separate protection for communications and documents created for the dominant purpose of litigation. Privilege may be waived by the client and does not protect communications made to further a crime or fraud. Here the email is a confidential request for legal advice and is protected by legal advice privilege. Option A is wrong because privilege protects such communications; option B is wrong because the form of communication does not determine privilege; option D is wrong because privilege does not extend to every document held by the solicitor; and option E is wrong because privilege is not limited to counsel.",
+  "whyWrong": {
+    "A": "Confidential solicitor-client communications for legal advice are protected from disclosure, not automatically disclosable.",
+    "B": "Legal advice privilege applies to emails as well as paper communications.",
+    "D": "Privilege does not protect every document held by a solicitor, such as documents obtained from third parties.",
+    "E": "Legal advice privilege extends to solicitors and other legal advisers, not only counsel."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Three Rivers District Council v Governor and Company of the Bank of England (No 6) [2004] UKHL 48"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — disclosure and evidence: legal advice privilege",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

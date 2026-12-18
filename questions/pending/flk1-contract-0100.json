@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0100",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "remedies-damages"
+  ],
+  "stem": "A construction contract provides that the contractor must pay £1,000 for each day of delay beyond the completion date. The sum is a genuine attempt to estimate the loss likely to be suffered. Is the clause enforceable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because penalty clauses are always void."
+    },
+    {
+      "key": "B",
+      "text": "No, because the court will always replace the figure with the actual loss."
+    },
+    {
+      "key": "C",
+      "text": "No, because liquidated damages clauses are unenforceable unless the parties are consumers."
+    },
+    {
+      "key": "D",
+      "text": "No, because the clause is an exemption clause."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because it is a liquidated damages clause that genuinely estimates the loss likely to result from delay, rather than a penalty."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A clause that fixes the amount payable on breach is enforceable as liquidated damages if it is a genuine pre-estimate of the loss likely to result from the breach. If the sum is extravagant or unconscionable and bears no relationship to the loss, it may be an unenforceable penalty. In Dunlop Pneumatic Tyre Co Ltd v New Garage & Motor Co Ltd [1915] AC 79 the House of Lords set out the distinction, and in Cavendish Square Holding BV v Talal El Makdessi [2015] UKSC 67 the Supreme Court reframed the penalty rule around whether the clause imposes a detriment out of all proportion to the innocent party's legitimate interest in performance. A genuine liquidated damages clause is enforceable without proof of actual loss, and the court will not rewrite the parties' bargain. Here the clause is a genuine attempt to estimate delay loss, so it is enforceable as liquidated damages. Option A is wrong because liquidated damages clauses are enforceable; option B is wrong because the court does not substitute actual loss for a valid liquidated damages clause; option C is wrong because such clauses are commonly used in commercial contracts; and option D is wrong because the clause is not an exemption clause.",
+  "whyWrong": {
+    "A": "Penalty clauses are unenforceable, but genuine liquidated damages clauses are enforceable.",
+    "B": "The court does not replace a genuine liquidated damages figure with the actual loss.",
+    "C": "Liquidated damages clauses are not limited to consumer contracts and are common in commercial contracts.",
+    "D": "The clause imposes a payment for delay; it is not an exemption clause."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Dunlop Pneumatic Tyre Co Ltd v New Garage & Motor Co Ltd [1915] AC 79; Cavendish Square Holding BV v Talal El Makdessi [2015] UKSC 67"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — remedies: liquidated damages and penalties",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

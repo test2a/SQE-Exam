@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0110",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "police-investigation-and-pace"
+  ],
+  "stem": "A suspect is cautioned and interviewed with a solicitor present. He answers some questions but fails to mention that he was with a friend at the time, a fact he later relies on at trial. The prosecution asks the court to draw an adverse inference. What is the position under section 34 of the Criminal Justice and Public Order Act 1994?",
+  "options": [
+    {
+      "key": "A",
+      "text": "An adverse inference can never be drawn from silence."
+    },
+    {
+      "key": "B",
+      "text": "The court may draw an adverse inference if the failure to mention the fact was not reasonable in the circumstances, taking into account the suspect's access to legal advice and the other safeguards in the Act."
+    },
+    {
+      "key": "C",
+      "text": "An adverse inference must be drawn automatically whenever a suspect fails to mention a fact."
+    },
+    {
+      "key": "D",
+      "text": "An adverse inference may be drawn only if the suspect was not represented by a solicitor."
+    },
+    {
+      "key": "E",
+      "text": "An adverse inference can be drawn only in the magistrates' court."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 34 of the Criminal Justice and Public Order Act 1994 allows the court or jury to draw such inferences as appear proper from the failure of the accused, when questioned or charged, to mention any fact relied on in his defence. In R v Argent [1997] 2 Cr App R 27 the Court of Appeal identified the conditions for an adverse inference: the defendant must have failed to mention a fact, the fact must be relied on in his defence, the failure must not be reasonable, and the defendant must have been in a position to be expected to mention it. The court considers all the circumstances, including the defendant's age, experience, mental state, and access to legal advice. An adverse inference is not automatic; it is for the jury to decide whether it is proper to draw one. Here the suspect had a solicitor present and failed to mention a fact he later relied on. If the failure was not reasonable, an adverse inference may be drawn. Option A is wrong because section 34 permits adverse inferences; option C is wrong because an inference is not automatic; option D is wrong because legal representation does not prevent an inference; and option E is wrong because section 34 applies in the Crown Court as well as the magistrates' court.",
+  "whyWrong": {
+    "A": "Section 34 permits an adverse inference to be drawn in appropriate circumstances; silence is not always immune from comment.",
+    "C": "An adverse inference is not automatic; the court must consider whether the failure was reasonable and whether it is proper to draw an inference.",
+    "D": "The presence of a solicitor does not prevent an adverse inference; it is one of the circumstances the court considers.",
+    "E": "Section 34 applies to trials in the Crown Court as well as summary proceedings in the magistrates' court."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Criminal Justice and Public Order Act 1994, s 34; R v Argent [1997] 2 Cr App R 27",
+      "url": "https://www.legislation.gov.uk/ukpga/1994/33/section/34"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — police investigation and PACE: adverse inferences from silence",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

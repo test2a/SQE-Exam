@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0107",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "shares-and-shareholders"
+  ],
+  "stem": "A private company limited by shares has unamended model articles. The directors have not recommended a final dividend. A shareholder proposes that the company declare a final dividend at the annual general meeting. What is the position under the model articles?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The shareholder can declare a final dividend by ordinary resolution regardless of the directors' recommendation."
+    },
+    {
+      "key": "B",
+      "text": "The directors alone declare final dividends, and shareholders have no role."
+    },
+    {
+      "key": "C",
+      "text": "The shareholder can declare a final dividend only if the company is a plc."
+    },
+    {
+      "key": "D",
+      "text": "The shareholders may declare a final dividend by ordinary resolution, but not more than the amount recommended by the directors; the directors may also pay interim dividends."
+    },
+    {
+      "key": "E",
+      "text": "No dividend can be declared unless the articles are amended to include an express dividend clause."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Under the unamended model articles for a private company limited by shares, the directors may decide to pay interim dividends if they consider that the company's financial position justifies it. The shareholders may declare a final dividend by ordinary resolution, but the dividend must not exceed the amount recommended by the directors. The directors may also propose a final dividend for the shareholders to declare. A dividend may only be paid out of profits available for distribution, as required by Part 23 of the Companies Act 2006, and the company must have sufficient distributable reserves. The shareholders cannot use their voting power to declare a dividend greater than the directors' recommendation, nor can they compel the directors to recommend a dividend. Here the directors have not recommended a final dividend, so the shareholders cannot declare one above the recommended amount, which is nil; the directors may pay interim dividends if the financial position justifies it. Option A is wrong because the shareholders cannot exceed the directors' recommendation; option B is wrong because shareholders declare the final dividend; option C is wrong because the model articles apply to private companies; and option E is wrong because the model articles contain dividend provisions.",
+  "whyWrong": {
+    "A": "The shareholders cannot declare a final dividend exceeding the amount recommended by the directors.",
+    "B": "The shareholders declare the final dividend by ordinary resolution; the directors may recommend it and may pay interim dividends.",
+    "C": "The model articles apply to private companies limited by shares; a plc is not required for the dividend procedure.",
+    "E": "The model articles already contain provisions on dividends, so no express amendment is needed."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies (Model Articles) Regulations 2008, Sch 1, arts 35 and 36; Companies Act 2006, s 830",
+      "url": "https://www.legislation.gov.uk/uksi/2008/3229/regulation/35"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — shares and shareholders: declaration of dividends under the model articles",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

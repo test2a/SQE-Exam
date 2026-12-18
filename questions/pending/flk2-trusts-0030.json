@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0030",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "constructive-trusts"
+  ],
+  "stem": "A trustee wrongfully uses £20,000 of trust money to pay the deposit on a house bought in her own name. The beneficiaries discover the breach. What is the beneficiaries' principal proprietary remedy?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The beneficiaries may claim only against the trustee's estate after her death."
+    },
+    {
+      "key": "B",
+      "text": "The beneficiaries have only a personal claim against the trustee for £20,000 and no interest in the house."
+    },
+    {
+      "key": "C",
+      "text": "The beneficiaries have no claim because the house is registered in the trustee's sole name."
+    },
+    {
+      "key": "D",
+      "text": "The beneficiaries automatically become the sole legal owners of the whole house."
+    },
+    {
+      "key": "E",
+      "text": "The trustee holds her interest in the house on constructive trust for the beneficiaries to the extent of the trust money used, subject to the rules of tracing."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Where a trustee misapplies trust money, the beneficiaries may trace the trust money into the property purchased with it and assert a proprietary claim. In Foskett v McKeown [2001] 1 AC 102 the House of Lords held that beneficiaries who trace their trust money into an asset are entitled to a proportionate beneficial share of that asset, and the trustee's wrongdoing does not defeat the claim. The trustee therefore holds her interest in the house on constructive trust for the beneficiaries to the extent of the £20,000 of trust money used, subject to tracing rules. Option B is wrong because the beneficiaries are not confined to a personal claim; option C is wrong because the registered ownership does not defeat a proprietary claim based on tracing; option D is wrong because the beneficiaries do not become legal owners of the whole house; and option A is wrong because the claim arises immediately on discovery and is not limited to the trustee's estate.",
+  "whyWrong": {
+    "B": "The beneficiaries are not confined to a personal claim; they may trace the trust money into the house and assert a proprietary claim.",
+    "C": "The fact that the house is registered in the trustee's sole name does not defeat a proprietary claim based on tracing.",
+    "D": "The beneficiaries do not become the sole legal owners of the whole house; their claim is to a beneficial interest to the extent of the trust money used.",
+    "A": "The claim arises immediately on discovery and is not limited to the trustee's estate after death."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Foskett v McKeown [2001] 1 AC 102"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — constructive trusts: tracing trust money into property",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

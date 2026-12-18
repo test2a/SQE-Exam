@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0050",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "financial-services"
+  ],
+  "stem": "A solicitor's firm wishes to arrange investments for a client as part of its practice. What is the general position under the Financial Services and Markets Act 2000?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Any solicitor may carry on any regulated activity without authorisation."
+    },
+    {
+      "key": "B",
+      "text": "Only banks may arrange investments for clients."
+    },
+    {
+      "key": "C",
+      "text": "Authorisation is required only if the client is a company."
+    },
+    {
+      "key": "D",
+      "text": "A solicitor is automatically authorised by holding a practising certificate to carry on all regulated activities."
+    },
+    {
+      "key": "E",
+      "text": "A person may not carry on a regulated activity in the United Kingdom unless authorised by the FCA or exempt, and a solicitor's firm may rely on the SRA's designated professional body exemption only within the limits of the SRA Financial Services (Scope) Rules."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 19 of the Financial Services and Markets Act 2000 contains the general prohibition: no person may carry on a regulated activity in the United Kingdom, or purport to do so, unless he is an authorised person or an exempt person. Breach of the general prohibition is a criminal offence and agreements made in breach may be unenforceable. Solicitors' firms are not automatically authorised by holding a practising certificate, but may be exempt in respect of certain regulated activities that are incidental to the provision of professional services, under section 327 of the Act and the SRA Financial Services (Scope) Rules made by the SRA as a designated professional body. Here a firm may rely on the exemption only within those limits. Option A is wrong because the general prohibition applies to solicitors; option B is wrong because authorised firms other than banks may arrange investments; option C is wrong because the prohibition is not limited to corporate clients; and option D is wrong because a practising certificate does not confer authorisation for all regulated activities.",
+  "whyWrong": {
+    "A": "The general prohibition in section 19 applies to solicitors as well as to others.",
+    "B": "Authorised persons other than banks may arrange investments; the issue is authorisation or exemption.",
+    "C": "The general prohibition applies regardless of whether the client is a company or an individual.",
+    "D": "A practising certificate does not authorise a solicitor to carry on all regulated activities."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Financial Services and Markets Act 2000, ss 19 and 327",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/19"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — financial services: general prohibition and designated professional body exemption",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

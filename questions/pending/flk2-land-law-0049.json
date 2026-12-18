@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0049",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "adverse-possession"
+  ],
+  "stem": "A man has occupied a plot of unregistered land adversely for 12 years without the owner's permission. The owner has taken no action. What is the effect under the Limitation Act 1980?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The owner's title is not affected until the occupier applies to HM Land Registry."
+    },
+    {
+      "key": "B",
+      "text": "The owner's title is extinguished at the end of the 12-year period, and the adverse possessor acquires title by limitation."
+    },
+    {
+      "key": "C",
+      "text": "The adverse possessor must pay the owner the market value of the land."
+    },
+    {
+      "key": "D",
+      "text": "The adverse possessor acquires only a licence to remain on the land."
+    },
+    {
+      "key": "E",
+      "text": "The period is 20 years for unregistered land."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 15 of the Limitation Act 1980 provides that no action may be brought to recover land after the expiration of 12 years from the date on which the right of action accrued. Section 17 provides that on the expiration of that period the title of the owner to the land is extinguished. For unregistered land, adverse possession therefore operates by limitation: if the possessor has been in adverse possession for the requisite period, the owner's title is extinguished and the possessor acquires a possessory title. Adverse possession requires factual possession with the intention to possess, without the owner's consent. In JA Pye (Oxford) Ltd v Graham [2002] UKHL 30 the House of Lords emphasised the need for possession and an intention to possess. The position for registered land is different: the Land Registration Act 2002 Schedule 6 requires an application to the registrar and provides a procedure for the registered proprietor to object. Here the land is unregistered, so the 12-year period under the Limitation Act applies. Option A is wrong because the limitation regime operates without a registration application for unregistered land; option C is wrong because no payment is required; option D is wrong because a possessory title is acquired, not a licence; and option E is wrong because the period is 12 years.",
+  "whyWrong": {
+    "A": "For unregistered land, title may be extinguished by limitation without an application to HM Land Registry.",
+    "C": "The adverse possessor does not have to pay the market value; the title is extinguished by limitation.",
+    "D": "The adverse possessor acquires a possessory title, not merely a licence.",
+    "E": "The limitation period for recovering unregistered land is 12 years, not 20 years."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, ss 15 and 17; JA Pye (Oxford) Ltd v Graham [2002] UKHL 30",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/15"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — adverse possession: unregistered land and limitation",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

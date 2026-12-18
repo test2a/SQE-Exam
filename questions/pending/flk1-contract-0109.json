@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0109",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "exemption-clauses-and-ucta"
+  ],
+  "stem": "A consumer signs up for a gym membership. The gym's standard terms include a clause excluding all liability for personal injury caused by the gym's negligence. The consumer is injured in an accident caused by the gym's negligence. Is the exclusion clause enforceable against the consumer?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the consumer signed the membership contract."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the gym is a private business and can exclude liability as it wishes."
+    },
+    {
+      "key": "C",
+      "text": "No, because section 65 of the Consumer Rights Act 2015 bars a trader from excluding liability for death or personal injury caused by negligence, and the clause is also subject to the fairness test."
+    },
+    {
+      "key": "D",
+      "text": "No, because the gym must always compensate the consumer for any injury, even if not caused by negligence."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because the clause was included in the standard terms."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 65 of the Consumer Rights Act 2015 provides that a trader cannot by a term of a consumer contract or by a consumer notice exclude or restrict liability for death or personal injury resulting from negligence. Any such term is not binding on the consumer. The Consumer Rights Act 2015 replaced the Unfair Contract Terms Act 1977 for consumer contracts and notices, and applies to contracts between a trader and a consumer. Here the gym's clause seeks to exclude all liability for personal injury caused by its negligence, which is prohibited by section 65, and the clause would also be likely to be unfair under section 62. The consumer is therefore not bound by the clause. Option A is wrong because signature does not make a prohibited clause enforceable; option B is wrong because a trader cannot exclude liability for negligently caused death or personal injury; option D is wrong because the gym is not liable for every injury regardless of fault; and option E is wrong because inclusion in standard terms does not make the clause enforceable.",
+  "whyWrong": {
+    "A": "The consumer's signature does not make an exclusion of liability for negligently caused personal injury enforceable.",
+    "B": "A trader cannot exclude liability for death or personal injury caused by negligence, regardless of the business being private.",
+    "D": "The gym is not liable for all injuries regardless of fault; the prohibition is directed at excluding liability for negligence.",
+    "E": "Inclusion in standard terms does not prevent the clause from being prohibited or unfair."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, ss 62 and 65",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/65"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — exemption clauses and UCTA: consumer bar on excluding liability for negligently caused injury",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

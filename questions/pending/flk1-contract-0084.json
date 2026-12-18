@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0084",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "privity-and-third-party-rights"
+  ],
+  "stem": "A contract between A and B contains a term intended to benefit C, but C is not a party to the contract. Under the Contracts (Rights of Third Parties) Act 1999, when may C enforce the term?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Where the contract expressly provides that C may enforce the term, or a term purports to confer a benefit on C and the parties intended it to be enforceable by C."
+    },
+    {
+      "key": "B",
+      "text": "Never, because of the doctrine of privity of contract."
+    },
+    {
+      "key": "C",
+      "text": "Only if C provides consideration to A or B."
+    },
+    {
+      "key": "D",
+      "text": "Only if C is a company rather than an individual."
+    },
+    {
+      "key": "E",
+      "text": "Automatically in every case, regardless of the parties' intention."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The Contracts (Rights of Third Parties) Act 1999 reformed the doctrine of privity by allowing a third party to enforce a term of a contract in certain circumstances. Section 1(1) provides that a third party may enforce a term of the contract if the contract expressly provides that he may, or if the term purports to confer a benefit on him. Under section 1(2), the second limb does not apply if, on a proper construction of the contract, the parties did not intend the term to be enforceable by the third party. Here C may enforce the term if the contract expressly so provides, or if a term purports to confer a benefit on C and the parties so intended. Option B is wrong because the 1999 Act creates exceptions to privity; option C is wrong because C need not provide consideration; option D is wrong because the Act applies to individuals and companies alike; and option E is wrong because the parties' intention is relevant.",
+  "whyWrong": {
+    "B": "The Contracts (Rights of Third Parties) Act 1999 creates statutory exceptions to the doctrine of privity.",
+    "C": "A third party need not provide consideration to enforce a term under the 1999 Act.",
+    "D": "The 1999 Act applies to third parties whether individuals or companies.",
+    "E": "The Act does not allow enforcement automatically in every case; the requirements of section 1 must be met."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Contracts (Rights of Third Parties) Act 1999, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1999/31/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — privity and third party rights: Contracts (Rights of Third Parties) Act 1999",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

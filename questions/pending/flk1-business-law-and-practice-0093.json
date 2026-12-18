@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0093",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "llp-law"
+  ],
+  "stem": "A newly formed limited liability partnership has three members. How many designated members must it have, and what happens if it fails to appoint them?",
+  "options": [
+    {
+      "key": "A",
+      "text": "It must have one designated member, who is personally liable for all the LLP's debts."
+    },
+    {
+      "key": "B",
+      "text": "It need not have any designated members; all filing duties fall on the members collectively."
+    },
+    {
+      "key": "C",
+      "text": "It must have at least two designated members, and only those members can ever be responsible for the LLP's filing duties."
+    },
+    {
+      "key": "D",
+      "text": "It must have at least two designated members; if it does not, all its members are treated as designated members."
+    },
+    {
+      "key": "E",
+      "text": "It must have at least three designated members, appointed by the court."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 8 of the Limited Liability Partnerships Act 2000 requires an LLP to have at least two designated members. The designated members are responsible for certain filing and administrative duties, such as delivering accounts and returns to the Registrar of Companies and signing the annual confirmation statement. If an LLP has fewer than two members, or if it fails to designate at least two members, all the members are treated as designated members for the purposes of the Act. Designation does not affect a member's general limited liability, although a designated member may be personally liable for penalties for failing to comply with filing requirements. Here the LLP has three members, so it must have at least two designated members, and if it does not, all three are treated as designated members. Option A is wrong because one designated member is insufficient and designation does not make a member personally liable for all debts; option B is wrong because designated members are required; option C is wrong because if the LLP fails to designate at least two members, all members are treated as designated and the other members are not permanently excluded; and option E is wrong because three designated members are not required and the court does not appoint them.",
+  "whyWrong": {
+    "A": "At least two designated members are required, and designation does not make a member personally liable for all LLP debts.",
+    "B": "An LLP must have designated members; the filing duties do not simply fall on all members by default.",
+    "C": "The other members are not permanently excluded: if the LLP fails to designate at least two members, all members are treated as designated members.",
+    "E": "Only two designated members are required, and they are not appointed by the court."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limited Liability Partnerships Act 2000, s 8",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/8"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — LLP law: designated members",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

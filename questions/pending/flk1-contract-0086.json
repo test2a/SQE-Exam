@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0086",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "remedies-equitable-and-restituion"
+  ],
+  "stem": "A party wishes to obtain an order compelling the other party to perform a contract for personal services. Which equitable remedy is generally unavailable because the court will not compel the performance of personal service?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Specific performance."
+    },
+    {
+      "key": "B",
+      "text": "An injunction to restrain breach of a negative covenant."
+    },
+    {
+      "key": "C",
+      "text": "Rescission."
+    },
+    {
+      "key": "D",
+      "text": "Damages."
+    },
+    {
+      "key": "E",
+      "text": "Rectification."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Specific performance is an equitable remedy which compels a party to perform its contractual obligations. The courts will not grant specific performance where it would require the defendant to perform personal services or where the court would have to supervise performance over a period of time. In De Francesco v Barnum (1890) 45 Ch D 430 specific performance of a contract of apprenticeship was refused on this basis. However, the court may grant an injunction to restrain breach of a negative covenant, as in Lumley v Wagner (1852) 1 De GM & G 604, provided the injunction does not amount to indirect specific performance. Here specific performance is generally unavailable for a contract of personal services. Option B is wrong because an injunction restraining breach of a negative covenant may be available; option C is wrong because rescission is a remedy for rescinding the contract, not compelling performance; option D is wrong because damages are a common law remedy and not the equitable remedy described; and option E is wrong because rectification corrects a written instrument, not performance.",
+  "whyWrong": {
+    "B": "An injunction to restrain breach of a negative covenant may be granted, although it must not amount to indirect specific performance.",
+    "C": "Rescission unwinds the contract; it does not compel performance.",
+    "D": "Damages are a common law remedy, not the equitable remedy of specific performance.",
+    "E": "Rectification corrects a written instrument to reflect the parties' agreement; it does not compel performance."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "De Francesco v Barnum (1890) 45 Ch D 430; Lumley v Wagner (1852) 1 De GM & G 604"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — remedies: equitable remedies and specific performance",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

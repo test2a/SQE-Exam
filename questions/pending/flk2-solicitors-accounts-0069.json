@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0069",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "accountant-reports-and-compliance"
+  ],
+  "stem": "A firm held client money throughout its accounting period. The statement balance of its client account averaged £8,000 during the period and never exceeded £200,000. None of the money came from the Legal Aid Agency. Is the firm required to obtain an accountant's report for that period?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because every firm that holds client money must obtain an accountant's report."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the average balance exceeded £5,000."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because the maximum balance exceeded £100,000."
+    },
+    {
+      "key": "D",
+      "text": "No, because the balance was below £1,000."
+    },
+    {
+      "key": "E",
+      "text": "No, because the average balance did not exceed £10,000 and the maximum balance did not exceed £250,000, so the exemption in rule 12.2 of the SRA Accounts Rules applies."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Rule 12.1 of the SRA Accounts Rules 2019 requires a firm that has held or received client money during an accounting period to obtain an accountant's report for that period within six months of the end of the period. However, rule 12.2 provides an exemption. A firm is not required to obtain an accountant's report if all the client money held or received during the accounting period came from the Legal Aid Agency, or if the statement or passbook balance of client money held or received did not exceed an average of £10,000 and a maximum of £250,000. The statement or passbook balance is the total balance of all client accounts, joint accounts and clients' own accounts operated by the firm. Here the average balance was £8,000, below the £10,000 average threshold, and the maximum was £200,000, below the £250,000 maximum threshold, and the money was not legal aid money. The firm therefore falls within the exemption and need not obtain a report for that period. Option A is wrong because the rules contain an exemption; option B is wrong because the average threshold is £10,000, not £5,000; option C is wrong because the maximum threshold is £250,000, not £100,000; and option D is wrong because the relevant thresholds are £10,000 and £250,000, not £1,000.",
+  "whyWrong": {
+    "A": "Rule 12.2 of the SRA Accounts Rules provides an exemption from obtaining an accountant's report where the client money balance falls within the specified thresholds.",
+    "B": "The average balance threshold for the exemption is £10,000, not £5,000.",
+    "C": "The maximum balance threshold for the exemption is £250,000, not £100,000.",
+    "D": "The exemption thresholds are an average of £10,000 and a maximum of £250,000, not £1,000."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "SRA Accounts Rules 2019, rr 12.1 and 12.2",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — accountant reports and compliance: exemption thresholds",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

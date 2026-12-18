@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0050",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "charitable-trusts"
+  ],
+  "stem": "A settlor establishes a trust to advance education by running a school that admits only the settlor's close relatives and a few invited friends, and is not open to the public. Which statement best describes whether the trust is charitable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the advancement of education is always charitable regardless of who benefits."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the trust has a governing document and a trustee."
+    },
+    {
+      "key": "C",
+      "text": "No, because a trust for the advancement of education is not charitable unless it also relieves poverty."
+    },
+    {
+      "key": "D",
+      "text": "No, because a charitable trust must be for the public benefit, and a school confined to the settlor's relatives and invited friends does not provide a sufficient public benefit."
+    },
+    {
+      "key": "E",
+      "text": "No, because education can never be a charitable purpose in England and Wales."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 3(1)(a) of the Charities Act 2011 recognises the advancement of education as a charitable purpose. However, under section 2(1)(b) of the Act, a charitable purpose must also be for the public benefit. The public benefit requirement means that the purpose must benefit the public or a sufficient section of the public, rather than a private class of individuals. In determining whether the public benefit requirement is met, the court considers the nature of the benefit and the class of persons who may benefit. A school that admits only the settlor's close relatives and a few invited friends is not open to the public and confers a private benefit on a closed group, so it lacks the necessary public benefit and is not charitable. By contrast, a school open to the public, or a trust for the education of the public generally, may be charitable if the public benefit requirement is satisfied. Here the trust is confined to the settlor's family and friends and is not charitable. Option A is wrong because charitable status requires public benefit; option B is wrong because a governing document and trustee do not establish charitable status; option C is wrong because education alone can be charitable; and option E is wrong because the advancement of education is a recognised charitable purpose.",
+  "whyWrong": {
+    "A": "The advancement of education is a charitable purpose, but it must also satisfy the public benefit requirement.",
+    "B": "Having a governing document and a trustee does not make a trust charitable; the purpose and public benefit requirements must be met.",
+    "C": "The advancement of education can be charitable without relieving poverty; the issue here is the absence of public benefit.",
+    "E": "The advancement of education is expressly recognised as a charitable purpose under section 3(1)(a) of the Charities Act 2011."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Charities Act 2011, ss 2(1)(b) and 3(1)(a)",
+      "url": "https://www.legislation.gov.uk/ukpga/2011/25/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — charitable trusts: advancement of education and public benefit",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

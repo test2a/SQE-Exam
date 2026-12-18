@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0075",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "commencing-proceedings"
+  ],
+  "stem": "A claim form is issued by the court on Monday 2 March and served on the defendant by first class post on the same day. Under the Civil Procedure Rules, on what date is the claim form deemed to be served?",
+  "options": [
+    {
+      "key": "A",
+      "text": "On 2 March, because the claim form was posted on that day."
+    },
+    {
+      "key": "B",
+      "text": "On 3 March, because service by post is deemed to occur on the next business day."
+    },
+    {
+      "key": "C",
+      "text": "On the date the defendant actually reads the claim form."
+    },
+    {
+      "key": "D",
+      "text": "On 4 March, because service by first class post is deemed to occur on the second business day after posting."
+    },
+    {
+      "key": "E",
+      "text": "On 9 March, because the defendant has 14 days to respond."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "CPR 6.26 sets out the rules for deemed service of documents. Where a claim form is served by first class post, it is deemed to be served on the second business day after it was posted, provided that day is a business day; if not, it is deemed served on the next business day. In this case the claim form was posted on Monday 2 March, so the second business day after posting is Wednesday 4 March. The defendant's time for acknowledging service or filing a defence runs from the date of deemed service, not from the date of actual receipt. The deemed service rules provide certainty about when time starts to run and apply unless the contrary is shown. Here service is deemed to occur on 4 March. Option A is wrong because posting is not the same as service; option B is wrong because the rule is second business day, not next business day; option C is wrong because actual reading is irrelevant to deemed service; and option E is wrong because 9 March is not the deemed service date, and the 14-day period relates to responding after service.",
+  "whyWrong": {
+    "A": "Posting the claim form does not mean it is served on the day of posting.",
+    "B": "Deemed service by first class post occurs on the second business day after posting, not the next business day.",
+    "C": "Deemed service depends on the statutory rule, not on when the defendant actually reads the document.",
+    "E": "The 14-day response period runs after service; it does not determine the deemed service date."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "CPR 6.26",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — commencing proceedings: deemed service of claim form",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

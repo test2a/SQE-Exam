@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0076",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "company-finance-and-charges"
+  ],
+  "stem": "A company grants a charge over its assets to a bank. Which statement about registration of the charge under the Companies Act 2006 is correct?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Failure to register the charge makes the company and the bank guilty of a criminal offence and voids the debt."
+    },
+    {
+      "key": "B",
+      "text": "The charge must be registered within 14 days, failing which the loan is void."
+    },
+    {
+      "key": "C",
+      "text": "Registration of the charge is optional because the bank's security is effective without registration."
+    },
+    {
+      "key": "D",
+      "text": "Only the bank may register the charge, and it has 30 days to do so."
+    },
+    {
+      "key": "E",
+      "text": "The company must deliver particulars of the charge to the registrar of companies within 21 days beginning with the day after the charge is created; if it fails to do so, the charge is void against a liquidator, administrator or creditor."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 859A of the Companies Act 2006 requires a company that creates a charge to deliver to the registrar of companies, within 21 days beginning with the day after the date of creation of the charge, a statement of particulars of the charge together with a certified copy of the instrument. Under section 859H, if the charge is not registered within that period, the charge is void against a liquidator, administrator or creditor of the company, although the debt secured remains due. Here the company must register the charge within 21 days, failing which the charge is void against those parties. Option B is wrong because the period is 21 days and the debt is not void; option C is wrong because registration is required to preserve the charge's priority against liquidators, administrators and creditors; option D is wrong because the company may deliver the particulars and the period is 21 days; and option A is wrong because the charge, not the debt, is avoided and the primary consequence is not that the debt becomes void.",
+  "whyWrong": {
+    "B": "The period is 21 days, not 14 days, and the debt is not void; the charge is void against certain parties.",
+    "C": "Registration is not optional; an unregistered charge is void against a liquidator, administrator or creditor.",
+    "D": "The company may deliver the particulars, and the period is 21 days, not 30 days.",
+    "A": "The charge is avoided against certain parties; the debt remains due and the consequence is not that the debt is void."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 859A and 859H",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/859A"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — company finance and charges: registration of charges",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

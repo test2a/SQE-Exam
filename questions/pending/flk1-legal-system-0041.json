@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0041",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "access-to-justice"
+  ],
+  "stem": "A defendant is charged with an indictable offence and applies for legal aid. What must be satisfied under the Legal Aid, Sentencing and Punishment of Offenders Act 2012?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Only that the defendant is unemployed."
+    },
+    {
+      "key": "B",
+      "text": "Only that the defendant pleads not guilty."
+    },
+    {
+      "key": "C",
+      "text": "Only that the case is heard in the Crown Court."
+    },
+    {
+      "key": "D",
+      "text": "Both the interests of justice test and the means test, subject to the statutory criteria."
+    },
+    {
+      "key": "E",
+      "text": "Only that the defendant's family requests legal aid."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Criminal legal aid for representation is governed by Part 1 of the Legal Aid, Sentencing and Punishment of Offenders Act 2012. A defendant who applies for legal aid must satisfy the interests of justice test and the means test. The interests of justice test considers factors such as the seriousness of the charge, the likely sentence, the complexity of the case, the defendant's ability to understand the proceedings and the need to cross-examine witnesses. The means test considers the defendant's income, capital and financial circumstances, and legal aid may be subject to a contribution. Being unemployed or pleading not guilty is not by itself sufficient, and the fact that a case is heard in the Crown Court does not automatically guarantee legal aid. Here both the interests of justice test and the means test must be satisfied. Option A is wrong because unemployment alone is not enough; option B is wrong because a not guilty plea does not automatically qualify; option C is wrong because Crown Court trial does not guarantee legal aid; and option E is wrong because a family request is irrelevant to eligibility.",
+  "whyWrong": {
+    "A": "Unemployment alone does not establish eligibility; both the interests of justice and means tests apply.",
+    "B": "A not guilty plea is not itself the test for criminal legal aid.",
+    "C": "Crown Court trial does not automatically guarantee legal aid; the statutory tests still apply.",
+    "E": "A request by the defendant's family is not the basis for legal aid eligibility."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Legal Aid, Sentencing and Punishment of Offenders Act 2012, Part 1",
+      "url": "https://www.legislation.gov.uk/ukpga/2012/10/contents"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — access to justice: criminal legal aid tests",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

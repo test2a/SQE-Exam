@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0038",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "co-ownership-and-severance"
+  ],
+  "stem": "Two sisters hold a house as joint tenants in law and in equity. One sister serves a written notice of severance on the other. What is the effect of the notice?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The legal title is severed, and the sisters become tenants in common at law."
+    },
+    {
+      "key": "B",
+      "text": "The notice has no effect because severance requires the consent of both joint tenants."
+    },
+    {
+      "key": "C",
+      "text": "The equitable joint tenancy is severed, so the sisters hold the beneficial interest as tenants in common, while the legal estate remains held as joint tenants."
+    },
+    {
+      "key": "D",
+      "text": "The house is automatically sold and the proceeds divided equally."
+    },
+    {
+      "key": "E",
+      "text": "The notice converts the joint tenancy into a leasehold estate."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Co-owners of land may hold the legal estate as joint tenants, and the beneficial interest may also be held as joint tenants or as tenants in common. Section 36(2) of the Law of Property Act 1925 provides that a joint tenancy of the beneficial interest may be severed by notice in writing served on the other joint tenants, or by other methods such as alienation or mutual agreement. Because the legal estate can only be held as joint tenants, severance affects only the equitable interest: the legal title remains vested in the joint tenants, but the beneficial interest is held as tenants in common in equal shares. Here the written notice severs the equitable joint tenancy, so the sisters hold the beneficial interest as tenants in common while the legal estate remains a joint tenancy. Option A is wrong because the legal estate cannot be severed in this way; option B is wrong because consent is not required; option D is wrong because severance does not automatically sell the property; and option E is wrong because severance does not create a leasehold estate.",
+  "whyWrong": {
+    "A": "The legal estate cannot be severed by notice; it remains held as joint tenants, while the equitable interest is severed.",
+    "B": "Severance by written notice does not require the consent of the other joint tenants.",
+    "D": "Severance does not automatically sell the property or divide the proceeds.",
+    "E": "Severance affects the beneficial ownership and does not convert the joint tenancy into a leasehold estate."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 36(2)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/36"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — co-ownership and severance: severance by notice in writing",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

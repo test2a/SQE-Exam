@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0063",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "financial-services"
+  ],
+  "stem": "Under section 19 of the Financial Services and Markets Act 2000, what is the general prohibition?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A person may not provide legal advice without a licence from the FCA."
+    },
+    {
+      "key": "B",
+      "text": "A person may not hold client money unless authorised by the SRA."
+    },
+    {
+      "key": "C",
+      "text": "A person may not carry on a regulated activity in the United Kingdom unless authorised or exempt."
+    },
+    {
+      "key": "D",
+      "text": "A person may not advertise financial products without the approval of the Secretary of State."
+    },
+    {
+      "key": "E",
+      "text": "A person may not enter into a contract for the sale of shares without court approval."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 19 of the Financial Services and Markets Act 2000 contains the general prohibition. It provides that no person may carry on a regulated activity in the United Kingdom, or purport to do so, unless the person is an authorised person or an exempt person. A regulated activity is an activity of a specified kind carried on by way of business in relation to a specified investment, as defined in the Financial Services and Markets Act 2000 (Regulated Activities) Order 2001. Carrying on a regulated activity in breach of the general prohibition is a criminal offence, and agreements made in the course of unauthorised regulated activity may be unenforceable. Solicitors and law firms may be able to carry on certain regulated activities as exempt professional firms under the SRA's arrangements, but they must comply with the scope rules and cannot exceed the permitted activities. Here the general prohibition prevents carrying on regulated activities without authorisation or exemption. Option A is wrong because legal advice is not generally a regulated activity requiring FCA authorisation; option B is wrong because the general prohibition is not about SRA client money rules; option D is wrong because FCA rules, not Secretary of State approval, govern advertising; and option E is wrong because share sales do not require court approval.",
+  "whyWrong": {
+    "A": "The general prohibition concerns regulated financial activities, not the provision of legal advice generally.",
+    "B": "Client money rules are separate from the general prohibition in section 19.",
+    "D": "Advertising of financial products is governed by financial promotion rules, not approval by the Secretary of State.",
+    "E": "A contract for the sale of shares does not require court approval."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Financial Services and Markets Act 2000, s 19",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/19"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — financial services: the general prohibition under FSMA 2000",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

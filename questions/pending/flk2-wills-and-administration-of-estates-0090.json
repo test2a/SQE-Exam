@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0090",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "revocation-and-alteration"
+  ],
+  "stem": "A testator made a valid will in 2021. In 2024 he made a second valid will that did not expressly revoke the 2021 will but disposed of his entire estate in different terms. What is the effect of the 2024 will on the 2021 will?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Both wills operate together, and the 2021 will prevails where there is a conflict."
+    },
+    {
+      "key": "B",
+      "text": "The 2024 will has no effect on the 2021 will unless it contains an express revocation clause."
+    },
+    {
+      "key": "C",
+      "text": "The 2024 will revokes the 2021 will to the extent of any inconsistency, and where it disposes of the whole estate it revokes the earlier will entirely."
+    },
+    {
+      "key": "D",
+      "text": "The 2021 will revokes the 2024 will because it was made first."
+    },
+    {
+      "key": "E",
+      "text": "Both wills are void because there cannot be two wills."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 20 of the Wills Act 1837 provides that a will may be revoked by a later will or codicil, or by a writing declaring an intention to revoke it, executed in the manner required for the execution of a will. A later will does not need to contain an express revocation clause to revoke an earlier will. If the later will is inconsistent with the earlier will, the later will revokes the earlier will to the extent of the inconsistency, and if the later will disposes of the whole estate in different terms it effectively revokes the earlier will entirely. Where the later will expressly revokes all former wills, the earlier will is revoked in full. Here the 2024 will disposed of the entire estate in different terms, so it revoked the 2021 will. Option A is wrong because the later will, not the earlier, prevails on inconsistency; option B is wrong because an express revocation clause is not required; option D is wrong because a later will can revoke an earlier one, not the reverse; and option E is wrong because two wills can exist if the later is not wholly inconsistent, but here the 2024 will revoked the 2021 will.",
+  "whyWrong": {
+    "A": "Where the wills are inconsistent, the later will prevails to the extent of the inconsistency, not the earlier will.",
+    "B": "An express revocation clause is not required; a later will can revoke an earlier will by inconsistency or by disposing of the whole estate.",
+    "D": "A later will may revoke an earlier will; the earlier will does not revoke the later one.",
+    "E": "The existence of two wills is not automatically fatal; the issue is the effect of the later will on the earlier one."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 20",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4/1-2/26/section/20"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — revocation and alteration: revocation by later will",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

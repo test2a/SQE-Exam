@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0099",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "privity-and-third-party-rights"
+  ],
+  "stem": "A party to a contract assigns the benefit of the contract to a third party in writing and gives notice to the other party. Can the assignee enforce the contract?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because of privity of contract; assignment never permits enforcement."
+    },
+    {
+      "key": "B",
+      "text": "Yes, provided the assignment is absolute and in writing, and notice has been given to the other party; the assignee may enforce the assigned right."
+    },
+    {
+      "key": "C",
+      "text": "Yes, but only if the other party consents to the assignment."
+    },
+    {
+      "key": "D",
+      "text": "No, unless the contract is made by deed."
+    },
+    {
+      "key": "E",
+      "text": "Yes, even if the assignment is oral and no notice is given."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Privity of contract means that only a party to a contract can enforce it, but the benefit of a contract may be assigned to a third party under section 136 of the Law of Property Act 1925. For a legal assignment to be effective, the assignment must be absolute, in writing under the hand of the assignor, and express notice in writing must be given to the debtor or other party liable under the contract. Once those requirements are satisfied, the assignee may enforce the assigned right in its own name without joining the assignor. An equitable assignment may be effective without notice, but the assignee then generally needs to join the assignor in proceedings. Here the assignment is in writing and notice has been given, so the assignee may enforce the contract. Option A is wrong because assignment is an exception to privity; option C is wrong because consent of the other party is not required for a statutory assignment; option D is wrong because a deed is not required; and option E is wrong because a statutory assignment must be in writing and notice must be given.",
+  "whyWrong": {
+    "A": "Assignment of the benefit of a contract is a recognised exception to privity and can permit the assignee to enforce it.",
+    "C": "The consent of the other contracting party is not required for an assignment under section 136.",
+    "D": "A deed is not required for a statutory assignment; writing and notice are required.",
+    "E": "A statutory assignment must be in writing and express notice must be given to the other party."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 136",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/136"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — privity and third-party rights: assignment of contractual benefits",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

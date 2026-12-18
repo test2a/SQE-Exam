@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0074",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "interest"
+  ],
+  "stem": "A firm holds £60,000 of client money in its client account for six months during a period of positive interest rates. The client has not agreed in writing that the firm may keep the interest. What is the firm's position regarding the interest earned?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The firm may keep all the interest because the money was held in the firm's client account."
+    },
+    {
+      "key": "B",
+      "text": "The firm must account to the client for a fair sum of interest, taking into account the amount held and the period it was held, unless a written agreement with informed consent provides for a different arrangement."
+    },
+    {
+      "key": "C",
+      "text": "The firm must pay all the interest to the SRA."
+    },
+    {
+      "key": "D",
+      "text": "The firm has no obligation to pay interest because the client did not request it."
+    },
+    {
+      "key": "E",
+      "text": "The firm must close the client account and return the money immediately."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Rule 7.1 of the SRA Accounts Rules 2019 provides that a firm must account to clients or third parties for a fair sum of interest on any client money held by it on their behalf. Rule 7.2 allows the firm to come to a different arrangement with the client or third party by written agreement as to the payment of interest, but the firm must provide sufficient information to enable them to give informed consent. Here £60,000 was held for six months during a period of positive interest rates, and there is no written agreement permitting the firm to retain the interest, so the firm must account to the client for a fair sum of interest. Option A is wrong because the firm cannot keep the interest merely because it held the money in its client account; option C is wrong because the interest is not payable to the SRA; option D is wrong because the obligation arises under rule 7.1 and does not depend on a request; and option E is wrong because there is no requirement to close the account.",
+  "whyWrong": {
+    "A": "The firm cannot keep the interest merely because the money was held in its client account; the client is entitled to a fair and reasonable amount.",
+    "C": "The interest is owed to the client, not to the SRA.",
+    "D": "The obligation to pay a fair and reasonable amount of interest arises under rule 7.1 and does not depend on the client requesting it.",
+    "E": "There is no requirement to close the client account; the issue is how the interest earned should be accounted for."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "SRA Accounts Rules 2019, r 7.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — interest: payment of interest on client money",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

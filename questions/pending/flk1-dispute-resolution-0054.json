@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0054",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "service-and-jurisdiction"
+  ],
+  "stem": "A claimant issues a claim form in the High Court that is to be served on a defendant within England and Wales. Within what period must the claim form generally be served under the Civil Procedure Rules?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Six months after the date of issue."
+    },
+    {
+      "key": "B",
+      "text": "Four months after the date of issue."
+    },
+    {
+      "key": "C",
+      "text": "Twelve months after the date of issue."
+    },
+    {
+      "key": "D",
+      "text": "Fourteen days after the date of issue."
+    },
+    {
+      "key": "E",
+      "text": "Two years after the date of issue."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "CPR 7.5(1) provides that where the claim form is to be served within the jurisdiction, it must be served within six months after the date of issue. The court may extend the period for serving the claim form under CPR 7.6, but an application for an extension must generally be made before the end of the period for service. If the claim form is not served within the period, the claim may be struck out or the proceedings may be treated as discontinued in certain circumstances. Here the claim form must generally be served within six months after the date of issue. Option B is wrong because the period is six months, not four months; option C is wrong because twelve months is not the general period for service within the jurisdiction; option D is wrong because fourteen days is not the period for service; and option E is wrong because two years is not the period for service.",
+  "whyWrong": {
+    "B": "The period for service within the jurisdiction is six months, not four months.",
+    "C": "Twelve months is not the general period for service within the jurisdiction.",
+    "D": "Fourteen days is not the period for service of a claim form.",
+    "E": "Two years is not the period for service of a claim form."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules 1998, r 7.5(1)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07#7.5"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — service and jurisdiction: period for service of claim form",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

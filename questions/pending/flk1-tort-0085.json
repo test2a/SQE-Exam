@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0085",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "tort-defences-and-limitation"
+  ],
+  "stem": "A child aged 10 is injured in a road accident in 2016 because of the defendant's negligence. She turns 18 in 2024 and wishes to bring a personal injury claim in 2026. What is the limitation position under the Limitation Act 1980?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claim is time-barred because more than six years have passed since the accident."
+    },
+    {
+      "key": "B",
+      "text": "The claim is time-barred because personal injury claims must be brought within three years of the accident regardless of age."
+    },
+    {
+      "key": "C",
+      "text": "The limitation period starts on her 18th birthday and she has three years from that date, so a claim in 2026 is within time."
+    },
+    {
+      "key": "D",
+      "text": "The limitation period starts when she first consults a solicitor about the claim."
+    },
+    {
+      "key": "E",
+      "text": "There is no limitation period for claims brought by a minor."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 28 of the Limitation Act 1980 provides that where a person entitled to bring an action is under a disability, the limitation period does not run while the disability continues. A person is under a disability while a minor, that is, under 18. For a personal injury claim, the relevant period under section 11 is three years from the date of the cause of action or the date of knowledge, if later. Where the claimant is a minor, the period is extended so that it starts running when the claimant turns 18. In this case the child was 10 in 2016 and turned 18 in 2024. She therefore has three years from her 18th birthday, expiring in 2027, so a claim issued in 2026 is within time. Option A is wrong because the six-year period for property damage does not apply to personal injury and the period is extended for minors; option B is wrong because the three-year period does not run during minority; option D is wrong because consulting a solicitor does not start limitation; and option E is wrong because minors do have a limitation period, which starts at 18.",
+  "whyWrong": {
+    "A": "The six-year period applies to certain tort claims such as property damage, not personal injury, and the period is suspended during minority.",
+    "B": "The three-year period for personal injury does not run while the claimant is a minor; it starts on the 18th birthday.",
+    "D": "Consulting a solicitor does not start the limitation period; the date of knowledge or majority does.",
+    "E": "Minors are not exempt from limitation; their period starts when they reach 18."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, ss 11 and 28",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/28"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — defences and limitation: minors and personal injury limitation",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

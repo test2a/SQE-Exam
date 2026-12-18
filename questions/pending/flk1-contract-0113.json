@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0113",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "mistake"
+  ],
+  "stem": "A buyer agrees to buy 100 bales of cotton from a seller, to be shipped from Bombay on a ship called Peerless. There are two ships named Peerless, and one sails in October and the other in December. The buyer intends the October ship and the seller intends the December ship. Neither party knows of the other's intention. Is the contract enforceable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the contract is in writing and identifies the goods and the ship."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the seller must deliver the cotton on the ship the buyer intended."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because the price and quantity were agreed."
+    },
+    {
+      "key": "D",
+      "text": "No, because the contract is void for mutual mistake, as the parties were genuinely at cross-purposes about a fundamental term and neither party's meaning can be preferred."
+    },
+    {
+      "key": "E",
+      "text": "No, because the buyer's unilateral mistake allows the buyer to avoid the contract, but not the seller."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "In Raffles v Wichelhaus (1864) 2 H & C 906 the parties agreed for the sale of cotton to arrive on the ship Peerless, but there were two ships of that name, one sailing in October and one in December. The buyer meant the October ship and the seller meant the December ship, and neither knew of the other's intention. The court held that the contract could not be enforced because there was no consensus ad idem on an essential term. Where the parties are genuinely at cross-purposes as to a fundamental term and the contract is equally capable of either meaning, there is no binding agreement and the contract is void for mutual mistake. The objective test of agreement cannot resolve the ambiguity because neither interpretation can be preferred. Here the identity of the ship was an essential term, and the parties meant different ships. The contract is therefore unenforceable. Option A is wrong because writing and identification of the ship do not cure the ambiguity; option B is wrong because the seller did not agree to the buyer's ship; option C is wrong because agreement on price and quantity does not resolve the fundamental ambiguity; and option E is wrong because this is a mutual mistake, not a unilateral mistake.",
+  "whyWrong": {
+    "A": "The written identification of the ship does not resolve which of two ships named Peerless was intended.",
+    "B": "The seller intended the December ship and cannot be bound to the buyer's uncommunicated intention.",
+    "C": "Agreement on price and quantity does not supply agreement on the essential term of the ship.",
+    "E": "Both parties were mistaken as to the other's intention, so this is mutual mistake, not unilateral mistake."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Raffles v Wichelhaus (1864) 2 H & C 906"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — mistake: mutual mistake and latent ambiguity",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

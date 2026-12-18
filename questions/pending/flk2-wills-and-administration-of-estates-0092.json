@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0092",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "will-validity-and-formalities"
+  ],
+  "stem": "A testator signs her will at home. She then takes the will to two friends who sign it as witnesses a week later, but the testator is not present when they sign and has not acknowledged her signature to them. Is the will validly executed?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the testator signed the will and two witnesses later signed it."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the witnesses do not need to see the testator sign if they sign within seven days."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because the will was in writing and signed by the testator."
+    },
+    {
+      "key": "D",
+      "text": "No, because section 9 of the Wills Act 1837 requires the testator to make or acknowledge the signature in the presence of two witnesses present at the same time, who then attest and sign in the testator's presence."
+    },
+    {
+      "key": "E",
+      "text": "No, because a will must be signed by a solicitor."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 9 of the Wills Act 1837 sets out the formalities for a valid will. The will must be in writing and signed by the testator, or by someone in the testator's presence and by the testator's direction. The testator must make or acknowledge the signature in the presence of two witnesses present at the same time. Each witness must attest and sign the will in the presence of the testator, although the witnesses need not be present when the other witness signs, provided the testator acknowledged the signature before both witnesses present at the same time. Here the testator signed the will but did not acknowledge her signature in the presence of the two friends when they signed a week later, and she was not present. The requirement that the signature be made or acknowledged in the presence of two witnesses present at the same time is therefore not satisfied, and the will is not validly executed. Option A is wrong because later signatures by witnesses without the testator's presence or acknowledgment are insufficient; option B is wrong because there is no seven-day rule; option C is wrong because writing and signature alone do not satisfy section 9; and option E is wrong because a solicitor's signature is not required.",
+  "whyWrong": {
+    "A": "The testator's signature must be made or acknowledged before two witnesses present at the same time, and the witnesses must sign in the testator's presence.",
+    "B": "There is no seven-day rule allowing witnesses to sign later without the testator's presence or acknowledgment.",
+    "C": "Writing and the testator's signature are necessary but not sufficient; the attestation requirements must also be met.",
+    "E": "A will does not need to be signed by a solicitor; it must comply with the section 9 formalities."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 9",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4/1-2/26/section/9"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — will validity and formalities: attestation and acknowledgment",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0059",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "receipts-and-payments"
+  ],
+  "stem": "A firm holds £2,000 of client money in its client account for a client. The firm has issued a bill for £1,200 including VAT and the client has not disputed it. May the firm withdraw £1,200 from the client account to pay its fees?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because the firm must wait until the annual accountant's report is completed."
+    },
+    {
+      "key": "B",
+      "text": "No, because client money can only be withdrawn with the client's prior written consent in every case."
+    },
+    {
+      "key": "C",
+      "text": "No, because client money may only ever be paid to the client or to a third party."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because the firm may withdraw its fees at any time once the client money is in the account."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because the firm may withdraw money properly required for payment of its fees once it has given a bill or written notification of the fees to the client."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Rule 5.1 of the SRA Accounts Rules 2019 sets out the circumstances in which money may be withdrawn from a client account. These include money properly required for a payment to or on behalf of the client, money properly required for a payment in respect of a disbursement, and money properly required for payment of the firm's fees where the firm has given a bill or written notification of the fees to the client. Here the firm has issued a bill for £1,200 including VAT, so it may withdraw that sum from the client account in payment of its fees. Option B is wrong because prior written consent is not required in every case where a bill has been given; option C is wrong because payment of properly billed fees is a permitted withdrawal; option D is wrong because the firm may not withdraw fees before giving a bill or written notification; and option A is wrong because the accountant's report is not a precondition to withdrawal of billed fees.",
+  "whyWrong": {
+    "B": "Prior written consent is not required in every case; the rules permit withdrawal of fees once a bill or written notification has been given.",
+    "C": "Client money may also be used to pay the firm's properly billed fees, not only the client or third parties.",
+    "D": "The firm may not withdraw fees at any time; it must first give a bill or written notification to the client.",
+    "A": "The annual accountant's report is not a precondition to withdrawing properly billed fees."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Accounts Rules 2019, rule 5.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors' Accounts — receipts and payments: withdrawals for fees",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

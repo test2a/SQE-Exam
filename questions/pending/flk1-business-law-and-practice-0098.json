@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0098",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-cgt-vat-and-paye"
+  ],
+  "stem": "An employer operates PAYE and Real Time Information for its employees. By when must it submit a Full Payment Submission (FPS) to HMRC in respect of a payment of wages?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Within 30 days after the end of the tax year."
+    },
+    {
+      "key": "B",
+      "text": "On or before the date on which the employees are paid."
+    },
+    {
+      "key": "C",
+      "text": "Within seven days after the end of the month in which the payment is made."
+    },
+    {
+      "key": "D",
+      "text": "Only at the end of each tax quarter."
+    },
+    {
+      "key": "E",
+      "text": "Within 14 days after the payment is made."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under Real Time Information (RTI), an employer must report payroll information to HMRC on or before each occasion on which employees are paid. The Full Payment Submission (FPS) reports the payments made, the deductions for income tax and National Insurance contributions, and other details required by HMRC. The FPS must be submitted on or before the date of payment to the employees; submitting it late may result in penalties. An Employer Payment Summary (EPS) is used in certain circumstances, for example to claim a refund or to report that no employees were paid in a period, and it has different deadlines. The employer must also pay the PAYE tax and National Insurance contributions to HMRC by the relevant payment date, usually the 22nd of the following month if paying electronically, or the 19th if paying by post. Here the FPS must be submitted on or before the date the employees are paid. Option A is wrong because reporting is not deferred to the end of the tax year; option C is wrong because the deadline is not seven days after month end; option D is wrong because RTI reporting is per payment, not only quarterly; and option E is wrong because 14 days after payment is too late.",
+  "whyWrong": {
+    "A": "RTI requires reporting on each payment, not only at the end of the tax year.",
+    "C": "The FPS deadline is on or before the payment date, not seven days after month end.",
+    "D": "RTI reporting is required for each payment, not only quarterly.",
+    "E": "The FPS must be submitted on or before the payment date; 14 days after payment is too late."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Income Tax (Pay As You Earn) Regulations 2003, regs 67B and 67D",
+      "url": "https://www.legislation.gov.uk/uksi/2003/2682/regulation/67B"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — business taxation, CGT, VAT and PAYE: RTI Full Payment Submission",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

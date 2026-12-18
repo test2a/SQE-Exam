@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0057",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "adr-and-mediation"
+  ],
+  "stem": "A claimant wins at trial but had refused to engage in mediation when the defendant proposed it. Can the court take that refusal into account when deciding costs?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because a successful party is always entitled to its costs."
+    },
+    {
+      "key": "B",
+      "text": "No, because mediation is always voluntary and refusal can never affect costs."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because an unreasonable refusal to mediate may be taken into account and may lead to a costs sanction, although refusal is not automatically penalised and the court considers all the circumstances."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because refusal to mediate automatically deprives the successful party of all its costs."
+    },
+    {
+      "key": "E",
+      "text": "Only if the parties had signed a binding mediation agreement."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Under the Civil Procedure Rules, the court has a discretion as to costs and must have regard to all the circumstances, including the conduct of the parties before and during proceedings. In Halsey v Milton Keynes General NHS Trust [2004] EWCA Civ 576 the Court of Appeal held that a successful party's unreasonable refusal to engage in mediation may be taken into account and may result in a costs sanction. However, refusal to mediate is not automatically unreasonable, and the court considers factors such as the nature of the dispute, the merits of the case, the prospects of mediation succeeding, the costs of mediation, whether mediation was suggested or encouraged by the court, and any urgency. The court should not compel parties to mediate, but it may encourage alternative dispute resolution and take unreasonable refusal into account. Here the court may consider the refusal and, if unreasonable, make a costs order against the claimant. Option A is wrong because costs are discretionary; option B is wrong because unreasonable refusal can affect costs; option D is wrong because the sanction is not automatic; and option E is wrong because a mediation agreement is not required for the court to consider refusal.",
+  "whyWrong": {
+    "A": "Costs are in the court's discretion, and a successful party is not automatically entitled to all its costs.",
+    "B": "Although mediation is voluntary, an unreasonable refusal to mediate can be taken into account in costs.",
+    "D": "Refusal to mediate does not automatically deprive the successful party of all costs; the court considers all circumstances.",
+    "E": "A binding mediation agreement is not required for the court to consider an unreasonable refusal to mediate."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Halsey v Milton Keynes General NHS Trust [2004] EWCA Civ 576; Civil Procedure Rules, r 44.2",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part44"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — ADR and mediation: refusal to mediate and costs",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

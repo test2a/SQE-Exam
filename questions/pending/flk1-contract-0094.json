@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0094",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "exemption-clauses-and-ucta"
+  ],
+  "stem": "A business's standard terms seek to exclude liability for death or personal injury caused by its negligence. Is the exclusion enforceable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, if the other party signed the contract."
+    },
+    {
+      "key": "B",
+      "text": "No, because section 2(1) of the Unfair Contract Terms Act 1977 prohibits excluding or restricting liability for death or personal injury resulting from negligence."
+    },
+    {
+      "key": "C",
+      "text": "Yes, if the clause is written in clear capital letters."
+    },
+    {
+      "key": "D",
+      "text": "Yes, if the contract is between two businesses."
+    },
+    {
+      "key": "E",
+      "text": "No, unless both parties are consumers."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 2(1) of the Unfair Contract Terms Act 1977 provides that a person cannot by reference to any contract term or to a notice given to persons generally or to particular persons exclude or restrict his liability for death or personal injury resulting from negligence. This prohibition applies to business liability and cannot be avoided by signature, clear drafting, or the fact that both parties are businesses. Section 2(2) deals with liability for other loss or damage resulting from negligence, which may be excluded or restricted only if the term satisfies the requirement of reasonableness under section 11. The Consumer Rights Act 2015 contains corresponding protections for consumer contracts. Here the exclusion of liability for death or personal injury caused by negligence is void and unenforceable. Option A is wrong because signature does not validate a clause prohibited by section 2(1); option C is wrong because clear wording does not cure the prohibition; option D is wrong because the prohibition applies to business-to-business contracts as well; and option E is wrong because the prohibition is not limited to consumer contracts.",
+  "whyWrong": {
+    "A": "Signature does not make enforceable a clause that section 2(1) prohibits.",
+    "C": "Clear or prominent wording cannot override the absolute prohibition in section 2(1).",
+    "D": "The prohibition applies to business liability, including contracts between businesses.",
+    "E": "The protection is not limited to consumer contracts; section 2(1) applies to business liability generally."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Unfair Contract Terms Act 1977, ss 2(1) and 11",
+      "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — exemption clauses and UCTA: exclusion of liability for death or personal injury",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0102",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "criminal-damage"
+  ],
+  "stem": "A man deliberately paints over graffiti on a neighbour's wall, honestly believing that the neighbour would consent to the painting. In fact, the neighbour had not consented and objects. The man is charged with basic criminal damage. Can he rely on the defence of lawful excuse?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because the owner in fact did not consent."
+    },
+    {
+      "key": "B",
+      "text": "No, because his belief was not reasonable."
+    },
+    {
+      "key": "C",
+      "text": "No, because the defence of lawful excuse applies only to aggravated criminal damage."
+    },
+    {
+      "key": "D",
+      "text": "Yes, if he honestly believed that the owner would consent to the act, because section 5(2)(a) requires an honest belief and does not require the belief to be reasonable."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because any belief about consent is a defence even if it was not honestly held."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 1(1) of the Criminal Damage Act 1971 creates the offence of basic criminal damage. Section 5(2)(a) provides a defence where the person charged believed that the person entitled to consent to the damage had consented, or would have consented if they had known of the damage and its circumstances. The belief must be honestly held, but it does not have to be reasonable. In Jaggard v Dickinson [1981] QB 527 the Divisional Court held that an honest belief that the owner would consent could provide a defence under section 5(2)(a), even though the belief was mistaken and formed while the defendant had been drinking. The defence is subjective in this respect, and the actual absence of consent does not defeat an honest belief that consent would be given. The defence applies to basic criminal damage under section 1(1), not to aggravated criminal damage under section 1(2). Here the man may rely on the defence if his belief was honest. Option A is wrong because actual lack of consent does not prevent an honest belief in consent; option B is wrong because reasonableness is not required; option C is wrong because section 5(2)(a) applies to basic criminal damage; and option E is wrong because the belief must be honestly held.",
+  "whyWrong": {
+    "A": "The actual absence of consent does not prevent the defendant from relying on an honest belief that consent would be given.",
+    "B": "Section 5(2)(a) does not require the belief to be reasonable, only honest.",
+    "C": "The defence in section 5(2)(a) applies to basic criminal damage under section 1(1), not only to aggravated criminal damage.",
+    "E": "The belief must be honestly held; a belief that is not honestly held does not attract the defence."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Jaggard v Dickinson [1981] QB 527; Criminal Damage Act 1971, s 5(2)(a)",
+      "url": "https://www.legislation.gov.uk/ukpga/1971/48/section/5"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — criminal damage: lawful excuse and belief in consent",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

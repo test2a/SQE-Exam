@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0066",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "litigation-ethics"
+  ],
+  "stem": "A solicitor receives an email from the opponent's solicitor that was sent by mistake and contains privileged legal advice. What should the solicitor do?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Use the document in the proceedings because it has been received."
+    },
+    {
+      "key": "B",
+      "text": "Delete the document and say nothing to the opponent."
+    },
+    {
+      "key": "C",
+      "text": "Notify the opponent's solicitor promptly, return or delete the document without using it, and seek the court's directions if necessary; the solicitor should not take advantage of the mistake."
+    },
+    {
+      "key": "D",
+      "text": "Send the document to the client and use it as evidence at trial."
+    },
+    {
+      "key": "E",
+      "text": "Ignore the email and continue without notifying anyone."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "A solicitor who receives a privileged document that was disclosed by mistake should not take advantage of the error. The solicitor should notify the opponent's solicitor promptly and should not use or disclose the document without the court's permission. CPR rule 31.20 provides that where a party inadvertently allows a privileged document to be inspected, the party who has inspected it may use it or its contents only with the permission of the court. The SRA Code of Conduct for Solicitors also requires solicitors to act in a way that maintains the proper administration of justice and to avoid taking unfair advantage of the opposing party. The solicitor should preserve the document pending resolution of the issue and may apply to the court for directions if the opponent does not respond or if there is a dispute about whether privilege applies. Here the solicitor should notify the opponent and return or delete the document without using it. Option A is wrong because receipt by mistake does not entitle the solicitor to use the document; option B is wrong because silence does not address the error; option D is wrong because using the document would breach the duty to the court; and option E is wrong because the solicitor should not ignore the mistake.",
+  "whyWrong": {
+    "A": "Receipt of a privileged document by mistake does not entitle the solicitor to use it.",
+    "B": "Deleting the document without telling the opponent does not deal properly with the inadvertent disclosure.",
+    "D": "Sending the document to the client and using it at trial would improperly take advantage of the mistake.",
+    "E": "Ignoring the email does not satisfy the solicitor's professional obligations; the opponent should be notified."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "Civil Procedure Rules, r 31.20; SRA Code of Conduct for Solicitors 2019",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — litigation ethics: inadvertent disclosure of privileged material",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

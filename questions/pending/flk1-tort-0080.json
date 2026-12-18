@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0080",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "negligence-duty-of-care"
+  ],
+  "stem": "A man sees a stranger in difficulty in a lake. He is a strong swimmer, but he does nothing and the stranger drowns. There is no special relationship between them and the man did not create the danger. Does the man owe a duty of care to rescue the stranger?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because every person owes a duty to rescue a stranger in peril."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the man owed a duty to take reasonable steps once he saw the swimmer."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because the owner of the lake owes a duty to provide a lifeguard in every case."
+    },
+    {
+      "key": "D",
+      "text": "No, because the man was not a trained lifeguard."
+    },
+    {
+      "key": "E",
+      "text": "No, because there is generally no duty to rescue a stranger in the absence of a special relationship, an assumption of responsibility, or the defendant having created the danger."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "The common law generally does not impose a duty of care to rescue or protect another person from harm caused by a third party or natural events. In Stovin v Wise [1996] AC 923 the House of Lords confirmed that omissions are treated differently from positive acts, and that a duty to act usually requires a special relationship, an assumption of responsibility, or the defendant's own creation of the danger. A mere bystander who sees a stranger in peril does not ordinarily owe a duty to intervene, even if intervention would be easy and the bystander is capable of helping. The position may differ where the defendant has assumed responsibility, where a statutory duty exists, where there is a special relationship such as employer and employee or parent and child, or where the defendant has created the risk. Here there is no special relationship and the man did not create the danger, so he owes no duty to rescue the stranger. Option A is wrong because no general duty to rescue exists; option B is wrong because merely seeing the danger does not create a duty; option C is wrong because no such general duty on lake owners is stated; and option D is wrong because the absence of training is not the reason.",
+  "whyWrong": {
+    "A": "There is no general duty in tort to rescue a stranger in peril.",
+    "B": "Seeing a person in danger does not by itself create a duty to act.",
+    "C": "The question concerns the bystander, and no general duty on lake owners to provide a lifeguard is imposed in every case.",
+    "D": "The man's lack of lifeguard training is not the legal reason; the absence of a duty to rescue is."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Stovin v Wise [1996] AC 923; Donoghue v Stevenson [1932] AC 562"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — negligence: duty of care and omissions",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

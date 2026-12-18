@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0112",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "theft-and-related-offences"
+  ],
+  "stem": "A man opens the unlocked back door of a shop at night and enters, intending to steal cash from the till. He is arrested by police before he reaches the till and takes nothing. Is he guilty of burglary?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because he did not actually steal anything."
+    },
+    {
+      "key": "B",
+      "text": "No, because the door was unlocked, so he was not a trespasser."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because he entered as a trespasser with intent to steal, and the offence is complete on entry."
+    },
+    {
+      "key": "D",
+      "text": "Yes, but only if he caused damage on entry."
+    },
+    {
+      "key": "E",
+      "text": "No, because burglary requires the use of force to enter."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 9(1)(a) of the Theft Act 1968 provides that a person is guilty of burglary if he enters any building or part of a building as a trespasser and with intent to commit theft, grievous bodily harm, or criminal damage. The offence is complete when the defendant enters as a trespasser with the requisite intent; it is not necessary for him actually to steal anything. Entry must be effective and substantial, but once the defendant is inside the building the offence is committed. In R v Ryan [1996] AC 677 the House of Lords considered the requirement of entry and held that a person who is partly inside a window may have entered, depending on the facts. An unlocked door does not give a person permission to enter; entering without the occupier's consent is still a trespass. Here the man entered the shop without permission and intended to steal cash, even though he took nothing. Option A is wrong because the offence is complete on entry with intent; option B is wrong because an unlocked door does not make entry lawful; option D is wrong because damage is not required for this form of burglary; and option E is wrong because force is not required.",
+  "whyWrong": {
+    "A": "The offence under section 9(1)(a) is complete on entering as a trespasser with intent to steal; actual theft is not required.",
+    "B": "An unlocked door does not mean the defendant has permission to enter; entering without consent can still be trespass.",
+    "D": "Criminal damage is not required for burglary under section 9(1)(a) where the intent is to steal.",
+    "E": "Burglary does not require force; entering through an unlocked door or open window can suffice."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Theft Act 1968, s 9(1)(a); R v Ryan [1996] AC 677",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/9"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — theft and related offences: burglary under section 9(1)(a)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

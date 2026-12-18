@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0069",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "planning-and-environmental"
+  ],
+  "stem": "Your firm acts for the owner of a former metal-finishing works in England, which she bought in 2020 for redevelopment and has never used for industrial purposes. The company that carried on the metal-finishing business was dissolved many years ago and cannot be traced. The local authority has determined that the land is contaminated land because heavy metals in the soil pose a significant risk to groundwater; after reasonable inquiry it has found no person who caused or knowingly permitted the contamination and proposes to serve a remediation notice on the owner. The owner asks whether she can be made liable to pay for the remediation when she did not cause the contamination. Which statement best describes her position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "She is liable only if the authority proves that she knew of the contamination when she bought the land."
+    },
+    {
+      "key": "B",
+      "text": "She cannot be liable because only the person who caused or knowingly permitted the contamination can be an appropriate person."
+    },
+    {
+      "key": "C",
+      "text": "She is an appropriate person as the current owner because no person who caused or knowingly permitted the contamination has been found after reasonable inquiry, although the authority may require only remediation that it considers reasonable."
+    },
+    {
+      "key": "D",
+      "text": "The Environment Agency must bear the cost because the original polluter has been dissolved."
+    },
+    {
+      "key": "E",
+      "text": "She is liable only if the authority first obtains a court order against her."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Part IIA of the Environmental Protection Act 1990 imposes a strict but qualified regime. Section 78F(2) makes a person who caused or knowingly permitted the contamination an appropriate person (Class A). Where no such person has been found after reasonable inquiry, section 78F(4) makes the owner or occupier for the time being an appropriate person (Class B). The dissolved metal-finishing company is the obvious Class A candidate, but it no longer exists and the authority has made reasonable inquiry without finding anyone. The owner is therefore an appropriate person as current owner, even though she did not cause the contamination and bought the land for redevelopment. That does not expose her to whatever the authority chooses: section 78E(4) limits remediation to what the enforcing authority considers reasonable having regard to cost and the seriousness of the harm. Options A, B, D and E are wrong: A adds a knowledge requirement that section 78F does not contain; B confines liability to those who caused or knowingly permitted the contamination; D shifts the cost to the Environment Agency without statutory basis; and E wrongly requires a court order before a remediation notice is served.",
+  "whyWrong": {
+    "A": "Section 78F does not require knowledge on the part of a current owner; Class B liability arises from ownership once no Class A person is found after reasonable inquiry.",
+    "B": "That describes Class A liability under section 78F(2) only; section 78F(4) expressly makes the current owner or occupier an appropriate person when no Class A person is found.",
+    "D": "The Environment Agency is not a fallback funder for orphaned contamination; the enforcing authority serves the remediation notice on an appropriate person, here the owner.",
+    "E": "No court order is required before a local authority serves a remediation notice under section 78E on an appropriate person."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Environmental Protection Act 1990, s 78F",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/43/section/78F"
+    },
+    {
+      "type": "statute",
+      "cite": "Environmental Protection Act 1990, s 78E(4)",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/43/section/78E"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property practice — planning, environmental and building regulation issues",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0097",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-ethics-and-aml"
+  ],
+  "stem": "An employee of a company deliberately helps a client to conceal income from HMRC so that the client can evade tax. The company had no procedures in place to prevent its employees from facilitating tax evasion. Which offence may the company commit under the Criminal Finances Act 2017?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No offence, because the company did not itself intend to evade tax."
+    },
+    {
+      "key": "B",
+      "text": "The offence of failure to prevent the facilitation of tax evasion, because the employee facilitated tax evasion and the company failed to have reasonable prevention procedures in place."
+    },
+    {
+      "key": "C",
+      "text": "Only a civil penalty for inaccurate tax returns."
+    },
+    {
+      "key": "D",
+      "text": "A data protection offence."
+    },
+    {
+      "key": "E",
+      "text": "No offence, because the client, not the company, is the taxpayer."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Part 3 of the Criminal Finances Act 2017 introduced corporate offences of failure to prevent the facilitation of tax evasion. Under section 45, a relevant body is guilty of an offence if a person associated with it facilitates the evasion of UK tax and the body has not put in place such prevention procedures as it was reasonable in all the circumstances to expect. The offence does not require the company itself to have intended to facilitate tax evasion; it is enough that an associated person, such as an employee, agent or representative, committed a facilitation offence and the company failed to have reasonable prevention procedures. Here the employee deliberately helped the client conceal income, and the company had no prevention procedures, so the company may be liable for failure to prevent the facilitation of tax evasion. Option A is wrong because the offence does not require the company's own intention; option C is wrong because the offence is criminal, not merely a civil penalty; option D is wrong because the offence concerns tax evasion facilitation; and option E is wrong because the company can be liable even though the client is the taxpayer.",
+  "whyWrong": {
+    "A": "The corporate offence of failure to prevent facilitation of tax evasion does not require the company itself to have intended to facilitate the evasion.",
+    "C": "The offence under the Criminal Finances Act 2017 is criminal, not merely a civil penalty for inaccurate returns.",
+    "D": "The offence relates to the facilitation of tax evasion, not data protection.",
+    "E": "The company can be liable for failing to prevent its employee from facilitating tax evasion even though the client is the taxpayer."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Criminal Finances Act 2017, s 45",
+      "url": "https://www.legislation.gov.uk/ukpga/2017/22/section/45"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — business ethics and AML: failure to prevent facilitation of tax evasion",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

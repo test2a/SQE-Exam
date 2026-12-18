@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0110",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "formation-offer-and-acceptance"
+  ],
+  "stem": "A customer selects a bottle of wine from a shelf in a supermarket and takes it to the checkout. At what point is a contract of sale formed between the customer and the supermarket?",
+  "options": [
+    {
+      "key": "A",
+      "text": "When the customer picks the bottle from the shelf, because the display is an offer."
+    },
+    {
+      "key": "B",
+      "text": "When the customer enters the supermarket, because the shop is open to the public."
+    },
+    {
+      "key": "C",
+      "text": "When the customer places the bottle on the checkout counter, because that is acceptance."
+    },
+    {
+      "key": "D",
+      "text": "When the cashier accepts the customer's offer to buy the goods at the checkout, because a display of goods with a price is generally an invitation to treat."
+    },
+    {
+      "key": "E",
+      "text": "Only when the customer has paid and left the supermarket."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "In Pharmaceutical Society of Great Britain v Boots Cash Chemists (Southern) Ltd [1953] 1 QB 401 the Court of Appeal held that the display of goods on a shop shelf with a price tag is generally an invitation to treat, not an offer. The customer makes the offer to buy when presenting the goods at the checkout, and the contract is formed when the cashier accepts that offer, for example by accepting payment or scanning the goods. This analysis allows the shop to decline to sell the goods at the checkout, for example where the customer is underage or the price has been misstated. A self-service display is not an offer capable of acceptance by the customer simply taking the item from the shelf. Similarly, an advertisement or price list is generally an invitation to treat. Here the contract is formed at the checkout when the cashier accepts the customer's offer. Option A is wrong because the display is generally an invitation to treat; option B is wrong because entering the shop does not form a contract; option C is wrong because placing the bottle on the counter is not necessarily acceptance by the shop; and option E is wrong because the contract is formed before the customer leaves.",
+  "whyWrong": {
+    "A": "A display of goods on a shelf is generally an invitation to treat, not an offer accepted by picking up the item.",
+    "B": "Entering a shop does not create a contract; it is merely an invitation to negotiate.",
+    "C": "The customer makes the offer at the checkout, and acceptance occurs when the cashier accepts it, not merely when the bottle is placed on the counter.",
+    "E": "The contract is formed when the cashier accepts the customer's offer, not only after payment and leaving the shop."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Pharmaceutical Society of Great Britain v Boots Cash Chemists (Southern) Ltd [1953] 1 QB 401"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — formation, offer and acceptance: display of goods and invitation to treat",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

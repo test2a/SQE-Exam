@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0076",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "consumer-contracts"
+  ],
+  "stem": "A consumer buys a new laptop from a trader, but it develops a fault within the first week and is not of satisfactory quality. Under the Consumer Rights Act 2015, what is the consumer's primary remedy within the 30-day period after delivery?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The short-term right to reject the goods and obtain a full refund."
+    },
+    {
+      "key": "B",
+      "text": "The right to require repair or replacement only, with no right to reject."
+    },
+    {
+      "key": "C",
+      "text": "The right to a price reduction only."
+    },
+    {
+      "key": "D",
+      "text": "No remedy, because the trader is entitled to repair the laptop first."
+    },
+    {
+      "key": "E",
+      "text": "The right to a credit note only."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 9 of the Consumer Rights Act 2015 implies a term into a contract for the supply of goods to a consumer that the goods are of satisfactory quality. Where goods do not conform to the contract, section 20 gives the consumer the short-term right to reject the goods within 30 days after delivery, and section 22 provides that on exercising the short-term right to reject the consumer is entitled to a refund. The consumer is not required to accept repair or replacement during this period. Here the laptop is not of satisfactory quality and the fault appeared within the first week, so the consumer may reject the goods and obtain a full refund. Option B is wrong because the right to reject is available in the 30-day period; option C is wrong because a price reduction is a remedy available after the short-term right to reject has been lost; option D is wrong because the trader cannot insist on repair during the 30-day period; and option E is wrong because the consumer is entitled to a refund, not merely a credit note.",
+  "whyWrong": {
+    "B": "The consumer has the short-term right to reject within 30 days, not merely a right to repair or replacement.",
+    "C": "A price reduction is a remedy available after the short-term right to reject has been lost, not the primary remedy within 30 days.",
+    "D": "The trader cannot insist on repairing the laptop during the 30-day period.",
+    "E": "The consumer is entitled to a full refund, not merely a credit note."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, ss 9, 20 and 22",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/22"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — consumer contracts: short-term right to reject",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

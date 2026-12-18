@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0067",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "receipts-and-payments"
+  ],
+  "stem": "A solicitor receives a cheque that represents client money in a property transaction. What must the firm do under the SRA Accounts Rules 2019?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Pay the cheque into the firm's business account and record it as a liability to the client."
+    },
+    {
+      "key": "B",
+      "text": "Pay the cheque into the client account without delay."
+    },
+    {
+      "key": "C",
+      "text": "Hold the cheque in the firm's safe until completion and then pay it into the business account."
+    },
+    {
+      "key": "D",
+      "text": "Ask the client to come to the office and collect the cheque in person."
+    },
+    {
+      "key": "E",
+      "text": "Pay the cheque into the firm's own bank account and transfer the equivalent sum to the client account at the end of the month."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Rule 4 of the SRA Accounts Rules 2019 governs the receipt and handling of client money. A firm must pay client money received into a client account without delay, unless the Rules permit a different course of action, such as paying it into a separate designated client account. Client money must not be paid into the firm's business account or mixed with the firm's own money. Where a firm receives a cheque for client money, it should be paid into the client account promptly so that the money is properly segregated and recorded on the client ledger. The firm must also keep a record of the receipt and ensure that the client account is reconciled regularly. Here the cheque representing client money must be paid into the client account without delay. Option A is wrong because client money must not be paid into the business account; option C is wrong because holding the cheque and paying it into the business account would breach the Rules; option D is wrong because returning the cheque to the client is not the required treatment; and option E is wrong because client money must not be paid into the firm's own bank account.",
+  "whyWrong": {
+    "A": "Client money must not be paid into the firm's business account.",
+    "C": "Client money must be paid into the client account without delay, not held and paid into the business account.",
+    "D": "Returning the cheque to the client is not the required treatment of client money received by the firm.",
+    "E": "Client money must not be paid into the firm's own bank account, even if an equivalent sum is transferred later."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Accounts Rules 2019, r 4",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — receipts and payments: paying client money into client account",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

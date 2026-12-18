@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0047",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "confidentiality-and-disclosure"
+  ],
+  "stem": "A solicitor acting for a client in a property purchase suspects that the transaction involves the proceeds of crime. What must the solicitor do under the Proceeds of Crime Act 2002?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Make a suspicious activity report to the National Crime Agency and not tip off the client."
+    },
+    {
+      "key": "B",
+      "text": "Disclose the suspicion to the client and ask for an explanation before taking any further step."
+    },
+    {
+      "key": "C",
+      "text": "Take no action because legal professional privilege prevents any disclosure."
+    },
+    {
+      "key": "D",
+      "text": "Report the matter to the Solicitors Regulation Authority only."
+    },
+    {
+      "key": "E",
+      "text": "Disclose the suspicion to the court immediately."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 330 of the Proceeds of Crime Act 2002 imposes a duty on persons in the regulated sector, including solicitors, to disclose to the National Crime Agency as soon as practicable where they know or suspect, or have reasonable grounds for knowing or suspecting, that another person is engaged in money laundering, and the information came to them in the course of business. Section 333A makes it an offence to tip off the client that a disclosure has been made or that an investigation is being contemplated. Legal professional privilege does not prevent a solicitor from making a required disclosure to the National Crime Agency in these circumstances. Here the solicitor must make a suspicious activity report and must not tip off the client. Option B is wrong because tipping off the client is prohibited; option C is wrong because the statutory duty requires disclosure; option D is wrong because the report goes to the National Crime Agency, not the SRA; and option E is wrong because disclosure to the court is not the statutory mechanism.",
+  "whyWrong": {
+    "B": "Tipping off the client is a criminal offence under section 333A of the Proceeds of Crime Act 2002.",
+    "C": "The statutory duty to disclose to the National Crime Agency is not prevented by legal professional privilege in these circumstances.",
+    "D": "The suspicious activity report is made to the National Crime Agency, not the Solicitors Regulation Authority.",
+    "E": "Disclosure to the court is not the statutory mechanism; the report is made to the National Crime Agency."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Proceeds of Crime Act 2002, ss 330 and 333A",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/330"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — confidentiality and disclosure: money laundering reporting and tipping off",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

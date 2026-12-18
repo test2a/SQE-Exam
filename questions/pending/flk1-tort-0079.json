@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0079",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "negligence-breach-and-causation"
+  ],
+  "stem": "A foundry worker develops a lung disease after inhaling dust at work. Some dust came from a non-negligent source and some from the employer's breach of duty. The medical evidence shows that the disease was caused cumulatively by the dust, but it cannot be shown which source caused it. What test applies to establish causation?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The 'but for' test, and the claim fails unless the defendant's dust was the sole cause."
+    },
+    {
+      "key": "B",
+      "text": "The criminal standard of proof beyond reasonable doubt."
+    },
+    {
+      "key": "C",
+      "text": "The claimant must prove that the defendant's dust was the only possible cause of the disease."
+    },
+    {
+      "key": "D",
+      "text": "The material contribution test, because where the disease is caused cumulatively, it is enough that the defendant's breach materially contributed to the harm."
+    },
+    {
+      "key": "E",
+      "text": "Res ipsa loquitur automatically applies, so the employer must disprove negligence."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "In Bonnington Castings Ltd v Wardlaw [1956] AC 613 the House of Lords considered causation where a worker developed pneumoconiosis after inhaling dust from two sources, only one of which involved the employer's breach of duty. The medical evidence could not establish that the negligent dust alone caused the disease, but it showed that the dust from both sources contributed cumulatively. The House of Lords held that the claimant did not have to prove that the defendant's dust was the sole cause. It was enough to show that the defendant's breach materially contributed to the disease. The 'but for' test is used in many cases, but it is not the only approach where the harm is cumulative and the defendant's contribution cannot be isolated. The material contribution test is particularly important in industrial disease cases. Here the claimant can succeed by showing that the employer's breach materially contributed to the lung disease. Option A is wrong because the 'but for' test is not applied rigidly to cumulative causes; option B is wrong because the civil standard is the balance of probabilities; option C is wrong because sole causation is not required; and option E is wrong because res ipsa loquitur is not automatic and does not apply in this way.",
+  "whyWrong": {
+    "A": "The 'but for' test is not applied rigidly where the harm is caused cumulatively; material contribution may suffice.",
+    "B": "Causation in a civil claim is proved on the balance of probabilities, not beyond reasonable doubt.",
+    "C": "The claimant need not prove that the defendant's dust was the only possible cause; material contribution is enough.",
+    "E": "Res ipsa loquitur is not automatic and is not the applicable test for cumulative causation here."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Bonnington Castings Ltd v Wardlaw [1956] AC 613"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — negligence: breach and causation, material contribution",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

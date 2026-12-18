@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0082",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "administration-of-estates"
+  ],
+  "stem": "A man dies intestate in England and Wales. He has no spouse or civil partner and no children or other issue. Both of his parents are still alive. Who is entitled to his estate under the intestacy rules?",
+  "options": [
+    {
+      "key": "A",
+      "text": "His brothers and sisters, because they are next in line after a spouse and children."
+    },
+    {
+      "key": "B",
+      "text": "His parents, who take the whole estate equally, because they are the next entitled relatives where there is no spouse and no issue."
+    },
+    {
+      "key": "C",
+      "text": "The Crown, because there is no spouse or issue."
+    },
+    {
+      "key": "D",
+      "text": "His parents and brothers and sisters in equal shares."
+    },
+    {
+      "key": "E",
+      "text": "The local authority, which holds the estate on statutory trusts."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The intestacy rules for England and Wales are set out in section 46 of the Administration of Estates Act 1925. Where the intestate leaves no spouse or civil partner and no issue, the estate is held on the statutory trusts for the intestate's parents. If both parents survive, they take the whole estate in equal shares. Brothers and sisters, or their issue, take only if there is no surviving parent, and more remote relatives take in a prescribed order after that. If no relatives within the statutory categories survive, the estate passes to the Crown as bona vacantia. The order of distribution is therefore spouse and issue first, then parents, then siblings and their issue, then grandparents, then uncles and aunts and their issue, and finally the Crown. Here the intestate's parents are both alive, so they take the whole estate equally and the siblings take nothing. Option A is wrong because siblings come after parents; option C is wrong because the Crown takes only if no entitled relatives survive; option D is wrong because parents exclude siblings; and option E is wrong because the local authority does not take on intestacy in this situation.",
+  "whyWrong": {
+    "A": "Brothers and sisters take only if there is no surviving parent; the parents are entitled first.",
+    "C": "The Crown takes as bona vacantia only if no relatives within the statutory categories survive.",
+    "D": "Parents exclude siblings under the statutory order of distribution, so the estate is not shared between them.",
+    "E": "The local authority does not take the estate on intestacy where surviving parents exist."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, s 46",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — administration of estates: intestacy where no spouse or issue",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

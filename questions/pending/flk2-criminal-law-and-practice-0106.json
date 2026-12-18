@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0106",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "inchoate-offences"
+  ],
+  "stem": "Two men agree to burgle a warehouse. Before they take any step to carry out the plan, they are arrested. Unknown to them, the warehouse is empty. Are they guilty of conspiracy to burgle?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because they did not do any act in furtherance of the agreement."
+    },
+    {
+      "key": "B",
+      "text": "No, because the warehouse was empty, so the offence was impossible."
+    },
+    {
+      "key": "C",
+      "text": "No, because the agreement was not in writing."
+    },
+    {
+      "key": "D",
+      "text": "Yes, but only if they had taken at least one step towards the burglary."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because conspiracy is complete on the agreement, and factual impossibility is not a defence."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 1 of the Criminal Law Act 1977 provides that a person is guilty of conspiracy if he agrees with one or more other persons that a course of conduct shall be pursued which, if carried out in accordance with their intentions, will necessarily amount to or involve the commission of an offence, or would do so but for the existence of facts which render the commission of the offence impossible. The offence is complete when the agreement is made; no act in furtherance is required. In R v Anderson [1986] AC 27 the House of Lords emphasised that the agreement must be a genuine agreement to commit the offence and that the defendant must intend to carry out his part. The agreement need not be in writing and may be inferred from conduct. Here the two men agreed to burgle the warehouse, and the fact that it was empty does not prevent conviction because section 1(1)(b) covers factual impossibility. Option A is wrong because no act in furtherance is required; option B is wrong because factual impossibility is covered by section 1(1)(b); option C is wrong because writing is not required; and option D is wrong because conspiracy is complete on the agreement.",
+  "whyWrong": {
+    "A": "Conspiracy is complete when the agreement is made; no act in furtherance is required.",
+    "B": "Section 1(1)(b) of the Criminal Law Act 1977 covers agreements that would involve an offence but for facts making it impossible.",
+    "C": "A conspiracy agreement need not be in writing and may be inferred from conduct.",
+    "D": "No step towards carrying out the burglary is required; the agreement itself completes the offence."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Criminal Law Act 1977, s 1; R v Anderson [1986] AC 27",
+      "url": "https://www.legislation.gov.uk/ukpga/1977/45/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — inchoate offences: statutory conspiracy",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

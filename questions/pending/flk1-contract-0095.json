@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0095",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "formation-offer-and-acceptance"
+  ],
+  "stem": "An offeror posts an offer to an offeree on 28 April, requiring acceptance by post. The offeree posts a properly addressed acceptance on 1 May, which arrives on 3 May. On 2 May, before the letter arrives, the offeror telephones to revoke the offer. Is a contract formed?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because the acceptance had not been received when the offer was revoked."
+    },
+    {
+      "key": "B",
+      "text": "No, because the offeror revoked the offer before acceptance was communicated."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because under the postal rule acceptance takes effect when the properly addressed letter is posted, on 1 May, and the revocation on 2 May was too late."
+    },
+    {
+      "key": "D",
+      "text": "Yes, but only if the offeror did not genuinely intend to revoke."
+    },
+    {
+      "key": "E",
+      "text": "No, because acceptance by post is never effective."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "The postal rule, established in Adams v Lindsell (1818) 1 B & Ald 681, provides that where acceptance by post is contemplated or authorised, acceptance is complete as soon as the properly addressed and stamped letter is posted, even if it never reaches the offeror or arrives late. The rule applies only where the offeror has not excluded it, for example by requiring actual receipt of acceptance. Revocation of an offer must be communicated to the offeree before acceptance is complete. Here the offeree posted a properly addressed acceptance on 1 May, so the contract was formed on that date under the postal rule. The offeror's telephone revocation on 2 May came after acceptance and was ineffective. Option A is wrong because communication of acceptance is not required under the postal rule; option B is wrong because the revocation was too late; option D is wrong because the offeror's subjective intention to revoke is irrelevant once acceptance is complete; and option E is wrong because acceptance by post can be effective under the postal rule.",
+  "whyWrong": {
+    "A": "Under the postal rule, acceptance is effective on posting and does not depend on receipt by the offeror.",
+    "B": "The revocation was made after the acceptance had already taken effect on posting, so it was too late.",
+    "D": "The offeror's subjective intention to revoke does not affect the formation of the contract after acceptance.",
+    "E": "Acceptance by post is effective under the postal rule where post is contemplated or authorised."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Adams v Lindsell (1818) 1 B & Ald 681; Household Fire and Carriage Accident Insurance Co v Grant (1879) 4 Ex D 216"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — formation: postal rule of acceptance",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

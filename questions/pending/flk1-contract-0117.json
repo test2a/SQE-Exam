@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0117",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "terms-conditions-and-warranties"
+  ],
+  "stem": "A business buys a new delivery van from a dealer. The contract contains an express term that the van will be serviced before delivery, but the dealer fails to service it and the buyer discovers this after taking delivery. The buyer wants to reject the van and recover the price. Is the term a condition or a warranty?",
+  "options": [
+    {
+      "key": "A",
+      "text": "It is a condition, because every term in a sale of goods contract is a condition."
+    },
+    {
+      "key": "B",
+      "text": "It is a warranty, because the buyer has already taken delivery of the van."
+    },
+    {
+      "key": "C",
+      "text": "It is an innominate term, so the buyer can reject only if the breach is sufficiently serious."
+    },
+    {
+      "key": "D",
+      "text": "It is a condition, because it was expressly agreed in writing."
+    },
+    {
+      "key": "E",
+      "text": "Whether it is a condition or a warranty depends on the construction of the contract and the importance of the term; an express term that is collateral or minor may be a warranty giving rise to damages only, so the buyer cannot reject unless the term is a condition or the breach is sufficiently serious."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "The classification of a term as a condition, warranty or innominate term depends on the intention of the parties as gathered from the contract and the importance of the term. A condition is a term that goes to the root of the contract, so that its breach entitles the innocent party to terminate and claim damages. A warranty is a less important term, breach of which gives rise to damages only and not to a right to terminate. The label is not conclusive: in Schuler AG v Wickman Machine Tool Sales Ltd [1974] AC 235 the House of Lords held that a clause described as a condition was in substance a warranty because the parties could not have intended that a single breach would entitle termination. Here the servicing obligation is an express term, but whether it is a condition depends on its importance and the contract's construction. If it is a warranty, the buyer's remedy is damages, not rejection. Option A is wrong because not every term is a condition; option B is wrong because taking delivery does not automatically make the term a warranty; option C is wrong because the term is not necessarily innominate; and option D is wrong because the written form and express agreement do not conclusively make a term a condition.",
+  "whyWrong": {
+    "A": "Not every term in a sale of goods contract is a condition; some are warranties or innominate terms.",
+    "B": "Acceptance of delivery does not automatically classify the term as a warranty, although it may affect the right to reject.",
+    "C": "The term is not necessarily innominate; its classification depends on construction and importance.",
+    "D": "An express written term is not automatically a condition; the parties' label is not conclusive."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Schuler AG v Wickman Machine Tool Sales Ltd [1974] AC 235"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — terms, conditions and warranties: classification of express terms",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

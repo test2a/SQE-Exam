@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0036",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "trustees-appointment-and-removal"
+  ],
+  "stem": "A trust has two trustees. One trustee dies, leaving the other trustee as the only surviving trustee. Who may appoint a replacement trustee under section 36 of the Trustee Act 1925?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The surviving trustee may appoint a replacement trustee by writing."
+    },
+    {
+      "key": "B",
+      "text": "Only the court may appoint a replacement trustee."
+    },
+    {
+      "key": "C",
+      "text": "The beneficiaries may appoint a replacement trustee by majority vote."
+    },
+    {
+      "key": "D",
+      "text": "No replacement can be appointed, so the trust must end."
+    },
+    {
+      "key": "E",
+      "text": "The deceased trustee's personal representatives automatically become trustees."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 36(1) of the Trustee Act 1925 provides that where a trustee dies, the surviving or continuing trustees or trustee for the time being, or the personal representatives of the last surviving or continuing trustee, may by writing appoint a new trustee in place of the deceased trustee. The appointment must be made by deed or by writing signed by the person appointing. Here the surviving trustee may appoint a replacement trustee by writing. Option B is wrong because a court appointment under section 41 is not required where the statutory power can be exercised; option C is wrong because the beneficiaries do not have a majority-vote power of appointment under section 36; option D is wrong because the trust does not end on the death of a trustee and a replacement may be appointed; and option E is wrong because the deceased trustee's personal representatives do not automatically become trustees, although they may exercise the power to appoint in certain circumstances.",
+  "whyWrong": {
+    "B": "A court appointment is not required where the surviving trustee can exercise the statutory power under section 36.",
+    "C": "The beneficiaries do not have a majority-vote power to appoint a replacement trustee under section 36.",
+    "D": "The trust does not end on the death of a trustee; a replacement may be appointed.",
+    "E": "The deceased trustee's personal representatives do not automatically become trustees."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Trustee Act 1925, s 36(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/section/36"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — appointment and removal of trustees: death of a trustee",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

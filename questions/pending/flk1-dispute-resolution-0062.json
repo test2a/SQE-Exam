@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0062",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "costs-and-enforcement"
+  ],
+  "stem": "What is the main difference between an order for costs on the standard basis and an order on the indemnity basis?",
+  "options": [
+    {
+      "key": "A",
+      "text": "On the standard basis, all costs are recoverable; on the indemnity basis, only fixed costs are recoverable."
+    },
+    {
+      "key": "B",
+      "text": "On the standard basis, the receiving party recovers all costs reasonably incurred; on the indemnity basis, the court resolves doubts in favour of the paying party."
+    },
+    {
+      "key": "C",
+      "text": "On the standard basis, costs must be proportionate to the matters in issue and any doubt is resolved in favour of the paying party; on the indemnity basis, costs need not be proportionate and any doubt is resolved in favour of the receiving party."
+    },
+    {
+      "key": "D",
+      "text": "On the standard basis, costs are always awarded to the defendant; on the indemnity basis, costs are always awarded to the claimant."
+    },
+    {
+      "key": "E",
+      "text": "There is no difference; the two bases are interchangeable."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "The Civil Procedure Rules distinguish between costs assessed on the standard basis and costs assessed on the indemnity basis. On the standard basis, the receiving party is entitled to a reasonable amount in respect of costs reasonably incurred, and the costs must be proportionate to the matters in issue. Any doubt as to whether costs were reasonably incurred or reasonable in amount is resolved in favour of the paying party. On the indemnity basis, the receiving party is entitled to all costs reasonably incurred, and any doubt is resolved in favour of the receiving party; the proportionality requirement does not apply in the same way. An indemnity costs order is often made where the paying party's conduct takes the case out of the norm, for example by an unreasonable refusal to settle or improper conduct. Here the standard basis requires proportionality and resolves doubts in favour of the paying party, while the indemnity basis is more generous to the receiving party. Option A is wrong because the standard basis does not recover all costs and neither basis is limited to fixed costs; option B is wrong because it reverses the doubt rule; option D is wrong because costs orders depend on the court's discretion; and option E is wrong because the bases differ.",
+  "whyWrong": {
+    "A": "The distinction is not between all costs and fixed costs; both bases involve assessment of reasonable costs.",
+    "B": "On the standard basis doubts favour the paying party; on the indemnity basis doubts favour the receiving party.",
+    "D": "Costs are discretionary and are not automatically awarded to a particular party based on the basis of assessment.",
+    "E": "The standard and indemnity bases are different and produce different assessments."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Civil Procedure Rules, rr 44.3-44.4",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part44"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — costs and enforcement: standard and indemnity basis",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

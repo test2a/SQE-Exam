@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0070",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "will-validity-and-formalities"
+  ],
+  "stem": "A testator makes a will leaving £10,000 to a friend. The friend signs the will as one of the two attesting witnesses. The will is otherwise validly executed. What is the effect on the gift to the friend?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The gift is valid if the friend was over 18 at the time of witnessing."
+    },
+    {
+      "key": "B",
+      "text": "The whole will is void because a beneficiary witnessed it."
+    },
+    {
+      "key": "C",
+      "text": "The gift is valid because the friend is not the testator's spouse."
+    },
+    {
+      "key": "D",
+      "text": "The gift is valid because there were two witnesses."
+    },
+    {
+      "key": "E",
+      "text": "The gift to the friend is void, because a beneficiary who attests the will cannot take under it, although the rest of the will remains valid."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 15 of the Wills Act 1837 provides that if any person attests the execution of a will, any gift to that person under the will is void, as is any gift to the spouse or civil partner of an attesting witness. The will itself remains valid, provided the formal requirements in section 9 of the Wills Act 1837 are satisfied. Here the friend witnessed the will, so the £10,000 gift to the friend is void, but the rest of the will remains valid. Option B is wrong because the will is not void; only the gift to the attesting witness is affected; option C is wrong because the disqualification applies to any attesting beneficiary, not only a spouse; option D is wrong because having two witnesses does not save the gift to one of them; and option A is wrong because the witness's age does not validate the gift.",
+  "whyWrong": {
+    "B": "The will remains valid; only the gift to the attesting witness is void.",
+    "C": "The disqualification applies to any beneficiary who attests, not only to a spouse.",
+    "D": "Having two witnesses does not save the gift to one of the attesting witnesses.",
+    "A": "The witness's age does not validate the gift to the attesting beneficiary."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 15",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/15"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — will validity and formalities: attesting beneficiaries",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

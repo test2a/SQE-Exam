@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0057",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "client-money-and-third-party-money"
+  ],
+  "stem": "A solicitor receives a cheque for £3,000 from a client's insurer payable to the firm in settlement of the client's claim. What must the firm do with the £3,000 under the SRA Accounts Rules 2019?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Hold it in cash in the firm's safe until the client asks for it."
+    },
+    {
+      "key": "B",
+      "text": "Pay it into the firm's business account because it was received from a third party rather than from the client."
+    },
+    {
+      "key": "C",
+      "text": "Pay it into the firm's business account because it exceeds £1,000."
+    },
+    {
+      "key": "D",
+      "text": "Deduct the firm's fees immediately and pay the balance into the business account without issuing a bill."
+    },
+    {
+      "key": "E",
+      "text": "Treat it as client money and pay it promptly into a client account, because it is money received on behalf of the client."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Rule 2.1 of the SRA Accounts Rules 2019 defines client money as money received or held by a firm for or on behalf of a client, and rule 2.3 requires client money to be paid promptly into a client account unless a limited exception applies. The source of the money is irrelevant: a cheque received from a third party such as an insurer in settlement of a client's claim is money received on behalf of the client and is therefore client money. Here the firm must treat the £3,000 as client money and pay it promptly into a client account. Option B is wrong because money received from a third party on behalf of a client is still client money; option C is wrong because there is no £1,000 threshold; option D is wrong because the firm may not appropriate client money for its fees without giving a bill or written notification as required by the rules; and option A is wrong because client money must be held in a client account, not as cash.",
+  "whyWrong": {
+    "B": "Money received from a third party on behalf of a client is still client money.",
+    "C": "There is no £1,000 threshold; the money must be paid promptly into a client account.",
+    "D": "The firm may not deduct fees from client money without giving a bill or written notification as required by the rules.",
+    "A": "Client money must be held in a client account rather than as cash in a safe."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Accounts Rules 2019, rules 2.1, 2.3 and 5",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors' Accounts — client money and third party money",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

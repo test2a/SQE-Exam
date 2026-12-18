@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0056",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "client-and-business-accounts"
+  ],
+  "stem": "A client gives a solicitor £5,000 as a deposit towards a property purchase, to be held by the firm for the client. What must the firm do under the SRA Accounts Rules 2019?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Hold the money in cash in the firm's safe indefinitely."
+    },
+    {
+      "key": "B",
+      "text": "Pay the money into the firm's business account because it exceeds £1,000."
+    },
+    {
+      "key": "C",
+      "text": "Treat the money as the firm's own money until the purchase completes."
+    },
+    {
+      "key": "D",
+      "text": "Use the money to pay the firm's own overheads and repay it on completion."
+    },
+    {
+      "key": "E",
+      "text": "Pay the money promptly into a client account, because it is client money held for or on behalf of the client."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Rule 2.1 of the SRA Accounts Rules 2019 defines client money as money received or held by a firm for or on behalf of a client, and rule 2.3 requires a firm to ensure that client money is paid promptly into a client account unless one of the limited exceptions applies, for example where an alternative arrangement is agreed in writing with the client. A deposit paid by the client towards a property purchase is money held for the client and is therefore client money. Here the firm must pay the £5,000 promptly into a client account. Option B is wrong because there is no £1,000 threshold and client money must not be paid into the business account; option C is wrong because the money is not the firm's own money; option D is wrong because client money must not be used for the firm's overheads; and option A is wrong because client money must be held in a client account rather than as cash.",
+  "whyWrong": {
+    "B": "There is no £1,000 threshold, and client money must not be paid into the firm's business account.",
+    "C": "The deposit is held for the client and is not the firm's own money.",
+    "D": "Client money must not be used to pay the firm's overheads.",
+    "A": "Client money must be held in a client account rather than as cash in a safe."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Accounts Rules 2019, rules 2.1 and 2.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors' Accounts — client and business accounts: client money",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

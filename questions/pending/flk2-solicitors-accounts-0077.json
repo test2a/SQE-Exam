@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0077",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "transfers-and-withdrawals"
+  ],
+  "stem": "A firm holds £1,000 in its client account for Client A and £50 for Client B. A disbursement of £300 is due for Client B, whose funds are insufficient. Can the firm temporarily use £250 of Client A's money to pay Client B's disbursement?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the money is in the same client account and the firm will repay Client A later."
+    },
+    {
+      "key": "B",
+      "text": "Yes, provided the firm records the loan on Client A's ledger."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because Client A has not objected."
+    },
+    {
+      "key": "D",
+      "text": "No, because the firm must have sufficient funds held on behalf of the specific client or third party to make the payment."
+    },
+    {
+      "key": "E",
+      "text": "Yes, but only if the amount is less than £500."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Rule 5.3 of the SRA Accounts Rules 2019 provides that a firm may only withdraw client money from a client account if sufficient funds are held on behalf of that specific client or third party to make the payment. Client money must be kept separate and applied only for the purpose for which it is held. The fact that Client A's money and Client B's money are in the same client account does not mean the firm can use one client's money to pay another client's obligations. If a firm needs to pay a disbursement for Client B and Client B has not provided sufficient funds, the firm should ask Client B to provide the shortfall, or pay the disbursement from its own funds and then recover it from Client B in accordance with the retainer. Here the firm cannot use Client A's money to pay Client B's disbursement. Option A is wrong because the money is held for different clients; option B is wrong because recording the loan does not make it permissible; option C is wrong because Client A's consent does not cure the breach; and option E is wrong because the prohibition applies regardless of the amount.",
+  "whyWrong": {
+    "A": "Client money held for one client cannot be used to pay another client's obligations merely because both funds are in the same client account.",
+    "B": "Recording the use as a loan on Client A's ledger does not make the withdrawal permissible under the Rules.",
+    "C": "Client A's lack of objection does not authorise the firm to use Client A's money for Client B's disbursement.",
+    "E": "The prohibition applies regardless of the amount involved."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "SRA Accounts Rules 2019, r 5.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — transfers and withdrawals: sufficient funds for the specific client",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0057",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "registered-land-priority-and-protection"
+  ],
+  "stem": "A registered title contains a restriction requiring that no disposition of the land be registered without the written consent of a named beneficiary. The registered proprietor sells the land without obtaining that consent. Can the buyer register the transfer?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the buyer paid full value and the transfer was executed by deed."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because restrictions do not affect dispositions for value."
+    },
+    {
+      "key": "C",
+      "text": "No, because the registrar must give effect to the restriction and must not register a disposition that contravenes it; the buyer should ensure the restriction is complied with or removed before completion."
+    },
+    {
+      "key": "D",
+      "text": "No, because the transfer is automatically void."
+    },
+    {
+      "key": "E",
+      "text": "Yes, but only if the buyer occupies the land."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Under the Land Registration Act 2002, a restriction is an entry in the register that regulates the circumstances in which a disposition of a registered estate or charge may be made or registered. Section 41 provides that the registrar must give effect to a restriction. A restriction may require the consent of a named person or body before a disposition is registered, or prohibit a disposition unless specified conditions are met. If a transfer is executed in contravention of a restriction, the registrar will not register it, so the buyer may not acquire the legal estate. The restriction does not necessarily make the transfer void, but it prevents registration and may leave the buyer with an equitable interest or a claim against the seller. A buyer's solicitor should inspect the register and ensure that any restriction is complied with, or apply to the registrar or court for its removal or modification, before completing. Here the transfer cannot be registered without the named beneficiary's consent. Option A is wrong because payment and a deed do not override a restriction; option B is wrong because restrictions bind dispositions; option D is wrong because the transfer is not automatically void, although registration may be blocked; and option E is wrong because occupation does not satisfy the restriction.",
+  "whyWrong": {
+    "A": "Payment of full value and execution by deed do not override a restriction entered in the register.",
+    "B": "Restrictions are specifically intended to regulate dispositions, including dispositions for value.",
+    "D": "The transfer is not automatically void, but the registrar must give effect to the restriction and may refuse registration.",
+    "E": "Occupation of the land does not satisfy a restriction requiring a named beneficiary's consent."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 41",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/41"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — registered land priority and protection: restrictions",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

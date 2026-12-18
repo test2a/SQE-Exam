@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0069",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "negligence-duty-of-care"
+  ],
+  "stem": "In a novel situation where the existence of a duty of care in negligence is not already established, which test does the court apply?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Whether the defendant's conduct was morally blameworthy."
+    },
+    {
+      "key": "B",
+      "text": "Whether the claimant suffered any loss, regardless of foreseeability."
+    },
+    {
+      "key": "C",
+      "text": "Whether the defendant intended to cause harm."
+    },
+    {
+      "key": "D",
+      "text": "Whether the parties had entered into a contract."
+    },
+    {
+      "key": "E",
+      "text": "Whether harm was reasonably foreseeable, there was sufficient proximity between the parties, and it is fair, just and reasonable to impose a duty of care."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "In Caparo Industries plc v Dickman [1990] 2 AC 605 the House of Lords identified the ingredients of a duty of care in negligence: the harm must be reasonably foreseeable, there must be a relationship of proximity between the claimant and the defendant, and it must be fair, just and reasonable to impose a duty of care. These are not a single formula but a framework for deciding novel cases, and the court also considers whether imposing a duty would be consistent with existing categories of liability and with policy considerations. Foreseeability alone is not sufficient, and proximity and fairness are assessed on the facts. Here the Caparo test applies. Option A is wrong because moral blameworthiness is not the test; option B is wrong because foreseeability is required; option C is wrong because intention is not required for negligence; and option D is wrong because a contract is not necessary for a duty of care in tort.",
+  "whyWrong": {
+    "A": "Moral blameworthiness is not the test for a duty of care in negligence.",
+    "B": "Foreseeability of harm is an essential element; loss alone is not enough.",
+    "C": "Intention is not required for negligence; carelessness is the basis of liability.",
+    "D": "A contract is not necessary for a duty of care in tort."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Caparo Industries plc v Dickman [1990] 2 AC 605"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — negligence: duty of care and the Caparo test",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

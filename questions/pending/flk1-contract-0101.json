@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0101",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "remedies-equitable-and-restituion"
+  ],
+  "stem": "A builder carries out work at the request of a homeowner without a concluded contract as to price. What restitutionary claim may the builder bring for the work done?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Specific performance of the contract."
+    },
+    {
+      "key": "B",
+      "text": "An injunction restraining the homeowner from using the work."
+    },
+    {
+      "key": "C",
+      "text": "A claim for liquidated damages."
+    },
+    {
+      "key": "D",
+      "text": "A claim for a quantum meruit, that is, a reasonable sum for the work done and benefit conferred."
+    },
+    {
+      "key": "E",
+      "text": "A claim for an account of profits."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Where work is carried out at the request of another person but there is no enforceable contract fixing the price, the law of restitution may allow the provider to recover a reasonable sum for the work done. This claim is known as a quantum meruit, meaning 'as much as he has deserved'. In British Steel Corp v Cleveland Bridge and Engineering Co Ltd [1984] 1 All ER 504 the court recognised that a party who performs work at the request of another in the expectation of a contract may recover a reasonable sum where no contract is concluded. The claim is restitutionary and is measured by the value of the benefit conferred or the reasonable value of the services, rather than by an agreed contractual price. It is distinct from damages for breach of contract, specific performance, an injunction and an account of profits. Here the builder may claim a quantum meruit for the work done. Option A is wrong because specific performance requires a concluded contract; option B is wrong because an injunction is not the appropriate restitutionary remedy; option C is wrong because liquidated damages require a contractual provision; and option E is wrong because an account of profits is not the measure for work done.",
+  "whyWrong": {
+    "A": "Specific performance is an equitable remedy for breach of a concluded contract and is not available here.",
+    "B": "An injunction restrains conduct; it is not a remedy to recover payment for work done.",
+    "C": "Liquidated damages depend on an agreed contractual clause, which is absent here.",
+    "E": "An account of profits is not the measure for work done; quantum meruit claims a reasonable sum."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "British Steel Corp v Cleveland Bridge and Engineering Co Ltd [1984] 1 All ER 504"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — equitable remedies and restitution: quantum meruit",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0054",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "billing-vat-and-disbursements"
+  ],
+  "stem": "A solicitor pays a court fee of £200 on behalf of a client as the client's agent and includes it on the client's bill. How should the £200 be treated for VAT purposes?",
+  "options": [
+    {
+      "key": "A",
+      "text": "As a disbursement, shown separately on the bill, with no VAT charged by the firm on the £200 because it is not consideration for the firm's own supply."
+    },
+    {
+      "key": "B",
+      "text": "As part of the firm's fees, with VAT charged on the £200 in addition to the firm's own fees."
+    },
+    {
+      "key": "C",
+      "text": "As a disbursement on which the firm must charge VAT at the standard rate."
+    },
+    {
+      "key": "D",
+      "text": "As a payment that cannot be shown on the bill at all."
+    },
+    {
+      "key": "E",
+      "text": "As a disbursement on which VAT is charged at the reduced rate of 5 per cent."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "For VAT purposes, a disbursement is a payment made by an agent on behalf of a principal to a third party where the agent is acting as the client's agent, the client is liable to pay the third party, and the payment is specifically identified and shown separately on the bill. A genuine disbursement is not consideration for the firm's own supply, so the firm does not charge VAT on it; the third party's own VAT position applies. HMRC VAT Notice 700 section 25 sets out the conditions for treating a payment as a disbursement. Here the court fee paid as the client's agent is a disbursement shown separately, and the firm does not charge VAT on the £200. Option B is wrong because the firm is not making its own supply of the court fee; option C is wrong because VAT is not charged on a genuine disbursement; option D is wrong because a disbursement may be shown separately on the bill; and option E is wrong because the reduced rate does not apply to a genuine disbursement.",
+  "whyWrong": {
+    "B": "The firm is not making its own supply of the court fee, so the £200 is not part of its VATable fees.",
+    "C": "The firm does not charge VAT on a genuine disbursement paid as the client's agent.",
+    "D": "A disbursement may and normally should be shown separately on the bill.",
+    "E": "The reduced rate of 5 per cent does not apply to a genuine disbursement."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "HMRC VAT Notice 700, section 25 (disbursements)",
+      "url": "https://www.gov.uk/guidance/vat-guide-notice-700"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors' Accounts — billing, VAT and disbursements",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

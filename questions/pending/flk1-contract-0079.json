@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0079",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "exemption-clauses-and-ucta"
+  ],
+  "stem": "A business contracts on its standard written terms with another business and includes a clause excluding liability for death or personal injury caused by its negligence. Is the exclusion clause effective?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because section 2(1) of the Unfair Contract Terms Act 1977 prohibits excluding or restricting liability for death or personal injury resulting from negligence."
+    },
+    {
+      "key": "B",
+      "text": "Yes, provided the clause is reasonable between the parties."
+    },
+    {
+      "key": "C",
+      "text": "Yes, provided the clause is printed in bold and signed by both parties."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because both parties are businesses of equal bargaining power."
+    },
+    {
+      "key": "E",
+      "text": "No, because exemption clauses are always void in business-to-business contracts."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 2(1) of the Unfair Contract Terms Act 1977 provides that a person cannot by reference to any contract term or notice exclude or restrict his liability for death or personal injury resulting from negligence. This prohibition is absolute and is not subject to the reasonableness test in section 11. By contrast, section 2(2) allows liability for other loss or damage resulting from negligence to be excluded or restricted if the term satisfies the requirement of reasonableness. Here the clause excludes liability for death or personal injury caused by negligence, so it is ineffective regardless of whether it is reasonable or signed. Option B is wrong because the reasonableness test does not apply to section 2(1); option C is wrong because printing and signature cannot validate a clause prohibited by section 2(1); option D is wrong because equal bargaining power does not save the clause; and option E is wrong because some exemptions between businesses are permitted if reasonable, although not for death or personal injury caused by negligence.",
+  "whyWrong": {
+    "B": "The reasonableness test does not apply to section 2(1), which absolutely prohibits excluding liability for death or personal injury caused by negligence.",
+    "C": "Printing in bold and signature cannot validate a clause prohibited by section 2(1).",
+    "D": "Equal bargaining power does not save a clause prohibited by section 2(1).",
+    "E": "Exemption clauses are not always void between businesses; some are permitted if reasonable, but not for death or personal injury caused by negligence."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Unfair Contract Terms Act 1977, s 2(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — exemption clauses and UCTA: liability for death or personal injury",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

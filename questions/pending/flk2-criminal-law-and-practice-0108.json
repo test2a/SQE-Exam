@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0108",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "non-fatal-offences"
+  ],
+  "stem": "A defendant punches a victim in the face, causing a fractured cheekbone. He did not intend to cause grievous bodily harm but foresaw that his punch might cause some harm. He is charged with maliciously inflicting grievous bodily harm under section 20 of the Offences Against the Person Act 1861. Can he be convicted?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because section 20 requires an intention to cause grievous bodily harm."
+    },
+    {
+      "key": "B",
+      "text": "No, because a fractured cheekbone cannot amount to grievous bodily harm."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because section 20 requires intention or recklessness as to some harm, and grievous bodily harm was in fact caused."
+    },
+    {
+      "key": "D",
+      "text": "Yes, but only if he intended to cause actual bodily harm."
+    },
+    {
+      "key": "E",
+      "text": "No, because recklessness is never sufficient for an offence against the person."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 20 of the Offences Against the Person Act 1861 creates the offence of unlawfully and maliciously wounding or inflicting grievous bodily harm. The word 'maliciously' means that the defendant intended to cause some harm or was reckless as to whether some harm would be caused. It does not require an intention to cause grievous bodily harm; that specific intention is required for the more serious offence under section 18. In R v Savage [1992] 1 AC 699 and R v Parmenter [1992] 1 AC 699 the House of Lords confirmed that section 20 requires proof of intention or recklessness as to some harm, although the harm actually caused must be grievous bodily harm. Grievous bodily harm means really serious harm, and a fractured cheekbone may amount to such harm depending on the evidence. Here the defendant foresaw that his punch might cause some harm and the victim suffered a fractured cheekbone. Option A is wrong because section 20 does not require intention to cause grievous bodily harm; option B is wrong because a fractured cheekbone can amount to grievous bodily harm; option D is wrong because section 20 requires recklessness or intention as to some harm, not intention to cause actual bodily harm; and option E is wrong because recklessness is sufficient for section 20.",
+  "whyWrong": {
+    "A": "Section 20 requires intention or recklessness as to some harm; intention to cause grievous bodily harm is required for section 18, not section 20.",
+    "B": "Grievous bodily harm means really serious harm, and a fractured cheekbone may amount to such harm.",
+    "D": "Section 20 does not require intention to cause actual bodily harm; recklessness as to some harm is sufficient.",
+    "E": "Recklessness as to some harm is sufficient for section 20 of the Offences Against the Person Act 1861."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "R v Savage [1992] 1 AC 699; R v Parmenter [1992] 1 AC 699; Offences Against the Person Act 1861, s 20",
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/24-25/100/section/20"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — non-fatal offences: section 20 grievous bodily harm",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

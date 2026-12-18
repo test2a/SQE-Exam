@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0060",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "variation-of-trusts"
+  ],
+  "stem": "A trust holds property for the settlor's adult children for life, with the remainder to the settlor's grandchildren, some of whom are not yet born. The adult beneficiaries want to vary the trust to sell a difficult asset. What is required because of the interests of the unborn grandchildren?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Nothing, because the adult beneficiaries can agree to the variation on behalf of the unborn grandchildren."
+    },
+    {
+      "key": "B",
+      "text": "The consent of the settlor is required in every case."
+    },
+    {
+      "key": "C",
+      "text": "The variation must be approved by the Charity Commission."
+    },
+    {
+      "key": "D",
+      "text": "The court's approval under section 1 of the Variation of Trusts Act 1958 is required on behalf of the unborn or contingent beneficiaries, and the court must be satisfied that the variation is for their benefit."
+    },
+    {
+      "key": "E",
+      "text": "The trust can only be varied by a further Act of Parliament."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 1 of the Variation of Trusts Act 1958 allows the court to approve a variation of a trust on behalf of beneficiaries who cannot consent for themselves, such as minors, persons lacking capacity, and beneficiaries who are unascertained or unborn. Where a proposed variation affects the interests of unborn or contingent beneficiaries, the court's approval is required on their behalf. The court will only approve the variation if it is satisfied that it is for the benefit of the beneficiary concerned. The court's approval, together with the consent of the adult beneficiaries who are absolutely entitled or competent to consent, gives the variation effect as if it had been made by the settlor. The rule in Saunders v Vautier may allow adult beneficiaries who are together absolutely entitled to terminate the trust, but it cannot bind the interests of unborn remaindermen. Here the unborn grandchildren's interests require the court's approval under the 1958 Act. Option A is wrong because adult beneficiaries cannot consent for unborn beneficiaries; option B is wrong because settlor consent is not generally required where the variation is approved under the Act; option C is wrong because the Charity Commission is not the approving body for private trusts; and option E is wrong because the 1958 Act provides the mechanism.",
+  "whyWrong": {
+    "A": "Adult beneficiaries cannot consent on behalf of unborn grandchildren whose interests are affected.",
+    "B": "The settlor's consent is not generally required for a variation approved by the court and the competent beneficiaries.",
+    "C": "The Charity Commission does not approve variations of private trusts; the court does so under the Variation of Trusts Act 1958.",
+    "E": "An Act of Parliament is not required; section 1 of the Variation of Trusts Act 1958 provides for court approval."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Variation of Trusts Act 1958, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/Eliz2/6-7/53/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — variation of trusts: court approval for unborn beneficiaries",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

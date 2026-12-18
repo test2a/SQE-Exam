@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0076",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "intestacy"
+  ],
+  "stem": "A person dies intestate in 2026/27 leaving a spouse and two children, and an estate of £600,000 including personal chattels worth £20,000, with no debts. Ignoring interest, how much do the children receive in total under the intestacy rules?",
+  "options": [
+    {
+      "key": "A",
+      "text": "£129,000."
+    },
+    {
+      "key": "B",
+      "text": "£258,000."
+    },
+    {
+      "key": "C",
+      "text": "£300,000."
+    },
+    {
+      "key": "D",
+      "text": "£139,000."
+    },
+    {
+      "key": "E",
+      "text": "£322,000."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Where a person dies intestate survived by a spouse or civil partner and children, the surviving spouse is entitled to the deceased's personal chattels, a statutory legacy of £322,000 (for deaths on or after 26 July 2023), and half of the residue absolutely; the children take the other half of the residue on the statutory trusts. Here the estate is £600,000, including personal chattels worth £20,000. The spouse first receives the chattels (£20,000) and the statutory legacy (£322,000), leaving a residue of £600,000 − £20,000 − £322,000 = £258,000. The spouse takes half of the residue (£129,000), and the children share the other half, which is £129,000. The children therefore receive £129,000 in total. Option B is wrong because £258,000 is the whole residue, not the children's half; option C is wrong because £300,000 is half the estate without deducting the chattels and statutory legacy; option D is wrong because £139,000 does not reflect the correct calculation; and option E is wrong because £322,000 is the statutory legacy payable to the spouse.",
+  "whyWrong": {
+    "B": "£258,000 is the whole residue after the chattels and statutory legacy, not the children's half share.",
+    "C": "£300,000 is half the estate without deducting the personal chattels and statutory legacy.",
+    "D": "£139,000 does not reflect the correct calculation of the children's share.",
+    "E": "£322,000 is the statutory legacy payable to the spouse, not the children's share."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, s 46 (as amended); Family Provision (Intestate Succession) Order 2023",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — intestacy: spouse and children 2026/27",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

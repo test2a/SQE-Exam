@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0093",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "administration-of-estates"
+  ],
+  "stem": "An intestate dies leaving a spouse and two children. The net estate, excluding personal chattels, is £500,000. Which statement best describes the spouse's entitlement under the Administration of Estates Act 1925?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The spouse takes £250,000 and the children take £250,000."
+    },
+    {
+      "key": "B",
+      "text": "The spouse takes the personal chattels, a statutory legacy of £322,000 and half of the remaining £178,000 (£89,000), and the children share the other £89,000 on statutory trusts."
+    },
+    {
+      "key": "C",
+      "text": "The spouse takes the whole £500,000 and the children take nothing."
+    },
+    {
+      "key": "D",
+      "text": "The spouse takes only £322,000 and the children take £178,000."
+    },
+    {
+      "key": "E",
+      "text": "The spouse takes nothing because the deceased left children."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under section 46(1) of the Administration of Estates Act 1925, where an intestate leaves a spouse and issue, the spouse takes the personal chattels absolutely, a statutory legacy (currently £322,000 for deaths on or after 26 July 2023) with interest, and one half of the residuary estate absolutely; the other half of the residue is held on statutory trusts for the children. Here the net estate excluding personal chattels is £500,000. After deducting the statutory legacy of £322,000, the residue is £500,000 minus £322,000, which is £178,000. The spouse takes half of that residue, £89,000, in addition to the £322,000, making £411,000 in total excluding personal chattels, and the children share the remaining £89,000. Option A is wrong because the estate is not divided equally between spouse and children; option C is wrong because the children are entitled to half the residue; option D is wrong because the spouse is also entitled to half the residue; and option E is wrong because the spouse takes a substantial entitlement.",
+  "whyWrong": {
+    "A": "The estate is not divided equally between spouse and children; the statutory legacy and residue rules apply.",
+    "C": "The children are entitled to half of the residue, so the spouse does not take the whole estate.",
+    "D": "The spouse is also entitled to half of the residue after deducting the statutory legacy, not just the legacy.",
+    "E": "The spouse takes the personal chattels, the statutory legacy and half the residue even where there are children."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, s 46(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — administration of estates: intestacy spouse and children",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

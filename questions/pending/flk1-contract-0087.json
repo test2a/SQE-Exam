@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0087",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "terms-conditions-and-warranties"
+  ],
+  "stem": "A term in a commercial contract is a condition. What is the effect of a breach of that term by one party?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The innocent party may treat the contract as discharged and claim damages."
+    },
+    {
+      "key": "B",
+      "text": "The innocent party may claim damages only and cannot terminate the contract."
+    },
+    {
+      "key": "C",
+      "text": "The contract becomes automatically void from the outset."
+    },
+    {
+      "key": "D",
+      "text": "The innocent party must obtain a court order before terminating the contract."
+    },
+    {
+      "key": "E",
+      "text": "The innocent party may recover only nominal damages."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A condition is a term which goes to the root of the contract, so that breach of it entitles the innocent party to treat the contract as discharged and to claim damages. The distinction between conditions and warranties was explained in cases such as Bettini v Gye (1876) 1 QBD 183 and Poussard v Spiers (1876) 1 QBD 410. By contrast, a breach of warranty entitles the innocent party to damages only, without the right to terminate. Whether a term is a condition depends on the construction of the contract, and the parties may make time of the essence. Here breach of a condition entitles the innocent party to terminate and claim damages. Option B is wrong because that is the effect of breach of a warranty; option C is wrong because the contract is not void from the outset but may be discharged for the future; option D is wrong because no court order is required to terminate; and option E is wrong because substantial damages may be claimed.",
+  "whyWrong": {
+    "B": "Damages only is the remedy for breach of a warranty, not a condition.",
+    "C": "The contract is not void from the outset; the innocent party may elect to discharge it for the future.",
+    "D": "No court order is required before the innocent party terminates for breach of condition.",
+    "E": "Substantial damages may be claimed for breach of a condition, not merely nominal damages."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Bettini v Gye (1876) 1 QBD 183; Poussard v Spiers (1876) 1 QBD 410"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — terms: conditions and warranties",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

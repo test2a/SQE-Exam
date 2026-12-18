@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0052",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "constructive-trusts"
+  ],
+  "stem": "A lender advances £500,000 to a company solely for the purpose of paying a dividend to its shareholders. Before the dividend is paid, the company becomes insolvent. The lender claims the money is held on trust for it. What is the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No trust arises, because the lender made an outright loan and the company is free to use the money as it wishes."
+    },
+    {
+      "key": "B",
+      "text": "A resulting trust arises for the company's shareholders."
+    },
+    {
+      "key": "C",
+      "text": "No trust arises, because trusts cannot arise in commercial transactions."
+    },
+    {
+      "key": "D",
+      "text": "A Quistclose trust arises, because the money was advanced for a specific purpose and is not at the company's free disposal; if the purpose fails, the money is held on trust for the lender."
+    },
+    {
+      "key": "E",
+      "text": "The lender becomes a secured creditor automatically."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "In Barclays Bank Ltd v Quistclose Investments Ltd [1970] AC 567 the House of Lords recognised that where money is advanced for a specific purpose, the recipient does not have the free disposal of the funds and a trust may arise. The funds are held on trust for the purpose, and if the purpose fails, the beneficial interest in the money reverts to the lender under a resulting trust. In Twinsectra Ltd v Yardley [2002] UKHL 12 the House of Lords explained the Quistclose trust as a resulting trust arising at the time the funds are advanced, subject to the power to apply them for the specified purpose. Here the lender advanced £500,000 solely to pay a dividend, and the purpose failed on insolvency, so the money is held on trust for the lender and does not form part of the company's general assets available to other creditors. Option A is wrong because the purpose restriction prevents free disposal; option B is wrong because the trust is for the lender, not the shareholders; option C is wrong because trusts can arise in commercial contexts; and option E is wrong because a trust is not a secured charge.",
+  "whyWrong": {
+    "A": "The lender's purpose restriction meant the company did not have free disposal of the funds, so an outright loan analysis is incorrect.",
+    "B": "Any resulting trust arises for the lender, not for the company's shareholders.",
+    "C": "Quistclose trusts are recognised in commercial transactions where funds are advanced for a specific purpose.",
+    "E": "A Quistclose trust gives the lender a beneficial interest in the funds, not an automatically registered security interest."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Barclays Bank Ltd v Quistclose Investments Ltd [1970] AC 567; Twinsectra Ltd v Yardley [2002] UKHL 12"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — constructive and resulting trusts: Quistclose trusts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

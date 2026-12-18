@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0115",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "remedies-damages"
+  ],
+  "stem": "A buyer contracts to buy 1,000 tonnes of wheat from a seller for delivery on 1 May. The seller fails to deliver. The buyer could have bought replacement wheat on the market on 1 May at a slightly higher price but decides to wait, hoping the seller will perform. By June the market price has risen sharply and the buyer buys replacement wheat at a much higher price. What is the buyer's position in claiming damages?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The buyer can recover the whole June price difference because the seller caused the loss by failing to deliver."
+    },
+    {
+      "key": "B",
+      "text": "The buyer can recover nothing because the buyer failed to mitigate by buying on 1 May."
+    },
+    {
+      "key": "C",
+      "text": "The buyer can recover the June price difference plus damages for disappointment."
+    },
+    {
+      "key": "D",
+      "text": "The buyer can recover only nominal damages because the seller's breach was not the cause of the loss."
+    },
+    {
+      "key": "E",
+      "text": "The buyer can recover damages but is expected to take reasonable steps to mitigate the loss, so the buyer cannot recover the additional loss that could reasonably have been avoided by buying replacement wheat on 1 May."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A claimant in a breach of contract claim must take reasonable steps to mitigate the loss caused by the breach. If the claimant fails to do so, they cannot recover loss that could reasonably have been avoided, although unavoidable loss remains recoverable. In British Westinghouse Electric and Manufacturing Co Ltd v Underground Electric Railways Co of London Ltd [1912] AC 673 the House of Lords held that a claimant cannot recover for losses avoidable by reasonable action. Where goods are readily available on the market, the buyer is generally expected to buy substitute goods within a reasonable time. Here the buyer could have bought replacement wheat on 1 May at a slightly higher price but chose to wait. The buyer can recover the loss measured by the 1 May price difference but not the additional loss caused by waiting. Option A is wrong because the buyer cannot recover avoidable loss; option B is wrong because the buyer can recover the 1 May price difference, not nothing; option C is wrong because disappointment damages are not generally available in commercial sale of goods cases and the additional loss was avoidable; and option D is wrong because the buyer has suffered a recoverable loss.",
+  "whyWrong": {
+    "A": "The buyer cannot recover the additional loss that could reasonably have been avoided by buying on 1 May.",
+    "B": "The buyer can still recover the loss measured by the market price on 1 May, so the failure to mitigate does not eliminate all damages.",
+    "C": "The June price rise was avoidable and disappointment damages are not generally available in commercial sales.",
+    "D": "The buyer has suffered a real loss from the seller's breach and is not limited to nominal damages."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "British Westinghouse Electric and Manufacturing Co Ltd v Underground Electric Railways Co of London Ltd [1912] AC 673"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — remedies and damages: mitigation of loss",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

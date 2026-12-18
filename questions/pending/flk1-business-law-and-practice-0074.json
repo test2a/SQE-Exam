@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0074",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-cgt-vat-and-paye"
+  ],
+  "stem": "In the tax year 2026/27, a higher-rate taxpayer sells a residential investment property and realises a chargeable gain of £60,000. She has no other gains and has not used her annual exempt amount. What is her capital gains tax liability?",
+  "options": [
+    {
+      "key": "A",
+      "text": "£15,960."
+    },
+    {
+      "key": "B",
+      "text": "£14,400."
+    },
+    {
+      "key": "C",
+      "text": "£10,260."
+    },
+    {
+      "key": "D",
+      "text": "£12,000."
+    },
+    {
+      "key": "E",
+      "text": "£13,680."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "For the tax year 2026/27 the capital gains tax annual exempt amount is £3,000, and a higher or additional rate taxpayer pays capital gains tax at 24 per cent on residential property gains. The taxable gain is £60,000 minus the £3,000 annual exempt amount, which equals £57,000. The tax is £57,000 times 24 per cent, which equals £13,680. Option B is wrong because it ignores the annual exempt amount: £60,000 times 24 per cent is £14,400. Option C is wrong because it applies the basic rate of 18 per cent: £57,000 times 18 per cent is £10,260. Option D is wrong because it applies 20 per cent to the whole gain: £60,000 times 20 per cent is £12,000. Option A is wrong because it applies the former 28 per cent residential property rate: £57,000 times 28 per cent is £15,960.",
+  "whyWrong": {
+    "B": "Ignores the £3,000 annual exempt amount: £60,000 times 24% is £14,400.",
+    "C": "Applies the basic rate of 18% instead of the higher rate of 24%: £57,000 times 18% is £10,260.",
+    "D": "Applies 20% to the whole gain: £60,000 times 20% is £12,000.",
+    "A": "Applies the former 28% residential property rate: £57,000 times 28% is £15,960."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "GOV.UK, Capital Gains Tax rates and allowances (2026 to 2027: annual exempt amount £3,000; higher rate 24%)",
+      "url": "https://www.gov.uk/capital-gains-tax/rates"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — business taxation (CGT): residential property gain 2026/27",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

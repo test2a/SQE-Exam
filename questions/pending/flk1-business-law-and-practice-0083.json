@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0083",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "shares-and-shareholders"
+  ],
+  "stem": "A shareholder holds 26 per cent of the ordinary shares in a private limited company. The board proposes a special resolution to amend the company's articles. Can the shareholder block the resolution?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because a special resolution requires at least 75 per cent of the votes cast, so a 26 per cent holding can block it."
+    },
+    {
+      "key": "B",
+      "text": "No, because a special resolution requires only a simple majority of the votes cast."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because a special resolution requires the unanimous consent of all shareholders."
+    },
+    {
+      "key": "D",
+      "text": "No, because the board of directors can pass the resolution without shareholder approval."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because a 26 per cent shareholder can veto every decision of the board."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 283 of the Companies Act 2006 defines a special resolution as a resolution passed by a majority of not less than 75 per cent of the votes cast by members entitled to vote. A shareholder holding 26 per cent of the ordinary shares can therefore block a special resolution, because the remaining 74 per cent is less than the required 75 per cent majority. Here the shareholder can block the amendment of the articles. Option B is wrong because an ordinary resolution requires a simple majority, but a special resolution requires 75 per cent; option C is wrong because unanimous consent is not required for a special resolution; option D is wrong because the board cannot amend the articles without a special resolution of the shareholders; and option E is wrong because a 26 per cent shareholder does not have a general veto over board decisions, only the ability to block a special resolution.",
+  "whyWrong": {
+    "B": "An ordinary resolution requires a simple majority, but a special resolution requires at least 75 per cent.",
+    "C": "Unanimous consent is not required; a special resolution requires a 75 per cent majority.",
+    "D": "The board of directors cannot amend the articles without a special resolution of the shareholders.",
+    "E": "A 26 per cent shareholder cannot veto every board decision, only block a special resolution."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 283",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/283"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — shares and shareholders: special resolutions",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

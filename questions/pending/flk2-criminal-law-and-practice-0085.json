@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0085",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "causation"
+  ],
+  "stem": "A defendant stabs a victim, who is taken to hospital and later dies after receiving negligent medical treatment. Which statement best describes the defendant's liability for the death?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The defendant is automatically absolved because the medical treatment was negligent."
+    },
+    {
+      "key": "B",
+      "text": "The defendant is liable only if the doctors intended the victim to die."
+    },
+    {
+      "key": "C",
+      "text": "The defendant's act remains an operating and substantial cause of death unless the medical treatment was so independent and potent that the original wound was merely part of the history."
+    },
+    {
+      "key": "D",
+      "text": "The defendant is liable only if the victim died immediately at the scene."
+    },
+    {
+      "key": "E",
+      "text": "The defendant is never liable for death once the victim receives medical treatment."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "For a defendant to be guilty of murder or manslaughter, the prosecution must prove both factual and legal causation. Factual causation is usually established by the 'but for' test, and legal causation requires the defendant's act to be a significant or operating cause of death. In R v Cheshire [1991] 1 WLR 844 the Court of Appeal held that negligent medical treatment does not break the chain of causation unless it is so independent of the defendant's act and in itself so potent in causing death that the defendant's contribution can be disregarded as insignificant. Similarly, in R v Jordan (1956) 40 Cr App R 152 medical treatment that was palpably wrong broke the chain, but that case is exceptional. Here the defendant's stab wound remains an operating and substantial cause unless the treatment was so independent and potent as to make the original wound merely part of the history. Option A is wrong because negligence does not automatically absolve the defendant; option B is wrong because the doctors' intention is irrelevant; option D is wrong because immediate death is not required; and option E is wrong because medical treatment does not automatically break the chain.",
+  "whyWrong": {
+    "A": "Negligent medical treatment does not automatically absolve the defendant; the chain of causation is broken only in limited circumstances.",
+    "B": "The doctors' intention is irrelevant to the defendant's liability for the death.",
+    "D": "The victim need not die immediately at the scene for the defendant to be liable.",
+    "E": "Medical treatment does not automatically break the chain of causation."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "R v Cheshire [1991] 1 WLR 844; R v Jordan (1956) 40 Cr App R 152"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law and Practice — causation: medical treatment and the chain of causation",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

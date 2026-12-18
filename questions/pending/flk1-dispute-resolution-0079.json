@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0079",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "appeals"
+  ],
+  "stem": "A civil claim is tried in the County Court before a Circuit Judge. To which court does an appeal generally lie from that decision under the Civil Procedure Rules?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The High Court."
+    },
+    {
+      "key": "B",
+      "text": "The Court of Appeal."
+    },
+    {
+      "key": "C",
+      "text": "The Supreme Court."
+    },
+    {
+      "key": "D",
+      "text": "The Crown Court."
+    },
+    {
+      "key": "E",
+      "text": "The Court of Session."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "CPR 52.3 sets out the routes of appeal in civil proceedings. An appeal from a decision of the County Court generally lies to the High Court, an appeal from the High Court generally lies to the Court of Appeal, and an appeal from the Court of Appeal lies to the Supreme Court with permission. Appeals are generally limited to a review of the decision of the lower court rather than a rehearing, and permission to appeal is required. Here an appeal from a Circuit Judge in the County Court lies to the High Court. Option B is wrong because the Court of Appeal hears appeals from the High Court, not generally directly from the County Court; option C is wrong because the Supreme Court hears appeals from the Court of Appeal (and in limited cases the High Court); option D is wrong because the Crown Court deals with criminal cases; and option E is wrong because the Court of Session is the superior court in Scotland.",
+  "whyWrong": {
+    "B": "The Court of Appeal generally hears appeals from the High Court, not directly from the County Court.",
+    "C": "The Supreme Court generally hears appeals from the Court of Appeal, not directly from the County Court.",
+    "D": "The Crown Court deals with criminal cases, not civil appeals from the County Court.",
+    "E": "The Court of Session is the superior court in Scotland, not the appeal court for England and Wales."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules 1998, r 52.3",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52#52.3"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — appeals: route of appeal from the County Court",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

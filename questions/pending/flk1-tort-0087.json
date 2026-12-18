@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0087",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "trespass"
+  ],
+  "stem": "A store detective reasonably suspects a customer of theft, detains her in a back room for 30 minutes and tells her she cannot leave until the police arrive. No force is used and the customer does not attempt to leave. The police later find no evidence of theft. Is the customer falsely imprisoned?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because no physical force was used."
+    },
+    {
+      "key": "B",
+      "text": "No, because she did not attempt to leave."
+    },
+    {
+      "key": "C",
+      "text": "No, because the store detective suspected her of theft."
+    },
+    {
+      "key": "D",
+      "text": "Yes, if the detention was a complete deprivation of liberty without lawful justification; physical force and an attempt to escape are not required."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because any detention by a private person is automatically false imprisonment."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "False imprisonment is the complete deprivation of liberty of a person without lawful justification. It is actionable per se, so the claimant need not prove damage. In Bird v Jones (1845) 7 QB 742 the court distinguished a partial obstruction from a complete deprivation of liberty. In Walker v Commissioner of Police of the Metropolis [2014] EWCA Civ 1141 the Court of Appeal held that even a brief detention in a doorway could amount to false imprisonment where the claimant was not free to leave. Physical force is not required; it is enough that the claimant is confined or constrained and reasonably believes she cannot leave. An attempt to escape is not necessary, and suspicion of theft does not provide lawful justification unless the detention is authorised by law, for example a lawful arrest or statutory power. Here, if the customer was told she could not leave and was confined in the back room, she was falsely imprisoned unless the detective had lawful authority. Option A is wrong because force is not required; option B is wrong because an attempt to escape is not required; option C is wrong because suspicion alone is not lawful justification; and option E is wrong because a private person may have lawful authority to detain under section 24A of PACE 1984.",
+  "whyWrong": {
+    "A": "Physical force is not required for false imprisonment; confinement or a constraint on freedom of movement is enough.",
+    "B": "The claimant does not have to attempt to escape; it is enough that she was not free to leave.",
+    "C": "A suspicion of theft does not by itself provide lawful justification for detention.",
+    "E": "A private person may have lawful authority to detain, for example under section 24A of PACE 1984, so not every private detention is false imprisonment."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Bird v Jones (1845) 7 QB 742; Walker v Commissioner of Police of the Metropolis [2014] EWCA Civ 1141"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — trespass: false imprisonment",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

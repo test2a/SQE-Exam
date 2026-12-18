@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0093",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "contract-and-exchange"
+  ],
+  "stem": "A buyer and a seller exchange emails headed 'subject to contract' negotiating the price and completion date for a house. The buyer then argues that a binding contract has arisen because all the main terms were agreed. Has a binding contract for the sale of land arisen?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because all the essential terms were agreed in writing."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because email correspondence satisfies the formalities for a land contract."
+    },
+    {
+      "key": "C",
+      "text": "Yes, provided the buyer paid a deposit."
+    },
+    {
+      "key": "D",
+      "text": "No, because the correspondence was expressly subject to contract, so no intention to be legally bound arose until formal exchange of contracts."
+    },
+    {
+      "key": "E",
+      "text": "No, because contracts for the sale of land can only be made by deed."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "A contract for the sale or disposition of an interest in land must be made in writing, incorporate all the terms agreed by the parties, and be signed by or on behalf of each party, as required by section 2 of the Law of Property (Miscellaneous Provisions) Act 1989. In addition, negotiations conducted expressly 'subject to contract' are treated as not giving rise to a binding contract: the phrase shows that the parties do not intend to be legally bound until a formal contract is exchanged. Even if the principal terms have been agreed, correspondence marked 'subject to contract' does not create a contract for the sale of land, and either party may withdraw before exchange. A deposit alone does not create a binding contract where the negotiations remain subject to contract. Here the emails were expressly subject to contract, so no binding contract has arisen. Option A is wrong because agreement of terms is not enough where the parties intend to be bound only on exchange; option B is wrong because section 2 requires a document containing all the terms and signed by both parties; option C is wrong because a deposit does not override the subject-to-contract qualification; and option E is wrong because a contract for the sale of land need not be made by deed.",
+  "whyWrong": {
+    "A": "Agreement of the main terms does not create a binding contract where the parties expressly negotiate subject to contract.",
+    "B": "Email correspondence marked subject to contract does not satisfy the requirement for a binding contract, and section 2 requires a document incorporating all terms and signed by both parties.",
+    "C": "Payment of a deposit does not create a binding contract while negotiations remain expressly subject to contract.",
+    "E": "A contract for the sale of land is not required to be made by deed, but it must comply with section 2 of the 1989 Act."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property (Miscellaneous Provisions) Act 1989, s 2",
+      "url": "https://www.legislation.gov.uk/ukpga/1989/34/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice — contract and exchange: subject to contract negotiations",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

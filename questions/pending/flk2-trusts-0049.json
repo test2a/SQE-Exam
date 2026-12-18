@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0049",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "breach-of-trust-and-remedies"
+  ],
+  "stem": "A trustee committed a non-fraudulent breach of trust in 2018 by making an unauthorised investment. The beneficiaries discovered the breach in 2026 and wish to bring a claim. The trust property is not in the trustee's hands and there is no fraudulent breach. Is the claim likely to be time-barred?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because claims for breach of trust are never subject to a limitation period."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because section 21(3) of the Limitation Act 1980 imposes a six-year limitation period for actions in respect of a breach of trust, subject to exceptions for fraudulent breaches and actions to recover trust property or its proceeds in the trustee's hands."
+    },
+    {
+      "key": "C",
+      "text": "No, because the limitation period runs only from the date the beneficiaries discover the breach."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because the limitation period for breach of trust is two years."
+    },
+    {
+      "key": "E",
+      "text": "No, because a trustee can never rely on a limitation defence."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 21 of the Limitation Act 1980 sets out the limitation rules for actions in respect of trust property. Section 21(3) provides that, subject to section 21(1) and (2), an action by a beneficiary to recover trust property or in respect of any breach of trust shall not be brought after the expiration of six years from the date on which the right of action accrued. Section 21(1) provides that no time limit applies to an action to recover trust property or its proceeds from the trustee, or to an action in respect of a fraudulent breach of trust. The six-year period generally runs from the date of the breach, not from the date of discovery, although section 32 may postpone limitation in cases of concealment or mistake. Here the breach was non-fraudulent, occurred in 2018, the property is not in the trustee's hands, and the claim was discovered in 2026, more than six years later, so the claim is likely to be time-barred. Option A is wrong because six-year limitation applies; option C is wrong because time generally runs from the breach; option D is wrong because the period is six years, not two; and option E is wrong because trustees can rely on limitation in appropriate cases.",
+  "whyWrong": {
+    "A": "Claims for breach of trust are generally subject to a six-year limitation period under section 21(3) of the Limitation Act 1980, subject to exceptions.",
+    "C": "Time generally runs from the date of the breach, not the date of discovery, although limited postponement rules may apply.",
+    "D": "The limitation period is six years, not two years.",
+    "E": "A trustee can rely on a limitation defence where the claim falls outside the exceptions in section 21."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, s 21(3)",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/21"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — breach of trust and remedies: limitation period",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

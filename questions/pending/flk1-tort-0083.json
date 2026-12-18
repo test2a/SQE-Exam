@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0083",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "occupiers-liability"
+  ],
+  "stem": "A hospital engages a competent independent contractor to maintain its lifts. The hospital checks the contractor's qualifications and obtains a completion certificate after each service. A visitor is injured when a lift fails because of the contractor's negligent maintenance, and the hospital had no reason to doubt the work. Is the hospital liable to the visitor under the Occupiers' Liability Act 1957?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because an occupier is strictly liable for all work done on its premises."
+    },
+    {
+      "key": "B",
+      "text": "No, because under section 2(4)(b) an occupier is not liable for the fault of an independent contractor where it acted reasonably in entrusting the work to a competent contractor and took reasonable steps to satisfy itself that the contractor was competent and the work properly done."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because the lift was part of the hospital's premises and the visitor was a lawful visitor."
+    },
+    {
+      "key": "D",
+      "text": "No, because an occupier can never be liable for an independent contractor's work, even if the occupier was careless in choosing the contractor."
+    },
+    {
+      "key": "E",
+      "text": "No, because visitors cannot sue occupiers for defects in equipment on the premises."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 2(4)(b) of the Occupiers' Liability Act 1957 provides that an occupier is not liable for damage caused by the faulty execution of work by an independent contractor if the occupier acted reasonably in entrusting the work to the contractor and took such steps, if any, as were reasonably necessary to satisfy itself that the contractor was competent and that the work had been properly done. In Haseldine v Daw [1941] 2 KB 343 the Court of Appeal considered the position where an occupier engaged an independent contractor to maintain a lift. The occupier's duty is not to guarantee the contractor's work but to take reasonable care in selecting and supervising the contractor. Here the hospital checked the contractor's qualifications and obtained completion certificates, so it acted reasonably. Option A is wrong because the occupier is not strictly liable for all work on the premises; option C is wrong because the visitor's status does not by itself impose liability for the contractor's fault; option D is wrong because an occupier may be liable if it was careless in choosing or supervising the contractor; and option E is wrong because visitors can sue occupiers for defects, subject to the statutory duty.",
+  "whyWrong": {
+    "A": "An occupier is not strictly liable for all work done on its premises; the statutory duty is one of reasonable care.",
+    "C": "The fact that the lift is part of the premises and the claimant is a visitor does not by itself make the hospital liable for the contractor's negligence.",
+    "D": "An occupier may be liable if it failed to take reasonable care in selecting or supervising the contractor; the exemption is not absolute.",
+    "E": "Visitors can sue occupiers for defects in equipment where the occupier has breached the common duty of care."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Occupiers' Liability Act 1957, s 2(4)(b); Haseldine v Daw [1941] 2 KB 343",
+      "url": "https://www.legislation.gov.uk/ukpga/1957/31/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — occupiers' liability: independent contractors under OLA 1957 s 2(4)(b)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

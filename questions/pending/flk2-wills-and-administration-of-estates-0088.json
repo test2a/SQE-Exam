@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0088",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "post-death-variations"
+  ],
+  "stem": "Three years after a woman's death, her adult beneficiaries agree in writing to redirect part of the estate to another family member. They want the redirection to be effective for inheritance tax purposes. What is the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The variation is effective for inheritance tax because the beneficiaries all agree in writing."
+    },
+    {
+      "key": "B",
+      "text": "The variation is effective for inheritance tax if the executors consent."
+    },
+    {
+      "key": "C",
+      "text": "The variation is effective for inheritance tax because there is no time limit for deeds of variation."
+    },
+    {
+      "key": "D",
+      "text": "The two-year time limit for a variation under section 142 of the Inheritance Tax Act 1984 has expired, so the redirection is not effective for inheritance tax and is treated as a disposition by the beneficiaries."
+    },
+    {
+      "key": "E",
+      "text": "The variation is effective for inheritance tax if the court approves it after the two-year period in every case."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 142 of the Inheritance Tax Act 1984 allows the beneficiaries of a deceased person's estate to vary the devolution of the estate for inheritance tax purposes by an instrument in writing made within two years after the death. If the variation is made within that period and the requirements are met, the estate is treated for inheritance tax purposes as if the variation had been made by the deceased's will or intestacy. Once the two-year period has expired, section 142 no longer applies, and a later redistribution is generally treated as a disposition by the beneficiaries of their own interests, which may have its own inheritance tax consequences. Here the variation was made three years after death, so it is outside section 142 and is not effective for inheritance tax. Option A is wrong because written agreement alone is insufficient after two years; option B is wrong because executor consent does not extend the time limit; option C is wrong because the two-year limit applies; and option E is wrong because the court cannot approve a late variation for section 142 purposes in every case.",
+  "whyWrong": {
+    "A": "Written agreement of the beneficiaries is not enough where the two-year time limit in section 142 has expired.",
+    "B": "Executor consent does not extend the statutory two-year period.",
+    "C": "Section 142 imposes a two-year time limit for a variation to be effective for inheritance tax.",
+    "E": "The court does not have a general power to extend the two-year period for section 142 purposes."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 142",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/142"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — post-death variations: two-year time limit",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0051",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "money-laundering-and-sanctions"
+  ],
+  "stem": "A firm acts for a client who is a politically exposed person (PEP) within the meaning of the Money Laundering Regulations 2017. What additional requirement applies?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No customer due diligence is needed because PEPs are automatically low risk."
+    },
+    {
+      "key": "B",
+      "text": "The firm must refuse to act for any PEP in all circumstances."
+    },
+    {
+      "key": "C",
+      "text": "The firm must apply enhanced customer due diligence, including obtaining senior management approval and taking adequate measures to establish the source of wealth and source of funds."
+    },
+    {
+      "key": "D",
+      "text": "The firm need only verify the client's identity at the end of the retainer."
+    },
+    {
+      "key": "E",
+      "text": "The firm must report the client to the SRA before opening a file."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Regulation 35 of the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 requires a relevant person who proposes to have a business relationship, or to carry out an occasional transaction, with a politically exposed person to apply enhanced customer due diligence. The enhanced measures include obtaining senior management approval for establishing or continuing the business relationship, taking adequate measures to establish the source of wealth and source of funds, and conducting enhanced ongoing monitoring of the relationship. Similar requirements apply where a person becomes a PEP after the relationship has begun. Here the firm must apply enhanced due diligence, including senior management approval and establishing source of wealth and funds. Option A is wrong because PEPs are treated as higher risk; option B is wrong because the Regulations require enhanced due diligence rather than an automatic refusal; option D is wrong because identity must be verified before the relationship is established; and option E is wrong because reporting to the SRA is not the prescribed response.",
+  "whyWrong": {
+    "A": "PEPs are treated as higher risk and require enhanced customer due diligence, not no due diligence.",
+    "B": "The Regulations require enhanced due diligence; they do not impose an automatic bar on acting for PEPs.",
+    "D": "Identity must be verified before the business relationship is established, not at the end of the retainer.",
+    "E": "Reporting the client to the SRA is not the prescribed response; enhanced due diligence is required."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, reg 35",
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/35"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — money laundering and sanctions: enhanced due diligence for PEPs",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

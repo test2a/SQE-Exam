@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0063",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "breaches-and-remedies"
+  ],
+  "stem": "A solicitor's firm discovers that it has breached the SRA Accounts Rules. What must the firm do?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Ignore the breach if no client has complained."
+    },
+    {
+      "key": "B",
+      "text": "Wait until the end of the accounting period and mention it in the accountant's report."
+    },
+    {
+      "key": "C",
+      "text": "Repay any lost client money from the firm's own resources only if the client threatens legal action."
+    },
+    {
+      "key": "D",
+      "text": "Correct the breach promptly, record it in the breaches log, and report material breaches to the compliance officer for finance and administration, notifying the SRA where required."
+    },
+    {
+      "key": "E",
+      "text": "Close the client account and transfer all client money to the firm's business account."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Rule 6 of the SRA Accounts Rules 2019 requires a firm to record any breaches of the Rules in a breaches log, to rectify breaches promptly, and to report material breaches to the compliance officer for finance and administration (COFA) or, where the firm does not have a COFA, to the compliance officer for legal practice. The firm must also notify the SRA of certain breaches, for example where the breach involves a loss of client money or is otherwise serious or material, in accordance with the Rules and SRA guidance. Where client money has been lost or misapplied, the firm must replace it promptly from its own resources. The breaches log should record the breach, the cause, the action taken and the date of rectification. Here the firm must correct the breach, record it and report it as required. Option A is wrong because breaches must be addressed regardless of complaint; option B is wrong because breaches must be rectified promptly, not deferred to the accountant's report; option C is wrong because lost client money must be replaced promptly; and option E is wrong because closing the client account and transferring client money to the business account would itself breach the Rules.",
+  "whyWrong": {
+    "A": "Breaches must be recorded and rectified regardless of whether a client complains.",
+    "B": "Breaches must be rectified promptly and recorded; they cannot simply be left until the accountant's report.",
+    "C": "Lost client money must be replaced promptly from the firm's own resources, not only if the client threatens legal action.",
+    "E": "Closing the client account and transferring client money to the business account would itself breach the Rules."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Accounts Rules 2019, r 6",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — breaches and remedies: recording and reporting breaches",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0092",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "discharge-and-frustration"
+  ],
+  "stem": "A contract is discharged by frustration after the buyer has paid a deposit and the seller has incurred expenditure. What is the effect under the Law Reform (Frustrated Contracts) Act 1943?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The buyer always recovers the full deposit and the seller cannot recover any expenditure."
+    },
+    {
+      "key": "B",
+      "text": "The seller always keeps the deposit and the buyer bears all loss."
+    },
+    {
+      "key": "C",
+      "text": "The contract remains enforceable with damages for breach."
+    },
+    {
+      "key": "D",
+      "text": "The buyer may recover sums paid before frustration, sums due cease to be payable, and the seller may be allowed to retain or recover expenses, subject to the court's discretion."
+    },
+    {
+      "key": "E",
+      "text": "Frustration automatically transfers all rights to the Crown."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "At common law, frustration discharges a contract automatically, but the Law Reform (Frustrated Contracts) Act 1943 modifies the financial consequences. Section 1(2) provides that sums paid before the frustrating event are recoverable, and sums payable before the event cease to be payable. The court has a discretion to allow the party who incurred expenses in performing the contract to retain or recover a sum not exceeding those expenses, if it considers it just. Section 1(3) may require a party who has obtained a valuable benefit before frustration to pay a just sum for it. The Act does not apply in the same way to certain contracts, such as contracts of marine insurance or where the parties have made their own provision. Here the buyer may recover the deposit, the seller may be allowed to retain or recover expenses, and sums due cease to be payable, subject to the court's discretion. Option A is wrong because the seller may be allowed expenses; option B is wrong because the buyer is not always deprived of the deposit; option C is wrong because frustration discharges the contract; and option E is wrong because frustration does not transfer rights to the Crown.",
+  "whyWrong": {
+    "A": "The court may allow the seller to retain or recover reasonable expenses incurred before frustration.",
+    "B": "The buyer is not always deprived of the deposit; section 1(2) provides for recovery subject to the court's discretion.",
+    "C": "Frustration discharges the contract, so it is not enforceable with damages for breach.",
+    "E": "Frustration does not transfer contractual rights to the Crown."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law Reform (Frustrated Contracts) Act 1943, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo6/6-7/40/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — discharge and frustration: effects of frustration under the 1943 Act",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0041",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "freehold-covenants"
+  ],
+  "stem": "Which statement best describes the enforceability of freehold covenants in England and Wales?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The burden of both positive and negative covenants always runs with freehold land at common law."
+    },
+    {
+      "key": "B",
+      "text": "The burden of a restrictive covenant may run with the land in equity if it is negative in substance, the parties intended it to bind successors, and it is registered against the servient title, but the burden of a positive covenant does not generally run with freehold land at common law."
+    },
+    {
+      "key": "C",
+      "text": "Restrictive covenants are enforceable only against the original covenantor and never against successors."
+    },
+    {
+      "key": "D",
+      "text": "The benefit of a covenant never runs with the dominant land."
+    },
+    {
+      "key": "E",
+      "text": "Freehold covenants are enforceable only by the local authority."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Freehold covenants are promises made by one landowner to another, often to restrict the use of land or to require works to be done. At common law, the burden of a covenant does not run with freehold land, so a successor of the covenantor is not generally bound by it, and positive covenants in particular do not run with freehold land. In equity, however, the burden of a restrictive covenant may run with the servient land if the covenant is negative or restrictive in substance, the covenantor intended it to bind successors, and the covenant is registered as a notice against the servient registered title under the Land Registration Act 2002. The benefit may run with the dominant land in equity if it is intended to do so and the land is sufficiently identified. Here the burden of a restrictive covenant may run in equity, while positive covenants generally do not run at common law. Option A is wrong because the burden does not always run at common law; option C is wrong because successors may be bound in equity; option D is wrong because the benefit can run with the dominant land; and option E is wrong because covenants are enforceable by private landowners, not only by local authorities.",
+  "whyWrong": {
+    "A": "The burden of covenants does not always run with freehold land at common law, especially positive covenants.",
+    "C": "Restrictive covenants may be enforceable against successors in equity if the requirements are satisfied.",
+    "D": "The benefit of a covenant can run with the dominant land in equity.",
+    "E": "Freehold covenants are enforceable by landowners, not only by local authorities."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 32; Tulk v Moxhay (1848) 2 Ph 774",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/32"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — freehold covenants: enforceability of restrictive covenants",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

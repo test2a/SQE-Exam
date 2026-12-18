@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0098",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "mistake"
+  ],
+  "stem": "A seller offers to sell goods at £5 each, intending to offer them at £50 each. The buyer knows that the seller has made a mistake and accepts the offer. Can the seller avoid the contract?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because the seller's offer was accepted and the contract is binding."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the contract is void for unilateral mistake as to the terms of the offer, where the buyer knew of the mistake and took advantage of it."
+    },
+    {
+      "key": "C",
+      "text": "No, because a mistake about price is always a mistake of law."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because any mistake by one party automatically voids the contract."
+    },
+    {
+      "key": "E",
+      "text": "No, because the buyer's knowledge is irrelevant to the validity of the contract."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "A unilateral mistake occurs where only one party is mistaken about a term of the contract or the identity of the other party. A mistake as to the terms of the offer will generally not affect the validity of the contract unless the other party knew or ought to have known of the mistake and took advantage of it. In Hartog v Colin & Shields [1939] 3 All ER 566 the seller offered goods at a price per pound instead of a price per piece, and the buyer knew of the mistake; the contract was held void. The objective test of agreement is modified where the acceptor knows that the offeror did not intend the terms as they appear. Here the buyer knew that the seller intended £50 rather than £5, so the contract may be avoided for unilateral mistake as to terms. Option A is wrong because acceptance does not protect a buyer who knowingly takes advantage of a mistake; option C is wrong because a mistake about price is a mistake of fact, not law; option D is wrong because not every unilateral mistake voids a contract; and option E is wrong because the buyer's knowledge is central to this type of mistake.",
+  "whyWrong": {
+    "A": "Acceptance does not necessarily bind the seller where the buyer knowingly takes advantage of a mistake in the terms.",
+    "C": "A mistake about the price in these circumstances is a mistake of fact, not a mistake of law.",
+    "D": "A unilateral mistake does not automatically void a contract; knowledge or unconscionability is often required.",
+    "E": "The buyer's knowledge is directly relevant to whether the contract can be avoided for unilateral mistake."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Hartog v Colin & Shields [1939] 3 All ER 566"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — mistake: unilateral mistake as to terms",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

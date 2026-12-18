@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0078",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "probate-and-letters-of-administration"
+  ],
+  "stem": "What is the main difference between a grant of probate and a grant of letters of administration?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A grant of probate is issued only where the deceased died intestate, while letters of administration are issued where there is a will."
+    },
+    {
+      "key": "B",
+      "text": "A grant of probate is issued to beneficiaries, while letters of administration are issued to creditors."
+    },
+    {
+      "key": "C",
+      "text": "A grant of probate is issued by the local authority, while letters of administration are issued by the court."
+    },
+    {
+      "key": "D",
+      "text": "A grant of probate is issued only where the estate is insolvent, while letters of administration are issued where the estate is solvent."
+    },
+    {
+      "key": "E",
+      "text": "A grant of probate confirms the authority of executors named in a will, whereas letters of administration appoint an administrator where there is no will or no executor able or willing to act."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A grant of probate is issued by the Probate Registry to the executors named in a valid will, confirming their authority to administer the deceased's estate. A grant of letters of administration is issued where the deceased died intestate, or where there is a will but no executor is able or willing to act, or where the executor has died before obtaining probate. In that case the court appoints an administrator, often a beneficiary or next of kin, who obtains letters of administration and has the same general duties and powers as an executor, subject to the terms of the grant. Both grants are grants of representation and are required before the personal representatives can deal with the deceased's assets, although small estates may be dealt with under a simplified procedure. Here probate confirms the authority of executors named in a will, while letters of administration appoint an administrator where there is no will or no acting executor. Option A is wrong because the two are reversed; option B is wrong because beneficiaries and creditors are not the distinguishing criterion; option C is wrong because both grants are issued by the Probate Registry; and option D is wrong because solvency is not the distinction.",
+  "whyWrong": {
+    "A": "The positions are reversed: probate is issued where there is a will, and letters of administration where there is no will or no acting executor.",
+    "B": "The distinction is not based on whether the recipient is a beneficiary or a creditor.",
+    "C": "Both grants are issued by the Probate Registry, not the local authority.",
+    "D": "Solvency of the estate is not the distinction between the two grants."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Administration of Estates Act 1925, s 1; Non-Contentious Probate Rules 1987",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — probate and letters of administration",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

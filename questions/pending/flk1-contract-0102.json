@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0102",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "terms-conditions-and-warranties"
+  ],
+  "stem": "A contract contains a term that is neither a condition nor a warranty. What is the effect of a breach of such an innominate term?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The innocent party may always terminate the contract, regardless of the consequences of the breach."
+    },
+    {
+      "key": "B",
+      "text": "The innocent party may never terminate the contract and may only claim damages."
+    },
+    {
+      "key": "C",
+      "text": "The term is automatically void and unenforceable."
+    },
+    {
+      "key": "D",
+      "text": "The contract is automatically frustrated."
+    },
+    {
+      "key": "E",
+      "text": "Whether the innocent party may terminate depends on the nature and consequences of the breach, and termination is available only if the breach deprives the innocent party of substantially the whole benefit of the contract."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A term that is neither a condition nor a warranty is known as an innominate or intermediate term. The consequences of a breach of an innominate term depend on the seriousness of the breach rather than on the classification of the term itself. In Hong Kong Fir Shipping Co Ltd v Kawasaki Kisen Kaisha Ltd [1962] 2 QB 26 the Court of Appeal held that the innocent party may terminate the contract only if the breach is such as to deprive it of substantially the whole benefit of the contract, or otherwise amounts to a repudiatory breach. If the breach is less serious, the innocent party may claim damages but cannot terminate. This flexible approach contrasts with breach of a condition, which entitles the innocent party to terminate and claim damages, and breach of a warranty, which gives rise only to damages. Here termination depends on the consequences of the breach. Option A is wrong because termination is not automatic for every breach; option B is wrong because serious breach of an innominate term can justify termination; option C is wrong because the term remains valid; and option D is wrong because breach does not automatically frustrate the contract.",
+  "whyWrong": {
+    "A": "Termination is not automatic for every breach of an innominate term; the consequences of the breach must be assessed.",
+    "B": "The innocent party may terminate if the breach deprives it of substantially the whole benefit of the contract.",
+    "C": "An innominate term is a valid contractual term, not automatically void.",
+    "D": "Breach of an innominate term does not automatically frustrate the contract."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Hong Kong Fir Shipping Co Ltd v Kawasaki Kisen Kaisha Ltd [1962] 2 QB 26"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — terms: innominate terms and consequences of breach",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

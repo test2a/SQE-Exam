@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0039",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "precedent-and-courts"
+  ],
+  "stem": "Which statement best describes the operation of the doctrine of judicial precedent in England and Wales?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Obiter dicta are binding on all lower courts, while the ratio decidendi is only persuasive."
+    },
+    {
+      "key": "B",
+      "text": "Every decision of the High Court binds the Supreme Court."
+    },
+    {
+      "key": "C",
+      "text": "The ratio decidendi of a case is binding on courts below in the hierarchy, while obiter dicta are persuasive only."
+    },
+    {
+      "key": "D",
+      "text": "Only legislation can bind courts; previous decisions are never binding."
+    },
+    {
+      "key": "E",
+      "text": "The Supreme Court is bound by its own previous decisions in all circumstances."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "The doctrine of judicial precedent operates through the hierarchy of courts. A court is generally bound by the legal principle, or ratio decidendi, of a decision of a court higher in the hierarchy, or in some circumstances by a decision of a court at the same level. The ratio decidendi is the reason for the decision, and it is this part of the judgment that has binding force. Statements of law made obiter dicta, that is, by the way or not necessary for the decision, are persuasive only and may be followed but are not binding. The Supreme Court is not strictly bound by its own previous decisions and may depart from them, and the Court of Appeal is bound by decisions of the Supreme Court. Here the ratio is binding and obiter dicta are persuasive. Option A is wrong because it reverses the roles; option B is wrong because the Supreme Court binds the High Court, not the other way round; option D is wrong because precedent is a source of law; and option E is wrong because the Supreme Court may depart from its own decisions.",
+  "whyWrong": {
+    "A": "The roles are reversed: the ratio decidendi is binding and obiter dicta are persuasive.",
+    "B": "The Supreme Court binds the High Court, not the other way round.",
+    "D": "Judicial precedent is a binding source of law, not merely persuasive.",
+    "E": "The Supreme Court is not bound by its own previous decisions in all circumstances."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "R (Miller) v Secretary of State for Exiting the European Union [2017] UKSC 5 (on precedent); doctrine of stare decisis",
+      "url": "https://www.judiciary.uk/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — precedent and courts: ratio decidendi and obiter dicta",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

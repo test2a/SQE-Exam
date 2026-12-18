@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0035",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "funding-legal-services"
+  ],
+  "stem": "A client enters into a conditional fee agreement with her solicitor in a personal injury claim. Which statement best describes the effect of such an agreement?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The solicitor's fees are payable only if the claim succeeds, and a success fee may be charged, although in personal injury claims the success fee is generally not recoverable from the losing party."
+    },
+    {
+      "key": "B",
+      "text": "The client must pay the solicitor's fees regardless of the outcome of the claim."
+    },
+    {
+      "key": "C",
+      "text": "The solicitor is prohibited from charging any fee in a personal injury claim."
+    },
+    {
+      "key": "D",
+      "text": "A conditional fee agreement is available only in criminal cases."
+    },
+    {
+      "key": "E",
+      "text": "The success fee is always recoverable in full from the losing party."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A conditional fee agreement (CFA) is a funding arrangement under which a solicitor agrees to be paid a base fee and an additional success fee if the claim succeeds, and receives nothing or a reduced fee if it fails. CFAs are regulated by the Courts and Legal Services Act 1990, as amended, and the Conditional Fee Agreements Order 2013. Following the Legal Aid, Sentencing and Punishment of Offenders Act 2012, the success fee in most personal injury claims is no longer recoverable from the losing party, so the client is generally responsible for paying it out of the damages recovered, subject to the statutory cap. The client may also be responsible for any after-the-event insurance premium. Here the solicitor is paid only on success, and the success fee is generally not recoverable from the losing party. Option B is wrong because payment depends on success; option C is wrong because CFAs are permitted; option D is wrong because CFAs are used in civil claims; and option E is wrong because the success fee is generally not recoverable from the losing party in personal injury claims.",
+  "whyWrong": {
+    "B": "Under a CFA, the solicitor's fees are generally payable only if the claim succeeds.",
+    "C": "Conditional fee agreements are permitted and commonly used in personal injury claims.",
+    "D": "Conditional fee agreements are used in civil litigation, not only criminal cases.",
+    "E": "In personal injury claims the success fee is generally not recoverable from the losing party."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Courts and Legal Services Act 1990, s 58; Legal Aid, Sentencing and Punishment of Offenders Act 2012, s 44",
+      "url": "https://www.legislation.gov.uk/ukpga/1990/41/section/58"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — funding legal services: conditional fee agreements",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

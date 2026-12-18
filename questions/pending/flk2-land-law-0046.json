@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0046",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "registration-formalities-and-overriding-interests"
+  ],
+  "stem": "Which of the following is an overriding interest under Schedule 3 to the Land Registration Act 2002?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A restrictive covenant protected by a notice in the charges register."
+    },
+    {
+      "key": "B",
+      "text": "A registered charge."
+    },
+    {
+      "key": "C",
+      "text": "A leasehold estate granted for a term not exceeding seven years."
+    },
+    {
+      "key": "D",
+      "text": "A beneficial interest under a trust of land that is protected by a restriction."
+    },
+    {
+      "key": "E",
+      "text": "A legal easement created by express grant and registered."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Schedule 3 to the Land Registration Act 2002 lists the interests that override a registered disposition even though they are not entered in the register. Paragraph 1 of Schedule 3 provides that a leasehold estate in land granted for a term not exceeding seven years from the date of the grant is an overriding interest, although there are exceptions for leases granted out of a leasehold estate and certain other cases. Other overriding interests include interests of persons in actual occupation under paragraph 2, legal easements and profits created by prescription or implied grant under paragraph 3, and certain local land charges. A restrictive covenant protected by a notice, a registered charge and a beneficial interest protected by a restriction are entered in the register and bind because they are protected, not because they override. Here a short lease of seven years or less is an overriding interest. Option A is wrong because a restrictive covenant protected by notice is a registered protected interest; option B is wrong because a registered charge is entered in the register; option D is wrong because a beneficial interest protected by a restriction is a protected interest; and option E is wrong because an express easement is registrable and is not an overriding interest merely because it is registered.",
+  "whyWrong": {
+    "A": "A restrictive covenant protected by notice is a registered protected interest, not an overriding interest.",
+    "B": "A registered charge is entered in the register, so it binds as a registered charge rather than as an overriding interest.",
+    "D": "A beneficial interest protected by a restriction is a protected interest, not an overriding interest.",
+    "E": "An expressly granted easement is registrable and is not listed as an overriding interest in Schedule 3."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, Sch 3",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — registration formalities and overriding interests: short leases",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

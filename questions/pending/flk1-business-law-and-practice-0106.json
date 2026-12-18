@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0106",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "partnership-law"
+  ],
+  "stem": "A woman is not a partner in a firm but allows her name to be used in the firm's name and on its stationery. A supplier, believing she is a partner, extends credit to the firm. Is the woman liable to the supplier?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because she is not actually a partner and did not sign the contract."
+    },
+    {
+      "key": "B",
+      "text": "No, because liability for the firm's debts rests only on the actual partners."
+    },
+    {
+      "key": "C",
+      "text": "No, unless she received a share of the firm's profits."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because she may be liable under section 14 of the Partnership Act 1890 for holding out, as she knowingly allowed herself to be represented as a partner and the supplier gave credit on the faith of that representation."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because any person whose name appears on firm stationery automatically becomes a partner."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 14 of the Partnership Act 1890 deals with holding out. It provides that anyone who, by words spoken or written or by conduct, represents themselves, or knowingly suffers themselves to be represented, as a partner in a firm is liable as a partner to anyone who has, on the faith of any such representation, given credit to the firm. Liability under section 14 is based on the representation and does not require the person to be a partner in fact or to receive profits. Here the woman allowed her name to be used in the firm's name and on its stationery, and the supplier extended credit believing she was a partner, so she may be liable as if she were a partner. Option A is wrong because actual partnership and signature are not required for holding out; option B is wrong because section 14 extends liability to a person held out as a partner; option C is wrong because profit sharing is not the test; and option E is wrong because appearing on stationery does not automatically make a person a partner, though it may create holding-out liability.",
+  "whyWrong": {
+    "A": "Holding-out liability does not require the person to be an actual partner or to have signed the contract.",
+    "B": "Section 14 of the Partnership Act 1890 can make a person who is not an actual partner liable to a creditor who relied on the representation.",
+    "C": "Receipt of a share of profits is not required for holding-out liability under section 14.",
+    "E": "Having one's name on stationery does not automatically make a person a partner, but it may amount to a holding out."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Partnership Act 1890, s 14",
+      "url": "https://www.legislation.gov.uk/ukpga/1890/39/section/14"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — partnership law: holding out",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

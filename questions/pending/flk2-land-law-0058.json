@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0058",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "registration-formalities-and-overriding-interests"
+  ],
+  "stem": "A landlord grants a tenant a lease of registered land for ten years by deed. The tenant takes possession and pays rent, but the lease is not registered. What is the tenant's interest?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A legal lease, because the lease was granted by deed."
+    },
+    {
+      "key": "B",
+      "text": "An equitable lease, because a lease of more than seven years must be registered to take effect at law, and the tenant may protect it by notice or occupation."
+    },
+    {
+      "key": "C",
+      "text": "No interest at all, because registration is required for any lease."
+    },
+    {
+      "key": "D",
+      "text": "A periodic tenancy, because the lease is unregistered."
+    },
+    {
+      "key": "E",
+      "text": "A licence, because the tenant has not registered the lease."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 27 of the Land Registration Act 2002 provides that certain dispositions of registered land, including the grant of a lease for a term of more than seven years, must be completed by registration if they are to take effect at law. A lease for seven years or less is an overriding interest under Schedule 3 and does not need to be registered to bind a purchaser. A lease of more than seven years that is not registered therefore does not take effect as a legal lease, but it may take effect as an equitable lease if it complies with the requirements for a contract, such as section 2 of the Law of Property (Miscellaneous Provisions) Act 1989. The tenant may protect the equitable lease by registering a notice or by actual occupation. Here the ten-year lease is unregistered, so the tenant has an equitable lease rather than a legal one. Option A is wrong because a deed alone is not enough for a lease over seven years of registered land; option C is wrong because short leases can be legal without registration; option D is wrong because the lease does not become periodic merely because it is unregistered; and option E is wrong because the arrangement is a lease, not a licence.",
+  "whyWrong": {
+    "A": "A deed alone is not sufficient for a lease of more than seven years of registered land; registration is required for it to take effect at law.",
+    "C": "A lease of seven years or less can take effect at law without registration and is an overriding interest.",
+    "D": "The lease does not become a periodic tenancy merely because it is unregistered; it may take effect as an equitable lease.",
+    "E": "The arrangement has the characteristics of a lease, not a licence, even though it has not been registered."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 27 and Sch 3",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/27"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — registration formalities and overriding interests: unregistered lease over seven years",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

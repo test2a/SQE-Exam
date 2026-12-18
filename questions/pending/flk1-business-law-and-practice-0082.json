@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0082",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "partnership-law"
+  ],
+  "stem": "Two partners carry on business in partnership. The firm fails to pay a supplier's invoice for goods ordered in the ordinary course of business. What is the supplier's position under the Partnership Act 1890?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The partners are jointly and severally liable for the firm's debt, so the supplier may recover the debt from the partners."
+    },
+    {
+      "key": "B",
+      "text": "Only the partnership as a separate legal entity is liable, so the partners cannot be sued."
+    },
+    {
+      "key": "C",
+      "text": "Each partner is liable only up to the amount of capital he contributed."
+    },
+    {
+      "key": "D",
+      "text": "The partners are not liable unless they personally authorised the purchase."
+    },
+    {
+      "key": "E",
+      "text": "The supplier must first exhaust all remedies against the firm before suing any partner."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 9 of the Partnership Act 1890 provides that every partner is liable jointly with all the other partners and also severally for all debts and obligations of the firm incurred while he is a partner. A partnership is not a separate legal entity, and each partner has unlimited liability for the firm's debts. Here the goods were ordered in the ordinary course of business, so the partners are jointly and severally liable for the invoice and the supplier may recover the debt from the partners. Option B is wrong because a partnership does not have separate legal personality and the partners can be sued; option C is wrong because a partner's liability is unlimited, not limited to his capital contribution; option D is wrong because a partner is liable for debts of the firm even if he did not personally authorise the particular purchase; and option E is wrong because the supplier need not exhaust remedies against the firm before suing a partner.",
+  "whyWrong": {
+    "B": "A partnership is not a separate legal entity, and the partners can be sued for the firm's debts.",
+    "C": "Each partner has unlimited liability; liability is not limited to capital contributed.",
+    "D": "A partner is liable for debts of the firm even without personally authorising the particular purchase.",
+    "E": "The supplier need not exhaust remedies against the firm before suing a partner."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Partnership Act 1890, s 9",
+      "url": "https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/9"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — partnership law: liability of partners",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

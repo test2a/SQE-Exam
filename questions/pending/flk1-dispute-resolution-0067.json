@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0067",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "pre-action-protocols-and-limitation"
+  ],
+  "stem": "A debtor owes money under a simple contract and signs a written acknowledgment of the debt before the limitation period expires. What is the effect under the Limitation Act 1980?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The limitation period is reduced to one year from the acknowledgment."
+    },
+    {
+      "key": "B",
+      "text": "The acknowledgment automatically discharges the debt."
+    },
+    {
+      "key": "C",
+      "text": "The acknowledgment has no effect unless the debtor also makes a part payment."
+    },
+    {
+      "key": "D",
+      "text": "The limitation period is extended by three months from the acknowledgment."
+    },
+    {
+      "key": "E",
+      "text": "The right of action is treated as having accrued on the date of the acknowledgment, so the limitation period starts running afresh from that date."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 29 of the Limitation Act 1980 provides that where a right of action to recover a debt has accrued and the person liable acknowledges the claim or makes a payment in respect of it, the right of action is treated as having accrued on and not before the date of the acknowledgment or payment. Section 30 makes similar provision for the effect of an acknowledgment or part payment by an agent or trustee. The acknowledgment must be in writing and signed by the person making it. The effect is that the limitation period starts running afresh from the date of the acknowledgment or part payment; for a simple contract, the period is six years. An acknowledgment does not discharge the debt or reduce the limitation period, and a part payment is not required if there is a valid written acknowledgment. Here the signed written acknowledgment causes the limitation period to start running afresh. Option A is wrong because the period is not reduced to one year; option B is wrong because acknowledgment does not discharge the debt; option C is wrong because a written acknowledgment alone is sufficient; and option D is wrong because the period is not extended by three months.",
+  "whyWrong": {
+    "A": "The limitation period is not reduced to one year; a valid acknowledgment restarts the limitation period.",
+    "B": "An acknowledgment does not discharge the debt; it restarts the limitation period.",
+    "C": "A written signed acknowledgment is sufficient; a part payment is not also required.",
+    "D": "The effect is a fresh accrual of the right of action, not a three-month extension."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limitation Act 1980, ss 29 and 30",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/58/section/29"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — pre-action protocols and limitation: acknowledgment of debt",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

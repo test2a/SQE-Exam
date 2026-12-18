@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0116",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "remedies-equitable-and-restituion"
+  ],
+  "stem": "A singer agrees in writing to perform exclusively at a theatre for six months. The contract expressly states that she will not perform at any other venue during that period. She is offered a more lucrative engagement at a rival theatre and proposes to take it. The theatre seeks an order to restrain her from performing elsewhere. What is the likely outcome?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The court will order her to perform at the theatre, because specific performance is available for personal services."
+    },
+    {
+      "key": "B",
+      "text": "The court will refuse any order because it will not enforce contracts for personal services at all."
+    },
+    {
+      "key": "C",
+      "text": "The court will award damages only, because an injunction cannot be granted in a personal services contract."
+    },
+    {
+      "key": "D",
+      "text": "The court may grant an injunction to restrain her from performing elsewhere in breach of an express negative covenant, even though it will not compel her to perform positively, because the injunction does not amount to a decree of specific performance."
+    },
+    {
+      "key": "E",
+      "text": "The court will grant an injunction only if the rival theatre is a party to the contract."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "The court will not grant specific performance of a contract for personal services because it cannot supervise performance and because compelling someone to work for another is regarded as oppressive. However, the court may grant an injunction to restrain a party from breaching a negative covenant, even in a contract for personal services. In Lumley v Wagner (1852) 1 De GM & G 604 the court granted an injunction restraining a singer from performing at another theatre where she had expressly agreed not to do so, although it would not have compelled her to sing at the plaintiff's theatre. The injunction is available where the negative covenant is clear and the effect is not to compel specific performance indirectly; the court will refuse it if the practical consequence would be to force the defendant to perform the positive obligations. Here the singer gave an express negative covenant not to perform elsewhere, so an injunction may be granted. Option A is wrong because specific performance of personal services is generally unavailable; option B is wrong because negative covenants can be enforced by injunction; option C is wrong because an injunction may be available; and option E is wrong because the rival theatre need not be a party.",
+  "whyWrong": {
+    "A": "The court will not compel the singer to perform personal services by specific performance.",
+    "B": "Although specific performance is unavailable, the court may enforce an express negative covenant by injunction.",
+    "C": "An injunction is not excluded merely because the contract concerns personal services.",
+    "E": "The rival theatre does not need to be a party to the contract for an injunction to restrain the singer's breach."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Lumley v Wagner (1852) 1 De GM & G 604; Warner Bros Pictures Inc v Nelson [1937] 1 KB 209"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — remedies, equitable and restitution: injunction to enforce negative covenant in personal services",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

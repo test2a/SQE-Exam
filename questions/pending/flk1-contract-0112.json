@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0112",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "misrepresentation"
+  ],
+  "stem": "A seller of a shop tells a buyer, without checking, that the shop's annual turnover is £200,000. The statement is false. The buyer relies on it and buys the shop. The seller wants to resist a claim for damages for negligent misrepresentation. What must the seller show?",
+  "options": [
+    {
+      "key": "A",
+      "text": "That the buyer could have discovered the truth by asking the accountant."
+    },
+    {
+      "key": "B",
+      "text": "That the seller honestly believed the statement was true, without needing to show any reasonable grounds."
+    },
+    {
+      "key": "C",
+      "text": "That the buyer did not inspect the accounts before completion."
+    },
+    {
+      "key": "D",
+      "text": "That the statement was an opinion rather than a statement of fact."
+    },
+    {
+      "key": "E",
+      "text": "That the seller had reasonable grounds to believe, and did believe, the statement was true, because under section 2(1) of the Misrepresentation Act 1967 the burden lies on the seller to prove reasonable grounds."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 2(1) of the Misrepresentation Act 1967 provides that where a person enters a contract after a misrepresentation has been made to them by another party, and suffers loss as a result, the person making the misrepresentation is liable in damages unless they prove that they had reasonable grounds to believe, and did believe up to the time the contract was made, that the facts represented were true. The burden of proof is therefore placed on the representor, not on the representee. The test is objective as well as subjective: the representor must show both that they actually believed the statement and that they had reasonable grounds for that belief. Here the seller stated the turnover without checking, so the seller is unlikely to prove reasonable grounds. Option A is wrong because the buyer's failure to investigate does not automatically exonerate the seller; option B is wrong because honest belief alone is insufficient; option C is wrong because the buyer's inspection of accounts does not provide a defence; and option D is wrong because the turnover figure was a statement of fact, not opinion.",
+  "whyWrong": {
+    "A": "The buyer's ability to discover the truth does not remove the seller's liability under section 2(1).",
+    "B": "The seller must show both actual belief and reasonable grounds for that belief, not honest belief alone.",
+    "C": "The buyer's failure to inspect the accounts is not a defence to a section 2(1) claim.",
+    "D": "A stated turnover figure is a statement of fact, and the seller's real defence would be reasonable grounds for belief."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Misrepresentation Act 1967, s 2(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/7/section/2"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — misrepresentation: burden of proof under section 2(1)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

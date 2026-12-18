@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0071",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "pre-contract-searches-and-enquiries"
+  ],
+  "stem": "Your firm acts for the buyer of a registered freehold house in England. A chancel repair search shows that the house lies in a parish where the church chancel needs repair and that the parochial church council has in the past claimed contributions from owners of the house. The official copies of the title contain no notice of any chancel repair liability. The buyer is paying the full purchase price and will be registered as proprietor before any notice is entered, and asks whether the property will remain subject to the liability after completion. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The buyer will be bound because chancel repair liability is an overriding interest that binds registered land regardless of notice."
+    },
+    {
+      "key": "B",
+      "text": "The buyer will take free of the liability on registration because, since 13 October 2013, chancel repair liability is not an overriding interest and binds a purchaser for value only if protected by a notice in the register, and no notice is entered."
+    },
+    {
+      "key": "C",
+      "text": "The buyer will be bound because chancel repair liability is a local land charge that is not revealed by an official copy of the title."
+    },
+    {
+      "key": "D",
+      "text": "The buyer will take free only if the seller gives an indemnity covenant in the transfer."
+    },
+    {
+      "key": "E",
+      "text": "The buyer will be bound because the parochial church council's past claims show that the liability has been enforced against the house."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Chancel repair liability was formerly an overriding interest for registered land, but that protection was temporary. It was included in Schedule 3 to the Land Registration Act 2002 by the Land Registration Act 2002 (Transitional Provisions) (No 2) Order 2003, and that transitional protection ended on 13 October 2013. Since then, a chancel repair liability does not bind a purchaser of registered land for valuable consideration unless it is protected by a notice in the register. Under section 29 of the Land Registration Act 2002, a registrable disposition for valuable consideration postpones to the buyer's interest any interest whose priority is not protected at the time of registration; a notice in the register is one form of protection, and an overriding interest under Schedule 3 is another, but chancel repair liability no longer falls within Schedule 3. The buyer is paying the full price and is registered before any notice is entered, so the liability is postponed and the buyer takes free. Options A, C, D and E are wrong: A treats the liability as still overriding; C wrongly classifies it as a local land charge; D invents an indemnity requirement; and E wrongly treats past claims as preserving priority.",
+  "whyWrong": {
+    "A": "Since 13 October 2013 chancel repair liability has not been an overriding interest for registered land; it must be protected by a notice to bind a purchaser for value.",
+    "C": "Chancel repair liability is not a local land charge; it is a private right that for registered land must be protected by a notice in the register.",
+    "D": "No indemnity covenant is needed; the question is whether the liability is protected on the register at the time of registration.",
+    "E": "Past claims do not preserve the liability against a purchaser for value; after 13 October 2013 protection depends on a notice entered in the register."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, s 29",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/29"
+    },
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, Sch 3, para 16 (transitional protection ceased 13 October 2013)",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/schedule/3/paragraph/16"
+    },
+    {
+      "type": "regulation",
+      "cite": "Land Registration Act 2002 (Transitional Provisions) (No 2) Order 2003, art 2",
+      "url": "https://www.legislation.gov.uk/uksi/2003/2431/article/2"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property practice — pre-contract searches and enquiries",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

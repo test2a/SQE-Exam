@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0077",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "discharge-and-frustration"
+  ],
+  "stem": "A contract for the hire of a hall for a concert becomes impossible to perform when the hall is destroyed by a fire that neither party caused. What is the effect of the doctrine of frustration?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The contract is discharged automatically on the frustrating event, and the parties are released from future obligations."
+    },
+    {
+      "key": "B",
+      "text": "The contract remains binding and the hirer must pay the full hire fee."
+    },
+    {
+      "key": "C",
+      "text": "The contract is void from the outset, as if it had never existed."
+    },
+    {
+      "key": "D",
+      "text": "The hirer may claim damages from the hall owner for breach of contract."
+    },
+    {
+      "key": "E",
+      "text": "The court may rewrite the contract to allocate the loss between the parties."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The doctrine of frustration applies where, after the contract is formed, an event occurs which makes performance impossible or radically different from what the parties contemplated, without the fault of either party. In Taylor v Caldwell (1863) 3 B & S 826 the destruction of a music hall by fire frustrated the contract to hire it. Frustration discharges the contract automatically as to future obligations, and the Law Reform (Frustrated Contracts) Act 1943 governs the financial consequences, allowing sums paid before frustration to be recovered and sums due to be adjusted. Here the contract is discharged automatically and the parties are released from future obligations. Option B is wrong because the contract is discharged, not left binding; option C is wrong because frustration discharges the contract prospectively rather than making it void from the outset; option D is wrong because neither party is at fault, so there is no breach; and option E is wrong because the court applies the 1943 Act rather than rewriting the contract.",
+  "whyWrong": {
+    "B": "The contract is discharged on frustration, so the hirer is not required to pay the full hire fee.",
+    "C": "Frustration discharges the contract prospectively; it does not make the contract void from the outset.",
+    "D": "Neither party caused the fire, so there is no breach of contract and no claim for damages.",
+    "E": "The court applies the Law Reform (Frustrated Contracts) Act 1943 rather than rewriting the contract."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law Reform (Frustrated Contracts) Act 1943, s 1; Taylor v Caldwell (1863) 3 B & S 826",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo6/6-7/40/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — discharge and frustration: destruction of subject matter",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0091",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "consumer-contracts"
+  ],
+  "stem": "A consumer hires a builder to install a bathroom. The work is not carried out with reasonable care and skill. Which remedy is available under the Consumer Rights Act 2015?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Reject the services and recover the full price in every case."
+    },
+    {
+      "key": "B",
+      "text": "Require the trader to repeat the performance, or obtain a price reduction, only if the trader agrees."
+    },
+    {
+      "key": "C",
+      "text": "Require the trader to repeat the performance, and if that is impossible or is not done within a reasonable time, obtain an appropriate price reduction."
+    },
+    {
+      "key": "D",
+      "text": "Obtain damages for disappointment as of right."
+    },
+    {
+      "key": "E",
+      "text": "Cancel the contract without notice in every case."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 49 of the Consumer Rights Act 2015 implies a term into a contract for the supply of services that the trader must perform the service with reasonable care and skill. Where the service does not conform to that term, section 55 gives the consumer the right to require the trader to perform the service again, so as to conform to the contract, within a reasonable time and without significant inconvenience to the consumer. If repeat performance is impossible or cannot be completed within a reasonable time or without significant inconvenience, section 56 allows the consumer to claim an appropriate price reduction. The consumer may also claim damages for losses that are not covered by the price reduction, but damages for disappointment are not available as of right. Here the consumer may require repeat performance and, if that is impossible or delayed, a price reduction. Option A is wrong because rejection is not the primary remedy for services; option B is wrong because the consumer does not need the trader's agreement; option D is wrong because damages for disappointment are not available as of right; and option E is wrong because the consumer cannot simply cancel without notice in every case.",
+  "whyWrong": {
+    "A": "Rejection and a full refund are remedies for goods in certain circumstances, not the primary remedy for defective services.",
+    "B": "The consumer may require repeat performance under section 55 without the trader's agreement.",
+    "D": "Damages for disappointment are not available as of right under the Consumer Rights Act 2015.",
+    "E": "The consumer cannot cancel the contract without notice in every case."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, ss 49, 55 and 56",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/55"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — consumer contracts: remedies for defective services",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

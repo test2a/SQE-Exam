@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0108",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "duress-undue-influence-and-illegality"
+  ],
+  "stem": "A supplier threatens to destroy a retailer's stock unless the retailer signs a contract to buy goods at an inflated price. The retailer signs the contract because it has no practical alternative. Can the retailer avoid the contract?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because duress applies only to threats of physical violence against a person."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the contract may be voidable for duress, as the threat to property was illegitimate pressure that coerced the retailer's consent."
+    },
+    {
+      "key": "C",
+      "text": "No, because the retailer signed the contract and is bound by its terms."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because any contract signed under pressure is automatically void rather than voidable."
+    },
+    {
+      "key": "E",
+      "text": "No, because the retailer should have negotiated a better price."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Duress at common law arises where a party enters a contract as a result of illegitimate pressure that coerces its consent, leaving it with no practical alternative to entering the contract. Duress is not confined to threats of violence to the person; it can also arise from threats to property, unlawful threats to economic interests, or other illegitimate pressure. In Occidental Worldwide Investment Corporation v Skibs A/S Avanti [1976] 1 Lloyd's Rep 293 the court recognised that economic duress could render a contract voidable. Where duress is established, the contract is voidable at the instance of the victim, who may rescind it subject to bars such as affirmation, lapse of time or the rights of third parties. Here the threat to destroy the retailer's stock was illegitimate pressure, and the retailer had no practical alternative but to sign. The retailer may therefore avoid the contract for duress. Option A is wrong because duress can extend to threats to property and economic interests; option C is wrong because signature does not preclude avoidance for duress; option D is wrong because the contract is voidable, not automatically void; and option E is wrong because negotiation is not the legal test.",
+  "whyWrong": {
+    "A": "Duress is not limited to threats of physical violence; threats to property and illegitimate economic pressure can also amount to duress.",
+    "C": "A signature does not prevent the contract from being voidable where it was obtained by duress.",
+    "D": "A contract entered under duress is voidable, not automatically void.",
+    "E": "The retailer's failure to negotiate a better price does not defeat a claim of duress."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Occidental Worldwide Investment Corporation v Skibs A/S Avanti (The Sibeon and The Sibotre) [1976] 1 Lloyd's Rep 293"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — duress, undue influence and illegality: duress to property",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

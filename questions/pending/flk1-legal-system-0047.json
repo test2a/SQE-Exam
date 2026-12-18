@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0047",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "juries-magistrates-and-tribunals"
+  ],
+  "stem": "A party loses an appeal before the First-tier Tribunal and wishes to challenge the decision before the Upper Tribunal. On what basis may such an appeal proceed?",
+  "options": [
+    {
+      "key": "A",
+      "text": "On any ground, because the Upper Tribunal conducts a complete rehearing of the evidence."
+    },
+    {
+      "key": "B",
+      "text": "Only if the First-tier Tribunal made a mistake of fact, regardless of any question of law."
+    },
+    {
+      "key": "C",
+      "text": "Only on a point of law, and only with permission from the First-tier Tribunal or the Upper Tribunal."
+    },
+    {
+      "key": "D",
+      "text": "Only if the Lord Chancellor personally gives consent."
+    },
+    {
+      "key": "E",
+      "text": "There is no right of appeal from the First-tier Tribunal in any circumstances."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 11 of the Tribunals, Courts and Enforcement Act 2007 provides that a party to a case before the First-tier Tribunal may appeal to the Upper Tribunal on a point of law. The appeal requires permission from the First-tier Tribunal or, if permission is refused, from the Upper Tribunal. The Upper Tribunal may set aside the decision of the First-tier Tribunal and remit the case, remake the decision, or substitute its own decision. An appeal is not a general rehearing of the facts, and a disagreement with the tribunal's findings of fact is not by itself a ground of appeal. The Upper Tribunal's jurisdiction is limited to errors of law, which may include misinterpreting a statute, applying the wrong legal test, or reaching a decision that no reasonable tribunal could have reached. Here the appeal lies only on a point of law and requires permission. Option A is wrong because an appeal is not a full rehearing on any ground; option B is wrong because a mistake of fact alone is not the statutory ground; option D is wrong because the Lord Chancellor's personal consent is not required; and option E is wrong because section 11 provides a right of appeal on a point of law.",
+  "whyWrong": {
+    "A": "The Upper Tribunal does not conduct a complete rehearing of the evidence; the appeal is on a point of law.",
+    "B": "A mistake of fact alone is not the statutory ground of appeal; the appeal must be on a point of law.",
+    "D": "The Lord Chancellor does not personally decide whether permission to appeal should be granted.",
+    "E": "Section 11 of the Tribunals, Courts and Enforcement Act 2007 permits an appeal on a point of law with permission."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Tribunals, Courts and Enforcement Act 2007, s 11",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/15/section/11"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — juries, magistrates and tribunals: appeal from First-tier to Upper Tribunal",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

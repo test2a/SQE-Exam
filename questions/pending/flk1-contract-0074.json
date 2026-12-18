@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0074",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "agency"
+  ],
+  "stem": "A director purports to enter into a contract on a company's behalf without authority. The company, with full knowledge of the facts, accepts the benefit of the contract. What is the legal effect?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The company has ratified the contract, which becomes binding on it retrospectively as if the director had authority."
+    },
+    {
+      "key": "B",
+      "text": "The contract remains void because the director lacked authority."
+    },
+    {
+      "key": "C",
+      "text": "The director is personally liable on the contract and the company can never be bound."
+    },
+    {
+      "key": "D",
+      "text": "The contract is novated automatically to the company."
+    },
+    {
+      "key": "E",
+      "text": "The company can be bound only if the shareholders pass a special resolution approving the contract."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Agency by ratification arises where an agent purports to act on behalf of a principal without actual authority, and the principal subsequently ratifies the act with full knowledge of the facts. Ratification operates retrospectively, so the contract is treated as binding on the principal from the outset as if the agent had authority. In Keighley, Maxsted & Co v Durant [1901] AC 240 the House of Lords confirmed that ratification requires the agent to have purported to act for the principal and the principal to be ascertainable. Here the company, with full knowledge, accepts the benefit of the contract, so it has ratified the director's act and is bound retrospectively. Option B is wrong because ratification validates the contract; option C is wrong because ratification makes the company bound and the director is not solely liable; option D is wrong because novation requires the agreement of all parties and creates a new contract; and option E is wrong because ratification does not require a special resolution.",
+  "whyWrong": {
+    "B": "Ratification validates the contract; it does not remain void.",
+    "C": "Ratification makes the company bound, so the director is not personally liable on the contract.",
+    "D": "Novation requires the agreement of all parties and creates a new contract; this is ratification.",
+    "E": "Ratification by the company does not require a special resolution of the shareholders."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Keighley, Maxsted & Co v Durant [1901] AC 240"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — agency: ratification",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

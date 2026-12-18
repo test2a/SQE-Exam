@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0107",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "discharge-and-frustration"
+  ],
+  "stem": "A builder agrees to build a house for a fixed price. After the contract is made, the cost of building materials rises sharply, making the project significantly more expensive than the builder expected. The builder claims the contract is frustrated. Is the contract frustrated?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the contract has become much more expensive to perform."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the builder would make a loss if required to perform."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because frustration applies whenever circumstances change after the contract is made."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because the rise in material prices was unforeseen."
+    },
+    {
+      "key": "E",
+      "text": "No, because mere increased cost or hardship does not frustrate a contract; frustration requires a fundamental change in the nature of the contractual obligation or the destruction of the basis on which the contract was made."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "The doctrine of frustration discharges a contract where, after it was made, an event occurs that makes performance impossible, illegal or radically different from what was contemplated, without fault of either party. In Davis Contractors Ltd v Fareham Urban District Council [1956] AC 696 the House of Lords held that a contract is not frustrated merely because performance becomes more expensive or onerous than expected. In The Sea Angel [2007] EWCA Civ 547 the Court of Appeal confirmed that frustration requires a radical difference in the nature of the obligation, not mere hardship or increased cost. The court does not readily allow a party to escape a bad bargain by invoking frustration. Here the rise in material prices made the project more expensive but did not make performance impossible or fundamentally different in nature. The builder remains bound to perform the contract at the agreed price unless the contract contains a price adjustment or force majeure clause. Option A is wrong because increased expense alone is insufficient; option B is wrong because the prospect of a loss does not frustrate a contract; option C is wrong because not every change in circumstances frustrates a contract; and option D is wrong because unforeseen events do not automatically frustrate a contract.",
+  "whyWrong": {
+    "A": "Increased cost of performance does not by itself frustrate a contract.",
+    "B": "The builder's potential loss does not discharge the contract; a bad bargain is not frustration.",
+    "C": "Not every change of circumstances frustrates a contract; the change must be fundamental and not attributable to either party's fault.",
+    "D": "The fact that a price rise was unforeseen does not automatically frustrate the contract; frustration requires a radical change in the obligation."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Davis Contractors Ltd v Fareham Urban District Council [1956] AC 696; The Sea Angel [2007] EWCA Civ 547"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — discharge and frustration: increased cost is not frustration",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

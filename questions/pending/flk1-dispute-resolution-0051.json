@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0051",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "interim-applications"
+  ],
+  "stem": "A claimant fears that the defendant will dissipate its assets before judgment is obtained. What interim remedy should the claimant seek?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A freezing injunction restraining the defendant from dealing with its assets."
+    },
+    {
+      "key": "B",
+      "text": "A search order permitting entry to the defendant's premises."
+    },
+    {
+      "key": "C",
+      "text": "An interim payment order."
+    },
+    {
+      "key": "D",
+      "text": "An order for security for costs."
+    },
+    {
+      "key": "E",
+      "text": "An unless order requiring the defendant to comply with a direction."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A freezing injunction, formerly known as a Mareva injunction, is an interim remedy that restrains a party from dealing with or disposing of its assets in a way that would frustrate the enforcement of a judgment. The court's power to grant it is found in section 37 of the Senior Courts Act 1981 and CPR 25.1(1)(f). The claimant must show a good arguable case, that the defendant has assets within the jurisdiction, and that there is a real risk that the assets will be dissipated so that any judgment will go unsatisfied. Here the claimant should seek a freezing injunction. Option B is wrong because a search order is used to preserve evidence or property, not to restrain dissipation of assets; option C is wrong because an interim payment order is for a payment on account of a likely judgment sum; option D is wrong because security for costs protects a defendant against an impecunious claimant; and option E is wrong because an unless order enforces compliance with a court direction.",
+  "whyWrong": {
+    "B": "A search order permits entry to preserve evidence or property; it does not restrain the dissipation of assets.",
+    "C": "An interim payment order is for a payment on account of a likely judgment sum, not to freeze assets.",
+    "D": "Security for costs protects a defendant against an impecunious claimant, not the claimant against a dissipating defendant.",
+    "E": "An unless order enforces compliance with a court direction; it does not freeze assets."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules 1998, r 25.1(1)(f); Senior Courts Act 1981, s 37",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part25#25.1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — interim applications: freezing injunction",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

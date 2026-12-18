@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0118",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "terms-express-and-implied"
+  ],
+  "stem": "Two merchants regularly buy and sell grain at a particular market where, by long-established and notorious custom, a sale of grain includes a term that the buyer bears the cost of loading the grain onto the buyer's vehicle. The written contract between them is silent on loading costs. Is the custom part of the contract?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because the written contract is silent on loading costs and a court cannot add terms to a written contract."
+    },
+    {
+      "key": "B",
+      "text": "No, because trade customs are never enforceable unless expressly incorporated."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because any practice in a trade is automatically implied into every contract in that trade."
+    },
+    {
+      "key": "D",
+      "text": "No, because the custom would contradict the written contract."
+    },
+    {
+      "key": "E",
+      "text": "Yes, a term may be implied by custom or trade usage where the custom is certain, notorious, reasonable and not inconsistent with the express terms of the contract, and both parties are taken to have contracted on the basis of the custom."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A term may be implied into a contract by custom or trade usage where the custom is sufficiently certain and notorious, reasonable, and not inconsistent with the express terms of the contract. In Hutton v Warren (1836) 1 M & W 466 the court recognised that a local custom could be implied into a lease of farmland, entitling the tenant to an allowance for seed and labour on the land. The custom must be so well known in the trade or locality that the parties are presumed to have contracted with reference to it, unless the express terms exclude it. A custom that is vague, unreasonable, or contrary to the express terms will not be implied. Here the market custom is long-established and notorious, and the written contract is silent on loading costs, so the custom is not inconsistent with the express terms. The term that the buyer bears loading costs is therefore likely to be implied by custom. Option A is wrong because terms can be implied into a written contract; option B is wrong because trade customs may be implied without express incorporation; option C is wrong because not every trade practice is automatically implied, since the custom must satisfy the legal requirements; and option D is wrong because silence on the point does not contradict the custom.",
+  "whyWrong": {
+    "A": "A written contract can have terms implied into it, including by custom or trade usage.",
+    "B": "A sufficiently certain and notorious trade custom may be implied without express incorporation.",
+    "C": "Not every trade practice is automatically implied; the custom must be certain, notorious, reasonable and consistent with the express terms.",
+    "D": "The written contract is silent on loading costs, so the custom does not contradict its express terms."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Hutton v Warren (1836) 1 M & W 466"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — terms express and implied: implication by custom or trade usage",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

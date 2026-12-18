@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0038",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "charitable-trusts"
+  ],
+  "stem": "Under the Charities Act 2011, what is required for an institution to be a charity?",
+  "options": [
+    {
+      "key": "A",
+      "text": "It must be established for charitable purposes only and for the public benefit."
+    },
+    {
+      "key": "B",
+      "text": "It must be registered as a company limited by guarantee."
+    },
+    {
+      "key": "C",
+      "text": "It must be established for the benefit of its members."
+    },
+    {
+      "key": "D",
+      "text": "It must distribute all of its income each year to its trustees."
+    },
+    {
+      "key": "E",
+      "text": "It must be approved by the Attorney General rather than the Charity Commission."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 1 of the Charities Act 2011 defines a charity as an institution that is established for charitable purposes only and falls to be subject to the control of the High Court in the exercise of its jurisdiction with respect to charities. Section 2 provides that a purpose is charitable if it falls within the descriptions of purposes listed in section 3 and is for the public benefit. Section 4 requires the court or the Charity Commission to have regard to the guidance published by the Commission on public benefit when determining whether a purpose is for the public benefit. A charity must therefore have exclusively charitable purposes and confer a benefit on the public or a sufficient section of the public. Registration is required above the prescribed income threshold, but registration is not what makes an institution a charity.Here a charity must be established for charitable purposes only and for the public benefit. Option B is wrong because charitable status does not depend on being a company limited by guarantee; option C is wrong because a charity must benefit the public, not merely its members; option D is wrong because charities must apply their funds for charitable purposes, not distribute them to trustees; and option E is wrong because the Charity Commission regulates charities, not the Attorney General.",
+  "whyWrong": {
+    "B": "Charitable status does not depend on incorporation as a company limited by guarantee.",
+    "C": "A charity must be for the public benefit, not merely for the benefit of its members.",
+    "D": "Charities must apply their funds for charitable purposes, not distribute income to trustees.",
+    "E": "The Charity Commission is the regulator of charities in England and Wales, not the Attorney General."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Charities Act 2011, ss 1-4",
+      "url": "https://www.legislation.gov.uk/ukpga/2011/25/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — charitable trusts: definition and public benefit",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

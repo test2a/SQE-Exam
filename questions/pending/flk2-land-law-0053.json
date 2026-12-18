@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0053",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "freehold-covenants"
+  ],
+  "stem": "A covenant in a transfer of freehold land requires the owner of the burdened land to maintain a boundary fence. The current owner refuses to do so. The original covenantor has died. Can the current owner be required to comply with the covenant in equity?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because all covenants run with freehold land at law."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the covenant is registered against the title."
+    },
+    {
+      "key": "C",
+      "text": "No, because the original covenantor has died."
+    },
+    {
+      "key": "D",
+      "text": "No, because positive covenants cannot bind successors in equity; the burden of a positive covenant does not run with freehold land, although the original covenantor may be liable in damages for breach."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because the covenant touches and concerns the land."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "At common law, the burden of a covenant does not run with freehold land. In equity, the burden of a negative or restrictive covenant may run with the land under the rule in Tulk v Moxhay, but the burden of a positive covenant, such as an obligation to maintain a fence, does not run with freehold land in equity. In Austerberry v Corporation of Oldham (1885) 29 Ch D 750 the Court of Appeal held that positive covenants do not run with the land, and in Rhone v Stephens [1994] 2 AC 310 the House of Lords confirmed the rule. The original covenantor remains personally liable for breach while bound by the covenant, but a successor who is not a party cannot be required to perform a positive obligation merely because the covenant is registered. Here the current owner is not bound in equity to maintain the fence. Option A is wrong because the burden of a positive covenant does not run at law; option B is wrong because registration does not make a positive covenant bind successors in equity; option C is wrong because the death of the original covenantor is not the reason; and option E is wrong because touching and concerning the land is not enough for a positive covenant to bind successors in equity.",
+  "whyWrong": {
+    "A": "The burden of a positive covenant does not run with freehold land at law.",
+    "B": "Registration of the covenant does not make a positive covenant enforceable against successors in equity.",
+    "C": "The death of the original covenantor is not the legal reason; the rule against positive covenants binding successors is.",
+    "E": "Touching and concerning the land is not sufficient for a positive covenant to bind successors; positive covenants do not run in equity."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Austerberry v Corporation of Oldham (1885) 29 Ch D 750; Rhone v Stephens [1994] 2 AC 310"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — freehold covenants: positive covenants and successors",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

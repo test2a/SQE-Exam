@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0072",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "appeals"
+  ],
+  "stem": "A party loses a case in the High Court on a point of statutory interpretation of general public importance. It wants to appeal directly to the Supreme Court, bypassing the Court of Appeal. What is required for such a leapfrog appeal under the Administration of Justice Act 1969?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The High Court must give permission and the Supreme Court must also give permission, and the High Court must certify that the point of law is of general public importance and that it is suitable for a leapfrog appeal."
+    },
+    {
+      "key": "B",
+      "text": "Only the Court of Appeal can authorise a leapfrog appeal."
+    },
+    {
+      "key": "C",
+      "text": "The party may appeal directly to the Supreme Court as of right."
+    },
+    {
+      "key": "D",
+      "text": "The Supreme Court must certify the point of law, and no High Court involvement is needed."
+    },
+    {
+      "key": "E",
+      "text": "The party must first appeal to the Court of Appeal and can never bypass it."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The Administration of Justice Act 1969 provides for a leapfrog appeal from the High Court to the Supreme Court, bypassing the Court of Appeal, in limited circumstances. Under section 12, the High Court may grant a certificate if the case involves a point of law of general public importance and the point is one that ought to be considered by the Supreme Court, and the High Court considers it suitable for a leapfrog appeal. Under section 13, the appeal requires the permission of the High Court and the permission of the Supreme Court, and the appeal may be brought only if both permissions are granted. Here the case involves statutory interpretation of general public importance, so the leapfrog route may be available if the High Court certifies the point and both courts give permission. Option B is wrong because the High Court, not the Court of Appeal, grants the certificate; option C is wrong because there is no appeal as of right; option D is wrong because the High Court must certify the point and the Supreme Court's permission alone is insufficient; and option E is wrong because leapfrog appeals are permitted in the circumstances set out in the Act.",
+  "whyWrong": {
+    "B": "The Court of Appeal does not authorise a leapfrog appeal; the High Court grants the certificate.",
+    "C": "There is no appeal as of right to the Supreme Court; permission is required.",
+    "D": "The High Court must certify the point of law and give permission, as well as the Supreme Court.",
+    "E": "The Administration of Justice Act 1969 allows a leapfrog appeal in limited circumstances, so the Court of Appeal need not always be used."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Administration of Justice Act 1969, ss 12 and 13",
+      "url": "https://www.legislation.gov.uk/ukpga/1969/58/section/12"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — appeals: leapfrog appeal to the Supreme Court",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

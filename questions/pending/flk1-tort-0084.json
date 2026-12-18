@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0084",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "rylands-v-fletcher"
+  ],
+  "stem": "A water tank supplying an ordinary private house bursts, and water escapes into the neighbour's house, causing damage. The householder was not negligent. Is the householder liable under the rule in Rylands v Fletcher?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because water is likely to do mischief if it escapes."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the householder brought water onto the land for his own purposes."
+    },
+    {
+      "key": "C",
+      "text": "No, because the rule in Rylands v Fletcher applies only to industrial factories."
+    },
+    {
+      "key": "D",
+      "text": "No, because a domestic water supply in a private house is an ordinary use of land and is not a non-natural use for the purposes of the rule."
+    },
+    {
+      "key": "E",
+      "text": "No, because the water escaped without the householder's negligence."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "The rule in Rylands v Fletcher (1868) LR 3 HL 330 imposes strict liability where a person, for his own purposes, brings onto his land and collects and keeps there something likely to do mischief if it escapes, if the thing escapes and causes damage. The rule is subject to important limits. The use of land must be a 'non-natural use', meaning an unusual or extraordinary use that increases the risk to neighbours. In Rickards v Lothian [1913] AC 263 the Privy Council held that an ordinary domestic water supply in a house is not a non-natural use of land, so the householder was not liable under the rule when water escaped. Negligence is not required for the rule to apply, but the absence of negligence does not assist the defendant if the other elements are satisfied. Here the domestic water tank is an ordinary household use, so the rule does not apply. Option A is wrong because water alone does not make the use non-natural; option B is wrong because bringing water onto land for one's own purposes is not sufficient without a non-natural use; option C is wrong because the rule is not limited to factories; and option E is wrong because negligence is not an element of the rule.",
+  "whyWrong": {
+    "A": "The fact that water may do mischief if it escapes is not enough; the use must also be non-natural.",
+    "B": "Bringing water onto land for one's own purposes is not sufficient unless the use is non-natural.",
+    "C": "The rule is not confined to industrial factories; it can apply to other non-natural uses of land.",
+    "E": "Negligence is not required for liability under the rule, so its absence is not the reason the claim fails."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Rylands v Fletcher (1868) LR 3 HL 330; Rickards v Lothian [1913] AC 263"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — Rylands v Fletcher: non-natural use and domestic water supply",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

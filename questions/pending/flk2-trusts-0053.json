@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0053",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "creation-and-three-certainties"
+  ],
+  "stem": "A will contains the following provision: 'I leave the bulk of my shareholding in Acme Ltd to my sister on trust.' The testator owns 10,000 shares in Acme Ltd. Is the trust valid?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the shares are identifiable and the sister is named."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because 'the bulk' can be quantified by the court as more than half."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because a trust of shares may be created without certainty of subject matter."
+    },
+    {
+      "key": "D",
+      "text": "No, because a will must be signed by two witnesses."
+    },
+    {
+      "key": "E",
+      "text": "No, because the subject matter of the trust is uncertain: 'the bulk' does not identify which or how many shares are held on trust, so the certainty of subject matter requirement is not satisfied."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "For an express trust to be valid, the three certainties must be satisfied: certainty of intention, certainty of subject matter and certainty of objects. Certainty of subject matter requires that the property to be held on trust is identified with sufficient clarity, including the amount or share of the property subject to the trust. In Palmer v Simmonds (1854) 2 Drew 221 the phrase 'the bulk of my estate' was held to be too uncertain to create a trust. Here the will leaves 'the bulk' of a holding of 10,000 shares, which does not specify how many or which shares are subject to the trust, so certainty of subject matter is not satisfied. Option A is wrong because identifiability of the shares as a whole does not resolve how many are held; option B is wrong because the court will not rewrite the will by quantifying 'the bulk'; option C is wrong because certainty of subject matter is required; and option D is wrong because attestation is not the issue.",
+  "whyWrong": {
+    "A": "The existence of identifiable shares does not cure the uncertainty about which or how many shares are subject to the trust.",
+    "B": "The court will not quantify 'the bulk' as more than half; the phrase is too vague to create a trust.",
+    "C": "Certainty of subject matter is an essential requirement for an express trust, including a trust of shares.",
+    "D": "The issue is certainty of subject matter, not whether the will was properly attested."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Palmer v Simmonds (1854) 2 Drew 221; Knight v Knight (1840) 3 Beav 148"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — creation and three certainties: certainty of subject matter",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

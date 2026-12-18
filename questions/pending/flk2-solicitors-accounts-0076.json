@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0076",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "receipts-and-payments"
+  ],
+  "stem": "A firm has already paid a £600 court fee on behalf of a client and has delivered a bill to the client for that disbursement and its fees. The client now sends the firm £600 to reimburse the court fee. Into which account should the £600 be paid?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The client account, because it relates to a disbursement paid on the client's behalf."
+    },
+    {
+      "key": "B",
+      "text": "A separate trust account held for the court."
+    },
+    {
+      "key": "C",
+      "text": "The business account, because the fee has already been paid and billed, so the £600 is repayment of a debt owed to the firm rather than client money."
+    },
+    {
+      "key": "D",
+      "text": "The client account, but only if the client gives written instructions."
+    },
+    {
+      "key": "E",
+      "text": "It should be held as cash in the firm's safe until the next bill."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Under rule 2.1 of the SRA Accounts Rules 2019, client money includes money held or received relating to regulated services delivered by the firm to a client, money held on behalf of a third party, and money in respect of fees and unpaid disbursements if held or received prior to delivery of a bill. Once a firm has paid a disbursement out of its own funds and has delivered a bill to the client, the client's reimbursement is not client money; it is payment of a debt owed to the firm. The money should therefore be paid into the firm's business account. By contrast, money received from a client before a bill is delivered to cover fees or unpaid disbursements is client money and must be paid promptly into a client account. Here the court fee was already paid and billed, so the £600 is the firm's own money. Option A is wrong because the firm has already paid the disbursement; option B is wrong because there is no separate trust account for the court; option D is wrong because client instructions cannot change the character of the payment; and option E is wrong because holding it as cash would not comply with the Rules.",
+  "whyWrong": {
+    "A": "Because the firm has already paid the disbursement and billed the client, the reimbursement is a debt owed to the firm, not client money.",
+    "B": "There is no separate trust account for the court; the reimbursement belongs to the firm's business account.",
+    "D": "Client instructions cannot alter the nature of the payment as repayment of a billed debt.",
+    "E": "Holding the money as cash in the firm's safe would not comply with the requirement to pay it into the appropriate account."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "SRA Accounts Rules 2019, r 2.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — receipts and payments: reimbursement of paid and billed disbursement",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

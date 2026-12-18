@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0073",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "client-money-and-third-party-money"
+  ],
+  "stem": "A buyer's solicitor receives a 10% deposit from the buyer as stakeholder under a contract for the sale of a house. The sale later fails to complete, and both parties claim the deposit. How should the solicitor treat the deposit?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Pay the deposit to the seller immediately, because the seller is entitled to it on the buyer's default."
+    },
+    {
+      "key": "B",
+      "text": "Pay the deposit to the buyer immediately, because the buyer paid it."
+    },
+    {
+      "key": "C",
+      "text": "Transfer the deposit to the firm's business account until the dispute is resolved."
+    },
+    {
+      "key": "D",
+      "text": "Hold the deposit as client money in the client account and deal with it in accordance with the contract and, if the parties cannot agree, seek the court's direction or interplead rather than unilaterally paying it out."
+    },
+    {
+      "key": "E",
+      "text": "Return the deposit to the buyer's lender, if any, without considering the contract."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Money held by a solicitor as stakeholder under a contract for sale is client money held on behalf of a third party or as agent, and must be paid promptly into a client account under rule 2.3 of the SRA Accounts Rules 2019. Where completion fails and both parties claim the deposit, the solicitor should not simply pay it to either party without a proper basis, because doing so may make the firm liable to the other party. The solicitor should consider the terms of the contract, including any forfeiture clause, and seek the parties' agreement. If the dispute cannot be resolved, the solicitor may apply to the court for directions or interplead the money so that the court determines who is entitled to it. Here the solicitor must continue to hold the deposit in client account and resolve the competing claims lawfully. Option A is wrong because the seller's entitlement is not automatic and may be disputed; option B is wrong because the buyer's claim is equally disputed; option C is wrong because client money must not be transferred to the business account; and option E is wrong because the lender's position depends on the contract and the parties' claims.",
+  "whyWrong": {
+    "A": "The seller's entitlement to the deposit on the buyer's default is not automatic and may depend on the contract and the court's determination.",
+    "B": "The buyer's claim to the deposit is disputed, so the solicitor cannot simply return it.",
+    "C": "Client money must be kept separate from the firm's own money and must not be transferred to the business account.",
+    "E": "The lender's position depends on the contract and the competing claims, so the deposit cannot simply be returned to the lender."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "SRA Accounts Rules 2019, r 2.3; Law of Property Act 1925, s 63",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — client money and third party money: stakeholder deposits",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

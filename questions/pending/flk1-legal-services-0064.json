@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0064",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "money-laundering-and-sanctions"
+  ],
+  "stem": "A solicitor makes a suspicious activity report to the National Crime Agency about a client's property transaction. The client later asks why completion has been delayed. What should the solicitor do?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Tell the client that a suspicious activity report has been made so that the client can respond."
+    },
+    {
+      "key": "B",
+      "text": "Tell the client that the firm has reported them to the National Crime Agency."
+    },
+    {
+      "key": "C",
+      "text": "Give the client the firm's internal compliance report."
+    },
+    {
+      "key": "D",
+      "text": "Avoid tipping off the client that a suspicious activity report has been made or is being considered, while giving a neutral explanation and seeking specialist advice if necessary."
+    },
+    {
+      "key": "E",
+      "text": "Continue the transaction without any delay."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Under the Proceeds of Crime Act 2002, a solicitor who knows or suspects that funds are the proceeds of crime must make a suspicious activity report to the National Crime Agency. Section 333A of the Act creates the offence of tipping off, which occurs where a person discloses to another person that a suspicious activity report has been made or that an investigation is being contemplated, where the disclosure is likely to prejudice an investigation. A solicitor should therefore not tell the client that a report has been made or give the client the internal compliance report. The solicitor should give a neutral explanation for any delay and seek advice from the firm's money laundering reporting officer or specialist counsel where necessary. The transaction should not proceed while the suspicion remains unresolved without appropriate advice. Here the solicitor should avoid tipping off the client and give a neutral explanation. Option A is wrong because it would disclose the report; option B is wrong because it would tip off the client; option C is wrong because the internal report is confidential; and option E is wrong because the firm should not simply proceed without addressing the suspicion.",
+  "whyWrong": {
+    "A": "Telling the client that a suspicious activity report has been made may amount to tipping off.",
+    "B": "Telling the client that they have been reported may amount to tipping off under section 333A.",
+    "C": "The internal compliance report should not be disclosed to the client.",
+    "E": "Continuing the transaction without addressing the suspicion may breach money laundering obligations."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Proceeds of Crime Act 2002, ss 330 and 333A",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/333A"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — money laundering and sanctions: tipping off",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

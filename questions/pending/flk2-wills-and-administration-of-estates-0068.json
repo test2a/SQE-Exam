@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0068",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "revocation-and-alteration"
+  ],
+  "stem": "A woman made a valid will in 2024. In 2025 she married her partner, but she did not make a new will and the will did not state that it was made in contemplation of that marriage. What is the effect of the marriage on the will?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The marriage revokes the will only if the couple have children."
+    },
+    {
+      "key": "B",
+      "text": "The marriage has no effect on the will, which remains fully valid."
+    },
+    {
+      "key": "C",
+      "text": "The marriage invalidates only the gifts to the partner, leaving the rest of the will valid."
+    },
+    {
+      "key": "D",
+      "text": "The will is suspended for the duration of the marriage and revives on divorce."
+    },
+    {
+      "key": "E",
+      "text": "The marriage revokes the will, so the woman is treated as having died intestate unless a new will is made."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 18 of the Wills Act 1837 provides that a will is revoked by the marriage or civil partnership of the testator, unless the will was made in contemplation of that marriage or civil partnership. The rationale is that marriage changes the testator's responsibilities and a will made before marriage should not continue without the testator's informed decision. Here the woman married in 2025 without making a new will and without a contemplation clause, so the marriage revoked the 2024 will and her estate will pass under the intestacy rules unless she makes a new will. Option B is wrong because marriage revokes a pre-existing will; option C is wrong because the revocation affects the whole will, not just gifts to the partner; option D is wrong because the will does not revive automatically on divorce; and option A is wrong because the birth of children is not the trigger for revocation by marriage.",
+  "whyWrong": {
+    "B": "Marriage revokes a pre-existing will unless it was made in contemplation of that marriage.",
+    "C": "The revocation affects the whole will, not merely gifts to the new spouse.",
+    "D": "The will does not revive automatically on divorce; a new will is needed.",
+    "A": "The birth of children is not the trigger for revocation by marriage."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Wills Act 1837, s 18",
+      "url": "https://www.legislation.gov.uk/ukpga/Will4and1Vict/7/26/section/18"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — revocation and alteration: marriage",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

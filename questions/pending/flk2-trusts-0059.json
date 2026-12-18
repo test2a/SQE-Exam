@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0059",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "trustees-appointment-and-removal"
+  ],
+  "stem": "A trustee has become incapable of acting because of a serious illness. The trust instrument contains no power to replace an incapable trustee, and none of the other trustees or beneficiaries is able to appoint a replacement. What can be done?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The incapable trustee's role automatically passes to his eldest child."
+    },
+    {
+      "key": "B",
+      "text": "The trust comes to an end because there is no capable trustee."
+    },
+    {
+      "key": "C",
+      "text": "The court may appoint a new trustee under section 41 of the Trustee Act 1925 where it is expedient and in the interests of the trust."
+    },
+    {
+      "key": "D",
+      "text": "The beneficiaries must apply to the Charity Commission in every case."
+    },
+    {
+      "key": "E",
+      "text": "No appointment can be made, so the trust property passes to the Crown."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 41 of the Trustee Act 1925 gives the court a discretionary power to appoint a new trustee, either in addition to or in substitution for an existing trustee, whenever it is expedient to do so and it is difficult or impractical to make an appointment without the court's assistance. The court may act where a trustee is incapable of acting, is bankrupt, has disappeared, or where the trust lacks a suitable mechanism for appointment. The court's power is supplementary to any express power in the trust instrument and to the statutory powers of appointment in section 36 of the Trustee Act 1925, which apply where a trustee is dead, incapable, or wishes to retire and the others are able to appoint. Here no one is able to appoint a replacement, so an application to the court under section 41 is appropriate. Option A is wrong because trusteeship does not pass automatically to a child; option B is wrong because the trust does not end for want of a capable trustee; option D is wrong because the Charity Commission is not the relevant court for all trusts; and option E is wrong because the court can appoint a replacement.",
+  "whyWrong": {
+    "A": "A trustee's office does not pass automatically to the trustee's eldest child.",
+    "B": "The trust does not terminate merely because a trustee becomes incapable; a replacement can be appointed.",
+    "D": "The Charity Commission is not the body that appoints trustees for all trusts; the court has power under section 41 of the Trustee Act 1925.",
+    "E": "The court can appoint a new trustee, so the trust property does not pass to the Crown for that reason."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Trustee Act 1925, s 41",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/17/section/41"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — trustees appointment and removal: court appointment of trustee",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

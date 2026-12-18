@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0086",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "tort-remedies"
+  ],
+  "stem": "A claimant's car is damaged in a collision caused by the defendant's negligence. The car can be reasonably repaired for £2,000. Without obtaining any other quote, the claimant spends £5,000 on repairs at a specialist garage. What is the effect on damages?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claimant can recover the full £5,000 because she chose the repairs."
+    },
+    {
+      "key": "B",
+      "text": "The claimant can recover only the reasonable cost of repair; the extra £3,000 is not recoverable because she failed to mitigate her loss."
+    },
+    {
+      "key": "C",
+      "text": "The claimant can recover nothing because she used a specialist garage."
+    },
+    {
+      "key": "D",
+      "text": "The defendant must pay the full £5,000 because the collision caused the need for repairs."
+    },
+    {
+      "key": "E",
+      "text": "The claim is limited to £1,000 by statute."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "A claimant in tort has a duty to take reasonable steps to mitigate the loss caused by the defendant's wrongdoing. The claimant cannot recover for loss that could reasonably have been avoided. In Darbishire v Warran [1963] 1 WLR 1067 the Court of Appeal held that a claimant who had his damaged car repaired at a cost greater than the reasonable alternative failed to mitigate his loss, and damages were limited to the reasonable cost. The defendant is liable only for the loss that is reasonably incurred. Here the reasonable cost of repair was £2,000, but the claimant spent £5,000 without seeking other quotes. The extra £3,000 was reasonably avoidable and is not recoverable. The claimant may still recover the £2,000 reasonable cost. Option A is wrong because the claimant's choice does not entitle her to recover an unreasonable sum; option C is wrong because using a specialist garage does not forfeit the whole claim; option D is wrong because the defendant is not liable for avoidable expenditure; and option E is wrong because no such statutory cap applies.",
+  "whyWrong": {
+    "A": "The claimant's choice of repairer does not make an unreasonable cost recoverable.",
+    "C": "Using a specialist garage does not eliminate the claim; the claimant can still recover the reasonable cost of repair.",
+    "D": "The defendant is liable only for loss that is reasonable and not avoidable; the full £5,000 is not recoverable.",
+    "E": "There is no statutory cap of £1,000 on damages for damage to a car."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Darbishire v Warran [1963] 1 WLR 1067"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — remedies: mitigation of loss",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

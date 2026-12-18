@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0103",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "directors-duties-and-powers"
+  ],
+  "stem": "The directors of a company allot a large number of new shares to a friendly shareholder mainly for the purpose of defeating a takeover bid that the board believes would be bad for the company. The articles give the directors authority to allot shares, but the allotment is not made for the purpose for which that power was conferred. Which duty is most directly breached?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The duty to avoid conflicts of interest only."
+    },
+    {
+      "key": "B",
+      "text": "The duty to declare an interest in a proposed transaction only."
+    },
+    {
+      "key": "C",
+      "text": "The duty to keep adequate accounting records."
+    },
+    {
+      "key": "D",
+      "text": "The duty under section 171 of the Companies Act 2006 to act within powers and exercise powers only for the purposes for which they were conferred."
+    },
+    {
+      "key": "E",
+      "text": "No duty is breached because the articles authorised the allotment."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 171 of the Companies Act 2006 requires a director to act in accordance with the company's constitution and to exercise powers only for the purposes for which they were conferred. The power to allot shares is conferred on directors for proper purposes, such as raising capital for the company's business, and not for an improper purpose such as defeating a takeover bid to entrench the board. In Howard Smith Ltd v Ampol Petroleum Ltd [1974] AC 821 the Privy Council held that issuing shares to alter the balance of control to defeat a takeover was an improper use of the power. Although the directors may have acted in the belief that the takeover was bad for the company, that does not make the allotment a proper exercise of the power. Here the directors breached section 171 by exercising the allotment power for an improper purpose. Option A is wrong because the core breach is improper purpose, not conflict; option B is wrong because declaration of interest is not the main issue; option C is wrong because accounting records are irrelevant; and option E is wrong because the existence of authority to allot does not make its exercise for an improper purpose lawful.",
+  "whyWrong": {
+    "A": "The most direct breach is the improper exercise of the allotment power under section 171, not a conflict of interest.",
+    "B": "The issue is the purpose for which the allotment power was used, not a failure to declare an interest in a transaction.",
+    "C": "The duty to keep adequate accounting records is unrelated to the improper allotment of shares.",
+    "E": "The articles' authority to allot does not permit the directors to exercise the power for an improper purpose."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 171; Howard Smith Ltd v Ampol Petroleum Ltd [1974] AC 821",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/171"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — directors' duties and powers: improper purpose",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

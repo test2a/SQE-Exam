@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0080",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "formation-offer-and-acceptance"
+  ],
+  "stem": "An offeror promises in writing to keep an offer open for seven days but receives no consideration for that promise. Before the seven days expire, the offeror revokes the offer. Is the revocation effective?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because a promise to keep an offer open is not binding without consideration, so the offer may be revoked before acceptance."
+    },
+    {
+      "key": "B",
+      "text": "No, because a written promise to keep the offer open is binding for seven days."
+    },
+    {
+      "key": "C",
+      "text": "No, because an offer cannot be revoked once it has been made."
+    },
+    {
+      "key": "D",
+      "text": "Yes, but only if the offeree has incurred no expenses."
+    },
+    {
+      "key": "E",
+      "text": "No, because revocation must be in writing and witnessed."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "An offer may be revoked at any time before it is accepted, provided the revocation is communicated to the offeree. A promise to keep an offer open for a specified period is not binding unless it is supported by consideration, for example where the offeree pays for an option, or is made by deed. In Routledge v Grant (1828) 4 Bing 653 it was held that a promise to hold an offer open for a fixed period was revocable before acceptance because no consideration had been given for the promise. Here the offeror received no consideration for the seven-day promise, so the offer could be revoked before acceptance. Option B is wrong because the written promise is not binding without consideration; option C is wrong because an offer may be revoked before acceptance; option D is wrong because the offeree's expenses are irrelevant to the effectiveness of revocation; and option E is wrong because revocation need not be in writing or witnessed, only communicated.",
+  "whyWrong": {
+    "B": "A written promise to keep an offer open is not binding without consideration or a deed.",
+    "C": "An offer may be revoked at any time before acceptance if the revocation is communicated.",
+    "D": "Whether the offeree incurred expenses is irrelevant to the effectiveness of revocation.",
+    "E": "Revocation need not be in writing or witnessed; it must be communicated to the offeree."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Routledge v Grant (1828) 4 Bing 653"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — formation: revocation of offers and options",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

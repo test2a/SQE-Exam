@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0044",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "resulting-trusts"
+  ],
+  "stem": "When does an automatic resulting trust arise in relation to property transferred to trustees?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Where a transferor transfers property to trustees on trusts that do not exhaust the beneficial interest, or where a trust fails, so that the beneficial interest results back to the transferor."
+    },
+    {
+      "key": "B",
+      "text": "Where a settlor expressly declares that property is held on trust for a named beneficiary."
+    },
+    {
+      "key": "C",
+      "text": "Where a trustee misappropriates trust property for his own benefit."
+    },
+    {
+      "key": "D",
+      "text": "Where a beneficiary dies without a will."
+    },
+    {
+      "key": "E",
+      "text": "Where a contract is specifically enforceable."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A resulting trust arises where the beneficial interest in property results back to the transferor because the transferor did not dispose of the whole beneficial interest. An automatic resulting trust arises where property is transferred to trustees on trusts that do not exhaust the beneficial interest, or where a trust fails or is void, so that the undisposed-of beneficial interest remains with the transferor: Vandervell v Inland Revenue Commissioners [1967] 2 AC 291. A presumed resulting trust may also arise where a person makes a voluntary transfer of property or purchases property in the name of another, because equity presumes that the transferor intended to retain the beneficial interest, although the presumption may be rebutted by evidence of an intention to make a gift. Here an automatic resulting trust arises where the beneficial interest is not fully disposed of or a trust fails. Option B is wrong because that describes an express trust; option C is wrong because misappropriation by a trustee may give rise to a constructive trust or personal liability; option D is wrong because death without a will is governed by intestacy; and option E is wrong because a specifically enforceable contract may give rise to a constructive trust, not a resulting trust.",
+  "whyWrong": {
+    "B": "An express declaration of trust creates an express trust, not a resulting trust.",
+    "C": "Misappropriation by a trustee may give rise to a constructive trust or personal liability, not an automatic resulting trust.",
+    "D": "Death without a will is governed by the intestacy rules, not a resulting trust.",
+    "E": "A specifically enforceable contract may give rise to a constructive trust, not a resulting trust."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Vandervell v Inland Revenue Commissioners [1967] 2 AC 291"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — resulting trusts: automatic resulting trusts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0085",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "remedies-damages"
+  ],
+  "stem": "A supplier breaches a contract by delivering goods late, causing the buyer to lose a valuable contract with a customer. The loss was reasonably foreseeable at the time of the contract. Which test governs the recovery of damages for breach of contract?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The loss must arise naturally from the breach, or be such as may reasonably be supposed to have been in the contemplation of both parties at the time of the contract."
+    },
+    {
+      "key": "B",
+      "text": "The loss must be foreseeable at the date of the breach under the tortious test of remoteness."
+    },
+    {
+      "key": "C",
+      "text": "Damages are limited to nominal damages unless the breach was deliberate."
+    },
+    {
+      "key": "D",
+      "text": "All losses suffered by the buyer are recoverable regardless of foreseeability."
+    },
+    {
+      "key": "E",
+      "text": "Only losses arising after the breach was discovered are recoverable."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "In Hadley v Baxendale (1854) 9 Exch 341 the Court of Exchequer laid down the test for remoteness of damages in contract. Damages are recoverable for losses arising naturally, that is in the usual course of things, from the breach of contract itself, or for losses which may reasonably be supposed to have been in the contemplation of both parties at the time they made the contract as the probable result of the breach. The test is applied at the time of contract, not at the time of breach, and the parties are taken to know the ordinary course of things and any special circumstances they were told about. Here the buyer may recover the loss if it falls within the Hadley v Baxendale test. Option B is wrong because the contractual test applies at the date of contract, not the tortious test at the date of breach; option C is wrong because substantial damages are available; option D is wrong because remoteness limits recovery; and option E is wrong because the relevant time is the date of contract.",
+  "whyWrong": {
+    "B": "The contractual test of remoteness applies at the date of the contract, not the tortious test at the date of breach.",
+    "C": "Substantial damages are available for breach of contract; damages are not limited to nominal damages.",
+    "D": "Remoteness limits recovery; not all losses are recoverable regardless of foreseeability.",
+    "E": "The relevant time for assessing remoteness is the date of the contract, not the date the breach was discovered."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Hadley v Baxendale (1854) 9 Exch 341"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — remedies: damages and remoteness",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

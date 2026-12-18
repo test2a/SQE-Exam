@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0111",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "intention-and-certainty"
+  ],
+  "stem": "A husband who works abroad promises his wife by letter that he will pay her £300 a month while he is away. He later stops paying, and the wife sues to enforce the promise. What is the likely outcome?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The wife will succeed because the promise was made in writing and is certain in its terms."
+    },
+    {
+      "key": "B",
+      "text": "The wife is unlikely to succeed, because agreements between spouses living in a domestic context are presumed not to be intended to create legal relations, and the presumption is not rebutted on these facts."
+    },
+    {
+      "key": "C",
+      "text": "The wife will succeed because the husband received consideration in the form of her maintaining the household."
+    },
+    {
+      "key": "D",
+      "text": "The husband is liable for breach of a statutory duty to maintain his wife."
+    },
+    {
+      "key": "E",
+      "text": "The wife will succeed because the husband's promise was supported by his income."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "In Balfour v Balfour [1919] 2 KB 571 the Court of Appeal held that a husband's promise to pay his wife an allowance while he worked abroad was not a legally enforceable contract because the parties did not intend to create legal relations. Agreements between spouses living together in amity are presumed to be domestic arrangements outside the realm of contract, and the presumption can only be rebutted by evidence that the parties intended legal consequences, such as a formal written agreement or reliance on legal advice. The presence of writing alone does not rebut the presumption, nor does the existence of consideration in the sense of natural love and affection. Here the husband's letter promising a monthly allowance during his absence is a classic domestic arrangement, and there are no facts showing an intention to create legal relations. The wife is therefore unlikely to enforce the promise. Option A is wrong because writing does not displace the domestic presumption; option C is wrong because natural affection and household support do not establish contractual consideration; option D is wrong because no statutory duty to maintain is identified; and option E is wrong because the husband's income is irrelevant to intention.",
+  "whyWrong": {
+    "A": "A written promise between spouses does not rebut the presumption against an intention to create legal relations.",
+    "C": "Maintaining the household does not supply contractual consideration for the husband's domestic promise.",
+    "D": "No statutory duty to maintain the wife is identified; the issue is contractual intention.",
+    "E": "The husband's income does not establish an intention to create legal relations."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Balfour v Balfour [1919] 2 KB 571"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — intention and certainty: domestic agreements and intention to create legal relations",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

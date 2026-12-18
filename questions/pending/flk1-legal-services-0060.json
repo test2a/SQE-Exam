@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0060",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "confidentiality-and-disclosure"
+  ],
+  "stem": "A solicitor holds a client's non-privileged documents. The court makes a valid order requiring their production in litigation. What should the solicitor do?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Refuse to produce them because the duty of confidentiality is absolute."
+    },
+    {
+      "key": "B",
+      "text": "Destroy the documents before they can be produced."
+    },
+    {
+      "key": "C",
+      "text": "Produce them only if the client agrees in writing."
+    },
+    {
+      "key": "D",
+      "text": "Ignore the order because it was made in proceedings to which the client is not a party."
+    },
+    {
+      "key": "E",
+      "text": "Comply with the court order, because confidentiality does not prevent disclosure required by law or by a court order, while notifying the client unless prohibited from doing so."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A solicitor's duty of confidentiality under paragraph 6.3 of the SRA Code of Conduct for Solicitors is subject to disclosure required or permitted by law. Where a court makes a valid order requiring production of documents, the solicitor must comply with the order. Confidentiality does not entitle the solicitor to disobey a court order, although the solicitor may challenge the order or assert legal professional privilege where it applies. Non-privileged documents must be produced in accordance with the order. The solicitor should notify the client of the order unless the court prohibits notification, so that the client can take advice, and should preserve the documents pending compliance. Destroying documents to avoid production would be a serious breach of duty and may amount to contempt. Here the solicitor should comply with the valid court order and notify the client unless prohibited. Option A is wrong because confidentiality is not absolute; option B is wrong because destroying documents would obstruct justice; option C is wrong because client consent is not required where disclosure is compelled by a court order; and option D is wrong because a valid order can require production even if the client is not a party.",
+  "whyWrong": {
+    "A": "Confidentiality is subject to disclosure required by law or court order; it is not absolute.",
+    "B": "Destroying documents to prevent production would be improper and may amount to contempt.",
+    "C": "A valid court order requires compliance; the client's consent is not the governing requirement.",
+    "D": "A court can make a valid order requiring production even where the client is not a party to the proceedings."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Code of Conduct for Solicitors 2019, para 6.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — confidentiality and disclosure: production under court order",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

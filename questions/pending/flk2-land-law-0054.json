@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0054",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "leases-and-leasehold-covenants"
+  ],
+  "stem": "A property owner and an occupier sign a document headed 'Licence Agreement' granting the occupier exclusive possession of a self-contained flat for 12 months at a monthly payment of £900. The owner provides no services and does not share the flat. The owner later claims the occupier is only a licensee and can be removed without notice. Is the occupier a tenant?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because the document is headed 'Licence Agreement'."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because exclusive possession for a term at a rent creates a tenancy, and the label 'licence' is not decisive."
+    },
+    {
+      "key": "C",
+      "text": "No, because the occupier does not own the freehold."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because any occupier who pays money to the owner is a tenant."
+    },
+    {
+      "key": "E",
+      "text": "No, because the agreement was for less than one year."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "A lease is an estate in land giving the tenant exclusive possession of the property for a fixed or periodic term, usually in return for rent. In Street v Mountford [1985] AC 809 the House of Lords held that the essential characteristics of a tenancy are exclusive possession, a term, and usually a rent, and that the label the parties give to the arrangement is not decisive. If the occupier has exclusive possession and can exclude everyone else, including the landlord, the arrangement is generally a lease rather than a licence, unless there are special circumstances such as a genuine service occupancy or a family arrangement showing that no tenancy was intended. A licence merely gives permission to occupy and does not create an interest in land. Here the occupier has exclusive possession of a self-contained flat for 12 months at a monthly rent, and the owner provides no services or shared facilities. The label 'Licence Agreement' does not prevent a tenancy from arising. Option A is wrong because the label is not decisive; option C is wrong because a tenant need not own the freehold; option D is wrong because payment alone does not create a tenancy; and option E is wrong because a lease can be for less than a year.",
+  "whyWrong": {
+    "A": "The label 'Licence Agreement' is not decisive; the substance of the arrangement determines whether a tenancy exists.",
+    "C": "A tenant does not need to own the freehold; a lease is a lesser estate carved out of the freehold.",
+    "D": "Payment alone does not create a tenancy; exclusive possession for a term is also required.",
+    "E": "A lease can be granted for less than one year; the length of the term does not prevent a tenancy from arising."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Street v Mountford [1985] AC 809"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — leases and leasehold covenants: lease versus licence",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

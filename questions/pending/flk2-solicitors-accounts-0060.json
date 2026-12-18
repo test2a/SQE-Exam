@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0060",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "transfers-and-withdrawals"
+  ],
+  "stem": "A firm holds £1,500 in its client account for a client. The client instructs the firm to transfer £1,500 to a third party as part of a property transaction. What must the firm do before making the transfer under the SRA Accounts Rules 2019?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Be satisfied that the payment is properly required for a payment to or on behalf of the client, and make the transfer from the client account without delay."
+    },
+    {
+      "key": "B",
+      "text": "Transfer the money into the firm's business account first and then pay the third party from there."
+    },
+    {
+      "key": "C",
+      "text": "Obtain the SRA's approval before making any transfer to a third party."
+    },
+    {
+      "key": "D",
+      "text": "Wait until the client's matter has been completed and the final bill has been paid."
+    },
+    {
+      "key": "E",
+      "text": "Transfer the money only after the annual accountant's report has been delivered."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Rule 5.1 of the SRA Accounts Rules 2019 permits a firm to withdraw money from a client account where the money is properly required for a payment to or on behalf of the client, or for a payment in respect of a disbursement. Rule 5.3 requires withdrawals to be made promptly. The firm must therefore be satisfied that the transfer is properly required for a payment on the client's behalf and make it from the client account without delay. Here the client has instructed the firm to transfer £1,500 to a third party as part of the transaction, so the firm should satisfy itself that the payment is properly required and make the transfer. Option B is wrong because client money must not be transferred into the business account for the firm's own purposes; option C is wrong because SRA approval is not required for an ordinary client payment; option D is wrong because a client payment does not have to wait for the final bill; and option E is wrong because the annual accountant's report is not a precondition to a client payment.",
+  "whyWrong": {
+    "B": "Client money must not be transferred into the business account and then paid out; it must be paid from the client account on the client's behalf.",
+    "C": "SRA approval is not required before making an ordinary payment to a third party on a client's behalf.",
+    "D": "A payment on the client's behalf does not have to wait until the matter is completed or the final bill paid.",
+    "E": "The annual accountant's report is not a precondition to making a client payment."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Accounts Rules 2019, rules 5.1 and 5.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors' Accounts — transfers and withdrawals: payments on behalf of client",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

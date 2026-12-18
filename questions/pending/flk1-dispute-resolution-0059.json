@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0059",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "arbitration"
+  ],
+  "stem": "A party to an arbitration is dissatisfied with the tribunal's interpretation of a contract and wishes to appeal to the court on a question of law. What is the position under the Arbitration Act 1996?",
+  "options": [
+    {
+      "key": "A",
+      "text": "There is an automatic right of appeal to the High Court on any question of law."
+    },
+    {
+      "key": "B",
+      "text": "The court will rehear the dispute and substitute its own findings of fact."
+    },
+    {
+      "key": "C",
+      "text": "An appeal lies only with the agreement of all parties or with leave of the court, and the court must be satisfied that the question of law substantially affects the rights of one or more parties; the parties may exclude the right of appeal by agreement."
+    },
+    {
+      "key": "D",
+      "text": "An appeal is possible only if the arbitrator was dishonest."
+    },
+    {
+      "key": "E",
+      "text": "The court has no power to intervene in an arbitration award in any circumstances."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 69 of the Arbitration Act 1996 allows a party to an arbitration to appeal to the court on a question of law arising out of an award, but the right is limited. The parties may agree to exclude the right of appeal, and in the absence of exclusion an appeal may be brought only with the agreement of all the other parties or with leave of the court. Leave will be granted only if the court is satisfied that the determination of the question substantially affects the rights of one or more parties, that the question is one that the court should decide, and that the tribunal's decision is obviously wrong or the question is of general public importance and the decision is at least open to serious doubt. The court must also consider whether it is just and proper to determine the question. The court does not rehear the facts. Here an appeal on law requires agreement or leave and meets the statutory conditions. Option A is wrong because there is no automatic right; option B is wrong because the court does not retry the facts; option D is wrong because dishonesty is not the only ground; and option E is wrong because the Act permits limited court intervention.",
+  "whyWrong": {
+    "A": "There is no automatic right of appeal on a question of law; agreement or leave is required.",
+    "B": "The court does not rehear the dispute or substitute findings of fact on a section 69 appeal.",
+    "D": "Dishonesty is not the only basis for court intervention; section 69 permits appeals on questions of law in defined circumstances.",
+    "E": "The Arbitration Act 1996 permits limited court intervention, including appeals on questions of law and challenges for serious irregularity."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Arbitration Act 1996, s 69",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/23/section/69"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — arbitration: appeal on a question of law",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

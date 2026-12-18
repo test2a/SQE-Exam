@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0085",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "inheritance-tax-lifetime-and-death"
+  ],
+  "stem": "A mother transfers her house to her daughter by deed. The mother continues to live in the house rent-free, paying only minor household bills, and does not pay a market rent to the daughter. The mother dies five years later. What is the inheritance tax position regarding the house?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The house is outside the mother's estate because it was transferred more than three years before death."
+    },
+    {
+      "key": "B",
+      "text": "The house is outside the mother's estate because she no longer owns it."
+    },
+    {
+      "key": "C",
+      "text": "The house is treated as a gift with reservation of benefit and remains part of the mother's estate on death, because she continued to enjoy the benefit of living there without paying full consideration."
+    },
+    {
+      "key": "D",
+      "text": "The house is exempt because the transfer was to a child."
+    },
+    {
+      "key": "E",
+      "text": "The house is charged to income tax only, not inheritance tax."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 102 of the Finance Act 1986 contains the gift with reservation of benefit rules. Where a person makes a gift of property but continues to enjoy a benefit from it, the gift is treated as a reservation of benefit unless the donee pays full consideration for the benefit or the transfer falls within an exception. If the donor continues to occupy the gifted house rent-free or for less than a full market rent, the house remains treated as part of the donor's estate for inheritance tax purposes on death. The transfer is not effective to remove the value from the estate while the reservation continues. The rules apply even though legal title has passed to the daughter. If the mother had paid a full market rent and the arrangement was genuine, the reservation might be avoided, but the facts state that she paid no market rent. Here the mother continued to occupy the house rent-free, so the house remains in her estate on death. Option A is wrong because the seven-year period does not cure a reservation of benefit; option B is wrong because legal ownership is not decisive; option D is wrong because there is no general exemption for gifts to children; and option E is wrong because the issue is inheritance tax, not income tax.",
+  "whyWrong": {
+    "A": "The seven-year rule does not apply to remove a gift with reservation of benefit from the estate; the reservation keeps the property in the estate.",
+    "B": "Although legal ownership passed to the daughter, the mother's continued rent-free occupation triggers the reservation of benefit rules.",
+    "D": "There is no general inheritance tax exemption for gifts to children.",
+    "E": "The gift with reservation rules concern inheritance tax, not merely income tax."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Finance Act 1986, s 102",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/41/section/102"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — inheritance tax lifetime and death: gifts with reservation of benefit",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

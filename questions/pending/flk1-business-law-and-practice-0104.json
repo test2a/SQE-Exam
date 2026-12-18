@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0104",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "insolvency-and-restructuring"
+  ],
+  "stem": "A company continues to trade and incur new debts after its directors knew, or ought to have known, that there was no reasonable prospect of avoiding insolvent liquidation. The company later goes into liquidation. Under what circumstances may the court make a declaration of wrongful trading against a director?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Only if the director acted dishonestly with intent to defraud creditors."
+    },
+    {
+      "key": "B",
+      "text": "Only if the director personally guaranteed the company's debts."
+    },
+    {
+      "key": "C",
+      "text": "If the director continued to trade after the time when the director knew or ought to have concluded that there was no reasonable prospect of avoiding insolvent liquidation, unless the director took every step with a view to minimising the potential loss to creditors."
+    },
+    {
+      "key": "D",
+      "text": "Only if the company failed to pay a statutory demand within 21 days."
+    },
+    {
+      "key": "E",
+      "text": "Only if the director was also a shareholder of the company."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 214 of the Insolvency Act 1986 provides for wrongful trading. If a company goes into liquidation and the director continued to carry on the company's business after the time when the director knew or ought to have concluded that there was no reasonable prospect that the company would avoid going into insolvent liquidation, the court may declare that the director is liable to make such contribution to the company's assets as the court thinks proper. The test is both subjective and objective. It is a defence for the director to show that, after the relevant time, the director took every step with a view to minimising the potential loss to the company's creditors. Unlike fraudulent trading under section 213, dishonesty is not required. Here the directors may be liable for wrongful trading if they continued to trade after the relevant time without taking steps to minimise creditor losses. Option A is wrong because dishonesty is required for fraudulent trading, not wrongful trading; option B is wrong because a personal guarantee is not required; option D is wrong because a statutory demand is not the test; and option E is wrong because shareholding is irrelevant.",
+  "whyWrong": {
+    "A": "Dishonesty is the test for fraudulent trading under section 213, not for wrongful trading under section 214.",
+    "B": "A personal guarantee is not a precondition for a wrongful trading declaration.",
+    "D": "A statutory demand is a creditor's step towards winding up and is not the test for wrongful trading.",
+    "E": "Being a shareholder is irrelevant to a director's liability for wrongful trading."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Insolvency Act 1986, s 214",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/214"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — insolvency and restructuring: wrongful trading",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

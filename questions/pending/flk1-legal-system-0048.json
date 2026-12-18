@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0048",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "precedent-and-courts"
+  ],
+  "stem": "In a judgment of the Court of Appeal, which part of the reasoning is binding on a lower court in a later similar case?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Everything said in the judgment, including every comment on the law."
+    },
+    {
+      "key": "B",
+      "text": "The ratio decidendi, namely the legal principle necessary for the decision, while obiter dicta are persuasive only."
+    },
+    {
+      "key": "C",
+      "text": "Only the obiter dicta, because they state the wider legal principle."
+    },
+    {
+      "key": "D",
+      "text": "The judge's summary of the facts, regardless of the legal reasoning."
+    },
+    {
+      "key": "E",
+      "text": "Only the final order, because the reasons are not part of the precedent."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "The doctrine of judicial precedent distinguishes between the ratio decidendi and obiter dicta. The ratio decidendi is the legal principle or rule that is necessary for the court's decision on the facts before it. It is the part of the judgment that binds lower courts in later cases where the material facts are sufficiently similar. Obiter dicta are observations or opinions expressed by the judge that are not necessary for the decision. They do not bind lower courts, although they may be persuasive, especially where they are carefully reasoned or approved by a higher court. The distinction matters because not every statement in a judgment creates a binding rule. In R v Howe [1987] AC 417 the House of Lords decided that duress was not a defence to murder; its observations about attempted murder were obiter and were later considered in R v Gotts [1992] 2 AC 412. Here the ratio is binding and obiter dicta are persuasive. Option A is wrong because not every comment binds; option C is wrong because obiter dicta do not bind; option D is wrong because the facts alone do not create the binding rule; and option E is wrong because the reasoning, not merely the order, forms the precedent.",
+  "whyWrong": {
+    "A": "Not everything said in a judgment is binding; only the ratio decidendi binds lower courts.",
+    "C": "Obiter dicta are persuasive, not binding, and it is the ratio that binds.",
+    "D": "The material facts are relevant to applying precedent, but the binding element is the legal reasoning, not the facts alone.",
+    "E": "The final order is not the precedent by itself; the ratio decidendi in the reasons is what binds."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "R v Howe [1987] AC 417; R v Gotts [1992] 2 AC 412"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — precedent and courts: ratio decidendi and obiter dicta",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0065",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "professional-indemnity"
+  ],
+  "stem": "Professional indemnity insurance under the SRA Minimum Terms and Conditions is written on a claims-made basis. What does this mean?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The policy covers only claims arising from work done during the policy period, regardless of when the claim is made."
+    },
+    {
+      "key": "B",
+      "text": "The policy responds to claims first made or notified during the policy period, even if the work giving rise to the claim was done earlier, subject to the policy terms and any retroactive cover."
+    },
+    {
+      "key": "C",
+      "text": "The policy covers only claims made after the firm ceases practice."
+    },
+    {
+      "key": "D",
+      "text": "The policy covers every claim ever made against the firm, without limit."
+    },
+    {
+      "key": "E",
+      "text": "The policy covers only criminal fines and disciplinary penalties."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Professional indemnity insurance under the SRA Minimum Terms and Conditions operates on a claims-made basis. This means that the policy responds to claims first made or notified against the insured firm during the policy period, even if the work giving rise to the claim was carried out in an earlier period. The policy may provide retroactive cover for earlier work, subject to its terms, exclusions and limits. A claims-made policy is different from an occurrence-based policy, which responds to events occurring during the policy period regardless of when the claim is made. The Minimum Terms require firms to maintain cover at the required level and to have run-off cover for six years after the firm ceases practice, so that claims notified after cessation are covered. Here the policy responds to claims first made or notified during the policy period, subject to the terms. Option A is wrong because it describes occurrence-based cover; option C is wrong because claims-made cover is not limited to claims after cessation; option D is wrong because the policy has limits and terms; and option E is wrong because professional indemnity insurance covers civil liability, not criminal fines or disciplinary penalties.",
+  "whyWrong": {
+    "A": "That describes occurrence-based cover; claims-made cover responds to when the claim is made or notified.",
+    "C": "Claims-made cover is not limited to claims made after the firm ceases practice; run-off cover addresses that period.",
+    "D": "The policy is subject to limits, terms and exclusions and does not cover every claim without limit.",
+    "E": "Professional indemnity insurance covers civil liability, not criminal fines or disciplinary penalties."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Minimum Terms and Conditions for Professional Indemnity Insurance",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/minimum-terms-conditions/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — professional indemnity: claims-made basis",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

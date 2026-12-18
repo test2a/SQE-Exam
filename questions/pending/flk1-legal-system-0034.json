@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0034",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "criminal-justice-system"
+  ],
+  "stem": "A defendant is charged with an either-way offence. Which statement best describes how the case is allocated for trial?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The case must always be tried in the Crown Court before a jury."
+    },
+    {
+      "key": "B",
+      "text": "The case must always be tried in the magistrates' court."
+    },
+    {
+      "key": "C",
+      "text": "The case is sent automatically to the Court of Appeal."
+    },
+    {
+      "key": "D",
+      "text": "The magistrates' court decides whether the case should be tried summarily or in the Crown Court, and the defendant may in certain circumstances elect trial in the Crown Court."
+    },
+    {
+      "key": "E",
+      "text": "The prosecutor alone decides the venue without any court involvement."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Offences are classified as summary-only, either-way or indictable-only. An either-way offence may be tried either in the magistrates' court or in the Crown Court. Under the allocation procedure in the Magistrates' Courts Act 1980, the magistrates' court considers whether the case is suitable for summary trial having regard to the nature and seriousness of the offence and the circumstances of the defendant. If the court decides that summary trial is appropriate, the defendant may consent to summary trial or elect to be tried in the Crown Court. If the court decides that the case should be tried in the Crown Court, it sends the case to the Crown Court. Here the magistrates' court decides on allocation and the defendant may elect Crown Court trial. Option A is wrong because either-way offences may be tried summarily; option B is wrong because they may be tried in the Crown Court; option C is wrong because the Court of Appeal is an appellate court; and option E is wrong because the court, not the prosecutor alone, decides allocation.",
+  "whyWrong": {
+    "A": "Either-way offences may be tried in the magistrates' court as well as the Crown Court.",
+    "B": "Either-way offences may be tried in the Crown Court, not always in the magistrates' court.",
+    "C": "The Court of Appeal hears appeals; it does not try either-way offences at first instance.",
+    "E": "The magistrates' court decides allocation; the prosecutor does not decide venue alone."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Magistrates' Courts Act 1980, s 19",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/43/section/19"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — criminal justice system: allocation of either-way offences",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

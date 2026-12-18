@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0077",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "defending-and-default-judgment"
+  ],
+  "stem": "A claimant issues proceedings for breach of contract. The defendant files a defence denying the claim but does not set out any facts capable of amounting to a defence. The claimant applies for summary judgment under CPR Part 24. What must the court consider?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Whether the defendant has a real prospect of successfully defending the claim or whether there is some other compelling reason for a trial; if not, summary judgment may be entered."
+    },
+    {
+      "key": "B",
+      "text": "Whether the defendant's denial was drafted by a solicitor."
+    },
+    {
+      "key": "C",
+      "text": "Whether the claimant's claim is for more than £10,000."
+    },
+    {
+      "key": "D",
+      "text": "Whether the defendant has already paid the claim."
+    },
+    {
+      "key": "E",
+      "text": "Whether the defendant has a counterclaim against the claimant."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "CPR Part 24 allows the court to enter summary judgment against a claimant or a defendant where the claim or defence has no real prospect of success and there is no other compelling reason why the case or issue should be disposed of at a trial. The test is whether the defence is real, as opposed to fanciful or merely arguable, and the court considers the evidence and the substantive merits of the defence. A defence that merely denies the claim without setting out the facts on which the defendant relies is unlikely to show a real prospect of success. The court should be cautious where there are genuine disputed facts. Here the defence contains no facts capable of amounting to a defence, so it is likely to have no real prospect of success and summary judgment may be entered. Option B is wrong because whether a solicitor drafted the denial is not the test; option C is wrong because the value of the claim does not determine the Part 24 test; option D is wrong because payment may be a defence but is not the legal test; and option E is wrong because a counterclaim does not answer the claim unless it provides a defence or set-off.",
+  "whyWrong": {
+    "B": "The identity of the drafter is irrelevant; the court considers whether the defence has a real prospect of success.",
+    "C": "The monetary value of the claim is not the test for summary judgment under CPR Part 24.",
+    "D": "Payment might support a defence, but the legal test remains whether the defence has a real prospect of success.",
+    "E": "A counterclaim does not by itself defeat the claim; the court considers whether the defence has a real prospect of success."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "CPR 24.2",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part24"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — defending and default judgment: summary judgment test",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

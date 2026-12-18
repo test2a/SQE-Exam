@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0086",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "business-taxation-cgt-vat-and-paye"
+  ],
+  "stem": "In the 2026/27 tax year, a higher-rate taxpayer realises a chargeable gain of £20,000 on the sale of quoted shares (with no business asset disposal relief). What is the capital gains tax payable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "£4,080."
+    },
+    {
+      "key": "B",
+      "text": "£4,800."
+    },
+    {
+      "key": "C",
+      "text": "£3,060."
+    },
+    {
+      "key": "D",
+      "text": "£2,400."
+    },
+    {
+      "key": "E",
+      "text": "£0."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "For the 2026/27 tax year, the capital gains tax annual exempt amount is £3,000, and the rate of capital gains tax on gains from the disposal of shares by a higher-rate taxpayer is 24 per cent. The chargeable gain is £20,000. After deducting the annual exempt amount of £3,000, the taxable gain is £20,000 − £3,000 = £17,000. The capital gains tax payable is £17,000 × 24% = £4,080. The annual exempt amount is deducted before applying the rate, and the higher rate of 24 per cent applies to share disposals for a higher-rate taxpayer. Here the capital gains tax payable is £4,080. Option B is wrong because £4,800 is the tax on the full £20,000 without deducting the annual exempt amount; option C is wrong because £3,060 reflects the basic rate of 18 per cent, not the higher rate of 24 per cent; option D is wrong because £2,400 does not reflect the correct calculation; and option E is wrong because the gain exceeds the annual exempt amount, so tax is payable.",
+  "whyWrong": {
+    "B": "£4,800 is the tax on the full £20,000 without deducting the £3,000 annual exempt amount.",
+    "C": "£3,060 reflects the basic rate of 18 per cent, not the higher rate of 24 per cent applicable to a higher-rate taxpayer.",
+    "D": "£2,400 does not reflect the correct calculation using the annual exempt amount and 24 per cent rate.",
+    "E": "The gain exceeds the £3,000 annual exempt amount, so capital gains tax is payable."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "HMRC, Capital Gains Tax rates and annual exempt amount (2026/27)",
+      "url": "https://www.gov.uk/capital-gains-tax/rates"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — business taxation: CGT on shares 2026/27",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

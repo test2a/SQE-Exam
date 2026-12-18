@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0102",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "company-names-and-disclosure"
+  ],
+  "stem": "A director of a private limited company is concerned that her home address will appear on the public register at Companies House. What is the position under the Companies Act 2006?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Her home address must always appear on the public register and cannot be protected."
+    },
+    {
+      "key": "B",
+      "text": "The company must keep a separate register of directors' residential addresses that is not open to public inspection, while the public register shows the director's service address."
+    },
+    {
+      "key": "C",
+      "text": "She may use a PO box as her only address without notifying Companies House."
+    },
+    {
+      "key": "D",
+      "text": "Directors' addresses are never disclosed to Companies House."
+    },
+    {
+      "key": "E",
+      "text": "Only the company's registered office address is kept on the public register; directors' addresses are not recorded at all."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Under the Companies Act 2006, a company must keep a register of directors containing each director's service address, and a separate register of directors' residential addresses. The register of directors' residential addresses is not open to public inspection, and the public register at Companies House shows the director's service address rather than the residential address. A director may therefore use the company's registered office or another service address for the public record. There are protections where there is a serious risk of violence or intimidation, allowing the director to apply to the Registrar to prevent disclosure of the residential address even to specified persons. The company must notify Companies House of changes to the service address and must maintain the internal registers. Here the director's home address can be protected by keeping it in the separate non-public register and using a service address for the public register. Option A is wrong because the residential address need not appear on the public register; option C is wrong because a PO box cannot be used without proper notification and the statutory requirements must be met; option D is wrong because residential addresses are recorded in the company's internal register; and option E is wrong because directors' addresses are recorded, with only the service address publicly shown.",
+  "whyWrong": {
+    "A": "The residential address is kept in a separate register that is not open to public inspection; the public register shows the service address.",
+    "C": "A director cannot simply use a PO box without notifying Companies House and complying with the statutory requirements.",
+    "D": "Directors' residential addresses are recorded in the company's register of directors' residential addresses, even though they are not publicly disclosed.",
+    "E": "Directors' addresses are recorded; the public register shows the service address rather than the residential address."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 240 and 243",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/240"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — company names and disclosure: register of directors' residential addresses",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

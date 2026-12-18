@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-wills-and-administration-of-estates-0064",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "wills-and-administration-of-estates",
+  "topics": [
+    "inheritance-tax-lifetime-and-death"
+  ],
+  "stem": "In the tax year 2026/27, a man dies leaving an estate of £600,000 to his children. The estate includes a home worth £300,000 that is left to his children. He has not used any of his nil rate band, is not married and makes no charitable gifts. What is the inheritance tax payable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "£20,000."
+    },
+    {
+      "key": "B",
+      "text": "£110,000."
+    },
+    {
+      "key": "C",
+      "text": "£170,000."
+    },
+    {
+      "key": "D",
+      "text": "£240,000."
+    },
+    {
+      "key": "E",
+      "text": "£40,000."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "For 2026/27 the inheritance tax nil rate band is £325,000 and the residence nil rate band is £175,000 where the deceased's home is left to direct descendants such as children, and the estate is below the £2 million taper threshold. The combined relief is £325,000 plus £175,000, which equals £500,000. The taxable estate is £600,000 minus £500,000, which equals £100,000. Inheritance tax is charged at 40 per cent, so £100,000 times 40 per cent gives £40,000. Option B is wrong because it ignores the residence nil rate band: £600,000 minus £325,000 is £275,000, and 40 per cent of that is £110,000. Option C is wrong because it ignores the nil rate band: £600,000 minus £175,000 is £425,000, and 40 per cent of that is £170,000. Option D is wrong because it applies no reliefs: 40 per cent of £600,000 is £240,000. Option A is wrong because it applies 20 per cent instead of 40 per cent to the £100,000 taxable estate.",
+  "whyWrong": {
+    "B": "Ignores the residence nil rate band: £600,000 minus £325,000 is £275,000, and 40% is £110,000.",
+    "C": "Ignores the nil rate band: £600,000 minus £175,000 is £425,000, and 40% is £170,000.",
+    "D": "Applies no reliefs: 40% of £600,000 is £240,000.",
+    "A": "Applies 20% instead of 40% to the £100,000 taxable estate."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Inheritance Tax Act 1984, s 7 and Sch 1; s 8K (residence nil rate band)",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/7"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Wills and Administration of Estates — inheritance tax on death: nil rate band and residence nil rate band (2026/27)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

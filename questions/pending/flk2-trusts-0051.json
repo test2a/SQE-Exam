@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0051",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "constitution-and-formalities"
+  ],
+  "stem": "A homeowner orally declares to her daughter that she now holds her house on trust for the daughter. Nothing is put in writing. Is the declaration effective to create an express trust of the house?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because an oral declaration is sufficient for any type of property."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the daughter is a family member and no writing is required."
+    },
+    {
+      "key": "C",
+      "text": "No, because a declaration of trust of land must be manifested and proved by written evidence signed by the person declaring it, as required by section 53(1)(b) of the Law of Property Act 1925."
+    },
+    {
+      "key": "D",
+      "text": "No, because a trust of land can only be created by a will."
+    },
+    {
+      "key": "E",
+      "text": "Yes, provided the daughter takes possession of the house."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 53(1)(b) of the Law of Property Act 1925 provides that a declaration of trust respecting any land or any interest in land must be manifested and proved by some writing signed by the person who is able to declare the trust or by that person's will. The writing must evidence the terms of the trust and be signed by the settlor; it need not be made at the same time as the declaration, but the trust cannot be enforced without it. This formality requirement applies to an express declaration of trust of land, whether of the legal or beneficial interest. It does not apply to resulting or constructive trusts, which are exempt under section 53(2) of the Act, nor to a trust of personal property, which may be created orally. Here the homeowner orally declared a trust of her house and nothing was put in writing, so the declaration does not satisfy section 53(1)(b) and cannot be enforced as an express trust of land. Option A is wrong because land requires written evidence; option B is wrong because the family relationship does not remove the formality; option D is wrong because an inter vivos declaration of trust need not be by will; and option E is wrong because possession does not satisfy the writing requirement.",
+  "whyWrong": {
+    "A": "An oral declaration is not sufficient for a trust of land, which must be manifested and proved by signed written evidence.",
+    "B": "The family relationship between settlor and beneficiary does not remove the section 53(1)(b) writing requirement.",
+    "D": "A trust of land may be declared during life; a will is not the only method.",
+    "E": "Taking possession does not satisfy the requirement for signed written evidence of the declaration of trust."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 53(1)(b)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/53"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — constitution and formalities: declaration of trust of land",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

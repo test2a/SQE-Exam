@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0043",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "purpose-trusts-and-unincorporated-associations"
+  ],
+  "stem": "Why are non-charitable purpose trusts generally void in English law?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Because a settlor cannot create a trust for more than one purpose."
+    },
+    {
+      "key": "B",
+      "text": "Because a trust must always be for the benefit of the settlor's family."
+    },
+    {
+      "key": "C",
+      "text": "Because they offend the beneficiary principle, as there is no ascertainable beneficiary to enforce the trust, and they may also infringe the rule against perpetuities."
+    },
+    {
+      "key": "D",
+      "text": "Because only the Crown may create a trust for a purpose."
+    },
+    {
+      "key": "E",
+      "text": "Because a purpose trust must always be registered with the Charity Commission."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "A trust must generally have beneficiaries who can enforce it, because the court needs someone before it to enforce the trustee's duties. This is known as the beneficiary principle, explained by Grant MR in Morice v Bishop of Durham (1804) 9 Ves 399 and applied in Re Astor's Settlement Trusts [1952] Ch 534. A trust for a purpose rather than for ascertainable beneficiaries therefore generally fails, because there is no person with standing to enforce it, and it may also offend the rule against perpetuities where it is not limited to the perpetuity period. There are limited anomalous exceptions for certain purposes such as the maintenance of graves and animals, and charitable purpose trusts are enforceable by the Charity Commission and are not subject to the same objections. Here non-charitable purpose trusts are generally void because of the beneficiary principle and the perpetuity rule. Option A is wrong because a trust may have multiple purposes; option B is wrong because a trust need not benefit the settlor's family; option D is wrong because the Crown is not the only creator of purpose trusts; and option E is wrong because non-charitable purpose trusts are not registrable with the Charity Commission.",
+  "whyWrong": {
+    "A": "A trust may be for more than one purpose; the objection is not the number of purposes.",
+    "B": "A trust need not be for the benefit of the settlor's family.",
+    "D": "The Crown is not the only person who may create a trust for a purpose.",
+    "E": "Non-charitable purpose trusts are not registrable with the Charity Commission; charitable trusts are."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Morice v Bishop of Durham (1804) 9 Ves 399; Re Astor's Settlement Trusts [1952] Ch 534"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — purpose trusts and unincorporated associations: beneficiary principle",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

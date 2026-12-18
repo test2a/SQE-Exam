@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0076",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "costs-and-enforcement"
+  ],
+  "stem": "A claimant makes a written offer to settle a money claim for £50,000 under Part 36 of the Civil Procedure Rules. The defendant rejects the offer. At trial the claimant is awarded £65,000. What are the likely costs consequences for the claimant?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The claimant will receive standard basis costs only, because the defendant had a right to reject the offer."
+    },
+    {
+      "key": "B",
+      "text": "The claimant will be ordered to pay the defendant's costs, because the offer was rejected."
+    },
+    {
+      "key": "C",
+      "text": "The claimant will receive no costs, because the offer was not accepted."
+    },
+    {
+      "key": "D",
+      "text": "The claimant will generally be entitled to enhanced interest on the damages and indemnity basis costs from the date on which the defendant's period for accepting the offer expired, unless the court considers it unjust."
+    },
+    {
+      "key": "E",
+      "text": "The claimant will receive double damages as a penalty for the defendant's refusal."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Part 36 of the Civil Procedure Rules encourages parties to settle by imposing costs consequences where a party fails to accept a reasonable offer. Where a claimant makes a Part 36 offer which the defendant does not accept, and the claimant then obtains a judgment at least as advantageous as the offer, the claimant is generally entitled to the consequences in CPR 36.17. These include enhanced interest on the sum awarded, indemnity basis costs from the end of the relevant period for accepting the offer, and interest on those costs. The court may depart from these consequences if it considers it unjust to apply them, taking into account factors such as the terms of the offer and the conduct of the parties. Here the claimant offered to settle for £50,000 and was awarded £65,000, which is more advantageous than the offer, so the Part 36 consequences are likely to apply. Option A is wrong because indemnity basis costs are the default consequence; option B is wrong because the claimant succeeded and the defendant rejected the offer; option C is wrong because the claimant is entitled to costs; and option E is wrong because Part 36 does not provide for double damages as a penalty.",
+  "whyWrong": {
+    "A": "Where the claimant beats its own Part 36 offer, the default position is indemnity basis costs, not standard basis costs.",
+    "B": "The defendant's rejection of the offer does not entitle it to costs where the claimant succeeds at trial.",
+    "C": "The claimant is entitled to costs; the rejection of the offer strengthens rather than removes that entitlement.",
+    "E": "Part 36 provides for enhanced interest and indemnity costs, not double damages as a penalty."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "CPR 36.17",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — costs and enforcement: Part 36 consequences where claimant beats its offer",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

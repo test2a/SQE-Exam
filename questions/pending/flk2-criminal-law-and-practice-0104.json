@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0104",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "fraud"
+  ],
+  "stem": "A solicitor acts for a client in an investment transaction and receives a secret commission from the investment provider. The solicitor does not tell the client about the commission. The solicitor is charged with fraud by failing to disclose information under section 3 of the Fraud Act 2006. Which statement best describes the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The solicitor cannot be liable because section 3 applies only to company directors."
+    },
+    {
+      "key": "B",
+      "text": "The solicitor cannot be liable because a failure to disclose is never a criminal offence."
+    },
+    {
+      "key": "C",
+      "text": "The solicitor may be liable if, under a legal duty to disclose the commission, he dishonestly fails to disclose it and intends to make a gain for himself or cause loss to another or expose another to a risk of loss."
+    },
+    {
+      "key": "D",
+      "text": "The solicitor may be liable only if the client actually suffered a financial loss."
+    },
+    {
+      "key": "E",
+      "text": "The solicitor may be liable only if the commission was paid in cash."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 3 of the Fraud Act 2006 provides that a person commits fraud if he dishonestly fails to disclose to another person information which he is under a legal duty to disclose, and intends, by failing to disclose it, to make a gain for himself or another, or to cause loss to another or expose another to a risk of loss. The legal duty may arise from statute, contract, a fiduciary relationship, custom of the trade, or the terms of a transaction. A solicitor who receives a secret commission in connection with a client's transaction may be under a fiduciary duty to disclose it. The offence does not require actual loss; it is enough that the defendant intended to make a gain or cause loss or expose another to a risk of loss. The offence is committed by the failure to disclose, not by a positive statement. Here the solicitor may be liable if the elements are proved. Option A is wrong because section 3 is not limited to company directors; option B is wrong because failure to disclose can be fraud where there is a legal duty; option D is wrong because actual loss is not required; and option E is wrong because the form of payment is irrelevant.",
+  "whyWrong": {
+    "A": "Section 3 applies to any person who is under a legal duty to disclose information, not only company directors.",
+    "B": "Failure to disclose information can be a criminal offence under section 3 where there is a legal duty to disclose and the other elements are proved.",
+    "D": "Actual financial loss is not required; an intention to make a gain or expose another to a risk of loss is sufficient.",
+    "E": "The form in which the commission was paid is irrelevant to liability under section 3."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Fraud Act 2006, s 3",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/35/section/3"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — fraud: fraud by failing to disclose information",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

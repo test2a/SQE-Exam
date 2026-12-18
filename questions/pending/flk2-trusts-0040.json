@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0040",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "constructive-trusts"
+  ],
+  "stem": "Which statement best describes the nature and operation of a constructive trust in English law?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A trust created expressly by a settlor in a written document."
+    },
+    {
+      "key": "B",
+      "text": "A trust implied from the presumed intention of the settlor."
+    },
+    {
+      "key": "C",
+      "text": "A trust that can arise only where the parties have signed a written contract."
+    },
+    {
+      "key": "D",
+      "text": "A trust imposed by law, independent of any intention, to prevent unconscionability, for example where a fiduciary profits from a fiduciary position or where a vendor holds property for a purchaser under a specifically enforceable contract."
+    },
+    {
+      "key": "E",
+      "text": "A trust that arises only on the death of a settlor under a will."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "A constructive trust is a trust imposed by law rather than created by the express or presumed intention of the settlor. It arises in circumstances where it would be unconscionable for the legal owner to retain the beneficial interest, and it is therefore used to prevent unjust enrichment and to protect beneficiaries. Examples include the fiduciary who makes an unauthorised profit from his position and holds it on constructive trust for the principal, as in Keech v Sandford (1726) Sel Cas Ch 61 and Boardman v Phipps [1967] 2 AC 46, and the vendor of land who holds the property on constructive trust for the purchaser once there is a specifically enforceable contract for sale. A constructive trust may arise even though the parties had no intention to create a trust. Here a constructive trust is imposed by law to prevent unconscionability. Option A is wrong because that describes an express trust; option B is wrong because that describes a resulting trust; option C is wrong because a constructive trust does not require a written contract; and option E is wrong because a constructive trust does not depend on a will.",
+  "whyWrong": {
+    "A": "A trust created expressly by a settlor is an express trust, not a constructive trust.",
+    "B": "A trust implied from the presumed intention of the settlor is a resulting trust.",
+    "C": "A constructive trust does not require a written contract and can arise independently of contract.",
+    "E": "A constructive trust does not depend on a will or on the death of a settlor."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Keech v Sandford (1726) Sel Cas Ch 61; Boardman v Phipps [1967] 2 AC 46"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — constructive trusts: fiduciary gains and unconscionability",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

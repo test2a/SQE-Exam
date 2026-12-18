@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0049",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "defending-and-default-judgment"
+  ],
+  "stem": "A defendant is served with a claim form and particulars of claim. It intends to dispute the claim but needs more time to prepare its defence. What should it do under the Civil Procedure Rules?",
+  "options": [
+    {
+      "key": "A",
+      "text": "File an acknowledgment of service within 14 days after service of the particulars of claim, which extends the time for filing a defence to 28 days after service of the particulars."
+    },
+    {
+      "key": "B",
+      "text": "Do nothing, because the time for filing a defence is automatically 28 days from service of the particulars."
+    },
+    {
+      "key": "C",
+      "text": "File a defence within 7 days after service of the claim form."
+    },
+    {
+      "key": "D",
+      "text": "Apply to the court for a stay before filing an acknowledgment of service."
+    },
+    {
+      "key": "E",
+      "text": "Write to the claimant's solicitor, which automatically extends the time for filing a defence."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "CPR 10.3(1) requires a defendant who wishes to dispute the claim to file an acknowledgment of service within 14 days after service of the particulars of claim. Where the defendant files an acknowledgment of service, CPR 15.4 provides that the period for filing a defence is extended to 28 days after service of the particulars of claim. If the defendant does not file an acknowledgment of service or a defence within the applicable period, the claimant may obtain default judgment. Here the defendant should file an acknowledgment of service within 14 days to obtain the extension to 28 days. Option B is wrong because the 28-day period for the defence applies only where an acknowledgment of service is filed; option C is wrong because the period is not 7 days; option D is wrong because a stay is not a precondition to filing an acknowledgment of service; and option E is wrong because correspondence with the claimant's solicitor does not automatically extend time.",
+  "whyWrong": {
+    "B": "The 28-day period for filing a defence applies only where an acknowledgment of service has been filed.",
+    "C": "The period for filing a defence is not 7 days after service of the claim form.",
+    "D": "A stay is not a precondition to filing an acknowledgment of service.",
+    "E": "Correspondence with the claimant's solicitor does not automatically extend the time for filing a defence."
+  },
+  "authorities": [
+    {
+      "type": "regulation",
+      "cite": "Civil Procedure Rules 1998, rr 10.3 and 15.4",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part10#10.3"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — defending and default judgment: acknowledgment of service",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

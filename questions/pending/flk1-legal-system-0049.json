@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0049",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "sources-of-law"
+  ],
+  "stem": "A statute uses words that, if read literally, would produce an absurd result that Parliament could not have intended. Which approach may the court adopt?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The court must always apply the literal meaning, even if the result is absurd."
+    },
+    {
+      "key": "B",
+      "text": "The court may rewrite the statute to achieve what it considers a fair result."
+    },
+    {
+      "key": "C",
+      "text": "The court must declare the statute void and refuse to apply it."
+    },
+    {
+      "key": "D",
+      "text": "The court may apply the mischief rule only, and may not consider the words used."
+    },
+    {
+      "key": "E",
+      "text": "The court may apply the golden rule, departing from the literal meaning only to the extent necessary to avoid an absurdity or inconsistency."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "The golden rule of statutory interpretation allows a court to depart from the literal meaning of a statute where the literal meaning would lead to absurdity or inconsistency. The court starts with the ordinary meaning of the words but may modify it to the extent necessary to avoid the absurd result. In R v Allen (1872) LR 1 CCR 367 the court applied the golden rule to the bigamy offence: a literal reading would have made the offence impossible because a person cannot lawfully marry while already married, so the court read 'marry' as going through a marriage ceremony. The golden rule is narrower than the mischief rule, which examines the defect in the previous law that the statute was intended to remedy. A court cannot simply rewrite a statute because it considers the result unfair, and it cannot declare an Act of Parliament void. Here the court may apply the golden rule. Option A is wrong because the literal rule may be departed from to avoid absurdity; option B is wrong because courts cannot generally rewrite statutes; option C is wrong because courts cannot declare Acts void; and option D is wrong because the golden rule begins with the words used.",
+  "whyWrong": {
+    "A": "The literal rule is not applied rigidly where it would produce an absurd or inconsistent result; the golden rule may be used.",
+    "B": "A court interprets the statute but cannot simply rewrite it to achieve a result it considers fair.",
+    "C": "Courts cannot declare an Act of Parliament void; parliamentary sovereignty means they must apply valid legislation.",
+    "D": "The golden rule considers the words used and departs from their literal meaning only to avoid absurdity; it is not the same as the mischief rule."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "R v Allen (1872) LR 1 CCR 367"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — sources of law: the golden rule of statutory interpretation",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0103",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "defences"
+  ],
+  "stem": "A defendant commits theft after being threatened by a violent gang that they will seriously injure him if he does not. He has no reasonable opportunity to escape or seek police protection. Is the defence of duress available?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because duress is never a defence to theft."
+    },
+    {
+      "key": "B",
+      "text": "Yes, if the threat was of death or serious injury and he had no reasonable opportunity to escape or avoid the threat, because duress is a complete defence to theft."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because any threat, however minor, is sufficient."
+    },
+    {
+      "key": "D",
+      "text": "No, because he could have reported the threat to the police after the offence."
+    },
+    {
+      "key": "E",
+      "text": "Yes, but only if he was physically attacked before committing the theft."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Duress is a complete defence to most crimes, including theft. In R v Hasan [2005] 2 AC 467 the House of Lords set out the requirements: there must be a threat of death or serious injury, the threat must be imminent and operate on the defendant's mind so that he has no realistic choice but to commit the offence, and the defendant must not have a reasonable opportunity to escape or avoid the threat. The defence is not available to murder, attempted murder or treason, and it may be excluded where the defendant voluntarily associated with criminals knowing that he might be pressured. Here the defendant was threatened with serious injury by a violent gang and had no reasonable opportunity to escape or seek protection. If those facts are established, duress is a complete defence to theft. Option A is wrong because duress can be a defence to theft; option C is wrong because a minor threat is not sufficient; option D is wrong because the ability to report the threat later does not necessarily remove the defence; and option E is wrong because physical violence before the offence is not required.",
+  "whyWrong": {
+    "A": "Duress can be a complete defence to theft and many other offences.",
+    "C": "The threat must be of death or serious injury; a minor threat is not sufficient.",
+    "D": "The fact that the defendant could report the threat after the offence does not necessarily mean he had a reasonable opportunity to avoid it at the time.",
+    "E": "Physical violence before the offence is not required; an imminent threat of serious injury may suffice."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "R v Hasan [2005] 2 AC 467"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — defences: duress",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

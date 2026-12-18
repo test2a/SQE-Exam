@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0104",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "agency"
+  ],
+  "stem": "An agent is employed by a principal to negotiate contracts for the purchase of goods. The agent receives a secret commission from a supplier without disclosing it to the principal. What remedy does the principal have?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No remedy, because the commission was paid by the supplier, not by the principal."
+    },
+    {
+      "key": "B",
+      "text": "The principal may recover the secret commission from the agent and may also rescind any contract affected by the agent's breach of fiduciary duty."
+    },
+    {
+      "key": "C",
+      "text": "The principal may only terminate the agency and claim the agent's salary back."
+    },
+    {
+      "key": "D",
+      "text": "The principal must prove that the principal suffered financial loss before any remedy is available."
+    },
+    {
+      "key": "E",
+      "text": "The principal may only report the agent to the police and cannot recover the commission."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "An agent owes fiduciary duties to the principal, including a duty to avoid conflicts of interest and a duty not to make a secret profit or commission from the agency without the principal's informed consent. If an agent receives a secret commission from a third party, the principal may recover it from the agent as a constructive trustee, even if the principal has not suffered any loss and even though the payer was the third party. In FHR European Ventures LLP v Cedar Capital Partners LLC [2014] UKSC 45 the Supreme Court confirmed that a bribe or secret commission received by a fiduciary is held on trust for the principal from the moment it is received. The principal may also rescind the contract with the third party if the third party participated in the breach. Here the principal may recover the commission and seek rescission. Option A is wrong because the agent's receipt of a secret profit is itself a breach; option C is wrong because the principal has remedies beyond terminating the agency; option D is wrong because proof of loss is not required to recover the secret commission; and option E is wrong because reporting to the police is not the only remedy.",
+  "whyWrong": {
+    "A": "An agent's receipt of a secret commission from a third party is a breach of fiduciary duty, and the principal may recover it.",
+    "C": "The principal has remedies including recovery of the secret commission and rescission of the affected contract, not merely termination.",
+    "D": "Proof of financial loss is not required for recovery of a secret commission held on constructive trust for the principal.",
+    "E": "Reporting the agent to the police is not the only remedy; the principal may recover the commission in civil proceedings."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "FHR European Ventures LLP v Cedar Capital Partners LLC [2014] UKSC 45"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — agency: secret commission and fiduciary duty",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

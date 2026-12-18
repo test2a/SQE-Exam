@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0100",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "company-finance-and-charges"
+  ],
+  "stem": "A private company limited by shares wishes to reduce its share capital by cancelling some of its shares. Its articles do not prohibit a reduction. What procedure is required under the Companies Act 2006?",
+  "options": [
+    {
+      "key": "A",
+      "text": "A board resolution alone, because the directors manage the company's capital."
+    },
+    {
+      "key": "B",
+      "text": "An ordinary resolution of the shareholders and a court order in every case."
+    },
+    {
+      "key": "C",
+      "text": "A special resolution supported by a solvency statement by the directors, with the required documents delivered to Companies House, unless the court-confirmation route is used."
+    },
+    {
+      "key": "D",
+      "text": "A written request to Companies House, which has power to cancel the shares."
+    },
+    {
+      "key": "E",
+      "text": "A special resolution only, with no further statement or filing required."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Part 17 of the Companies Act 2006 allows a company to reduce its share capital. For a private company, the usual route is the solvency statement procedure under section 641. The company must pass a special resolution reducing the share capital and the directors must make a solvency statement in the prescribed form, stating that in their opinion the company is able to pay its debts as they fall due and will remain so for the following twelve months. The special resolution and solvency statement must be delivered to Companies House within 15 days, together with a statement by the directors confirming the solvency statement. A private company may instead use the court-confirmation route if it wishes. A reduction that does not follow the statutory procedure is invalid. Here the company should use the special resolution and solvency statement procedure unless it opts for court confirmation. Option A is wrong because a board resolution alone is insufficient; option B is wrong because a court order is not required in every case and an ordinary resolution is insufficient; option D is wrong because Companies House does not have power to cancel shares on request; and option E is wrong because the solvency statement and filing requirements must also be satisfied.",
+  "whyWrong": {
+    "A": "A reduction of share capital requires shareholder approval and, for the solvency statement route, a special resolution and solvency statement, not merely a board resolution.",
+    "B": "A private company may use the solvency statement procedure without a court order, and an ordinary resolution is insufficient.",
+    "D": "Companies House does not cancel shares on a company's written request; the statutory procedure must be followed.",
+    "E": "The special resolution alone is insufficient; a solvency statement and the required filings are also needed."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 641, 642 and 643",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/641"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — company finance and charges: reduction of share capital",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

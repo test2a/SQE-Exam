@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0096",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "intention-and-certainty"
+  ],
+  "stem": "A written agreement between two companies states that it is 'binding in honour only' and is not intended to create legal relations. Is the agreement legally enforceable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because all written commercial agreements are legally binding."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the companies received consideration."
+    },
+    {
+      "key": "C",
+      "text": "No, unless the parties expressly agree to submit disputes to arbitration."
+    },
+    {
+      "key": "D",
+      "text": "No, because the statement shows there was no intention to create legal relations, which is essential to a binding contract."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because the word 'honour' has no legal meaning."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "An intention to create legal relations is an essential requirement for a binding contract. In commercial agreements there is a presumption that the parties intend to create legal relations, but that presumption can be rebutted by clear words showing that the agreement is not legally binding. In Rose & Frank Co v JR Crompton & Bros Ltd [1925] AC 445 an agreement containing an express 'honour clause' stating that it was not intended to be enforceable at law was held not to create a binding contract. A statement that an agreement is 'binding in honour only' is strong evidence that the parties intended only moral or commercial obligations. The presence of consideration does not cure the absence of intention to create legal relations. Here the agreement is not legally enforceable because the parties expressly excluded legal intention. Option A is wrong because written commercial agreements can be made non-binding by clear words; option B is wrong because consideration does not supply the missing intention; option C is wrong because arbitration is a dispute-resolution mechanism, not a requirement for contractual intention; and option E is wrong because the phrase has clear legal significance.",
+  "whyWrong": {
+    "A": "Written commercial agreements are not automatically legally binding if the parties clearly intend otherwise.",
+    "B": "Consideration does not make an agreement enforceable where there is no intention to create legal relations.",
+    "C": "An arbitration clause is not required to make an agreement enforceable; the issue is contractual intention.",
+    "E": "The phrase 'binding in honour only' is legally significant because it indicates that legal enforcement is excluded."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Rose & Frank Co v JR Crompton & Bros Ltd [1925] AC 445"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — intention and certainty: honour clauses and intention to create legal relations",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

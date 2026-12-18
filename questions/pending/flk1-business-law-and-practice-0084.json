@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0084",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "board-and-shareholder-decisions"
+  ],
+  "stem": "A private limited company proposes to enter into a five-year service contract with one of its directors. What approval is required under the Companies Act 2006?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No shareholder approval is required because the directors may decide the terms of their own contracts."
+    },
+    {
+      "key": "B",
+      "text": "A special resolution of the shareholders."
+    },
+    {
+      "key": "C",
+      "text": "An ordinary resolution of the shareholders."
+    },
+    {
+      "key": "D",
+      "text": "Approval of the company's auditors."
+    },
+    {
+      "key": "E",
+      "text": "Approval of the Secretary of State."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Section 188 of the Companies Act 2006 provides that a company may not enter into an arrangement under which a director is employed by the company, or by a subsidiary of the company, for a period exceeding two years unless the arrangement is first approved by a resolution of the members of the company. For a private company, the approval must be given by an ordinary resolution, that is, a resolution passed by a simple majority of the votes cast by members entitled to vote. Where the director is employed by a subsidiary, approval is also required from the members of the holding company. A director who is interested in the arrangement may not vote on the resolution, and any votes cast in contravention are disregarded. A failure to obtain approval has consequences under section 189, including the arrangement being voidable and the director being required to account for remuneration. Here a five-year director's service contract requires an ordinary resolution of the shareholders. Option A is wrong because shareholder approval is required for contracts exceeding two years; option B is wrong because an ordinary resolution, not a special resolution, is required; option D is wrong because auditor approval is not required; and option E is wrong because the Secretary of State does not approve directors' service contracts.",
+  "whyWrong": {
+    "A": "Shareholder approval is required where a director's employment contract exceeds two years.",
+    "B": "Section 188 requires an ordinary resolution, not a special resolution.",
+    "D": "Auditor approval is not the requirement for a director's long-term service contract.",
+    "E": "The Secretary of State does not approve directors' service contracts."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 188 and 189",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/188"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — board and shareholder decisions: directors' long-term service contracts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

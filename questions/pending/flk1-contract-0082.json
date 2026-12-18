@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0082",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "misrepresentation"
+  ],
+  "stem": "A seller of a business tells a buyer that the annual turnover is £500,000, knowing that this statement is false. The buyer relies on the statement and buys the business. What type of misrepresentation is this, and what remedy is available?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Fraudulent misrepresentation; the buyer may rescind the contract and claim damages for deceit."
+    },
+    {
+      "key": "B",
+      "text": "Innocent misrepresentation; the buyer may obtain rescission only."
+    },
+    {
+      "key": "C",
+      "text": "Negligent misrepresentation; the buyer may obtain damages only, not rescission."
+    },
+    {
+      "key": "D",
+      "text": "No misrepresentation, because the seller did not owe the buyer a duty of care."
+    },
+    {
+      "key": "E",
+      "text": "Breach of warranty only, with damages limited to the difference in value."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "A misrepresentation is a false statement of fact or law made by one party to the other before the contract which induces the other party to enter the contract. Where the representor makes the statement knowing it to be false, or recklessly, without belief in its truth, the misrepresentation is fraudulent: Derry v Peek (1889) 14 App Cas 337. The remedies for fraudulent misrepresentation are rescission and damages in tort for deceit, which may cover all losses flowing from the misrepresentation. Here the seller knowingly lied about turnover and the buyer relied on the statement, so this is fraudulent misrepresentation, and the buyer may rescind and claim damages. Option B is wrong because the seller knew the statement was false, so it is not innocent; option C is wrong because the statement was made knowingly, not negligently, and rescission is available; option D is wrong because a duty of care is not required for fraudulent misrepresentation; and option E is wrong because the claim is in misrepresentation, not merely breach of warranty.",
+  "whyWrong": {
+    "B": "The seller knew the statement was false, so the misrepresentation is fraudulent, not innocent.",
+    "C": "The statement was made knowingly, not negligently, and rescission is available for fraudulent misrepresentation.",
+    "D": "A duty of care is not required for fraudulent misrepresentation.",
+    "E": "The claim is in misrepresentation for deceit, not merely breach of warranty."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Derry v Peek (1889) 14 App Cas 337"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — misrepresentation: fraudulent misrepresentation and remedies",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

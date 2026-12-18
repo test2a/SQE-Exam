@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0078",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "employers-and-vicarious-liability"
+  ],
+  "stem": "A homeowner engages a self-employed builder as an independent contractor to repair a roof. The builder negligently drops a tile, injuring a passer-by. Is the homeowner vicariously liable for the builder's negligence?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because anyone who engages a builder is vicariously liable for the builder's negligence."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the homeowner owes a non-delegable duty to passing pedestrians whenever building work is done."
+    },
+    {
+      "key": "C",
+      "text": "No, because the builder is an independent contractor and the homeowner is not generally vicariously liable for the builder's negligence, absent an exception."
+    },
+    {
+      "key": "D",
+      "text": "No, because an occupier can never be liable for the acts of anyone working at the premises."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because the homeowner authorised the work to be done."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "An employer is generally not vicariously liable for the torts of an independent contractor. The rationale is that an independent contractor carries on an independent business and is responsible for its own negligence. The court considers the substance of the relationship rather than the label the parties use, looking at factors such as control, integration, financial risk, provision of equipment and the power to hire and dismiss. There are exceptions, including where the employer authorises or ratifies the negligent act, where a non-delegable duty applies, or where the work is inherently dangerous in the relevant sense. In Honeywill and Stein Ltd v Larkin Brothers (London's Commercial Photographers) Ltd [1934] 1 KB 191 the court considered the non-delegable duty in relation to inherently dangerous work. Here an ordinary roof repair by a self-employed builder does not make the homeowner vicariously liable for the builder's negligence. Option A is wrong because the label 'builder' does not create vicarious liability; option B is wrong because there is no general non-delegable duty for ordinary building work; option D is wrong because an occupier may owe a personal duty in some circumstances; and option E is wrong because authorising the work is not the same as authorising the negligent act.",
+  "whyWrong": {
+    "A": "Engaging a builder does not automatically make the homeowner vicariously liable; the builder's status as an independent contractor matters.",
+    "B": "There is no general non-delegable duty owed to pedestrians for ordinary roof repairs.",
+    "D": "An occupier may owe a personal duty of care in some circumstances, so the statement is too absolute.",
+    "E": "Authorising the work to be done is not the same as authorising or ratifying the negligent act."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Honeywill and Stein Ltd v Larkin Brothers (London's Commercial Photographers) Ltd [1934] 1 KB 191"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — employers and vicarious liability: independent contractors",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0088",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "terms-express-and-implied"
+  ],
+  "stem": "A contract for the sale of goods by a business seller does not specify the quality of the goods. Under the Sale of Goods Act 1979, is a term as to satisfactory quality implied into the contract?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, section 14(2) of the Sale of Goods Act 1979 implies a term that goods supplied in the course of a business are of satisfactory quality, subject to the statutory exceptions."
+    },
+    {
+      "key": "B",
+      "text": "No, because terms are only implied where the parties expressly agree to them."
+    },
+    {
+      "key": "C",
+      "text": "Yes, but only if the seller is the manufacturer of the goods."
+    },
+    {
+      "key": "D",
+      "text": "No, unless the buyer specifically asked for goods of satisfactory quality."
+    },
+    {
+      "key": "E",
+      "text": "Yes, but only if the goods are sold by sample."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Section 14(2) of the Sale of Goods Act 1979 provides that where the seller sells goods in the course of a business, there is an implied term that the goods supplied under the contract are of satisfactory quality. Section 14(2A) explains that goods are of satisfactory quality if they meet the standard that a reasonable person would regard as satisfactory, taking account of any description of the goods, the price and all other relevant circumstances. The term is implied by statute and does not depend on the parties expressly agreeing to it, and it is a condition for the purposes of section 14(6). Here the term is implied into the contract under section 14(2). Option B is wrong because statute implies the term regardless of express agreement; option C is wrong because the term applies to business sellers, not only manufacturers; option D is wrong because the buyer need not specifically request satisfactory quality; and option E is wrong because the implied term applies to ordinary sales, not only sales by sample.",
+  "whyWrong": {
+    "B": "The term is implied by statute, not only where the parties expressly agree to it.",
+    "C": "The implied term applies to goods sold in the course of a business, not only to manufacturers.",
+    "D": "The buyer does not need to specifically request goods of satisfactory quality.",
+    "E": "The implied term applies to ordinary sales, not only sales by sample."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Sale of Goods Act 1979, s 14(2)",
+      "url": "https://www.legislation.gov.uk/ukpga/1979/54/section/14"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — terms express and implied: satisfactory quality",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

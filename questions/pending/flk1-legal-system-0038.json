@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0038",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "juries-magistrates-and-tribunals"
+  ],
+  "stem": "In a trial on indictment in the Crown Court, what is the respective role of the judge and the jury?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The jury decides questions of law and the judge decides the facts."
+    },
+    {
+      "key": "B",
+      "text": "The judge decides questions of law and sentence, and the jury decides whether the defendant is guilty on the evidence."
+    },
+    {
+      "key": "C",
+      "text": "The judge decides both guilt and sentence, and the jury has no role."
+    },
+    {
+      "key": "D",
+      "text": "The jury decides the sentence, and the judge decides whether the defendant is guilty."
+    },
+    {
+      "key": "E",
+      "text": "The jury decides questions of law and sentence, and the judge decides the facts."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "In a trial on indictment in the Crown Court, the judge and the jury perform distinct functions. The judge is responsible for questions of law, including the admissibility of evidence, and for directing the jury on the law and summing up the evidence. The judge also decides the sentence if the defendant is convicted. The jury is the tribunal of fact: it hears the evidence and decides whether the prosecution has proved the defendant's guilt beyond reasonable doubt. The jury must reach a unanimous verdict, although majority verdicts may be accepted in certain circumstances after a period of deliberation. Here the judge decides questions of law and sentence, while the jury decides guilt. Option A is wrong because the roles are reversed; option C is wrong because the jury has a central role in determining guilt; option D is wrong because the judge, not the jury, decides sentence; and option E is wrong because the jury does not decide questions of law or sentence.",
+  "whyWrong": {
+    "A": "The roles are reversed: the judge decides questions of law and the jury decides the facts.",
+    "C": "The jury has a central role in deciding whether the defendant is guilty.",
+    "D": "The judge decides sentence; the jury decides guilt.",
+    "E": "The jury does not decide questions of law or sentence."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "Criminal Justice Act 2003, s 321; Crown Court procedure",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/321"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — juries, magistrates and tribunals: role of judge and jury",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

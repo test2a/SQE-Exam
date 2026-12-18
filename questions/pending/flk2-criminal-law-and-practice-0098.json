@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0098",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "actus-reus-and-mens-rea"
+  ],
+  "stem": "A driver accidentally reverses his car onto a police officer's foot. When the officer asks him to move, the driver realises the car is on the officer's foot but refuses to move for several minutes. Is the driver guilty of assault?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because the actus reus was complete when the car first touched the officer's foot, before the driver had mens rea."
+    },
+    {
+      "key": "B",
+      "text": "No, because the mens rea must exist at the exact moment the actus reus begins."
+    },
+    {
+      "key": "C",
+      "text": "No, because the initial contact was accidental and a later failure to move cannot constitute an assault."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because the actus reus was a continuing act and the driver's mens rea could coincide with it while the car remained on the officer's foot."
+    },
+    {
+      "key": "E",
+      "text": "Yes, but only if the officer suffered actual injury."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "A defendant may be guilty of an offence only if the actus reus and mens rea coincide. In Fagan v Metropolitan Police Commissioner [1969] 1 QB 439 the defendant accidentally drove his car onto a police officer's foot. When the officer asked him to move, the defendant refused and delayed. The court held that the actus reus of assault was a continuing act: the car remained on the officer's foot, and the defendant's mens rea was formed when he refused to move. Because the actus reus was still continuing at that point, the mens rea coincided with it and the defendant was guilty. The same principle applies where an act is a continuing one, such as remaining in a building after being asked to leave. It is not necessary that the defendant had mens rea at the moment the actus reus began. Here the driver's refusal to move while knowing the car was on the officer's foot can establish assault. Option A is wrong because the actus reus was continuing; option B is wrong because the mens rea need not exist at the outset; option C is wrong because the initial accident does not prevent liability for the later refusal; and option E is wrong because assault does not require proof of injury.",
+  "whyWrong": {
+    "A": "The actus reus was continuing while the car remained on the officer's foot, so it was not complete at the first contact.",
+    "B": "The mens rea need not exist at the exact moment the actus reus begins if the actus reus continues.",
+    "C": "The initial contact was accidental, but the later refusal to move can itself supply the actus reus and mens rea.",
+    "E": "Assault does not require actual injury; the unlawful application of force or threat is sufficient."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Fagan v Metropolitan Police Commissioner [1969] 1 QB 439"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — actus reus and mens rea: coincidence and continuing acts",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

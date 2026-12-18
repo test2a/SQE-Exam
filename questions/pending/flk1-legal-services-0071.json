@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0071",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "code-of-conduct-solicitors"
+  ],
+  "stem": "A solicitor has a personal financial interest in a company that is opposing her client in a transaction. What must the solicitor do under the SRA Code of Conduct for Solicitors?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Not act in the matter, because there is an own interest conflict or a significant risk of one."
+    },
+    {
+      "key": "B",
+      "text": "Act if she discloses her interest to the client in writing."
+    },
+    {
+      "key": "C",
+      "text": "Act if the client gives informed consent in writing."
+    },
+    {
+      "key": "D",
+      "text": "Act if another solicitor in the firm handles the day-to-day work."
+    },
+    {
+      "key": "E",
+      "text": "Act if the client is unlikely to suffer any financial loss."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Paragraph 6.1 of the SRA Code of Conduct for Solicitors provides that a solicitor must not act if there is an own interest conflict or a significant risk of an own interest conflict. An own interest conflict is any situation where a solicitor's duty to act in the best interests of a client conflicts with the solicitor's own personal interest. Unlike conflicts between two clients, an own interest conflict cannot be cured by disclosure or informed consent. Here the solicitor's personal financial interest in the opposing company creates an own interest conflict, so she must not act. Option B is wrong because disclosure does not cure an own interest conflict; option C is wrong because client consent cannot cure an own interest conflict; option D is wrong because the conflict remains even if another solicitor handles the day-to-day work; and option E is wrong because the possibility of no financial loss does not remove the conflict.",
+  "whyWrong": {
+    "B": "Disclosure to the client does not cure an own interest conflict under paragraph 6.1.",
+    "C": "Informed consent cannot cure an own interest conflict under paragraph 6.1.",
+    "D": "The conflict remains even if another solicitor in the firm handles the day-to-day work.",
+    "E": "The absence of financial loss does not remove the own interest conflict."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Code of Conduct for Solicitors, Relating to Solicitors 2019, para 6.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — code of conduct for solicitors: own interest conflict",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

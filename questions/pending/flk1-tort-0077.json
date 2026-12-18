@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0077",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "economic-loss-and-psychiatric-injury"
+  ],
+  "stem": "A builder negligently constructs a house for the original owner. The house develops structural defects because of the builder's negligence, but no one is injured and no other property is damaged. The current owner incurs the cost of repairing the defects and sues the builder in negligence. Is the repair cost recoverable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the builder owed a duty of care to the current owner in respect of the quality of the building work."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because physical damage to the house itself is always recoverable in tort."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because the current owner relied on the builder's skill in constructing the house."
+    },
+    {
+      "key": "D",
+      "text": "No, because the cost of repairing defects in the building itself is pure economic loss and is not recoverable in negligence in these circumstances."
+    },
+    {
+      "key": "E",
+      "text": "No, because a builder can never be liable in negligence for defective construction work."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "In Murphy v Brentwood District Council [1991] 1 AC 398 the House of Lords held that the cost of repairing a building that is defective because of negligent construction is pure economic loss and is generally not recoverable in negligence. The defective building itself is not treated as 'other property' damage; the loss is the cost of putting right the defect, a financial loss rather than physical damage to the claimant or to other property. The position differs where negligence causes personal injury or damages property other than the defective structure. A claim may also lie in contract where there is a contractual relationship, but a later purchaser with no contract with the builder cannot generally recover the repair cost in tort. Here the owner claims only the cost of repairing the defective house, with no injury or damage to other property. Option A is wrong because no such duty of care arises for the repair cost; option B is wrong because the defective structure is not treated as other property damage; option C is wrong because reliance alone does not create a duty for pure economic loss; and option E is wrong because a builder may be liable where negligence causes personal injury or damage to other property.",
+  "whyWrong": {
+    "A": "The builder does not owe the later owner a duty of care in negligence for the cost of repairing the defective building itself.",
+    "B": "The defective house itself is not treated as physical damage to other property; the repair cost is pure economic loss.",
+    "C": "Reliance alone does not establish a duty of care for this pure economic loss where there is no contractual relationship.",
+    "E": "A builder may be liable in negligence where defective work causes personal injury or damage to property other than the defective structure."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Murphy v Brentwood District Council [1991] 1 AC 398"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — economic loss and psychiatric injury: defective building and pure economic loss",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

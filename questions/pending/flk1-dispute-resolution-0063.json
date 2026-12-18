@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0063",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "defending-and-default-judgment"
+  ],
+  "stem": "A defendant has default judgment entered against it. When must the court set aside the default judgment under CPR Part 13?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Whenever the defendant applies within 14 days, regardless of the circumstances."
+    },
+    {
+      "key": "B",
+      "text": "Only where the defendant has a real prospect of successfully defending the claim."
+    },
+    {
+      "key": "C",
+      "text": "Where the judgment was wrongly entered, for example because the claim had already been satisfied, an acknowledgment of service or defence had been filed, or the procedural requirements for entering judgment were not met."
+    },
+    {
+      "key": "D",
+      "text": "Never, because default judgment is final."
+    },
+    {
+      "key": "E",
+      "text": "Only where the claimant consents."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "CPR Part 13 deals with setting aside or varying default judgment. Rule 13.2 provides that where default judgment was wrongly entered, the court must set it aside. Examples include cases where the claim had already been satisfied, where an acknowledgment of service or defence was filed before judgment was entered, where the claim was not one in which default judgment could be entered, or where the procedural requirements were not satisfied. Rule 13.3 gives the court a discretion to set aside a regularly entered default judgment where the defendant has a real prospect of successfully defending the claim or there is some other good reason to set it aside. The application must be made promptly and supported by evidence. Here the mandatory ground applies where the judgment was wrongly entered. Option A is wrong because an application within 14 days does not automatically require set-aside; option B is wrong because that is the discretionary ground under rule 13.3, not the mandatory ground; option D is wrong because default judgment can be set aside; and option E is wrong because the claimant's consent is not required.",
+  "whyWrong": {
+    "A": "Applying within 14 days is not by itself a ground for setting aside default judgment; the court considers the circumstances.",
+    "B": "A real prospect of defending is the discretionary ground under rule 13.3, not the mandatory ground in rule 13.2.",
+    "D": "Default judgment is not necessarily final; it may be set aside under CPR Part 13.",
+    "E": "The claimant's consent is not required for the court to set aside default judgment."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Civil Procedure Rules, rr 13.2 and 13.3",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part13"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — defending and default judgment: setting aside default judgment",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

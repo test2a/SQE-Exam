@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0072",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "board-and-shareholder-decisions"
+  ],
+  "stem": "A company wants to remove one of its directors before the end of his term. Which procedure is required under the Companies Act 2006?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The unanimous consent of all the shareholders is always required."
+    },
+    {
+      "key": "B",
+      "text": "A resolution of the board of directors alone."
+    },
+    {
+      "key": "C",
+      "text": "A special resolution of the shareholders passed by a majority of at least 75 per cent."
+    },
+    {
+      "key": "D",
+      "text": "A written resolution of the directors only."
+    },
+    {
+      "key": "E",
+      "text": "An ordinary resolution of the shareholders at a general meeting, with special notice of the resolution given to the company."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 168 of the Companies Act 2006 allows a company to remove a director by ordinary resolution at a general meeting, notwithstanding anything in the company's articles or in any agreement between the company and the director. Section 312 requires special notice of the resolution to remove a director, meaning that notice of the intention to propose the resolution must be given to the company at least 28 days before the meeting. Here removal requires an ordinary resolution of the shareholders with special notice. Option B is wrong because the board cannot remove a director in these circumstances; option C is wrong because a special resolution requiring 75 per cent is not required, an ordinary resolution suffices; option D is wrong because the decision is for the shareholders, not the directors alone; and option A is wrong because unanimous consent is not required.",
+  "whyWrong": {
+    "B": "The board of directors cannot remove a director under section 168; the shareholders must resolve.",
+    "C": "An ordinary resolution suffices; a special resolution requiring 75 per cent is not required.",
+    "D": "The decision is for the shareholders in general meeting, not a written resolution of the directors alone.",
+    "A": "Unanimous shareholder consent is not required; an ordinary resolution is sufficient."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 168 and 312",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/168"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — board and shareholder decisions: removal of a director",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

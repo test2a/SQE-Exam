@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0068",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "service-and-jurisdiction"
+  ],
+  "stem": "A claimant has issued a claim form but the defendant is avoiding service. Can the court permit the claim form to be served by an alternative method?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because a claim form must always be served personally on the defendant."
+    },
+    {
+      "key": "B",
+      "text": "No, because alternative service is available only for defendants outside England and Wales."
+    },
+    {
+      "key": "C",
+      "text": "Yes, but only if the defendant agrees in writing."
+    },
+    {
+      "key": "D",
+      "text": "Yes, the court may permit service by an alternative method or at an alternative place if there is good reason to do so, and the method is likely to bring the claim to the defendant's attention."
+    },
+    {
+      "key": "E",
+      "text": "Yes, the claimant may choose any method without applying to the court."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "CPR rule 6.15 allows the court to permit service of a claim form or other document by an alternative method or at an alternative place where there is good reason to do so. The court may also dispense with service where it considers it just to do so. An application for alternative service is usually made without notice and must be supported by evidence explaining why alternative service is necessary, what methods have been attempted, and why the proposed method is likely to bring the document to the defendant's attention. The court will consider the proposed method, the defendant's circumstances and the importance of ensuring that the claim is brought to the defendant's notice. Alternative service may include service by email, by delivery to a relative or by advertisement, depending on the circumstances. Here the court may permit alternative service where there is good reason and the method is likely to be effective. Option A is wrong because personal service is not always required; option B is wrong because alternative service is not limited to overseas defendants; option C is wrong because the defendant's consent is not required; and option E is wrong because the claimant must apply to the court for permission.",
+  "whyWrong": {
+    "A": "Personal service is not the only permitted method; the court may order alternative service.",
+    "B": "Alternative service is not limited to defendants outside England and Wales.",
+    "C": "The defendant's consent is not required for an order for alternative service.",
+    "E": "The claimant cannot choose an alternative method unilaterally; the court's permission is required."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Civil Procedure Rules, r 6.15",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — service and jurisdiction: alternative service",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

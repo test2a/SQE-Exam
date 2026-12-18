@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0106",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "consumer-contracts"
+  ],
+  "stem": "A consumer buys a new washing machine from a retailer and discovers a fault five months after delivery. The consumer claims the goods were not of satisfactory quality. Under the Consumer Rights Act 2015, who bears the burden of proving that the goods did not conform to the contract at the time of delivery?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The consumer must always prove that the fault existed at the time of delivery."
+    },
+    {
+      "key": "B",
+      "text": "The manufacturer, because the fault is in the goods."
+    },
+    {
+      "key": "C",
+      "text": "Neither party, because the burden is shared equally."
+    },
+    {
+      "key": "D",
+      "text": "The retailer must prove that the goods did not conform at the time of delivery, because the fault appeared within six months of delivery, so the goods are presumed not to have conformed at the time of delivery."
+    },
+    {
+      "key": "E",
+      "text": "The consumer must obtain an expert report before any claim can be made."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 19 of the Consumer Rights Act 2015 sets out the consumer's remedies where goods do not conform to the contract. Section 19(14) provides that if the consumer requires the trader to repair or replace the goods, or exercises the short-term right to reject, and the goods do not conform at the time of delivery, the goods are presumed not to have conformed at the time of delivery if the fault appears within six months of delivery. In such a case the trader must prove that the goods did not conform at the time of delivery if the trader wishes to rebut the presumption. The presumption applies to goods, and the consumer is not required to prove the cause of the fault within the six-month period. Here the fault appeared five months after delivery, within the six-month period, so the retailer bears the burden of proving that the goods conformed at delivery. Option A is wrong because the statutory presumption shifts the burden to the trader within six months; option B is wrong because the claim lies against the retailer, not the manufacturer; option C is wrong because the burden is not shared equally; and option E is wrong because an expert report is not a statutory precondition.",
+  "whyWrong": {
+    "A": "Within the first six months, section 19(14) of the Consumer Rights Act 2015 presumes that the goods did not conform at delivery, shifting the burden to the trader.",
+    "B": "The consumer's statutory claim is against the retailer, and the retailer bears the burden of rebutting the presumption.",
+    "C": "The burden is not shared equally; the statutory presumption places it on the trader within six months.",
+    "E": "An expert report is not a statutory precondition to the consumer's claim."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Consumer Rights Act 2015, s 19(14)",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/19"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — consumer contracts: six-month burden of proof for non-conforming goods",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

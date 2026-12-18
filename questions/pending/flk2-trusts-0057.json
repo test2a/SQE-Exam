@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0057",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "tracing-and-following"
+  ],
+  "stem": "A trustee wrongfully uses £50,000 of trust money to pay premiums on a life insurance policy on his own life. The policy matures on his death and pays £1,000,000 to his estate. The beneficiaries wish to claim a share of the proceeds. What is their position in equity?",
+  "options": [
+    {
+      "key": "A",
+      "text": "They may recover only the original £50,000, because tracing is limited to the original sum."
+    },
+    {
+      "key": "B",
+      "text": "They may elect to take a proportionate share of the £1,000,000 traceable proceeds, because the trust money contributed to the acquisition of the policy proceeds."
+    },
+    {
+      "key": "C",
+      "text": "They have no claim, because the policy was on the trustee's own life."
+    },
+    {
+      "key": "D",
+      "text": "They may claim the whole £1,000,000 regardless of the proportion of premiums paid with trust money."
+    },
+    {
+      "key": "E",
+      "text": "They may recover only the surrender value of the policy at the date of the breach."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "In Foskett v McKeown [2001] 1 AC 102 the House of Lords held that where trust money is used to pay premiums on a life insurance policy, the beneficiaries can trace the trust money into the policy proceeds and elect either to take a proportionate share of the proceeds or to assert a lien for the amount of the trust money. The beneficiaries are not limited to recovering the original sum or a lien; they may claim the traceable product of their money. The proportionate share depends on the proportion of the premiums paid with trust money compared with the total premiums paid. The right to trace is an equitable proprietary claim and does not depend on the trustee's intention or on the beneficiary's consent. Here £50,000 of trust money was used to pay premiums, and the beneficiaries may trace that money into the policy proceeds and claim the proportionate share attributable to the trust money. Option A is wrong because the beneficiaries are not limited to the original sum; option C is wrong because the policy being on the trustee's life does not prevent tracing; option D is wrong because the claim is proportionate to the trust money's contribution, not the whole proceeds; and option E is wrong because the claim is not limited to the surrender value.",
+  "whyWrong": {
+    "A": "The beneficiaries are not limited to the original £50,000; they may claim the traceable proceeds of the trust money.",
+    "C": "The fact that the policy was on the trustee's own life does not prevent the beneficiaries from tracing trust money used to pay the premiums.",
+    "D": "The beneficiaries' proprietary claim is proportionate to the contribution of trust money, not the whole £1,000,000.",
+    "E": "The claim is not limited to the surrender value at the date of breach; the beneficiaries can trace into the eventual proceeds."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Foskett v McKeown [2001] 1 AC 102"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — tracing and following: tracing into insurance proceeds",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

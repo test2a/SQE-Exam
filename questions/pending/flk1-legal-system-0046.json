@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-system-0046",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-system",
+  "topics": [
+    "judiciary-and-legal-profession"
+  ],
+  "stem": "A High Court judge makes an error of law in a ruling that causes a party to lose a case. The losing party asks whether he can sue the judge in negligence for the loss. What is the position?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because a judge owes a duty of care to every litigant to apply the law correctly."
+    },
+    {
+      "key": "B",
+      "text": "Yes, but only if the judge's error is later overturned on appeal."
+    },
+    {
+      "key": "C",
+      "text": "No, because judges are not subject to the law and cannot be criticised."
+    },
+    {
+      "key": "D",
+      "text": "No, because judges enjoy immunity from civil liability for acts done in the exercise of judicial functions, and the proper remedy is an appeal."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because judicial immunity applies only to magistrates and tribunal members."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Judges enjoy immunity from civil liability for acts done in the exercise of their judicial functions. In Sirros v Moore [1975] QB 118 the Court of Appeal explained that a judge is not liable in damages for a judicial act performed within jurisdiction and in good faith, even if the judge makes a mistake of fact or law. The immunity exists to protect judicial independence and to ensure that judges can decide cases without fear of personal liability. It applies to judges of the senior courts, magistrates and tribunal members when acting judicially. A party who believes that a judge has erred should appeal or seek permission to appeal, rather than bring a negligence claim against the judge. The immunity does not mean that judges are above the law or immune from criticism; it is a procedural protection for judicial decision-making. Here the losing party cannot sue the judge in negligence, and the appropriate remedy is appeal. Option A is wrong because no such duty of care is owed in negligence; option B is wrong because a successful appeal does not create liability; option C is wrong because judges are subject to the law; and option E is wrong because immunity is not limited to magistrates and tribunal members.",
+  "whyWrong": {
+    "A": "A judge does not owe a litigant a duty of care in negligence in respect of judicial decisions.",
+    "B": "The fact that an error is overturned on appeal does not entitle the losing party to sue the judge.",
+    "C": "Judges are subject to the law; judicial immunity is a specific protection for judicial acts, not a general exemption.",
+    "E": "Judicial immunity extends to senior court judges as well as magistrates and tribunal members."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Sirros v Moore [1975] QB 118"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal System — judiciary and legal profession: judicial immunity",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

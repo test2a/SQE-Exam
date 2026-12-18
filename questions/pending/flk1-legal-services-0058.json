@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-legal-services-0058",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "topics": [
+    "code-of-conduct-solicitors"
+  ],
+  "stem": "A solicitor meets a prospective client for an initial consultation about a dispute. The solicitor does not take the matter on, but learns confidential information about the dispute. The solicitor is later asked to act for the opposing party in the same dispute. What should the solicitor do?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Accept the instructions because no retainer was ever agreed with the prospective client."
+    },
+    {
+      "key": "B",
+      "text": "Accept the instructions if the solicitor personally considers the information unimportant."
+    },
+    {
+      "key": "C",
+      "text": "Decline to act if the confidential information is relevant and there is a risk that it could be used or disclosed to the prospective client's disadvantage, because the duty of confidentiality continues after the consultation ends."
+    },
+    {
+      "key": "D",
+      "text": "Accept the instructions and disclose the information to the new client."
+    },
+    {
+      "key": "E",
+      "text": "Accept the instructions without telling anyone, because the prospective client was not a client."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Paragraph 6.3 of the SRA Code of Conduct for Solicitors requires a solicitor to keep the affairs of current and former clients confidential unless disclosure is required or permitted by law or the client consents. The duty of confidentiality also applies to information received from a prospective client during preliminary discussions, even where the solicitor does not accept the instructions. If a solicitor receives confidential information from a prospective client and is later asked to act for an opposing party in the same or a related matter, the solicitor must consider whether the information is relevant and whether there is a risk of disclosure or use to the prospective client's disadvantage. If there is such a risk, the solicitor should decline to act. The solicitor should not use the information for the benefit of the new client. Here the solicitor should decline to act if the confidential information is relevant and there is a risk of prejudice to the prospective client. Option A is wrong because confidentiality can arise before a retainer is formed; option B is wrong because the solicitor's personal view is not the test; option D is wrong because disclosing the information would breach confidence; and option E is wrong because the absence of a retainer does not remove the duty of confidentiality.",
+  "whyWrong": {
+    "A": "Confidentiality obligations can arise from preliminary discussions even if no retainer is agreed.",
+    "B": "The test is not the solicitor's personal view of the information's importance; relevance and risk of prejudice matter.",
+    "D": "Disclosing the prospective client's confidential information to the new client would breach confidence.",
+    "E": "The absence of a formal retainer does not eliminate the duty of confidentiality."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Code of Conduct for Solicitors 2019, para 6.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Legal Services — code of conduct for solicitors: confidentiality of prospective clients",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

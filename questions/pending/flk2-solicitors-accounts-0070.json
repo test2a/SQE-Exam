@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0070",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "billing-vat-and-disbursements"
+  ],
+  "stem": "A firm has completed work for a client and wishes to transfer its professional fees from the client account to its business account. What must the firm do before making the transfer under the SRA Accounts Rules?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Nothing, provided the firm believes the fees are reasonable."
+    },
+    {
+      "key": "B",
+      "text": "Obtain the client's verbal approval of the amount during a telephone call."
+    },
+    {
+      "key": "C",
+      "text": "Give the client a bill of costs or other written notification of the costs incurred before transferring the money, and ensure the payment is for the specific sum identified in that bill or notification."
+    },
+    {
+      "key": "D",
+      "text": "Wait until the client has paid a separate invoice by bank transfer."
+    },
+    {
+      "key": "E",
+      "text": "Transfer the money and inform the client afterwards."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Rule 4.3 of the SRA Accounts Rules 2019 applies where a firm holds client money and some or all of that money will be used to pay the firm's costs. Before transferring any client money from a client account to make the payment, the firm must give the client or the paying party a bill of costs or other written notification of the costs incurred. The payment must then be for the specific sum identified in the bill of costs or notification and covered by the amount held for the particular client or third party. Here the firm must deliver a bill or written notification before transferring the fees. Option A is wrong because a belief that fees are reasonable does not satisfy the rule; option B is wrong because verbal approval is not the written notification required; option D is wrong because the client is not required to pay by a separate bank transfer; and option E is wrong because the firm must notify the client before, not after, the transfer.",
+  "whyWrong": {
+    "A": "A belief that the fees are reasonable does not satisfy rule 4.3, which requires a bill or written notification before the transfer.",
+    "B": "Verbal approval during a telephone call is not the written bill or notification required before withdrawing client money for costs.",
+    "D": "The rule does not require a separate bank transfer by the client; it requires written notification before the transfer.",
+    "E": "The firm must give the bill or written notification before transferring the money, not afterwards."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "SRA Accounts Rules 2019, r 4.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — billing, VAT and disbursements: withdrawing client money for fees",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

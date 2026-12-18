@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0072",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "client-and-business-accounts"
+  ],
+  "stem": "A client asks a firm to use its client account to receive and pay out money for the client's separate business activities, which are unrelated to any legal services the firm provides. What should the firm do?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Agree, provided the client pays a fee for the service."
+    },
+    {
+      "key": "B",
+      "text": "Refuse, because rule 3.3 of the SRA Accounts Rules prohibits using a client account to provide banking facilities to clients or third parties."
+    },
+    {
+      "key": "C",
+      "text": "Agree, provided the money is held in a separate client account."
+    },
+    {
+      "key": "D",
+      "text": "Agree, because the client has given written instructions."
+    },
+    {
+      "key": "E",
+      "text": "Refuse only if the amounts involved exceed £10,000."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Rule 3.3 of the SRA Accounts Rules 2019 provides that a firm must not use a client account to provide banking facilities to clients or third parties. Payments into, and transfers or withdrawals from, a client account must be in respect of the delivery by the firm of regulated services. A firm may hold client money in connection with the legal services it provides, but it cannot run an account for a client's separate business dealings. If a firm agreed to the request, it would be facilitating banking facilities and would be in breach of the Rules, regardless of whether the client paid a fee or gave written instructions. The firm should explain the rule to the client and decline the request. Here the firm must refuse because the arrangement is unrelated to regulated services. Option A is wrong because charging a fee does not make the arrangement permissible; option C is wrong because a separate client account does not cure the breach; option D is wrong because written instructions cannot override the rule; and option E is wrong because the prohibition applies regardless of the amount involved.",
+  "whyWrong": {
+    "A": "Charging a fee does not permit a firm to use its client account to provide banking facilities.",
+    "C": "Holding the money in a separate client account does not avoid the prohibition on providing banking facilities.",
+    "D": "Written instructions from the client cannot override rule 3.3 of the SRA Accounts Rules.",
+    "E": "The prohibition applies regardless of the amount of money involved."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "SRA Accounts Rules 2019, r 3.3",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — client and business accounts: prohibition on banking facilities",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0069",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "settlement-and-part-36"
+  ],
+  "stem": "A claimant makes a Part 36 offer to settle a claim for £25,000. The defendant accepts the offer within the 21-day period. What is the general costs consequence under the Civil Procedure Rules?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Each party bears its own costs."
+    },
+    {
+      "key": "B",
+      "text": "The claimant pays the defendant's costs."
+    },
+    {
+      "key": "C",
+      "text": "The defendant pays the claimant's costs up to the date of acceptance, unless the court orders otherwise."
+    },
+    {
+      "key": "D",
+      "text": "The defendant pays the claimant's costs on the indemnity basis from the date of the offer."
+    },
+    {
+      "key": "E",
+      "text": "No costs order can be made because the claim has settled."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "CPR rule 36.13 sets out the costs consequences where a Part 36 offer is accepted. Where a defendant accepts a claimant's Part 36 offer within the 21-day period for acceptance, the defendant is generally liable for the claimant's costs up to the date of acceptance. Those costs are assessed on the standard basis unless the court orders otherwise, and the court may make a different order if it considers it unjust to apply the usual rule. The offer is treated as accepted without the need for a further order, and the claim is stayed on the terms of the offer. If the claimant accepts a defendant's offer, different costs consequences apply. Here the defendant accepted the claimant's offer within 21 days, so the usual consequence is that the defendant pays the claimant's costs up to acceptance. Option A is wrong because the usual rule is not that each party bears its own costs; option B is wrong because it reverses the costs liability; option D is wrong because indemnity costs are not automatic; and option E is wrong because the court can make a costs order on settlement.",
+  "whyWrong": {
+    "A": "The usual rule on acceptance of a claimant's Part 36 offer within 21 days is that the defendant pays the claimant's costs.",
+    "B": "The costs liability is the other way round: the defendant pays the claimant's costs.",
+    "D": "Indemnity costs are not automatic on acceptance within 21 days; the standard basis applies unless the court orders otherwise.",
+    "E": "A costs order can be made despite settlement; the claim is stayed on the terms of the offer."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Civil Procedure Rules, r 36.13",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part36"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — settlement and Part 36: costs on acceptance within 21 days",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0105",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "llp-law"
+  ],
+  "stem": "A client instructs a limited liability partnership (LLP) to prepare a structural report. An engineer who is a member of the LLP prepares the report negligently, and the client suffers loss. Is the member personally liable to the client?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because every member of an LLP is automatically jointly liable for all the LLP's debts and liabilities."
+    },
+    {
+      "key": "B",
+      "text": "The LLP is a separate legal person and is liable for the negligent report; the member is not personally liable merely as a member, although the member may be personally liable if they owed a personal duty of care or assumed personal responsibility to the client."
+    },
+    {
+      "key": "C",
+      "text": "No, because members of an LLP can never be personally liable for their own negligence."
+    },
+    {
+      "key": "D",
+      "text": "No, because the client has no remedy against either the LLP or the member."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because an LLP does not have separate legal personality."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "A limited liability partnership is a body corporate with a separate legal personality distinct from its members, as provided by the Limited Liability Partnerships Act 2000. The LLP itself is liable for debts and liabilities incurred in carrying on its business, and the members' liability as members is generally limited to the capital they have agreed to contribute. However, the separate personality of the LLP does not necessarily shield a member from personal liability where the member owes a personal duty of care to the client or assumes personal responsibility for the advice or work, or where the member's own negligence is established in a claim against them. Whether such a personal duty exists depends on the circumstances and the nature of the member's involvement. Here the LLP is liable for the negligent report, and the member may also be personally liable if a personal duty is established. Option A is wrong because members of an LLP are not automatically liable for the LLP's debts; option C is wrong because a member can be personally liable for their own negligence; option D is wrong because the client has a remedy against the LLP; and option E is wrong because an LLP has separate legal personality.",
+  "whyWrong": {
+    "A": "Members of an LLP are not automatically jointly liable for the LLP's debts and liabilities; that is a feature of a general partnership.",
+    "C": "A member of an LLP may be personally liable where they owe a personal duty of care to the client or assume personal responsibility.",
+    "D": "The client has a remedy against the LLP, which is liable for the negligent report.",
+    "E": "An LLP has separate legal personality from its members under the Limited Liability Partnerships Act 2000."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Limited Liability Partnerships Act 2000, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — LLP law: separate personality and member liability",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

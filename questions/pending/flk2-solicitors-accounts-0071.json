@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0071",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "breaches-and-remedies"
+  ],
+  "stem": "A firm discovers that £15,000 of client money is missing from its client account because an employee misappropriated it. What must the firm do?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Wait until the annual accountant's report to see whether the shortfall is material."
+    },
+    {
+      "key": "B",
+      "text": "Tell the clients that the money has been lost and take no further steps until the police recover it."
+    },
+    {
+      "key": "C",
+      "text": "Close the client account and move all remaining client money into the business account."
+    },
+    {
+      "key": "D",
+      "text": "Borrow the shortfall from another client's funds temporarily and repay it when the firm has cash."
+    },
+    {
+      "key": "E",
+      "text": "Replace the missing money promptly from its own funds, investigate the breach, notify affected clients, and report the matter to the SRA and other authorities as appropriate."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Rule 6.1 of the SRA Accounts Rules 2019 requires a firm to correct any breach of the Rules promptly upon discovery, and any money improperly withheld or withdrawn from a client account must be immediately paid into the account or replaced as appropriate. The firm should investigate how the breach occurred, review its systems and controls, and consider whether the matter is a material breach that must be reported to the SRA promptly. Where theft or fraud is suspected, the firm should also consider making a suspicious activity report to the National Crime Agency and reporting the matter to the police. Here the firm must replace the money from its own funds and take the reporting and remedial steps. Option A is wrong because the firm must act promptly, not wait for the accountant's report; option B is wrong because the firm cannot simply leave clients to bear the loss; option C is wrong because remaining client money must stay in client account; and option D is wrong because using another client's funds would itself be a breach.",
+  "whyWrong": {
+    "A": "The firm must remedy the breach promptly rather than waiting for the annual accountant's report.",
+    "B": "The firm is responsible for replacing missing client money and cannot leave the clients to bear the loss pending police recovery.",
+    "C": "Closing the client account and moving remaining client money to the business account would breach the rules on keeping client money separate.",
+    "D": "Using another client's funds to cover the shortfall would be a further breach of the client money rules."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "SRA Accounts Rules 2019, r 6.1",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — breaches and remedies: missing client money",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

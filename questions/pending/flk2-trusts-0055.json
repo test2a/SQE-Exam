@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0055",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "purpose-trusts-and-unincorporated-associations"
+  ],
+  "stem": "A testator leaves land on trust to be used as a sports ground for the employees of a named company and their families. The employees are identifiable and the trust gives them a direct benefit. Is the trust valid?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because all non-charitable purpose trusts are void for uncertainty of objects."
+    },
+    {
+      "key": "B",
+      "text": "No, because employees cannot be beneficiaries of a trust."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because the trust may be valid under the principle in Re Denley's Trust Deed, as it confers a direct benefit on ascertainable beneficiaries and is not a pure purpose trust."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because it is a charitable trust for the promotion of sport."
+    },
+    {
+      "key": "E",
+      "text": "No, because a trust of land must be for a charitable purpose."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Non-charitable purpose trusts are generally void because they lack ascertainable beneficiaries who can enforce the trust and because they may infringe the rule against perpetuities. However, in Re Denley's Trust Deed [1969] 1 Ch 373 Goff J recognised an exception where a trust, although expressed as a purpose, confers a direct and tangible benefit on ascertainable individuals and is not merely a pure purpose trust. In that case land was held for the use of employees of a company as a sports ground, and the trust was held valid because the employees were ascertainable beneficiaries who could enforce it. Whether a trust falls within the Re Denley principle depends on the terms of the trust and whether the benefit is sufficiently direct and personal to identifiable individuals. Here the sports ground is for the employees of a named company and their families, who are ascertainable, and the trust gives them a direct benefit, so it may be valid. Option A is wrong because Re Denley recognises an exception; option B is wrong because employees can be beneficiaries; option D is wrong because the trust is for a private group of employees, not a charitable purpose for the public; and option E is wrong because a trust of land need not be charitable to be valid.",
+  "whyWrong": {
+    "A": "Not all non-charitable purpose trusts are void; Re Denley recognises an exception where ascertainable individuals receive a direct benefit.",
+    "B": "Employees can be beneficiaries of a trust where they are ascertainable and the trust confers a benefit on them.",
+    "D": "The trust benefits a private group of employees and their families rather than the public, so it is not charitable.",
+    "E": "A trust of land does not have to be charitable; it may be a valid private trust if the requirements are met."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Re Denley's Trust Deed [1969] 1 Ch 373"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — purpose trusts and unincorporated associations: Re Denley exception",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

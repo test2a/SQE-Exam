@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0096",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "board-and-shareholder-decisions"
+  ],
+  "stem": "A private company limited by shares has authority to allot new shares, but its articles do not exclude the statutory pre-emption rights of existing shareholders. The directors want to allot new shares to an outside investor without first offering them to the existing shareholders. What is required?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The unanimous consent of all the directors only."
+    },
+    {
+      "key": "B",
+      "text": "An ordinary resolution of the shareholders."
+    },
+    {
+      "key": "C",
+      "text": "A board resolution, because the directors have authority to allot."
+    },
+    {
+      "key": "D",
+      "text": "A written request from the outside investor."
+    },
+    {
+      "key": "E",
+      "text": "A special resolution of the shareholders, or a provision in the articles, disapplying the pre-emption rights under section 570 of the Companies Act 2006."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 561 of the Companies Act 2006 gives existing shareholders statutory pre-emption rights when a company proposes to allot new shares for cash, unless the rights are excluded or disapplied. The company must first offer the new shares to existing shareholders in proportion to their holdings. The directors' authority to allot under section 550 or section 551 does not by itself remove pre-emption rights. To allot to an outside investor without making a pre-emption offer, the company must disapply the pre-emption rights. This can be done by a special resolution of the shareholders under section 570, or by a provision in the company's articles, and the disapplication may be general or limited to a particular allotment. A special resolution requires a majority of at least 75 per cent of the votes cast. A private company may also include in its articles a provision excluding pre-emption rights. Here the articles do not exclude the rights, so a special resolution is required. Option A is wrong because directors' consent alone is insufficient; option B is wrong because an ordinary resolution cannot disapply pre-emption rights; option C is wrong because the directors' authority to allot does not remove pre-emption rights; and option D is wrong because the investor's request has no legal effect on the shareholders' rights.",
+  "whyWrong": {
+    "A": "Unanimous director consent does not disapply shareholders' statutory pre-emption rights.",
+    "B": "An ordinary resolution is insufficient; disapplication requires a special resolution or a provision in the articles.",
+    "C": "The directors' authority to allot does not remove the statutory pre-emption rights of existing shareholders.",
+    "D": "A request from the investor does not affect the legal requirement to disapply pre-emption rights."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 561 and 570",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/570"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — board and shareholder decisions: disapplying pre-emption rights",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

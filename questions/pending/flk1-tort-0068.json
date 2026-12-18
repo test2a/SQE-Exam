@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0068",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "negligence-breach-and-causation"
+  ],
+  "stem": "A patient attends hospital complaining of severe vomiting after drinking contaminated water. A doctor negligently fails to examine him, and the patient later dies. It is established that the patient would have died even with proper examination and treatment. What is the effect on the claim in negligence?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The doctor is liable because the failure to examine was a breach of duty."
+    },
+    {
+      "key": "B",
+      "text": "The claim fails on causation because the 'but for' test is not satisfied: the patient would have died anyway."
+    },
+    {
+      "key": "C",
+      "text": "The claim succeeds because the doctor's negligence increased the risk of harm."
+    },
+    {
+      "key": "D",
+      "text": "The claim succeeds because the doctor is liable for all consequences of a breach of duty."
+    },
+    {
+      "key": "E",
+      "text": "The claim fails because a doctor owes no duty of care to a patient."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "To establish liability in negligence the claimant must prove a duty of care, breach of that duty, causation and damage. Causation is generally determined by the 'but for' test: the claimant must show that, but for the defendant's breach, the harm would not have occurred. In Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428 a doctor negligently failed to examine a patient who had been poisoned with arsenic, and the patient later died. The court held that even if the doctor had examined and treated the patient, he would have died anyway, so the negligence was not the cause of the death and the claim failed. Here the patient would have died regardless, so the claim fails on causation. Option A is wrong because breach of duty alone is not sufficient; option C is wrong because increasing the risk does not establish causation on these facts; option D is wrong because a defendant is not liable for consequences that would have occurred anyway; and option E is wrong because a doctor does owe a duty of care to a patient.",
+  "whyWrong": {
+    "A": "Breach of duty alone is not sufficient; the claimant must also establish causation and damage.",
+    "C": "The claim fails because the 'but for' test is not satisfied; the patient would have died anyway.",
+    "D": "A defendant is not liable for consequences that would have occurred irrespective of the breach.",
+    "E": "A doctor does owe a duty of care to a patient."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — negligence: breach and causation ('but for' test)",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

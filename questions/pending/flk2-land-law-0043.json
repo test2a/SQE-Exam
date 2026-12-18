@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0043",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "mortgages"
+  ],
+  "stem": "How is a legal mortgage of registered land created under the Land Registration Act 2002?",
+  "options": [
+    {
+      "key": "A",
+      "text": "By a mortgage by demise for 3,000 years."
+    },
+    {
+      "key": "B",
+      "text": "By an equitable charge only, because legal mortgages are not available for registered land."
+    },
+    {
+      "key": "C",
+      "text": "By a written contract that need not be registered."
+    },
+    {
+      "key": "D",
+      "text": "By a registered charge, which must be completed by registration."
+    },
+    {
+      "key": "E",
+      "text": "By a lease granted for 999 years with a covenant to pay."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 23(1)(a) of the Land Registration Act 2002 provides that a legal mortgage of a registered estate may be created by a charge by deed expressed to be by way of legal mortgage, and section 23(1)(b) allows a charge expressed to be by way of fixed equitable charge or by way of floating charge. The charge must be completed by registration under section 27(2)(f), and until registration it takes effect only in equity. Mortgages by demise or sub-demise are no longer capable of being created as legal mortgages of registered land, although existing mortgages may continue. The lender's charge is entered in the register, and the lender may enforce the charge using remedies such as taking possession, appointing a receiver or selling the property, subject to statutory protections for borrowers. Here a legal mortgage of registered land is created by a registered charge completed by registration. Option A is wrong because a mortgage by demise is not the modern method for registered land; option B is wrong because legal mortgages are available by registered charge; option C is wrong because the charge must be registered to take effect at law; and option E is wrong because a lease with a covenant to pay is not the statutory method of creating a legal mortgage of registered land.",
+  "whyWrong": {
+    "A": "A mortgage by demise is not the method of creating a legal mortgage of registered land under the 2002 Act.",
+    "B": "Legal mortgages of registered land are available by way of a registered charge.",
+    "C": "The charge must be completed by registration to take effect as a legal charge.",
+    "E": "A lease with a covenant to pay is not the statutory method of creating a legal mortgage of registered land."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Land Registration Act 2002, ss 23 and 27",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/23"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — mortgages: creation of a legal mortgage of registered land",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

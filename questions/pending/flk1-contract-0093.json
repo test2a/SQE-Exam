@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0093",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "duress-undue-influence-and-illegality"
+  ],
+  "stem": "An employment contract contains a clause restraining a senior employee from working for any competing business anywhere in the world for five years after leaving. Is the clause enforceable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because employers are always entitled to protect their business."
+    },
+    {
+      "key": "B",
+      "text": "No, because all post-employment restrictive covenants are void."
+    },
+    {
+      "key": "C",
+      "text": "Yes, because a five-year period is automatically reasonable."
+    },
+    {
+      "key": "D",
+      "text": "No, because it is an unreasonable restraint of trade, being wider in scope and duration than is reasonably necessary to protect a legitimate business interest, unless the court can sever the objectionable parts."
+    },
+    {
+      "key": "E",
+      "text": "Yes, provided the employee received a signing bonus."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "A covenant in restraint of trade is prima facie void and unenforceable unless it is reasonable in the interests of the parties and the public. An employer may protect legitimate business interests such as trade secrets, confidential information, customer connections and the stability of the workforce, but the covenant must be no wider in scope, duration or geographical area than is reasonably necessary to protect those interests. A worldwide five-year restriction on working for any competing business is likely to be unreasonable for a senior employee unless there are exceptional circumstances justifying it. The court may sever an objectionable part of the covenant if it is a distinct and separate promise and severance does not change the nature of the bargain, as explained in Tillman v Egon Zehnder Ltd [2019] UKSC 32. Here the clause is likely unenforceable as an unreasonable restraint of trade, subject to possible severance. Option A is wrong because protection is not unlimited; option B is wrong because reasonable covenants can be enforceable; option C is wrong because five years is not automatically reasonable; and option E is wrong because a bonus does not make an unreasonable restraint enforceable.",
+  "whyWrong": {
+    "A": "Employers are not always entitled to protect their business by any restraint; the restraint must be reasonable.",
+    "B": "Not all post-employment covenants are void; reasonable covenants protecting legitimate interests may be enforceable.",
+    "C": "A five-year worldwide restriction is not automatically reasonable; reasonableness depends on the circumstances.",
+    "E": "A signing bonus does not make an otherwise unreasonable restraint of trade enforceable."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Tillman v Egon Zehnder Ltd [2019] UKSC 32; Nordenfelt v Maxim Nordenfelt Guns and Ammunition Co Ltd [1894] AC 535"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — duress, undue influence and illegality: restraint of trade",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

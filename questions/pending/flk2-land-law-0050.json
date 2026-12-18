@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-land-law-0050",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "land-law",
+  "topics": [
+    "co-ownership-and-severance"
+  ],
+  "stem": "Three siblings own a house as beneficial joint tenants. One sells her beneficial share to a friend without telling the others. What is the effect in equity?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The joint tenancy continues, and the friend becomes a joint tenant with the siblings."
+    },
+    {
+      "key": "B",
+      "text": "The sale is void because the other joint tenants did not consent."
+    },
+    {
+      "key": "C",
+      "text": "The friend acquires no interest because the legal title was not transferred."
+    },
+    {
+      "key": "D",
+      "text": "The joint tenancy is severed only if the sale is registered at HM Land Registry."
+    },
+    {
+      "key": "E",
+      "text": "The sale of the beneficial share severs the joint tenancy in equity, so the friend takes a share as tenant in common with the siblings."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "A joint tenancy in equity is characterised by the four unities and the right of survivorship. A joint tenant may sever the joint tenancy by alienating his or her beneficial share inter vivos. Section 36(2) of the Law of Property Act 1925 recognises that a joint tenant may sever by notice in writing or by doing such other acts or things as would, in the case of personal estate, have been effectual to sever the tenancy in equity. A transfer of a beneficial share to a third party is such an act. The effect is that the joint tenancy is severed as regards the transferred share: the transferee becomes a tenant in common with the remaining joint tenants. The consent of the other joint tenants is not required, and registration of the equitable interest is not necessary to effect severance. Here the sale of the beneficial share severs the joint tenancy in equity. Option A is wrong because the friend cannot become a joint tenant without unity of title and survivorship; option B is wrong because consent is not required; option C is wrong because the beneficial interest can be transferred without the legal title; and option D is wrong because severance occurs on alienation, not only on registration.",
+  "whyWrong": {
+    "A": "The friend cannot become a joint tenant merely by buying a beneficial share; the joint tenancy is severed as to that share and the friend becomes a tenant in common.",
+    "B": "The consent of the other joint tenants is not required for one joint tenant to alienate her beneficial share.",
+    "C": "A beneficial interest can be transferred without transferring the legal title, and the transfer still affects the equitable ownership.",
+    "D": "Severance occurs on the alienation of the beneficial share; registration is not required to effect severance, though it may protect the interest."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 36(2)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/36"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Land Law — co-ownership and severance: severance by alienation",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-dispute-resolution-0048",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "dispute-resolution",
+  "topics": [
+    "costs-and-enforcement"
+  ],
+  "stem": "A claimant obtains judgment against a defendant who fails to pay. Which method of enforcement involves the court ordering the defendant's employer to deduct money from the defendant's wages?",
+  "options": [
+    {
+      "key": "A",
+      "text": "An attachment of earnings order."
+    },
+    {
+      "key": "B",
+      "text": "A writ of control to take control of goods."
+    },
+    {
+      "key": "C",
+      "text": "A third-party debt order."
+    },
+    {
+      "key": "D",
+      "text": "A charging order over the defendant's property."
+    },
+    {
+      "key": "E",
+      "text": "A judgment summons."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "An attachment of earnings order is made under the Attachment of Earnings Act 1971. It requires the defendant's employer to make deductions from the defendant's earnings and pay them to the court, which then forwards them to the judgment creditor, until the judgment debt is satisfied. Different enforcement methods apply to different assets: a writ of control or warrant of control allows enforcement officers to take control of goods; a third-party debt order freezes money owed to the defendant by a third party such as a bank; a charging order charges the defendant's land or securities with payment of the debt; and a judgment summons may lead to committal in limited circumstances. Here the order against the employer is an attachment of earnings order. Option B is wrong because a writ of control concerns goods, not wages; option C is wrong because a third-party debt order concerns debts owed to the defendant; option D is wrong because a charging order concerns property; and option E is wrong because a judgment summons concerns non-payment by an individual and possible committal, not wage deductions.",
+  "whyWrong": {
+    "B": "A writ of control concerns taking control of goods, not deducting wages from an employer.",
+    "C": "A third-party debt order concerns debts owed to the defendant by a third party, not wage deductions.",
+    "D": "A charging order charges the defendant's property with payment of the debt, not wages.",
+    "E": "A judgment summons concerns non-payment by an individual and possible committal, not wage deductions."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Attachment of Earnings Act 1971, s 1",
+      "url": "https://www.legislation.gov.uk/ukpga/1971/32/section/1"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Dispute Resolution — costs and enforcement: attachment of earnings",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

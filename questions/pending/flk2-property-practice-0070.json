@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0070",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "pre-completion"
+  ],
+  "stem": "Your firm acts for the buyer of a registered freehold shop in England. Completion is due tomorrow, and the seller is a private limited company with two directors. The transfer deed sent by the seller's solicitor has been signed on behalf of the company by one director alone, with no witness and no second signature. The seller's solicitor says the company always executes documents in that way and that the other director is abroad. What should the buyer's solicitor advise?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The transfer is validly executed because a director is an authorised signatory and can sign alone for the company."
+    },
+    {
+      "key": "B",
+      "text": "The transfer is validly executed because section 44(5) of the Companies Act 2006 deems a document purporting to be executed by a company to be duly executed in favour of a purchaser."
+    },
+    {
+      "key": "C",
+      "text": "The transfer is not validly executed, so the buyer is entitled to rescind the contract and recover the deposit."
+    },
+    {
+      "key": "D",
+      "text": "The transfer is not validly executed; the company must execute it by two authorised signatories or by a director in the presence of an attesting witness before completion."
+    },
+    {
+      "key": "E",
+      "text": "The buyer may complete because any defect in the company's execution is cured automatically when the buyer is registered as proprietor."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Section 44(2) of the Companies Act 2006 provides that a document is validly executed by a company if it is signed on behalf of the company by two authorised signatories or by a director in the presence of a witness who attests the signature. Directors are authorised signatories under section 44(3), but one director signing alone does not satisfy either route. The transfer of a legal estate must be by deed (Law of Property Act 1925, s 52), and the company's deed must be executed in accordance with section 44. Section 44(5) deems a document duly executed in favour of a purchaser only where it purports to be signed in accordance with section 44(2); a deed signed by one director without a witness does not so purport. The buyer's solicitor should therefore refuse to complete on this transfer and require the seller company to re-execute it properly, either by two directors or by one director with an attesting witness. Options A, B, C and E are wrong: A treats a single authorised signatory as sufficient; B misreads the deeming protection in section 44(5); C wrongly treats the defect as a right to rescind, when the contract can still be completed with a valid deed; and E wrongly treats registration as curing an invalid deed.",
+  "whyWrong": {
+    "A": "A director is an authorised signatory under section 44(3), but section 44(2) requires two authorised signatories or a director with an attesting witness; one director alone is insufficient.",
+    "B": "The section 44(5) deeming rule applies only to a document that purports to be signed in accordance with section 44(2); this deed has no second signature or witness.",
+    "C": "An invalid transfer does not automatically entitle the buyer to rescind; the contract remains binding and the seller can be required to execute a valid transfer.",
+    "E": "Registration of the buyer does not cure an invalid deed; a legal estate passes only by a validly executed deed."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, s 44",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/44"
+    },
+    {
+      "type": "statute",
+      "cite": "Law of Property Act 1925, s 52",
+      "url": "https://www.legislation.gov.uk/ukpga/1925/20/section/52"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property practice — pre-completion steps and requisitions",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0078",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "duress-undue-influence-and-illegality"
+  ],
+  "stem": "A wealthy elderly man transfers his house to his nephew, who cared for him and advised him on the transaction, at a substantial undervalue. Which doctrine may render the transaction voidable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Presumed undue influence, because there is a relationship of trust and confidence and a transaction that calls for explanation."
+    },
+    {
+      "key": "B",
+      "text": "Duress by threats of violence."
+    },
+    {
+      "key": "C",
+      "text": "Fraudulent misrepresentation."
+    },
+    {
+      "key": "D",
+      "text": "Illegality."
+    },
+    {
+      "key": "E",
+      "text": "Frustration."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "Undue influence arises where one party takes advantage of a relationship of trust and confidence to influence the other's decision to enter a transaction. Where there is a relationship of trust and confidence and the transaction is one that calls for explanation, undue influence is presumed and the burden shifts to the stronger party to show that the transaction was entered into freely: Allcard v Skinner (1887) 36 Ch D 145 and Royal Bank of Scotland plc v Etridge (No 2) [2001] UKHL 44. Here the elderly man relied on his nephew's advice and transferred his house at a substantial undervalue, so presumed undue influence may render the transaction voidable. Option B is wrong because no threats are alleged; option C is wrong because no false representation is alleged; option D is wrong because no illegality is alleged; and option E is wrong because frustration concerns supervening impossibility, not unequal influence.",
+  "whyWrong": {
+    "B": "No threats or illegitimate pressure are alleged, so duress is not the relevant doctrine.",
+    "C": "No false statement of fact is alleged, so misrepresentation is not the basis of the claim.",
+    "D": "No illegal act or prohibited transaction is alleged.",
+    "E": "Frustration concerns supervening impossibility or frustration of purpose, not undue influence."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Allcard v Skinner (1887) 36 Ch D 145; Royal Bank of Scotland plc v Etridge (No 2) [2001] UKHL 44"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — duress, undue influence and illegality: presumed undue influence",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

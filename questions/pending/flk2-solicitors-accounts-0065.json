@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0065",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "client-money-and-third-party-money"
+  ],
+  "stem": "Which statement best describes 'client money' under the SRA Accounts Rules 2019?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Only money that has been paid into the firm's business account."
+    },
+    {
+      "key": "B",
+      "text": "Money belonging to the firm that is held pending payment of the firm's tax liabilities."
+    },
+    {
+      "key": "C",
+      "text": "Money held or received by a firm relating to regulated services delivered to a client, including money held on account of fees or as trustee."
+    },
+    {
+      "key": "D",
+      "text": "Only money held in cash in the firm's office safe."
+    },
+    {
+      "key": "E",
+      "text": "Money received by the firm for its own account from a third party."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Rule 1.2 of the SRA Accounts Rules 2019 defines client money as money held or received by a firm relating to regulated services delivered by the firm to a client, money held or received by a firm as a trustee or in a similar capacity, or money held or received by a firm for the benefit of a client or a third party. Client money includes money received on account of fees or disbursements before they have been incurred, money held for a client in a property transaction, and money held as a trustee. It does not include the firm's own money or money held for the firm's own purposes. Client money must be kept in a client account in accordance with the Rules, and third-party money may also be held in a client account where the Rules permit. Here client money is money held or received relating to regulated services, including money held on account of fees or as trustee. Option A is wrong because client money is not money in the business account; option B is wrong because the firm's own money is not client money; option D is wrong because client money is not limited to cash in the safe; and option E is wrong because money received for the firm's own account is business money.",
+  "whyWrong": {
+    "A": "Client money is held in a client account, not in the firm's business account.",
+    "B": "The firm's own money is business money, not client money.",
+    "D": "Client money is not limited to cash in the firm's safe; it must be held in a client account at a bank or building society.",
+    "E": "Money received for the firm's own account is business money, not client money."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Accounts Rules 2019, r 1.2",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — client money and third party money: definition of client money",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

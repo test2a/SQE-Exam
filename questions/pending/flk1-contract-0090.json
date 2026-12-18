@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0090",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "consideration-and-estoppel"
+  ],
+  "stem": "A builder completes decorating work for a homeowner under an existing contract for £10,000. After completion, the homeowner promises to pay an extra £1,000 because the work was done quickly. The homeowner later refuses to pay the extra. Is the promise enforceable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the builder's past work is consideration for the new promise."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the promise was made after the work was done."
+    },
+    {
+      "key": "C",
+      "text": "No, because past consideration is generally not good consideration for a new promise."
+    },
+    {
+      "key": "D",
+      "text": "No, because parties can never vary an existing contract."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because the extra payment is a variation supported by consideration."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Consideration must be given in return for the promise and must not be past. Where work has already been completed before the promise is made, the work is generally past consideration and is not good consideration for a new promise. In Re McArdle [1951] Ch 669 a promise to pay for work already done was unenforceable because the work was past consideration. There are limited exceptions, such as where the work was done at the promisor's request and the parties understood that payment would be made, as in Lampleigh v Brathwait (1615) Hob 105, or where the promise is made by deed. Here the builder had already completed the work under an existing contract, and there is no indication that the extra payment was requested or that a fresh bargain was made. The promise to pay an extra £1,000 is therefore not supported by consideration. Option A is wrong because past work is generally not consideration; option B is wrong because timing alone does not make the promise enforceable; option D is wrong because contracts can be varied if there is consideration or a deed; and option E is wrong because the variation lacks consideration.",
+  "whyWrong": {
+    "A": "Past work is generally not good consideration for a later promise.",
+    "B": "The fact that the promise was made after the work does not make it enforceable.",
+    "D": "Parties can vary an existing contract where there is consideration or the variation is made by deed.",
+    "E": "The variation is not supported by fresh consideration from the builder."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Re McArdle [1951] Ch 669"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — consideration and estoppel: past consideration",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

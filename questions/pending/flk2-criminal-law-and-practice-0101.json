@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0101",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "causation"
+  ],
+  "stem": "A defendant assaults a woman in a car and threatens her. She jumps from the moving car to escape and is injured. The defendant argues that she broke the chain of causation by jumping. Is he liable for her injuries?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because the victim's own act always breaks the chain of causation."
+    },
+    {
+      "key": "B",
+      "text": "No, because the defendant did not physically push her from the car."
+    },
+    {
+      "key": "C",
+      "text": "No, because the defendant did not intend her to be injured."
+    },
+    {
+      "key": "D",
+      "text": "Yes, but only if the victim's jump was the only possible response."
+    },
+    {
+      "key": "E",
+      "text": "Yes, if her reaction was reasonably foreseeable; the chain of causation is not broken by a reasonable attempt to escape."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "For the defendant to be liable for the victim's injuries, the prosecution must prove that his conduct was a legal cause of the harm. A victim's escape attempt does not necessarily break the chain of causation. In R v Roberts (1971) 56 Cr App R 95 the defendant was driving a woman home when he made sexual advances and threatened her; she jumped from the moving car and was injured. The Court of Appeal held that the defendant was liable if the victim's reaction was reasonably foreseeable, even if it was not the only possible reaction. The question is whether a reasonable person in the victim's position might have reacted in that way. The defendant's conduct need not be the sole cause of the injury, and the victim's attempt to escape from a threat created by the defendant can be part of the chain of causation. Here the woman's jump may be a foreseeable response to the assault and threats. Option A is wrong because a victim's act does not always break the chain; option B is wrong because physical contact is not required; option C is wrong because intention is not required for the causation issue; and option D is wrong because the reaction need only be reasonably foreseeable, not the only possible response.",
+  "whyWrong": {
+    "A": "A victim's act does not always break the chain of causation; a reasonable attempt to escape may be foreseeable.",
+    "B": "Physical contact is not required for the defendant to be a legal cause of the victim's injuries.",
+    "C": "Intention to injure is not required for causation; the defendant's assault and threats can cause the escape.",
+    "D": "The victim's reaction need only be reasonably foreseeable, not the only possible response."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "R v Roberts (1971) 56 Cr App R 95"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law — causation: victim's escape and reasonable foreseeability",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

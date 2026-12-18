@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0082",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "nuisance"
+  ],
+  "stem": "A homeowner's adult daughter lives in the house as a lodger and has no proprietary interest in it. A neighbouring factory emits excessive noise that interferes with her sleep and enjoyment of the house. Can the daughter sue the factory in private nuisance?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because she lives in the house and is affected by the noise."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because private nuisance protects any person who suffers inconvenience."
+    },
+    {
+      "key": "C",
+      "text": "No, because private nuisance can only be brought by a local authority."
+    },
+    {
+      "key": "D",
+      "text": "No, because only a person with a proprietary interest in the land affected can sue in private nuisance."
+    },
+    {
+      "key": "E",
+      "text": "No, because a factory with planning permission is immune from nuisance claims."
+    }
+  ],
+  "answer": "D",
+  "reasoning": "Private nuisance protects a person's use or enjoyment of land or of some right over or in connection with it. In Hunter v Canary Wharf Ltd [1997] AC 655 the House of Lords held that a claimant must have a proprietary interest in the land affected in order to sue in private nuisance. This includes an owner, a tenant with exclusive possession, or a person with an easement or other proprietary right. A person who merely lives in the property as a lodger or family member without any proprietary interest cannot bring a claim in private nuisance, although they may have other remedies, such as a claim in negligence or under statute where available. The rule is based on the nature of nuisance as a tort protecting rights in land rather than personal inconvenience. Here the daughter is a lodger with no proprietary interest, so she cannot sue in private nuisance. Option A is wrong because living in the house is not enough; option B is wrong because private nuisance is not a general action for inconvenience; option C is wrong because private individuals can bring nuisance claims; and option E is wrong because planning permission does not automatically confer immunity from nuisance.",
+  "whyWrong": {
+    "A": "Living in the house is not sufficient; the claimant must have a proprietary interest in the land.",
+    "B": "Private nuisance protects rights in land, not every person who suffers inconvenience.",
+    "C": "Private nuisance can be brought by private individuals with the required interest in land, not only by local authorities.",
+    "E": "Planning permission does not automatically confer immunity from nuisance; it may be a relevant factor but not an absolute defence."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Hunter v Canary Wharf Ltd [1997] AC 655"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — nuisance: who may sue in private nuisance",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

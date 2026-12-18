@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0034",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "resulting-trusts"
+  ],
+  "stem": "A settlor transfers £60,000 to a friend 'on trust' but does not identify any beneficiaries or purposes for the trust. What is the likely consequence?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The transfer is void and the money is forfeited to the Crown."
+    },
+    {
+      "key": "B",
+      "text": "The friend takes the £60,000 beneficially as an outright gift."
+    },
+    {
+      "key": "C",
+      "text": "A charitable trust arises for purposes selected by the friend."
+    },
+    {
+      "key": "D",
+      "text": "The £60,000 is held on trust for the friend's next of kin."
+    },
+    {
+      "key": "E",
+      "text": "A resulting trust arises in favour of the settlor (or her estate), because the beneficial interest has not been completely disposed of."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Where property is transferred on trust but the beneficial interest is not completely disposed of, equity presumes a resulting trust in favour of the settlor. In Westdeutsche Landesbank Girozentrale v Islington London Borough Council [1996] AC 669 the House of Lords explained that a resulting trust arises where a transfer is made on trust but the trusts declared do not exhaust the whole beneficial interest, and the settlor retains the equitable interest. Here the settlor transferred £60,000 'on trust' without identifying beneficiaries or purposes, so the beneficial interest has not been disposed of and a resulting trust arises in her favour. Option B is wrong because the words 'on trust' show an intention to create a trust rather than make an outright gift; option C is wrong because no charitable purpose is identified; option D is wrong because the friend's next of kin have no claim; and option A is wrong because the money is not forfeited but held on resulting trust for the settlor.",
+  "whyWrong": {
+    "B": "The words 'on trust' show an intention to create a trust rather than to make an outright gift to the friend.",
+    "C": "No charitable purpose is identified, so a charitable trust cannot arise.",
+    "D": "The friend's next of kin have no claim to the money.",
+    "A": "The transfer is not void and the money is not forfeited; a resulting trust arises for the settlor."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Westdeutsche Landesbank Girozentrale v Islington London Borough Council [1996] AC 669"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — resulting trusts: failure to dispose of beneficial interest",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

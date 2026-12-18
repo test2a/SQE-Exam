@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-solicitors-accounts-0062",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "solicitors-accounts",
+  "topics": [
+    "billing-vat-and-disbursements"
+  ],
+  "stem": "Which of the following payments made by a solicitor on behalf of a client is generally treated as a disbursement incurred as the client's agent rather than as an office expense of the firm?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Postage and photocopying charges incurred in the firm's office."
+    },
+    {
+      "key": "B",
+      "text": "The firm's own stationery costs."
+    },
+    {
+      "key": "C",
+      "text": "A court issue fee or search fee paid to a third party on the client's behalf."
+    },
+    {
+      "key": "D",
+      "text": "The salary of the firm's receptionist."
+    },
+    {
+      "key": "E",
+      "text": "The firm's professional indemnity insurance premium."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "In solicitors' accounting, a distinction is drawn between disbursements incurred by the firm as agent for the client and office expenses incurred by the firm on its own account. A disbursement paid as agent is a payment made by the solicitor to a third party on behalf of the client, such as a court issue fee, a search fee, a Land Registry fee, Stamp Duty Land Tax or a counsel's fee, where the solicitor is acting as the client's agent and the liability is properly the client's. Such payments are generally recorded as client transactions, and any VAT treatment depends on the nature of the supply by the third party. Office expenses, such as postage, photocopying, stationery, staff salaries and the firm's insurance, are costs of running the firm and are generally treated as business expenses recovered through the firm's fees. Here a court issue fee or search fee paid to a third party is a disbursement incurred as agent. Option A is wrong because postage and photocopying are ordinarily office expenses; option B is wrong because stationery is an office expense; option D is wrong because staff salaries are business overheads; and option E is wrong because the firm's insurance premium is a business expense.",
+  "whyWrong": {
+    "A": "Postage and photocopying charges are ordinarily office expenses of the firm, not disbursements paid as agent.",
+    "B": "Stationery costs are business overheads of the firm.",
+    "D": "Staff salaries are business overheads, not client disbursements.",
+    "E": "The firm's professional indemnity insurance premium is a business expense of the firm."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "SRA Accounts Rules 2019; SRA guidance on disbursements and office expenses",
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Solicitors Accounts — billing, VAT and disbursements: disbursements incurred as agent",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

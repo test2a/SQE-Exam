@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0105",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "consideration-and-estoppel"
+  ],
+  "stem": "An uncle promises to pay his nephew £500 for work the nephew had already completed a year earlier without any prior request from the uncle. Is the uncle's promise enforceable?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because the work has already been done and the uncle has received the benefit."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the promise was made in writing and signed by the uncle."
+    },
+    {
+      "key": "C",
+      "text": "No, because past consideration is not good consideration, so the nephew gave no consideration for the uncle's promise."
+    },
+    {
+      "key": "D",
+      "text": "No, because the uncle did not receive a benefit from the work."
+    },
+    {
+      "key": "E",
+      "text": "Yes, because the nephew's work was adequate consideration."
+    }
+  ],
+  "answer": "C",
+  "reasoning": "Consideration is the price for which a promise is bought, and it must be given in exchange for the promisor's promise. The general rule is that past consideration is not good consideration: if the act was performed before the promise was made and there was no prior request, the act cannot amount to consideration for the promise. In Roscorla v Thomas (1842) 3 QB 234 the promise was made after the sale had been completed, and it was unenforceable for want of consideration. An exception exists where the act was done at the promisor's request and the parties understood that it would be paid for; in those circumstances the later promise may be enforceable (Lampleigh v Brathwait). Here the nephew completed the work a year before the uncle's promise and without any prior request, so the work is past consideration and the promise is not enforceable. Option A is wrong because the benefit received by the uncle does not turn past consideration into good consideration; option B is wrong because writing does not supply consideration; option D is wrong because lack of benefit is not the reason; and option E is wrong because adequacy of the work is irrelevant where consideration is past.",
+  "whyWrong": {
+    "A": "The uncle's benefit from the completed work does not make past consideration good consideration for the later promise.",
+    "B": "Writing and signature do not cure the absence of consideration.",
+    "D": "The reason is not that the uncle received no benefit, but that the consideration was past.",
+    "E": "Adequacy of consideration is not the issue; past consideration is not good consideration."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Roscorla v Thomas (1842) 3 QB 234; Lampleigh v Brathwait (1615) Hob 105"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — consideration and estoppel: past consideration",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

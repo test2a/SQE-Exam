@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-tort-0067",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "topics": [
+    "employers-and-vicarious-liability"
+  ],
+  "stem": "When may an employer be held vicariously liable for a tort committed by an employee?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Only when the employer personally authorised the tortious act."
+    },
+    {
+      "key": "B",
+      "text": "Only when the employee was acting for the employer's financial benefit."
+    },
+    {
+      "key": "C",
+      "text": "Only when the employee is a director of the company."
+    },
+    {
+      "key": "D",
+      "text": "Whenever the employee is at work, regardless of the connection between the tort and the employment."
+    },
+    {
+      "key": "E",
+      "text": "Where the employee commits a tort in the course of employment, applying the close connection test between the tort and the employment."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "An employer may be vicariously liable for torts committed by an employee in the course of employment. The courts distinguish employees from independent contractors, and the modern approach asks whether the tort is so closely connected with the employment that it is fair and just to hold the employer liable: Lister v Hesley Hall Ltd [2001] UKHL 22. In that case a school was vicariously liable for sexual abuse committed by a warden employed at a boarding house, because the abuse was closely connected with his duties. The employer need not have authorised the tort, and the employee's act need not benefit the employer. Here the employer may be liable where the employee commits a tort in the course of employment under the close connection test. Option A is wrong because authorisation is not required; option B is wrong because benefit to the employer is not required; option C is wrong because vicarious liability does not depend on director status; and option D is wrong because a mere connection with being at work is not enough.",
+  "whyWrong": {
+    "A": "Vicarious liability does not require the employer to have authorised the tortious act.",
+    "B": "Benefit to the employer is not a requirement of vicarious liability.",
+    "C": "Vicarious liability does not depend on the employee being a director.",
+    "D": "A mere connection with being at work is insufficient; the close connection test must be satisfied."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Lister v Hesley Hall Ltd [2001] UKHL 22"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Tort — employers and vicarious liability: close connection test",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

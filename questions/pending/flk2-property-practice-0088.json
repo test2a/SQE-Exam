@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0088",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "stamp-duty-land-tax"
+  ],
+  "stem": "In the 2026/27 tax year, a first-time buyer purchases a residential freehold property in England for £350,000. What is the Stamp Duty Land Tax payable, using the first-time buyer rates in force for 2026/27?",
+  "options": [
+    {
+      "key": "A",
+      "text": "£0."
+    },
+    {
+      "key": "B",
+      "text": "£2,500."
+    },
+    {
+      "key": "C",
+      "text": "£7,500."
+    },
+    {
+      "key": "D",
+      "text": "£12,500."
+    },
+    {
+      "key": "E",
+      "text": "£17,500."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "For the 2026/27 tax year, the Stamp Duty Land Tax rates for a first-time buyer purchasing a residential property are 0 per cent on the portion up to £300,000 and 5 per cent on the portion between £300,000 and £500,000, with first-time buyer relief available for purchases up to £500,000. For a purchase price of £350,000, the tax is 0 per cent of £300,000 (£0) plus 5 per cent of the remaining £50,000 (£2,500), giving a total of £2,500. Without first-time buyer relief, the standard residential rates would produce 0 per cent on the first £125,000, 2 per cent on the next £125,000 (£2,500), and 5 per cent on the remaining £100,000 (£5,000), giving £7,500. Here first-time buyer relief applies, so the liability is £2,500. Option A is wrong because the price exceeds the £300,000 nil-rate threshold; option C is wrong because £7,500 is the standard-rate calculation, not the first-time buyer figure; option D is wrong because £12,500 does not reflect the first-time buyer rates; and option E is wrong because £17,500 does not reflect the first-time buyer rates.",
+  "whyWrong": {
+    "A": "The purchase price exceeds the £300,000 nil-rate threshold, so some SDLT is payable.",
+    "C": "£7,500 is the standard-rate calculation without first-time buyer relief, not the first-time buyer figure.",
+    "D": "£12,500 does not reflect the first-time buyer rates for 2026/27.",
+    "E": "£17,500 does not reflect the first-time buyer rates for 2026/27."
+  },
+  "authorities": [
+    {
+      "type": "guidance",
+      "cite": "HMRC, Stamp Duty Land Tax rates for first-time buyers (2026/27)",
+      "url": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice — stamp duty land tax: first-time buyer rates 2026/27",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

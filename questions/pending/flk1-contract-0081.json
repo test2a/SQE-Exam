@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-contract-0081",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "topics": [
+    "intention-and-certainty"
+  ],
+  "stem": "Two business parties sign a written agreement under which one is to supply goods to the other, but the agreement states that it is 'binding in honour only' and is not to be enforceable in any court. What is the effect of that clause?",
+  "options": [
+    {
+      "key": "A",
+      "text": "There is no legally enforceable contract because the parties did not intend to create legal relations."
+    },
+    {
+      "key": "B",
+      "text": "The agreement is enforceable because it is in writing and signed."
+    },
+    {
+      "key": "C",
+      "text": "The agreement is enforceable because there is consideration."
+    },
+    {
+      "key": "D",
+      "text": "The agreement is void only for uncertainty."
+    },
+    {
+      "key": "E",
+      "text": "The agreement is enforceable only if it is witnessed."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "For a contract to be formed the parties must intend to create legal relations. In commercial agreements there is a presumption that the parties intend legal relations, but that presumption can be rebutted by clear words showing that the agreement is not to be legally enforceable. In Rose & Frank Co v JR Crompton & Bros Ltd [1925] AC 445 an agreement stating that it was not to be enforceable at law was held to be binding in honour only and not a legally enforceable contract. Here the express clause states that the agreement is binding in honour only and not enforceable in any court, which rebuts the presumption of intention to create legal relations. Option B is wrong because writing and signature do not supply the missing intention; option C is wrong because consideration does not compensate for the absence of intention to create legal relations; option D is wrong because the problem is intention, not uncertainty; and option E is wrong because witnessing does not make the agreement enforceable.",
+  "whyWrong": {
+    "B": "Writing and signature do not supply the missing intention to create legal relations.",
+    "C": "Consideration does not compensate for the absence of an intention to create legal relations.",
+    "D": "The agreement fails for lack of intention to create legal relations, not uncertainty.",
+    "E": "Witnessing does not make the agreement legally enforceable."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "Rose & Frank Co v JR Crompton & Bros Ltd [1925] AC 445"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Contract — intention and certainty: honour clauses",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

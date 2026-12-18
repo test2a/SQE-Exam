@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0080",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "insolvency-and-restructuring"
+  ],
+  "stem": "A company owes a supplier £25,000 and has failed to pay. The supplier serves a statutory demand on the company. What is the consequence if the company fails to pay, secure or compound the debt within 21 days?",
+  "options": [
+    {
+      "key": "A",
+      "text": "The company automatically enters administration."
+    },
+    {
+      "key": "B",
+      "text": "The company is automatically dissolved by the registrar."
+    },
+    {
+      "key": "C",
+      "text": "The supplier must wait six months before taking any further step."
+    },
+    {
+      "key": "D",
+      "text": "The directors become personally liable for the debt automatically."
+    },
+    {
+      "key": "E",
+      "text": "The company is deemed unable to pay its debts, and the supplier may present a winding-up petition to the court."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Section 123(1)(a) of the Insolvency Act 1986 provides that a company is deemed unable to pay its debts if a creditor to whom the company is indebted for a sum exceeding £750 has served a statutory demand requiring the company to pay the sum, and the company has failed for 21 days after service to pay, secure or compound the sum to the creditor's reasonable satisfaction. A company deemed unable to pay its debts may be wound up by the court under section 122(1)(f) on a creditor's petition. Here the company is deemed unable to pay its debts and the supplier may present a winding-up petition. Option B is wrong because the registrar does not automatically dissolve the company; option C is wrong because there is no six-month waiting period; option D is wrong because directors do not automatically become personally liable for the company's debt; and option A is wrong because administration does not arise automatically from a statutory demand.",
+  "whyWrong": {
+    "B": "The registrar does not automatically dissolve the company on a statutory demand.",
+    "C": "There is no six-month waiting period; the supplier may present a winding-up petition after the 21-day period.",
+    "D": "Directors do not automatically become personally liable for the company's debt.",
+    "A": "Administration does not arise automatically from a statutory demand."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Insolvency Act 1986, ss 122(1)(f) and 123(1)(a)",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/45/section/123"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — insolvency and restructuring: statutory demand and winding up",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

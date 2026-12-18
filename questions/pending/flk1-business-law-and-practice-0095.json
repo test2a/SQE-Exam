@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk1-business-law-and-practice-0095",
+  "revision": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "topics": [
+    "shares-and-shareholders"
+  ],
+  "stem": "A shareholder holds 6 per cent of the total voting rights in a private limited company. She wishes to require the directors to call a general meeting. Is she entitled to do so?",
+  "options": [
+    {
+      "key": "A",
+      "text": "No, because she must hold more than 50 per cent of the voting rights."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because members holding at least 5 per cent of the total voting rights may requisition a general meeting."
+    },
+    {
+      "key": "C",
+      "text": "Yes, but only if she holds at least 25 per cent of the voting rights."
+    },
+    {
+      "key": "D",
+      "text": "No, because only the directors may requisition a general meeting."
+    },
+    {
+      "key": "E",
+      "text": "Yes, but only with the permission of the court."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 303 of the Companies Act 2006 allows members to require the directors to call a general meeting. The requisition must be made by members representing at least 5 per cent of the total voting rights of all members entitled to vote at the meeting, or by at least 100 members who have a right to vote and hold shares on which there has been paid up an average of at least £100 per member. The requisition must state the objects of the meeting and be signed by the requisitionists. On receiving a valid requisition, the directors must call a general meeting within 21 days, and the meeting must be held within 28 days after the date of the notice. If the directors fail to call the meeting, the requisitionists may themselves call it. Here the shareholder holds 6 per cent, which exceeds the 5 per cent threshold, so she is entitled to requisition a meeting. Option A is wrong because a simple majority is not required; option C is wrong because the threshold is 5 per cent, not 25 per cent; option D is wrong because members may requisition a meeting; and option E is wrong because court permission is not required.",
+  "whyWrong": {
+    "A": "A shareholder does not need to hold more than 50 per cent; the threshold is 5 per cent of the total voting rights.",
+    "C": "The threshold for requisitioning a general meeting is 5 per cent, not 25 per cent.",
+    "D": "Members may requisition a general meeting under section 303; the directors do not have the exclusive right.",
+    "E": "Court permission is not required to requisition a general meeting under section 303."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Companies Act 2006, ss 303-305",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/303"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK1 Business Law and Practice — shares and shareholders: members' requisition of a general meeting",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

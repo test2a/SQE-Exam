@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-criminal-law-and-practice-0082",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "topics": [
+    "actus-reus-and-mens-rea"
+  ],
+  "stem": "A defendant intends to kill one person but, by mistake, kills a different person. Which doctrine applies to the defendant's liability for murder?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Transferred malice, so that the intention to kill one person is transferred to the victim who was actually killed."
+    },
+    {
+      "key": "B",
+      "text": "Diminished responsibility, which reduces the offence to manslaughter."
+    },
+    {
+      "key": "C",
+      "text": "Automatism, which provides a complete defence."
+    },
+    {
+      "key": "D",
+      "text": "No liability, because the defendant did not intend to kill the person who died."
+    },
+    {
+      "key": "E",
+      "text": "Self-defence, which provides a complete defence."
+    }
+  ],
+  "answer": "A",
+  "reasoning": "The doctrine of transferred malice provides that where a defendant intends to commit a crime against one person but inadvertently causes the prohibited harm to another, the mens rea is transferred to the actual victim. In R v Latimer (1886) 17 QBD 359 the defendant struck at one person but wounded another, and the court held that the intent transferred. The doctrine is subject to limits: the actus reus and mens rea must be of the same offence, and transferred malice cannot be combined to create an offence where the defendant lacked the mens rea for the offence actually committed. Here the defendant intended to kill, and that intention transfers to the person actually killed, supporting liability for murder. Option B is wrong because diminished responsibility requires a recognised medical condition and is not suggested here; option C is wrong because automatism concerns involuntary acts; option D is wrong because transferred malice supplies the mens rea; and option E is wrong because self-defence is not engaged on these facts.",
+  "whyWrong": {
+    "B": "Diminished responsibility requires a recognised medical condition and is not suggested by the facts.",
+    "C": "Automatism concerns involuntary conduct, not a mistake as to the victim's identity.",
+    "D": "Transferred malice supplies the mens rea in respect of the person actually killed.",
+    "E": "Self-defence is not engaged where the defendant mistakenly kills an innocent person."
+  },
+  "authorities": [
+    {
+      "type": "case",
+      "cite": "R v Latimer (1886) 17 QBD 359"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Criminal Law and Practice — actus reus and mens rea: transferred malice",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}

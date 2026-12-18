@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-property-practice-0103",
+  "revision": 1,
+  "flk": "FLK2",
+  "subject": "property-practice",
+  "topics": [
+    "stamp-duty-land-tax"
+  ],
+  "stem": "A father transfers his house to his daughter as a gift. No money changes hands and the daughter does not take on any mortgage or other liability. Is Stamp Duty Land Tax payable on the transfer?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Yes, because SDLT is charged on every transfer of residential property."
+    },
+    {
+      "key": "B",
+      "text": "Yes, because the market value of the house is used as the chargeable consideration for every gift."
+    },
+    {
+      "key": "C",
+      "text": "No, because gifts between family members are exempt from SDLT in all circumstances."
+    },
+    {
+      "key": "D",
+      "text": "Yes, because the daughter acquires a beneficial interest in the house."
+    },
+    {
+      "key": "E",
+      "text": "No, because SDLT is charged on chargeable consideration, and a gift with no consideration and no assumption of debt gives rise to no chargeable consideration."
+    }
+  ],
+  "answer": "E",
+  "reasoning": "Stamp Duty Land Tax is charged on land transactions under Part 4 of the Finance Act 2003. The amount of tax depends on the chargeable consideration given for the acquisition. Where a property is transferred by way of gift and the transferee gives no consideration and does not assume any debt, the chargeable consideration is nil, so no SDLT arises. However, if the transferee takes subject to a mortgage or other debt, the assumption of that debt may count as chargeable consideration and SDLT may be payable on that amount. Special rules can substitute market value in limited circumstances, such as certain transfers involving companies. A gift between individuals is not automatically exempt, but it produces no SDLT where there is no chargeable consideration. Here the daughter pays nothing and assumes no liability, so no SDLT is payable. Option A is wrong because SDLT is not charged on every transfer; option B is wrong because market value is not generally substituted for consideration on a gift between individuals; option C is wrong because a gift is not exempt as such, rather no consideration arises; and option D is wrong because acquiring a beneficial interest does not itself create a charge.",
+  "whyWrong": {
+    "A": "SDLT is not charged on every transfer of residential property; it depends on chargeable consideration and the applicable rules.",
+    "B": "Market value is not generally substituted for the consideration on a gift between individuals, although special rules can apply in limited cases.",
+    "C": "A gift between family members is not automatically exempt; rather, no SDLT arises here because the chargeable consideration is nil.",
+    "D": "Acquisition of a beneficial interest does not itself create an SDLT charge where there is no chargeable consideration."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Finance Act 2003, ss 42, 43 and 49",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/14/section/43"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Property Practice — stamp duty land tax: gifts and chargeable consideration",
+  "difficulty": "standard",
+  "status": "pending",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z"
+}
