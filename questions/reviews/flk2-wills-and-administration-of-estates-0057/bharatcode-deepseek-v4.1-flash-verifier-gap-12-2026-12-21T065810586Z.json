@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0057",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Inheritance Tax Act 1984 s 142 on legislation.gov.uk. Section 142(1) applies where within two years after death a disposition of the estate is varied by an instrument in writing made by the persons or any of the persons who benefit or would benefit under the dispositions; the Act then applies as if the variation had been effected by the deceased. Section 142(2) provides that subsection (1) does not apply unless the instrument contains a statement, made by all the relevant persons, that they intend subsection (1) to apply; s 142(2A) defines relevant persons as the makers of the instrument and, where additional tax is payable, the personal representatives. The deed here was made ten months after death (within two years), in writing, and signed by the son (who benefits under the will) and the daughter, but it contains no s 142(2) statement. It is therefore effective at general law to redirect GBP 200,000, but s 142(1) does not apply for IHT; the son's direction is a disposition reducing his estate by GBP 200,000 in favour of his sister, an individual, so he makes a transfer of value/potentially exempt transfer of GBP 200,000. E is correct. A is wrong because the limit is two years from death, not six months from probate. B is wrong because it ignores the mandatory s 142(2) statement. C is wrong because s 142(1) permits the beneficiaries who benefit or would benefit to make the variation; PRs are relevant persons for the statement only where additional tax is payable. D is wrong because no consideration is required, and s 142(3) only disapplies s 142(1) where the variation is made for consideration in money or money's worth. Law current; within FLK2 post-death variations; E is the single best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/142"
+  ],
+  "checkedAt": "2026-12-21T06:58:10.586Z"
+}

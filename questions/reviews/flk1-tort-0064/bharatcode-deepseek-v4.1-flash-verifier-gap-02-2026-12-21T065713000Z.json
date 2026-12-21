@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0064",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Verified Livingstone v Rawyards Coal Co (1880) 5 App Cas 25 ([1880] UKHL 3): BAILII's direct page was behind a bot check, but the BAILII judgment text was reproduced in search results and the report citation was confirmed independently (BAILII lists (1880) 5 App Cas 25 and 5 App Cas 253); Lord Blackburn stated the general rule that damages should as nearly as possible put the injured party in the same position as if he had not sustained the wrong. B correctly states the compensatory principle (restitutio in integrum) for tort. A is wrong: putting the claimant in the position had the contract been performed is the contractual measure (Robinson v Harman). C is wrong: damages are not limited by the defendant's ability to pay. D is wrong: damages in tort are generally compensatory, not punitive (exemplary damages are exceptional). E is wrong: damages are not limited to out-of-pocket expenses; they compensate the full loss. Reasoning is sound; law current at 2026-12-14; tort-remedies is in the FLK1 taxonomy and SQE1 specification; B is the single best answer.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1880/3.html"
+  ],
+  "checkedAt": "2026-12-21T06:57:13.000Z"
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-wills-and-administration-of-estates-0015",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "wills-and-administration-of-estates",
   "topics": [
@@ -11,11 +11,11 @@
   "options": [
     {
       "key": "A",
-      "text": "GBP 140,000"
+      "text": "GBP 90,000"
     },
     {
       "key": "B",
-      "text": "GBP 400,000"
+      "text": "GBP 360,000"
     },
     {
       "key": "C",
@@ -31,12 +31,12 @@
     }
   ],
   "answer": "E",
-  "reasoning": "For 2026/27 the inheritance tax nil rate band is GBP 325,000 and the residence nil rate band is GBP 175,000 (both frozen by Finance Act 2021 at current levels until at least 5 April 2031). Where a spouse dies not using their nil rate band, the survivor's available band is increased by the unused percentage under Inheritance Tax Act 1984, s 8A. Here the husband used none of his bands, so the widow may claim 100 per cent of his nil rate band (an extra GBP 325,000) and 100 per cent of his residence nil rate band (an extra GBP 175,000). Her total threshold is GBP 325,000 + GBP 325,000 + GBP 175,000 + GBP 175,000 = GBP 1,000,000. Because the estate of GBP 900,000 is below that threshold, no tax is payable. Option B ignores both transferable bands; options A, C and D wrongly assume some tax applies and misallocate which band is transferable.",
+  "reasoning": "For 2026/27 the inheritance tax nil rate band is GBP 325,000 and the residence nil rate band is GBP 175,000 (both frozen at current levels for 2026/27 by successive Finance Acts). Where a spouse dies not using their nil rate band, the survivor's available band is increased by the unused percentage under Inheritance Tax Act 1984, s 8A. Here the husband used none of his bands, so the widow may claim 100 per cent of his nil rate band (an extra GBP 325,000) and 100 per cent of his residence nil rate band (an extra GBP 175,000). Her total threshold is GBP 325,000 + GBP 325,000 + GBP 175,000 + GBP 175,000 = GBP 1,000,000. Because the estate of GBP 900,000 is below that threshold, no tax is payable. Option A applies only the residence nil rate bands and ignores the nil rate band; option B ignores all the bands; option C deducts both residence nil rate bands but no nil rate band; and option D applies one nil rate band and one residence nil rate band, ignoring both transferable bands.",
   "whyWrong": {
-    "A": "GBP 140,000 wrongly assumes only the residence nil rate band is transferable and ignores the transferable nil rate band.",
-    "B": "GBP 400,000 ignores both transferable bands and the residence nil rate band entirely.",
-    "C": "GBP 220,000 ignores the transferable residence nil rate band and miscalculates the nil band.",
-    "D": "GBP 160,000 ignores the transferable nil rate band and the full residence nil rate band."
+    "A": "GBP 90,000 wrongly assumes only the residence nil rate bands are available and ignores the nil rate band: GBP 900,000 - GBP 175,000 - GBP 175,000 - GBP 325,000 = GBP 225,000, and 40 per cent is GBP 90,000.",
+    "B": "GBP 360,000 ignores all the nil rate bands and residence nil rate bands: 40 per cent of GBP 900,000 is GBP 360,000.",
+    "C": "GBP 220,000 deducts both residence nil rate bands but no nil rate band: GBP 900,000 - GBP 175,000 - GBP 175,000 = GBP 550,000, and 40 per cent is GBP 220,000.",
+    "D": "GBP 160,000 applies one nil rate band and one residence nil rate band only, ignoring the transferable bands: GBP 900,000 - GBP 325,000 - GBP 175,000 = GBP 400,000, and 40 per cent is GBP 160,000."
   },
   "authorities": [
     {

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0012",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided A before reading the key: pain and suffering is non-pecuniary loss compensated as general damages. Verified Lim Poh Choo v Camden and Islington Area Health Authority [1980] AC 174 ([1979] UKHL 1): BAILII's direct page was behind a bot check, but the BAILII judgment text was reproduced in search results and the holding was confirmed in two independent reports (LawTeacher and zoomLaw); the House treated the award for pain, suffering and loss of amenity as a non-pecuniary/conventional head and upheld the GBP 20,000 award. A is correct: general damages compensate non-pecuniary loss such as pain, suffering and loss of amenity. B is wrong: special damages are specifically calculable pecuniary losses; the GBP 800 treatment and GBP 6,000 lost earnings (800 + 6,000 = 6,800) are pecuniary special damages, not the head for pain and suffering. C is wrong: aggravated damages are compensatory, not punitive, and are not automatically awarded in negligence. D is wrong: exemplary damages are punitive and confined to narrow categories such as oppressive state action; no reckless conduct is alleged. E is wrong: restitutionary damages measure the defendant's gain, not the claimant's non-pecuniary loss. Reasoning states the compensatory principle and the special/general distinction correctly; law current at 2026-12-14; tort-remedies is in the FLK1 taxonomy and SQE1 specification; A is the single best answer.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1979/1.html"
+  ],
+  "checkedAt": "2026-12-21T06:57:13.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0067",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided B before reading the marked answer. An appeal against a Crown Court conviction lies to the Court of Appeal (Criminal Division) under the Criminal Appeal Act 1968 s 1 (with leave, or a trial judge's certificate under s 1(2)). I opened s 18 on legislation.gov.uk: s 18(2) requires notice of appeal or of application for leave within 28 days from the date of conviction, and s 18(3) permits the Court of Appeal to extend time. B matches both the court and the 28-day period. A is wrong because the Supreme Court is not the first appellate court from a Crown Court conviction and 14 days is not the period; C is wrong because the High Court has no such appellate jurisdiction; D is wrong because the Civil Division does not hear criminal conviction appeals; E is wrong because the Crown Court cannot hear an appeal from its own conviction. Reasoning is accurate and applies the statute to the facts. Law current at 2026-12-14. In scope: FLK2 appeals and youth justice.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1968/19/section/18"
+  ],
+  "checkedAt": "2026-12-21T06:53:45.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0068",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "fail",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided B before reading the marked answer. I opened PACE 1984 ss 41, 42, 43 and 44 on legislation.gov.uk: s 41(1) fixes 24 hours without charge; s 42(1) lets a superintendent authorise continued detention to 36 hours, and s 42(4)(a) requires that authorisation no later than 24 hours after the relevant time. So B is right. A (12h), D (48h) and E (96h) are not the basic period; C (36h) is the extended period after a s 42 authorisation, not the period before it. DEFECT in reasoning: the reasoning says 96 hours 'is a figure associated with terrorism detention under Schedule 8 to PACE'. PACE 1984 has no Schedule 8 (legislation.gov.uk returns 404 for it), and 96 hours is the ordinary PACE maximum total period where a warrant of further detention is extended under s 44(3)(b). This is a wrong and misleading statement of law even though the answer is right, so reasoningSound fails. Minimal fix: replace that sentence with '96 hours is the maximum total period to which detention without charge can be extended under section 44(3)(b), not the basic period'. SECOND DEFECT: the topic tag 'bail-charging-and-disclosure' does not match the question; detention without charge under PACE is 'police-investigation-and-pace' (as with Q0078 and Q0094 in this bank), and the specRef itself says 'police investigation: detention without charge'. Minimal fix: retag to police-investigation-and-pace. The content itself is within SQE1 FLK2.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/41",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/42",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/43",
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/44"
+  ],
+  "checkedAt": "2026-12-21T06:53:45.000Z"
+}

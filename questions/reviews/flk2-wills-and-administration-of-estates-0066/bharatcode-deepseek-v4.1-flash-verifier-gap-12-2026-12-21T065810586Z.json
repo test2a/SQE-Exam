@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0066",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Inheritance Tax Act 1984 s 142 on legislation.gov.uk: a variation of the dispositions of a deceased person's estate made within two years after death by an instrument in writing made by the persons or any of the persons who benefit or would benefit is treated for IHT as if effected by the deceased (subject to the s 142(2) statement and s 142(3) consideration rules). E is correct. Checked the distractors: A is wrong because s 1(1A) of the Inheritance (Provision for Family and Dependants) Act 1975 defines the cohabitant category (same household as if married/civil partners for the two years before death) for family provision claims, not deeds of variation; B is wrong because AEA 1925 s 46 governs succession on intestacy; C is wrong because AEA 1925 s 44 permits a personal representative to postpone distribution until one year after death; D is wrong because IHTA 1984 s 7 sets the rates of tax. Each distractor is wrong for a distinct reason. Law current at 2026-12-14; within FLK2 post-death variations; E is the single best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/142",
+    "https://www.legislation.gov.uk/ukpga/1925/23/section/44",
+    "https://www.legislation.gov.uk/ukpga/1925/23/section/46",
+    "https://www.legislation.gov.uk/ukpga/1975/63/section/1"
+  ],
+  "checkedAt": "2026-12-21T06:58:10.586Z"
+}

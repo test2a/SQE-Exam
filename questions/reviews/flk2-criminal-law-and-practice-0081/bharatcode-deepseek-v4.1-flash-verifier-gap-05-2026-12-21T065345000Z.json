@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0081",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided D before reading the marked answer. Coroners and Justice Act 2009 s 54 (opened on legislation.gov.uk) requires an actual loss of self-control, a qualifying trigger under s 55, and that a person of D's sex and age with a normal degree of tolerance and self-restraint and in D's circumstances might have reacted similarly; s 54(2) removes any suddenness requirement, but s 54(4) excludes the defence where D acted in a considered desire for revenge. The two-day delay, knife purchase, statement of intent to 'make him pay' and visit to the office establish a considered desire for revenge, so the defence is unavailable. A is wrong because even if the admission were a qualifying trigger under s 55(4), s 54(4) excludes the defence; B is wrong because s 54(2) does not dispense with actual loss of control at the time or displace s 54(4); C is wrong because the s 54(5) burden rule only applies once sufficient evidence raises the issue (s 54(6)), which is absent; E is wrong because s 54(1)(c) uses a normal degree of tolerance and self-restraint, not D's own standard. Reasoning accurate. Law current at 2026-12-14. In scope: FLK2 voluntary manslaughter.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2009/25/section/54",
+    "https://www.legislation.gov.uk/ukpga/2009/25/section/55"
+  ],
+  "checkedAt": "2026-12-21T06:53:45.000Z"
+}

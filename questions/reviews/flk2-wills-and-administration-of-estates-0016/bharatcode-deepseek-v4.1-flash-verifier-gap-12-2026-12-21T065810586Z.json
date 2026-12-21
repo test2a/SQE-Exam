@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0016",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "On the intended assumption that the political-party gift is exempt, the arithmetic checks out: IHTA 1984 s 23 exempts the GBP 40,000 charity gift and s 24 exempts a qualifying political-party gift of GBP 10,000, leaving a chargeable transfer of GBP 650,000 - GBP 40,000 - GBP 10,000 = GBP 600,000. Less nil rate band GBP 325,000 leaves GBP 275,000. Under Sch 1A para 5 the baseline amount is Step 1 GBP 600,000 less available NRB GBP 325,000 = GBP 275,000, plus Step 3 charity property GBP 40,000 = GBP 315,000. Ten per cent is GBP 31,500; the GBP 40,000 donation exceeds it, so the 36% lower rate applies: GBP 275,000 x 36% = GBP 99,000 (B). C GBP 130,000 = 40% x (GBP 650,000 - GBP 325,000), ignoring both exemptions; D GBP 260,000 = 40% x GBP 650,000; E nil is wrong. Defect: s 24(1) exempts property that becomes the property of 'a political party qualifying for exemption under this section', and s 24(2) requires two MPs elected at the last general election, or one MP plus at least 150,000 votes. The stem says only 'a political party' and never states that it qualifies; the reasoning silently adds 'qualifying'. If the party does not qualify, the GBP 10,000 is chargeable: chargeable transfer GBP 610,000; baseline GBP 610,000 - GBP 325,000 + GBP 40,000 = GBP 325,000; 10% = GBP 32,500 (the GBP 40,000 donation still exceeds this, so 36% applies); tax GBP 285,000 x 36% = GBP 102,600, which is not among the options. Thus on the facts as stated B is not established and no option is correct. Minimal fix: change the stem to 'GBP 10,000 to a qualifying political party' (or state that the party meets s 24(2)). Also add Sch 1A to the authorities since the 36% rate is relied on, and note whyWrong A (GBP 104,000) gives no derivation.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/23",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/24",
+    "https://www.legislation.gov.uk/ukpga/1984/51/schedule/1A"
+  ],
+  "checkedAt": "2026-12-21T06:58:10.586Z"
+}

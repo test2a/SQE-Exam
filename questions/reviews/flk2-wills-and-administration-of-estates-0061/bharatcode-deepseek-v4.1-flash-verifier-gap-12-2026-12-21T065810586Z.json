@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0061",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "fail"
+  },
+  "notes": "Verified the current legislation on legislation.gov.uk: IHTA 1984 s 104(1) and s 116(1) give 50% relief, while s 104(1A) and s 116(1A) give 100% relief up to the '100% relief allowance'; s 124D(2)(a) sets that allowance at GBP 2.5 million, reduced by amounts treated as reduced under s 104(1A)/116(1A) on chargeable transfers in the preceding seven years. On the intended assumption that both assets qualify for 100% relief, farm GBP 2,000,000 + unquoted trading-company shares GBP 500,000 = GBP 2,500,000, exactly the allowance, so the value is fully relieved and tax is nil (D). A GBP 800,000 = 40% of GBP 2,000,000; B GBP 400,000 = 40% of GBP 1,000,000; C GBP 200,000 = 40% of GBP 500,000; E GBP 600,000 = 40% of GBP 1,500,000. Defect: business property relief requires the shares to be 'relevant business property'. While unquoted shares in a trading company fall within s 105(1)(bb), s 106(1) requires the transferor to have owned the property throughout the two years immediately preceding the transfer (subject to limited replacement exceptions). The stem states the farm was farmed and owned for 30 years but says nothing about how long the shares were owned. If the shares were owned for less than two years, BPR is unavailable: the farm's GBP 2,000,000 is covered by the GBP 2.5m allowance at 100% under s 116(1A), and the shares' GBP 500,000 is chargeable at 40% = GBP 200,000, which is option C. C is therefore defensible on the facts as stated and D is not established as the single best answer. Minimal fix: add to the stem that he had owned the shares for at least two years (for example, 'which he had owned for 10 years'). Also the reasoning's statement that the allowance is reduced by 'the value of other property that qualified for 100 per cent relief in the preceding seven years' is loose: s 124D(2)(b) reduces it by the amount actually treated as reduced under s 104(1A)/116(1A) in the allowance period.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/104",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/105",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/116",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/124D"
+  ],
+  "checkedAt": "2026-12-21T06:58:10.586Z"
+}

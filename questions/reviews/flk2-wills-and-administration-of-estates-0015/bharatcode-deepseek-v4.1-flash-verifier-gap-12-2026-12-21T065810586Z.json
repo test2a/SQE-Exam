@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0015",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Recomputed the tax. IHTA 1984 Sch 1 sets the nil rate band at GBP 325,000; s 8D(5)(a)(iv) sets the residential enhancement at GBP 175,000 for 2020-21 and subsequent years, and the gov.uk thresholds table confirms GBP 325,000 and GBP 175,000 for 2026/27. The husband died in 2015 using none of his bands: under s 8A the survivor's nil rate band is increased by 100% (GBP 325,000), and under s 8G(4) a pre-6 April 2017 death carries forward 100% of the residential enhancement (GBP 175,000). Total available bands = GBP 325,000 + GBP 325,000 + GBP 175,000 + GBP 175,000 = GBP 1,000,000. The estate is GBP 900,000, below GBP 1,000,000 (and below the GBP 2m taper threshold), so tax is nil and E is correct. However, the whyWrong explanations do not arithmetically match the option figures: (i) A GBP 140,000 is 40% of GBP 350,000 and does not result from 'only the residence nil rate band is transferable'; that assumption gives GBP 900,000 - GBP 325,000 - GBP 175,000 - GBP 175,000 = GBP 225,000 x 40% = GBP 90,000. (ii) B GBP 400,000 is 40% of GBP 1,000,000, not of the GBP 900,000 estate; 'ignores both transferable bands and the residence nil rate band entirely' would give GBP 900,000 x 40% = GBP 360,000 (or GBP 900,000 - GBP 325,000 = GBP 575,000 x 40% = GBP 230,000). (iii) C GBP 220,000 is 40% of GBP 550,000, i.e. GBP 900,000 - GBP 350,000 (both RNRBs deducted, no NRB), which is not what the whyWrong says. (iv) D GBP 160,000 is 40% of GBP 400,000, i.e. GBP 900,000 - GBP 325,000 - GBP 175,000 (ignores both transferable bands), not 'ignores the full residence nil rate band'. Minimal fix: rewrite the four whyWrong entries so each stated error actually produces the stated figure, or adjust the option figures to match the explanations (for example GBP 90,000, GBP 360,000, GBP 220,000, GBP 160,000). Also the attribution of the freeze to Finance Act 2021 'until at least 5 April 2031' is loose (later Finance Acts extended the freeze), although the 2026/27 rates themselves are correct.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/8A",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/8G",
+    "https://www.legislation.gov.uk/ukpga/1984/51/schedule/1",
+    "https://www.gov.uk/government/publications/rates-and-allowances-inheritance-tax-thresholds-and-interest-rates/inheritance-tax-thresholds-and-interest-rates"
+  ],
+  "checkedAt": "2026-12-21T06:58:10.586Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0053",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key. Opened Stannard (t/a Wyvern Tyres) v Gore [2012] EWCA Civ 1248 on caselaw.nationalarchives.gov.uk: at [48] Ward LJ states that it is the 'thing' brought onto the land which must escape, not the fire started or increased by the thing; at [22] he restates the Transco requirements, including escape of the thing and extraordinary/unusual use. Here the pallets and drums remained on the nursery's land; only the fire crossed the boundary, so the rule is not satisfied and the claim fails. A is wrong: non-natural use and dangerousness are not enough without escape of the accumulated thing. B is wrong: Stannard expressly rejects treating the fire as the escape of the material that fed it. D is wrong: Rylands v Fletcher is strict liability; negligence is not required (though negligence may be a separate claim). E is wrong: an electrical fault is not an act of God (which requires an event so exceptional that no human foresight could reasonably anticipate it). Reasoning is sound; law current at 2026-12-14; rylands-v-fletcher is in the FLK1 taxonomy and SQE1 specification; C is the single best answer.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2012/1248"
+  ],
+  "checkedAt": "2026-12-21T06:57:13.000Z"
+}

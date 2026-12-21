@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "flk2-criminal-law-and-practice-0068",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "criminal-law-and-practice",
   "topics": [
-    "bail-charging-and-disclosure"
+    "police-investigation-and-pace"
   ],
   "stem": "A suspect is arrested and detained without charge. For how long may the police detain the suspect without charge before a superintendent may authorise an extension?",
   "options": [
@@ -31,17 +31,17 @@
     }
   ],
   "answer": "B",
-  "reasoning": "Section 41 of the Police and Criminal Evidence Act 1984 provides that a person may not be kept in police detention for more than 24 hours without being charged. A superintendent may authorise an extension of up to 36 hours under section 42, and a magistrates' court may issue a warrant of further detention under section 43, but the period authorised may not exceed 36 hours (section 43(12)). Here the question asks for the period before a superintendent may authorise an extension, which is 24 hours. Option A is wrong because 12 hours is not the statutory period; option C is wrong because 36 hours is the period after a superintendent's extension; option D is wrong because 48 hours is not the basic period; and option E is wrong because 96 hours is not the basic period; it is a figure associated with terrorism detention under Schedule 8 to PACE, not the section 43 limit.",
+  "reasoning": "Section 41 of the Police and Criminal Evidence Act 1984 provides that a person may not be kept in police detention for more than 24 hours without being charged. A superintendent may authorise an extension of up to 36 hours under section 42, and a magistrates' court may issue a warrant of further detention under section 43, but the period authorised may not exceed 36 hours (section 43(12)). Here the question asks for the period before a superintendent may authorise an extension, which is 24 hours. Option A is wrong because 12 hours is not the statutory period; option C is wrong because 36 hours is the period after a superintendent's extension; option D is wrong because 48 hours is not the basic period; and option E is wrong because 96 hours is not the basic period; it is the maximum total period to which detention without charge can be extended under section 44(3)(b), not the period before a superintendent's extension.",
   "whyWrong": {
     "A": "12 hours is not the basic period for detention without charge.",
     "C": "36 hours is the period that may be authorised by a superintendent, not the period before that extension.",
     "D": "48 hours is not the basic period for detention without charge.",
-    "E": "96 hours is not the basic period for detention without charge; under section 43(12) a warrant of further detention may not exceed 36 hours."
+    "E": "96 hours is not the basic period for detention without charge; it is the maximum total period to which detention may be extended under section 44(3)(b), subject to the limits on warrants under section 43."
   },
   "authorities": [
     {
       "type": "statute",
-      "cite": "Police and Criminal Evidence Act 1984, s 41",
+      "cite": "Police and Criminal Evidence Act 1984, ss 41-44",
       "url": "https://www.legislation.gov.uk/ukpga/1984/60/section/41"
     }
   ],

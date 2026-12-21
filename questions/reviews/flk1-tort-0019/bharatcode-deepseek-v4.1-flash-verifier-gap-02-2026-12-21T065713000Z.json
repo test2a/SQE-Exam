@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0019",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided C before reading the key. Opened Star Energy Weald Basin Ltd v Bocardo SA [2010] UKSC 35 on caselaw.nationalarchives.gov.uk: at [6] Lord Hope states that a trespass occurs when there is an unjustified intrusion by one party upon land which is in the possession of another. Trespass to land is actionable per se, so the absence of physical damage does not defeat the claim; the neighbour's intentional, direct entry after repeated warnings satisfies the elements. A is wrong: damage need not be proved. B is wrong: no easement of necessity is pleaded or established on the facts (no grant or landlocked title is identified); an easement of necessity requires access to be impossible otherwise. C is correct. D is wrong: an injunction is a remedy, not a precondition to the cause of action. E is wrong: trespass is primarily a civil tort (criminal liability arises only in specific aggravated circumstances). Reasoning is sound; the aside that the neighbour's property is 'not landlocked by the field' goes beyond the stem, but the point that no easement of necessity is established is correct. Law current at 2026-12-14; trespass is in the FLK1 taxonomy and SQE1 specification; C is the single best answer.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2010/35"
+  ],
+  "checkedAt": "2026-12-21T06:57:13.000Z"
+}

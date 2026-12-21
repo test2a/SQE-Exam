@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0057",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Opened Montgomery v Lanarkshire Health Board [2015] UKSC 11 (caselaw.nationalarchives.gov.uk) and confirmed at para 87 that the Montgomery materiality test governs the duty to warn, while Bolam/Bolitho remain the test for diagnosis and treatment. Bolitho is [1997] UKHL 46, [1998] AC 232, and holds at 241-243 that a court may reject a responsible body's opinion if it cannot withstand logical analysis; Bolam is [1957] 1 WLR 582. The stem concerns breach in treating a patient, not failure to warn, so B accurately states the Bolam standard with the Bolitho qualification. A is wrong: the standard is the ordinary skilled doctor, not the highest in the profession. C is wrong: not a layperson. D is wrong: consent does not determine the standard of care. E is wrong: negligence does not require intention to harm. Reasoning is accurate; law current at 2026-12-14; negligence-breach-and-causation is in the FLK1 taxonomy and SQE1 specification; B is the single best answer.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2015/11",
+    "https://www.bailii.org/uk/cases/UKHL/1997/46.html",
+    "https://professionalnegligenceclaimsolicitors.co.uk/wp-content/uploads/Bolam-v-Friern-Hospital-Management-Committee-1957.pdf"
+  ],
+  "checkedAt": "2026-12-21T06:57:13.000Z"
+}

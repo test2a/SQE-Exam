@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0077",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided B before reading the marked answer. Accessories and Abettors Act 1861 s 8 (opened on legislation.gov.uk) makes a person who aids, abets, counsels or procures the commission of any indictable offence liable to be tried, indicted and punished as a principal offender. Accessory liability requires intentional assistance or encouragement with knowledge of the essential matters and depends on the principal offence being committed (Jogee [2016] UKSC 8). Lending the car knowing the friend intends to use it in a robbery can be aiding, provided the robbery is committed, so B is correct. A is wrong: the defendant is a secondary party, not a principal; s 8 deems him punishable as a principal only if the offence is committed, and A also omits that condition. C ignores accessorial liability; D confuses accessory liability with the separate offence of conspiracy; E is wrong because physical presence is not required. Reasoning accurately states the s 8 rule and knowledge requirement and applies it to the facts. Law current at 2026-12-14. In scope: FLK2 parties to offences.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Vict/24-25/94/section/8"
+  ],
+  "checkedAt": "2026-12-21T06:53:45.000Z"
+}

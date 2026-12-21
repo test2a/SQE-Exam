@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0054",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Trustee Act 1925 s 27 on legislation.gov.uk. Section 27(1) allows personal representatives, before conveying or distributing property, to give notice by advertisement in the Gazette and in a newspaper circulating in the district in which the land is situated, requiring claims to be sent within a period of not less than two months. Section 27(2) provides that after the period expires the personal representatives may distribute having regard only to claims of which they then had notice, and are not liable to a person of whose claim they had no notice at the time of distribution (without prejudice to following the property into the hands of a non-purchaser recipient). The facts satisfy each requirement: the executor advertised in both the London Gazette and a local newspaper circulating where the house is situated, required claims within two months, waited a further month (over two months), and had no notice of the builder's invoice or any dispute when she distributed. B is correct. A is wrong because s 27 provides the defence and distribution after proper advertisement without notice is not a devastavit. C is wrong because s 27 requires both Gazette and local newspaper advertisement; she did both. D is wrong because knowing a builder had done work is not notice of an unpaid claim. E is wrong because s 27 expressly applies to personal representatives and no beneficiary indemnity is required; s 27(3) applies notwithstanding any contrary will provision. Law current; within FLK2 estate accounts and distribution; B is the single best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1925/19/section/27"
+  ],
+  "checkedAt": "2026-12-21T06:58:10.586Z"
+}

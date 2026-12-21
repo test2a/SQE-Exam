@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0014",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Administration of Estates Act 1925 s 25 on legislation.gov.uk: the personal representative must collect in and administer the estate according to law and, when required by the court, exhibit an inventory and render an account. Checked SRA Code of Conduct for Solicitors para 4.2 on the SRA site: 'You safeguard money and assets entrusted to you by clients and others.' No statute requires formal estate accounts in every estate, so C is wrong. A is wrong because a receipt clause in the will does not automatically discharge an executor from loss caused by misadministration. D is wrong because approval by one beneficiary does not bind the other beneficiaries or bar their claims. E is wrong because the executor is not personally liable for the whole estate merely because no deed of release has been signed. B correctly states the standard probate position: the executor should prepare estate accounts and have them approved by the beneficiaries, which gives evidential protection against later claims of misadministration but does not validate an inaccurate account or protect against fraud or undisclosed breach. The question is within FLK2 wills and administration of estates (estate accounts and distribution) and B is the single best answer. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1925/23/section/25",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-21T06:58:10.586Z"
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk1-tort-0015",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK1",
   "subject": "tort",
   "topics": [
@@ -15,7 +15,7 @@
     },
     {
       "key": "B",
-      "text": "The surgeon breached her duty because, on these facts, failing to warn of a risk a substantial responsible body would disclose falls within the surgeon's duty to inform."
+      "text": "The surgeon breached her duty because the risk was material and a reasonable person in the patient's position would be likely to attach significance to it, so the duty to warn required disclosure."
     },
     {
       "key": "C",
@@ -31,23 +31,27 @@
     }
   ],
   "answer": "B",
-  "reasoning": "A professional is not negligent if she acts in accordance with a practice accepted as proper by a responsible body of her profession: Bolam v Friern Hospital Management Committee [1957] 1 WLR 582. Bolitho v City and Hackney Health Authority [1998] AC 232 adds that the practice must be capable of withstanding logical analysis. On the question of warning of material risks, the more recent direction in Montgomery v Lanarkshire Health Board [2015] UKSC 11 requires disclosure of risks a reasonable person in the patient's position would consider significant; where a substantial responsible body would have warned, non-disclosure is not defensible as a responsible body of practice. The surgeon followed a practice that excluded, from her duty, the very warning a substantial responsible body would have given, so it cannot be defended as responsible practice. Option B correctly identifies that the surgeon's duty included warning; the duty to warn of material risks is assessed on the Montgomery test rather than on the Bolam standard alone. Options A, C, D and E are wrong: A inflates the standard to the most expert; C substitutes subjective expectation; D lowers it to a trainee; and E wrongly makes outcome determinative.",
+  "reasoning": "A professional is generally judged by the standard of a responsible body of professional opinion: Bolam v Friern Hospital Management Committee [1957] 1 WLR 582, with the qualification in Bolitho v City and Hackney Health Authority [1998] AC 232 that a practice must be capable of withstanding logical analysis. However, the Bolam/Bolitho standard does not apply to a doctor's duty to warn a patient of material risks. In Montgomery v Lanarkshire Health Board [2015] UKSC 11 the Supreme Court held that a doctor must take reasonable care to ensure that the patient is aware of any material risks involved in the treatment, and of any reasonable alternative or variant treatments. A risk is material if a reasonable person in the patient's position would be likely to attach significance to it, or if the doctor is or should reasonably be aware that the particular patient would be likely to attach significance to it. Here the complication was a recognised, if uncommon, risk, and the surgeon did not warn the man, who says he would have refused surgery had he been warned. The practice of not warning cannot be defended by reference to a responsible body of medical opinion because Bolam does not govern the duty to warn. The surgeon therefore breached her duty. Option B is correct. Options A, C, D and E are wrong: A inflates the standard to the most expert; C substitutes subjective patient expectation; D lowers it to a trainee; and E wrongly makes outcome determinative.",
   "whyWrong": {
     "A": "The standard is that of the ordinarily competent practitioner exercising ordinary skill, not the most expert or leading specialist.",
-    "C": "The standard is not what the patient subjectively expected; it is the professional standard, informed by the duty to warn of material risks.",
+    "C": "The test is not what this patient subjectively expected, but whether a reasonable person in the patient's position would be likely to attach significance to the risk (or the doctor is or should reasonably be aware that this patient would).",
     "D": "A consultant is judged against the ordinary skilled person holding herself out in that field, not against a trainee.",
     "E": "An unwanted outcome does not itself prove breach; negligence must be shown against the professional standard."
   },
   "authorities": [
     {
       "type": "case",
-      "cite": "Bolam v Friern Hospital Management Committee [1957] 1 WLR 582",
-      "url": "https://www.bailii.org/ew/cases/EWHC/QB/1957/1.html"
+      "cite": "Montgomery v Lanarkshire Health Board [2015] UKSC 11",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2015/11"
+    },
+    {
+      "type": "case",
+      "cite": "Bolam v Friern Hospital Management Committee [1957] 1 WLR 582"
     },
     {
       "type": "case",
       "cite": "Bolitho v City and Hackney Health Authority [1998] AC 232",
-      "url": "https://www.bailii.org/uk/cases/UKHL/1998/1.html"
+      "url": "https://www.bailii.org/uk/cases/UKHL/1997/46.html"
     }
   ],
   "lawAsOf": "2026-12-14",

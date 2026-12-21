@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0080",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided B before reading the marked answer. Sentencing Act 2020 s 14 (opened on legislation.gov.uk): where an adult is convicted of an either-way offence on summary trial and the court is of the opinion that the offence was so serious that the Crown Court should have power to deal with the offender as if convicted on indictment, s 14(2) permits committal in custody or on bail to the Crown Court for sentence; the Crown Court may then impose any sentence available on indictment. I checked s 224(1A)(b) Sentencing Act 2020: the magistrates' limit for a single either-way offence is 12 months (raised from 6 months on 18 November 2024 by SI 2024/1067), so the stem's 12-month figure is correct. ABH (OAPA 1861 s 47) is either-way and carries 5 years on indictment (Sentencing Council guideline; the 5-year cap is construed from Penal Servitude Act 1891 s 1(1) and Criminal Justice Act 1948 s 1(1)). On the facts the magistrates consider 12 months insufficient and 18 months appropriate, so the s 14 condition is met; no consent or fresh election is required. A, C, D and E are each wrong for the stated reasons. Reasoning accurate and applies the law to the facts. Law current at 2026-12-14. In scope: FLK2 trial procedure and sentencing.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2020/17/section/14",
+    "https://www.legislation.gov.uk/ukpga/2020/17/section/224",
+    "https://www.legislation.gov.uk/ukpga/Vict/24-25/100/section/47",
+    "https://www.legislation.gov.uk/uksi/2024/1067/made"
+  ],
+  "checkedAt": "2026-12-21T06:53:45.000Z"
+}

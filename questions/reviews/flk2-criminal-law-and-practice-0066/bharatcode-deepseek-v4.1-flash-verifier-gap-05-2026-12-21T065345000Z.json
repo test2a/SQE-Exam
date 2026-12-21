@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0066",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided B before reading the marked answer. R v Woollin [1999] 1 AC 82 (HL; [1998] UKHL 28) holds that where a result is a virtual certainty from the defendant's act and the defendant appreciated that it was, the jury may (not must) find that he intended it. The stem's facts (virtual certainty plus appreciation, no desire) fit that direction exactly. A is wrong because oblique intent does not require desire; C confuses recklessness with intention; D is wrong because intention is the mens rea of murder; E is wrong because motive is distinct from intention. The reasoning states the Woollin direction accurately, including that the jury are not bound to find intent, and applies it to the facts. Law current at 2026-12-14; Woollin remains good law. In scope: FLK2 actus reus and mens rea (oblique intent).",
+  "citations": [
+    "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd980722/wool.htm",
+    "https://www.bailii.org/uk/cases/UKHL/1998/28.html"
+  ],
+  "checkedAt": "2026-12-21T06:53:45.000Z"
+}

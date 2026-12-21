@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0015",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key: Montgomery v Lanarkshire Health Board [2015] UKSC 11 (opened on caselaw.nationalarchives.gov.uk/uksc/2015/11 and its press summary) holds that the Bolam test does not apply to a doctor's duty to warn of material risks; the doctor must take reasonable care to ensure the patient is aware of any material risk, the test being whether a reasonable person in the patient's position would be likely to attach significance to the risk, or the doctor is or should reasonably be aware that the particular patient would be likely to attach significance to it (para 87). On these facts (recognised risk, substantial responsible body favoured warning, patient says he would have refused surgery) the failure to warn was a breach, so B is the best answer. A, C, D and E are wrong for distinct reasons: A inflates the standard to the most expert; C substitutes subjective patient expectation; D lowers it to a trainee; E makes the outcome determinative. Defects requiring amendment: (1) the reasoning's application is Bolam-based and misleading. The sentence 'where a substantial responsible body would have warned, non-disclosure is not defensible as a responsible body of practice' is not the Montgomery test (and is contrary to Bolam, under which a responsible body's practice is defensible even if another responsible body would disagree); and 'the Montgomery test rather than on the Bolam standard alone' wrongly suggests Bolam retains a role in the duty to warn. Minimal fix: replace those sentences with the Montgomery materiality test and state expressly that the Bolam/Bolitho standard does not apply to the duty to warn. (2) The authorities list cites only Bolam and Bolitho and omits Montgomery, the dispositive authority; add Montgomery v Lanarkshire Health Board [2015] UKSC 11. (3) The Bolitho URL https://www.bailii.org/uk/cases/UKHL/1998/1.html resolves to Effort Shipping Co Ltd v Linden Management SA [1998] UKHL 1, not Bolitho; correct it to https://www.bailii.org/uk/cases/UKHL/1997/46.html ([1997] UKHL 46, [1998] AC 232). The Bolam URL https://www.bailii.org/ew/cases/EWHC/QB/1957/1.html does not appear to be a valid BAILII page for a 1957 case and should be removed or replaced with a working source. Law current at 2026-12-14: Montgomery remains good law after McCulloch v Forth Valley Health Board [2023] UKSC 26 (professional practice test governs whether an alternative treatment is reasonable, not the duty to warn of material risks); negligence-breach-and-causation is in the FLK1 taxonomy and SQE1 specification.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/uksc/2015/11",
+    "https://caselaw.nationalarchives.gov.uk/uksc/2015/11/press-summary",
+    "https://www.bailii.org/uk/cases/UKHL/1997/46.html",
+    "https://www.bailii.org/uk/cases/UKHL/1998/1.html"
+  ],
+  "checkedAt": "2026-12-21T06:57:13.000Z"
+}

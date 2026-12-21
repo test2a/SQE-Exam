@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0079",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "I decided A before reading the marked answer. Sexual Offences Act 2003 s 74 (opened on legislation.gov.uk) provides that a person consents if he agrees by choice, and has the freedom and capacity to make that choice. A accurately paraphrases the test: agreement by words or conduct by a person with the freedom and capacity to choose. B is wrong because submission without physical resistance is not agreement by choice (R v Olugboja [1982] QB 320); C is wrong because consent need not be in writing and may be expressed by words or conduct; D is wrong because a relationship does not by itself imply consent; E is wrong because failure to report creates no presumption of consent. The reasoning states s 74 correctly and applies it to the facts. Law current at 2026-12-14. In scope: FLK2 sexual offences.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/42/section/74"
+  ],
+  "checkedAt": "2026-12-21T06:53:45.000Z"
+}

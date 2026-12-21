@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0063",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Administration of Estates Act 1925 s 44 on legislation.gov.uk: 'Subject to the foregoing provisions of this Act, a personal representative is not bound to distribute the estate of the deceased before the expiration of one year from the death.' The beneficiary demands payment three months after death, so the executor is not bound to distribute yet and A is correct. B is wrong because payment of known debts and inheritance tax does not remove the protection of s 44 before the executor's year expires. C is wrong because the statutory period is one year, not two years. D is wrong because a receipt from the beneficiary does not entitle her to compel early distribution. E is wrong because no court order is required before distribution. The question is within FLK2 estate accounts and distribution; law current at 2026-12-14; A is the single best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1925/23/section/44"
+  ],
+  "checkedAt": "2026-12-21T06:58:10.586Z"
+}

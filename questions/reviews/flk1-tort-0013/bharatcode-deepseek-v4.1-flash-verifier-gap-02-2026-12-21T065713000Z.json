@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0013",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided E before reading the key. Opened Senior Courts Act 1981 s 37 on legislation.gov.uk via r.jina.ai: s 37(1) gives the High Court power to grant an injunction (interlocutory or final) in all cases where it appears just and convenient to do so; the page states the section is up to date with changes in force on or before 18 December 2026 and no amendment after 2026-12-14 changes the answer. The facts describe a continuing private nuisance (unauthorised diversion of a stream causing repeated flooding that will worsen); an injunction restraining the diversion is the remedy to stop future harm, whereas damages compensate past loss. A is wrong: exemplary damages are punitive and not generally available for nuisance. B is wrong: quantum meruit is a restitutionary/contract-type remedy; the homeowner's own labour is a loss claimable as damages, not a quantum meruit. C is wrong: certiorari is a public-law order quashing a decision, not a private-law remedy between neighbours. D is wrong: a declaration alone leaves the continuing harm unaddressed and is inadequate. Reasoning is sound; law current at 2026-12-14; tort-remedies is in the FLK1 taxonomy and SQE1 specification; E is the single best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1981/54/section/37",
+    "https://r.jina.ai/https://www.legislation.gov.uk/ukpga/1981/54/section/37"
+  ],
+  "checkedAt": "2026-12-21T06:57:13.000Z"
+}

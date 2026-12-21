@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0020",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided D before reading the key. In a civil claim the claimant bears the legal burden of proving the elements of the cause of action on the balance of probabilities; the photographer's opportunity and motive do not reverse that burden. D correctly states that the magazine (the party asserting trespass, as the stem's 'the magazine relies on...' shows) must prove the trespass on the balance of probabilities. A is wrong: the burden does not shift merely because opportunity and motive are shown. B is wrong: trespass is decided by ordinary civil rules, not free discretion. C is wrong: the criminal standard of beyond reasonable doubt does not apply to a civil tort claim; trespass is not quasi-criminal for this purpose. E is wrong: the office owner/claimant must prove, not disprove, the photographer's presence; a defendant does not have to disprove the claim. Reasoning is sound; the common-law burden and standard are unchanged; law current at 2026-12-14; trespass is in the FLK1 taxonomy and SQE1 specification; D is the single best answer. The question's authority is a common-law proposition rather than a case citation; the principle is settled (Joseph Constantine Steamship Line Ltd v Imperial Smelting Corp Ltd [1942] AC 154 at 174; ICLR burden/standard glossary).",
+  "citations": [
+    "https://www.iclr.co.uk/knowledge/glossary/standard-and-burden-of-proof",
+    "https://e-justice.europa.eu/topics/court-procedures/civil-cases/taking-evidence/ew_en"
+  ],
+  "checkedAt": "2026-12-21T06:57:13.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0062",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Decided B before reading the key. Rylands v Fletcher (1868) LR 3 HL 330 is confirmed in Stannard v Gore [2012] EWCA Civ 1248 at [22] (quoting Transco v Stockport MBC [2003] UKHL 61): the rule imposes strict liability for the escape of an exceptionally dangerous/mischievous thing brought onto land in an extraordinary/unusual use, subject to defences of Act of God or of a stranger; statutory authority, consent and the claimant's default are also recognised. B is correct: an escape caused by an act of God is a defence. A is wrong: absence of negligence is not a defence because liability is strict. C is wrong: a licence to use the land is not a defence; statutory authority is different. D is wrong: keeping the thing for the claimant's benefit alone is not a recognised defence; the related common-benefit doctrine requires benefit to both parties and is a form of implied consent, not a free-standing defence on these words. E is wrong: insurance does not defeat liability. Reasoning is sound; law current at 2026-12-14; rylands-v-fletcher is in the FLK1 taxonomy and SQE1 specification; B is the single best answer.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewca/civ/2012/1248"
+  ],
+  "checkedAt": "2026-12-21T06:57:13.000Z"
+}

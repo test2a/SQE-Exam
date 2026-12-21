@@ -1,7 +1,7 @@
 {
-  "bankVersion": "d426ac01774d",
-  "generatedAt": "2026-12-21T06:38:44.989Z",
-  "lastVerifiedAt": "2026-12-21T06:38:44.989Z",
+  "bankVersion": "288ab2e9171a",
+  "generatedAt": "2026-12-21T07:08:15.296Z",
+  "lastVerifiedAt": "2026-12-21T07:08:15.297Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -12114,6 +12114,530 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-tort-0012",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "tort-remedies"
+      ],
+      "stem": "A claimant has won a claim in negligence and the court now assesses damages. The claimant spent 800 pounds on medical treatment that was reasonable, and lost 6,000 pounds in earnings while recovering. She also seeks a sum to reflect the pain and suffering she endured. Which head of damages compensates for the pain and suffering?",
+      "options": [
+        {
+          "key": "A",
+          "text": "General damages, which compensate for non-pecuniary loss such as pain, suffering and loss of amenity."
+        },
+        {
+          "key": "B",
+          "text": "Special damages, because the figure can be calculated precisely."
+        },
+        {
+          "key": "C",
+          "text": "Aggravated damages, which are punitive and always awarded in negligence."
+        },
+        {
+          "key": "D",
+          "text": "Exemplary damages, because the defendant's conduct was reckless."
+        },
+        {
+          "key": "E",
+          "text": "Restitutionary damages, measured by the defendant's gain."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Damages in tort aim to put the claimant, so far as money can, in the position she would have been in but for the tort. A distinction is drawn between special damages, which are pecuniary losses that can be specifically calculated to trial, and general damages, which include non-pecuniary losses. Pain, suffering and loss of amenity are non-pecuniary and are compensated as general damages. The 800 pounds of medical treatment and 6,000 pounds of lost earnings are pecuniary losses and could be claimed as special damages, but they are not the head that compensates pain and suffering. Option C is wrong because aggravated damages are not punitive and are not awarded as a matter of course in negligence. Option D is wrong because exemplary damages are available only in limited categories such as oppressive government action. Option E misdescribes the compensatory measure as restitution.",
+      "whyWrong": {
+        "B": "Special damages cover calculable pecuniary loss such as treatment costs and lost earnings, not non-pecuniary pain and suffering.",
+        "C": "Aggravated damages compensate for injury to feelings and are not punitive, nor are they automatically awarded in negligence.",
+        "D": "Exemplary damages are punitive and confined to very narrow categories; ordinary negligence does not qualify.",
+        "E": "Restitutionary damages strip the defendant's gain; compensatory damages focus on the claimant's loss."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Lim Poh Choo v Camden and Islington Area Health Authority [1980] AC 174",
+          "url": "https://www.bailii.org/uk/cases/UKHL/1979/1.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — remedies",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T07:08:14.433Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:57:13.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0013",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "tort-remedies"
+      ],
+      "stem": "A homeowner has suffered repeated flooding of her garden because her neighbour, without any right, has diverted a stream on his land. The flooding is continuing and will worsen unless stopped. The homeowner has claimed damages, but now seeks a remedy to stop the further harm. Which remedy is the court most likely to grant?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Exemplary damages to punish the neighbour for the continued interference."
+        },
+        {
+          "key": "B",
+          "text": "A quantum meruit payment for the homeowner's own labour in clearing the water."
+        },
+        {
+          "key": "C",
+          "text": "Restitution of the stream to its original course enforced by an order of certiorari."
+        },
+        {
+          "key": "D",
+          "text": "A declaration only, leaving the homeowner to apply again if the flooding recurs."
+        },
+        {
+          "key": "E",
+          "text": "An injunction restraining the neighbour from continuing the diversion."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Where a nuisance or continuing interference with land is threatened or repeated, equitable relief by way of injunction is available to restrain future harm. Damages compensate past loss, but an injunction addresses continuing and prospective conduct. The court balances the hardship to the parties and the public interest, but where the neighbour has no right and the interference will continue and worsen, an injunction restraining the diversion is the appropriate remedy. Option A is wrong because exemplary damages are not generally available for nuisance. Option B confuses a restitutionary remedy for a contract or unjust enrichment with tort compensation, and the homeowner's own labour is a loss she could claim as damages rather than a quantum meruit. Option C confuses certiorari, a public law remedy, with private law enforcement. Option D would leave the harm continuing and is inadequate.",
+      "whyWrong": {
+        "A": "Exemplary damages are punitive and confined to narrow categories; they are not the usual remedy for a continuing nuisance.",
+        "B": "A quantum meruit is a contract-type restitutionary remedy; it does not describe the relief for nuisance.",
+        "C": "Certiorari is a public law order quashing a decision, not a means of enforcing a private law right between neighbours.",
+        "D": "A declaration alone leaves the continuing harm unaddressed; an injunction is the effective remedy here."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Senior Courts Act 1981, s 37 (power to grant injunctions)",
+          "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/37"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — remedies",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T07:08:14.488Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:57:13.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0019",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "trespass"
+      ],
+      "stem": "A landowner has repeatedly warned a neighbour that he may not use a track across her field. Ignoring the warnings, the neighbour drives his tractor across the field to reach his own property. The landowner has suffered no actual damage to the field or crops. Can the landowner bring a claim in trespass to land?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, because she has suffered no physical damage to the land."
+        },
+        {
+          "key": "B",
+          "text": "No, because the neighbour owns an easement of necessity over the track."
+        },
+        {
+          "key": "C",
+          "text": "Yes, because trespass to land is actionable without proof of damage, being an intentional and direct entry onto land in another's possession."
+        },
+        {
+          "key": "D",
+          "text": "Yes, but only if she first obtains an injunction from the court."
+        },
+        {
+          "key": "E",
+          "text": "No, because trespass is a crime and not a civil wrong."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Trespass to land is an intentional, direct and unauthorised entry onto land in the possession of another. It is actionable per se, meaning that the claimant need not prove any actual loss or damage to succeed; this distinguishes it from nuisance and negligence, where damage is part of the cause of action. Here the neighbour intentionally drove onto the field knowing he was forbidden, so the elements of direct entry and intention are satisfied, and the absence of damage does not defeat the claim. Option A wrongly imports a need for damage. Option B is unsupported on the facts: an easement of necessity arises only where access would otherwise be impossible, and the neighbour's own property is merely reached via the track, not landlocked by the field. Option D confuses the remedy with the cause of action, and option E ignores that trespass to land is primarily a civil wrong.",
+      "whyWrong": {
+        "A": "Trespass to land is actionable per se; proof of damage is not required.",
+        "B": "An easement of necessity is not established on these facts and would need to be a legal right, not a mere wish to shorten a route.",
+        "D": "An injunction is a remedy; it is not a precondition to bringing the claim in trespass.",
+        "E": "Trespass to land is a civil tort, only exceptionally giving rise to criminal liability for aggravated trespass."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Bocardo SA v Star Energy Weald Basin Ltd [2010] UKSC 35 (trespass is an unjustified intrusion on land in the possession of another)",
+          "url": "https://www.bailii.org/uk/cases/UKSC/2010/35.html"
+        },
+        {
+          "type": "guidance",
+          "cite": "Common law: trespass to land is actionable per se and does not require proof of damage"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — trespass",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T07:08:14.529Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:57:13.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0020",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "trespass"
+      ],
+      "stem": "A photographer employed by a magazine allegedly broke into an empty office at night and took documents. There is no direct evidence that the photographer herself entered; the magazine relies on the fact that she had the opportunity and a motive. In deciding the claim for trespass against the photographer, how is the burden of proof best described?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The photographer must prove she did not enter, because the burden shifts once opportunity and motive are shown."
+        },
+        {
+          "key": "B",
+          "text": "Neither party bears any burden because trespass is a matter for the court's discretion."
+        },
+        {
+          "key": "C",
+          "text": "The magazine must prove the trespass beyond reasonable doubt, because trespass is quasi-criminal."
+        },
+        {
+          "key": "D",
+          "text": "The magazine must prove the trespass on the balance of probabilities, as it bears the burden of proving the cause of action."
+        },
+        {
+          "key": "E",
+          "text": "The burden falls on the office owner, who must disprove the photographer's presence."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "In a civil claim for trespass to land, as in other torts, the claimant bears the burden of proving the elements of the cause of action on the balance of probabilities. The alleged trespasser bears no reversed burden merely because opportunity and motive exist; suspicious circumstances are not enough unless they make the inference of entry more probable than not. The case of the photographer is one where the magazine must prove direct and intentional entry to the required standard, and if the evidence is equally consistent with someone else having entered, the claim fails. Option A is wrong because the burden of proving trespass remains on the claimant; it does not shift merely because opportunity and motive are shown. Option B is wrong because the court applies the ordinary civil standard; it does not decide trespass as a free discretion. Option C is wrong because the beyond reasonable doubt standard applies to criminal proceedings, not to a civil claim in tort. Option E is wrong because the office owner is the claimant and must prove the trespass, not disprove the photographer's presence.",
+      "whyWrong": {
+        "A": "The burden of proving trespass remains on the claimant; it does not shift merely because opportunity and motive are shown.",
+        "B": "The court applies the ordinary civil standard; it does not decide trespass as a free discretion.",
+        "C": "The beyond reasonable doubt standard applies to criminal proceedings, not to a civil claim in tort.",
+        "E": "The office owner is the claimant and must prove the trespass, not disprove the photographer's presence."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "Common law: the claimant bears the burden of proving trespass to land on the balance of probabilities"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — trespass",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T07:08:14.562Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:57:13.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0053",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "rylands-v-fletcher"
+      ],
+      "stem": "A garden nursery stores about forty tonnes of wooden pallets and several drums of flammable weedkiller in a shed close to its boundary. An electrical fault in the shed starts a fire, which spreads across the boundary and burns down the neighbouring joinery workshop. None of the pallets or drums left the nursery's land. The workshop owner wants to claim against the nursery under the rule in Rylands v Fletcher. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claim will succeed, because storing that quantity of pallets and flammable weedkiller was a non-natural use of land and fire is a dangerous thing."
+        },
+        {
+          "key": "B",
+          "text": "The claim will succeed, because the escape of the fire is treated in law as the escape of the material that fed it."
+        },
+        {
+          "key": "C",
+          "text": "The claim will fail, because only the fire, and not the pallets or drums, left the nursery's land, and the rule requires the thing accumulated to escape."
+        },
+        {
+          "key": "D",
+          "text": "The claim will fail, because Rylands v Fletcher requires proof of negligence and the nursery was not negligent."
+        },
+        {
+          "key": "E",
+          "text": "The claim will fail, because an electrical fault is an act of God for which an occupier is never liable."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "The rule in Rylands v Fletcher, as restated by the Court of Appeal in Stannard (t/a Wyvern Tyres) v Gore [2012] EWCA Civ 1248, requires the defendant to have brought onto the land something exceptionally dangerous which escapes and causes damage to the claimant's land. The thing accumulated must itself escape; where a fire starts on the defendant's premises and spreads, it is the fire, not the stored material, that has escaped, and that does not satisfy the rule. Here the pallets and drums stayed on the nursery's land; only the fire crossed the boundary and burned the workshop. The claim under Rylands v Fletcher therefore fails, although the neighbour may still sue in negligence or nuisance if fault can be shown. Options A, B, D and E are wrong: A ignores the escape requirement, B treats fire as the accumulated thing, D wrongly says the rule requires negligence, and E mislabels an electrical fault as an act of God.",
+      "whyWrong": {
+        "A": "Non-natural use alone is not enough; the accumulated thing must itself escape, and here the pallets and drums did not leave the nursery's land.",
+        "B": "Stannard v Gore confirms that the fire is not treated as the thing accumulated; the material brought onto the land must escape.",
+        "D": "Rylands v Fletcher is a strict liability rule; proof of negligence is not required, so this is not the reason the claim fails.",
+        "E": "An electrical fault is not an act of God, which requires an event so exceptional that no human foresight could reasonably anticipate it."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Stannard (t/a Wyvern Tyres) v Gore [2012] EWCA Civ 1248",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2012/1248"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — Rylands v Fletcher and strict liability",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T07:08:14.605Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:57:13.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0057",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "negligence-breach-and-causation"
+      ],
+      "stem": "A doctor is alleged to have breached the duty of care in treating a patient. What is the standard against which the doctor's conduct is judged?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The highest standard of care known in the medical profession."
+        },
+        {
+          "key": "B",
+          "text": "The standard of the ordinary skilled person exercising and professing to have that special skill, subject to the court's scrutiny of whether the practice is capable of withstanding logical analysis."
+        },
+        {
+          "key": "C",
+          "text": "The standard of a reasonable layperson in the same situation."
+        },
+        {
+          "key": "D",
+          "text": "The standard is irrelevant if the patient consented to the treatment."
+        },
+        {
+          "key": "E",
+          "text": "The doctor is liable only if the patient can show that the doctor intended harm."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "The standard of care owed by a doctor is the standard of the ordinary skilled person exercising and professing to have that special skill: Bolam v Friern Hospital Management Committee [1957] 1 WLR 582. In Bolitho v City and Hackney Health Authority [1998] AC 232 the House of Lords added that a court may reject a body of professional opinion if it is not capable of withstanding logical analysis. Here the doctor's conduct is judged against that standard, subject to the Bolitho qualification. Option A is wrong because the law does not require the highest standard; option C is wrong because the standard is that of a skilled doctor, not a layperson; option D is wrong because consent does not determine the standard of care; and option E is wrong because negligence does not require intention to harm.",
+      "whyWrong": {
+        "A": "The law requires the standard of the ordinary skilled doctor, not the highest standard.",
+        "C": "The standard is that of the ordinary skilled doctor, not a reasonable layperson.",
+        "D": "The patient's consent does not determine the standard of care owed by the doctor.",
+        "E": "Negligence does not require proof of intention to harm."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Bolam v Friern Hospital Management Committee [1957] 1 WLR 582"
+        },
+        {
+          "type": "case",
+          "cite": "Bolitho v City and Hackney Health Authority [1998] AC 232"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — breach of duty: the professional standard",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T07:08:14.658Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:57:13.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0062",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "rylands-v-fletcher"
+      ],
+      "stem": "Which of the following is a defence to a claim under the rule in Rylands v Fletcher?",
+      "options": [
+        {
+          "key": "A",
+          "text": "That the defendant was not negligent."
+        },
+        {
+          "key": "B",
+          "text": "That the escape was caused by an act of God."
+        },
+        {
+          "key": "C",
+          "text": "That the defendant had a licence to use the land."
+        },
+        {
+          "key": "D",
+          "text": "That the thing was kept for the benefit of the claimant."
+        },
+        {
+          "key": "E",
+          "text": "That the defendant had insured against the risk."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "The rule in Rylands v Fletcher (1868) LR 3 HL 330 imposes strict liability on a person who, for his own purposes, brings onto his land and collects and keeps there anything likely to do mischief if it escapes, if the thing escapes and causes damage. Because liability is strict, the absence of negligence is not a defence. Recognised defences include an act of God, the act of a stranger, statutory authority, consent and the default of the claimant. Here an escape caused by an act of God is a defence to a claim under the rule. Option A is wrong because the rule imposes strict liability; option C is wrong because a licence to use the land is not a defence to an escape; option D is wrong because keeping the thing for the claimant's benefit is not a listed defence; and option E is wrong because insurance does not defeat liability.",
+      "whyWrong": {
+        "A": "Liability under Rylands v Fletcher is strict, so the absence of negligence is not a defence.",
+        "C": "A licence to use the land is not a defence to an escape under the rule.",
+        "D": "Keeping the thing for the claimant's benefit is not one of the recognised defences.",
+        "E": "Insurance does not defeat liability; it may only cover the loss."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Rylands v Fletcher (1868) LR 3 HL 330"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — Rylands v Fletcher: defences",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T07:08:14.702Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:57:13.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0064",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "tort-remedies"
+      ],
+      "stem": "What is the principle governing the assessment of damages in tort?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claimant should be put in the position he would have been in had the contract been performed."
+        },
+        {
+          "key": "B",
+          "text": "The claimant should be restored, so far as money can do so, to the position he would have been in had the tort not been committed."
+        },
+        {
+          "key": "C",
+          "text": "The claimant should receive the maximum amount the defendant can afford to pay."
+        },
+        {
+          "key": "D",
+          "text": "Damages are punitive in every case."
+        },
+        {
+          "key": "E",
+          "text": "Damages are limited to the claimant's out-of-pocket expenses."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "The purpose of damages in tort is to put the claimant, so far as money can do so, in the position he would have been in had the tort not been committed. This is the principle of restitutio in integrum, stated in Livingstone v Rawyards Coal Co (1880) 5 App Cas 25. Here damages are assessed so as to restore the claimant to the position he would have been in had the tort not been committed. Option A is wrong because putting the claimant in the position had the contract been performed is the measure for breach of contract; option C is wrong because damages are not limited by the defendant's ability to pay; option D is wrong because damages in tort are generally compensatory, not punitive; and option E is wrong because damages are not limited to out-of-pocket expenses but compensate for the full loss.",
+      "whyWrong": {
+        "A": "The contractual measure puts the claimant in the position had the contract been performed; the tortious measure restores the claimant to the position had the tort not been committed.",
+        "C": "Damages are not limited to what the defendant can afford to pay.",
+        "D": "Damages in tort are generally compensatory, not punitive.",
+        "E": "Damages are not limited to out-of-pocket expenses; they compensate for the full loss."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Livingstone v Rawyards Coal Co (1880) 5 App Cas 25"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — remedies: the compensatory principle",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T07:08:14.736Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-02",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:57:13.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-tort-0065",
       "revision": 1,
       "flk": "FLK1",
@@ -13939,6 +14463,474 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0066",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "actus-reus-and-mens-rea"
+      ],
+      "stem": "A defendant sets fire to a building intending to claim insurance, and is virtually certain that a person inside will die, though he does not desire that death. What is the position on intention?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defendant cannot be found to have intended the death because he did not desire it."
+        },
+        {
+          "key": "B",
+          "text": "The jury may find that the defendant intended the death if it was a virtual certainty and the defendant appreciated that it was."
+        },
+        {
+          "key": "C",
+          "text": "Intention is presumed whenever the defendant acted recklessly."
+        },
+        {
+          "key": "D",
+          "text": "Intention is irrelevant to murder."
+        },
+        {
+          "key": "E",
+          "text": "The defendant's motive is conclusive of intention."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Intention is a subjective state of mind. Direct intent is where the defendant's aim or purpose is the result. In R v Woollin [1999] 1 AC 82 the House of Lords held that where a result is a virtual certainty and the defendant appreciated that it was, the jury may find that the defendant intended that result, although they are not bound to do so. Here the defendant appreciated that the death was a virtual certainty, so the jury may find that the defendant intended the death. Option A is wrong because intention does not require desire; oblique intent may suffice; option C is wrong because recklessness is not the same as intention; option D is wrong because intention is central to murder; and option E is wrong because motive is not the same as intention.",
+      "whyWrong": {
+        "A": "Intention does not require desire; the jury may find intention where the result was a virtual certainty and the defendant appreciated it.",
+        "C": "Recklessness is a different form of mens rea and does not equate to intention.",
+        "D": "Intention is a key element of murder, not irrelevant to it.",
+        "E": "Motive is distinct from intention and is not conclusive of it."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "R v Woollin [1999] 1 AC 82"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — mens rea: intention and oblique intent",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T07:08:14.774Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:53:45.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0067",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "appeals-and-youth-justice"
+      ],
+      "stem": "A defendant is convicted in the Crown Court and wishes to appeal against conviction. To which court does the appeal lie, and within what period must the application be made?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Supreme Court, within 14 days."
+        },
+        {
+          "key": "B",
+          "text": "The Court of Appeal (Criminal Division), within 28 days of conviction."
+        },
+        {
+          "key": "C",
+          "text": "The High Court, within 21 days."
+        },
+        {
+          "key": "D",
+          "text": "The Court of Appeal (Civil Division), within 28 days."
+        },
+        {
+          "key": "E",
+          "text": "The Crown Court itself, within 7 days."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "An appeal against conviction from the Crown Court lies to the Court of Appeal (Criminal Division). Section 18(2) of the Criminal Appeal Act 1968 requires the appellant to give notice of appeal within 28 days of conviction, and leave to appeal is required unless the trial judge grants a certificate. Here the defendant wishes to appeal against conviction, so the appeal lies to the Court of Appeal (Criminal Division) and the application must be made within 28 days of conviction. Option A is wrong because the Supreme Court is not the first appellate court and the period is different; option C is wrong because the High Court is not the appellate court from the Crown Court on conviction; option D is wrong because the Civil Division does not hear criminal appeals; and option E is wrong because the Crown Court cannot hear an appeal from its own conviction.",
+      "whyWrong": {
+        "A": "The Supreme Court is not the first appellate court from the Crown Court on conviction, and 14 days is not the period.",
+        "C": "The High Court is not the appellate court from a Crown Court conviction.",
+        "D": "The Civil Division of the Court of Appeal does not hear criminal appeals.",
+        "E": "The Crown Court does not hear an appeal from its own conviction."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Criminal Appeal Act 1968, s 18",
+          "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/18"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — appeals: conviction appeals from the Crown Court",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T07:08:14.811Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:53:45.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0075",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "involuntary-manslaughter"
+      ],
+      "stem": "A defendant is charged with gross negligence manslaughter after a death at his workplace. What must the prosecution establish for the offence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "That the defendant owed a duty of care, breached it, that the breach caused death, and that the breach was so serious as to be characterised as gross negligence."
+        },
+        {
+          "key": "B",
+          "text": "That the defendant intended to cause serious harm."
+        },
+        {
+          "key": "C",
+          "text": "That the defendant was reckless as to a risk of death."
+        },
+        {
+          "key": "D",
+          "text": "That the defendant committed an unlawful act."
+        },
+        {
+          "key": "E",
+          "text": "That the defendant was in a position of trust."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Gross negligence manslaughter requires proof that the defendant owed the victim a duty of care, that the defendant breached that duty, that the breach caused the victim's death, and that the breach was so serious as to amount to gross negligence: R v Adomako [1995] 1 AC 171. The seriousness of the breach is judged objectively: whether, having regard to the risk of death involved, the conduct was so bad in all the circumstances as to amount to a criminal act or omission. Here the prosecution must establish the duty, breach, causation and gross negligence elements. Option B is wrong because intention to cause serious harm is the mens rea for murder, not gross negligence manslaughter; option C is wrong because the test is gross negligence, not recklessness; option D is wrong because an unlawful act is the basis for unlawful act manslaughter, not gross negligence manslaughter; and option E is wrong because a position of trust is not an element of the offence.",
+      "whyWrong": {
+        "B": "Intention to cause serious harm is relevant to murder, not gross negligence manslaughter.",
+        "C": "Gross negligence manslaughter is based on gross negligence, not recklessness.",
+        "D": "An unlawful act is the basis of unlawful act manslaughter, not gross negligence manslaughter.",
+        "E": "A position of trust is not an element of gross negligence manslaughter."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "R v Adomako [1995] 1 AC 171"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — involuntary manslaughter: gross negligence",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T07:08:14.843Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:53:45.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0077",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "parties-to-offences"
+      ],
+      "stem": "A defendant lends a friend a car, knowing that the friend intends to use it in a robbery. What is the defendant's potential liability as an accessory?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defendant is liable as a principal offender for the robbery."
+        },
+        {
+          "key": "B",
+          "text": "The defendant may be liable as an accessory for aiding, abetting, counselling or procuring the robbery, provided the robbery is committed."
+        },
+        {
+          "key": "C",
+          "text": "The defendant is not liable because he did not participate in the robbery itself."
+        },
+        {
+          "key": "D",
+          "text": "The defendant is liable only for a separate offence of conspiracy."
+        },
+        {
+          "key": "E",
+          "text": "The defendant is liable only if he was physically present at the robbery."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Under section 8 of the Accessories and Abettors Act 1861, a person who aids, abets, counsels or procures the commission of an indictable offence is liable to be tried and punished as a principal offender, provided the offence is actually committed by the principal. Liability as an accessory requires intentional assistance or encouragement and knowledge of the essential matters of the offence. Here the defendant lent the car knowing the friend intended to use it in a robbery, which may amount to aiding the offence if the robbery is committed. Option A is wrong because the defendant did not personally commit the robbery and is liable as an accessory rather than as the principal; option C is wrong because an accessory can be liable without participating in the offence itself; option D is wrong because the question concerns accessory liability, and conspiracy is a separate offence; and option E is wrong because physical presence is not required for accessory liability.",
+      "whyWrong": {
+        "A": "The defendant did not personally commit the robbery and is liable, if at all, as an accessory.",
+        "C": "An accessory can be liable for aiding an offence without participating in the offence itself.",
+        "D": "The question concerns accessory liability for the robbery; conspiracy is a separate offence.",
+        "E": "Physical presence at the robbery is not required for accessory liability."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Accessories and Abettors Act 1861, s 8",
+          "url": "https://www.legislation.gov.uk/ukpga/Vict/24-25/94/section/8"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — parties to offences: aiding and abetting",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T07:08:14.886Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:53:45.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0079",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "sexual-offences"
+      ],
+      "stem": "Under the Sexual Offences Act 2003, what is the definition of consent for the purposes of the Act?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Agreement by words or conduct by a person who has the freedom and capacity to make that choice."
+        },
+        {
+          "key": "B",
+          "text": "Submission to an act without any physical resistance."
+        },
+        {
+          "key": "C",
+          "text": "Consent given only in writing."
+        },
+        {
+          "key": "D",
+          "text": "Consent that is implied by the victim's relationship with the defendant."
+        },
+        {
+          "key": "E",
+          "text": "Consent that is presumed where the victim did not report the act."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 74 of the Sexual Offences Act 2003 provides that a person consents if he agrees by choice, and has the freedom and capacity to make that choice. Consent therefore requires a voluntary agreement by a person with the freedom and capacity to consent, and may be given by words or conduct. Here consent is defined as agreement by words or conduct by a person who has the freedom and capacity to make that choice. Option B is wrong because submission without resistance is not consent; option C is wrong because consent need not be in writing; option D is wrong because a relationship does not by itself imply consent; and option E is wrong because the absence of a report does not create a presumption of consent.",
+      "whyWrong": {
+        "B": "Submission without physical resistance is not the same as consent; the statutory test requires agreement by choice with freedom and capacity.",
+        "C": "Consent need not be in writing; it may be given by words or conduct.",
+        "D": "A relationship between the parties does not by itself imply consent.",
+        "E": "The absence of a report does not create a presumption of consent."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sexual Offences Act 2003, s 74",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/42/section/74"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — sexual offences: the meaning of consent",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T07:08:14.922Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:53:45.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0080",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "trial-procedure-and-sentencing"
+      ],
+      "stem": "A 32-year-old man is convicted after a summary trial in the magistrates' court of assault occasioning actual bodily harm, an offence triable either way. The magistrates find that he launched a sustained attack that fractured the victim's cheekbone, and they consider that their maximum sentence of 12 months' imprisonment is insufficient. They believe a sentence of about 18 months would be appropriate. The man has no previous convictions and asks whether the magistrates can send him to the Crown Court for sentence. What is the best advice on the court's power to commit him for sentence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The magistrates must sentence him themselves because he was convicted after a summary trial and has not elected trial by jury."
+        },
+        {
+          "key": "B",
+          "text": "The magistrates may commit him to the Crown Court for sentence under section 14 of the Sentencing Act 2020, and the Crown Court may impose any sentence available on indictment, including up to five years' imprisonment."
+        },
+        {
+          "key": "C",
+          "text": "The magistrates may commit him for sentence only if he consents to being sentenced by the Crown Court."
+        },
+        {
+          "key": "D",
+          "text": "The magistrates may commit him for sentence, but the Crown Court may not impose more than the 12-month maximum available in the magistrates' court."
+        },
+        {
+          "key": "E",
+          "text": "The magistrates may commit him for sentence only if they first offer him a fresh election for trial by jury."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 14 of the Sentencing Act 2020 applies where an adult is convicted of an either-way offence on summary trial and the magistrates' court is of the opinion that the offence, or the offence together with associated offences, was so serious that the Crown Court should have power to deal with the offender as if convicted on indictment. The court may then commit the offender in custody or on bail to the Crown Court for sentence. The Crown Court's powers are not limited to the magistrates' maximum: it may impose any sentence that could have been imposed on conviction on indictment. Assault occasioning actual bodily harm is an either-way offence carrying a maximum of five years' imprisonment on indictment under section 47 of the Offences against the Person Act 1861. Here the magistrates consider 12 months insufficient and 18 months appropriate, so the statutory condition is satisfied and committal is available. The defendant's lack of previous convictions is a matter for sentence, not a bar to committal. Options A, C, D and E are wrong: A ignores the section 14 power; C wrongly requires consent; D wrongly limits the Crown Court to the magistrates' maximum; and E confuses committal for sentence with a fresh allocation decision.",
+      "whyWrong": {
+        "A": "A summary conviction does not require the magistrates to sentence; section 14 expressly permits committal for sentence where their powers are insufficient.",
+        "C": "The defendant's consent is not required for committal for sentence under section 14; the court may commit in custody or on bail.",
+        "D": "On committal the Crown Court may impose any sentence available on indictment, so it is not capped at the magistrates' 12-month maximum.",
+        "E": "The defendant was convicted on summary trial; there is no fresh election for trial by jury at the sentencing stage."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sentencing Act 2020, s 14",
+          "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/14"
+        },
+        {
+          "type": "statute",
+          "cite": "Sentencing Act 2020, s 224",
+          "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/224"
+        },
+        {
+          "type": "statute",
+          "cite": "Offences against the Person Act 1861, s 47",
+          "url": "https://www.legislation.gov.uk/ukpga/Vict/24-25/100/section/47"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — trial procedure and sentencing: committal for sentence",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T07:08:14.967Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:53:45.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0081",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "voluntary-manslaughter"
+      ],
+      "stem": "A man discovers that his business partner has secretly transferred £180,000 from their company's account to pay gambling debts, and confronts him. The partner admits the theft, laughs, and says he will do it again. The man says nothing, returns home, and over the next two days buys a kitchen knife and tells a friend he intends to 'make him pay'. On the third evening he goes to the partner's office and stabs him once in the chest, killing him. The man accepts that he intended to kill and has no mental disorder; he relies on loss of control. What is the best advice on that defence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defence is available because the partner's admission of theft was a thing said or done of an extremely grave character that caused a justifiable sense of being seriously wronged."
+        },
+        {
+          "key": "B",
+          "text": "The defence is available because section 54(2) of the Coroners and Justice Act 2009 removes any requirement that the loss of control be sudden, so the two-day delay cannot prevent it."
+        },
+        {
+          "key": "C",
+          "text": "The defence is available because, once sufficient evidence is raised, the prosecution must disprove it beyond reasonable doubt."
+        },
+        {
+          "key": "D",
+          "text": "The defence is unavailable because the killing was done in a considered desire for revenge, which section 54(4) of the Coroners and Justice Act 2009 excludes."
+        },
+        {
+          "key": "E",
+          "text": "The defence is available because the objective test is judged by the defendant's own standard of tolerance and self-restraint."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Loss of control is a partial defence under section 54 of the Coroners and Justice Act 2009. It requires that the killing resulted from an actual loss of self-control, that the loss had a qualifying trigger, and that a person of the defendant's sex and age with a normal degree of tolerance and self-restraint might have reacted similarly. Section 54(2) confirms that the loss need not be sudden, but section 54(4) provides that the defence does not apply if the defendant acted in a considered desire for revenge. Here the man did not react in the heat of the confrontation: he went home, deliberated for two days, bought a knife, told a friend he intended to make the partner pay, and then went to the office. That is a considered desire for revenge, and it undermines any suggestion of an actual loss of control at the time. Even if the admission could be a qualifying trigger, it cannot make the defence available. Options A, B, C and E are wrong: A treats a trigger as sufficient despite the revenge; B misreads section 54(2) as curing the deliberate delay; C states the burden rule but does not establish the defence; and E misstates the objective test, which is judged by a person of the defendant's sex and age with a normal degree of tolerance and self-restraint, not by the defendant's own standard.",
+      "whyWrong": {
+        "A": "Even if the admission was a qualifying trigger, section 54(4) excludes the defence where the killing was done in a considered desire for revenge.",
+        "B": "Section 54(2) removes any requirement of suddenness, but it does not displace section 54(4) or the need for an actual loss of control at the time.",
+        "C": "The prosecution's duty to disprove the defence beyond reasonable doubt arises only if sufficient evidence raises it; it does not make the defence available on these facts.",
+        "E": "The objective test is not judged by the defendant's own standard; section 54(1)(c) requires a person of the same sex and age with a normal degree of tolerance and self-restraint, and section 54(4) excludes revenge."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Coroners and Justice Act 2009, s 54",
+          "url": "https://www.legislation.gov.uk/ukpga/2009/25/section/54"
+        },
+        {
+          "type": "statute",
+          "cite": "Coroners and Justice Act 2009, s 55",
+          "url": "https://www.legislation.gov.uk/ukpga/2009/25/section/55"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — voluntary manslaughter: loss of control and revenge",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T07:08:15.020Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-05",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:53:45.000Z",
         "disputesResolved": 0
       }
     },
@@ -20505,6 +21497,401 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-10T14:30:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0014",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "estate-accounts-and-distribution"
+      ],
+      "stem": "An executor has fully administered an estate worth GBP 400,000, paid all debts and inheritance tax, and is ready to distribute. Before transferring the residue to the beneficiaries, he prepares estate accounts. One beneficiary argues that the accounts need not be approved because the will gave the executor a full receipt clause. Which statement best describes the executor's position on distribution and the protection that estate accounts give?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The executor may distribute without approved accounts because a receipt clause in the will discharges him automatically."
+        },
+        {
+          "key": "B",
+          "text": "The executor should have the estate accounts approved by the beneficiaries, which gives him protection against later claims of misadministration, although it does not override his duty to account accurately."
+        },
+        {
+          "key": "C",
+          "text": "Estate accounts are required by statute in every estate before distribution."
+        },
+        {
+          "key": "D",
+          "text": "Approval of the accounts by one beneficiary binds all beneficiaries and prevents any later challenge."
+        },
+        {
+          "key": "E",
+          "text": "The executor is personally liable for the whole estate until the residuary beneficiaries sign a deed of release."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "An executor or administrator has a duty to keep proper accounts and to distribute accurately to the correct beneficiaries. There is no statutory requirement to prepare formal estate accounts before distribution, and a receipt clause in a will does not automatically discharge an executor from loss caused by misadministration. The standard protective step, recognised in probate practice and reflected in the Non-Contentious Probate Rules and SRA guidance, is to prepare estate accounts and obtain approval (or the assent) of the beneficiaries. Approved accounts give evidential protection against later allegations that the distribution was wrong, but they do not validate an inaccurate account or protect against fraud or a breach the beneficiaries did not know of. Option A overstates a receipt clause; option C wrongly asserts a statutory duty; option D wrongly treats one beneficiary's approval as binding on others; option E misstates personal liability.",
+      "whyWrong": {
+        "A": "A receipt clause does not automatically discharge an executor from loss caused by misadministration.",
+        "C": "There is no statute requiring formal estate accounts in every estate.",
+        "D": "Approval by one beneficiary does not bind the others or bar their claims.",
+        "E": "The executor is not personally liable for the whole estate merely awaiting a release deed."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Administration of Estates Act 1925, s 25 (duty of personal representatives to exhibit an inventory and account when required)",
+          "url": "https://www.legislation.gov.uk/ukpga/1925/23/section/25"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, para 4.2 (safeguard money and assets entrusted to you by clients and others)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — estate accounts and distribution",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T07:08:15.074Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:58:10.586Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0052",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "administration-of-estates"
+      ],
+      "stem": "Your client's father died last year leaving a valid will by which he gave his house to your client absolutely and the residue of his estate to her brother. The brother is the sole executor and has obtained probate. The executor told your client that the house is hers, gave her the keys and the title deeds, and she has since insured the house and paid the council tax. He has never signed any document. Your client has found a buyer and wants to sell, but the buyer's solicitor says your client cannot show a good title. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The legal estate has not vested in your client: an assent to the vesting of a legal estate must be in writing and signed by the personal representative under section 36(4) of the Administration of Estates Act 1925, so a written assent is now required."
+        },
+        {
+          "key": "B",
+          "text": "The legal estate vested in your client when the executor delivered the title deeds and keys, because delivery of the deeds operates as an assent."
+        },
+        {
+          "key": "C",
+          "text": "The legal estate vested in your client automatically on the grant of probate, because the house was specifically devised to her."
+        },
+        {
+          "key": "D",
+          "text": "The legal estate vested in your client on the executor's oral assent, which relates back to the death, so she can sell now."
+        },
+        {
+          "key": "E",
+          "text": "Your client holds the beneficial interest, and a purchaser takes free of the executor, so no assent is needed for the sale."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "On death the legal estate in the deceased's property vests in his personal representatives, who hold it for the purposes of administration. A beneficiary's beneficial entitlement under a specific devise does not carry the legal estate with it. A personal representative may assent to the vesting of a legal estate in the beneficiary, but section 36(4) of the Administration of Estates Act 1925 requires that an assent to the vesting of a legal estate be in writing, signed by the personal representative, and name the person in whose favour it is given; an assent not in writing is ineffective to pass the legal estate. The executor's oral assurance and delivery of the keys and deeds therefore did not transfer the legal title, however clear his intention. The client is entitled beneficially, but a written assent signed by the executor, or by his own personal representatives, is needed before she can convey the legal estate to a buyer. Options B, C, D and E are wrong: B relies on delivery of deeds, C on probate vesting the house in her, D on an oral assent, and E on the beneficiary's ability to sell without any assent.",
+      "whyWrong": {
+        "B": "Delivery of title deeds and keys does not operate as an assent; section 36(4) requires a written assent signed by the personal representative to pass the legal estate.",
+        "C": "A grant of probate vests the legal estate in the personal representative, not the specific devisee; the beneficiary acquires only a beneficial interest until an assent.",
+        "D": "An oral assent cannot pass a legal estate: section 36(4) provides that an assent not in writing is ineffective to pass a legal estate.",
+        "E": "The purchaser needs the legal estate, which remains in the personal representative; the beneficiary cannot convey it without a written assent."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Administration of Estates Act 1925, s 36(4)",
+          "url": "https://www.legislation.gov.uk/ukpga/1925/23/section/36"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — administration of estates",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T07:08:15.122Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:58:10.586Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0054",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "estate-accounts-and-distribution"
+      ],
+      "stem": "Your client is the sole executor of her father's estate. She paid all the debts of which she was aware and, before distributing the residue to the three beneficiaries, placed a notice in the London Gazette and in a local newspaper circulating in the district where her father's house is situated. The notice required anyone with a claim against the estate to notify her within two months. No one responded. She waited a further month and then distributed the residue. Six months later a builder produces an unpaid invoice for work done for her father two years before his death; she had no knowledge of the invoice or any dispute about it. The builder threatens to sue her personally. What is the best advice?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She is personally liable, because an executor who distributes before every creditor is paid commits a devastavit and must repay the builder from her own funds."
+        },
+        {
+          "key": "B",
+          "text": "She is protected from personal liability because she advertised in the Gazette and a local newspaper, allowed the two-month period to expire, and had no notice of the builder's claim when she distributed."
+        },
+        {
+          "key": "C",
+          "text": "She is protected by the advertisement only if she also gave notice in the Gazette alone, so the newspaper notice is ineffective and she remains liable."
+        },
+        {
+          "key": "D",
+          "text": "She remains liable because she knew the builder had done work for her father, and that knowledge is notice of the claim."
+        },
+        {
+          "key": "E",
+          "text": "She is protected only if the beneficiaries agree to indemnify her, because the section protects trustees but not personal representatives."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 27 of the Trustee Act 1925 allows personal representatives, before conveying or distributing property, to advertise in the Gazette and in a newspaper circulating in the district in which the land is situated, requiring claimants to give particulars within a period of not less than two months. If they then distribute, having regard only to claims of which they actually had notice at that time, they are not liable to a person of whose claim they had no notice: s 27(2). The executor did what the section requires: she advertised in both places, waited more than two months, and had no notice of the builder's invoice when she distributed. She is therefore not personally liable to the builder, whose remedy, if any, lies against the recipients of the estate. Options A, C, D and E are wrong: A ignores s 27, C reverses the dual advertisement requirement, D treats knowledge of the work as notice of the claim when the section requires notice of the claim itself, and E wrongly says the section does not apply to personal representatives.",
+      "whyWrong": {
+        "A": "Section 27 provides a defence to exactly this kind of claim; a distribution made after proper advertisement and without notice of the claim is not a devastavit.",
+        "C": "Section 27 requires advertisement in the Gazette and in a newspaper circulating in the district; the executor did both, so the newspaper notice was necessary and effective.",
+        "D": "The section protects against claims of which the personal representative had no notice; knowing that a builder had done work is not the same as having notice of an unpaid invoice or a claim.",
+        "E": "Section 27 expressly applies to personal representatives as well as trustees, and no beneficiary indemnity is required for its protection."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Trustee Act 1925, s 27",
+          "url": "https://www.legislation.gov.uk/ukpga/1925/19/section/27"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and administration of estates — estate accounts and distribution",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T07:08:15.176Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:58:10.586Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0057",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "post-death-variations"
+      ],
+      "stem": "A woman died in January 2026 leaving a valid will under which her entire estate of GBP 700,000 passes to her son. Ten months after her death, the son and the deceased's daughter, who received nothing under the will, signed a deed by which the son redirects GBP 200,000 of his inheritance to the daughter. The deed is in writing, is signed by both of them, and is otherwise valid. It contains no statement that they intend section 142 of the Inheritance Tax Act 1984 to apply. The estate has not yet been fully distributed. What is the effect of the deed for inheritance tax?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The deed is void for inheritance tax purposes because a variation must be made within six months of the grant of probate."
+        },
+        {
+          "key": "B",
+          "text": "The deed takes effect for inheritance tax as if the deceased had left GBP 200,000 to the daughter, because it was made in writing within two years of death."
+        },
+        {
+          "key": "C",
+          "text": "The deed has no effect for inheritance tax because a post-death variation must be made by the personal representatives rather than by the beneficiaries."
+        },
+        {
+          "key": "D",
+          "text": "The deed is void because the daughter gave no consideration, and a variation requires consideration."
+        },
+        {
+          "key": "E",
+          "text": "The deed is effective at general law to redirect the GBP 200,000, but because it lacks the required statement the son is treated as making a transfer of value of GBP 200,000 to the daughter."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Section 142 of the Inheritance Tax Act 1984 allows the beneficiaries, within two years of death, to vary dispositions taking effect on death so that the variation is treated as made by the deceased. But s 142(2) provides that the section does not apply to a variation unless the instrument contains a statement, made by all the relevant persons, that they intend the subsection to apply. The deed here was made in time and in writing, but it contains no such statement. It is therefore effective at general law to redirect the GBP 200,000, yet it is not read back into the will for inheritance tax. Instead the son is treated as making a transfer of value, a potentially exempt transfer, of GBP 200,000 to his sister when he executes the deed. Options A, B, C and D are wrong: A applies a six-month probate deadline, B ignores the missing statement, C wrongly says personal representatives must make the variation, and D wrongly requires consideration.",
+      "whyWrong": {
+        "A": "The time limit for a variation is two years from the date of death, not six months from the grant of probate, and the deed was made within that period.",
+        "B": "Section 142(2) makes the statement a condition of the special inheritance tax treatment; without it the variation is not read back as a disposition by the deceased.",
+        "C": "A variation under s 142 is made by the persons who benefit under the dispositions, not by the personal representatives, whose involvement is required only where additional tax is payable.",
+        "D": "No consideration is required for a variation; s 142(3) only prevents the special treatment where the variation is made for consideration in money or money's worth."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, s 142(2)",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/142"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and administration of estates — post-death variations",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T07:08:15.222Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:58:10.586Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0063",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "estate-accounts-and-distribution"
+      ],
+      "stem": "An executor has paid all the deceased's debts and inheritance tax and holds the residuary estate for the beneficiaries. Three months after the death, a beneficiary demands immediate payment of her share. Must the executor distribute the estate now?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, because under section 44 of the Administration of Estates Act 1925 a personal representative is not bound to distribute the estate before the expiration of one year from the death."
+        },
+        {
+          "key": "B",
+          "text": "Yes, because the executor has paid all debts and tax, so distribution must be immediate."
+        },
+        {
+          "key": "C",
+          "text": "No, because the executor must always wait two years from the death."
+        },
+        {
+          "key": "D",
+          "text": "Yes, but only if the beneficiary agrees to give a receipt."
+        },
+        {
+          "key": "E",
+          "text": "No, because the executor must obtain a court order before distributing any estate."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 44 of the Administration of Estates Act 1925 provides that, subject to the foregoing provisions of the Act, a personal representative is not bound to distribute the estate of the deceased before the expiration of one year from the death. This period is commonly known as the executor's year and gives the personal representative time to identify and pay debts, tax and liabilities before distributing to beneficiaries. The executor may distribute earlier if satisfied that it is safe to do so, but is not obliged to do so before the year has expired. Here the beneficiary cannot compel immediate distribution three months after the death. Option B is wrong because payment of known debts and tax does not remove the protection of section 44; option C is wrong because the period is one year, not two years; option D is wrong because a receipt does not entitle the beneficiary to compel early distribution; and option E is wrong because no court order is required for distribution.",
+      "whyWrong": {
+        "B": "Paying known debts and tax does not remove the protection of section 44 before the executor's year has expired.",
+        "C": "The statutory period is one year from death, not two years.",
+        "D": "A receipt from the beneficiary does not entitle her to compel early distribution.",
+        "E": "No court order is required before the executor distributes the estate."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Administration of Estates Act 1925, s 44",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/44"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — estate accounts and distribution: executor's year",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T07:08:15.253Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:58:10.586Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0066",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "post-death-variations"
+      ],
+      "stem": "The beneficiaries of a deceased's estate wish to redirect part of their inheritance to another family member for tax purposes within two years of the death. Which statutory provision allows a deed of variation to be treated, for inheritance tax purposes, as if it had been made by the deceased?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 1(1A) of the Inheritance (Provision for Family and Dependants) Act 1975."
+        },
+        {
+          "key": "B",
+          "text": "Section 46 of the Administration of Estates Act 1925."
+        },
+        {
+          "key": "C",
+          "text": "Section 44 of the Administration of Estates Act 1925."
+        },
+        {
+          "key": "D",
+          "text": "Section 7 of the Inheritance Tax Act 1984."
+        },
+        {
+          "key": "E",
+          "text": "Section 142 of the Inheritance Tax Act 1984."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Section 142 of the Inheritance Tax Act 1984 provides that where a variation of the disposition of a deceased person's estate is made within two years after the death by an instrument in writing executed by the person or persons who would otherwise be entitled, the variation is treated for inheritance tax purposes as if it had been effected by the deceased's will or intestacy. The variation must not be made for consideration in money or money's worth. Corresponding capital gains tax treatment is provided by section 62(6) of the Taxation of Chargeable Gains Act 1992. Here a deed of variation within two years may redirect the inheritance with the stated inheritance tax effect under section 142. Option B is wrong because section 46 concerns intestacy distribution; option C is wrong because section 44 concerns postponement of distribution; option D is wrong because section 7 sets inheritance tax rates; and option A is wrong because section 1(1A) concerns claims by cohabitants for family provision.",
+      "whyWrong": {
+        "B": "Section 46 of the Administration of Estates Act 1925 concerns the distribution of estates on intestacy, not deeds of variation.",
+        "C": "Section 44 of the Administration of Estates Act 1925 concerns the personal representative's power to postpone distribution.",
+        "D": "Section 7 of the Inheritance Tax Act 1984 sets the rates of inheritance tax, not the treatment of deeds of variation.",
+        "A": "Section 1(1A) of the Inheritance (Provision for Family and Dependants) Act 1975 concerns claims by cohabitants, not variations of dispositions."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, s 142",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/142"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — post-death variations: deeds of variation",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T07:08:15.297Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:58:10.586Z",
         "disputesResolved": 0
       }
     },

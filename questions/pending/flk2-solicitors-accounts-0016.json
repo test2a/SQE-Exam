@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-solicitors-accounts-0016",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "solicitors-accounts",
   "topics": [
@@ -23,7 +23,7 @@
     },
     {
       "key": "D",
-      "text": "A report is never required if the firm uses a third-party managed account for all client money."
+      "text": "A report is never required if the firm uses a third-party managed account for some client money while still holding client money in its client account."
     },
     {
       "key": "E",
@@ -31,17 +31,17 @@
     }
   ],
   "answer": "C",
-  "reasoning": "Under rule 12 of the SRA Accounts Rules 2019 a firm must obtain an accountant's report on its compliance with the rules, qualifying rules and record-keeping requirements, covering an accounting period of not more than 12 months, generally once every 12 months (often referred to as annually), and must deliver it to the SRA within six months of the end of that reporting period. Rule 12.7 and following set out limited exemptions, for example where the firm holds only very small amounts of client money for a short time or is a recognised body complying with certain conditions. A firm that holds client money must therefore obtain a report unless an exemption applies; it cannot wait to be asked. Option A is wrong because six-monthly reports are not required generally; option B invents a turnover threshold; option D is wrong because use of a third-party managed account does not by itself remove the reporting duty; option E is wrong because the duty is a positive one.",
+  "reasoning": "Under rule 12.1 of the SRA Accounts Rules 2019 a firm that has at any time during an accounting period held or received client money must obtain an accountant's report for that accounting period within six months of the end of the period, and must deliver it to the SRA within six months of the end of the period only if the report is qualified to show a failure to comply with the Rules such that money belonging to clients or third parties is, has been or is likely to be placed at risk. An accounting period is ordinarily 12 months. Rule 12.2 sets out limited exemptions: where all client money held or received during the period is from the Legal Aid Agency, or where the statement or passbook balance of client money does not exceed an average of £10,000 and a maximum of £250,000. A firm that holds client money must therefore obtain a report unless an exemption applies; it cannot wait to be asked. Option A is wrong because six-monthly reports are not required generally; option B invents a turnover threshold; option D is wrong because a firm that still holds client money in its client account is not exempt merely because it also uses a third-party managed account for some money; and option E is wrong because the duty is a positive one.",
   "whyWrong": {
     "A": "Reports are not generally required every six months under the Accounts Rules 2019.",
     "B": "There is no GBP 1 million turnover condition for the reporting duty.",
-    "D": "Using a third-party managed account does not automatically remove the duty to obtain a report where client money is held.",
+    "D": "A firm that still holds client money in its client account is not exempt merely because it also uses a third-party managed account for some money; the rule 12.1 duty remains.",
     "E": "The duty to obtain a report is a positive obligation and does not depend on the SRA asking."
   },
   "authorities": [
     {
       "type": "regulation",
-      "cite": "SRA Accounts Rules 2019, rule 12 (accountant's reports)",
+      "cite": "SRA Accounts Rules 2019, rr 12.1 and 12.2 (accountant's reports)",
       "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
     }
   ],
