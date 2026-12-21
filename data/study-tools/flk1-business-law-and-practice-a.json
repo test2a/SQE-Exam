@@ -1,0 +1,823 @@
+{
+  "schemaVersion": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "lawAsOf": "2026-12-14",
+  "reviewedAt": "2026-12-21",
+  "tools": [
+    {
+      "id": "st-flk1-business-law-and-practice-business-vehicles-guide",
+      "topic": "business-vehicles",
+      "type": "guide",
+      "title": "Choosing a business vehicle: sole trader, partnership, LLP or company",
+      "summary": "Compares the four main business vehicles by legal personality, owner liability, formalities, tax treatment and continuity.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Partnership Act 1890, ss 1 and 9", "url": "https://www.legislation.gov.uk/ukpga/1890/39/section/1" },
+        { "type": "statute", "cite": "Limited Liability Partnerships Act 2000, ss 1, 2 and 8", "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1" },
+        { "type": "statute", "cite": "Companies Act 2006, ss 7, 16, 154, 271, 755 and 763", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/7" },
+        { "type": "case", "cite": "Salomon v A Salomon and Co Ltd [1897] AC 22" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "The four core vehicles",
+            "body": "A sole trader is an individual carrying on business with no separate legal personality, so the owner is personally liable for all business debts and contracts. A partnership arises under Partnership Act 1890 s 1 where two or more persons carry on a business in common with a view of profit; it has no separate legal personality in England and Wales and partners are jointly and severally liable for firm debts under s 9. An LLP is a body corporate with separate legal personality under Limited Liability Partnerships Act 2000 s 1(2) and requires at least two members. A company is formed under Companies Act 2006 s 7 and becomes a body corporate under s 16(2)."
+          },
+          {
+            "heading": "Liability, continuity and tax",
+            "body": "Sole traders and partners bear unlimited personal liability for business obligations, subject to any personal guarantees or wrongful trading liability in incorporated vehicles. An LLP and a company own their own property and continue in existence despite changes in membership. Members of an LLP have limited liability, generally restricted to their contributions on winding up under LLPA 2000 s 1(4). Companies and LLPs are registered at Companies House and must file accounts and confirmation statements; sole traders and partnerships are not registered there. Sole traders, partnerships and LLPs are tax transparent, with members taxed on their share of profits, while a company pays corporation tax and shareholders are taxed on dividends."
+          },
+          {
+            "heading": "Choosing and exam traps",
+            "body": "Choice depends on risk tolerance, funding needs, management style, privacy, continuity and compliance cost. Only a public limited company may offer shares to the public under CA 2006 s 755; a private company cannot. A private company needs at least one director under s 154(1); a public company needs at least two directors under s 154(2), a company secretary under s 271 and at least £50,000 nominal allotted share capital under s 763. Common traps: an LLP is not a partnership at law, and a partner is liable for the whole firm debt because liability is joint and several, not merely joint."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-vehicles-chart",
+      "topic": "business-vehicles",
+      "type": "chart",
+      "title": "Business vehicles compared: personality, liability and formalities",
+      "summary": "A comparison table of sole trader, partnership, LLP, private company and public company across four key legal features.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Partnership Act 1890, ss 1 and 9" },
+        { "type": "statute", "cite": "Limited Liability Partnerships Act 2000, ss 1, 2 and 8", "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1" },
+        { "type": "statute", "cite": "Companies Act 2006, ss 7, 16, 154, 271 and 763", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/7" }
+      ],
+      "content": {
+        "columns": ["Vehicle", "Legal personality", "Owner liability", "Key formalities"],
+        "rows": [
+          ["Sole trader", "None; the individual is the business", "Unlimited personal liability", "No Companies House registration; business name rules apply"],
+          ["General partnership", "None in England and Wales; partners own firm property jointly", "Joint and several unlimited liability under s 9", "Partnership agreement advisable; default rules in Partnership Act 1890 s 24"],
+          ["Limited liability partnership", "Body corporate with separate legal personality under LLPA 2000 s 1(2)", "Limited to contributions on winding up under s 1(4), subject to guarantees and wrongful trading", "Two or more members; at least two designated members under s 8; register at Companies House"],
+          ["Private limited company", "Body corporate with separate legal personality under CA 2006 s 16(2)", "Shareholders limited to unpaid amounts on their shares", "One or more subscribers; at least one director under s 154(1); articles; register at Companies House"],
+          ["Public limited company", "Body corporate with separate legal personality", "Shareholders limited to unpaid amounts on their shares", "At least two directors under s 154(2); company secretary under s 271; at least £50,000 nominal allotted share capital under s 763"]
+        ],
+        "note": "Sole traders, partnerships and LLPs are tax transparent, with members taxed on profits; companies pay corporation tax and shareholders are taxed on distributions."
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-vehicles-flowchart",
+      "topic": "business-vehicles",
+      "type": "flowchart",
+      "title": "Flowchart: selecting a business vehicle for an SQE problem",
+      "summary": "A decision path that tests number of owners, limited liability, funding needs and compliance before choosing a vehicle.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Partnership Act 1890, ss 1 and 9" },
+        { "type": "statute", "cite": "Limited Liability Partnerships Act 2000, ss 1, 2 and 8", "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1" },
+        { "type": "statute", "cite": "Companies Act 2006, ss 7, 154, 271, 755 and 763", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/7" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Count the owners and assess risk",
+            "detail": "If one individual runs the business and accepts unlimited personal liability, a sole trader is the default. If the owner wants limited liability or a separate legal entity, move to the incorporated options.",
+            "branches": ["Single owner, limited liability wanted -> private company", "Two or more owners -> step 2"]
+          },
+          {
+            "title": "Test whether a partnership exists",
+            "detail": "A partnership exists where two or more persons carry on a business in common with a view of profit under Partnership Act 1890 s 1. Sharing profits is prima facie evidence under s 2 but is not conclusive; a written agreement is advisable because s 24 default rules otherwise apply.",
+            "branches": ["Partners accept unlimited joint and several liability -> general partnership", "Limited liability wanted -> LLP or company"]
+          },
+          {
+            "title": "Check LLP membership requirements",
+            "detail": "An LLP requires two or more members associated for a lawful business with a view to profit under LLPA 2000 s 2, and at least two designated members under s 8. If there are fewer than two designated members, every member is treated as designated."
+          },
+          {
+            "title": "Check company type and funding",
+            "detail": "Only a public limited company may offer shares to the public under CA 2006 s 755. A private company needs one director under s 154(1); a public company needs two directors under s 154(2), a secretary under s 271 and at least £50,000 nominal allotted share capital under s 763.",
+            "branches": ["Shares to be offered to the public -> public limited company", "No public offer -> private limited company or LLP"]
+          },
+          {
+            "title": "Confirm tax, privacy and compliance",
+            "detail": "Partnerships and LLPs are tax transparent and members are taxed on their share of profits. Companies pay corporation tax and must file accounts and confirmation statements. Weigh privacy, continuity, cost and administrative burden before finalising the choice."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-vehicles-flashcards",
+      "topic": "business-vehicles",
+      "type": "flashcards",
+      "title": "Business vehicles: active recall flashcards",
+      "summary": "Six flashcards on legal personality, liability, minimum membership and key company law requirements for each vehicle.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Partnership Act 1890, ss 1 and 9" },
+        { "type": "statute", "cite": "Limited Liability Partnerships Act 2000, ss 1, 2 and 8", "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1" },
+        { "type": "statute", "cite": "Companies Act 2006, ss 154, 271, 755 and 763", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/154" }
+      ],
+      "content": {
+        "cards": [
+          { "front": "Does a general partnership have a separate legal personality in England and Wales?", "back": "No. It is a relationship between partners under Partnership Act 1890 s 1, and partners are jointly and severally liable for firm debts under s 9." },
+          { "front": "What is the minimum membership of an LLP, and how many designated members are needed?", "back": "At least two members under LLPA 2000 s 2, and at least two designated members under s 8; if fewer than two are designated, every member is treated as designated." },
+          { "front": "Is an LLP taxed as a company?", "back": "No. An LLP is a body corporate but is tax transparent, so members are taxed on their share of profits in the same way as partners." },
+          { "front": "How many directors must a private company and a public company have?", "back": "A private company at least one director under CA 2006 s 154(1); a public company at least two directors under s 154(2). At least one director must be a natural person under s 155." },
+          { "front": "What minimum nominal share capital must a public limited company have?", "back": "At least £50,000 allotted share capital nominal value, or the prescribed euro equivalent, under CA 2006 s 763." },
+          { "front": "Can a sole trader avoid personal liability by trading under a business name?", "back": "No. A business name does not create a separate legal entity, so the sole trader remains personally liable for business debts and obligations." }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-partnership-law-guide",
+      "topic": "partnership-law",
+      "type": "guide",
+      "title": "Partnership law: formation, authority, liability and dissolution",
+      "summary": "Explains how partnerships are formed, when partners bind the firm, how liability works and how a partnership is dissolved.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Partnership Act 1890, ss 1, 2, 5, 9, 24, 32, 35 and 44" },
+        { "type": "case", "cite": "Khan v Miah [2000] 1 WLR 2123" },
+        { "type": "case", "cite": "Blisset v Daniel (1853) 10 Hare 493" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Formation and the partnership agreement",
+            "body": "Partnership Act 1890 s 1 defines a partnership as the relation which subsists between persons carrying on a business in common with a view of profit. No formalities are required: a partnership may be created by an oral or written agreement or inferred from conduct, though a written agreement is strongly advisable. Section 2 sets out rules for determining whether a partnership exists, including that sharing profits is prima facie evidence but not conclusive. Subject to any agreement, s 24 supplies default rules: equal sharing of capital and profits, no remuneration for management, and ordinary decisions by majority."
+          },
+          {
+            "heading": "Authority and liability to third parties",
+            "body": "Under Partnership Act 1890 s 5 every partner is an agent of the firm for the purpose of the business, so an act done in the usual way of business of the kind carried on by the firm binds the firm unless the partner has no actual authority and the third party knows that or does not know or believe the person is a partner. Restrictions in the partnership agreement bind a third party only if that person has notice of them under s 8. Partners are jointly and severally liable for firm debts under s 9 and for wrongful acts in the ordinary course under s 10, so a creditor may sue one partner for the full amount."
+          },
+          {
+            "heading": "Dissolution and winding up",
+            "body": "A partnership may be dissolved by expiration of a fixed term, by notice from a partner in a partnership at will under s 32(c), by death or bankruptcy under s 33 subject to contrary agreement, by illegality under s 34, or by a court order under s 35 on grounds such as permanent incapacity, prejudicial conduct, persistent breach, business only carried on at a loss, or just and equitable grounds. A majority cannot expel a partner unless the agreement expressly confers that power under s 25, and the power must be exercised in good faith: Blisset v Daniel. On dissolution, s 44 applies firm assets to debts to non-partners, then partners' advances, then capital, then surplus in profit-sharing proportions."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-partnership-law-chart",
+      "topic": "partnership-law",
+      "type": "chart",
+      "title": "Partnership default rules and whether the agreement can change them",
+      "summary": "A table of key Partnership Act 1890 s 24 and related default rules, showing what applies if the partnership agreement is silent.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Partnership Act 1890, ss 24, 25, 26 and 32" },
+        { "type": "case", "cite": "Blisset v Daniel (1853) 10 Hare 493" }
+      ],
+      "content": {
+        "columns": ["Issue", "Default rule if agreement is silent", "Can partners agree otherwise?"],
+        "rows": [
+          ["Capital, profits and losses", "Partners share equally in capital and profits and contribute equally to losses under s 24(1)", "Yes, by express or implied agreement under s 19"],
+          ["Interest on advances", "A partner advancing more than agreed capital receives 5% interest per annum from the date of payment under s 24(3)", "Yes, by agreement"],
+          ["Management and remuneration", "Every partner may take part in management under s 24(5), but no partner is entitled to remuneration for acting in the business under s 24(6)", "Yes, by agreement"],
+          ["New partners and change of business", "No new partner may be introduced without consent of all existing partners under s 24(7); no change may be made to the nature of the business without consent of all under s 24(8)", "Yes, but the default requires unanimity"],
+          ["Expulsion of a partner", "No majority can expel a partner unless a power to do so has been conferred by express agreement under s 25", "Yes, but the power must be exercised in good faith: Blisset v Daniel"],
+          ["Dissolution of a partnership at will", "Any partner may dissolve by giving notice to all other partners under s 32(c); death or bankruptcy dissolves under s 33 unless the agreement provides otherwise", "Yes, by agreement"]
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-partnership-law-flowchart",
+      "topic": "partnership-law",
+      "type": "flowchart",
+      "title": "Flowchart: partnership problem-solving path",
+      "summary": "A five-step path through existence, agreement terms, authority, liability and dissolution of a general partnership.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Partnership Act 1890, ss 1, 2, 5, 9, 24, 32, 35 and 44" },
+        { "type": "case", "cite": "Khan v Miah [2000] 1 WLR 2123" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Does a partnership exist?",
+            "detail": "Apply Partnership Act 1890 s 1 and the s 2 rules: is there a business carried on in common with a view of profit? Look at the substance of the arrangement and conduct, not just the label, as in Khan v Miah.",
+            "branches": ["No business in common with a view to profit -> not a partnership", "Yes -> step 2"]
+          },
+          {
+            "title": "What are the terms between the partners?",
+            "detail": "Check for an express or implied agreement, which may displace the s 24 default rules. Variation of the mutual rights and duties requires the consent of all partners under s 19. If the agreement is silent, apply s 24."
+          },
+          {
+            "title": "Is the act binding on the firm?",
+            "detail": "Under s 5, a partner's act in the usual way of business of the kind carried on by the firm binds the firm unless the partner lacks actual authority and the third party knows that or does not know or believe the person is a partner. Under s 8 a restriction binds a third party only if that person has notice.",
+            "branches": ["Third party had notice of restriction -> firm not bound", "No notice and usual course -> firm bound"]
+          },
+          {
+            "title": "Who is liable?",
+            "detail": "Partners are jointly and severally liable for firm debts under s 9 and for wrongful acts in the ordinary course under s 10. An incoming partner is not liable for prior debts under s 17(1), while a retiring partner remains liable for prior debts and for later debts to creditors without notice of retirement under s 17 and s 36."
+          },
+          {
+            "title": "Has the partnership dissolved, and how are assets applied?",
+            "detail": "Check the dissolution events in ss 32 to 35, including notice for a partnership at will, death or bankruptcy, illegality, and court dissolution under s 35. On dissolution apply s 44: pay debts to non-partners, repay advances, repay capital, then divide surplus in profit-sharing proportions."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-partnership-law-flashcards",
+      "topic": "partnership-law",
+      "type": "flashcards",
+      "title": "Partnership law: active recall flashcards",
+      "summary": "Six flashcards on partnership definition, authority, liability, default rules, dissolution and distribution of assets.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Partnership Act 1890, ss 1, 2, 5, 9, 24, 32, 35 and 44" },
+        { "type": "case", "cite": "Khan v Miah [2000] 1 WLR 2123" }
+      ],
+      "content": {
+        "cards": [
+          { "front": "What is the statutory definition of a partnership?", "back": "The relation which subsists between persons carrying on a business in common with a view of profit under Partnership Act 1890 s 1." },
+          { "front": "Does sharing profits automatically create a partnership?", "back": "No. Sharing profits is prima facie evidence of partnership under s 2(3), but the s 2 rules look at the whole relationship; a lender or employee may share profits without being a partner." },
+          { "front": "When is a partner's act binding on the firm under s 5?", "back": "When the act is for carrying on business of the kind carried on by the firm in the usual way, unless the partner has no actual authority and the third party knows that or does not know or believe the person is a partner." },
+          { "front": "How are partners liable for firm debts?", "back": "Jointly and severally under s 9, so a creditor may recover the whole debt from any one partner, who may then seek contribution from the others." },
+          { "front": "On what grounds may the court dissolve a partnership under s 35?", "back": "Permanent incapacity, conduct prejudicial to the business, persistent breach of the partnership agreement, business carried on only at a loss, or any other circumstance making dissolution just and equitable." },
+          { "front": "In what order are partnership assets applied on dissolution?", "back": "Pay debts and liabilities to non-partners, then repay partners' advances, then repay partners' capital, then divide any surplus in the proportions in which profits were shared under s 44." }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-llp-law-guide",
+      "topic": "llp-law",
+      "type": "guide",
+      "title": "Limited liability partnerships: incorporation, members and liability",
+      "summary": "Explains how an LLP is formed, the statutory default rules between members, and how member liability and dissolution work.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Limited Liability Partnerships Act 2000, ss 1, 2, 3, 4, 6 and 8", "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1" },
+        { "type": "regulation", "cite": "Limited Liability Partnerships Regulations 2001 (SI 2001/1090), regs 7 and 8", "url": "https://www.legislation.gov.uk/uksi/2001/1090/regulation/7" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Incorporation and separate legal personality",
+            "body": "An LLP is a new form of legal entity under Limited Liability Partnerships Act 2000 s 1(1) and a body corporate with legal personality separate from its members under s 1(2). It has unlimited capacity under s 1(3), and s 1(5) provides that partnership law does not generally apply to it. An LLP is incorporated by registration under s 3 after two or more persons associated for carrying on a lawful business with a view to profit subscribe their names to an incorporation document under s 2. The subscribers become members on incorporation under s 4, and the LLP must have at least two designated members under s 8, although if fewer than two are designated every member is treated as designated."
+          },
+          {
+            "heading": "Members, default rules and liability",
+            "body": "Every member is an agent of the LLP under s 6(1), but the LLP is not bound by a member's act where the member lacks actual authority and the third party knows that or does not know or believe the person is a member under s 6(2). The LLP is liable for a member's wrongful act or omission in the course of business under s 6(4). If the LLP agreement is silent, Limited Liability Partnerships Regulations 2001 reg 7 supplies default rules: members share equally in capital and profits, no member is entitled to remuneration, ordinary matters are decided by majority, and a member must account for competing business profits and secret benefits. Liability is generally limited to contributions on winding up under s 1(4), subject to personal guarantees, fraud and wrongful trading."
+          },
+          {
+            "heading": "Dissolution and exam traps",
+            "body": "Because an LLP has separate legal personality, it continues despite the death, retirement or bankruptcy of a member, unlike a general partnership. Changes in membership and designated member status must be notified to Companies House. Winding up is governed by insolvency legislation as applied to LLPs, and members may be required to contribute to assets. Exam traps: an LLP is not a partnership at law despite its name; members are agents of the LLP rather than of each other; reg 7 contains no default duty of good faith and no 5% interest on advances, unlike Partnership Act 1890 s 24; and if designated members fall below two, every member becomes designated under s 8(2)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-llp-law-chart",
+      "topic": "llp-law",
+      "type": "chart",
+      "title": "General partnership and LLP compared on key legal features",
+      "summary": "A comparison table showing how LLPs differ from general partnerships on personality, liability, default rules, continuity and filing.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Partnership Act 1890, ss 1, 9, 24 and 33" },
+        { "type": "statute", "cite": "Limited Liability Partnerships Act 2000, ss 1, 2, 6 and 8", "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1" },
+        { "type": "regulation", "cite": "Limited Liability Partnerships Regulations 2001 (SI 2001/1090), reg 7", "url": "https://www.legislation.gov.uk/uksi/2001/1090/regulation/7" }
+      ],
+      "content": {
+        "columns": ["Feature", "General partnership", "Limited liability partnership"],
+        "rows": [
+          ["Legal personality", "No separate legal personality in England and Wales", "Body corporate with separate legal personality under LLPA 2000 s 1(2)"],
+          ["Liability of owners", "Partners jointly and severally liable without limit under Partnership Act 1890 s 9", "LLP liable for its debts; members limited to contributions on winding up under LLPA 2000 s 1(4), subject to guarantees and wrongful trading"],
+          ["Default internal rules", "Partnership Act 1890 s 24, including equal capital and profits and 5% interest on advances", "LLP Regulations 2001 reg 7, including equal capital and profits but no default remuneration, no 5% interest on advances and no default duty of good faith"],
+          ["Effect of death or retirement", "Death or bankruptcy may dissolve the partnership under s 33 unless the agreement provides otherwise", "LLP continues as a separate legal entity; membership changes are registered at Companies House"],
+          ["Public filing", "No Companies House registration or accounts filing", "Must file accounts and confirmation statements and notify changes at Companies House"],
+          ["Tax treatment", "Tax transparent; partners taxed on share of profits", "Tax transparent; members taxed on share of profits"]
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-llp-law-flowchart",
+      "topic": "llp-law",
+      "type": "flowchart",
+      "title": "Flowchart: LLP formation, authority and liability analysis",
+      "summary": "A five-step application path covering LLP status, designated members, member authority, default rules and liability.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Limited Liability Partnerships Act 2000, ss 1, 2, 6 and 8", "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1" },
+        { "type": "regulation", "cite": "Limited Liability Partnerships Regulations 2001 (SI 2001/1090), regs 7 and 8", "url": "https://www.legislation.gov.uk/uksi/2001/1090/regulation/7" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Is the entity an LLP?",
+            "detail": "An LLP is a body corporate incorporated under LLPA 2000 s 1 and s 3. It requires two or more persons associated for carrying on a lawful business with a view to profit who subscribe to an incorporation document under s 2. Unlike a partnership, it has separate legal personality and unlimited capacity.",
+            "branches": ["No incorporation under the Act -> general partnership or company analysis", "Incorporated as an LLP -> step 2"]
+          },
+          {
+            "title": "Identify designated members",
+            "detail": "Under LLPA 2000 s 8 at least two members must be designated members. If there would otherwise be no designated members or only one, every member is treated as designated under s 8(2). Designated members handle filings, accounts and other administrative duties."
+          },
+          {
+            "title": "Is the member's act binding on the LLP?",
+            "detail": "Under s 6(1) every member is an agent of the LLP. Under s 6(2) the LLP is not bound where the member had no actual authority and the third party knew that or did not know or believe the person was a member. Under s 6(3) a former member still appears to have authority unless notice of cessation is given or filed."
+          },
+          {
+            "title": "What internal default rules apply?",
+            "detail": "The LLP agreement governs first. If silent, LLP Regulations 2001 reg 7 applies: equal share of capital and profits, indemnity for proper payments, participation in management, no remuneration, consent of all for new members, majority for ordinary matters, inspection of books, full information, and accounting for competing business or secret benefits. Reg 8 requires express agreement for expulsion."
+          },
+          {
+            "title": "Who bears liability?",
+            "detail": "The LLP is liable for its debts and for a member's wrongful act in the course of business under s 6(4). Members are generally protected beyond their capital contributions under s 1(4), but may be personally liable on personal guarantees, for fraudulent or wrongful trading, or for personal misfeasance."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-llp-law-flashcards",
+      "topic": "llp-law",
+      "type": "flashcards",
+      "title": "LLP law: active recall flashcards",
+      "summary": "Six flashcards on LLP legal personality, designated members, default rules, agency and member liability.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Limited Liability Partnerships Act 2000, ss 1, 2, 6 and 8", "url": "https://www.legislation.gov.uk/ukpga/2000/12/section/1" },
+        { "type": "regulation", "cite": "Limited Liability Partnerships Regulations 2001 (SI 2001/1090), reg 7", "url": "https://www.legislation.gov.uk/uksi/2001/1090/regulation/7" }
+      ],
+      "content": {
+        "cards": [
+          { "front": "Is an LLP a partnership at law?", "back": "No. It is a body corporate with separate legal personality under LLPA 2000 s 1(2), and partnership law does not generally apply under s 1(5)." },
+          { "front": "What happens if an LLP has fewer than two designated members?", "back": "Under LLPA 2000 s 8(2) every member is treated as a designated member." },
+          { "front": "What default profit-sharing rule applies to an LLP without an agreement?", "back": "Members share equally in the capital and profits of the LLP under LLP Regulations 2001 reg 7(1)." },
+          { "front": "Does an LLP member have a default right to remuneration?", "back": "No. Reg 7(4) provides that no member is entitled to remuneration for acting in the business or management of the LLP." },
+          { "front": "Are LLP members personally liable for the LLP's debts?", "back": "Not generally. The LLP is liable and members' liability is limited to contributions on winding up under LLPA 2000 s 1(4), subject to personal guarantees, fraud and wrongful trading." },
+          { "front": "Does an LLP dissolve when a member dies or retires?", "back": "No. It has separate legal personality and continues in existence; changes in membership and designated member status are notified to Companies House." }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-formation-and-constitution-guide",
+      "topic": "company-formation-and-constitution",
+      "type": "guide",
+      "title": "Company formation, constitution and model articles",
+      "summary": "Explains company registration, the role of the memorandum and articles, model articles and how the constitution can be amended.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 7, 8, 9, 12, 15, 16, 18, 20, 21 and 22", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/7" },
+        { "type": "regulation", "cite": "Companies (Model Articles) Regulations 2008 (SI 2008/3229), Schedule 1" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Formation and registration",
+            "body": "A company is formed under Companies Act 2006 s 7 by one or more persons subscribing their names to a memorandum under s 8 and complying with the registration requirements in ss 9 to 13. The application under s 9 must state the proposed name, jurisdiction, whether liability is limited and whether the company is private or public, that the subscribers wish to form the company for lawful purposes, the appropriate registered office address under s 86(2), a registered email address, a statement of capital or guarantee, proposed officers under s 12 with identity verification confirmation, a statement of initial significant control under s 12A, and the intended principal business activities. The registrar registers the company under s 14 and issues a certificate of incorporation under s 15, which is conclusive evidence of registration."
+          },
+          {
+            "heading": "Memorandum, articles and model articles",
+            "body": "The memorandum under s 8 is a short prescribed statement that the subscribers wish to form the company, agree to become members and, for a company with share capital, agree to take at least one share each. It is not an objects clause and cannot be amended after incorporation. The articles under s 18 are the company's internal rulebook, governing decision-making, shares and officers. Under s 20 the relevant model articles apply by default if no articles are registered or to the extent registered articles do not exclude or modify them. The Companies (Model Articles) Regulations 2008 SI 2008/3229 prescribe separate model articles for private companies limited by shares, companies limited by guarantee and public companies."
+          },
+          {
+            "heading": "Amendment and exam traps",
+            "body": "Articles may be amended by special resolution under s 21, requiring at least 75% of votes cast. An entrenched provision under s 22 may only be made on formation or by unanimous agreement of all members, and can only be amended or removed by all members or a court order. Under s 33 the articles bind the company and its members as a statutory contract. Exam traps: the memorandum is not the main constitutional document; model articles apply only so far as they are not excluded or modified; a certificate of incorporation is conclusive evidence under s 15(4); and a promoter who contracts on behalf of a company before incorporation is personally liable unless the contract is novated: s 51 and Kelner v Baxter (1866) LR 2 CP 174."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-formation-and-constitution-chart",
+      "topic": "company-formation-and-constitution",
+      "type": "chart",
+      "title": "Company constitution: documents, sources and amendment routes",
+      "summary": "A table comparing the memorandum, articles, model articles, entrenched provisions and shareholders' agreements.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 8, 18, 20, 21, 22 and 33", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/18" },
+        { "type": "regulation", "cite": "Companies (Model Articles) Regulations 2008 (SI 2008/3229)" }
+      ],
+      "content": {
+        "columns": ["Document or rule", "Source", "Purpose", "Can it be changed?"],
+        "rows": [
+          ["Memorandum", "CA 2006 s 8 and Companies (Registration) Regulations 2008", "Prescribed statement that subscribers wish to form the company, become members and take at least one share each", "Cannot be amended after incorporation"],
+          ["Articles of association", "CA 2006 s 18", "Internal rules on directors, decision-making, shares and administration", "Amended by special resolution under s 21 (75% majority)"],
+          ["Model articles", "CA 2006 s 20 and SI 2008/3229", "Default articles applied if not registered or not excluded or modified", "Excluded or modified by registered articles; amended by special resolution"],
+          ["Entrenched provision", "CA 2006 s 22", "Protects specified articles by requiring conditions more restrictive than a special resolution", "Only by agreement of all members or court order under s 22(3)"],
+          ["Shareholders' agreement", "Contract law between the parties", "Personal rights and obligations between shareholders, not part of the constitution", "By agreement of the parties under general contract law"]
+        ],
+        "note": "The articles form a statutory contract between the company and its members under s 33, but a shareholders' agreement is a private contract that binds only its parties."
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-formation-and-constitution-flowchart",
+      "topic": "company-formation-and-constitution",
+      "type": "flowchart",
+      "title": "Flowchart: incorporating a company and adopting a constitution",
+      "summary": "A five-step path from choosing a company type to post-incorporation filing and identity verification obligations.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 7, 8, 9, 12, 15, 16, 18, 20 and 21", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/9" },
+        { "type": "regulation", "cite": "Companies (Model Articles) Regulations 2008 (SI 2008/3229)" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Choose the company type",
+            "detail": "Decide between a private company limited by shares, limited by guarantee, unlimited company or public limited company. A public company needs at least two directors under s 154(2), a secretary under s 271 and at least £50,000 nominal allotted share capital under s 763.",
+            "branches": ["Private company limited by shares -> most common choice", "Public limited company -> check capital and officer requirements first"]
+          },
+          {
+            "title": "Prepare the registration documents",
+            "detail": "Deliver the memorandum under s 8 and an application under s 9 stating the name, jurisdiction, lawful purpose, appropriate registered office under s 86(2), registered email address, statement of capital under s 10, proposed officers under s 12 with identity verification confirmation, initial PSC statement under s 12A, articles or model articles, and principal business activities, with a statement of compliance under s 13."
+          },
+          {
+            "title": "Adopt the constitution",
+            "detail": "Choose model articles in full, model articles with amendments, or bespoke articles. Articles must be a single numbered document under s 18(3). Model articles apply by default under s 20 to the extent not excluded or modified. Any entrenched provision must be included on formation or agreed by all members under s 22."
+          },
+          {
+            "title": "Registration and certificate",
+            "detail": "If satisfied, the registrar registers the company under s 14 and issues a certificate of incorporation under s 15. The certificate is conclusive evidence that registration requirements were met under s 15(4). The company exists from the date of incorporation under s 16(1); subscribers become members and proposed officers are deemed appointed under s 16(5) and (6).",
+            "branches": ["Certificate issued -> company exists", "Application rejected -> no company yet; promoter may be personally liable on pre-incorporation contracts under s 51"]
+          },
+          {
+            "title": "Complete post-incorporation compliance",
+            "detail": "Keep a register of members under s 113 at the registered office or SAIL. Notify Companies House of changes within the required period. Identity verification has been mandatory for new directors and PSCs since 18 November 2025, and the transition period for existing directors and PSCs ended on 17 November 2026."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-formation-and-constitution-flashcards",
+      "topic": "company-formation-and-constitution",
+      "type": "flashcards",
+      "title": "Company formation and constitution: active recall flashcards",
+      "summary": "Six flashcards on the memorandum, articles, model articles, entrenchment, the certificate of incorporation and directors.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 8, 15, 18, 20, 21, 22, 33, 154 and 155", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/8" },
+        { "type": "regulation", "cite": "Companies (Model Articles) Regulations 2008 (SI 2008/3229)" }
+      ],
+      "content": {
+        "cards": [
+          { "front": "What does the memorandum of association contain under CA 2006?", "back": "A prescribed statement that the subscribers wish to form the company, agree to become members and, for a company with share capital, take at least one share each under s 8. It cannot be amended after incorporation." },
+          { "front": "When do the model articles apply?", "back": "By default under s 20 if no articles are registered, or to the extent that registered articles do not exclude or modify them." },
+          { "front": "How can articles of association be amended?", "back": "By special resolution under s 21, requiring at least 75% of votes cast, subject to any entrenched provision under s 22." },
+          { "front": "What is an entrenched provision?", "back": "A provision in the articles making specified articles amendable or removable only by conditions more restrictive than a special resolution. It may only be made on formation or by unanimous agreement, and changed only by all members or court order under s 22." },
+          { "front": "What is the effect of the certificate of incorporation?", "back": "It is conclusive evidence that the requirements of the Companies Act as to registration have been complied with and that the company is duly registered under s 15(4)." },
+          { "front": "What is the minimum number of directors for private and public companies?", "back": "One director for a private company under s 154(1) and two for a public company under s 154(2); at least one director must be a natural person under s 155." }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-names-and-disclosure-guide",
+      "topic": "company-names-and-disclosure",
+      "type": "guide",
+      "title": "Company names, trading disclosures and statutory registers",
+      "summary": "Explains the company name rules, trading disclosure requirements under the 2015 Regulations and the registers companies must keep after ECCTA.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 53, 54, 55, 56A, 57A, 58, 59, 66, 67, 69, 77, 82, 83, 84 and 113", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/53" },
+        { "type": "regulation", "cite": "Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015 (SI 2015/17), Part 6", "url": "https://www.legislation.gov.uk/uksi/2015/17/regulation/25" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Choosing and changing a company name",
+            "body": "Under Companies Act 2006 Part 5 a name must not be offensive or an offence under s 53, facilitate crime under s 53A, suggest a UK government or public authority connection without approval under s 54, contain sensitive words without approval under s 55, falsely suggest a foreign government connection under s 56A, or include computer code under s 57A. A private limited company name must end limited or ltd under s 59 and a public company name must end public limited company or plc under s 58. A name must not be the same as another in the registrar's index under s 66, and a name too like an existing name may lead to a direction to change within 12 months under ss 67 and 68."
+          },
+          {
+            "heading": "Trading disclosures",
+            "body": "CA 2006 s 82 authorises regulations requiring disclosure of company information, and the current rules are in Part 6 of the Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015 (SI 2015/17). A company must display its registered name at its registered office and inspection place under reg 21 and at other business locations under reg 22, except premises used primarily as living accommodation. It must put its registered name on business letters, invoices, notices, order forms, cheques and websites under reg 24, and include the part of the UK of registration, registered number and registered office address on business letters, order forms and websites under reg 25. Under reg 26 a business letter naming any director must name every director."
+          },
+          {
+            "heading": "Registers and ECCTA changes",
+            "body": "Every company must keep a register of members under s 113 at its registered office or single alternative inspection location under s 114, open to inspection under s 116. From 18 November 2025 local registers of directors, directors' residential addresses, secretaries and people with significant control were abolished by the Economic Crime and Corporate Transparency Act 2023; that information is now held centrally at Companies House and changes must be notified within 14 days. The option to keep the register of members centrally ended on 26 January 2026. Identity verification has been compulsory for new directors and PSCs since 18 November 2025, and the transition for existing directors and PSCs ended on 17 November 2026. Breach of the disclosure regulations is an offence under reg 28, and s 83 may allow dismissal of the company's contract claim."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-names-and-disclosure-chart",
+      "topic": "company-names-and-disclosure",
+      "type": "chart",
+      "title": "Trading disclosures and registers: what, where and key details",
+      "summary": "A table of the main company disclosure obligations and which records must still be kept locally in 2026.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 82, 83, 84, 113, 114 and 116", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/82" },
+        { "type": "regulation", "cite": "Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015 (SI 2015/17), regs 20 to 28", "url": "https://www.legislation.gov.uk/uksi/2015/17/regulation/24" }
+      ],
+      "content": {
+        "columns": ["Disclosure or record", "Where required", "Key detail"],
+        "rows": [
+          ["Display of registered name", "Registered office, inspection place and business locations under regs 21 and 22", "Must be readable with the naked eye under reg 20; not required at premises used primarily as living accommodation; shared premises have special timing rules under reg 23"],
+          ["Registered name in communications", "Business letters, notices, invoices, cheques, order forms, official publications and websites under reg 24", "Use the registered name, not merely a trading name"],
+          ["Further particulars", "Business letters, order forms and websites under reg 25", "Part of the UK of registration, registered number, registered office address and any required status statement; share capital must be shown as paid up under reg 25(3)"],
+          ["Directors' names", "Business letters under reg 26", "If any director is named other than in the text or as a signatory, every director must be named"],
+          ["Registered office on request", "Written request from a person dealing with the company under reg 27", "Company must reply in writing within five working days"],
+          ["Statutory registers", "Register of members at registered office or SAIL under ss 113 and 114", "Local registers of directors, directors' residential addresses, secretaries and PSCs were abolished from 18 November 2025; that information is held at Companies House"]
+        ],
+        "note": "Failure to comply with the disclosure regulations without reasonable excuse is an offence by the company and every officer in default under reg 28 and s 84."
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-names-and-disclosure-flowchart",
+      "topic": "company-names-and-disclosure",
+      "type": "flowchart",
+      "title": "Flowchart: company name approval and disclosure compliance",
+      "summary": "A five-step path covering name restrictions, required endings, change of name, trading disclosures and register filing.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 53, 54, 55, 56A, 57A, 58, 59, 66, 67, 77, 82 and 113", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/53" },
+        { "type": "regulation", "cite": "Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015 (SI 2015/17), Part 6", "url": "https://www.legislation.gov.uk/uksi/2015/17/regulation/25" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Check the proposed name is permitted",
+            "detail": "The name must not be offensive or an offence under s 53, intended to facilitate crime under s 53A, contain computer code under s 57A, or falsely suggest a foreign government or international organisation connection under s 56A. Names suggesting a UK government or public authority connection need approval under s 54, and sensitive words need approval under s 55.",
+            "branches": ["Sensitive word or government connection -> seek approval before registration", "Too like an existing name -> risk direction to change within 12 months under s 67"]
+          },
+          {
+            "title": "Check the required ending",
+            "detail": "A private limited company name must end limited or ltd under s 59; a public company name must end public limited company or plc under s 58; an LLP name must end limited liability partnership or LLP. Charitable and certain other companies may be exempt under s 60."
+          },
+          {
+            "title": "Adopt or change the name correctly",
+            "detail": "The name is stated in the application for registration. A company may change its name by special resolution under s 77(1)(a) and s 78, or by a means provided in its articles under s 79. The change takes effect from the date of the new certificate of incorporation under s 81."
+          },
+          {
+            "title": "Put trading disclosures in place",
+            "detail": "Display the registered name at the registered office and business locations under regs 21 and 22. Put the registered name on letters, invoices, order forms and websites under reg 24, and the reg 25 particulars on business letters, order forms and websites. If a business letter names any director, name all directors under reg 26. Reply to written requests for the registered office within five working days under reg 27.",
+            "branches": ["Company has a website -> include reg 24 name and reg 25 particulars", "Business letter names a director -> list every director"]
+          },
+          {
+            "title": "Maintain registers and file updates",
+            "detail": "Keep the register of members locally under s 113 at the registered office or SAIL under s 114. Since 18 November 2025 companies no longer keep local registers of directors, directors' residential addresses, secretaries or PSCs; notify Companies House of changes within 14 days and ensure directors and PSCs have verified their identity."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-names-and-disclosure-flashcards",
+      "topic": "company-names-and-disclosure",
+      "type": "flashcards",
+      "title": "Company names and disclosure: active recall flashcards",
+      "summary": "Six flashcards on company name restrictions, trading disclosure contents, registers and consequences of breach.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 53, 56A, 66, 67, 82, 83, 84 and 113", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/53" },
+        { "type": "regulation", "cite": "Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015 (SI 2015/17), regs 24 to 28", "url": "https://www.legislation.gov.uk/uksi/2015/17/regulation/25" }
+      ],
+      "content": {
+        "cards": [
+          { "front": "Which regulations contain the current company trading disclosure rules?", "back": "The Company, Limited Liability Partnership and Business (Names and Trading Disclosures) Regulations 2015 (SI 2015/17), Part 6, made under CA 2006 s 82." },
+          { "front": "What further particulars must appear on business letters, order forms and websites?", "back": "The part of the UK where the company is registered, its registered number and the address of its registered office under reg 25, plus any required status statement; any stated share capital must be paid up share capital." },
+          { "front": "If a business letter names one director, who else must be named?", "back": "Every director of the company under reg 26, unless the director's name appears only in the text or as a signatory." },
+          { "front": "Which statutory register must a company still keep locally in 2026?", "back": "The register of members under CA 2006 s 113, kept at the registered office or SAIL under s 114. Local registers of directors, residential addresses, secretaries and PSCs were abolished from 18 November 2025." },
+          { "front": "What are the consequences of breaching the trading disclosure regulations?", "back": "An offence by the company and every officer in default under reg 28 and s 84, and under s 83 the company's proceedings to enforce a contract may be dismissed if the defendant suffered loss because of the breach." },
+          { "front": "What restriction applies to a company name suggesting a connection with a foreign government?", "back": "It must not be registered if it would likely give a false impression of connection with a foreign government, its agency or authority, or an international organisation under CA 2006 s 56A." }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-directors-duties-and-powers-guide",
+      "topic": "directors-duties-and-powers",
+      "type": "guide",
+      "title": "Directors' duties, powers and conflicts of interest",
+      "summary": "Explains the seven general duties under CA 2006 ss 171 to 177, directors' powers, conflict authorisation, member approval and ratification.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 170 to 178, 180, 182, 188, 190, 197 and 239", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/171" },
+        { "type": "case", "cite": "BTI 2014 LLC v Sequana SA [2022] UKSC 25" },
+        { "type": "case", "cite": "Bhullar v Bhullar [2003] EWCA Civ 424" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "The seven general duties",
+            "body": "Directors owe the general duties in Companies Act 2006 ss 171 to 177 to the company under s 170(1). Section 171 requires a director to act in accordance with the constitution and exercise powers only for proper purposes. Section 172 requires a director to act in good faith in the way he considers most likely to promote the success of the company for members as a whole, having regard to the factors in s 172(1)(a) to (f), including long-term consequences, employees, suppliers and customers, community and environment, reputation and fairness between members. Section 173 requires independent judgment. Section 174 requires reasonable care, skill and diligence, judged both objectively and subjectively."
+          },
+          {
+            "heading": "Conflicts, benefits and declarations",
+            "body": "Section 175 requires a director to avoid conflicts of interest, including conflicts of duty and interest and exploitation of corporate opportunities; it is irrelevant that the company could not have taken the opportunity: Bhullar v Bhullar. Section 175(3) excludes conflicts arising in relation to a transaction with the company, which are governed by s 177. Section 176 prohibits accepting benefits from third parties unless acceptance cannot reasonably be regarded as likely to give rise to a conflict. Section 177 requires a director interested in a proposed transaction to declare the nature and extent of the interest to the other directors before the transaction; s 182 requires declaration for an existing transaction as soon as reasonably practicable. Board authorisation under s 175(5) and (6) requires a permitted constitution, a quorum without interested directors and their votes not counted."
+          },
+          {
+            "heading": "Powers, creditors and consequences",
+            "body": "Under Model Article 3 the directors manage the company and may exercise all its powers, subject to the articles; Model Article 4 lets members direct the directors by special resolution but does not invalidate past acts. Under s 172(3) directors must consider creditors' interests when the company is insolvent or bordering on insolvency, or when insolvent liquidation or administration is probable, not merely where there is a real risk: BTI 2014 LLC v Sequana SA. Member approval is required for substantial property transactions under s 190, long-term service contracts over two years under s 188 and loans to directors under s 197. Breach consequences under s 178 mirror common law and equitable remedies, including rescission, account of profits and compensation. Ratification under s 239 requires a members' resolution, with interested director and connected persons' votes disregarded."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-directors-duties-and-powers-chart",
+      "topic": "directors-duties-and-powers",
+      "type": "chart",
+      "title": "Directors' conflicts and transactions: duty, authorisation and effect",
+      "summary": "A table mapping common conflict and transaction scenarios to the applicable duty, who can authorise and the consequence of breach.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 175, 176, 177, 178, 180, 182, 188, 190, 197 and 239", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/175" },
+        { "type": "case", "cite": "BTI 2014 LLC v Sequana SA [2022] UKSC 25" }
+      ],
+      "content": {
+        "columns": ["Scenario", "Duty engaged", "Who can authorise", "Effect of failure"],
+        "rows": [
+          ["Director interested in a proposed transaction with the company", "Section 177 declaration; s 175(3) excludes s 175; Model Article 14 governs board participation", "Other directors may authorise under s 175(4) to (6) if constitution permits; members may approve under s 180", "Transaction may be voidable at the company's instance and director accountable under s 178"],
+          ["Director has a conflict outside a company transaction, such as exploiting a corporate opportunity", "Section 175 duty to avoid conflicts", "Independent directors under s 175(4) to (6) if constitution permits; members may approve", "Account of profits, equitable compensation or injunction under s 178; Bhullar v Bhullar"],
+          ["Director receives a benefit from a third party because of being a director", "Section 176 duty not to accept benefits from third parties", "No member approval route in s 176; duty not infringed if no likely conflict under s 176(4)", "Account of benefit and other fiduciary remedies under s 178"],
+          ["Director interested in an existing transaction already entered into", "Section 182 duty to declare interest as soon as reasonably practicable", "Declaration to other directors under s 182(2); no authorisation cures a failure to declare", "Breach of statutory duty and potential s 178 remedies"],
+          ["Substantial non-cash asset transaction between company and director or connected person", "Section 190 member approval requirement plus general duties", "Members by resolution under s 190; approval must be obtained before or conditional on the arrangement", "Transaction voidable at the company's instance unless affirmed; director liable to account"],
+          ["Ratification of a director's breach of duty", "Section 239 ratification by members", "Members' resolution; interested director and connected persons' votes disregarded under s 239(4)", "Valid ratification if requirements met; not available for fraud on minority or misappropriation: Cook v Deeks [1916] 1 AC 554"]
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-directors-duties-and-powers-flowchart",
+      "topic": "directors-duties-and-powers",
+      "type": "flowchart",
+      "title": "Flowchart: analysing directors' duties and conflicts",
+      "summary": "A five-step path through identifying the duty, applying standards, authorising conflicts, creditor duty and remedies.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 170 to 178, 180, 182 and 239", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/171" },
+        { "type": "case", "cite": "BTI 2014 LLC v Sequana SA [2022] UKSC 25" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the director and the duty engaged",
+            "detail": "Establish whether the person is a de jure, de facto or shadow director; duties are owed to the company under s 170(1), and former directors remain subject to s 175 and s 176 in the circumstances in s 170(2). More than one duty may apply under s 179.",
+            "branches": ["Conflict with a transaction with the company -> s 177 or s 182 and Model Article 14", "Conflict outside a company transaction -> s 175"]
+          },
+          {
+            "title": "Apply the standards",
+            "detail": "For s 172, ask whether the director acted in good faith in the way he considered most likely to promote success for members as a whole, having regard to s 172(1)(a) to (f). For s 174, apply the objective standard of a reasonably diligent person with the expected knowledge and skill, plus the director's actual knowledge and skill under s 174(2). For s 171, ask whether the power was exercised for a proper purpose."
+          },
+          {
+            "title": "Check conflicts and authorisation",
+            "detail": "Under s 175(3), s 175 does not apply to a conflict arising in relation to a transaction with the company; s 177 requires declaration before the transaction and s 182 as soon as reasonably practicable for an existing transaction. Board authorisation under s 175(4) to (6) is effective only if the constitution permits it (private company unless excluded; public company only if enabled), the quorum is met without interested directors and their votes are not counted. Model Article 14 contains parallel board rules.",
+            "branches": ["Authorisation valid -> no breach of s 175", "Authorisation invalid -> breach and s 178 consequences"]
+          },
+          {
+            "title": "Check the creditor duty",
+            "detail": "Under s 172(3) and BTI 2014 LLC v Sequana SA the creditor duty is engaged when directors know or ought to know the company is insolvent or bordering on insolvency, or that insolvent liquidation or administration is probable. A real risk of future insolvency is not enough. Creditors' interests are balanced against members' interests and become paramount when insolvent liquidation or administration is inevitable."
+          },
+          {
+            "title": "Check member approval and consequences",
+            "detail": "Member approval is required for substantial property transactions under s 190, long-term service contracts over two years under s 188 and loans to directors under s 197. Ratification under s 239 requires a members' resolution, with interested director and connected persons' votes disregarded. Under s 178 remedies include rescission, account of profits, equitable compensation and injunction; s 174 is not a fiduciary duty."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-directors-duties-and-powers-flashcards",
+      "topic": "directors-duties-and-powers",
+      "type": "flashcards",
+      "title": "Directors' duties and powers: active recall flashcards",
+      "summary": "Six flashcards on the duty to promote success, creditor duty, care and skill, conflicts, authorisation and ratification.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 170 to 178 and 239", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/172" },
+        { "type": "case", "cite": "BTI 2014 LLC v Sequana SA [2022] UKSC 25" }
+      ],
+      "content": {
+        "cards": [
+          { "front": "To whom are directors' general duties owed?", "back": "To the company under CA 2006 s 170(1), not directly to shareholders or creditors." },
+          { "front": "What is the test for the duty to promote the success of the company?", "back": "A director must act in the way he considers, in good faith, would be most likely to promote the success of the company for members as a whole, having regard to the s 172(1)(a) to (f) factors." },
+          { "front": "When does the creditor duty under s 172(3) engage?", "back": "When directors know or ought to know the company is insolvent or bordering on insolvency, or that insolvent liquidation or administration is probable under BTI 2014 LLC v Sequana SA [2022] UKSC 25; not merely on a real risk of future insolvency." },
+          { "front": "What are the two limbs of the duty of care, skill and diligence?", "back": "An objective limb based on the knowledge, skill and experience reasonably expected of a person carrying out those functions, and a subjective limb based on the director's actual knowledge, skill and experience under s 174(2)." },
+          { "front": "When is board authorisation of a conflict effective under s 175?", "back": "Only if the constitution permits it (private company unless excluded; public company only if enabled), the quorum is met without the interested director or directors, and the matter is agreed without their votes under s 175(5) and (6)." },
+          { "front": "How does ratification under s 239 operate?", "back": "By a resolution of the members; the votes of the interested director and any connected person are disregarded under s 239(4). Connected persons include spouse, civil partner, children, step-children and parents, but not siblings under ss 252 and 253." }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-board-and-shareholder-decisions-guide",
+      "topic": "board-and-shareholder-decisions",
+      "type": "guide",
+      "title": "Board and shareholder decision-making, meetings and written resolutions",
+      "summary": "Explains directors' decision-making under the Model Articles, shareholder meetings and written resolutions, notice, quorum, voting and key approvals.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 168, 239, 281 to 283, 288, 297, 303, 304, 307, 312, 318 and 321", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/281" },
+        { "type": "regulation", "cite": "Companies (Model Articles) Regulations 2008 (SI 2008/3229), Schedule 1, arts 3, 4, 7, 8, 11 and 14" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Board decisions and directors' meetings",
+            "body": "Under Model Article 3 the directors manage the company and may exercise all its powers, subject to the articles. Model Article 7 provides that directors' decisions must be by majority at a meeting or by unanimous decision under Article 8, where all eligible directors indicate a common view; a unanimous decision is invalid if the eligible directors would not form a quorum. Model Article 11 sets the quorum at two directors unless fixed by the directors, and never less than two; if directors fall below the quorum, they may only appoint further directors or call a general meeting. Model Article 14 deals with conflicts. Minutes must be kept for at least ten years under CA 2006 s 248. Shareholders may direct directors by special resolution under Model Article 4, without invalidating past acts."
+          },
+          {
+            "heading": "Shareholder meetings and written resolutions",
+            "body": "A private company's members may pass resolutions at a meeting or by written resolution under CA 2006 s 281(1) and s 288; a public company must hold a meeting under s 281(2). Written resolutions cannot remove a director under s 168 or an auditor under s 510 under s 288(2). Members with 5% of voting rights may require a written resolution under s 292, and it lapses if not passed within the period in the articles or 28 days from circulation under s 297. Ordinary resolutions need a simple majority under s 282; special resolutions need at least 75% under s 283 and must be proposed as such. Notice is at least 14 clear days for a private company under s 307(1), and 21 days for a public company AGM. Quorum is one for a single-member company and otherwise two under s 318."
+          },
+          {
+            "heading": "Key approvals and exam traps",
+            "body": "Members' approval is required to amend the articles by special resolution under s 21, change the name under ss 77 and 78, remove a director by ordinary resolution with 28 days' special notice under s 168 and s 312, ratify a director's breach under s 239, and approve substantial property transactions under s 190, long-term service contracts over two years under s 188 and loans to directors under s 197. Members with 5% of paid-up voting capital may require a general meeting under s 303; directors must call it within 21 days and hold it within 28 days of the notice under s 304, failing which members may call it under s 305. Traps: written resolutions cannot remove a director or auditor; special resolution notice must include the text and state the intention under s 283(6); the Duomatic principle allows unanimous informal member assent: Re Duomatic Ltd [1969] 2 Ch 365."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-board-and-shareholder-decisions-chart",
+      "topic": "board-and-shareholder-decisions",
+      "type": "chart",
+      "title": "Board and shareholder decisions: who decides, majority and restrictions",
+      "summary": "A comparison table of board decisions, ordinary and special resolutions and key member approvals with majorities and restrictions.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 21, 168, 188, 190, 197, 239, 281 to 283, 288, 297, 307, 312 and 318", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/282" },
+        { "type": "regulation", "cite": "Companies (Model Articles) Regulations 2008 (SI 2008/3229), Schedule 1, arts 3, 4, 7, 8 and 11" }
+      ],
+      "content": {
+        "columns": ["Decision", "Who decides", "Majority or procedure", "Key restriction"],
+        "rows": [
+          ["Day-to-day management", "Board of directors", "Majority at a directors' meeting or unanimous decision under Model Articles 7 and 8", "Subject to the articles and shareholders' reserve power by special resolution under Model Article 4"],
+          ["Ordinary resolution", "Members", "Simple majority of votes cast at a meeting, or simple majority of total voting rights of eligible members for a written resolution under s 282", "Written resolution unavailable for removal of a director under s 168 or auditor under s 510"],
+          ["Special resolution", "Members", "At least 75% of votes cast at a meeting, or at least 75% of total voting rights of eligible members for a written resolution under s 283", "Notice must include the text and state the intention to propose it as a special resolution under s 283(6)"],
+          ["Amendment of articles", "Members", "Special resolution under s 21", "Entrenched provision under s 22 may require all members' agreement or court order"],
+          ["Removal of a director", "Members", "Ordinary resolution at a meeting with at least 28 days' special notice under s 168 and s 312", "Cannot be passed as a written resolution under s 288(2); director has right to be heard under s 169"],
+          ["Substantial property transaction, long-term service contract or loan to director", "Members", "Members' approval by resolution under s 190, s 188 or s 197", "General duties still apply and approval must be obtained before or conditional on the transaction"]
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-board-and-shareholder-decisions-flowchart",
+      "topic": "board-and-shareholder-decisions",
+      "type": "flowchart",
+      "title": "Flowchart: board and shareholder decision procedure",
+      "summary": "A five-step path from classifying a decision to checking board or member procedure, notice, quorum, voting and filings.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 168, 281 to 283, 288, 297, 307, 312, 318 and 321", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/288" },
+        { "type": "regulation", "cite": "Companies (Model Articles) Regulations 2008 (SI 2008/3229), Schedule 1, arts 7, 8, 11 and 14" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Classify the decision",
+            "detail": "Decide whether the matter is board management under Model Article 3 or is reserved to members by CA 2006 or the articles, such as amendment of articles under s 21, removal of a director under s 168, substantial property transactions under s 190, long-term service contracts under s 188 or loans to directors under s 197.",
+            "branches": ["Board decision -> step 2", "Member decision -> step 3"]
+          },
+          {
+            "title": "Follow the board procedure",
+            "detail": "Check the articles, especially Model Articles 7 to 14. Decisions are by majority at a meeting or unanimous under Article 8. The quorum is two directors under Article 11(2) unless fixed by the directors and never less than two, but a sole director may decide under Article 7(2). Notice must be given to each director under Article 9. Interested directors are excluded from quorum and voting under Article 14 unless an exception applies. Keep minutes for ten years under s 248."
+          },
+          {
+            "title": "Choose the member procedure",
+            "detail": "A private company may pass a resolution by written resolution under s 288 or at a meeting under s 281(1); a public company must hold a meeting under s 281(2). A written resolution cannot remove a director under s 168 or an auditor under s 510 under s 288(2). Check whether special notice is required under s 312, as for removal of a director or auditor.",
+            "branches": ["Private company and permitted resolution -> written resolution possible", "Removal of director or auditor -> meeting with special notice required"]
+          },
+          {
+            "title": "Check notice, quorum and voting",
+            "detail": "General meeting notice is at least 14 clear days for a private company under s 307(1), and 21 days for a public company annual general meeting under s 307(2)(a); shorter notice needs the consents in s 307(4) to (6). Quorum is one for a single-member company and otherwise two qualifying persons under s 318, subject to the articles. Ordinary resolutions need a simple majority under s 282; special resolutions need at least 75% under s 283. A written resolution lapses after the period in the articles or 28 days under s 297. A poll may be demanded under s 321 by five members or 10% of voting rights."
+          },
+          {
+            "title": "Check approvals, filing and informal assent",
+            "detail": "Obtain any required member approval under s 188, s 190 or s 197, and check ratification under s 239 where a director's breach is being approved, disregarding interested votes. File resolutions and agreements affecting the constitution under ss 29 and 30 and update registers. Consider whether unanimous informal member assent validates a procedural defect under the Duomatic principle: Re Duomatic Ltd [1969] 2 Ch 365."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-board-and-shareholder-decisions-flashcards",
+      "topic": "board-and-shareholder-decisions",
+      "type": "flashcards",
+      "title": "Board and shareholder decisions: active recall flashcards",
+      "summary": "Six flashcards on written resolutions, board quorum, special resolutions, meeting notice, poll rights and the Duomatic principle.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006, ss 168, 282, 283, 288, 297, 307, 318 and 321", "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/288" },
+        { "type": "case", "cite": "Re Duomatic Ltd [1969] 2 Ch 365" }
+      ],
+      "content": {
+        "cards": [
+          { "front": "Can a private company remove a director by written resolution?", "back": "No. Section 288(2) prohibits a written resolution under s 168; removal requires an ordinary resolution at a meeting with special notice under s 312." },
+          { "front": "What is the quorum for a directors' meeting under the Model Articles?", "back": "Two directors under Model Article 11(2), unless the company has only one director under Article 7(2). The directors may fix a higher quorum but never less than two." },
+          { "front": "How long does a written resolution have to be passed?", "back": "Within the period specified in the articles, or otherwise 28 days from the circulation date under s 297; agreement signified after that period is ineffective." },
+          { "front": "What majority is needed for a special resolution?", "back": "At least 75% of votes cast at a meeting, or at least 75% of the total voting rights of eligible members for a written resolution under s 283." },
+          { "front": "What notice is required for a private company general meeting?", "back": "At least 14 clear days under s 307(1); shorter notice is possible if agreed by a majority in number of members holding at least 90% of the voting shares under s 307(4) to (6)." },
+          { "front": "What is the Duomatic principle?", "back": "Unanimous informal agreement of all members entitled to vote can validate a company decision even if the formal procedure was not followed: Re Duomatic Ltd [1969] 2 Ch 365." }
+        ]
+      }
+    }
+  ]
+}

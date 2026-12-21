@@ -1,0 +1,995 @@
+{
+  "schemaVersion": 1,
+  "flk": "FLK1",
+  "subject": "contract",
+  "lawAsOf": "2026-12-14",
+  "reviewedAt": "2026-12-21",
+  "tools": [
+    {
+      "id": "st-flk1-contract-mistake-guide",
+      "topic": "mistake",
+      "type": "guide",
+      "title": "Mistake at common law and in equity",
+      "summary": "Operative mistake in contract: common mistake, mutual and unilateral mistake, the effect of voidness and equitable rectification.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Couturier v Hastie (1856) 5 HL Cas 673" },
+        { "type": "case", "cite": "Bell v Lever Bros Ltd [1932] AC 161" },
+        { "type": "case", "cite": "Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407" },
+        { "type": "case", "cite": "Cundy v Lindsay (1878) 3 App Cas 459" },
+        { "type": "case", "cite": "Shogun Finance Ltd v Hudson [2003] UKSC 62" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Common mistake at common law",
+            "body": "A common mistake arises where both parties share the same false assumption when the contract is made. At common law it renders a contract void only in narrow cases: res extincta, where the subject matter had already ceased to exist (Couturier v Hastie (1856) 5 HL Cas 673), res sua, where the buyer already owns the property (Cooper v Phibbs (1867) LR 2 HL 149), and exceptionally a fundamental mistake as to quality (Bell v Lever Bros Ltd [1932] AC 161; Associated Japanese Bank v Credit du Nord [1989] 1 WLR 255). Great Peace Shipping v Tsavliris [2002] EWCA Civ 1407 held there is no equitable rescission for common mistake outside these categories."
+          },
+          {
+            "heading": "Mutual and unilateral mistake",
+            "body": "Mutual mistake occurs where the parties misunderstand each other so that offer and acceptance do not correspond. The contract is void if the ambiguity cannot reasonably be resolved, as in Raffles v Wichelhaus (1864) 2 H & C 906. Unilateral mistake concerns one party's error, typically as to identity or terms. A mistake as to identity voids the contract only where identity was material and the other party knew or ought to have known of the error: Cundy v Lindsay (1878) 3 App Cas 459. Face-to-face dealings usually do not qualify (Lewis v Averay [1972] 1 QB 198), while Shogun Finance v Hudson [2003] UKSC 62 applied Cundy to a written agreement."
+          },
+          {
+            "heading": "Rectification and exam traps",
+            "body": "Equity can rectify a written instrument that fails to record the parties' continuing common intention (Agip SpA v Navigazione Alta Italia (The Nai Genova) [1984] 1 Lloyd's Rep 353). Rectification corrects the document; it cannot rewrite a bad bargain. Exam traps: keep mistake at formation distinct from misrepresentation, frustration and unilateral mistake as to terms; a mistake as to quality rarely voids a contract; equitable rescission for common mistake was denied in Great Peace; and a contract void for mistake creates no obligations, unlike rescission of a voidable contract."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-mistake-chart",
+      "topic": "mistake",
+      "type": "chart",
+      "title": "Mistake: types, tests and effects compared",
+      "summary": "Comparison table of common, mutual and unilateral mistake plus rectification, showing the test, consequence and leading authority.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Bell v Lever Bros Ltd [1932] AC 161" },
+        { "type": "case", "cite": "Raffles v Wichelhaus (1864) 2 H & C 906" },
+        { "type": "case", "cite": "Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407" }
+      ],
+      "content": {
+        "columns": ["Type of mistake", "Core test", "Effect on contract", "Key authority"],
+        "rows": [
+          ["Common mistake: res extincta", "Subject matter already destroyed or nonexistent at formation", "Void at common law", "Couturier v Hastie (1856) 5 HL Cas 673"],
+          ["Common mistake: res sua", "Buyer purchases property they already own", "Void at common law", "Cooper v Phibbs (1867) LR 2 HL 149"],
+          ["Common mistake: quality", "Mistake fundamental to identity or quality of subject matter", "Rarely void; high threshold", "Bell v Lever Bros Ltd [1932] AC 161"],
+          ["Mutual mistake", "Parties' offer and acceptance do not correspond", "Void if ambiguity cannot reasonably be resolved", "Raffles v Wichelhaus (1864) 2 H & C 906"],
+          ["Unilateral mistake: identity", "One party mistaken as to identity and other knows or ought to know", "Void if identity essential and other party aware", "Cundy v Lindsay (1878) 3 App Cas 459"],
+          ["Equitable rectification", "Written document fails to record common intention", "Court corrects the document", "Agip SpA v Navigazione Alta Italia (The Nai Genova) [1984] 1 Lloyd's Rep 353"]
+        ],
+        "note": "Great Peace Shipping v Tsavliris [2002] EWCA Civ 1407 confirmed there is no separate equitable rescission for common mistake outside the narrow common law categories."
+      }
+    },
+    {
+      "id": "st-flk1-contract-mistake-flowchart",
+      "topic": "mistake",
+      "type": "flowchart",
+      "title": "Applying mistake to a contract problem",
+      "summary": "Decision path for classifying a mistake, testing the common law categories and rectification, and stating the consequence.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Bell v Lever Bros Ltd [1932] AC 161" },
+        { "type": "case", "cite": "Cundy v Lindsay (1878) 3 App Cas 459" },
+        { "type": "case", "cite": "Agip SpA v Navigazione Alta Italia (The Nai Genova) [1984] 1 Lloyd's Rep 353" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the mistake",
+            "detail": "Ask who is mistaken and what the error concerns: existence of the subject matter, ownership, identity of a party, the terms, or the quality of the subject matter.",
+            "branches": ["Both parties share the same error", "Parties misunderstand each other", "Only one party is mistaken"]
+          },
+          {
+            "title": "Test common mistake categories",
+            "detail": "Check whether the subject matter had ceased to exist (res extincta) or was already owned by the buyer (res sua). Otherwise a mistake as to quality must be fundamental to void the contract (Bell v Lever Bros).",
+            "branches": ["Narrow category satisfied: void at common law", "Quality mistake: apply high threshold"]
+          },
+          {
+            "title": "Test mutual or unilateral mistake",
+            "detail": "For mutual mistake ask whether a reasonable person could identify the subject matter (Raffles v Wichelhaus). For unilateral mistake as to identity, ask whether identity was essential and the other party knew or ought to have known (Cundy v Lindsay; Shogun Finance).",
+            "branches": ["No matching offer and acceptance: void", "Face-to-face dealing: usually no mistake as to identity"]
+          },
+          {
+            "title": "Consider equitable rectification",
+            "detail": "If the parties reached a prior agreement but the written document misstates it, rectification may correct the document. It cannot rewrite a bad bargain (Agip SpA v Navigazione Alta Italia).",
+            "branches": ["Common intention proved: rectification possible", "No prior common intention: no rectification"]
+          },
+          {
+            "title": "State the consequence and alternatives",
+            "detail": "A contract void for mistake has no legal effect from the start, so neither party can enforce it. If the facts instead suggest misrepresentation or frustration, or a merely harsh bargain, apply that doctrine rather than mistake.",
+            "branches": ["Void: no contractual obligations", "Consider misrepresentation or frustration instead"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-mistake-flashcards",
+      "topic": "mistake",
+      "type": "flashcards",
+      "title": "Mistake flashcards: rules and authorities",
+      "summary": "Active recall deck on common, mutual and unilateral mistake, the Great Peace rule and equitable rectification.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Bell v Lever Bros Ltd [1932] AC 161" },
+        { "type": "case", "cite": "Great Peace Shipping Ltd v Tsavliris Salvage (International) Ltd [2002] EWCA Civ 1407" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What are the two classic common law categories of operative common mistake?",
+            "back": "Res extincta, where the subject matter no longer exists (Couturier v Hastie), and res sua, where the buyer already owns the property (Cooper v Phibbs)."
+          },
+          {
+            "front": "What did Great Peace Shipping v Tsavliris hold about common mistake?",
+            "back": "There is no equitable jurisdiction to rescind a contract for common mistake outside the narrow common law categories, so the claim for rescission failed."
+          },
+          {
+            "front": "When does a mutual mistake render a contract void?",
+            "back": "Where the parties' offer and acceptance do not correspond and a reasonable person cannot determine what was agreed, as in Raffles v Wichelhaus."
+          },
+          {
+            "front": "When can a unilateral mistake as to identity void a contract?",
+            "back": "Only where identity was material and the other party knew or ought to have known of the mistake, typically in written dealings (Cundy v Lindsay; Shogun Finance). Face-to-face dealings usually do not qualify."
+          },
+          {
+            "front": "What is rectification and what must be proved?",
+            "back": "Equitable correction of a written instrument that fails to record the parties' continuing common intention; a prior common intention and a mistake in recording it must be shown (Agip SpA v Navigazione Alta Italia)."
+          },
+          {
+            "front": "Does a mistake as to quality generally void a contract?",
+            "back": "No. It must be fundamental and go to the identity or essence of the subject matter; the threshold is very high (Bell v Lever Bros; Associated Japanese Bank v Credit du Nord)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-duress-undue-influence-and-illegality-guide",
+      "topic": "duress-undue-influence-and-illegality",
+      "type": "guide",
+      "title": "Duress, undue influence and illegality",
+      "summary": "Voidable contracts from illegitimate pressure or abuse of trust, and the modern flexible approach to illegality under Patel v Mirza.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Universe Tankships Inc of Monrovia v International Transport Workers Federation (The Universe Sentinel) [1983] 1 AC 366" },
+        { "type": "case", "cite": "DSND Subsea Ltd v Petroleum Geo-Services ASA [2000] BLR 530" },
+        { "type": "case", "cite": "Royal Bank of Scotland plc v Etridge (No 2) [2001] UKSC 44" },
+        { "type": "case", "cite": "Patel v Mirza [2016] UKSC 42" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Duress: illegitimate pressure and causation",
+            "body": "Duress makes a contract voidable. The claimant must show illegitimate pressure or a threat that caused entry into the contract (Universe Tankships of Monrovia v ITWF (The Universe Sentinel) [1983] 1 AC 366). Threats to the person, property or unlawful threats suffice; lawful threats may be illegitimate if made in bad faith. Economic duress requires illegitimate pressure and no practical alternative, as explained in DSND Subsea v Petroleum Geo-Services [2000] BLR 530. The pressure must be a significant cause; in Barton v Armstrong [1976] AC 104 it need not be the only cause. Legitimate commercial pressure is not duress: Pakistan International Airline v Times Travel [2021] UKSC 40."
+          },
+          {
+            "heading": "Undue influence",
+            "body": "Undue influence also renders a contract voidable and concerns abuse of a relationship of trust and confidence. Actual undue influence must be proved; presumed undue influence arises from a relationship of trust and confidence (including recognised classes such as solicitor and client, parent and child, doctor and patient) plus a transaction calling for explanation (Allcard v Skinner (1887) 36 Ch D 145). National Westminster Bank v Morgan [1985] AC 686 stressed that the transaction must be manifestly disadvantageous. Royal Bank of Scotland v Etridge (No 2) [2001] UKSC 44 sets out lender safeguards where a partner provides security for another's debt."
+          },
+          {
+            "heading": "Illegality and exam traps",
+            "body": "A contract may be illegal by statute or at common law, for example a contract to commit a crime, a tort or to defraud the revenue. Patel v Mirza [2016] UKSC 42 replaced the old reliance test in Tinsley v Milligan [1994] 1 AC 340 with a range of factors: the purpose of the prohibition, consistency, proportionality and whether denying relief would be disproportionate. Exam traps: duress and undue influence make contracts voidable, not void; rescission may be barred by affirmation, delay or third-party rights; illegality may bar enforcement without necessarily voiding the whole contract."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-duress-undue-influence-and-illegality-chart",
+      "topic": "duress-undue-influence-and-illegality",
+      "type": "chart",
+      "title": "Duress, undue influence and illegality compared",
+      "summary": "Comparison chart of duress, economic duress, actual and presumed undue influence and illegality with elements, effect and authorities.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Barton v Armstrong [1976] AC 104" },
+        { "type": "case", "cite": "Royal Bank of Scotland plc v Etridge (No 2) [2001] UKSC 44" },
+        { "type": "case", "cite": "Patel v Mirza [2016] UKSC 42" }
+      ],
+      "content": {
+        "columns": ["Doctrine", "Key elements", "Effect and bars", "Key authority"],
+        "rows": [
+          ["Duress: threats to person or property", "Illegitimate threat and causation of entry into contract", "Voidable; rescission unless affirmed", "Barton v Armstrong [1976] AC 104"],
+          ["Economic duress", "Illegitimate pressure and no practical alternative", "Voidable; restitution may be available", "DSND Subsea v Petroleum Geo-Services [2000] BLR 530"],
+          ["Actual undue influence", "Proof of improper pressure in a relationship", "Voidable", "Allcard v Skinner (1887) 36 Ch D 145"],
+          ["Presumed undue influence", "Trust and confidence plus transaction calling for explanation", "Voidable unless presumption rebutted", "Royal Bank of Scotland v Etridge (No 2) [2001] UKSC 44"],
+          ["Illegality", "Statute or common law prohibition", "May bar enforcement or void contract; flexible factors", "Patel v Mirza [2016] UKSC 42"]
+        ],
+        "note": "Rescission for duress or undue influence is barred by affirmation, lapse of time or prejudice to third-party rights."
+      }
+    },
+    {
+      "id": "st-flk1-contract-duress-undue-influence-and-illegality-flowchart",
+      "topic": "duress-undue-influence-and-illegality",
+      "type": "flowchart",
+      "title": "Analysing pressure, influence and illegality",
+      "summary": "Exam decision path for duress, undue influence and illegality, including remedies and bars to rescission.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Universe Tankships Inc of Monrovia v International Transport Workers Federation (The Universe Sentinel) [1983] 1 AC 366" },
+        { "type": "case", "cite": "National Westminster Bank plc v Morgan [1985] AC 686" },
+        { "type": "case", "cite": "Patel v Mirza [2016] UKSC 42" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Classify the complaint",
+            "detail": "Identify whether the objection is a threat or coercion (duress), abuse of a relationship (undue influence) or a prohibited transaction (illegality).",
+            "branches": ["Threat or coercion", "Relationship of trust and confidence", "Contract contrary to statute or public policy"]
+          },
+          {
+            "title": "Test duress",
+            "detail": "Ask whether the pressure was illegitimate and a significant cause of the agreement. For economic duress check for no practical alternative and protest (DSND Subsea). Legitimate commercial pressure is not duress (Times Travel).",
+            "branches": ["Illegitimate pressure caused contract: voidable", "Ordinary commercial bargaining: no duress"]
+          },
+          {
+            "title": "Test undue influence",
+            "detail": "Look for actual pressure, or a relationship of trust and confidence plus a transaction calling for explanation. Check manifest disadvantage (National Westminster Bank v Morgan) and lender safeguards under Etridge.",
+            "branches": ["Presumption raised and not rebutted: voidable", "Independent advice may rebut the presumption"]
+          },
+          {
+            "title": "Consider illegality",
+            "detail": "Identify the statutory or common law prohibition. Apply the Patel v Mirza factors: purpose of the rule, consistency, proportionality and whether denial of relief would be disproportionate.",
+            "branches": ["Enforcement barred", "Partial recovery allowed on the facts"]
+          },
+          {
+            "title": "Check remedies and bars",
+            "detail": "Duress and undue influence make the contract voidable, so the victim must elect to rescind. Affirmation, delay, restitution impossible or third-party rights may bar rescission; illegality may prevent enforcement altogether.",
+            "branches": ["Rescission available", "Contract remains binding"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-duress-undue-influence-and-illegality-flashcards",
+      "topic": "duress-undue-influence-and-illegality",
+      "type": "flashcards",
+      "title": "Duress, undue influence and illegality flashcards",
+      "summary": "Recall deck covering the duress test, economic duress, undue influence presumptions, Etridge safeguards and Patel v Mirza.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "DSND Subsea Ltd v Petroleum Geo-Services ASA [2000] BLR 530" },
+        { "type": "case", "cite": "Patel v Mirza [2016] UKSC 42" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What must a claimant prove for duress?",
+            "back": "Illegitimate pressure or a threat that was a significant cause of entering the contract (The Universe Sentinel; Barton v Armstrong)."
+          },
+          {
+            "front": "What is the test for economic duress?",
+            "back": "Illegitimate pressure leaving no practical alternative, often shown by protest and lack of independent advice (DSND Subsea); legitimate commercial pressure is not duress (Times Travel)."
+          },
+          {
+            "front": "What are the two types of undue influence?",
+            "back": "Actual undue influence, which must be proved, and presumed undue influence, arising from a relationship of trust and confidence plus a transaction calling for explanation."
+          },
+          {
+            "front": "What did National Westminster Bank v Morgan add to presumed undue influence?",
+            "back": "The transaction must be manifestly disadvantageous to the claimant before the presumption of undue influence operates."
+          },
+          {
+            "front": "What safeguards did Royal Bank of Scotland v Etridge (No 2) require?",
+            "back": "Lenders must take reasonable steps to ensure a party providing security understands the transaction, typically through independent legal advice."
+          },
+          {
+            "front": "How does Patel v Mirza approach illegality?",
+            "back": "By a range of factors focused on the purpose of the prohibition and proportionality, replacing the old reliance test in Tinsley v Milligan."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-discharge-and-frustration-guide",
+      "topic": "discharge-and-frustration",
+      "type": "guide",
+      "title": "Discharge: performance, breach, agreement and frustration",
+      "summary": "How contractual obligations end by performance, breach, agreement or frustration, including the 1943 Act adjustment of money.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Cutter v Powell (1795) 6 TR 320" },
+        { "type": "case", "cite": "Davis Contractors Ltd v Fareham Urban District Council [1956] AC 696" },
+        { "type": "case", "cite": "Hochster v De la Tour (1853) 2 E & B 678" },
+        { "type": "statute", "cite": "Law Reform (Frustrated Contracts) Act 1943, section 1" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Performance and entire obligations",
+            "body": "Discharge by performance requires complete and exact performance. Under the entire obligations rule a party who does not complete gets nothing (Cutter v Powell (1795) 6 TR 320). Exceptions include substantial performance where any defect is minor (Hoeing v Isaacs [1957] 2 QB 233), divisible contracts paid pro rata, acceptance of part performance, and prevention by the other party. Tender must be unconditional and, for money, exact."
+          },
+          {
+            "heading": "Breach and agreement",
+            "body": "A breach of condition or a repudiatory breach entitles the innocent party to terminate and claim damages. Whether a term is a condition is a question of construction, and a breach is repudiatory if it deprives the innocent party of substantially the whole benefit (Hong Kong Fir Shipping v Kawasaki Kisen Kaisha [1962] 2 QB 26). Anticipatory breach arises where a party clearly indicates before the due date that it will not perform (Hochster v De la Tour (1853) 2 E & B 678). Discharge by agreement requires consideration through a bilateral release or accord and satisfaction."
+          },
+          {
+            "heading": "Frustration",
+            "body": "Frustration discharges a contract automatically where an unforeseen event, not caused by either party, makes performance impossible, illegal or radically different (Davis Contractors v Fareham UDC [1956] AC 696). Examples include destruction of the subject matter (Taylor v Caldwell (1863) 3 B & S 826) and cancellation of the coronation procession (Krell v Henry [1903] 2 KB 740). Mere hardship or commercial inconvenience is not enough (The Sea Angel [2007] 2 Lloyd's Rep 517). Under the Law Reform (Frustrated Contracts) Act 1943 section 1(2) advance payments are recoverable and expenses may be allowed; section 1(3) allows a just sum for benefits received."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-discharge-and-frustration-chart",
+      "topic": "discharge-and-frustration",
+      "type": "chart",
+      "title": "Methods of discharge: tests and consequences",
+      "summary": "Chart comparing performance, substantial performance, repudiatory breach, anticipatory breach, frustration and discharge by agreement.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Cutter v Powell (1795) 6 TR 320" },
+        { "type": "case", "cite": "Hong Kong Fir Shipping Co Ltd v Kawasaki Kisen Kaisha Ltd [1962] 2 QB 26" },
+        { "type": "case", "cite": "Davis Contractors Ltd v Fareham Urban District Council [1956] AC 696" }
+      ],
+      "content": {
+        "columns": ["Method of discharge", "Key test", "Effect", "Authority"],
+        "rows": [
+          ["Performance", "Complete and exact performance of entire obligations", "Contract discharged", "Cutter v Powell (1795) 6 TR 320"],
+          ["Substantial performance", "Minor defect and substantial completion", "Price payable less cost of rectification", "Hoeing v Isaacs [1957] 2 QB 233"],
+          ["Repudiatory breach", "Breach of condition or breach going to the root", "Innocent party may terminate and claim damages", "Hong Kong Fir Shipping v Kawasaki Kisen Kaisha [1962] 2 QB 26"],
+          ["Anticipatory breach", "Clear refusal or impossibility before performance date", "Innocent party may terminate or await performance", "Hochster v De la Tour (1853) 2 E & B 678"],
+          ["Frustration", "Unforeseen event makes performance impossible, illegal or radically different", "Automatic discharge; 1943 Act adjusts money", "Davis Contractors v Fareham UDC [1956] AC 696"],
+          ["Agreement", "Bilateral release or accord and satisfaction with consideration", "Contract discharged", "British Russian Gazette v Associated Newspapers [1933] 2 KB 616"]
+        ],
+        "note": "Law Reform (Frustrated Contracts) Act 1943 section 1(2) deals with sums paid or payable before frustration; section 1(3) deals with valuable benefits received."
+      }
+    },
+    {
+      "id": "st-flk1-contract-discharge-and-frustration-flowchart",
+      "topic": "discharge-and-frustration",
+      "type": "flowchart",
+      "title": "Checking whether a contract is discharged",
+      "summary": "Decision path through performance, breach, agreement and frustration, ending with the 1943 Act money adjustments.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Hoeing v Isaacs [1957] 2 QB 233" },
+        { "type": "case", "cite": "Davis Contractors Ltd v Fareham Urban District Council [1956] AC 696" },
+        { "type": "statute", "cite": "Law Reform (Frustrated Contracts) Act 1943, section 1" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Has performance become due?",
+            "detail": "Check whether the obligation is entire or divisible and whether the performing party has completed it. Substantial performance may still allow the price less rectification costs (Hoeing v Isaacs).",
+            "branches": ["Complete performance: contract discharged", "Incomplete performance: consider breach"]
+          },
+          {
+            "title": "Is there a breach or anticipatory breach?",
+            "detail": "Classify the term and the breach. A breach of condition or repudiatory breach allows termination; otherwise damages only (Hong Kong Fir). Anticipatory breach occurs where a party states it will not perform before the due date (Hochster v De la Tour).",
+            "branches": ["Innocent party may terminate and claim damages", "Minor breach: damages only"]
+          },
+          {
+            "title": "Did the parties agree to discharge?",
+            "detail": "Look for a bilateral release, accord and satisfaction or a deed. A promise to accept less is unenforceable without consideration or a deed.",
+            "branches": ["Valid agreement to discharge", "No discharge by agreement"]
+          },
+          {
+            "title": "Apply frustration",
+            "detail": "Ask whether an unforeseen event made performance impossible, illegal or radically different (Davis Contractors; Krell v Henry; Taylor v Caldwell). Exclude self-induced frustration, foreseeable events and mere economic hardship (The Sea Angel).",
+            "branches": ["Frustrated: automatic discharge", "Not frustrated: contract continues"]
+          },
+          {
+            "title": "Adjust money under the 1943 Act",
+            "detail": "If frustrated, section 1(2) allows recovery of sums paid before frustration and stops sums due, with a discretion to allow expenses. Section 1(3) allows a just sum for valuable benefits received before discharge.",
+            "branches": ["Apply 1943 Act adjustment", "No frustration: ordinary breach remedies"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-discharge-and-frustration-flashcards",
+      "topic": "discharge-and-frustration",
+      "type": "flashcards",
+      "title": "Discharge and frustration flashcards",
+      "summary": "Recall deck on entire obligations, substantial performance, frustration examples and the Law Reform (Frustrated Contracts) Act 1943.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Cutter v Powell (1795) 6 TR 320" },
+        { "type": "statute", "cite": "Law Reform (Frustrated Contracts) Act 1943, section 1" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is the entire obligations rule?",
+            "back": "A party who agrees to perform the whole of an obligation must complete it to claim the price; partial performance earns nothing (Cutter v Powell)."
+          },
+          {
+            "front": "What is substantial performance and when does it help?",
+            "back": "Where performance is substantially complete and any defect is minor, the price is payable less the cost of rectification (Hoeing v Isaacs)."
+          },
+          {
+            "front": "What is the test for frustration?",
+            "back": "An unforeseen event, without fault of either party, makes performance impossible, illegal or radically different from what was undertaken (Davis Contractors)."
+          },
+          {
+            "front": "What are the classic examples of frustration?",
+            "back": "Destruction of the subject matter (Taylor v Caldwell) and cancellation of the coronation procession (Krell v Henry); mere hardship is not enough (The Sea Angel)."
+          },
+          {
+            "front": "What does Law Reform (Frustrated Contracts) Act 1943 section 1(2) provide?",
+            "back": "Sums paid before frustration are recoverable and sums payable cease to be due, but the court may allow the payee to retain or recover expenses incurred."
+          },
+          {
+            "front": "What does Law Reform (Frustrated Contracts) Act 1943 section 1(3) provide?",
+            "back": "Where a party has obtained a valuable benefit before frustration, the court may order payment of a just sum not exceeding the value of the benefit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-remedies-damages-guide",
+      "topic": "remedies-damages",
+      "type": "guide",
+      "title": "Damages: causation, remoteness, mitigation and measure",
+      "summary": "The core principles of contractual damages: expectation and reliance, Hadley v Baxendale remoteness, mitigation and penalties.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Robinson v Harman (1848) 1 Exch 850" },
+        { "type": "case", "cite": "Hadley v Baxendale (1854) 9 Exch 341" },
+        { "type": "case", "cite": "Ruxley Electronics and Construction Ltd v Forsyth [1996] AC 344" },
+        { "type": "case", "cite": "Cavendish Square Holding BV v Talal El Makdessi [2015] UKSC 67" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Causation and remoteness",
+            "body": "Damages aim to put the claimant in the position as if the contract had been performed (Robinson v Harman (1848) 1 Exch 850). The breach must cause the loss, and the loss must not be too remote. Hadley v Baxendale (1854) 9 Exch 341 sets two limbs: losses arising naturally in the usual course, and losses within the parties' reasonable contemplation because of special knowledge. Victoria Laundry v Newman Industries [1949] 2 KB 528 explained the knowledge test. Transfield Shipping v Mercator (The Achilleas) [2008] UKSC 48 asks whether the defendant assumed responsibility for the type of loss claimed."
+          },
+          {
+            "heading": "Measure of damages",
+            "body": "Expectation damages compare promised and actual value; reliance damages restore the claimant to the position had the contract not been made. Where performance is defective the court may award the cost of cure or the difference in value, but will not award a disproportionate cost of cure (Ruxley Electronics v Forsyth [1996] AC 344). Non-pecuniary loss is recoverable in limited cases such as physical inconvenience or loss of amenity (Farley v Skinner [2001] UKSC 49). Damages for mental distress in employment contracts are exceptional."
+          },
+          {
+            "heading": "Mitigation, liquidated damages and penalties",
+            "body": "A claimant must take reasonable steps to mitigate loss (British Westinghouse v Underground Electric Railways [1912] AC 673); reasonable mitigation does not reduce recovery (Payzu v Saunders [1919] 2 KB 581). A liquidated damages clause is enforceable if it is a genuine estimate or protects a legitimate interest; a penalty is unenforceable. Cavendish Square Holding v Makdessi [2015] UKSC 67 replaced the old Dunlop test with a legitimate interest and proportionality test. Interest may be awarded under section 35A Senior Courts Act 1981."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-remedies-damages-chart",
+      "topic": "remedies-damages",
+      "type": "chart",
+      "title": "Contract damages: issues, rules and authorities",
+      "summary": "Chart of the main damages issues: measure, remoteness, defective performance, mitigation, non-pecuniary loss and penalties.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Robinson v Harman (1848) 1 Exch 850" },
+        { "type": "case", "cite": "Cavendish Square Holding BV v Talal El Makdessi [2015] UKSC 67" }
+      ],
+      "content": {
+        "columns": ["Issue", "Rule or test", "Authority"],
+        "rows": [
+          ["Measure", "Expectation: put claimant in position as if contract performed", "Robinson v Harman (1848) 1 Exch 850"],
+          ["Remoteness", "Loss within reasonable contemplation under the two limbs", "Hadley v Baxendale (1854) 9 Exch 341"],
+          ["Defective performance", "Cost of cure unless disproportionate to difference in value", "Ruxley Electronics v Forsyth [1996] AC 344"],
+          ["Mitigation", "Claimant must take reasonable steps to reduce loss", "British Westinghouse v Underground Electric Railways [1912] AC 673"],
+          ["Non-pecuniary loss", "Recoverable where object of contract is enjoyment or amenity", "Farley v Skinner [2001] UKSC 49"],
+          ["Penalties", "Legitimate interest and proportionality test", "Cavendish Square Holding v Makdessi [2015] UKSC 67"]
+        ],
+        "note": "Victoria Laundry v Newman Industries [1949] 2 KB 528 applies Hadley v Baxendale to special knowledge, and The Achilleas [2008] UKSC 48 adds an assumed responsibility check for unusual loss."
+      }
+    },
+    {
+      "id": "st-flk1-contract-remedies-damages-flowchart",
+      "topic": "remedies-damages",
+      "type": "flowchart",
+      "title": "Calculating contractual damages step by step",
+      "summary": "Decision path from breach and causation through remoteness, measure, mitigation and any liquidated damages clause.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Hadley v Baxendale (1854) 9 Exch 341" },
+        { "type": "case", "cite": "British Westinghouse Electric and Manufacturing Co Ltd v Underground Electric Railways Co of London Ltd [1912] AC 673" },
+        { "type": "case", "cite": "Cavendish Square Holding BV v Talal El Makdessi [2015] UKSC 67" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Establish breach and causation",
+            "detail": "Identify the breached term and show the breach caused the loss. The aim is to put the claimant in the position as if the contract had been performed (Robinson v Harman).",
+            "branches": ["Loss caused by breach", "No causal link: nominal damages only"]
+          },
+          {
+            "title": "Apply remoteness",
+            "detail": "Ask whether the loss was reasonably foreseeable as arising naturally or within the parties' contemplation given special knowledge (Hadley v Baxendale; Victoria Laundry). Check assumed responsibility for unusual loss (The Achilleas).",
+            "branches": ["Loss recoverable", "Loss too remote: excluded"]
+          },
+          {
+            "title": "Choose the measure",
+            "detail": "Compare expectation and reliance measures. For defective performance award cost of cure unless disproportionate to the difference in value (Ruxley). Consider non-pecuniary loss in limited cases (Farley v Skinner).",
+            "branches": ["Expectation measure", "Reliance measure or difference in value"]
+          },
+          {
+            "title": "Check mitigation",
+            "detail": "The claimant must act reasonably to reduce loss; reasonable mitigation expenses are recoverable and benefits obtained may reduce the claim (British Westinghouse; Payzu v Saunders).",
+            "branches": ["Reasonable mitigation: recover net loss", "Failure to mitigate: loss reduced"]
+          },
+          {
+            "title": "Test any liquidated damages clause",
+            "detail": "If the contract fixes a sum, ask whether it protects a legitimate interest and is proportionate (Cavendish Square v Makdessi). If it is a penalty it is unenforceable and general damages apply.",
+            "branches": ["Genuine liquidated damages: enforce clause", "Penalty: general damages only"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-remedies-damages-flashcards",
+      "topic": "remedies-damages",
+      "type": "flashcards",
+      "title": "Contract damages flashcards",
+      "summary": "Active recall deck on expectation damages, remoteness, cost of cure, mitigation and the Makdessi penalty test.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Hadley v Baxendale (1854) 9 Exch 341" },
+        { "type": "case", "cite": "Ruxley Electronics and Construction Ltd v Forsyth [1996] AC 344" },
+        { "type": "case", "cite": "Cavendish Square Holding BV v Talal El Makdessi [2015] UKSC 67" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is the expectation measure of damages?",
+            "back": "Putting the claimant in the position they would have occupied had the contract been performed (Robinson v Harman)."
+          },
+          {
+            "front": "What are the two limbs of Hadley v Baxendale?",
+            "back": "Loss arising naturally in the usual course of things, and loss within the parties' reasonable contemplation because of special circumstances known to the defendant."
+          },
+          {
+            "front": "What did The Achilleas add to remoteness?",
+            "back": "The court asks whether the defendant assumed responsibility for the type of loss claimed, which may limit liability for unusual losses."
+          },
+          {
+            "front": "When will the court award cost of cure for defective work?",
+            "back": "When it is reasonable to do so and not disproportionate to the difference in value; otherwise difference in value applies (Ruxley Electronics v Forsyth)."
+          },
+          {
+            "front": "What is the duty to mitigate?",
+            "back": "The claimant must take reasonable steps to avoid or reduce loss; reasonable mitigation expenses are recoverable and unreasonable failure reduces damages (British Westinghouse)."
+          },
+          {
+            "front": "What test now applies to penalty clauses?",
+            "back": "Whether the clause protects a legitimate interest and is proportionate; if not, it is an unenforceable penalty (Cavendish Square Holding v Makdessi)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-remedies-equitable-and-restituion-guide",
+      "topic": "remedies-equitable-and-restituion",
+      "type": "guide",
+      "title": "Equitable remedies, penalties and restitution",
+      "summary": "Specific performance, injunctions and rescission, the penalty rule, and restitution for unjust enrichment and failure of basis.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Co-operative Insurance Society Ltd v Argyll Stores (Holdings) Ltd [1998] AC 1" },
+        { "type": "case", "cite": "American Cyanamid Co v Ethicon Ltd [1975] AC 396" },
+        { "type": "case", "cite": "Cavendish Square Holding BV v Talal El Makdessi [2015] UKSC 67" },
+        { "type": "case", "cite": "Fibrosa Spolka Akcyjna v Fairbairn Lawson Combe Barbour Ltd [1943] AC 32" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Specific performance",
+            "body": "Specific performance is an equitable, discretionary remedy ordered where damages would be inadequate. It is commonly granted for contracts for the sale of land or unique goods, but refused for contracts of personal service, where the court will at most grant a negative injunction (Lumley v Wagner (1852) 1 De GM & G 604), and refused where constant supervision is needed (Co-operative Insurance Society v Argyll Stores [1998] AC 1). The claimant must show a concluded contract, mutuality of remedy, certainty, readiness to perform and clean hands. Delay, hardship or third-party rights may also defeat the claim."
+          },
+          {
+            "heading": "Injunctions and penalties",
+            "body": "Prohibitory injunctions may enforce negative covenants, including in employment, restraining breach of confidence without compelling the employee to work (Lumley v Wagner). Interim injunctions follow American Cyanamid v Ethicon [1975] AC 396: a serious question to be tried, adequacy of damages and the balance of convenience. A contractual sum payable on breach is enforceable as liquidated damages only if it protects a legitimate interest and is proportionate; otherwise it is an unenforceable penalty (Cavendish Square Holding v Makdessi [2015] UKSC 67)."
+          },
+          {
+            "heading": "Restitution and rescission",
+            "body": "Restitution reverses unjust enrichment. It is available where there is a total failure of basis (Fibrosa v Fairbairn [1943] AC 32), mistake, duress or undue influence, and supports claims for money had and received and quantum meruit. The claimant must show an enrichment at the defendant's expense with no valid legal basis, subject to defences such as change of position (Lipkin Gorman v Karpnale [1991] 2 AC 548). Rescission restores the parties' pre-contract position and is barred by affirmation, lapse of time, restitution impossible or third-party rights (Erlanger v New Sombrero Phosphate [1878] 3 App Cas 1218)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-remedies-equitable-and-restituion-chart",
+      "topic": "remedies-equitable-and-restituion",
+      "type": "chart",
+      "title": "Equitable and restitutionary remedies compared",
+      "summary": "Chart comparing specific performance, injunctions, liquidated damages, restitution and rescission by purpose, limits and authority.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Co-operative Insurance Society Ltd v Argyll Stores (Holdings) Ltd [1998] AC 1" },
+        { "type": "case", "cite": "Fibrosa Spolka Akcyjna v Fairbairn Lawson Combe Barbour Ltd [1943] AC 32" }
+      ],
+      "content": {
+        "columns": ["Remedy", "Purpose", "Key limits", "Authority"],
+        "rows": [
+          ["Specific performance", "Enforce performance where damages are inadequate", "Discretionary; no personal service; supervision; clean hands", "Co-operative Insurance Society v Argyll Stores [1998] AC 1"],
+          ["Prohibitory injunction", "Restrain breach of a negative obligation", "Must be clear and not indirectly compel performance", "Lumley v Wagner (1852) 1 De GM & G 604"],
+          ["Interim injunction", "Preserve the position pending trial", "Serious question, adequacy of damages, balance of convenience", "American Cyanamid v Ethicon [1975] AC 396"],
+          ["Liquidated damages", "Fix a genuine estimate of loss on breach", "Must protect a legitimate interest and be proportionate", "Cavendish Square Holding v Makdessi [2015] UKSC 67"],
+          ["Restitution", "Reverse unjust enrichment", "No valid basis; change of position; total failure of basis", "Fibrosa v Fairbairn [1943] AC 32"],
+          ["Rescission", "Restore the parties to their pre-contract position", "Barred by affirmation, lapse, third-party rights or impossibility", "Erlanger v New Sombrero Phosphate [1878] 3 App Cas 1218"]
+        ],
+        "note": "Equitable remedies are discretionary, so delay, unclean hands and hardship can defeat a claim that would otherwise succeed."
+      }
+    },
+    {
+      "id": "st-flk1-contract-remedies-equitable-and-restituion-flowchart",
+      "topic": "remedies-equitable-and-restituion",
+      "type": "flowchart",
+      "title": "Choosing between equitable and restitutionary remedies",
+      "summary": "Decision path for specific performance, injunctions, penalties, restitution and rescission, including equitable defences.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "American Cyanamid Co v Ethicon Ltd [1975] AC 396" },
+        { "type": "case", "cite": "Fibrosa Spolka Akcyjna v Fairbairn Lawson Combe Barbour Ltd [1943] AC 32" },
+        { "type": "case", "cite": "Lipkin Gorman v Karpnale Ltd [1991] 2 AC 548" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Are damages adequate?",
+            "detail": "Start with damages. If they are an adequate remedy, equitable remedies such as specific performance will usually be refused. Equitable remedies are discretionary and subject to defences.",
+            "branches": ["Damages adequate: no specific performance", "Damages inadequate: consider equitable relief"]
+          },
+          {
+            "title": "Is specific performance suitable?",
+            "detail": "Check the subject matter (land and unique goods are typical), certainty, mutuality and whether supervision would be needed (Co-operative Insurance v Argyll Stores). Refuse for personal service contracts.",
+            "branches": ["Grant specific performance", "Refuse: supervision, personal service or uncertainty"]
+          },
+          {
+            "title": "Is an injunction appropriate?",
+            "detail": "For a negative covenant consider a prohibitory injunction (Lumley v Wagner). For interim relief apply American Cyanamid: serious question to be tried, adequacy of damages and balance of convenience.",
+            "branches": ["Prohibitory injunction available", "Interim relief only on American Cyanamid test"]
+          },
+          {
+            "title": "Check penalty or restitution issues",
+            "detail": "If a sum is claimed on breach, test whether it is a genuine liquidated damages clause or an unenforceable penalty (Makdessi). For money paid under a failed or vitiated contract, consider restitution for total failure of basis (Fibrosa).",
+            "branches": ["Clause enforceable", "Penalty struck down; restitution considered"]
+          },
+          {
+            "title": "Check bars and defences",
+            "detail": "Equitable remedies require clean hands and no undue delay; rescission is barred by affirmation, lapse of time, third-party rights or restitution impossible. Restitution may be reduced by change of position.",
+            "branches": ["Remedy granted", "Remedy barred or reduced"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-remedies-equitable-and-restituion-flashcards",
+      "topic": "remedies-equitable-and-restituion",
+      "type": "flashcards",
+      "title": "Equitable remedies and restitution flashcards",
+      "summary": "Recall deck on specific performance, American Cyanamid, penalty clauses, total failure of basis and rescission bars.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Co-operative Insurance Society Ltd v Argyll Stores (Holdings) Ltd [1998] AC 1" },
+        { "type": "case", "cite": "Cavendish Square Holding BV v Talal El Makdessi [2015] UKSC 67" },
+        { "type": "case", "cite": "Fibrosa Spolka Akcyjna v Fairbairn Lawson Combe Barbour Ltd [1943] AC 32" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "When is specific performance available?",
+            "back": "Discretionarily where damages are inadequate, commonly for land, and only if the contract is certain and mutual and the claimant has clean hands; not for personal service."
+          },
+          {
+            "front": "Why was specific performance refused in Co-operative Insurance v Argyll Stores?",
+            "back": "Because it would require constant supervision of a continuing business operation."
+          },
+          {
+            "front": "What is the American Cyanamid test for an interim injunction?",
+            "back": "A serious question to be tried, whether damages would be an adequate remedy, and the balance of convenience."
+          },
+          {
+            "front": "What distinguishes liquidated damages from a penalty?",
+            "back": "A liquidated damages clause is a genuine estimate of loss or protects a legitimate interest proportionately; a penalty is a sum imposed to deter breach and is unenforceable (Makdessi)."
+          },
+          {
+            "front": "What is total failure of basis in restitution?",
+            "back": "Where the consideration for a payment wholly fails, the payer may recover the money, as in Fibrosa v Fairbairn."
+          },
+          {
+            "front": "When is rescission barred?",
+            "back": "By affirmation, lapse of time, third-party rights, or where the parties cannot be restored to their original positions."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-privity-and-third-party-rights-guide",
+      "topic": "privity-and-third-party-rights",
+      "type": "guide",
+      "title": "Privity and the Contracts (Rights of Third Parties) Act 1999",
+      "summary": "The privity rule, common law exceptions and how the 1999 Act lets identified third parties enforce terms and limits variation.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Dunlop Pneumatic Tyre Co Ltd v Selfridge & Co Ltd [1915] AC 847" },
+        { "type": "case", "cite": "Shanklin Pier Ltd v Detel Products Ltd [1951] 2 KB 854" },
+        { "type": "case", "cite": "New Zealand Shipping Co Ltd v A M Satterthwaite & Co Ltd (The Eurymedon) [1975] AC 154" },
+        { "type": "statute", "cite": "Contracts (Rights of Third Parties) Act 1999, sections 1 and 2" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "The privity rule",
+            "body": "Only a party to a contract can enforce it or be bound by it. Consideration must move from the promisee, so a third party given a benefit cannot sue: Tweddle v Atkinson (1861) 1 B & S 393; Dunlop Pneumatic Tyre v Selfridge [1915] AC 847. Privity also means a burden cannot be imposed on a non-party. The rule can cause injustice where contracts are intended to benefit third parties, such as insurance, construction collateral warranties and family arrangements, and has been mitigated by common law devices and by statute."
+          },
+          {
+            "heading": "Common law exceptions",
+            "body": "Exceptions include agency, where a principal sues on a contract made by an agent; assignment of contractual rights under section 136 Law of Property Act 1925; collateral contracts (Shanklin Pier v Detel Products [1951] 2 KB 854); trusts of a promise; and tort claims where an independent duty is owed. Himalaya clauses can extend exemptions to third parties if drafted as a unilateral offer accepted by performance (Scruttons v Midland Silicones [1962] AC 446; New Zealand Shipping v Satterthwaite (The Eurymedon) [1975] AC 154)."
+          },
+          {
+            "heading": "Contracts (Rights of Third Parties) Act 1999",
+            "body": "Under the Contracts (Rights of Third Parties) Act 1999 a third party may enforce a term if the contract expressly provides for it or the term purports to confer a benefit, and the third party is expressly identified by name, class or description (section 1). Where reliance is placed only on the benefit route, section 1(2) defeats the claim if the contract shows the parties did not intend enforcement. Section 1(6) covers exclusion or limitation clauses. The parties cannot rescind or vary to the third party's detriment once the third party has communicated assent or relied on the term within section 2. The promisee may still enforce (section 4)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-privity-and-third-party-rights-chart",
+      "topic": "privity-and-third-party-rights",
+      "type": "chart",
+      "title": "Escaping privity: mechanisms and requirements",
+      "summary": "Chart of privity and its exceptions: agency, assignment, collateral contract, the 1999 Act and Himalaya clauses.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Dunlop Pneumatic Tyre Co Ltd v Selfridge & Co Ltd [1915] AC 847" },
+        { "type": "statute", "cite": "Contracts (Rights of Third Parties) Act 1999, section 1" },
+        { "type": "statute", "cite": "Law of Property Act 1925, section 136" }
+      ],
+      "content": {
+        "columns": ["Mechanism", "Requirements", "Effect for third party", "Authority"],
+        "rows": [
+          ["Privity rule", "Third party is not a party to the contract", "Cannot enforce the contract", "Dunlop v Selfridge [1915] AC 847"],
+          ["Agency", "Principal authorises agent to contract", "Principal may sue or be sued on the contract", "Freeman & Lockyer v Buckhurst Park Properties [1964] 2 QB 480"],
+          ["Assignment", "Written assignment with express notice under section 136", "Assignee can sue in own name", "Law of Property Act 1925 section 136"],
+          ["Collateral contract", "Separate contract induced by a promise", "Third party sues on the collateral contract", "Shanklin Pier v Detel Products [1951] 2 KB 854"],
+          ["Contracts (Rights of Third Parties) Act 1999", "Express provision or purported benefit; third party identified", "Third party may enforce the term", "Contracts (Rights of Third Parties) Act 1999 section 1"],
+          ["Himalaya clause", "Clear wording; unilateral offer accepted by performance", "Third party takes benefit of exemption or limitation", "New Zealand Shipping v Satterthwaite (The Eurymedon) [1975] AC 154"]
+        ],
+        "note": "Under section 2 of the 1999 Act the parties may not vary or rescind to the third party's detriment once the third party has communicated assent or relied on the term, unless the contract provides otherwise."
+      }
+    },
+    {
+      "id": "st-flk1-contract-privity-and-third-party-rights-flowchart",
+      "topic": "privity-and-third-party-rights",
+      "type": "flowchart",
+      "title": "Can a third party enforce or rely on a contract?",
+      "summary": "Decision path through privity, common law exceptions, the 1999 Act gateway, variation limits and excluded contracts.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Dunlop Pneumatic Tyre Co Ltd v Selfridge & Co Ltd [1915] AC 847" },
+        { "type": "statute", "cite": "Contracts (Rights of Third Parties) Act 1999, sections 1, 2 and 6" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Is the claimant a party to the contract?",
+            "detail": "Start with privity: only a party can enforce a contract, and consideration must move from the promisee (Dunlop v Selfridge; Tweddle v Atkinson).",
+            "branches": ["Party: can sue directly", "Not a party: consider exceptions"]
+          },
+          {
+            "title": "Check common law and statutory exceptions",
+            "detail": "Consider agency, assignment under section 136 Law of Property Act 1925, collateral contract (Shanklin Pier), trust or tort. Check for a Himalaya clause if the third party seeks an exemption.",
+            "branches": ["Exception applies: principal or third party can enforce", "No exception: move to the 1999 Act"]
+          },
+          {
+            "title": "Apply the 1999 Act gateway",
+            "detail": "Is the third party expressly identified by name, class or description? Does the contract expressly allow enforcement or purport to confer a benefit? If only a purported benefit, check section 1(2) for contrary intention.",
+            "branches": ["Section 1 satisfied: third party may enforce", "Not satisfied or excluded: no right"]
+          },
+          {
+            "title": "Check variation, rescission and defences",
+            "detail": "Under section 2 the parties cannot vary or rescind to the third party's detriment if the third party has communicated assent or the promisor knew of, or could foresee, reliance that occurred. The promisor has the same defences under section 3, and section 5 prevents double liability.",
+            "branches": ["Right has crystallised", "Variation still permitted"]
+          },
+          {
+            "title": "Check exclusions and arbitration",
+            "detail": "Section 6 excludes negotiable instruments, company constitutions under section 33 Companies Act 2006, employment and worker contracts against employees and workers, and certain carriage contracts. Section 8 applies arbitration clauses to third-party disputes. The promisee may still enforce under section 4.",
+            "branches": ["Enforceable by third party", "Enforceable only by promisee"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-privity-and-third-party-rights-flashcards",
+      "topic": "privity-and-third-party-rights",
+      "type": "flashcards",
+      "title": "Privity and third-party rights flashcards",
+      "summary": "Recall deck on the privity rule, collateral contracts, Himalaya clauses and the 1999 Act gateway and variation rules.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Dunlop Pneumatic Tyre Co Ltd v Selfridge & Co Ltd [1915] AC 847" },
+        { "type": "statute", "cite": "Contracts (Rights of Third Parties) Act 1999, sections 1, 2 and 6" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is the privity rule?",
+            "back": "A third party cannot enforce a contract to which they are not a party, and consideration must move from the promisee (Dunlop v Selfridge)."
+          },
+          {
+            "front": "What does section 1 of the Contracts (Rights of Third Parties) Act 1999 require?",
+            "back": "The third party must be expressly identified by name, class or description, and the contract must expressly provide for enforcement or purport to confer a benefit on them."
+          },
+          {
+            "front": "When can the parties vary or rescind under the 1999 Act?",
+            "back": "They may not rescind or vary to the third party's detriment without consent once the third party has communicated assent to the term or relied on it in circumstances within section 2."
+          },
+          {
+            "front": "What is a collateral contract?",
+            "back": "A separate contract between a third party and one party, induced by a promise, used to avoid privity (Shanklin Pier v Detel Products)."
+          },
+          {
+            "front": "What is a Himalaya clause?",
+            "back": "A clause extending contractual exemptions or limitations to third parties such as stevedores, effective if clear and accepted by performance (The Eurymedon)."
+          },
+          {
+            "front": "Which contracts are excluded from the 1999 Act?",
+            "back": "Section 6 excludes negotiable instruments, company constitutions, employment and worker contracts against employees and workers, and certain carriage contracts."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-agency-guide",
+      "topic": "agency",
+      "type": "guide",
+      "title": "Agency: creation, authority, duties and termination",
+      "summary": "How agency is created and proved, the distinction between actual and apparent authority, fiduciary duties and undisclosed principals.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Freeman & Lockyer v Buckhurst Park Properties (Mangal) Ltd [1964] 2 QB 480" },
+        { "type": "case", "cite": "Hely-Hutchinson v Brayhead Ltd [1968] 1 QB 549" },
+        { "type": "case", "cite": "Boardman v Phipps [1967] 2 AC 46" },
+        { "type": "regulation", "cite": "Commercial Agents (Council Directive) Regulations 1993 (SI 1993/3053)" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Creation of agency",
+            "body": "Agency arises by express agreement, by implied agreement from conduct or position, by ratification, or by operation of law such as necessity. Ratification validates a contract made by an agent without authority only if the principal had capacity, knew the material facts and ratified the whole contract (Bolton Partners v Lambert (1889) 41 Ch D 295; Keighley Maxsted v Durant [1901] AC 240). Apparent authority binds a principal where a representation by the principal to a third party creates the appearance of authority relied on by the third party (Freeman & Lockyer v Buckhurst Park Properties [1964] 2 QB 480)."
+          },
+          {
+            "heading": "Authority and duties of the agent",
+            "body": "An agent's authority may be actual (express or implied) or apparent (ostensible). Actual authority is determined by the agreement and what is incidental or usual in the role (Hely-Hutchinson v Brayhead [1968] 1 QB 549). Apparent authority requires a representation by the principal, reliance by the third party and an alteration of position; it cannot be created by the agent alone. The agent owes fiduciary duties to follow instructions, exercise care, avoid conflicts of interest and not make secret profits (Boardman v Phipps [1967] 2 AC 46; Regal (Hastings) v Gulliver [1967] 2 AC 134)."
+          },
+          {
+            "heading": "Termination and undisclosed principals",
+            "body": "Agency ends by revocation, expiry, completion, death, insolvency, renunciation or frustration. Revocation is ineffective where authority is coupled with an interest, and third parties keep the benefit of apparent authority until they receive notice of termination. An undisclosed principal may sue and be sued on a contract made by the agent, subject to exceptions such as where the third party intended to contract only with the agent (Montgomerie v UK Mutual Steamship Co [1891] 1 QB 370). The Commercial Agents (Council Directive) Regulations 1993 also govern self-employed commercial agents, requiring good faith and notice and providing for an indemnity or compensation on termination."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-agency-chart",
+      "topic": "agency",
+      "type": "chart",
+      "title": "Agency: authority, ratification and fiduciary duties",
+      "summary": "Chart comparing express, implied and apparent authority, ratification, fiduciary duties and undisclosed principal liability.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Freeman & Lockyer v Buckhurst Park Properties (Mangal) Ltd [1964] 2 QB 480" },
+        { "type": "case", "cite": "Bolton Partners v Lambert (1889) 41 Ch D 295" },
+        { "type": "case", "cite": "Montgomerie v UK Mutual Steamship Co [1891] 1 QB 370" }
+      ],
+      "content": {
+        "columns": ["Concept", "Rule or requirements", "Effect", "Authority"],
+        "rows": [
+          ["Express authority", "Principal expressly appoints agent", "Principal bound by authorised acts", "General principle of agency law"],
+          ["Implied authority", "Authority incidental to role or usual in the trade", "Principal bound by usual acts", "Hely-Hutchinson v Brayhead [1968] 1 QB 549"],
+          ["Apparent authority", "Representation by principal plus reliance by third party", "Principal bound even if actual authority lacking", "Freeman & Lockyer v Buckhurst Park Properties [1964] 2 QB 480"],
+          ["Ratification", "Principal with capacity and full knowledge adopts unauthorised act", "Contract binding as if authorised", "Bolton Partners v Lambert (1889) 41 Ch D 295"],
+          ["Fiduciary duty", "No conflict, no secret profit, obey instructions", "Agent accountable to principal", "Boardman v Phipps [1967] 2 AC 46"],
+          ["Undisclosed principal", "Agent contracts in own name for undisclosed principal", "Principal may sue or be sued subject to exceptions", "Montgomerie v UK Mutual Steamship Co [1891] 1 QB 370"]
+        ],
+        "note": "Apparent authority cannot be created by the agent's own assertion of authority; it must come from a representation by the principal."
+      }
+    },
+    {
+      "id": "st-flk1-contract-agency-flowchart",
+      "topic": "agency",
+      "type": "flowchart",
+      "title": "Is the principal bound by the agent's act?",
+      "summary": "Decision path through creation, actual and apparent authority, ratification and termination of agency.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Hely-Hutchinson v Brayhead Ltd [1968] 1 QB 549" },
+        { "type": "case", "cite": "Freeman & Lockyer v Buckhurst Park Properties (Mangal) Ltd [1964] 2 QB 480" },
+        { "type": "case", "cite": "Keighley Maxsted & Co v Durant [1901] AC 240" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "How was the agency created?",
+            "detail": "Identify whether the principal appointed the agent expressly, by implication from conduct or position, by ratification, or by necessity.",
+            "branches": ["Express or implied appointment", "Unauthorised act: consider ratification"]
+          },
+          {
+            "title": "Is there actual authority?",
+            "detail": "Check the express terms of appointment and any authority incidental to the agent's role or usual in the trade (Hely-Hutchinson v Brayhead).",
+            "branches": ["Actual authority: principal bound", "No actual authority: check apparent authority"]
+          },
+          {
+            "title": "Is there apparent authority?",
+            "detail": "Look for a representation by the principal that the agent had authority, relied on by the third party. An agent cannot create apparent authority by their own assertion (Freeman & Lockyer).",
+            "branches": ["Apparent authority: principal bound", "No representation: principal not bound"]
+          },
+          {
+            "title": "Can the principal ratify?",
+            "detail": "The principal must have capacity, full knowledge of the material facts and ratify the whole transaction (Bolton Partners v Lambert; Keighley Maxsted v Durant).",
+            "branches": ["Valid ratification: contract binding", "Ratification fails: agent personally liable"]
+          },
+          {
+            "title": "Has the agency terminated?",
+            "detail": "Check revocation, expiry, death, insolvency, renunciation or frustration. Revocation is ineffective if authority is coupled with an interest, and third parties keep apparent authority until notice of termination.",
+            "branches": ["Terminated: no further authority", "Coupled with interest or no notice: principal still bound"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-contract-agency-flashcards",
+      "topic": "agency",
+      "type": "flashcards",
+      "title": "Agency flashcards",
+      "summary": "Recall deck on creation, ratification, apparent authority, fiduciary duties, undisclosed principals and termination.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Freeman & Lockyer v Buckhurst Park Properties (Mangal) Ltd [1964] 2 QB 480" },
+        { "type": "case", "cite": "Boardman v Phipps [1967] 2 AC 46" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "How may an agency be created?",
+            "back": "By express or implied agreement, by ratification of an unauthorised act, or by operation of law such as necessity."
+          },
+          {
+            "front": "What is required for ratification?",
+            "back": "The principal must have capacity, know the material facts, and ratify the whole act (Bolton Partners v Lambert; Keighley Maxsted v Durant)."
+          },
+          {
+            "front": "What are the elements of apparent authority?",
+            "back": "A representation by the principal that the agent has authority, reliance by the third party, and a resulting change of position (Freeman & Lockyer)."
+          },
+          {
+            "front": "What fiduciary duties does an agent owe?",
+            "back": "To follow instructions, act with care, avoid conflicts of interest and not make secret profits (Boardman v Phipps; Regal (Hastings) v Gulliver)."
+          },
+          {
+            "front": "Can an undisclosed principal sue or be sued?",
+            "back": "Yes, subject to exceptions, such as where the third party intended to contract only with the agent (Montgomerie v UK Mutual Steamship Co)."
+          },
+          {
+            "front": "How may an agency be terminated?",
+            "back": "By revocation, expiry, completion, death, insolvency, renunciation or frustration; notice is needed to end apparent authority as against third parties."
+          }
+        ]
+      }
+    }
+  ]
+}

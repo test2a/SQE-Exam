@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import fs from 'node:fs'
 import path from 'node:path'
+import crypto from 'node:crypto'
 import {
   PATHS,
   approvalIsIndependent,
@@ -13,6 +14,7 @@ import {
   validateQuestion,
   writeJson,
 } from './lib.mjs'
+import { validateAllStudyTools } from './study-lib.mjs'
 
 const taxonomy = loadTaxonomy()
 const index = buildTaxonomyIndex(taxonomy)
@@ -131,6 +133,41 @@ writeJson(path.join(PATHS.generated, 'simulator-questions.json'), {
     }))
     .sort((a, b) => a.id.localeCompare(b.id)),
 })
+
+// Study tools: merge validated subject parts into the generated file the app imports.
+const study = validateAllStudyTools()
+if (study.errors.length > 0) {
+  console.error('Refusing to build: study tools are invalid.')
+  for (const error of study.errors.slice(0, 50)) console.error(`  x ${error}`)
+  process.exit(1)
+}
+const studyTools = study.tools
+  .slice()
+  .sort((a, b) => {
+    if (a.flk !== b.flk) return a.flk.localeCompare(b.flk)
+    if (a.subject !== b.subject) return a.subject.localeCompare(b.subject)
+    if (a.topic !== b.topic) return a.topic.localeCompare(b.topic)
+    const order = { guide: 0, chart: 1, flowchart: 2, flashcards: 3 }
+    const diff = (order[a.type] ?? 9) - (order[b.type] ?? 9)
+    if (diff !== 0) return diff
+    return a.id.localeCompare(b.id)
+  })
+const studyFingerprint = crypto
+  .createHash('sha256')
+  .update(studyTools.map((t) => `${t.id}:${t.lawAsOf}`).join('|'))
+  .digest('hex')
+  .slice(0, 12)
+writeJson(path.join(PATHS.generated, 'study-tools.json'), {
+  schemaVersion: 1,
+  version: '2026.12',
+  lawAsOf: '2026-12-14',
+  generatedAt,
+  fingerprint: studyFingerprint,
+  tools: studyTools,
+})
+console.log(
+  `Built study tools: ${studyTools.length} tools · ${study.coveredAny}/${study.totalTopics} topics covered · ${studyFingerprint}`,
+)
 
 const byFlk = questions.reduce((acc, question) => {
   acc[question.flk] = (acc[question.flk] ?? 0) + 1

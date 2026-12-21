@@ -2,8 +2,8 @@
 
 This repository is a question bank with a gate. The app is static; the quality comes from the
 protocol in this file. If you are an AI agent asked to "add questions" or "check the questions",
-read this file, `agents/AUTHOR.md`, `agents/VERIFY.md`, `agents/LAW_CURRENCY.md` and
-`agents/DISPUTE.md` before writing anything.
+read this file, `agents/AUTHOR.md`, `agents/VERIFY.md`, `agents/LAW_CURRENCY.md`,
+`agents/DISPUTE.md` and `agents/STUDY.md` before writing anything.
 
 ## Non-negotiables
 
@@ -44,7 +44,8 @@ questions/disputes/             dispute records, linked to GitHub issues
 questions/schema/               JSON Schemas for questions and reviews
 rules/                          settled-rules register: proposed rules and confirmations
 data/rules.json                 generated index of accepted and pending rules
-agents/                         the full protocol (author, verify, law currency, dispute, rules)
+agents/                         the full protocol (author, verify, law currency, dispute, rules, study tools)
+data/study-tools/               study-tool source parts (guides, charts, flowcharts, flashcards)
 src/generated/                  build output — never edit by hand
 scripts/                        validation, promotion, stats, review queue, disputes
 ```

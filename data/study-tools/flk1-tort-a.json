@@ -1,0 +1,872 @@
+{
+  "schemaVersion": 1,
+  "flk": "FLK1",
+  "subject": "tort",
+  "lawAsOf": "2026-12-14",
+  "reviewedAt": "2026-12-21",
+  "tools": [
+    {
+      "id": "st-flk1-tort-negligence-duty-of-care-guide",
+      "topic": "negligence-duty-of-care",
+      "type": "guide",
+      "title": "Duty of care and the Caparo test",
+      "summary": "How English law decides whether a duty of care exists, covering the Caparo factors, established categories, omissions and policy.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Caparo Industries plc v Dickman [1990] 2 AC 605" },
+        { "type": "case", "cite": "Donoghue v Stevenson [1932] AC 562" },
+        { "type": "case", "cite": "Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4" },
+        { "type": "case", "cite": "Michael v Chief Constable of South Wales Police [2015] UKSC 2" },
+        { "type": "case", "cite": "Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "The Caparo three-stage test",
+            "body": "The modern duty test comes from Caparo Industries plc v Dickman [1990] 2 AC 605: damage must be reasonably foreseeable, there must be sufficient proximity between the parties, and it must be fair, just and reasonable to impose a duty. The test is applied to novel categories rather than as a mechanical checklist. In Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4 the Supreme Court confirmed that courts should develop the law incrementally by analogy with established duties, using the Caparo factors where the situation is genuinely new."
+          },
+          {
+            "heading": "Established duties and omissions",
+            "body": "Recognised duty categories include manufacturer and consumer (Donoghue v Stevenson [1932] AC 562), road users, employers and employees, doctors and patients, and occupiers and visitors. Outside those categories, omissions are generally not actionable: there is no general duty to rescue. Exceptions include an assumption of responsibility, control over the source of danger or over a third party, creating the danger, and special relationships such as parent and child. Public authorities are not exempt, but policy considerations often negative duty, as in Hill and Michael."
+          },
+          {
+            "heading": "Exam traps and policy",
+            "body": "Apply Caparo only after checking for an established duty, and do not treat the three factors as a simple tally. Proximity requires more than physical closeness: it asks whether the relationship is sufficiently close and direct. Pure economic loss needs an assumption of responsibility under Hedley Byrne v Heller [1964] AC 465. Police liability turns on positive acts and assumption of responsibility, not a general failure to protect (Michael v Chief Constable of South Wales Police [2015] UKSC 2). Always state the third-stage policy reason separately from foreseeability."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-negligence-duty-of-care-chart",
+      "topic": "negligence-duty-of-care",
+      "type": "chart",
+      "title": "Caparo elements and duty exceptions compared",
+      "summary": "Comparison table of the Caparo factors, the incremental approach, omissions and pure economic loss with leading authorities.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Caparo Industries plc v Dickman [1990] 2 AC 605" },
+        { "type": "case", "cite": "Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4" },
+        { "type": "case", "cite": "Michael v Chief Constable of South Wales Police [2015] UKSC 2" }
+      ],
+      "content": {
+        "columns": ["Element or issue", "Question the court asks", "Leading authority"],
+        "rows": [
+          ["Foreseeability", "Was damage of the relevant kind reasonably foreseeable?", "Donoghue v Stevenson [1932] AC 562"],
+          ["Proximity", "Is there a relationship of sufficient closeness and directness between the parties?", "Caparo Industries plc v Dickman [1990] 2 AC 605"],
+          ["Fair, just and reasonable", "Would imposing a duty be fair, just and reasonable as a matter of policy?", "Caparo Industries plc v Dickman [1990] 2 AC 605"],
+          ["Novel categories", "Develop the law incrementally by analogy with established duties rather than mechanically applying Caparo", "Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4"],
+          ["Omissions", "No general duty to act, but exceptions include assumption of responsibility, control and creating the danger", "Michael v Chief Constable of South Wales Police [2015] UKSC 2"],
+          ["Pure economic loss", "A duty requires an assumption of responsibility and reasonable reliance", "Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465"]
+        ],
+        "note": "Caparo is a framework for novel cases, not a checklist to apply to every claim."
+      }
+    },
+    {
+      "id": "st-flk1-tort-negligence-duty-of-care-flowchart",
+      "topic": "negligence-duty-of-care",
+      "type": "flowchart",
+      "title": "Duty of care decision path",
+      "summary": "A step-by-step exam path for deciding whether a duty of care exists, from classifying the harm to applying policy.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Caparo Industries plc v Dickman [1990] 2 AC 605" },
+        { "type": "case", "cite": "Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4" },
+        { "type": "case", "cite": "Donoghue v Stevenson [1932] AC 562" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Classify the harm",
+            "detail": "Identify whether the claimant suffered personal injury, property damage or pure economic loss, because duty analysis differs between them.",
+            "branches": ["Personal injury or property damage", "Pure economic loss"]
+          },
+          {
+            "title": "Check for an established duty",
+            "detail": "Look for a recognised category such as manufacturer and consumer, road users, employer and employee, doctor and patient, or occupier and visitor.",
+            "branches": ["Established category applies", "No established category"]
+          },
+          {
+            "title": "Apply Caparo to a novel category",
+            "detail": "Ask whether the damage was reasonably foreseeable, whether there is sufficient proximity, and whether a duty is fair, just and reasonable, using the incremental approach in Robinson.",
+            "branches": ["All factors satisfied", "A factor fails"]
+          },
+          {
+            "title": "Consider omissions and policy",
+            "detail": "No general liability for pure omissions, but check assumption of responsibility, control, creation of danger and special relationships, and public authority policy factors in Michael.",
+            "branches": ["Exception applies", "No exception"]
+          },
+          {
+            "title": "Conclude and cite authority",
+            "detail": "State whether a duty exists, identify the category or Caparo factors relied on, and explain any policy reason that negatives duty."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-negligence-duty-of-care-flashcards",
+      "topic": "negligence-duty-of-care",
+      "type": "flashcards",
+      "title": "Duty of care active recall deck",
+      "summary": "Flashcards on the Caparo test, incremental development, omissions, negligent misstatement and police duties.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Caparo Industries plc v Dickman [1990] 2 AC 605" },
+        { "type": "case", "cite": "Robinson v Chief Constable of West Yorkshire Police [2018] UKSC 4" },
+        { "type": "case", "cite": "Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What three questions make up the Caparo test?",
+            "back": "Was damage reasonably foreseeable; was there sufficient proximity; and is it fair, just and reasonable to impose a duty (Caparo Industries plc v Dickman)."
+          },
+          {
+            "front": "Why is Caparo not a mechanical checklist?",
+            "back": "Robinson v Chief Constable of West Yorkshire Police confirms courts should develop the law incrementally by analogy with established duty categories, using Caparo for genuinely novel cases."
+          },
+          {
+            "front": "Does English law impose a general duty to rescue?",
+            "back": "No. Liability for omissions is exceptional; exceptions include assumption of responsibility, control over a person or danger, creating the danger, and special relationships such as parent and child."
+          },
+          {
+            "front": "What must a claimant show for negligent misstatement causing pure economic loss?",
+            "back": "An assumption of responsibility, a special relationship and reasonable reliance, as in Hedley Byrne v Heller; mere foreseeability is not enough."
+          },
+          {
+            "front": "What did Michael v Chief Constable of South Wales Police decide about police duties?",
+            "back": "Police generally owe no duty of care to protect an individual from harm by a third party absent an assumption of responsibility; policy factors and the third Caparo stage matter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-negligence-breach-and-causation-guide",
+      "topic": "negligence-breach-and-causation",
+      "type": "guide",
+      "title": "Breach of duty and factual causation",
+      "summary": "Guide to the reasonable person standard, breach factors, the but-for test, material contribution and intervening acts.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Blyth v Birmingham Waterworks Co (1856) 11 Ex Ch 781" },
+        { "type": "case", "cite": "Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428" },
+        { "type": "case", "cite": "Bonnington Castings Ltd v Wardlaw [1956] AC 613" },
+        { "type": "case", "cite": "Fairchild v Glenhaven Funeral Services Ltd [2002] UKHL 22" },
+        { "type": "case", "cite": "McKew v Holland & Hannen & Cubitts (Scotland) Ltd [1969] 3 All ER 1621" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Breach: the reasonable person",
+            "body": "Breach asks whether the defendant fell below the standard of a reasonable person in their position, judged objectively (Blyth v Birmingham Waterworks Co (1856) 11 Ex Ch 781). Relevant factors include the likelihood of harm (Bolton v Stone [1951] AC 850), the seriousness of the potential injury (Paris v Stepney Borough Council [1951] AC 367), the cost and practicality of precautions (Latimer v AEC Ltd [1953] AC 643), and the social utility of the activity. Children are judged by the standard of a reasonable child of the same age (Mullin v Richards [1998] 1 WLR 1304), while learner drivers are judged objectively (Nettleship v Weston [1971] 2 QB 691)."
+          },
+          {
+            "heading": "Causation: the but-for test",
+            "body": "The primary causation test is the but-for test: would the claimant still have suffered the loss if the defendant had not been negligent? In Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428 the claim failed because the patient would have died anyway. Where several causes operate cumulatively, a breach that makes a material contribution to the harm is causal (Bonnington Castings Ltd v Wardlaw [1956] AC 613). In industrial disease cases with multiple exposures, Fairchild v Glenhaven Funeral Services Ltd [2002] UKHL 22 relaxes proof of causation."
+          },
+          {
+            "heading": "Intervening acts and loss of chance",
+            "body": "A novus actus interveniens breaks the chain of causation when it is a new, independent and potent cause. A claimant's unreasonable response may break the chain (McKew v Holland [1969] 3 All ER 1621), as may a third party's reckless act (Knightley v Johns [1982] 1 WLR 349) or grossly negligent medical treatment (Cheshire v Bailey [1996] QB 499). Ordinary negligent treatment does not usually break the chain. Do not confuse loss of chance with causation: Hotson v East Berkshire Area Health Authority [1987] AC 750 rejects recovery for a lost chance of a better outcome in personal injury cases."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-negligence-breach-and-causation-chart",
+      "topic": "negligence-breach-and-causation",
+      "type": "chart",
+      "title": "Breach factors and causation rules chart",
+      "summary": "Comparison of the breach factors, professional standards, but-for causation, material contribution and intervening acts.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Bolton v Stone [1951] AC 850" },
+        { "type": "case", "cite": "Paris v Stepney Borough Council [1951] AC 367" },
+        { "type": "case", "cite": "Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428" },
+        { "type": "case", "cite": "Bonnington Castings Ltd v Wardlaw [1956] AC 613" }
+      ],
+      "content": {
+        "columns": ["Factor or rule", "Legal test", "Authority"],
+        "rows": [
+          ["Likelihood of harm", "Would a reasonable person foresee a real risk, not a mere possibility?", "Bolton v Stone [1951] AC 850"],
+          ["Seriousness of harm", "Greater care is required where injury would be especially serious", "Paris v Stepney Borough Council [1951] AC 367"],
+          ["Cost and practicability", "Consider whether reasonable precautions were available and their cost", "Latimer v AEC Ltd [1953] AC 643"],
+          ["Professional standard", "Bolam test, subject to Bolitho logical basis; Montgomery governs informed consent", "Bolam v Friern Hospital Management Committee [1957] 1 WLR 582"],
+          ["But-for causation", "Would the loss have occurred but for the breach?", "Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428"],
+          ["Material contribution", "Cumulative causes: a breach contributing materially to harm is causal", "Bonnington Castings Ltd v Wardlaw [1956] AC 613"]
+        ],
+        "note": "Breach and causation are separate questions; answer each in turn."
+      }
+    },
+    {
+      "id": "st-flk1-tort-negligence-breach-and-causation-flowchart",
+      "topic": "negligence-breach-and-causation",
+      "type": "flowchart",
+      "title": "Breach and causation exam path",
+      "summary": "Decision path from setting the standard of care through breach factors, but-for causation and intervening acts.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Blyth v Birmingham Waterworks Co (1856) 11 Ex Ch 781" },
+        { "type": "case", "cite": "Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428" },
+        { "type": "case", "cite": "Cheshire v Bailey [1996] QB 499" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Set the standard of care",
+            "detail": "Use the objective reasonable person standard. Adjust for children (reasonable child of same age), learners (still objective) and professionals (Bolam and Bolitho).",
+            "branches": ["Ordinary defendant", "Professional or child"]
+          },
+          {
+            "title": "Weigh the breach factors",
+            "detail": "Assess likelihood of harm, seriousness of potential injury, cost and practicability of precautions, and the social utility of the activity.",
+            "branches": ["Precaution was reasonable", "Precaution was unreasonable"]
+          },
+          {
+            "title": "Decide whether there was a breach",
+            "detail": "Conclude whether the defendant fell below the required standard on the balance of probabilities, citing the factor that drives the answer."
+          },
+          {
+            "title": "Apply the but-for test",
+            "detail": "Ask whether the claimant would have suffered the loss anyway. If yes, the breach is not the factual cause (Barnett).",
+            "branches": ["Loss would not have occurred", "Loss would have occurred anyway"]
+          },
+          {
+            "title": "Handle multiple causes",
+            "detail": "For cumulative causes, check material contribution (Bonnington). For industrial exposure cases, consider Fairchild risk contribution. Wilsher rejects recovery where the cause is unknown."
+          },
+          {
+            "title": "Check intervening acts",
+            "detail": "Decide whether a later act was a new, independent and potent cause, such as an unreasonable claimant reaction (McKew) or grossly negligent treatment (Cheshire), then move to remoteness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-negligence-breach-and-causation-flashcards",
+      "topic": "negligence-breach-and-causation",
+      "type": "flashcards",
+      "title": "Breach and causation recall deck",
+      "summary": "Flashcards covering the breach standard, professional tests, but-for causation, material contribution and intervening acts.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Blyth v Birmingham Waterworks Co (1856) 11 Ex Ch 781" },
+        { "type": "case", "cite": "Bolam v Friern Hospital Management Committee [1957] 1 WLR 582" },
+        { "type": "case", "cite": "Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is the objective standard for breach of duty in negligence?",
+            "back": "The reasonable person in the defendant's position; defendants are judged against what a reasonable person would do, not their own best efforts (Blyth v Birmingham Waterworks)."
+          },
+          {
+            "front": "What factors shape whether conduct breaches the duty?",
+            "back": "Likelihood of harm (Bolton v Stone), seriousness of potential harm (Paris v Stepney), cost and practicality of precautions (Latimer v AEC), and social utility of the activity."
+          },
+          {
+            "front": "What is the Bolam test for professional negligence?",
+            "back": "A professional is not negligent if they act in accordance with a practice accepted as proper by a responsible body of professional opinion; Bolitho requires a logical basis, and Montgomery governs informed consent."
+          },
+          {
+            "front": "State the but-for test.",
+            "back": "The defendant is liable only if the claimant would not have suffered the loss but for the defendant's breach (Barnett v Chelsea and Kensington Hospital)."
+          },
+          {
+            "front": "How does material contribution work?",
+            "back": "Where multiple causes operate cumulatively, a breach that makes a material contribution to the harm is causal (Bonnington Castings); Fairchild relaxes proof for exposure to risk from multiple sources."
+          },
+          {
+            "front": "When does an intervening act break the chain of causation?",
+            "back": "When it is a new, independent and potent cause; an unreasonable claimant reaction may break the chain (McKew v Holland), as may grossly negligent medical treatment (Cheshire v Bailey)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-negligence-remoteness-and-defences-guide",
+      "topic": "negligence-remoteness-and-defences",
+      "type": "guide",
+      "title": "Remoteness, contributory negligence and volenti",
+      "summary": "Guide to the Wagon Mound remoteness test, eggshell skull, contributory negligence apportionment, volenti and illegality.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Overseas Tankship (UK) Ltd v Morts Dock & Engineering Co Ltd (The Wagon Mound (No 1)) [1961] AC 388" },
+        { "type": "statute", "cite": "Law Reform (Contributory Negligence) Act 1945, section 1(1)", "url": "https://www.legislation.gov.uk/ukpga/Geo6/8-9/28/section/1" },
+        { "type": "case", "cite": "ICI Ltd v Shatwell [1965] AC 656" },
+        { "type": "case", "cite": "Gray v Thames Trains Ltd [2009] UKHL 33" },
+        { "type": "case", "cite": "Patel v Mirza [2016] UKSC 42" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Remoteness: The Wagon Mound",
+            "body": "Remoteness limits liability to damage of a reasonably foreseeable kind. In The Wagon Mound (No 1) [1961] AC 388 the Privy Council rejected Re Polemis and held that the defendant is liable only for consequences of a reasonably foreseeable type, even if the precise manner or extent was unexpected. Once the kind of damage is foreseeable, the defendant takes the victim as found: the eggshell skull rule makes a defendant liable for the full extent of injury flowing from a pre-existing vulnerability (Smith v Leech Brain & Co Ltd [1962] 2 QB 405)."
+          },
+          {
+            "heading": "Contributory negligence",
+            "body": "Under section 1(1) of the Law Reform (Contributory Negligence) Act 1945, a claimant's damages are reduced to the extent the court thinks just and equitable having regard to the claimant's share of responsibility for the damage. The claimant must have failed to take reasonable care for their own safety and that failure must contribute to the harm. The defence reduces rather than defeats the claim. Examples include failing to wear a seatbelt (Froom v Butcher [1976] QB 286) and taking an unnecessary risk. The court assesses responsibility broadly, not by mechanical percentage rules."
+          },
+          {
+            "heading": "Volenti and illegality",
+            "body": "Volenti non fit injuria is a complete defence where the claimant, with full knowledge of the risk, freely and voluntarily accepted the legal risk of harm. Mere knowledge is not enough (Dann v Hamilton [1939] 1 KB 509), and the courts scrutinise consent in employment and rescue cases (ICI Ltd v Shatwell [1965] AC 656). In drink-driving cases consent may be inferred from the circumstances (Morris v Murray [1991] 2 QB 6). Illegality may also bar a claim where it arises from the claimant's criminal conduct; courts apply the policy factors in Patel v Mirza [2016] UKSC 42, as in Gray v Thames Trains Ltd [2009] UKHL 33."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-negligence-remoteness-and-defences-chart",
+      "topic": "negligence-remoteness-and-defences",
+      "type": "chart",
+      "title": "Remoteness and defences comparison chart",
+      "summary": "Table comparing remoteness, eggshell skull, contributory negligence, volenti and illegality by effect, requirements and authority.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Overseas Tankship (UK) Ltd v Morts Dock & Engineering Co Ltd (The Wagon Mound (No 1)) [1961] AC 388" },
+        { "type": "statute", "cite": "Law Reform (Contributory Negligence) Act 1945, section 1(1)", "url": "https://www.legislation.gov.uk/ukpga/Geo6/8-9/28/section/1" },
+        { "type": "case", "cite": "ICI Ltd v Shatwell [1965] AC 656" },
+        { "type": "case", "cite": "Gray v Thames Trains Ltd [2009] UKHL 33" }
+      ],
+      "content": {
+        "columns": ["Rule or defence", "Effect", "Key requirements", "Authority"],
+        "rows": [
+          ["Remoteness", "Limits recoverable damage", "Damage must be of a reasonably foreseeable kind, though its extent need not be", "The Wagon Mound (No 1) [1961] AC 388"],
+          ["Eggshell skull", "Full liability for unforeseeable extent", "Defendant takes claimant as found, including pre-existing vulnerability", "Smith v Leech Brain & Co Ltd [1962] 2 QB 405"],
+          ["Contributory negligence", "Reduces damages but does not defeat the claim", "Claimant's own fault contributed to the damage; apportion what is just and equitable", "Law Reform (Contributory Negligence) Act 1945, section 1(1)"],
+          ["Volenti non fit injuria", "Complete defence", "Claimant freely and voluntarily accepted the legal risk with full knowledge", "ICI Ltd v Shatwell [1965] AC 656"],
+          ["Illegality", "May bar the claim", "Claimant's criminal or wrongful conduct is integral to the claim; apply Patel v Mirza factors", "Gray v Thames Trains Ltd [2009] UKHL 33"]
+        ],
+        "note": "Contributory negligence apportions loss; volenti and illegality can defeat the claim entirely."
+      }
+    },
+    {
+      "id": "st-flk1-tort-negligence-remoteness-and-defences-flowchart",
+      "topic": "negligence-remoteness-and-defences",
+      "type": "flowchart",
+      "title": "Remoteness and defences decision path",
+      "summary": "Exam path applying Wagon Mound remoteness, eggshell skull, contributory negligence, volenti and illegality.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Overseas Tankship (UK) Ltd v Morts Dock & Engineering Co Ltd (The Wagon Mound (No 1)) [1961] AC 388" },
+        { "type": "statute", "cite": "Law Reform (Contributory Negligence) Act 1945, section 1(1)", "url": "https://www.legislation.gov.uk/ukpga/Geo6/8-9/28/section/1" },
+        { "type": "case", "cite": "ICI Ltd v Shatwell [1965] AC 656" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the damage suffered",
+            "detail": "List each head of loss and ask whether it was of a reasonably foreseeable kind under The Wagon Mound (No 1).",
+            "branches": ["Foreseeable kind", "Unforeseeable kind"]
+          },
+          {
+            "title": "Apply the eggshell skull rule",
+            "detail": "Even if the extent was unforeseeable, a defendant takes the claimant as found and remains liable for the full extent of foreseeable kind of injury (Smith v Leech Brain)."
+          },
+          {
+            "title": "Check contributory negligence",
+            "detail": "Ask whether the claimant failed to take reasonable care for their own safety and whether that failure contributed to the damage; reduce damages justly and equitably under section 1(1) of the 1945 Act.",
+            "branches": ["Reduction applies", "No reduction"]
+          },
+          {
+            "title": "Check volenti non fit injuria",
+            "detail": "Ask whether the claimant had full knowledge and freely and voluntarily accepted the legal risk, not merely the physical risk (Dann v Hamilton; ICI v Shatwell).",
+            "branches": ["Complete defence", "No defence"]
+          },
+          {
+            "title": "Check illegality",
+            "detail": "Consider whether the claim arises from the claimant's criminal conduct and apply the policy factors in Patel v Mirza, as in Gray v Thames Trains.",
+            "branches": ["Claim barred", "Claim allowed"]
+          },
+          {
+            "title": "Calculate the outcome",
+            "detail": "Apply any contributory negligence reduction to the damages and state whether volenti or illegality defeats the claim entirely."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-negligence-remoteness-and-defences-flashcards",
+      "topic": "negligence-remoteness-and-defences",
+      "type": "flashcards",
+      "title": "Remoteness and defences recall deck",
+      "summary": "Flashcards on the Wagon Mound test, eggshell skull, contributory negligence, volenti and illegality.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Overseas Tankship (UK) Ltd v Morts Dock & Engineering Co Ltd (The Wagon Mound (No 1)) [1961] AC 388" },
+        { "type": "statute", "cite": "Law Reform (Contributory Negligence) Act 1945, section 1(1)", "url": "https://www.legislation.gov.uk/ukpga/Geo6/8-9/28/section/1" },
+        { "type": "case", "cite": "ICI Ltd v Shatwell [1965] AC 656" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is the remoteness test in negligence?",
+            "back": "Damage is recoverable only if it was of a reasonably foreseeable kind; the test was confirmed in The Wagon Mound (No 1), which overruled Re Polemis."
+          },
+          {
+            "front": "What is the eggshell skull rule?",
+            "back": "A defendant is liable for the full extent of the claimant's injuries even if the extent was unforeseeable because of a pre-existing vulnerability (Smith v Leech Brain)."
+          },
+          {
+            "front": "What is the effect of contributory negligence?",
+            "back": "It reduces damages to the extent the court thinks just and equitable having regard to the claimant's share of responsibility under section 1(1) of the Law Reform (Contributory Negligence) Act 1945; it does not defeat the claim."
+          },
+          {
+            "front": "What must be shown for volenti non fit injuria?",
+            "back": "The claimant had full knowledge of the risk and freely and voluntarily accepted the legal risk; mere knowledge is not enough (Dann v Hamilton), and it is a complete defence (ICI v Shatwell)."
+          },
+          {
+            "front": "How does illegality affect a negligence claim?",
+            "back": "It can bar recovery where the claim arises from the claimant's own criminal conduct; courts apply the policy factors in Patel v Mirza, as illustrated by Gray v Thames Trains."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-economic-loss-and-psychiatric-injury-guide",
+      "topic": "economic-loss-and-psychiatric-injury",
+      "type": "guide",
+      "title": "Pure economic loss and psychiatric injury",
+      "summary": "Guide to recoverability of pure economic loss, negligent misstatement, and primary and secondary psychiatric victims.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465" },
+        { "type": "case", "cite": "Murphy v Brentwood District Council [1991] 1 AC 398" },
+        { "type": "case", "cite": "Page v Smith [1996] AC 155" },
+        { "type": "case", "cite": "Alcock v Chief Constable of South Yorkshire Police [1992] 1 AC 310" },
+        { "type": "case", "cite": "White v Chief Constable of South Yorkshire Police [1999] 2 AC 455" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Pure economic loss and negligent misstatement",
+            "body": "Pure economic loss is loss not consequential on physical damage or personal injury. It is generally irrecoverable in negligence because imposing liability would risk indeterminate claims: see Spartan Steel & Alloys Ltd v Martin & Co (Contractors) Ltd [1973] QB 27 and Murphy v Brentwood District Council [1991] 1 AC 398, which overruled Anns v Merton. The main exception is negligent misstatement under Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465, requiring an assumption of responsibility, a special relationship, reasonable reliance and foreseeable loss. Wills cases such as White v Jones [1995] 2 AC 207 extend this to intended beneficiaries."
+          },
+          {
+            "heading": "Psychiatric injury: primary victims",
+            "body": "Psychiatric injury is recoverable only for a recognised psychiatric illness, not ordinary grief or distress (Hinz v Berry [1970] 2 QB 40). A primary victim is directly involved in the accident or placed in the zone of physical danger. Under Page v Smith [1996] AC 155, a primary victim can recover for psychiatric injury where physical injury was reasonably foreseeable, even if psychiatric illness itself was not foreseeable, and the eggshell skull rule applies. The defendant takes the victim as found."
+          },
+          {
+            "heading": "Secondary victims and Alcock",
+            "body": "A secondary victim is not in the zone of physical danger but witnesses or learns of harm to another. Alcock v Chief Constable of South Yorkshire Police [1992] 1 AC 310 imposes control mechanisms: a close tie of love and affection with the primary victim, proximity in time and space, perception of the event with the claimant's own unaided senses, sudden shock, and a reasonably foreseeable psychiatric injury. The immediate aftermath may suffice (McLoughlin v O'Brian [1983] AC 410). Rescuers and employees are not automatically primary victims (White v Chief Constable of South Yorkshire Police [1999] 2 AC 455)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-economic-loss-and-psychiatric-injury-chart",
+      "topic": "economic-loss-and-psychiatric-injury",
+      "type": "chart",
+      "title": "Economic loss and psychiatric injury chart",
+      "summary": "Table comparing pure economic loss, negligent misstatement, primary and secondary psychiatric victims and rescuer limits.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465" },
+        { "type": "case", "cite": "Page v Smith [1996] AC 155" },
+        { "type": "case", "cite": "Alcock v Chief Constable of South Yorkshire Police [1992] 1 AC 310" }
+      ],
+      "content": {
+        "columns": ["Loss type", "Test or control", "Leading authority"],
+        "rows": [
+          ["Pure economic loss", "Generally not recoverable in negligence without an assumption of responsibility; Murphy v Brentwood rejects Anns v Merton", "Murphy v Brentwood District Council [1991] 1 AC 398"],
+          ["Negligent misstatement", "Assumption of responsibility, special relationship, reasonable reliance and foreseeable loss", "Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465"],
+          ["Economic loss from physical damage", "Recovery for consequential economic loss where physical damage or personal injury is proved", "Spartan Steel & Alloys Ltd v Martin & Co (Contractors) Ltd [1973] QB 27"],
+          ["Psychiatric injury: primary victim", "Claimant in the zone of physical danger recovers if physical injury was foreseeable; psychiatric illness need not be foreseeable", "Page v Smith [1996] AC 155"],
+          ["Psychiatric injury: secondary victim", "Close tie of love and affection, proximity in time and space, unaided perception, sudden shock and foreseeable psychiatric injury", "Alcock v Chief Constable of South Yorkshire Police [1992] 1 AC 310"],
+          ["Rescuers and employees", "Not automatically primary victims; ordinary primary or secondary rules apply", "White v Chief Constable of South Yorkshire Police [1999] 2 AC 455"]
+        ],
+        "note": "Psychiatric injury requires a recognised psychiatric illness, not ordinary grief or distress."
+      }
+    },
+    {
+      "id": "st-flk1-tort-economic-loss-and-psychiatric-injury-flowchart",
+      "topic": "economic-loss-and-psychiatric-injury",
+      "type": "flowchart",
+      "title": "Economic loss and psychiatric injury path",
+      "summary": "Exam decision path for classifying loss and applying the Hedley Byrne, Page v Smith and Alcock tests.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465" },
+        { "type": "case", "cite": "Page v Smith [1996] AC 155" },
+        { "type": "case", "cite": "Alcock v Chief Constable of South Yorkshire Police [1992] 1 AC 310" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Classify the loss",
+            "detail": "Decide whether the claim is for physical damage or personal injury, pure economic loss, or psychiatric injury.",
+            "branches": ["Pure economic loss", "Psychiatric injury", "Physical damage"]
+          },
+          {
+            "title": "Test pure economic loss",
+            "detail": "Look for physical damage first. If loss is truly pure economic loss, it is generally irrecoverable unless there is an assumption of responsibility in a special relationship (Hedley Byrne; Murphy v Brentwood).",
+            "branches": ["Assumption of responsibility", "No assumption of responsibility"]
+          },
+          {
+            "title": "Check recognised psychiatric illness",
+            "detail": "Confirm the claimant has a recognised psychiatric illness rather than ordinary grief or emotional distress (Hinz v Berry)."
+          },
+          {
+            "title": "Identify primary or secondary victim",
+            "detail": "A primary victim is in the zone of physical danger or directly involved. A secondary victim witnesses or learns of harm to another.",
+            "branches": ["Primary victim", "Secondary victim"]
+          },
+          {
+            "title": "Apply the primary victim test",
+            "detail": "Under Page v Smith, a primary victim recovers for psychiatric injury where physical injury was reasonably foreseeable, applying the eggshell skull rule."
+          },
+          {
+            "title": "Apply Alcock to secondary victims",
+            "detail": "Check close tie of love and affection, proximity in time and space, unaided perception of the event, sudden shock, and reasonably foreseeable psychiatric injury. Consider the immediate aftermath (McLoughlin) and White v Chief Constable for rescuers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-economic-loss-and-psychiatric-injury-flashcards",
+      "topic": "economic-loss-and-psychiatric-injury",
+      "type": "flashcards",
+      "title": "Economic loss and psychiatric recall deck",
+      "summary": "Flashcards on pure economic loss, negligent misstatement, primary and secondary victims, and the Alcock controls.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Hedley Byrne & Co Ltd v Heller & Partners Ltd [1964] AC 465" },
+        { "type": "case", "cite": "Page v Smith [1996] AC 155" },
+        { "type": "case", "cite": "Alcock v Chief Constable of South Yorkshire Police [1992] 1 AC 310" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "Can pure economic loss be recovered in negligence?",
+            "back": "Generally no, unless it arises from physical damage or from an assumption of responsibility in a special relationship (Hedley Byrne; Murphy v Brentwood)."
+          },
+          {
+            "front": "What are the requirements for negligent misstatement?",
+            "back": "Assumption of responsibility, a special relationship, reasonable reliance and foreseeable loss (Hedley Byrne v Heller; Esso Petroleum v Mardon)."
+          },
+          {
+            "front": "What distinguishes a primary psychiatric victim?",
+            "back": "A primary victim is directly involved in the accident or in the zone of physical danger; under Page v Smith they recover for psychiatric injury if physical injury was reasonably foreseeable."
+          },
+          {
+            "front": "What controls apply to secondary victims?",
+            "back": "Alcock v Chief Constable of South Yorkshire: close tie of love and affection, proximity in time and space, perception with unaided senses, sudden shock, and reasonably foreseeable psychiatric injury."
+          },
+          {
+            "front": "Is grief or emotional distress actionable as psychiatric injury?",
+            "back": "No; the claimant must suffer a recognised psychiatric illness, as distinct from normal grief or distress (Hinz v Berry)."
+          },
+          {
+            "front": "Are rescuers automatically primary victims?",
+            "back": "No. White v Chief Constable of South Yorkshire held that rescuers and employees must satisfy the ordinary primary or secondary victim rules and are not automatically owed a duty."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-occupiers-liability-guide",
+      "topic": "occupiers-liability",
+      "type": "guide",
+      "title": "Occupiers' liability under OLA 1957 and OLA 1984",
+      "summary": "Guide comparing the common duty of care to visitors under OLA 1957 with the limited duty to non-visitors under OLA 1984.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Occupiers' Liability Act 1957, section 2", "url": "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/31/section/2" },
+        { "type": "statute", "cite": "Occupiers' Liability Act 1984, section 1", "url": "https://www.legislation.gov.uk/ukpga/1984/3/section/1" },
+        { "type": "case", "cite": "Tomlinson v Congleton Borough Council [2003] UKHL 47" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "OLA 1957: lawful visitors",
+            "body": "Under the Occupiers' Liability Act 1957, an occupier is a person with a sufficient degree of control over premises. The occupier owes the common duty of care to all lawful visitors: such care as in all the circumstances is reasonable to see that the visitor will be reasonably safe in using the premises for the purposes of the visit (section 2(2)). Section 2(3) requires occupiers to be prepared for children to be less careful and allows them to expect those exercising a calling to guard against risks ordinarily incident to it. Warnings under section 2(4)(a) must be enough to make the visitor reasonably safe."
+          },
+          {
+            "heading": "OLA 1984: non-visitors",
+            "body": "The Occupiers' Liability Act 1984 governs trespassers and other non-visitors. A duty arises only if all three conditions in section 1(3) are satisfied: the occupier is aware of the danger or has reasonable grounds to believe it exists; the occupier knows or has reasonable grounds to believe the person is or may come into the vicinity of the danger; and the risk is one against which the occupier may reasonably be expected to offer some protection. The duty is to take reasonable care to avoid injury from the danger (section 1(4)). There is no liability for property damage (section 1(8)), and obvious risks voluntarily run may attract no duty (Tomlinson)."
+          },
+          {
+            "heading": "Warnings, contractors and defences",
+            "body": "Under section 2(4)(a) of the 1957 Act a warning is not automatically an absolution; it must be enough to enable the visitor to be reasonably safe. For dangers caused by an independent contractor's faulty construction, maintenance or repair, section 2(4)(b) protects an occupier who acted reasonably in entrusting the work and took reasonable steps to check the contractor's competence and the work. Technical work may be impossible for a lay occupier to check (Haseldine v CA Daw & Son Ltd [1941] 2 KB 343), whereas simple work is different (Woodward v Mayor of Hastings [1945] KB 174). Volenti is preserved by section 2(5)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-occupiers-liability-chart",
+      "topic": "occupiers-liability",
+      "type": "chart",
+      "title": "OLA 1957 and OLA 1984 compared",
+      "summary": "Comparison table of visitors and non-visitors, the duties, warnings, property damage and defences under the two Occupiers' Liability Acts.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Occupiers' Liability Act 1957, section 2", "url": "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/31/section/2" },
+        { "type": "statute", "cite": "Occupiers' Liability Act 1984, section 1", "url": "https://www.legislation.gov.uk/ukpga/1984/3/section/1" }
+      ],
+      "content": {
+        "columns": ["Issue", "OLA 1957 (visitors)", "OLA 1984 (non-visitors)"],
+        "rows": [
+          ["Who is covered", "Lawful visitors including invitees, licensees and those entering under a legal right (section 2(6))", "Trespassers and others who are not visitors"],
+          ["Nature of duty", "Common duty of care to see the visitor reasonably safe for the purpose of the visit (section 2(2))", "Duty arises only if the three section 1(3) conditions are met; reasonable care to avoid injury from the danger (section 1(4))"],
+          ["Children and professionals", "Occupier prepared for children to be less careful; skilled visitors guard against risks of their calling (section 2(3))", "Same reasonableness factors apply in all the circumstances"],
+          ["Warnings", "Warning must be enough to make the visitor reasonably safe (section 2(4)(a))", "Reasonable steps to warn or discourage may discharge the duty (section 1(5))"],
+          ["Property damage", "Covers damage to property as well as personal injury (section 1(3)(b))", "No duty for loss of or damage to property (section 1(8))"],
+          ["Defences", "Volenti (section 2(5)), contributory negligence, and statutory limits on exclusion", "Volenti (section 1(6)), contributory negligence, and warning (section 1(5))"]
+        ],
+        "note": "Identify the entrant's status first; the 1957 Act is broader and the 1984 Act is narrow."
+      }
+    },
+    {
+      "id": "st-flk1-tort-occupiers-liability-flowchart",
+      "topic": "occupiers-liability",
+      "type": "flowchart",
+      "title": "Occupiers' liability exam path",
+      "summary": "Decision path for identifying entrant status, applying OLA 1957 or OLA 1984, warnings, obvious risks and defences.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Occupiers' Liability Act 1957, section 2", "url": "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/31/section/2" },
+        { "type": "statute", "cite": "Occupiers' Liability Act 1984, section 1", "url": "https://www.legislation.gov.uk/ukpga/1984/3/section/1" },
+        { "type": "case", "cite": "Tomlinson v Congleton Borough Council [2003] UKHL 47" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the occupier and entrant status",
+            "detail": "Find the person with sufficient control over the premises, then decide whether the entrant is a lawful visitor or a trespasser or other non-visitor.",
+            "branches": ["Lawful visitor", "Trespasser or non-visitor"]
+          },
+          {
+            "title": "Apply OLA 1957 to visitors",
+            "detail": "The occupier owes the common duty of care under section 2(2) to see the visitor reasonably safe for the purposes of the visit; consider section 2(3) for children and skilled visitors.",
+            "branches": ["Duty breached", "Duty discharged"]
+          },
+          {
+            "title": "Check warnings and contractors",
+            "detail": "A warning must be enough to make the visitor reasonably safe (section 2(4)(a)); assess independent contractor work under section 2(4)(b) using Haseldine and Woodward."
+          },
+          {
+            "title": "Apply OLA 1984 to non-visitors",
+            "detail": "Check all three section 1(3) conditions: awareness of danger, knowledge the entrant is or may be in the vicinity, and reasonable expectation of offering protection.",
+            "branches": ["All conditions met", "A condition fails"]
+          },
+          {
+            "title": "Consider obvious risks and warnings",
+            "detail": "Under Tomlinson there may be no duty for obvious risks voluntarily run, and section 1(5) allows reasonable steps to warn or discourage to discharge the duty; section 1(6) preserves volenti."
+          },
+          {
+            "title": "Apply defences and apportion",
+            "detail": "Consider contributory negligence, volenti, and statutory limits on excluding liability for death or personal injury, then conclude on liability and damages."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-occupiers-liability-flashcards",
+      "topic": "occupiers-liability",
+      "type": "flashcards",
+      "title": "Occupiers' liability recall deck",
+      "summary": "Flashcards on occupier status, OLA 1957 visitors, OLA 1984 trespassers, warnings, contractors and obvious risks.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Occupiers' Liability Act 1957, section 2", "url": "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/31/section/2" },
+        { "type": "statute", "cite": "Occupiers' Liability Act 1984, section 1", "url": "https://www.legislation.gov.uk/ukpga/1984/3/section/1" },
+        { "type": "case", "cite": "Tomlinson v Congleton Borough Council [2003] UKHL 47" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "Who is an occupier under the Occupiers' Liability Acts?",
+            "back": "A person with a sufficient degree of control over the premises; occupation is a question of control, not necessarily ownership or physical possession."
+          },
+          {
+            "front": "What is the common duty of care under OLA 1957?",
+            "back": "To take such care as in all the circumstances is reasonable to see that the visitor will be reasonably safe in using the premises for the purposes for which the visitor is invited or permitted to be there (section 2(2))."
+          },
+          {
+            "front": "When does a duty arise to a trespasser under OLA 1984?",
+            "back": "Only if the occupier is aware of the danger or has reasonable grounds to believe it exists, knows or has reasonable grounds to believe the trespasser is or may be in the vicinity, and the risk is one against which the occupier may reasonably be expected to offer some protection (section 1(3))."
+          },
+          {
+            "front": "Can an occupier be liable for an independent contractor's faulty work?",
+            "back": "Only if the occupier failed to act reasonably in entrusting the work, or failed to take reasonable steps to check the contractor's competence and the work; technical work may not be checkable (Haseldine v Daw; Woodward v Mayor of Hastings)."
+          },
+          {
+            "front": "What does Tomlinson v Congleton Borough Council decide?",
+            "back": "An occupier is not liable for obvious risks where the danger arises from the claimant's own voluntary activity, such as diving into shallow water, because the risk is not one the occupier should be expected to protect against."
+          },
+          {
+            "front": "Is a warning enough to discharge an occupier's duty?",
+            "back": "Not automatically. Under OLA 1957 section 2(4)(a) it must be enough to make the visitor reasonably safe; under OLA 1984 section 1(5) reasonable steps to warn or discourage may discharge the duty."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-employers-and-vicarious-liability-guide",
+      "topic": "employers-and-vicarious-liability",
+      "type": "guide",
+      "title": "Employers' liability and vicarious liability",
+      "summary": "Guide to the employer's personal and statutory duties, employment status, and vicarious liability for acts in the course of employment.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Wilsons & Clyde Coal Co Ltd v English [1938] AC 57" },
+        { "type": "statute", "cite": "Health and Safety at Work etc Act 1974, section 2", "url": "https://www.legislation.gov.uk/ukpga/1974/37/section/2" },
+        { "type": "case", "cite": "Ready Mixed Concrete (South East) Ltd v Minister of Pensions and National Insurance [1968] 2 QB 497" },
+        { "type": "case", "cite": "Lister v Hesley Hall Ltd [2001] UKHL 22" },
+        { "type": "case", "cite": "WM Morrison Supermarkets plc v Various Claimants [2020] UKSC 12" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Employer's personal and statutory duties",
+            "body": "An employer owes a non-delegable common law duty to provide competent fellow employees, adequate plant and equipment, safe premises, and a safe system of work (Wilsons & Clyde Coal Co Ltd v English [1938] AC 57). Breach is assessed by the ordinary reasonable care standard. Statute adds a general duty to ensure, so far as reasonably practicable, the health, safety and welfare of employees (Health and Safety at Work etc Act 1974, section 2). The Employer's Liability (Defective Equipment) Act 1969, section 1 deems an employer negligent where a defective item provided for the business injures an employee, even if a third party caused the defect."
+          },
+          {
+            "heading": "Vicarious liability and employment status",
+            "body": "Vicarious liability makes an employer liable for torts committed by an employee in the course of employment. It applies to employees and to relationships akin to employment, not generally to independent contractors. Employment status is assessed by multiple factors including control, integration, personal service, equipment and risk (Ready Mixed Concrete (South East) Ltd v Minister of Pensions and National Insurance [1968] 2 QB 497). For akin relationships, Various Claimants v Catholic Child Welfare Society [2012] UKSC 56 lists factors such as control, integration and the risk of abuse. Barclays Bank plc v Various Claimants [2020] UKSC 13 shows a genuine independent contractor falls outside the doctrine."
+          },
+          {
+            "heading": "Course of employment and exam traps",
+            "body": "The act must be within the course of employment, tested by the close connection test. In Lister v Hesley Hall Ltd [2001] UKHL 22 the warden's abuse was closely connected with his duties; Dubai Aluminium Co Ltd v Salaam [2002] UKHL 48 confirms the Salmond test is supplemented by close connection. Mohamud v WM Morrison Supermarkets plc [2016] UKSC 11 asks about the field of activities and whether the employee's response was within it. A frolic of the employee's own is outside the scope of employment (Joel v Morison [1906] 2 KB 374). In WM Morrison Supermarkets plc v Various Claimants [2020] UKSC 12 a rogue employee's data leak was not within his field of activities, so no vicarious liability arose."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-employers-and-vicarious-liability-chart",
+      "topic": "employers-and-vicarious-liability",
+      "type": "chart",
+      "title": "Employers' liability and vicarious liability chart",
+      "summary": "Table comparing the employer's personal duty, statutory duty, employment status, akin relationships, course of employment and frolic.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Wilsons & Clyde Coal Co Ltd v English [1938] AC 57" },
+        { "type": "case", "cite": "Various Claimants v Catholic Child Welfare Society [2012] UKSC 56" },
+        { "type": "case", "cite": "Lister v Hesley Hall Ltd [2001] UKHL 22" },
+        { "type": "case", "cite": "Joel v Morison [1906] 2 KB 374" }
+      ],
+      "content": {
+        "columns": ["Issue", "Test", "Leading authority"],
+        "rows": [
+          ["Employer's personal duty", "Non-delegable duty to provide competent staff, safe plant, safe premises and a safe system of work", "Wilsons & Clyde Coal Co Ltd v English [1938] AC 57"],
+          ["Statutory duty", "General duty to ensure health, safety and welfare of employees so far as reasonably practicable", "Health and Safety at Work etc Act 1974, section 2"],
+          ["Employee or independent contractor", "Control and multiple factors; a relationship akin to employment may suffice", "Ready Mixed Concrete (South East) Ltd v Minister of Pensions and National Insurance [1968] 2 QB 497"],
+          ["Akin to employment", "Factors include control, integration and risk of abuse (Christian Brothers)", "Various Claimants v Catholic Child Welfare Society [2012] UKSC 56"],
+          ["Course of employment", "Close connection between the employee's acts and authorised duties; field of activities", "Lister v Hesley Hall Ltd [2001] UKHL 22"],
+          ["Frolic of own", "Employer not liable for acts outside the scope of employment", "Joel v Morison [1906] 2 KB 374"]
+        ],
+        "note": "Vicarious liability requires both a relationship of employment or akin to employment and a tort in the course of employment."
+      }
+    },
+    {
+      "id": "st-flk1-tort-employers-and-vicarious-liability-flowchart",
+      "topic": "employers-and-vicarious-liability",
+      "type": "flowchart",
+      "title": "Employers' and vicarious liability path",
+      "summary": "Exam decision path for employer personal duties, employment status, course of employment, frolic and defences.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Wilsons & Clyde Coal Co Ltd v English [1938] AC 57" },
+        { "type": "case", "cite": "Various Claimants v Catholic Child Welfare Society [2012] UKSC 56" },
+        { "type": "case", "cite": "Lister v Hesley Hall Ltd [2001] UKHL 22" },
+        { "type": "case", "cite": "WM Morrison Supermarkets plc v Various Claimants [2020] UKSC 12" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the type of claim",
+            "detail": "Decide whether the claimant alleges breach of the employer's personal duty or vicarious liability for an employee's tort.",
+            "branches": ["Personal duty", "Vicarious liability"]
+          },
+          {
+            "title": "Apply the employer's personal duty",
+            "detail": "Check the Wilsons & Clyde duty to provide competent staff, safe plant, safe premises and a safe system of work, and the statutory duty under section 2 of the Health and Safety at Work etc Act 1974.",
+            "branches": ["Breach established", "No breach"]
+          },
+          {
+            "title": "Determine employment status",
+            "detail": "Apply the multiple factor test in Ready Mixed Concrete. For relationships akin to employment, consider the Christian Brothers factors, Cox, Armes and the limits in Barclays Bank v Various Claimants.",
+            "branches": ["Employee or akin to employment", "Independent contractor"]
+          },
+          {
+            "title": "Test course of employment",
+            "detail": "Apply the close connection test and field of activities from Lister and Mohamud; consider whether the act was within the employee's authorised role.",
+            "branches": ["Within course of employment", "Frolic of own"]
+          },
+          {
+            "title": "Check Morrison and frolic limits",
+            "detail": "A frolic of the employee's own is outside employment (Joel v Morison). In WM Morrison Supermarkets plc v Various Claimants a rogue employee's data leak was not within his field of activities.",
+            "branches": ["Employer liable", "Employer not liable"]
+          },
+          {
+            "title": "Consider defences and contribution",
+            "detail": "Assess contributory negligence, possible contribution or indemnity from the employee, and any non-delegable duty that prevents the employer relying on an independent contractor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-tort-employers-and-vicarious-liability-flashcards",
+      "topic": "employers-and-vicarious-liability",
+      "type": "flashcards",
+      "title": "Employers' and vicarious liability recall deck",
+      "summary": "Flashcards on the Wilsons & Clyde duty, statutory duties, employment status, close connection and frolic.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Wilsons & Clyde Coal Co Ltd v English [1938] AC 57" },
+        { "type": "statute", "cite": "Health and Safety at Work etc Act 1974, section 2", "url": "https://www.legislation.gov.uk/ukpga/1974/37/section/2" },
+        { "type": "case", "cite": "Lister v Hesley Hall Ltd [2001] UKHL 22" },
+        { "type": "case", "cite": "Ready Mixed Concrete (South East) Ltd v Minister of Pensions and National Insurance [1968] 2 QB 497" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is the employer's non-delegable common law duty?",
+            "back": "To provide competent fellow employees, adequate plant and equipment, safe premises and a safe system of work (Wilsons & Clyde Coal Co Ltd v English [1938] AC 57)."
+          },
+          {
+            "front": "What is the test for vicarious liability?",
+            "back": "An employer is liable where the tortfeasor is an employee or in a relationship akin to employment and the tort is committed in the course of employment under the close connection test."
+          },
+          {
+            "front": "When is a worker an employee rather than an independent contractor?",
+            "back": "Consider control, integration, personal service, pay and tax, equipment and risk; no single test is decisive (Ready Mixed Concrete). A relationship akin to employment may suffice for vicarious liability (Christian Brothers)."
+          },
+          {
+            "front": "What does the close connection test ask?",
+            "back": "Whether the employee's wrongful act is so closely connected with their authorised duties that it is fair to hold the employer liable, looking at the field of activities and whether the act is within it (Lister; Mohamud; Morrisons)."
+          },
+          {
+            "front": "What is a frolic of the employee's own?",
+            "back": "An act outside the scope of employment, such as a detour for the employee's own purposes, for which the employer is not vicariously liable (Joel v Morison)."
+          },
+          {
+            "front": "What does the Employer's Liability (Defective Equipment) Act 1969 provide?",
+            "back": "An employer is treated as negligent where an employee suffers personal injury in the course of employment because of a defect in equipment provided by the employer for the business, even if the defect is attributable to a third party's fault."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
 import taxonomyJson from './generated/taxonomy.json'
 import bankJson from './generated/questions.json'
+import studyJson from './generated/study-tools.json'
 import type { Attempt, QuestionBank, QuizSession, Scope, Settings, Taxonomy } from './lib/types'
+import type { StudyToolsFile } from './lib/study'
 import { filterQuestions, pickQuestions, scopeLabel, shuffle } from './lib/bank'
 import { navigate, useRoute } from './lib/router'
 import {
@@ -23,12 +25,14 @@ import { Results } from './screens/Results'
 import { History } from './screens/History'
 import { About } from './screens/About'
 import { Simulators } from './screens/Simulators'
+import { Study } from './screens/Study'
 import { ClientAccountSim } from './simulators/ClientAccountSim'
 import { IncomeTaxSim } from './simulators/IncomeTaxSim'
 import { TimelineSim } from './simulators/TimelineSim'
 
 const taxonomy = taxonomyJson as unknown as Taxonomy
 const bank = bankJson as unknown as QuestionBank
+const study = studyJson as unknown as StudyToolsFile
 
 export default function App() {
   const route = useRoute()
@@ -178,6 +182,20 @@ export default function App() {
     }
     case 'history':
       content = <History attempts={attempts} onClear={clearHistory} />
+      break
+    case 'study':
+      content = (
+        <Study
+          taxonomy={taxonomy}
+          study={study}
+          questions={bank.questions}
+          flkId={route.parts[1]}
+          subjectId={route.parts[2]}
+          topicId={route.parts[3]}
+          query={route.query}
+          onStart={startSession}
+        />
+      )
       break
     case 'simulators': {
       const which = route.parts[1] ?? 'client-account'

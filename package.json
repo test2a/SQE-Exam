@@ -25,7 +25,8 @@
     "q:ledger": "node scripts/ledger.mjs",
     "q:review": "node scripts/review.mjs",
     "q:annotations": "node scripts/annotations.mjs",
-    "q:scenario": "node scripts/scenario-expected.mjs"
+    "q:scenario": "node scripts/scenario-expected.mjs",
+    "s:validate": "node scripts/study-validate.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

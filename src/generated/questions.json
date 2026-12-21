@@ -1,7 +1,7 @@
 {
-  "bankVersion": "4daa8fbfd2e4",
-  "generatedAt": "2026-12-21T08:12:31.743Z",
-  "lastVerifiedAt": "2026-12-21T08:12:31.743Z",
+  "bankVersion": "eb8af985f0ea",
+  "generatedAt": "2026-12-21T08:39:42.586Z",
+  "lastVerifiedAt": "2026-12-21T08:39:42.586Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -11881,6 +11881,141 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-21T08:01:02.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-system-0032",
+      "revision": 3,
+      "flk": "FLK1",
+      "subject": "legal-system",
+      "topics": [
+        "access-to-justice"
+      ],
+      "stem": "Which statement best describes the availability of civil legal aid in England and Wales under the Legal Aid, Sentencing and Punishment of Offenders Act 2012?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Civil legal aid is generally available only for cases falling within the categories of law specified in Part 1 of Schedule 1 to the Act, subject to exceptional case funding under section 10, and is subject to means and merits tests."
+        },
+        {
+          "key": "B",
+          "text": "Civil legal aid is available for every civil dispute regardless of means or the type of case."
+        },
+        {
+          "key": "C",
+          "text": "Civil legal aid is available only to companies and not to individuals."
+        },
+        {
+          "key": "D",
+          "text": "Civil legal aid is automatically available for all claims under £10,000."
+        },
+        {
+          "key": "E",
+          "text": "Civil legal aid was abolished entirely by the 2012 Act."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The Legal Aid, Sentencing and Punishment of Offenders Act 2012 reformed legal aid by setting out in Part 1 of Schedule 1 the categories of civil legal services for which legal aid may be made available, including certain family, housing, benefits, immigration and mental health matters. Civil legal aid is not available for all civil disputes; most private civil claims, such as ordinary contract, tort and employment claims, fall outside the scope of the scheme. Where a case is within scope, funding is subject to a means test and, in many cases, a merits test, and the Legal Aid Agency administers the scheme. Exceptional case funding may be available in limited circumstances where failure to provide funding would breach Convention rights. Here civil legal aid is generally limited to in-scope categories, subject to exceptional case funding where failure to fund would breach Convention rights, and is subject to means and merits tests. Option B is wrong because scope and means limits apply; option C is wrong because legal aid is for individuals, not companies; option D is wrong because there is no automatic entitlement for claims under £10,000; and option E is wrong because legal aid was restricted, not entirely abolished.",
+      "whyWrong": {
+        "B": "Civil legal aid is limited to in-scope categories and is subject to means and merits tests.",
+        "C": "Civil legal aid is available to individuals, not to companies.",
+        "D": "There is no automatic entitlement to civil legal aid for claims under £10,000.",
+        "E": "The 2012 Act restricted the scope of civil legal aid but did not abolish it entirely."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Legal Aid, Sentencing and Punishment of Offenders Act 2012, ss 1, 9, 10 and Sch 1",
+          "url": "https://www.legislation.gov.uk/ukpga/2012/10/section/10"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Legal System — access to justice: scope of civil legal aid",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T08:39:42.388Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01b-recheck",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T08:30:36.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-system-0037",
+      "revision": 2,
+      "flk": "FLK1",
+      "subject": "legal-system",
+      "topics": [
+        "judiciary-and-legal-profession"
+      ],
+      "stem": "Which statement best describes how judges of the senior courts in England and Wales are selected and appointed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They are elected by the public in general elections."
+        },
+        {
+          "key": "B",
+          "text": "They are chosen by the Lord Chancellor alone without any independent selection process."
+        },
+        {
+          "key": "C",
+          "text": "They are appointed by the Attorney General on the advice of the Bar Council."
+        },
+        {
+          "key": "D",
+          "text": "They are selected by the Judicial Appointments Commission and appointed by the monarch on the recommendation of the Lord Chancellor."
+        },
+        {
+          "key": "E",
+          "text": "They are appointed by the President of the Supreme Court without any other involvement."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "The Constitutional Reform Act 2005 reformed the appointment of judges in England and Wales and created the Judicial Appointments Commission (JAC). The JAC is an independent body which selects candidates for judicial office on merit, having regard to the principle that selection must be on merit and to the statutory criteria. For the senior courts, the JAC makes a selection and reports it to the Lord Chancellor. Under the Judicial Appointments Regulations 2013 (S.I. 2013/2192) the Lord Chancellor has a three-stage process: at stage 1 the Lord Chancellor may accept the selection, reject it, or require the JAC to reconsider; at stage 2 the Lord Chancellor may reject only a selection resubmitted after a stage-1 reconsideration, or require reconsideration only of a selection resubmitted after a stage-1 rejection; and at stage 3 the selection must be accepted. After a rejection the JAC may not select the rejected person, whereas after a requirement to reconsider it may select the same or a different person. The Lord Chancellor then recommends the appointment to the monarch, who formally appoints the judge. Here judges are selected by the JAC and appointed by the monarch on the Lord Chancellor's recommendation. Option A is wrong because judges are not elected; option B is wrong because the Lord Chancellor does not choose judges alone; option C is wrong because the Attorney General and Bar Council do not appoint judges; and option E is wrong because the President of the Supreme Court does not make these appointments.",
+      "whyWrong": {
+        "A": "Judges in England and Wales are not elected by the public.",
+        "B": "The Lord Chancellor does not choose judges alone; the Judicial Appointments Commission conducts the selection process.",
+        "C": "The Attorney General and the Bar Council do not appoint judges.",
+        "E": "The President of the Supreme Court does not make judicial appointments."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Constitutional Reform Act 2005, ss 61, 63 and 85",
+          "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/61"
+        },
+        {
+          "type": "regulation",
+          "cite": "Judicial Appointments Regulations 2013 (S.I. 2013/2192), regs 8 and 32",
+          "url": "https://www.legislation.gov.uk/uksi/2013/2192/regulation/32"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Legal System — judiciary and legal profession: judicial appointments",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T08:39:42.586Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01b-recheck",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T08:30:36.000Z",
         "disputesResolved": 0
       }
     },

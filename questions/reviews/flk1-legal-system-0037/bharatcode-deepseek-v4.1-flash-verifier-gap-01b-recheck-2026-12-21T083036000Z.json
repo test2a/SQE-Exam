@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0037",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01b-recheck",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Re-checked at revision 2 against CRA 2005 ss 61, 63, 85 and the Judicial Appointments Regulations 2013 (S.I. 2013/2192) regs 8 and 32 on legislation.gov.uk. D is correct: the JAC selects on merit under CRA s 63 and the monarch appoints on the recommendation of the Lord Chancellor (CRA ss 67-70, 76-79, 85-88). The revised reasoning now accurately sets out the current three-stage process in S.I. 2013/2192 reg 32 (and reg 8 for the Lord Chief Justice): stage 1 accept, reject or require reconsideration; stage 2 rejection only after a stage-1 reconsideration or reconsideration only after a stage-1 rejection; stage 3 acceptance required (with the reg 32(6) earlier-selection option). It also correctly states that after rejection the JAC may not select the rejected person, while after a requirement to reconsider it may select the same or a different person. The outdated pre-2013 rejection/reaffirmation account has been removed. A is wrong because judges are not elected; B is wrong because the Lord Chancellor does not choose alone; C is wrong because the Attorney General and Bar Council do not appoint judges; E is wrong because the President of the Supreme Court does not make these appointments. No arithmetic required. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/61",
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/63",
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/85",
+    "https://www.legislation.gov.uk/uksi/2013/2192/regulation/8",
+    "https://www.legislation.gov.uk/uksi/2013/2192/regulation/32"
+  ],
+  "checkedAt": "2026-12-21T08:30:36.000Z"
+}

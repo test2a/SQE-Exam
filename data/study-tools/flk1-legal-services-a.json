@@ -1,0 +1,966 @@
+{
+  "schemaVersion": 1,
+  "flk": "FLK1",
+  "subject": "legal-services",
+  "lawAsOf": "2026-12-14",
+  "reviewedAt": "2026-12-21",
+  "tools": [
+    {
+      "id": "st-flk1-legal-services-sra-standards-and-regulations-guide",
+      "topic": "sra-standards-and-regulations",
+      "type": "guide",
+      "title": "The SRA Standards and Regulations framework",
+      "summary": "How the SRA Standards and Regulations are structured, who they bind, how the Principles interact and what enforcement powers the SRA has.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Standards and Regulations (current versions, with the Principles and Codes in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/" },
+        { "type": "regulation", "cite": "SRA Principles (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/principles/" },
+        { "type": "statute", "cite": "Legal Services Act 2007, sections 12 and 114" },
+        { "type": "statute", "cite": "Solicitors Act 1974" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Who and what the SRA regulates",
+            "body": "The Solicitors Regulation Authority regulates solicitors, registered European lawyers, registered foreign lawyers, registered Swiss lawyers and the firms it authorises in England and Wales. Authorised firms include recognised bodies, licensed bodies such as alternative business structures, and recognised sole practices. The SRA also regulates managers, owners and employees of authorised firms. It exercises regulatory functions within the framework of the Solicitors Act 1974 and the Legal Services Act 2007, with the Legal Services Board overseeing approved regulators and the Office for Legal Complaints operating the Legal Ombudsman for service complaints. The SRA is independent of the Law Society, which is the professional body for solicitors."
+          },
+          {
+            "heading": "Structure of the Standards and Regulations",
+            "body": "The SRA Handbook was replaced by the SRA Standards and Regulations on 25 November 2019. The framework is a collection of separate instruments rather than one rulebook. The core is the SRA Principles and the two Codes of Conduct: the Code for Solicitors, RELs, RFLs and RSLs, and the Code for Firms. Around these sit the SRA Accounts Rules, Transparency Rules, Authorisation of Firms Rules, Authorisation of Individuals Regulations, Overseas and Cross-border Practice Rules, Financial Services Rules, Indemnity Insurance Rules, Compensation Fund Rules, Regulatory and Disciplinary Procedure Rules, Assessment of Character and Suitability Rules and other regulations. The current Principles and Codes took effect on 11 April 2025."
+          },
+          {
+            "heading": "Principles, outcomes and enforcement",
+            "body": "The seven Principles are the fundamental tenets: upholding the rule of law and proper administration of justice; public trust and confidence; independence; honesty; integrity; encouraging equality, diversity and inclusion; and acting in the best interests of each client. Where Principles conflict, the wider public interest prevails over an individual client's interest. The framework is outcomes-focused, so compliance is judged by the standard achieved rather than only by tick-box procedures. The SRA may issue advice, warnings, rebukes and financial penalties, impose conditions, intervene, or refer matters to the Solicitors Disciplinary Tribunal, which can suspend, strike off and fine without limit. The SRA can fine solicitors and traditional firms up to £25,000, with higher limits for licensed bodies."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-sra-standards-and-regulations-chart",
+      "topic": "sra-standards-and-regulations",
+      "type": "chart",
+      "title": "SRA Standards and Regulations at a glance",
+      "summary": "A comparison table of the main SRA instruments, what each governs and the key point to remember for exams.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Standards and Regulations (current versions, with the Principles and Codes in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/" },
+        { "type": "regulation", "cite": "SRA Principles (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/principles/" }
+      ],
+      "content": {
+        "columns": ["Instrument", "What it governs", "Key exam point"],
+        "rows": [
+          ["SRA Principles", "Seven fundamental ethical tenets for individuals, firms, managers and employees", "Wider public interest prevails where Principles conflict; current version has seven principles including independence, honesty and integrity"],
+          ["Code of Conduct for Solicitors, RELs, RFLs and RSLs", "Individual standards of professionalism in practice", "Paragraphs 8.1 to 8.11 apply only when providing services to the public or a section of the public"],
+          ["Code of Conduct for Firms", "Entity-level governance, supervision, business systems and compliance officers", "Managers are jointly and severally responsible for firm compliance; COLP and COFA duties are in paragraphs 9.1 and 9.2"],
+          ["SRA Accounts Rules", "Handling money belonging to clients and safeguarding client assets", "Applies to authorised firms; client money must be kept in a client account and accounted for properly"],
+          ["SRA Transparency Rules", "Published costs, complaints and regulatory information", "Specified services for individuals and businesses require website cost information; no website means information on request"],
+          ["Authorisation and procedure rules", "Entry to the profession, firm authorisation, character and suitability, and regulatory procedure", "The SRA authorises firms and individuals and investigates breaches; the SDT hears serious disciplinary cases"]
+        ],
+        "note": "Do not confuse the SRA with the Law Society. The SRA regulates; the Law Society represents and supports solicitors. The Legal Ombudsman handles service complaints."
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-sra-standards-and-regulations-flowchart",
+      "topic": "sra-standards-and-regulations",
+      "type": "flowchart",
+      "title": "Applying the SRA framework to an exam scenario",
+      "summary": "A five-step decision path for identifying the regulated person, the applicable SRA instrument and the likely regulatory consequence.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Standards and Regulations (current versions, with the Principles and Codes in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/" },
+        { "type": "regulation", "cite": "SRA Principles (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/principles/" },
+        { "type": "regulation", "cite": "SRA Regulatory and Disciplinary Procedure Rules" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the regulated actor",
+            "detail": "Establish whether the person is a solicitor, REL, RFL, RSL, authorised firm, manager, owner or employee. The applicable Code and rules depend on who is acting and in what capacity.",
+            "branches": ["Individual: Code for Solicitors applies", "Firm or manager: Code for Firms also applies"]
+          },
+          {
+            "title": "Identify the capacity and audience",
+            "detail": "Ask whether the actor is providing services to the public or a section of the public, acting in-house, practising overseas or working through a licensed body. Paragraphs 8.1 to 8.11 apply only to public-facing services.",
+            "branches": ["Public-facing: paragraphs 8.1 to 8.11 engaged", "Not public-facing: check remaining paragraphs and Principles"]
+          },
+          {
+            "title": "Select the governing instrument",
+            "detail": "Use the Principles as the ethical backdrop, then the relevant Code paragraph and any specific rules such as the Accounts Rules or Transparency Rules. Specific rules supplement rather than replace the Principles.",
+            "branches": ["Code paragraph directly on point", "No specific paragraph: apply Principles and outcomes-focused judgment"]
+          },
+          {
+            "title": "Test the conduct against the standard",
+            "detail": "Check whether the actor met the required outcome, considered alternatives and documented the decision. A breach of a Code paragraph or Principle may be misconduct even without dishonesty.",
+            "branches": ["Compliant: justify the decision", "Breach: identify the duty and any mitigation"]
+          },
+          {
+            "title": "Identify the regulatory consequence",
+            "detail": "Consider advice or warning, rebuke, fixed or discretionary financial penalty, conditions, intervention or referral to the Solicitors Disciplinary Tribunal. Service failures may also go to the Legal Ombudsman, and separate civil liability may arise.",
+            "branches": ["Regulatory action by SRA", "Service complaint to Legal Ombudsman or civil claim"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-sra-standards-and-regulations-flashcards",
+      "topic": "sra-standards-and-regulations",
+      "type": "flashcards",
+      "title": "SRA framework recall cards",
+      "summary": "Six active recall cards on the SRA Principles, the two Codes, the Standards and Regulations structure and enforcement powers.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Principles (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/principles/" },
+        { "type": "regulation", "cite": "SRA Standards and Regulations (current versions, with the Principles and Codes in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What replaced the SRA Handbook and when?",
+            "back": "The SRA Standards and Regulations replaced the SRA Handbook on 25 November 2019. The current Principles and Codes took effect on 11 April 2025."
+          },
+          {
+            "front": "List the seven SRA Principles in the current version.",
+            "back": "Uphold the rule of law and proper administration of justice; uphold public trust and confidence in the profession and legal services; act with independence; act with honesty; act with integrity; encourage equality, diversity and inclusion; act in the best interests of each client."
+          },
+          {
+            "front": "Which Principles prevail if they conflict?",
+            "back": "Those safeguarding the wider public interest, such as the rule of law and public confidence in a trustworthy profession, take precedence over an individual client's interests. The client should be told where relevant."
+          },
+          {
+            "front": "Which two Codes of Conduct form the core of the SRA framework?",
+            "back": "The Code of Conduct for Solicitors, RELs, RFLs and RSLs, and the Code of Conduct for Firms. Both are supported by the Principles and other SRA rules and regulations."
+          },
+          {
+            "front": "What is the SRA's maximum financial penalty for a solicitor or traditional law firm?",
+            "back": "£25,000, introduced on 20 July 2022. For licensed bodies, the limits are up to £250 million for the entity and £50 million for an individual. Certain economic crime breaches have unlimited fines."
+          },
+          {
+            "front": "Who handles serious disciplinary cases against solicitors?",
+            "back": "The Solicitors Disciplinary Tribunal, an independent tribunal. It can impose unlimited fines, suspend a solicitor or strike them off. The SRA investigates and can impose lesser sanctions itself."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-code-of-conduct-solicitors-guide",
+      "topic": "code-of-conduct-solicitors",
+      "type": "guide",
+      "title": "Code of Conduct for Solicitors: structure and core duties",
+      "summary": "The scope of the individual Code, its main paragraph groups and the standards that apply to trust, service, client money, conflicts and public-facing work.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "SRA Principles (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/principles/" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Scope and personal accountability",
+            "body": "The Code of Conduct for Solicitors, RELs, RFLs and RSLs describes the standards expected of individuals authorised by the SRA to provide legal services. It applies to conduct and behaviour relating to practice, irrespective of role, environment or organisation, subject to the Overseas and Cross-border Practice Rules. Conduct outside the workplace is caught if it realistically touches on practice. Each individual is personally accountable for compliance and must be prepared to justify decisions and actions. Paragraphs 8.1 to 8.11 apply only when providing services to the public or a section of the public. A serious breach can lead to regulatory action."
+          },
+          {
+            "heading": "Trust, service and client money",
+            "body": "Paragraph 1 requires fair treatment, no abuse of position, performance of undertakings, no misleading of clients, courts or others, and fair treatment of colleagues without bullying or harassment. Paragraph 2 governs evidence and court proceedings: no tampering with or influencing evidence, no benefits to witnesses, only properly arguable submissions, no contempt, no wasting court time and drawing attention to relevant authorities and procedural irregularities. Paragraph 3 requires acting on client instructions, competent and timely service, maintaining competence, considering client attributes and effective supervision. Paragraph 4 requires accounting for financial benefits and safeguarding client money and assets."
+          },
+          {
+            "heading": "Conflicts, confidentiality and public-facing standards",
+            "body": "Paragraph 5 covers referrals, fee sharing, separate businesses and annual returns. Paragraph 6 contains the conflict rules and the duties of confidentiality and disclosure. Paragraph 7 requires cooperation with regulators, prompt reports of serious breaches and being honest and open with clients when things go wrong. Paragraph 8 applies to public-facing services and covers client identification, complaints handling, understandable client information, costs information, accurate publicity, the ban on unsolicited approaches to the public except current or former clients, and explaining regulatory status and protections. The Principles sit above the Code and inform its interpretation."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-code-of-conduct-solicitors-chart",
+      "topic": "code-of-conduct-solicitors",
+      "type": "chart",
+      "title": "Solicitors' Code paragraphs mapped to duties",
+      "summary": "A comparison table linking each paragraph group of the individual Code to its core duty and a typical exam trigger.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" }
+      ],
+      "content": {
+        "columns": ["Paragraph", "Core duty", "Typical exam trigger"],
+        "rows": [
+          ["1.1 to 1.5", "Maintain trust and act fairly: no discrimination, abuse of position, misleading conduct or failure to perform undertakings; treat colleagues with respect", "A solicitor gives an oral undertaking, or allows a client to mislead the court"],
+          ["2.1 to 2.7", "Dispute resolution and proceedings: protect evidence, avoid improper witness benefits, make only properly arguable submissions and assist the court", "A client asks the solicitor to put a witness on a conditional payment or to cite a case unfavourably to the court"],
+          ["3.1 to 3.6", "Service and competence: act on instructions, provide competent and timely service, maintain competence, consider client circumstances and supervise effectively", "Instructions come from someone other than the client, or a supervisor fails to check a trainee's work"],
+          ["4.1 to 4.3", "Client money and assets: account for financial benefits and safeguard money and assets", "A solicitor receives a commission or holds client money outside an authorised firm"],
+          ["6.1 to 6.5", "Conflicts of interest, confidentiality and disclosure", "A solicitor acts for both sides of a transaction, or acts against a former client holding material confidential information"],
+          ["7.1 to 7.12", "Cooperation and accountability: comply with law, cooperate with the SRA, report serious breaches, be honest when things go wrong", "A solicitor fails to report a colleague's serious breach or conceals an error from the client"]
+        ],
+        "note": "Paragraph 8.1 to 8.11 applies only when providing services to the public or a section of the public and covers client identification, complaints, costs information, publicity and regulatory status."
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-code-of-conduct-solicitors-flowchart",
+      "topic": "code-of-conduct-solicitors",
+      "type": "flowchart",
+      "title": "Ethical decision path under the Solicitors' Code",
+      "summary": "A step-by-step path for testing a solicitor's conduct against the individual Code and the SRA Principles.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "SRA Principles (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/principles/" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the duty engaged",
+            "detail": "Classify the issue under the Code: trust and fairness, court proceedings, service and competence, client money, referrals, conflicts, confidentiality, cooperation or public-facing standards.",
+            "branches": ["Specific paragraph applies", "No specific paragraph: apply Principles"]
+          },
+          {
+            "title": "Check the public-facing threshold",
+            "detail": "Decide whether the solicitor is providing services to the public or a section of the public. If not, paragraphs 8.1 to 8.11 do not apply, but the rest of the Code and the Principles still do.",
+            "branches": ["Public-facing: check paragraph 8", "In-house or private practice: paragraph 8 not engaged"]
+          },
+          {
+            "title": "Identify any conflict or confidentiality issue",
+            "detail": "Check for an own interest conflict, a conflict between current clients or a duty to a former client. Apply the strict rules in paragraphs 6.1 to 6.5 before considering consent.",
+            "branches": ["Own interest conflict: do not act", "Client conflict: check exceptions and conditions"]
+          },
+          {
+            "title": "Apply the Principles where judgment is needed",
+            "detail": "Use the Principles to resolve gaps and conflicts. Where the wider public interest conflicts with the client's interest, the public interest prevails and the client should be informed where relevant.",
+            "branches": ["Clear answer from Code and Principles", "Seek internal advice or ethics guidance"]
+          },
+          {
+            "title": "Decide, act and record",
+            "detail": "Take the compliant course, document the reasoning and consider whether any breach must be reported to the SRA or the firm's COLP or COFA. Consider mitigation and remediation.",
+            "branches": ["Compliant course identified", "Breach: remediate and consider reporting"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-code-of-conduct-solicitors-flashcards",
+      "topic": "code-of-conduct-solicitors",
+      "type": "flashcards",
+      "title": "Solicitors' Code recall cards",
+      "summary": "Six active recall cards on the key paragraph groups of the Code of Conduct for Solicitors, RELs, RFLs and RSLs.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "Who does the Code of Conduct for Solicitors, RELs, RFLs and RSLs apply to?",
+            "back": "Individuals authorised by the SRA to provide legal services: solicitors, registered European lawyers, registered foreign lawyers and registered Swiss lawyers. They are personally accountable for compliance."
+          },
+          {
+            "front": "What does paragraph 1 of the Solicitors' Code cover?",
+            "back": "Maintaining trust and acting fairly: no unfair discrimination, no abuse of position, performing undertakings, not misleading clients, courts or others, and treating colleagues fairly and with respect."
+          },
+          {
+            "front": "What does paragraph 2 require in court proceedings?",
+            "back": "Do not tamper with or influence evidence, do not offer benefits to witnesses dependent on their evidence, make only properly arguable submissions, do not waste court time, comply with court orders and draw attention to relevant authorities and procedural irregularities."
+          },
+          {
+            "front": "When does paragraph 8 apply?",
+            "back": "Only when the solicitor is providing services to the public or a section of the public. It covers client identification, complaints handling, client information and costs, publicity, unsolicited approaches, and regulatory status and protections."
+          },
+          {
+            "front": "What is the rule on unsolicited approaches to the public?",
+            "back": "Paragraph 8.9 prohibits unsolicited approaches to members of the public in order to advertise legal services, except to current or former clients."
+          },
+          {
+            "front": "What must a solicitor do when something goes wrong for a client?",
+            "back": "Under paragraph 7.11, be honest and open with the client, put matters right if possible and explain fully and promptly what happened and the likely impact. If the SRA asks, investigate potential claims and notify relevant persons."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-code-of-conduct-firms-guide",
+      "topic": "code-of-conduct-firms",
+      "type": "guide",
+      "title": "Code of Conduct for Firms: entity-level duties",
+      "summary": "The firm-level standards on governance, business systems, supervision, financial stability, notifications and the roles of managers, COLPs and COFAs.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Firms (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/" },
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Scope and governance",
+            "body": "The Code of Conduct for Firms sets the standards and business controls expected of firms authorised by the SRA, including sole practices. It applies to the way the firm runs its business and all its professional activities. Paragraph 2 requires effective governance structures, arrangements, systems and controls to ensure compliance by the firm, its managers and employees. Records must be kept to demonstrate compliance, and the firm remains accountable where work is carried out through others. The firm must monitor its financial stability and business viability, effect an orderly wind-down if it will cease operating, and identify, monitor and manage material risks, including risks from connected practices."
+          },
+          {
+            "heading": "Managers, compliance officers and supervision",
+            "body": "Managers are responsible for the firm's compliance with the Code, jointly and severally where management responsibility is shared. Every authorised firm must have a Compliance Officer for Legal Practice and a Compliance Officer for Finance and Administration. The COLP must take all reasonable steps to ensure compliance with authorisation terms and the SRA's regulatory arrangements, and to ensure prompt reports of serious breaches to the SRA. The COFA must take all reasonable steps to ensure compliance with the SRA Accounts Rules and prompt reporting of serious breaches. Paragraph 4 requires competent managers and employees, continuing competence and an effective system for supervising client matters."
+          },
+          {
+            "heading": "Applying individual standards and notifications",
+            "body": "Paragraph 7.1 of the Code for Firms applies several paragraphs of the Solicitors' Code to firms as if references to you were references to the firm. These are dispute resolution and proceedings (2.1 to 2.7), referrals, introductions and separate businesses (5.1 to 5.3), and the public-facing standards on client identification, complaints handling, and client information and publicity (8.1 to 8.11). The firm must also notify the SRA promptly of indicators of serious financial difficulty, relevant insolvency events, an intention to cease operating and changes to register information, and must provide an annual information report."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-code-of-conduct-firms-chart",
+      "topic": "code-of-conduct-firms",
+      "type": "chart",
+      "title": "Firm Code responsibilities compared",
+      "summary": "A table comparing the responsibilities of the firm, its managers, the COLP and the COFA under the Code of Conduct for Firms.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Firms (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/" }
+      ],
+      "content": {
+        "columns": ["Role or paragraph", "Responsibility", "Key detail"],
+        "rows": [
+          ["The firm: paragraph 2", "Effective governance, systems, records, financial stability and risk management", "Firm remains accountable where work is done through managers, employees or contractors"],
+          ["Managers: paragraph 8.1", "Responsible for compliance by the firm with the Code", "Responsibility is joint and several where management responsibility is shared"],
+          ["COLP: paragraph 9.1", "Compliance with authorisation terms and SRA regulatory arrangements; prompt reports of serious breaches", "Must take all reasonable steps; not responsible for COFA matters"],
+          ["COFA: paragraph 9.2", "Compliance with the SRA Accounts Rules and prompt reporting of serious breaches", "Must take all reasonable steps; reports serious Accounts Rules breaches to the SRA"],
+          ["Firm: paragraph 7.1", "Applies paragraphs 2.1 to 2.7, 5.1 to 5.3 and 8.1 to 8.11 of the Solicitors' Code to the firm", "Covers court proceedings, referrals, client identification, complaints and client information"]
+        ],
+        "note": "The firm can be regulated as an entity, and action can also be taken against managers, compliance officers and employees who are responsible for breaches."
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-code-of-conduct-firms-flowchart",
+      "topic": "code-of-conduct-firms",
+      "type": "flowchart",
+      "title": "Firm compliance and breach response path",
+      "summary": "A practical path for identifying firm-level obligations and responding to a suspected serious breach.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Firms (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/" },
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the firm obligation",
+            "detail": "Check whether the issue concerns governance, supervision, client money, conflicts, public-facing services or a notification duty. Decide whether the Solicitors' Code paragraph applies directly or through paragraph 7.1 of the Firm Code.",
+            "branches": ["Direct Firm Code duty", "Solicitors' Code paragraph applied by paragraph 7.1"]
+          },
+          {
+            "title": "Identify the responsible people",
+            "detail": "Establish which managers, COLP, COFA or employees are responsible. Managers are jointly and severally responsible for firm compliance, while the COLP and COFA have distinct statutory duties.",
+            "branches": ["Manager responsibility", "COLP or COFA responsibility"]
+          },
+          {
+            "title": "Stop the breach and protect clients",
+            "detail": "Take immediate steps to prevent or stop the breach, protect client money and confidential information, and consider whether the firm can continue acting or must decline or cease acting.",
+            "branches": ["Breach ongoing: remediate", "Client at risk: safeguard assets and information"]
+          },
+          {
+            "title": "Report promptly to the SRA",
+            "detail": "Report facts or matters reasonably believed to be capable of amounting to a serious breach. Individuals may report to the COLP or COFA, who must ensure prompt reports to the SRA. Record the report and the firm's response.",
+            "branches": ["Serious breach: report to SRA", "Not serious: record and monitor"]
+          },
+          {
+            "title": "Remediate and improve systems",
+            "detail": "Put matters right where possible, notify affected clients, cooperate with any SRA investigation and update governance, training or supervision to prevent recurrence. Consider whether an own interest conflict requires independent advice.",
+            "branches": ["Systemic fix required", "Individual disciplinary action considered"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-code-of-conduct-firms-flashcards",
+      "topic": "code-of-conduct-firms",
+      "type": "flashcards",
+      "title": "Firm Code recall cards",
+      "summary": "Six active recall cards on firm governance, managers, COLPs and COFAs and the application of individual standards to firms.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Firms (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "Who is bound by the Code of Conduct for Firms?",
+            "back": "Firms authorised by the SRA, including sole practices. It applies to the way the firm runs its business and all its professional activities."
+          },
+          {
+            "front": "What governance duties does paragraph 2 of the Firm Code impose?",
+            "back": "Effective governance structures, arrangements, systems and controls to ensure compliance, keep records, remain accountable for work done through others, monitor financial stability and manage material risks including connected practices."
+          },
+          {
+            "front": "What does paragraph 8.1 say about managers?",
+            "back": "A manager is responsible for compliance by the firm with the Code. This responsibility is joint and several if management responsibility is shared with other managers."
+          },
+          {
+            "front": "What are the core duties of the COLP?",
+            "back": "Take all reasonable steps to ensure compliance with the terms of the firm's authorisation and the SRA's regulatory arrangements, ensure managers, employees and interest holders comply, and ensure prompt reports of serious breaches to the SRA."
+          },
+          {
+            "front": "What are the core duties of the COFA?",
+            "back": "Take all reasonable steps to ensure the firm, its managers and employees comply with the SRA Accounts Rules and that prompt reports are made to the SRA of serious breaches of those rules."
+          },
+          {
+            "front": "Which paragraphs of the Solicitors' Code apply to firms through paragraph 7.1?",
+            "back": "Paragraphs 2.1 to 2.7 (court proceedings), 5.1 to 5.3 (referrals, introductions and separate businesses), and 8.1 to 8.11 (client identification, complaints handling, client information and publicity)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-conflicts-of-interest-guide",
+      "topic": "conflicts-of-interest",
+      "type": "guide",
+      "title": "Conflicts of interest under the SRA Codes",
+      "summary": "How the Codes distinguish own interest conflicts from conflicts between clients, when the exceptions apply and how former client conflicts are handled.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 6.1 to 6.2", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "SRA Code of Conduct for Firms (current version in effect from 11 April 2025), paragraphs 6.1 to 6.2", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-firms/" },
+        { "type": "regulation", "cite": "SRA Glossary (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/glossary/" },
+        { "type": "guidance", "cite": "SRA guidance: Conflicts of interest", "url": "https://www.sra.org.uk/solicitors/guidance/conflicts-interest/" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Own interest conflicts",
+            "body": "Paragraph 6.1 of each Code prohibits acting where there is an own interest conflict or a significant risk of one. The SRA Glossary defines an own interest conflict as any situation where the duty to act in the best interests of any client in relation to a matter conflicts, or may conflict, with your own interests in that or a related matter. There are no exceptions. Client consent does not cure an own interest conflict, and advising the client to take independent advice does not make acting permissible. Examples include a personal financial interest in the subject matter, a close relationship with an adverse party, a dispute involving the solicitor's own employer, or acting where the solicitor's own earlier negligence is in issue."
+          },
+          {
+            "heading": "Conflicts between clients and the exceptions",
+            "body": "Paragraph 6.2 prohibits acting in a matter, or a particular aspect of it, where there is a conflict of interest or a significant risk of one. A conflict of interest is where separate duties to act in the best interests of two or more clients in the same or a related matter conflict. There are two exceptions: the clients have a substantially common interest, meaning a clear common purpose and strong consensus on how to achieve it; or they are competing for the same objective, such as an asset, contract or business opportunity sought through an auction, tender, bid or insolvency process, but not a public takeover. All three conditions must be met: written informed consent from all clients; effective safeguards where appropriate; and it is reasonable to act for all clients."
+          },
+          {
+            "heading": "Former clients, confidentiality and restricted retainers",
+            "body": "Where a current client's interest is adverse to a current or former client for whom the firm holds confidential information material to the matter, paragraph 6.5 applies rather than the client-conflict exceptions. Acting is permitted only if effective measures have been taken so there is no real risk of disclosure, or the current or former client whose information is held has given informed consent in writing. Structural information barriers and separate fee earners are the usual safeguards, as the case law on former client conflicts shows. A restricted retainer can avoid a conflict by limiting the scope of work, but it must be clearly explained, must not leave a client without advice on material risks, and is normally appropriate only at the client's request."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-conflicts-of-interest-chart",
+      "topic": "conflicts-of-interest",
+      "type": "chart",
+      "title": "Conflict categories compared",
+      "summary": "A comparison table of own interest conflicts, current client conflicts, competing objectives and adverse former client conflicts.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 6.1 to 6.5", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "SRA Glossary (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/glossary/" }
+      ],
+      "content": {
+        "columns": ["Conflict type", "Test", "Consent or safeguards"],
+        "rows": [
+          ["Own interest conflict (paragraph 6.1)", "Duty to act in a client's best interests conflicts or may conflict with your own interests in the same or a related matter", "No exception; client consent does not permit acting"],
+          ["Conflict between current clients (paragraph 6.2)", "Separate duties to act in the best interests of two or more clients in the same or a related matter conflict", "Only if substantially common interest or competing for the same objective, plus written informed consent, effective safeguards where appropriate and reasonableness"],
+          ["Substantially common interest", "Clear common purpose between clients and strong consensus on how to achieve it", "One of the two gateway exceptions to paragraph 6.2; all three conditions still required"],
+          ["Competing for the same objective", "Clients compete for an asset, contract or business opportunity where one client's success makes it unattainable for the other, through insolvency, auction, tender, bid or offer, not a public takeover", "One of the two gateway exceptions to paragraph 6.2; all three conditions still required"],
+          ["Adverse current or former client with confidential information (paragraph 6.5)", "Current client's interest is adverse to a current or former client for whom the firm holds material confidential information", "Only if effective measures eliminate any real risk of disclosure, or the client whose information is held gives written informed consent"]
+        ],
+        "note": "Identify the type of conflict first. Consent can cure some client conflicts but never an own interest conflict."
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-conflicts-of-interest-flowchart",
+      "topic": "conflicts-of-interest",
+      "type": "flowchart",
+      "title": "Conflict check decision path",
+      "summary": "A step-by-step path for deciding whether a solicitor or firm can act where a conflict is or may be present.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 6.1 to 6.5", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "guidance", "cite": "SRA guidance: Conflicts of interest", "url": "https://www.sra.org.uk/solicitors/guidance/conflicts-interest/" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify all clients and interests",
+            "detail": "List current, prospective and former clients, and any personal, financial or business interest of the solicitor, firm or close connections. Check whether the matter is the same as or related to an earlier matter.",
+            "branches": ["Own interest identified", "Client or former client interest identified"]
+          },
+          {
+            "title": "Is it an own interest conflict?",
+            "detail": "Ask whether the duty to act in the client's best interests conflicts or may conflict with your own interests. If yes, paragraph 6.1 prohibits acting. There is no consent exception.",
+            "branches": ["Yes: decline or cease acting", "No: continue"]
+          },
+          {
+            "title": "Is there a conflict between current clients?",
+            "detail": "Ask whether separate duties to act in the best interests of two or more current clients in the same or a related matter conflict. If there is no conflict or significant risk, acting may be possible.",
+            "branches": ["Conflict or significant risk", "No conflict or significant risk"]
+          },
+          {
+            "title": "Do an exception and all conditions apply?",
+            "detail": "Check whether the clients have a substantially common interest or are competing for the same objective. Then check written informed consent from all clients, effective safeguards where appropriate, and that it is reasonable to act for all.",
+            "branches": ["All conditions met: may act", "Any condition missing: do not act"]
+          },
+          {
+            "title": "Check former client and confidential information",
+            "detail": "If a current client is adverse to a current or former client holding material confidential information, apply paragraph 6.5. Act only with effective measures eliminating real risk of disclosure or written informed consent. Consider a restricted retainer if it genuinely removes the conflict.",
+            "branches": ["Safeguards or consent in place: may act", "No safeguards or consent: do not act"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-conflicts-of-interest-flashcards",
+      "topic": "conflicts-of-interest",
+      "type": "flashcards",
+      "title": "Conflicts of interest recall cards",
+      "summary": "Six active recall cards on own interest conflicts, client conflicts, the two exceptions and former client conflicts.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 6.1 to 6.5", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "SRA Glossary (current version in effect from 11 April 2025)", "url": "https://www.sra.org.uk/solicitors/standards-regulations/glossary/" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is an own interest conflict?",
+            "back": "Any situation where the duty to act in the best interests of any client in relation to a matter conflicts, or there is a significant risk that it may conflict, with your own interests in that or a related matter."
+          },
+          {
+            "front": "Can a client consent to an own interest conflict?",
+            "back": "No. Paragraph 6.1 has no exceptions. Consent does not cure an own interest conflict, and telling the client to obtain independent advice does not make acting permissible."
+          },
+          {
+            "front": "What are the two exceptions to the conflict of interest rule in paragraph 6.2?",
+            "back": "The clients have a substantially common interest, or the clients are competing for the same objective. Both require written informed consent from all clients, effective safeguards where appropriate, and that it is reasonable to act for all clients."
+          },
+          {
+            "front": "What does 'substantially common interest' mean?",
+            "back": "A situation where there is a clear common purpose between the clients and a strong consensus on how it is to be achieved."
+          },
+          {
+            "front": "What does 'competing for the same objective' mean?",
+            "back": "Two or more clients compete for an asset, contract or business opportunity which, if attained by one, becomes unattainable to the other, through a liquidation or other insolvency process, auction, tender, bid or offer, but not a public takeover."
+          },
+          {
+            "front": "When can a firm act against a former client who holds material confidential information?",
+            "back": "Under paragraph 6.5 only if effective measures have been taken resulting in no real risk of disclosure, or the current or former client whose information is held has given informed consent in writing to the firm acting."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-confidentiality-and-disclosure-guide",
+      "topic": "confidentiality-and-disclosure",
+      "type": "guide",
+      "title": "Confidentiality, disclosure and legal privilege",
+      "summary": "The duty to keep client affairs confidential, the duty to tell clients all material information, the exceptions and the role of legal professional privilege.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 6.3 to 6.5", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "case", "cite": "Bolkiah v KPMG [1999] 2 AC 222" },
+        { "type": "case", "cite": "Three Rivers District Council v Bank of England (No 6) [2004] UKHL 48" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Duty of confidence",
+            "body": "Paragraph 6.3 requires a solicitor and firm to keep the affairs of current and former clients confidential unless disclosure is required or permitted by law or the client consents. The duty survives the end of the retainer and the death of the client. It covers information about the client's business and personal affairs and is wider than legal professional privilege. Confidentiality can be overridden where statute requires or permits disclosure, for example under money laundering reporting obligations, or where the client gives informed consent. A solicitor should not disclose more than is necessary and should consider whether a statutory gateway applies before making any disclosure."
+          },
+          {
+            "heading": "Duty to disclose material information to the client",
+            "body": "Paragraph 6.4 requires a solicitor acting for a client on a matter to make the client aware of all information material to the matter of which the solicitor has knowledge. There are four exceptions: disclosure is prohibited by legal restrictions imposed in the interests of national security or the prevention of crime; the client gives informed consent, given or evidenced in writing, to the information not being disclosed; the solicitor has reason to believe that serious physical or mental injury will be caused to the client or another if the information is disclosed; or the information is contained in a privileged document known only because it was mistakenly disclosed. The duty is owed to the client, not to third parties."
+          },
+          {
+            "heading": "Privilege and adverse former clients",
+            "body": "Legal professional privilege belongs to the client and protects confidential communications for the purpose of legal advice and litigation. It can be waived by the client, and the crime-fraud exception applies. Privilege is narrower than confidentiality, and a document may be confidential without being privileged. Paragraph 6.5 deals with acting for a client whose interest is adverse to a current or former client for whom the firm holds material confidential information. Acting is permitted only if effective measures eliminate any real risk of disclosure or the client whose information is held gives informed consent in writing. Bolkiah v KPMG confirms the court's jurisdiction to restrain a solicitor from acting where confidential information may be misused."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-confidentiality-and-disclosure-chart",
+      "topic": "confidentiality-and-disclosure",
+      "type": "chart",
+      "title": "Confidentiality and disclosure exceptions compared",
+      "summary": "A comparison table of the duty of confidence, the duty to disclose material information, the four exceptions and legal professional privilege.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 6.3 to 6.5", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "case", "cite": "R v Derby Magistrates' Court ex parte B [1996] AC 487" }
+      ],
+      "content": {
+        "columns": ["Issue", "Rule", "Exception or limit"],
+        "rows": [
+          ["Confidentiality of client affairs (paragraph 6.3)", "Keep affairs of current and former clients confidential", "Disclosure required or permitted by law, or client consent"],
+          ["Disclosure of material information to client (paragraph 6.4)", "Make the client aware of all information material to the matter of which you have knowledge", "National security or crime prevention restrictions; client's written informed consent not to disclose; serious physical or mental injury risk; privileged document known only because mistakenly disclosed"],
+          ["Adverse former client (paragraph 6.5)", "Do not act where the client's interest is adverse to a current or former client holding material confidential information", "Effective measures eliminating any real risk of disclosure, or written informed consent of the client whose information is held"],
+          ["Legal professional privilege", "Protects confidential legal advice and litigation communications; belongs to the client", "Waiver by the client; crime-fraud exception; not every confidential document is privileged"],
+          ["Disclosure to the court and regulators", "Duty not to mislead the court and to cooperate with the SRA", "Cannot disclose privileged material without client consent or a recognised exception; statutory reporting duties may override confidentiality"]
+        ],
+        "note": "Confidentiality protects the client's information from the outside world; paragraph 6.4 protects the client's right to know their own matter. Do not conflate them."
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-confidentiality-and-disclosure-flowchart",
+      "topic": "confidentiality-and-disclosure",
+      "type": "flowchart",
+      "title": "Can information be disclosed?",
+      "summary": "A decision path for testing whether client information may be disclosed to a third party, to the client or used in a new matter.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 6.3 to 6.5", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "case", "cite": "Bolkiah v KPMG [1999] 2 AC 222" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the information and whose it is",
+            "detail": "Establish whether the information belongs to a current or former client, whether it is confidential, and whether legal professional privilege may apply. Privilege is narrower than confidentiality.",
+            "branches": ["Current client information", "Former client information"]
+          },
+          {
+            "title": "Is disclosure to the client or to a third party?",
+            "detail": "If disclosing to the client, apply paragraph 6.4. If disclosing to a third party, apply paragraph 6.3. The two duties can pull in different directions where multiple clients are involved.",
+            "branches": ["To client: paragraph 6.4", "To third party: paragraph 6.3"]
+          },
+          {
+            "title": "Check consent or a legal gateway",
+            "detail": "For third-party disclosure, check whether the client consents or whether disclosure is required or permitted by law, such as a statutory reporting obligation. Do not disclose more than necessary.",
+            "branches": ["Consent or legal gateway: disclosure may be made", "No consent or gateway: keep confidential"]
+          },
+          {
+            "title": "Check the paragraph 6.4 exceptions",
+            "detail": "For client disclosure, check the four exceptions: national security or crime prevention restrictions, client's written informed consent, risk of serious physical or mental injury, or a privileged document known only through mistaken disclosure.",
+            "branches": ["Exception applies: withhold the information", "No exception: disclose all material information"]
+          },
+          {
+            "title": "Consider a new matter against a former client",
+            "detail": "Under paragraph 6.5, do not act if the new client's interest is adverse to a current or former client holding material confidential information, unless effective measures eliminate real risk of disclosure or written informed consent is given.",
+            "branches": ["Safeguards or consent: may act", "No safeguards or consent: decline"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-confidentiality-and-disclosure-flashcards",
+      "topic": "confidentiality-and-disclosure",
+      "type": "flashcards",
+      "title": "Confidentiality and disclosure recall cards",
+      "summary": "Six active recall cards on confidentiality, material disclosure, the four exceptions, privilege and former client conflicts.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 6.3 to 6.5", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What does paragraph 6.3 require about client confidentiality?",
+            "back": "Keep the affairs of current and former clients confidential unless disclosure is required or permitted by law or the client consents."
+          },
+          {
+            "front": "What is the duty in paragraph 6.4?",
+            "back": "When acting for a client on a matter, make the client aware of all information material to the matter of which you have knowledge, subject to four exceptions."
+          },
+          {
+            "front": "List the four exceptions to the duty to disclose material information to the client.",
+            "back": "National security or crime prevention legal restrictions; client's informed consent given or evidenced in writing; reason to believe serious physical or mental injury would be caused; information in a privileged document known only because it was mistakenly disclosed."
+          },
+          {
+            "front": "What is the difference between confidentiality and legal professional privilege?",
+            "back": "Confidentiality is a wider ethical duty protecting client affairs from disclosure. Legal professional privilege is a narrower client right protecting confidential legal advice and litigation communications from compelled disclosure; not every confidential document is privileged."
+          },
+          {
+            "front": "Whose privilege is legal professional privilege?",
+            "back": "The client's. The client can waive it. It does not apply to communications made for a criminal or fraudulent purpose."
+          },
+          {
+            "front": "What is the test in paragraph 6.5 for acting against a current or former client?",
+            "back": "Do not act where the client's interest is adverse to a current or former client for whom the firm holds material confidential information, unless effective measures eliminate any real risk of disclosure or the client whose information is held gives informed consent in writing."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-client-care-and-costs-guide",
+      "topic": "client-care-and-costs",
+      "type": "guide",
+      "title": "Client care, costs information and retainers",
+      "summary": "How to establish a compliant retainer, give the best possible costs information, meet Transparency Rules duties and terminate a retainer lawfully.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 3.1 to 3.6 and 8.6 to 8.11", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "SRA Transparency Rules (current version in effect from 11 April 2025), rules 1 to 4", "url": "https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/" },
+        { "type": "guidance", "cite": "SRA guidance: Terminating a retainer", "url": "https://www.sra.org.uk/solicitors/guidance/terminating-retainer/" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Establishing the retainer and client care",
+            "body": "A retainer is a contract between solicitor and client, usually recorded in a client care letter or terms of business. Under paragraph 3.1 of the Solicitors' Code, act only on instructions from the client or someone properly authorised to give them; if there is reason to suspect the instructions do not represent the client's wishes, do not act unless satisfied. Paragraph 3.2 requires competent and timely service, paragraph 3.3 requires maintaining competence, and paragraph 3.4 requires considering the client's attributes, needs and circumstances. Paragraph 8.6 requires information in a way the client can understand so they can make informed decisions about services, how the matter will be handled and the options available."
+          },
+          {
+            "heading": "Costs information and the Transparency Rules",
+            "body": "Paragraph 8.7 requires the best possible information about how the matter will be priced, both at engagement and as the matter progresses, including the likely overall cost and costs already incurred. For specified services, the SRA Transparency Rules require published website cost information covering total cost or average or range, basis of charges, experience and qualifications of staff and supervisors, likely disbursements, VAT, what is included in the price and key stages, and any conditional fee or damages based agreement payments. The specified individual services include residential conveyancing, uncontested estate administration, immigration applications, immigration tribunal appeals, summary-only road traffic offences and employment tribunal unfair or wrongful dismissal claims. Business services include defending unfair or wrongful dismissal claims, debt recovery up to £100,000 and business premises licensing applications."
+          },
+          {
+            "heading": "Ending the retainer",
+            "body": "A client may terminate the retainer at any time, subject to paying the firm's proper fees. Under the common law, a solicitor's retainer is normally an entire contract to conduct the matter to its conclusion. A solicitor or firm may terminate only for a good reason and on reasonable notice. Good reasons include a conflict, a client insisting on a submission that is not properly arguable, inability to complete anti-money laundering checks, a client who has misled the court, unclear instructions, breakdown of trust, offensive or discriminatory behaviour, or failure to pay a reasonable sum on account of costs. Notice must be long enough for the client to instruct new solicitors and mitigate the risks of termination."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-client-care-and-costs-chart",
+      "topic": "client-care-and-costs",
+      "type": "chart",
+      "title": "Client care and costs obligations compared",
+      "summary": "A table mapping each stage of the client relationship to the key SRA requirement and its authority.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 3.1 to 3.6 and 8.1 to 8.11", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "SRA Transparency Rules (current version in effect from 11 April 2025), rules 1 to 4", "url": "https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/" }
+      ],
+      "content": {
+        "columns": ["Stage", "Requirement", "Authority"],
+        "rows": [
+          ["Taking instructions", "Act only on client instructions or from someone properly authorised; do not act if instructions may not reflect the client's wishes", "Solicitors' Code paragraph 3.1"],
+          ["Understanding the client", "Provide understandable information so the client can make informed decisions; consider attributes, needs and circumstances", "Solicitors' Code paragraphs 3.4 and 8.6"],
+          ["Costs at engagement", "Give the best possible information on pricing and likely overall cost; publish costs information for specified services", "Solicitors' Code paragraph 8.7; Transparency Rules rule 1"],
+          ["Complaints information", "Tell the client in writing about the right to complain, how to complain and the right to go to the Legal Ombudsman", "Solicitors' Code paragraph 8.3; Transparency Rules rule 2"],
+          ["Regulatory information", "Display the SRA number and digital badge on the website; show the SRA number and authorisation wording on letterhead and emails", "Transparency Rules rule 4"],
+          ["Ending the retainer", "Terminate only for good reason and on reasonable notice; mitigate risks to the client", "Common law and SRA guidance on terminating a retainer"]
+        ],
+        "note": "Costs means fees plus disbursements. Where client money is held, the SRA Accounts Rules also apply."
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-client-care-and-costs-flowchart",
+      "topic": "client-care-and-costs",
+      "type": "flowchart",
+      "title": "Client engagement and costs path",
+      "summary": "A step-by-step path for taking on a client, giving costs information and handling termination of the retainer.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 3.1 to 3.6 and 8.6 to 8.11", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "SRA Transparency Rules (current version in effect from 11 April 2025), rules 1 to 4", "url": "https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Check you can act",
+            "detail": "Confirm identity, capacity, authority to instruct, conflicts and competence. Decline or restrict the retainer if there is a conflict or you cannot act in the client's best interests.",
+            "branches": ["Able to act: continue", "Conflict or lack of competence: decline or refer"]
+          },
+          {
+            "title": "Set the scope and terms",
+            "detail": "Agree in writing what is included and excluded, who will do the work, the basis of charges, billing arrangements and any likely disbursements. Explain the client's responsibilities.",
+            "branches": ["Written retainer agreed", "Scope unclear: clarify before acting"]
+          },
+          {
+            "title": "Give costs and complaints information",
+            "detail": "Provide the best possible costs estimate and update it as the matter progresses. Include the complaints procedure, the right to complain to the Legal Ombudsman and the SRA regulatory information.",
+            "branches": ["Information given at engagement", "Specified service: publish costs on website"]
+          },
+          {
+            "title": "Check the Transparency Rules",
+            "detail": "If the firm offers a specified individual or business service, ensure the website shows the required cost information clearly and prominently, and displays the SRA number and digital badge.",
+            "branches": ["Specified service: rule 1 applies", "Publicly funded work: rule 1 excluded"]
+          },
+          {
+            "title": "Review termination if the relationship breaks down",
+            "detail": "A solicitor may terminate only for good reason and on reasonable notice, and must mitigate risk to the client. A client may terminate at any time. Account for fees and return client money and papers as required.",
+            "branches": ["Good reason and reasonable notice: may terminate", "No good reason: continue acting or seek advice"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-client-care-and-costs-flashcards",
+      "topic": "client-care-and-costs",
+      "type": "flashcards",
+      "title": "Client care and costs recall cards",
+      "summary": "Six active recall cards on instructions, costs information, Transparency Rules, complaints information and terminating a retainer.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 3.1 to 3.6 and 8.6 to 8.11", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "SRA Transparency Rules (current version in effect from 11 April 2025), rules 1 to 4", "url": "https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "When can a solicitor act on instructions from someone other than the client?",
+            "back": "Only if that person is properly authorised to provide instructions on the client's behalf. If there is reason to suspect the instructions do not represent the client's wishes, do not act unless satisfied they do."
+          },
+          {
+            "front": "What does paragraph 8.7 require about costs?",
+            "back": "Ensure the client receives the best possible information about how the matter will be priced, both at the time of engagement and when appropriate as the matter progresses, including the likely overall cost and costs incurred."
+          },
+          {
+            "front": "Name three services for individuals covered by Transparency Rule 1.",
+            "back": "Residential conveyancing (freehold or leasehold sales or purchases, mortgages or re-mortgages); uncontested collection and distribution of assets after death within the UK; preparation and submission of non-asylum immigration applications; summary-only road traffic offences; employment tribunal unfair or wrongful dismissal claims."
+          },
+          {
+            "front": "What must a firm with a website display under Transparency Rule 4?",
+            "back": "Its SRA number and the SRA digital badge prominently on the website. Letterhead and emails must show the SRA authorisation number and the words 'authorised and regulated by the Solicitors Regulation Authority'."
+          },
+          {
+            "front": "Can a solicitor terminate a retainer at will?",
+            "back": "No. Under the common law the retainer is normally an entire contract, so termination requires a good reason and reasonable notice, and the solicitor must mitigate risks to the client."
+          },
+          {
+            "front": "Give three examples of a good reason to terminate a retainer.",
+            "back": "A conflict of interest; the client insisting on a submission that is not properly arguable; inability to complete anti-money laundering checks; the client misleading the court; unclear instructions; breakdown of trust; offensive or discriminatory behaviour; failure to pay a reasonable sum on account of costs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-complaints-and-remedies-guide",
+      "topic": "complaints-and-remedies",
+      "type": "guide",
+      "title": "Complaints handling and redress",
+      "summary": "How firms must handle complaints, when a client can go to the Legal Ombudsman, the time limits, remedies and the boundary with SRA regulation.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 8.2 to 8.5", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "Legal Ombudsman Scheme Rules (April 2023), paragraphs 2.1, 4.2 to 4.7, 5.38 to 5.45", "url": "https://www.legalombudsman.org.uk/who-we-are/corporate-publications/scheme-rules/" },
+        { "type": "statute", "cite": "Legal Services Act 2007, sections 112, 128, 137 and 138" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Internal complaints procedure",
+            "body": "Paragraph 8.2 requires a solicitor or firm to establish and maintain, or participate in, a procedure for handling complaints about legal services. Paragraph 8.3 requires clients to be told in writing at the time of engagement about their right to complain about services and charges, how a complaint can be made and to whom, and any right to complain to the Legal Ombudsman and when. Paragraph 8.4 requires a written response within eight weeks if the complaint is not resolved to the client's satisfaction, explaining the right to go to the Legal Ombudsman, the time limit and full contact details, and where the procedure is exhausted, information about an approved ADR body. Paragraph 8.5 requires complaints to be dealt with promptly, fairly and free of charge."
+          },
+          {
+            "heading": "Legal Ombudsman jurisdiction and time limits",
+            "body": "The Legal Ombudsman is operated by the Office for Legal Complaints under the Legal Services Act 2007 and deals with service complaints about authorised persons in England and Wales. Complainants must ordinarily be individuals, micro-enterprises, charities or clubs with annual income under £1 million, trusts with assets under £1 million, or personal representatives or beneficiaries of an estate. A complainant must usually use the provider's complaints procedure first, but may go to the Ombudsman if unresolved within eight weeks, in exceptional circumstances or after an irretrievable breakdown. The normal time limit is one year from the act or omission or from when the complainant should reasonably have known there was cause for complaint. Where the firm's response prominently includes the required warning, referral must usually be within six months. The Ombudsman may extend time if fair and reasonable."
+          },
+          {
+            "heading": "Remedies, ADR and the SRA boundary",
+            "body": "The Legal Ombudsman decides what is fair and reasonable and may direct an apology, compensation for loss, interest, compensation for inconvenience or distress, putting right an error, costs or limiting fees. The total value of compensation for loss, distress, putting right and specified action is capped at £50,000, but the cap does not apply to apologies, interest on loss compensation, costs or fee limits. A determination is binding if the complainant accepts it and can be enforced in court; if rejected it has no effect. The Ombudsman has no appeal stage. The SRA deals with misconduct and regulatory breaches, not service compensation, and a service complaint can also raise a conduct issue that the Ombudsman refers to the SRA. Complainants are not charged; case fees are paid by the authorised person."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-complaints-and-remedies-chart",
+      "topic": "complaints-and-remedies",
+      "type": "chart",
+      "title": "Complaints routes compared",
+      "summary": "A comparison table of the firm's internal complaints procedure, the Legal Ombudsman, the SRA and court or ADR routes.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 8.2 to 8.5", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "Legal Ombudsman Scheme Rules (April 2023), paragraphs 2.1 to 2.10 and 4.1 to 4.7", "url": "https://www.legalombudsman.org.uk/who-we-are/corporate-publications/scheme-rules/" }
+      ],
+      "content": {
+        "columns": ["Route", "Handles what", "Key limits or remedies"],
+        "rows": [
+          ["Firm's internal complaints procedure", "Service complaints about the firm's legal services and charges", "Must be prompt, fair and free of charge; client must be told of the right to complain at engagement and given a response within 8 weeks"],
+          ["Legal Ombudsman", "Service complaints about authorised persons in England and Wales", "Complainant eligibility limits; normally 1 year from act or knowledge, or 6 months from a compliant final response; remedies up to £50,000 total for loss, distress and putting right; no appeal"],
+          ["Solicitors Regulation Authority", "Misconduct and breaches of the SRA Standards and Regulations", "Regulatory sanctions such as rebuke, fine, conditions, intervention or SDT proceedings; cannot award compensation to the client"],
+          ["Approved ADR body or court", "Unresolved complaints or legal claims", "Firm must tell the client about an approved ADR body where the complaints procedure is exhausted; court proceedings may be needed for negligence or contract claims"]
+        ],
+        "note": "The Legal Ombudsman may refer alleged misconduct to the SRA. A complainant can use the Ombudsman and the SRA in parallel because they deal with different issues."
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-complaints-and-remedies-flowchart",
+      "topic": "complaints-and-remedies",
+      "type": "flowchart",
+      "title": "Complaint to redress decision path",
+      "summary": "A step-by-step path for handling a client complaint from internal review to the Legal Ombudsman or the SRA.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 8.2 to 8.5", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "Legal Ombudsman Scheme Rules (April 2023), paragraphs 4.1 to 4.7 and 5.36 to 5.45", "url": "https://www.legalombudsman.org.uk/who-we-are/corporate-publications/scheme-rules/" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Receive and acknowledge the complaint",
+            "detail": "Record the complaint and confirm whether it concerns service or conduct. Tell the client how the firm's complaints procedure works and that it is free of charge. Handle it promptly and fairly under paragraph 8.5.",
+            "branches": ["Service complaint", "Conduct concern: consider SRA reporting duty"]
+          },
+          {
+            "title": "Investigate and respond within 8 weeks",
+            "detail": "Investigate the facts, consider a remedy and give a clear written response. If the complaint is not resolved to the client's satisfaction within 8 weeks, paragraph 8.4 requires written information about the Legal Ombudsman, the time limit and contact details.",
+            "branches": ["Resolved: close complaint", "Unresolved at 8 weeks: give Legal Ombudsman information"]
+          },
+          {
+            "title": "Check Legal Ombudsman eligibility",
+            "detail": "Confirm the complainant is an individual, micro-enterprise, qualifying charity, club or trust, or a personal representative or beneficiary. Check the complaint is about services of an authorised person in England and Wales.",
+            "branches": ["Eligible: continue", "Not eligible: explain alternatives"]
+          },
+          {
+            "title": "Check time limits and prior complaint",
+            "detail": "The complainant must usually have complained to the firm first. The normal limit is one year from the act or knowledge, or six months from a compliant written response. The Ombudsman may extend time if fair and reasonable.",
+            "branches": ["Within time: accept", "Out of time: consider extension or dismissal"]
+          },
+          {
+            "title": "Determine remedy or refer misconduct",
+            "detail": "The Ombudsman may order an apology, compensation for loss or distress, interest, correction, costs or a fee limit, subject to the £50,000 cap on compensation and putting right. A determination binds if accepted. Refer any misconduct to the SRA.",
+            "branches": ["Complaint resolved or determined", "Misconduct referred to SRA"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-legal-services-complaints-and-remedies-flashcards",
+      "topic": "complaints-and-remedies",
+      "type": "flashcards",
+      "title": "Complaints and redress recall cards",
+      "summary": "Six active recall cards on internal complaints, the 8-week rule, Legal Ombudsman time limits, remedies and the SRA boundary.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025), paragraphs 8.2 to 8.5", "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/" },
+        { "type": "regulation", "cite": "Legal Ombudsman Scheme Rules (April 2023), paragraphs 4.5 to 4.7 and 5.43 to 5.45", "url": "https://www.legalombudsman.org.uk/who-we-are/corporate-publications/scheme-rules/" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What must a firm tell a client about complaints at the time of engagement?",
+            "back": "In writing: their right to complain about the firm's services and charges, how a complaint can be made and to whom, and any right to complain to the Legal Ombudsman and when."
+          },
+          {
+            "front": "What happens if a complaint is not resolved within 8 weeks?",
+            "back": "The firm must inform the client in writing of the right to complain to the Legal Ombudsman, the time frame for doing so and full contact details. If the complaints procedure is exhausted, it must also give ADR information."
+          },
+          {
+            "front": "What is the normal time limit for complaining to the Legal Ombudsman?",
+            "back": "One year from the act or omission, or one year from when the complainant should reasonably have known there was cause for complaint. Where the firm's written response includes the required warning, the complainant must usually refer within six months of that response."
+          },
+          {
+            "front": "Who can complain to the Legal Ombudsman?",
+            "back": "Individuals; micro-enterprises; charities and clubs or associations with annual income under £1 million; trustees of trusts with assets under £1 million; and personal representatives or beneficiaries of an estate."
+          },
+          {
+            "front": "What remedies can the Legal Ombudsman order?",
+            "back": "An apology, compensation for loss, interest, compensation for inconvenience or distress, putting right an error, specified action, costs, or limiting fees. Compensation for loss, distress and putting right is capped at £50,000 in total."
+          },
+          {
+            "front": "What is the difference between the Legal Ombudsman and the SRA?",
+            "back": "The Legal Ombudsman deals with service complaints and can award redress. The SRA deals with misconduct and regulatory breaches and can impose regulatory sanctions, but cannot award compensation to the client."
+          }
+        ]
+      }
+    }
+  ]
+}

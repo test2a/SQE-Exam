@@ -1,0 +1,925 @@
+{
+  "schemaVersion": 1,
+  "flk": "FLK2",
+  "subject": "criminal-law-and-practice",
+  "lawAsOf": "2026-12-14",
+  "reviewedAt": "2026-12-21",
+  "tools": [
+    {
+      "id": "st-flk2-criminal-law-and-practice-actus-reus-and-mens-rea-guide",
+      "topic": "actus-reus-and-mens-rea",
+      "type": "guide",
+      "title": "Actus reus and mens rea: building blocks of criminal liability",
+      "summary": "How the external elements, voluntariness, omissions, mens rea states and coincidence of act and fault fit together in an SQE1 offence analysis.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Miller [1983] 2 AC 161" },
+        { "type": "case", "cite": "R v Woollin [1999] 1 AC 82" },
+        { "type": "case", "cite": "R v G [2003] UKHL 50" },
+        { "type": "case", "cite": "R v Larsonneur (1933) 24 Cr App R 74" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "The actus reus and voluntariness",
+            "body": "Actus reus means the external elements of an offence: conduct, circumstances and, for result crimes, consequences. A positive act must normally be voluntary. In Hill v Baxter the court explained that a driver who is not in control because of a swarm of bees is not acting voluntarily. Status or state-of-affairs offences can be committed without a positive act: in R v Larsonneur the defendant was convicted of being found in the United Kingdom after being deported back against her will. When analysing a problem question, list each external element separately before considering fault."
+          },
+          {
+            "heading": "Omissions and duties to act",
+            "body": "There is no general duty to act. Liability for an omission arises only where the law recognises a duty and the defendant breaches it. Duties may be statutory, contractual (R v Pittwood), relational (R v Gibbins and Proctor), assumed through voluntary care (R v Stone and Dobinson), or created by the defendant's own dangerous conduct (R v Miller; R v Evans). The breach must cause the prohibited result and the defendant must have the mens rea required by the offence. Exam traps include treating a mere moral duty as legal, or forgetting that an omission can found gross negligence manslaughter but not unlawful act manslaughter."
+          },
+          {
+            "heading": "Mens rea and coincidence",
+            "body": "Mens rea is the fault element. Intention may be direct or oblique; for oblique intent the consequence must be a virtual certainty and the defendant must appreciate that it is (R v Moloney; R v Woollin). Recklessness is subjective foresight of a risk and unjustified taking of it (R v Cunningham [1957] 2 QB 59; R v G). Negligence is judged objectively, and strict liability offences may require no mens rea for at least one element. The actus reus and mens rea must coincide. Where they do not, consider a continuing act (Fagan v Metropolitan Police Commissioner), a single transaction (Thabo Meli v R; R v Le Brun), or transferred malice (R v Latimer; R v Pembliton)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-actus-reus-and-mens-rea-chart",
+      "topic": "actus-reus-and-mens-rea",
+      "type": "chart",
+      "title": "Mens rea states compared: intention, recklessness, negligence and strict liability",
+      "summary": "A comparison table of the main mens rea states with their tests, leading authorities and typical examples for criminal law problem questions.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Moloney [1985] AC 905" },
+        { "type": "case", "cite": "R v Woollin [1999] 1 AC 82" },
+        { "type": "case", "cite": "R v G [2003] UKHL 50" },
+        { "type": "case", "cite": "R v Adomako [1995] 1 AC 171" },
+        { "type": "case", "cite": "R v Prince (1875) LR 2 CCR 154" }
+      ],
+      "content": {
+        "columns": ["State of mind", "Test", "Leading authority", "Example"],
+        "rows": [
+          ["Direct intention", "D's aim or purpose is to bring about the result", "R v Moloney", "D shoots V deliberately"],
+          ["Oblique intention", "Result is a virtual certainty and D appreciates that it is", "R v Woollin", "D plants a bomb on a plane to destroy cargo"],
+          ["Recklessness", "D foresees a risk of the relevant harm and takes it unjustifiably", "R v Cunningham [1957] 2 QB 59; R v G", "D throws stones at a train without checking"],
+          ["Negligence", "Objective failure to meet a reasonable standard; gross negligence is criminal", "R v Adomako", "Doctor fails to assess an obvious risk of death"],
+          ["Strict liability", "No mens rea required for at least one element of the offence", "R v Prince; Sweet v Parsley", "Selling age-restricted goods to a minor"]
+        ],
+        "note": "Oblique intention is not a separate category of intent: it is a way of inferring intent where the result was a virtual certainty and D appreciated it. Recklessness in criminal damage is subjective after R v G."
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-actus-reus-and-mens-rea-flowchart",
+      "topic": "actus-reus-and-mens-rea",
+      "type": "flowchart",
+      "title": "Applying actus reus and mens rea to an offence",
+      "summary": "A step-by-step decision path for identifying the elements of an offence, proving actus reus and mens rea, and checking coincidence and transferred malice.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Miller [1983] 2 AC 161" },
+        { "type": "case", "cite": "R v Woollin [1999] 1 AC 82" },
+        { "type": "case", "cite": "Thabo Meli v R [1954] 1 WLR 228" },
+        { "type": "case", "cite": "R v Latimer (1886) 17 QBD 359" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the offence and its elements",
+            "detail": "Find the statutory or common law definition. Separate the actus reus into conduct, circumstances and consequences, and identify the mens rea for each element."
+          },
+          {
+            "title": "Establish the actus reus",
+            "detail": "Check that D's conduct was voluntary. If the allegation is an omission, identify a recognised legal duty and a breach. If the offence requires a result, prove causation.",
+            "branches": [
+              "Positive act: confirm voluntariness and identify the relevant circumstances",
+              "Omission: find a statutory, contractual, relational, assumed or created-danger duty"
+            ]
+          },
+          {
+            "title": "Prove causation for result crimes",
+            "detail": "Apply factual causation (but for) and legal causation (operating and substantial cause). Check for a novus actus interveniens such as medical treatment, a victim's free informed act or a third party's act."
+          },
+          {
+            "title": "Establish mens rea at the time of the actus reus",
+            "detail": "Select the correct fault level: intention (direct or oblique), recklessness (subjective foresight), negligence or strict liability. Check the statutory wording for any presumption of mens rea.",
+            "branches": [
+              "Intention: direct purpose or oblique intent under R v Woollin",
+              "Recklessness: D foresees the risk and takes it (R v G)",
+              "Strict liability: check whether mens rea is excluded for the element"
+            ]
+          },
+          {
+            "title": "Check coincidence and transferred malice",
+            "detail": "Confirm that actus reus and mens rea coincided. If they were separated in time, consider a continuing act, a single transaction (Thabo Meli v R; R v Le Brun) or transferred malice (R v Latimer; R v Pembliton)."
+          },
+          {
+            "title": "Check defences and reach a conclusion",
+            "detail": "Consider self-defence, duress, intoxication and other defences that may negate an element or excuse D. State whether the offence is proved and identify any partial or complete defence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-actus-reus-and-mens-rea-flashcards",
+      "topic": "actus-reus-and-mens-rea",
+      "type": "flashcards",
+      "title": "Actus reus and mens rea active recall deck",
+      "summary": "Six flashcards testing the elements of actus reus, omissions duties, voluntariness, oblique intent, recklessness and coincidence of act and fault.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Miller [1983] 2 AC 161" },
+        { "type": "case", "cite": "R v Woollin [1999] 1 AC 82" },
+        { "type": "case", "cite": "R v G [2003] UKHL 50" },
+        { "type": "case", "cite": "Thabo Meli v R [1954] 1 WLR 228" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What three kinds of element can make up the actus reus of an offence?",
+            "back": "Conduct, circumstances and consequences, where the offence requires a particular result."
+          },
+          {
+            "front": "When will an omission found criminal liability?",
+            "back": "Only where the law recognises a duty to act, for example by statute, contract, relationship, voluntary assumption of care or creation of a dangerous situation, and D breaches it."
+          },
+          {
+            "front": "Why did R v Larsonneur not offend the voluntariness rule?",
+            "back": "The offence was a state-of-affairs offence: being found in the country as a deportee was the actus reus, even though D did not choose to return."
+          },
+          {
+            "front": "What is the test for oblique intent in R v Woollin?",
+            "back": "The jury may infer intent only if the consequence was a virtual certainty and D appreciated that it was."
+          },
+          {
+            "front": "What is the test for recklessness in criminal damage after R v G?",
+            "back": "D must subjectively foresee a risk that the damage would occur and nevertheless take that risk unjustifiably."
+          },
+          {
+            "front": "How do Thabo Meli v R and R v Le Brun address the coincidence problem?",
+            "back": "Where D embarks on a course of conduct with mens rea, a later act forming part of the same transaction can be treated as coinciding with that mens rea."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-causation-guide",
+      "topic": "causation",
+      "type": "guide",
+      "title": "Causation: factual and legal links between conduct and result",
+      "summary": "The but-for test, operating and substantial cause, intervening acts, the thin skull rule and the recent Supreme Court decision in R v Field.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v White [1910] 2 KB 124" },
+        { "type": "case", "cite": "R v Smith [1959] 2 QB 35" },
+        { "type": "case", "cite": "R v Cheshire [1991] 1 WLR 844" },
+        { "type": "case", "cite": "R v Blaue [1975] 1 WLR 1411" },
+        { "type": "case", "cite": "R v Kennedy (No 2) [2007] UKHL 38" },
+        { "type": "case", "cite": "R v Field [2026] UKSC 41" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Factual causation: the but-for test",
+            "body": "Factual causation asks whether the result would have occurred when and as it did but for the defendant's conduct. In R v White the defendant poisoned his mother's drink, but she died of a heart attack before the poison took effect, so the poison was not the cause of death. Factual causation is necessary but not sufficient. The defendant's conduct need only be a more than minimal cause; it need not be the sole or main cause. Apply the but-for test carefully where multiple causes operated concurrently."
+          },
+          {
+            "heading": "Legal causation and intervening acts",
+            "body": "Legal causation asks whether D's conduct was an operating and substantial cause of the result (R v Smith). A novus actus interveniens breaks the chain. Poor medical treatment breaks it only where it is palpably wrong and independent of the original injury (R v Jordan; R v Cheshire). The thin skull rule means D takes the victim as found, including a refusal of treatment for religious reasons (R v Blaue). A third party's free, deliberate and informed act can break the chain, as can a victim's free informed decision to self-administer a supplied drug (R v Kennedy (No 2))."
+          },
+          {
+            "heading": "Recent developments and exam traps",
+            "body": "In R v Field [2026] UKSC 41 the Supreme Court applied Kennedy to a murder case involving whisky and a sedative. A supplier's secret intention that the victim should die does not make the victim's decision to drink uninformed; the question is what the victim knew about what they were consuming. Covert administration of a drug may still be a cause because the victim did not make an informed choice. Exam traps include treating but-for as sufficient, assuming any medical error breaks the chain, and overlooking that escape cases turn on whether the victim's response was within the range of reasonable responses (R v Roberts)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-causation-chart",
+      "topic": "causation",
+      "type": "chart",
+      "title": "Causation: intervening events and whether they break the chain",
+      "summary": "A table of common intervening events, their effect on the chain of causation, the leading authorities and the exam point to apply.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Blaue [1975] 1 WLR 1411" },
+        { "type": "case", "cite": "R v Roberts (1971) 56 Cr App R 95" },
+        { "type": "case", "cite": "R v Jordan (1956) 40 Cr App R 152" },
+        { "type": "case", "cite": "R v Cheshire [1991] 1 WLR 844" },
+        { "type": "case", "cite": "R v Pagett (1983) 76 Cr App R 279" },
+        { "type": "case", "cite": "R v Kennedy (No 2) [2007] UKHL 38" },
+        { "type": "case", "cite": "R v Field [2026] UKSC 41" }
+      ],
+      "content": {
+        "columns": ["Intervening event", "General effect", "Authority", "Exam point"],
+        "rows": [
+          ["Victim refuses treatment or has a thin skull", "Does not break the chain; D takes V as found", "R v Blaue", "Religious refusal of a blood transfusion does not excuse D"],
+          ["Victim escapes from a threat", "Breaks the chain only if the reaction was unforeseeable and daft", "R v Roberts", "Ask whether V's response was within the range of reasonable responses"],
+          ["Medical treatment of the injury", "Breaks the chain only if palpably wrong and independent", "R v Jordan; R v Cheshire", "Ordinary medical negligence does not usually break the chain"],
+          ["Third party's free deliberate act", "Usually breaks the chain", "R v Pagett", "A police officer returning fire in self-defence was not a free deliberate intervener"],
+          ["Victim self-administers a supplied drug", "Fully informed adult breaks the chain", "R v Kennedy (No 2); R v Field [2026] UKSC 41", "Supplier's secret intention is irrelevant to whether V's choice was informed"],
+          ["Covert administration of a drug", "May remain a cause because V did not choose to take it", "R v Field [2026] UKSC 41", "Distinguish hidden drugging from merely supplying alcohol or drugs"]
+        ],
+        "note": "Legal causation requires D's conduct to be an operating and substantial cause, more than minimal. The chain is not broken merely because another cause also contributed."
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-causation-flowchart",
+      "topic": "causation",
+      "type": "flowchart",
+      "title": "Causation in result crimes: a decision path",
+      "summary": "A sequential method for proving factual and legal causation, identifying novus actus interveniens and applying the thin skull rule.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v White [1910] 2 KB 124" },
+        { "type": "case", "cite": "R v Smith [1959] 2 QB 35" },
+        { "type": "case", "cite": "R v Roberts (1971) 56 Cr App R 95" },
+        { "type": "case", "cite": "R v Kennedy (No 2) [2007] UKHL 38" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the required result",
+            "detail": "Confirm that the offence is a result crime, for example murder, manslaughter or an offence under ss 18, 20 or 47 of the Offences Against the Person Act 1861. The prohibited consequence is part of the actus reus."
+          },
+          {
+            "title": "Apply the but-for test",
+            "detail": "Ask whether the result would have occurred when and as it did but for D's conduct. In R v White the poison was not the cause because the victim died of a heart attack before it took effect."
+          },
+          {
+            "title": "Apply legal causation",
+            "detail": "Ask whether D's conduct was an operating and substantial cause of the result, more than minimal. It need not be the sole or main cause (R v Smith; R v Pagett)."
+          },
+          {
+            "title": "Look for a novus actus interveniens",
+            "detail": "Consider medical treatment, the victim's own conduct, third-party acts and drug supply. A free, deliberate and informed act usually breaks the chain.",
+            "branches": [
+              "Medical treatment: breaks the chain only if palpably wrong (R v Jordan)",
+              "Victim's free informed act: breaks the chain (R v Kennedy (No 2); R v Field [2026] UKSC 41)",
+              "Covert drugging: may negate informed choice and remain a cause"
+            ]
+          },
+          {
+            "title": "Apply the thin skull rule and escape cases",
+            "detail": "D takes the victim as found, including physical vulnerabilities and religious beliefs (R v Blaue). Where V escapes, ask whether the response was within the range of reasonable responses (R v Roberts)."
+          },
+          {
+            "title": "Conclude and link to mens rea",
+            "detail": "If the chain is unbroken, causation is established. Then prove that D had the required mens rea at the time of the act or omission."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-causation-flashcards",
+      "topic": "causation",
+      "type": "flashcards",
+      "title": "Causation active recall deck",
+      "summary": "Six flashcards on factual and legal causation, medical treatment, the thin skull rule, escape cases and R v Field [2026] UKSC 41.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v White [1910] 2 KB 124" },
+        { "type": "case", "cite": "R v Smith [1959] 2 QB 35" },
+        { "type": "case", "cite": "R v Cheshire [1991] 1 WLR 844" },
+        { "type": "case", "cite": "R v Blaue [1975] 1 WLR 1411" },
+        { "type": "case", "cite": "R v Field [2026] UKSC 41" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is the but-for test in causation?",
+            "back": "But for D's conduct, would the result have occurred when and as it did? R v White."
+          },
+          {
+            "front": "What is the legal causation test?",
+            "back": "D's conduct must be an operating and substantial cause of the result, more than minimal; it need not be the sole or main cause (R v Smith)."
+          },
+          {
+            "front": "When does poor medical treatment break the chain of causation?",
+            "back": "Only where the treatment is palpably wrong and independent of the original injury, as in R v Jordan; ordinary medical negligence does not break the chain (R v Cheshire)."
+          },
+          {
+            "front": "Does a victim's refusal of medical treatment break the chain?",
+            "back": "No. D takes the victim as found, including religious beliefs; R v Blaue."
+          },
+          {
+            "front": "What did R v Field [2026] UKSC 41 decide about a supplier's secret intent?",
+            "back": "A supplier's hidden intention to kill does not make the victim's decision to drink uninformed; Kennedy applies. Covert administration of a drug may still be a legal cause."
+          },
+          {
+            "front": "What test applies where V is injured while escaping from D?",
+            "back": "Whether V's response was within the range of reasonable responses a sober and reasonable person might have foreseen (R v Roberts)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-homicide-murder-guide",
+      "topic": "homicide-murder",
+      "type": "guide",
+      "title": "Murder: actus reus, malice aforethought and mandatory sentence",
+      "summary": "The definition of murder, the requirement of intention to kill or cause grievous bodily harm, the year and a day rule and the mandatory life sentence.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Vickers [1957] 2 QB 664" },
+        { "type": "case", "cite": "R v Cunningham [1982] AC 566" },
+        { "type": "case", "cite": "R v Woollin [1999] 1 AC 82" },
+        { "type": "statute", "cite": "Murder (Abolition of Death Penalty) Act 1965, s 1(1)", "url": "https://www.legislation.gov.uk/ukpga/1965/71/section/1" },
+        { "type": "statute", "cite": "Sentencing Act 2020, s 321", "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/321" },
+        { "type": "statute", "cite": "Law Reform (Year and a Day Rule) Act 1996, s 1", "url": "https://www.legislation.gov.uk/ukpga/1996/19/section/1" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Actus reus of murder",
+            "body": "Murder is the unlawful killing of a reasonable person in being under the Queen's peace with malice aforethought. The victim must be a human being who has been born alive and has an independent existence; a foetus is not a person in being (Attorney-General's Reference (No 3 of 1994)). The killing must be unlawful, so a killing in self-defence is not murder. Causation must be proved. The year and a day rule was abolished by s 1 of the Law Reform (Year and a Day Rule) Act 1996, but s 2 requires the Attorney General's consent where the injury occurred more than three years before death or D had a connected previous conviction."
+          },
+          {
+            "heading": "Mens rea: malice aforethought",
+            "body": "Malice aforethought means an intention to kill or an intention to cause grievous bodily harm (R v Vickers; R v Cunningham). Grievous bodily harm means really serious harm. Recklessness as to death is not sufficient for murder. Intention may be direct or oblique: the jury may infer intent where death or serious harm was a virtual certainty and D appreciated that it was (R v Moloney; R v Woollin). Motive is irrelevant, so mercy killing remains murder (R v Inglis). The prosecution must prove the intent existed at the time of the killing."
+          },
+          {
+            "heading": "Sentence, partial defences and exam traps",
+            "body": "A conviction for murder carries a mandatory life sentence under s 1(1) of the Murder (Abolition of Death Penalty) Act 1965. The court must make a minimum term order or a whole life order under s 321 of the Sentencing Act 2020. Partial defences do not acquit: loss of control and diminished responsibility reduce murder to voluntary manslaughter. Common exam traps are confusing intention to cause GBH with intention to kill, treating motive as a defence, and forgetting that a killing with intent to cause GBH is murder even if death was not intended or desired."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-homicide-murder-chart",
+      "topic": "homicide-murder",
+      "type": "chart",
+      "title": "Murder: elements, proof and sentence",
+      "summary": "A comparison of the actus reus, causation, mens rea, intent, sentence and partial defences for murder with authorities and common errors.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Vickers [1957] 2 QB 664" },
+        { "type": "case", "cite": "R v Cunningham [1982] AC 566" },
+        { "type": "case", "cite": "R v Woollin [1999] 1 AC 82" },
+        { "type": "statute", "cite": "Murder (Abolition of Death Penalty) Act 1965, s 1(1)", "url": "https://www.legislation.gov.uk/ukpga/1965/71/section/1" },
+        { "type": "statute", "cite": "Sentencing Act 2020, s 321", "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/321" }
+      ],
+      "content": {
+        "columns": ["Element", "Rule", "Authority", "Common error"],
+        "rows": [
+          ["Actus reus", "Unlawful killing of a reasonable person in being under the Queen's peace", "Attorney-General's Reference (No 3 of 1994) [1997] UKHL 31", "Treating a foetus as a person in being"],
+          ["Causation", "Operating and substantial cause; thin skull rule applies", "R v Smith [1959] 2 QB 35; R v Blaue [1975] 1 WLR 1411", "Assuming every contributing cause exonerates D"],
+          ["Mens rea", "Intention to kill or intention to cause grievous bodily harm", "R v Vickers; R v Cunningham", "Thinking recklessness as to death is enough"],
+          ["Intention", "Direct intent or oblique intent where consequence is a virtual certainty appreciated by D", "R v Woollin", "Treating motive or desire as the test"],
+          ["Sentence", "Mandatory life sentence; court sets minimum term or whole life order", "Murder (Abolition of Death Penalty) Act 1965, s 1(1); Sentencing Act 2020, s 321", "Assuming the judge may impose a fixed term"],
+          ["Partial defences", "Loss of control or diminished responsibility reduce murder to manslaughter", "Coroners and Justice Act 2009, ss 54-55; Homicide Act 1957, s 2", "Treating a partial defence as an acquittal"]
+        ],
+        "note": "A killing with intent to cause grievous bodily harm is murder even if D did not intend or desire death (R v Vickers; R v Cunningham)."
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-homicide-murder-flowchart",
+      "topic": "homicide-murder",
+      "type": "flowchart",
+      "title": "Proving murder: from actus reus to sentence",
+      "summary": "A decision path covering person in being, unlawful killing and causation, malice aforethought, partial defences and the mandatory life sentence.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Vickers [1957] 2 QB 664" },
+        { "type": "case", "cite": "R v Woollin [1999] 1 AC 82" },
+        { "type": "statute", "cite": "Sentencing Act 2020, s 321", "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/321" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Confirm V was a person in being",
+            "detail": "V must have been born alive and have an independent existence. A foetus is not a person in being (Attorney-General's Reference (No 3 of 1994))."
+          },
+          {
+            "title": "Prove unlawful killing and causation",
+            "detail": "Show that D's act or omission caused death and that no justification such as self-defence applies. Apply factual and legal causation and check for a novus actus interveniens.",
+            "branches": [
+              "Lawful killing such as self-defence: no murder",
+              "Unlawful killing with causation: continue to mens rea"
+            ]
+          },
+          {
+            "title": "Prove malice aforethought",
+            "detail": "Show an intention to kill or an intention to cause grievous bodily harm at the time of the killing (R v Vickers; R v Cunningham). Consider direct and oblique intent (R v Woollin)."
+          },
+          {
+            "title": "Check partial defences",
+            "detail": "If D raises sufficient evidence of loss of control or diminished responsibility, leave the defence to the jury. If either succeeds, D is convicted of voluntary manslaughter.",
+            "branches": [
+              "Loss of control made out: manslaughter",
+              "Diminished responsibility made out: manslaughter",
+              "Neither made out: murder"
+            ]
+          },
+          {
+            "title": "Apply the mandatory sentence",
+            "detail": "A murder conviction carries a mandatory life sentence under s 1(1) of the Murder (Abolition of Death Penalty) Act 1965. The court makes a minimum term order or whole life order under s 321 of the Sentencing Act 2020."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-homicide-murder-flashcards",
+      "topic": "homicide-murder",
+      "type": "flashcards",
+      "title": "Murder active recall deck",
+      "summary": "Six flashcards on the actus reus and mens rea of murder, oblique intent, the mandatory sentence and the year and a day rule.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Vickers [1957] 2 QB 664" },
+        { "type": "case", "cite": "R v Cunningham [1982] AC 566" },
+        { "type": "case", "cite": "R v Woollin [1999] 1 AC 82" },
+        { "type": "statute", "cite": "Murder (Abolition of Death Penalty) Act 1965, s 1(1)", "url": "https://www.legislation.gov.uk/ukpga/1965/71/section/1" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is the actus reus of murder?",
+            "back": "The unlawful killing of a reasonable person in being under the Queen's peace, with causation proved."
+          },
+          {
+            "front": "What mens rea is required for murder?",
+            "back": "Malice aforethought: an intention to kill or an intention to cause grievous bodily harm (R v Vickers; R v Cunningham)."
+          },
+          {
+            "front": "Is an intention to cause grievous bodily harm enough for murder?",
+            "back": "Yes. R v Vickers and R v Cunningham confirm that intent to cause really serious harm is sufficient, even without intent to kill."
+          },
+          {
+            "front": "How does the law define oblique intent?",
+            "back": "A jury may infer intent only if the consequence was a virtual certainty and D appreciated that it was (R v Woollin)."
+          },
+          {
+            "front": "What sentence must follow a murder conviction?",
+            "back": "A mandatory life sentence under s 1(1) of the Murder (Abolition of Death Penalty) Act 1965; the court sets a minimum term or whole life order."
+          },
+          {
+            "front": "What replaced the year and a day rule?",
+            "back": "Section 1 of the Law Reform (Year and a Day Rule) Act 1996 abolished it. Section 2 requires Attorney General consent where the injury was more than 3 years before death or D had a connected prior conviction."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-voluntary-manslaughter-guide",
+      "topic": "voluntary-manslaughter",
+      "type": "guide",
+      "title": "Voluntary manslaughter: loss of control and diminished responsibility",
+      "summary": "The two main partial defences to murder: their statutory tests, burdens of proof, exclusions and the leading cases applying them.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Coroners and Justice Act 2009, ss 54-55", "url": "https://www.legislation.gov.uk/ukpga/2009/25/section/54" },
+        { "type": "statute", "cite": "Homicide Act 1957, s 2", "url": "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/11/section/2" },
+        { "type": "case", "cite": "R v Clinton [2012] EWCA Crim 2" },
+        { "type": "case", "cite": "R v Dawes [2013] EWCA Crim 322" },
+        { "type": "case", "cite": "R v Golds [2016] UKSC 61" },
+        { "type": "case", "cite": "R v Dowds [2012] EWCA Crim 281" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Loss of control",
+            "body": "Section 54 of the Coroners and Justice Act 2009 provides that D is not guilty of murder if D's acts or omissions resulted from a loss of self-control, the loss had a qualifying trigger, and a person of D's sex and age with a normal degree of tolerance and self-restraint in D's circumstances might have reacted in the same or a similar way. The loss need not be sudden (s 54(2)), but the defence fails if D acted in a considered desire for revenge (s 54(4)). Qualifying triggers are fear of serious violence or things done or said constituting extremely grave circumstances causing a justifiable sense of being seriously wronged (s 55). Sexual infidelity is disregarded as a trigger, though it may be context for another trigger (R v Clinton)."
+          },
+          {
+            "heading": "Diminished responsibility",
+            "body": "Section 2 of the Homicide Act 1957, as amended by s 52 of the Coroners and Justice Act 2009, provides that D is not guilty of murder if D was suffering from an abnormality of mental functioning which arose from a recognised medical condition, substantially impaired D's ability to understand the nature of the conduct, form a rational judgment or exercise self-control, and provides an explanation for the killing. The abnormality must cause or be a significant contributory factor in causing the killing (s 2(1B)). The defence must prove the elements on the balance of probabilities (s 2(2)). Substantially impaired means important or weighty, not merely more than trivial (R v Golds). Acute voluntary intoxication alone is not a recognised medical condition (R v Dowds)."
+          },
+          {
+            "heading": "Burden, exclusions and exam traps",
+            "body": "Once sufficient evidence of loss of control is adduced, the prosecution must disprove it beyond reasonable doubt (s 54(5)-(6)); the judge must leave the defence to the jury if a properly directed jury could reasonably conclude it might apply. Diminished responsibility is for the defence to prove on the balance of probabilities. Both defences reduce murder to manslaughter; neither is a complete acquittal. Common traps are treating sexual infidelity alone as a qualifying trigger, ignoring that the loss of control need not be sudden, assuming the defendant must be mentally ill for loss of control, and forgetting that a defendant who incited the trigger to provide an excuse cannot rely on it (s 55(6)(a)-(b))."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-voluntary-manslaughter-chart",
+      "topic": "voluntary-manslaughter",
+      "type": "chart",
+      "title": "Loss of control compared with diminished responsibility",
+      "summary": "A side-by-side comparison of the two partial defences, covering source, core test, effect on abilities, burden of proof, exclusions and key cases.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Coroners and Justice Act 2009, ss 54-55", "url": "https://www.legislation.gov.uk/ukpga/2009/25/section/54" },
+        { "type": "statute", "cite": "Homicide Act 1957, s 2", "url": "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/11/section/2" },
+        { "type": "case", "cite": "R v Golds [2016] UKSC 61" },
+        { "type": "case", "cite": "R v Dawes [2013] EWCA Crim 322" }
+      ],
+      "content": {
+        "columns": ["Issue", "Loss of control", "Diminished responsibility"],
+        "rows": [
+          ["Source", "Coroners and Justice Act 2009, ss 54-55", "Homicide Act 1957, s 2, as amended by the Coroners and Justice Act 2009"],
+          ["Core test", "Loss of self-control plus a qualifying trigger plus the objective test", "Abnormality of mental functioning arising from a recognised medical condition"],
+          ["Effect on D's abilities", "No medical abnormality is required; D must show actual loss of self-control", "Substantially impaired ability to understand conduct, form rational judgment or exercise self-control"],
+          ["Burden and standard", "Prosecution must disprove beyond reasonable doubt once sufficient evidence is raised", "Defence must prove on the balance of probabilities"],
+          ["Key exclusions", "Considered desire for revenge; sexual infidelity as a trigger; incited trigger as an excuse", "Acute voluntary intoxication alone is not a recognised medical condition (R v Dowds)"],
+          ["Key cases", "R v Clinton; R v Dawes; R v Jewell", "R v Golds; R v Dietschmann; R v Dowds"]
+        ],
+        "note": "Both defences are partial only: a successful plea reduces murder to voluntary manslaughter. The judge must leave a defence to the jury where sufficient evidence exists on which a properly directed jury could reasonably conclude it might apply."
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-voluntary-manslaughter-flowchart",
+      "topic": "voluntary-manslaughter",
+      "type": "flowchart",
+      "title": "Partial defences to murder: decision path",
+      "summary": "A sequential guide to applying loss of control and diminished responsibility after the elements of murder are established.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Coroners and Justice Act 2009, ss 54-55", "url": "https://www.legislation.gov.uk/ukpga/2009/25/section/54" },
+        { "type": "statute", "cite": "Homicide Act 1957, s 2", "url": "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/11/section/2" },
+        { "type": "case", "cite": "R v Clinton [2012] EWCA Crim 2" },
+        { "type": "case", "cite": "R v Golds [2016] UKSC 61" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Start with a completed murder",
+            "detail": "Both partial defences arise only after the actus reus and mens rea of murder are established. If a complete defence such as self-defence applies, D is acquitted instead."
+          },
+          {
+            "title": "Loss of control: was there a loss of self-control?",
+            "detail": "Check that D's acts or omissions resulted from a loss of self-control. It need not be sudden (s 54(2)), but a considered desire for revenge defeats the defence (s 54(4))."
+          },
+          {
+            "title": "Loss of control: qualifying trigger and objective test",
+            "detail": "Identify fear of serious violence or an extremely grave thing done or said causing a justifiable sense of being seriously wronged (s 55). Apply the objective test using D's sex and age, normal tolerance and self-restraint, and D's circumstances other than general capacity for tolerance (s 54(1)(c), (3)).",
+            "branches": [
+              "Trigger is sexual infidelity alone: disregard it (s 55(6)(c))",
+              "D incited the trigger as an excuse for violence: defence fails (s 55(6)(a)-(b))"
+            ]
+          },
+          {
+            "title": "Diminished responsibility: abnormality and impairment",
+            "detail": "Check for an abnormality of mental functioning arising from a recognised medical condition that substantially impaired D's ability to understand the conduct, form a rational judgment or exercise self-control, and which explains the killing (s 2(1), (1A), (1B)).",
+            "branches": [
+              "Acute voluntary intoxication alone: not a recognised medical condition (R v Dowds)",
+              "Underlying abnormality plus intoxication: consider R v Dietschmann"
+            ]
+          },
+          {
+            "title": "Check burden and outcome",
+            "detail": "For loss of control, the prosecution must disprove the defence beyond reasonable doubt once sufficient evidence is raised (s 54(5)). For diminished responsibility, the defence must prove it on the balance of probabilities (s 2(2)). If either defence succeeds, D is convicted of voluntary manslaughter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-voluntary-manslaughter-flashcards",
+      "topic": "voluntary-manslaughter",
+      "type": "flashcards",
+      "title": "Voluntary manslaughter active recall deck",
+      "summary": "Six flashcards on the loss of control and diminished responsibility tests, sexual infidelity, burdens of proof and the meaning of substantial impairment.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Coroners and Justice Act 2009, ss 54-55", "url": "https://www.legislation.gov.uk/ukpga/2009/25/section/54" },
+        { "type": "statute", "cite": "Homicide Act 1957, s 2", "url": "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/11/section/2" },
+        { "type": "case", "cite": "R v Golds [2016] UKSC 61" },
+        { "type": "case", "cite": "R v Clinton [2012] EWCA Crim 2" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What are the three elements of loss of control?",
+            "back": "D's acts resulted from a loss of self-control, there was a qualifying trigger, and a person of D's sex and age with normal tolerance and self-restraint in D's circumstances might have reacted in the same or a similar way (s 54(1) CJA 2009)."
+          },
+          {
+            "front": "Must the loss of control be sudden?",
+            "back": "No. Section 54(2) of the Coroners and Justice Act 2009 states that it does not matter whether the loss of control was sudden."
+          },
+          {
+            "front": "How does sexual infidelity affect the loss of control defence?",
+            "back": "It is disregarded as a qualifying trigger (s 55(6)(c)), but it can be relevant as context for another qualifying trigger (R v Clinton)."
+          },
+          {
+            "front": "What is the statutory test for diminished responsibility?",
+            "back": "An abnormality of mental functioning arising from a recognised medical condition that substantially impaired D's ability to understand the conduct, form a rational judgment or exercise self-control, and which explains the killing (s 2 Homicide Act 1957)."
+          },
+          {
+            "front": "Who bears the burden of proof for diminished responsibility?",
+            "back": "The defence must prove it on the balance of probabilities (s 2(2) Homicide Act 1957)."
+          },
+          {
+            "front": "What does substantially impaired mean in diminished responsibility?",
+            "back": "An impairment that is important or weighty, not merely more than trivial (R v Golds)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-involuntary-manslaughter-guide",
+      "topic": "involuntary-manslaughter",
+      "type": "guide",
+      "title": "Involuntary manslaughter: unlawful act and gross negligence routes",
+      "summary": "The elements of unlawful act manslaughter and gross negligence manslaughter, their differences, causation limits and corporate manslaughter.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Church [1966] 1 QB 59" },
+        { "type": "case", "cite": "DPP v Newbury and Jones [1977] AC 500" },
+        { "type": "case", "cite": "R v Adomako [1995] 1 AC 171" },
+        { "type": "case", "cite": "R v Rose [2017] EWCA Crim 1168" },
+        { "type": "case", "cite": "R v Broughton [2020] EWCA Crim 1093" },
+        { "type": "statute", "cite": "Corporate Manslaughter and Corporate Homicide Act 2007, s 1", "url": "https://www.legislation.gov.uk/ukpga/2007/19/section/1" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Unlawful act manslaughter",
+            "body": "Unlawful act manslaughter, also called constructive manslaughter, requires a criminal act, which is dangerous, and which causes death. The act must be a crime rather than a civil wrong or a mere omission (R v Franklin; R v Lowe). Dangerousness is objective: would a reasonable and sober person recognise that the act carried a risk of some harm? (R v Church; DPP v Newbury and Jones). The defendant need not foresee death or serious harm, and the mens rea of the underlying crime suffices. In R v Dawson the conviction failed because the reasonable person would not have foreseen a risk of some harm. A victim's free informed self-injection of a supplied drug breaks the chain (R v Kennedy (No 2))."
+          },
+          {
+            "heading": "Gross negligence manslaughter",
+            "body": "Gross negligence manslaughter requires a duty of care, a negligent breach, a serious and obvious risk of death at the time of breach, reasonable foreseeability that the breach gave rise to that risk, causation and gross negligence amounting to a crime (R v Adomako; R v Rose; R v Broughton). The risk must be one of death, not merely serious injury, and is assessed on knowledge available at the time of breach (R v Rose). A duty may arise from a relationship, voluntary assumption of care or creation of a dangerous situation (R v Evans; R v Stone and Dobinson). Unlike unlawful act manslaughter, gross negligence manslaughter can be committed by omission."
+          },
+          {
+            "heading": "Other routes and exam traps",
+            "body": "Reckless manslaughter may arise where D foresees a risk of death and unreasonably takes it. Corporate manslaughter under s 1 of the Corporate Manslaughter and Corporate Homicide Act 2007 applies where an organisation's gross breach of a relevant duty of care causes death; it does not impose personal liability on individuals. Exam traps include using a lawful act or omission as the unlawful act, applying a subjective test of dangerousness, confusing a risk of some harm for unlawful act manslaughter with the serious and obvious risk of death required for gross negligence manslaughter, and forgetting that the victim's voluntary self-injection can break the chain (R v Kennedy (No 2); R v Field [2026] UKSC 41)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-involuntary-manslaughter-chart",
+      "topic": "involuntary-manslaughter",
+      "type": "chart",
+      "title": "Unlawful act manslaughter compared with gross negligence manslaughter",
+      "summary": "A comparison of the two main involuntary manslaughter routes across base conduct, danger, mens rea, causation, seriousness and examples.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Church [1966] 1 QB 59" },
+        { "type": "case", "cite": "DPP v Newbury and Jones [1977] AC 500" },
+        { "type": "case", "cite": "R v Adomako [1995] 1 AC 171" },
+        { "type": "case", "cite": "R v Rose [2017] EWCA Crim 1168" },
+        { "type": "case", "cite": "R v Broughton [2020] EWCA Crim 1093" }
+      ],
+      "content": {
+        "columns": ["Requirement", "Unlawful act manslaughter", "Gross negligence manslaughter"],
+        "rows": [
+          ["Base conduct", "A criminal act, not a civil wrong or mere omission (R v Franklin; R v Lowe)", "Breach of a duty of care; can be an act or an omission"],
+          ["Danger or risk", "Objective test: reasonable person recognises a risk of some harm (R v Church; R v Dawson)", "Serious and obvious risk of death, reasonably foreseeable at the time of breach (R v Rose)"],
+          ["Mens rea", "Mens rea of the unlawful act; no need to foresee death (DPP v Newbury and Jones)", "No subjective mens rea required; breach and risk are judged objectively"],
+          ["Causation", "Unlawful act must cause death (R v Kennedy (No 2))", "Breach must cause or make a significant contribution to death (R v Broughton)"],
+          ["Seriousness", "Underlying act must be criminal and dangerous", "Conduct must be grossly negligent and truly exceptional (R v Adomako)"],
+          ["Typical examples", "Unlawful punch causing an unexpected fatal reaction", "Gross failure by a professional or carer to address an obvious risk of death"]
+        ],
+        "note": "The dangerousness test for unlawful act manslaughter asks about a risk of some harm, not a risk of death. Gross negligence manslaughter requires a serious and obvious risk of death."
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-involuntary-manslaughter-flowchart",
+      "topic": "involuntary-manslaughter",
+      "type": "flowchart",
+      "title": "Involuntary manslaughter: choosing the route",
+      "summary": "A decision path for testing unlawful act manslaughter, then gross negligence manslaughter and other routes where an unlawful act is absent.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Church [1966] 1 QB 59" },
+        { "type": "case", "cite": "R v Franklin (1883) 15 Cox CC 163" },
+        { "type": "case", "cite": "R v Adomako [1995] 1 AC 171" },
+        { "type": "case", "cite": "R v Rose [2017] EWCA Crim 1168" },
+        { "type": "case", "cite": "R v Kennedy (No 2) [2007] UKHL 38" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Was there an unlawful act?",
+            "detail": "Identify a criminal act. A civil wrong, a lawful act or a pure omission is not enough for constructive manslaughter (R v Franklin; R v Lowe).",
+            "branches": [
+              "Criminal act: proceed to dangerousness",
+              "Civil wrong or omission: unlawful act manslaughter fails; consider gross negligence manslaughter"
+            ]
+          },
+          {
+            "title": "Was the act dangerous?",
+            "detail": "Apply the objective test: would a reasonable and sober person recognise that the act carried a risk of some harm? (R v Church; DPP v Newbury and Jones; R v Dawson).",
+            "branches": [
+              "Reasonable person would foresee some harm: dangerous",
+              "No foreseeable risk of some harm: not dangerous (R v Dawson)"
+            ]
+          },
+          {
+            "title": "Did the unlawful act cause death?",
+            "detail": "Apply factual and legal causation. A victim's free and informed self-injection of a supplied drug breaks the chain (R v Kennedy (No 2); R v Field [2026] UKSC 41)."
+          },
+          {
+            "title": "If no unlawful act, consider gross negligence manslaughter",
+            "detail": "Check the six elements: duty of care; negligent breach; serious and obvious risk of death at the time; reasonable foreseeability of that risk; causation; and gross negligence amounting to a crime (R v Adomako; R v Rose; R v Broughton)."
+          },
+          {
+            "title": "Consider other manslaughter routes",
+            "detail": "Reckless manslaughter may apply where D foresees a risk of death and unreasonably takes it. Corporate manslaughter under s 1 of the Corporate Manslaughter and Corporate Homicide Act 2007 applies where an organisation's gross breach of a relevant duty of care causes death."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-involuntary-manslaughter-flashcards",
+      "topic": "involuntary-manslaughter",
+      "type": "flashcards",
+      "title": "Involuntary manslaughter active recall deck",
+      "summary": "Six flashcards on unlawful act manslaughter, dangerousness, omissions, gross negligence elements, R v Rose and R v Kennedy (No 2).",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "R v Church [1966] 1 QB 59" },
+        { "type": "case", "cite": "DPP v Newbury and Jones [1977] AC 500" },
+        { "type": "case", "cite": "R v Adomako [1995] 1 AC 171" },
+        { "type": "case", "cite": "R v Rose [2017] EWCA Crim 1168" },
+        { "type": "case", "cite": "R v Kennedy (No 2) [2007] UKHL 38" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What are the three elements of unlawful act manslaughter?",
+            "back": "A criminal unlawful act, which is dangerous because a reasonable person would recognise a risk of some harm, and which causes death (R v Church; DPP v Newbury and Jones)."
+          },
+          {
+            "front": "Can an omission found unlawful act manslaughter?",
+            "back": "No. R v Lowe confirms that unlawful act manslaughter requires a positive act; an omission may instead support gross negligence manslaughter."
+          },
+          {
+            "front": "What is the test of dangerousness for unlawful act manslaughter?",
+            "back": "Would a reasonable and sober person in D's position recognise that the act carried a risk of some harm, even if not serious harm? (R v Church; R v Dawson)."
+          },
+          {
+            "front": "What are the six elements of gross negligence manslaughter?",
+            "back": "Duty of care; negligent breach; serious and obvious risk of death at the time; reasonable foreseeability of that risk; causation; and gross negligence amounting to a crime (R v Broughton; R v Rose)."
+          },
+          {
+            "front": "How does R v Rose limit gross negligence manslaughter?",
+            "back": "The serious and obvious risk of death is assessed on the knowledge available at the time of breach, not what D would have known had the duty been performed."
+          },
+          {
+            "front": "What is the effect of a victim's voluntary self-injection of a supplied drug?",
+            "back": "It breaks the chain of causation for unlawful act manslaughter, so the supplier is not liable (R v Kennedy (No 2)). R v Field confirms the supplier's secret intent is irrelevant to whether the choice was informed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-non-fatal-offences-guide",
+      "topic": "non-fatal-offences",
+      "type": "guide",
+      "title": "Non-fatal offences against the person: assault to grievous bodily harm",
+      "summary": "Common law assault and battery, the Offences Against the Person Act 1861 hierarchy, consent and racially or religiously aggravated offences.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Offences Against the Person Act 1861, ss 18, 20 and 47", "url": "https://www.legislation.gov.uk/ukpga/Vict/24-25/100/section/18" },
+        { "type": "statute", "cite": "Crime and Disorder Act 1998, ss 28-29", "url": "https://www.legislation.gov.uk/ukpga/1998/37/section/29" },
+        { "type": "case", "cite": "R v Ireland [1998] AC 147" },
+        { "type": "case", "cite": "Fagan v Metropolitan Police Commissioner [1969] 1 QB 439" },
+        { "type": "case", "cite": "R v Savage; DPP v Parmenter [1992] 1 AC 699" },
+        { "type": "case", "cite": "R v Mowatt [1968] 1 QB 421" },
+        { "type": "case", "cite": "R v Brown [1994] 1 AC 212" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Assault and battery",
+            "body": "Assault is causing the victim to apprehend immediate unlawful violence. The defendant must intend or recklessly cause that apprehension. Words or silence can amount to assault: in R v Ireland silent telephone calls were capable of being assault, while in Tuberville v Savage a conditional threat negated assault. Battery is the intentional or reckless unlawful application of force to the victim (Fagan v Metropolitan Police Commissioner; R v Venna). The force may be indirect (DPP v K) and need not cause injury. Both are summary offences under s 39 of the Criminal Justice Act 1988, with a maximum of six months' imprisonment."
+          },
+          {
+            "heading": "The OAPA 1861 hierarchy",
+            "body": "Section 47 of the Offences Against the Person Act 1861 covers assault or battery occasioning actual bodily harm. Actual bodily harm means harm more than transient or trifling (R v Donovan), and can include psychiatric injury (R v Chan-Fook). The mens rea is only that of the assault or battery (R v Savage). Section 20 covers maliciously wounding or inflicting grievous bodily harm; maliciously means foresight of some harm (R v Mowatt). Grievous bodily harm means really serious harm (R v Brown; R v Bollom). A wound requires a break in the continuity of the skin (R v Eisenhower). Section 18 requires a specific intent to cause grievous bodily harm (R v Belfon), which may be direct or oblique (R v Woollin)."
+          },
+          {
+            "heading": "Consent, defences and aggravation",
+            "body": "Consent can be a defence to assault and battery, but it is generally no defence to actual bodily harm or grievous bodily harm unless the activity falls within a recognised exception such as surgery, tattooing, piercing or properly conducted sport (R v Brown; R v Donovan; R v Barnes). Consent obtained by deception about the nature or purpose of the act may be invalid (R v Richardson; R v Tabassum). Self-defence is governed by s 3 of the Criminal Law Act 1967 and s 76 of the Criminal Justice and Immigration Act 2008. Racially or religiously aggravated assaults are separate offences under s 29 of the Crime and Disorder Act 1998, with aggravation defined in s 28."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-non-fatal-offences-chart",
+      "topic": "non-fatal-offences",
+      "type": "chart",
+      "title": "Non-fatal offences against the person compared",
+      "summary": "A table comparing assault, battery, s 47 ABH, s 20 and s 18 OAPA 1861 by actus reus, mens rea and maximum sentence.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Offences Against the Person Act 1861, ss 18, 20 and 47", "url": "https://www.legislation.gov.uk/ukpga/Vict/24-25/100/section/18" },
+        { "type": "statute", "cite": "Criminal Justice Act 1988, s 39", "url": "https://www.legislation.gov.uk/ukpga/1988/33/section/39" },
+        { "type": "case", "cite": "R v Venna [1976] QB 421" },
+        { "type": "case", "cite": "R v Savage; DPP v Parmenter [1992] 1 AC 699" },
+        { "type": "case", "cite": "R v Mowatt [1968] 1 QB 421" },
+        { "type": "case", "cite": "R v Belfon [1976] 1 WLR 741" }
+      ],
+      "content": {
+        "columns": ["Offence", "Actus reus", "Mens rea", "Maximum sentence"],
+        "rows": [
+          ["Common assault (assault)", "Apprehension of immediate unlawful violence", "Intention or recklessness (R v Venna)", "6 months (Criminal Justice Act 1988, s 39)"],
+          ["Battery", "Unlawful application of force", "Intention or recklessness (R v Venna)", "6 months (Criminal Justice Act 1988, s 39)"],
+          ["Section 47 OAPA 1861 (ABH)", "Assault or battery occasioning actual bodily harm", "Intention or recklessness as to the assault or battery (R v Savage)", "5 years"],
+          ["Section 20 OAPA 1861", "Unlawfully wounding or inflicting grievous bodily harm", "Maliciously: foresight of some harm (R v Mowatt)", "5 years"],
+          ["Section 18 OAPA 1861", "Unlawfully wounding or causing grievous bodily harm", "Specific intent to cause grievous bodily harm (R v Belfon)", "Life imprisonment"]
+        ],
+        "note": "Section 47 does not require D to foresee the actual bodily harm. Section 20 requires foresight of some harm, not necessarily grievous bodily harm. Section 18 requires intent to cause grievous bodily harm."
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-non-fatal-offences-flowchart",
+      "topic": "non-fatal-offences",
+      "type": "flowchart",
+      "title": "Charging non-fatal offences against the person",
+      "summary": "A decision path from assault or battery through ABH and grievous bodily harm to intent, consent, self-defence and aggravated offences.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Offences Against the Person Act 1861, ss 18, 20 and 47", "url": "https://www.legislation.gov.uk/ukpga/Vict/24-25/100/section/18" },
+        { "type": "case", "cite": "R v Ireland [1998] AC 147" },
+        { "type": "case", "cite": "R v Savage; DPP v Parmenter [1992] 1 AC 699" },
+        { "type": "case", "cite": "R v Mowatt [1968] 1 QB 421" },
+        { "type": "case", "cite": "R v Belfon [1976] 1 WLR 741" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Was there an assault or battery?",
+            "detail": "Assault requires apprehension of immediate unlawful force (R v Ireland); battery requires the unlawful application of force (Fagan v Metropolitan Police Commissioner). If no injury results, charge common assault or battery."
+          },
+          {
+            "title": "Was actual bodily harm caused?",
+            "detail": "Actual bodily harm is harm more than transient or trifling (R v Donovan); psychiatric injury can count (R v Chan-Fook). If so, consider s 47 of the Offences Against the Person Act 1861."
+          },
+          {
+            "title": "Was there a wound or grievous bodily harm?",
+            "detail": "A wound requires a break in the continuity of the skin (R v Eisenhower). Grievous bodily harm means really serious harm (R v Brown; R v Bollom). Consider s 20 or s 18."
+          },
+          {
+            "title": "What was D's intent?",
+            "detail": "For s 18, D must intend to cause grievous bodily harm (R v Belfon), which may be direct or oblique (R v Woollin). For s 20, foresight of some harm suffices (R v Mowatt).",
+            "branches": [
+              "Intent to cause grievous bodily harm: section 18",
+              "Foresight of some harm only: section 20"
+            ]
+          },
+          {
+            "title": "Check consent, defences and aggravation",
+            "detail": "Consent is generally no defence to actual bodily harm or grievous bodily harm outside recognised exceptions (R v Brown). Check self-defence under s 3 of the Criminal Law Act 1967. Consider a racially or religiously aggravated offence under s 29 of the Crime and Disorder Act 1998.",
+            "branches": [
+              "Valid consent or recognised exception: no offence",
+              "Racial or religious hostility: consider s 29 Crime and Disorder Act 1998"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk2-criminal-law-and-practice-non-fatal-offences-flashcards",
+      "topic": "non-fatal-offences",
+      "type": "flashcards",
+      "title": "Non-fatal offences active recall deck",
+      "summary": "Six flashcards on assault and battery, actual bodily harm, the mens rea of sections 20 and 18 OAPA 1861 and the limits of consent.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Offences Against the Person Act 1861, ss 18, 20 and 47", "url": "https://www.legislation.gov.uk/ukpga/Vict/24-25/100/section/18" },
+        { "type": "case", "cite": "R v Ireland [1998] AC 147" },
+        { "type": "case", "cite": "R v Mowatt [1968] 1 QB 421" },
+        { "type": "case", "cite": "R v Belfon [1976] 1 WLR 741" },
+        { "type": "case", "cite": "R v Brown [1994] 1 AC 212" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is the difference between assault and battery?",
+            "back": "Assault is causing V to apprehend immediate unlawful violence; battery is the unlawful application of force to V (Fagan v Metropolitan Police Commissioner; R v Venna)."
+          },
+          {
+            "front": "Can silent telephone calls amount to assault?",
+            "back": "Yes, if V apprehends immediate violence; R v Ireland held that silence can amount to assault."
+          },
+          {
+            "front": "What does actual bodily harm mean?",
+            "back": "Any injury that is more than transient or trifling; psychiatric injury can count (R v Donovan; R v Chan-Fook)."
+          },
+          {
+            "front": "What mens rea is required for section 20 OAPA 1861?",
+            "back": "Malice: D must foresee the risk of some harm, not necessarily grievous bodily harm (R v Mowatt; R v Savage)."
+          },
+          {
+            "front": "What is the mens rea for section 18 OAPA 1861?",
+            "back": "Specific intent to cause grievous bodily harm, or intent to resist or prevent arrest; recklessness is insufficient (R v Belfon)."
+          },
+          {
+            "front": "When is consent a defence to non-fatal offences?",
+            "back": "Consent may negate battery, and is a defence to ABH or GBH only in recognised categories such as surgery, tattooing, piercing and properly conducted sport (R v Brown; R v Barnes)."
+          }
+        ]
+      }
+    }
+  ]
+}

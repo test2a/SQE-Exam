@@ -40,6 +40,9 @@ export function Home({
             <button className="btn btn-primary btn-large" type="button" onClick={() => navigate('practice')}>
               Start practising
             </button>
+            <button className="btn btn-ghost btn-large" type="button" onClick={() => navigate('study')}>
+              Study tools
+            </button>
             <button className="btn btn-ghost btn-large" type="button" onClick={() => navigate('about')}>
               How verification works
             </button>

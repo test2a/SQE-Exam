@@ -1,0 +1,851 @@
+{
+  "schemaVersion": 1,
+  "flk": "FLK1",
+  "subject": "business-law-and-practice",
+  "lawAsOf": "2026-12-14",
+  "reviewedAt": "2026-12-21",
+  "tools": [
+    {
+      "id": "st-flk1-business-law-and-practice-shares-and-shareholders-guide",
+      "topic": "shares-and-shareholders",
+      "type": "guide",
+      "title": "Shares, transfers, class rights and dividends",
+      "summary": "Core rules on issuing and transferring shares, varying class rights and paying lawful dividends under the Companies Act 2006.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006 ss 549-551, 555, 561-562, 567, 569-571" },
+        { "type": "statute", "cite": "Companies Act 2006 ss 544, 770-771, 776" },
+        { "type": "statute", "cite": "Companies Act 2006 ss 630, 633, 830, 831, 836, 847" },
+        { "type": "regulation", "cite": "Companies (Model Articles) Regulations 2008 (SI 2008/3229), Schedule 1, articles 26 and 30" },
+        { "type": "statute", "cite": "Economic Crime and Corporate Transparency Act 2023 s 51 and Schedule 2; S.I. 2026/57" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Issuing shares and pre-emption",
+            "body": "Directors need authority to allot: section 549 CA 2006 requires authority under section 550 (private company with one class of shares, unless the articles prohibit it) or section 551 (articles or resolution, stating the maximum shares and an expiry date of no more than five years). Authority to allot is separate from pre-emption. Under section 561, equity securities must first be offered to existing ordinary shareholders in proportion to their nominal holdings on the same or more favourable terms. The offer must stay open for at least 14 days under section 562. Private companies may exclude pre-emption in the articles (section 567) or disapply it under sections 569 to 571. File form SH01 within one month (section 555)."
+          },
+          {
+            "heading": "Transferring shares and legal title",
+            "body": "Shares are transferable in the manner provided by the articles (section 544). A transfer usually uses a stock transfer form signed by the transferor. Stamp Duty is 0.5% of consideration, rounded up to the nearest £5, and is not payable where chargeable consideration is £1,000 or less. Legal title passes only when the transferee is entered in the register of members (section 113; Model Article 26(4)). The company may not register a transfer without a proper instrument (section 770) and, since 26 January 2026, must be satisfied it has the information needed for the register (section 771(1A)). If the articles permit refusal, the company must give reasons within two months (section 771). Issue the certificate within two months (section 776)."
+          },
+          {
+            "heading": "Class rights and lawful dividends",
+            "body": "Class rights may be varied only in accordance with the articles or, if the articles are silent, with written consent of holders of at least 75% in nominal value of the class or a special resolution at a separate class meeting (section 630). Abrogation and changes to the variation clause count as variations. Holders of at least 15% who did not consent may apply to court within 21 days (section 633). A dividend is lawful only if paid out of accumulated realised profits less accumulated realised losses (section 830), justified by relevant accounts (section 836); public companies also need sufficient net assets (section 831). A recipient who knew or had reasonable grounds to believe a distribution was unlawful must repay it (section 847)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-shares-and-shareholders-chart",
+      "topic": "shares-and-shareholders",
+      "type": "chart",
+      "title": "Share issue, transfer and dividend rules compared",
+      "summary": "Comparison table of the key statutory rules and thresholds for share allotment, transfers, class rights and dividends.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006 ss 549-551, 561-562, 567, 569-571" },
+        { "type": "statute", "cite": "Companies Act 2006 ss 630, 633, 770-771, 776, 830, 836, 847" },
+        { "type": "regulation", "cite": "Companies (Model Articles) Regulations 2008 (SI 2008/3229), Schedule 1, articles 26 and 30" }
+      ],
+      "content": {
+        "columns": ["Issue or step", "Rule and threshold", "Authority"],
+        "rows": [
+          ["Directors' authority to allot", "Private company with one class may allot unless articles prohibit; otherwise articles or resolution with maximum shares and expiry no more than five years", "CA 2006 ss 549-551"],
+          ["Statutory pre-emption", "Offer equity securities to existing ordinary holders in proportion to nominal holdings on same or better terms; offer open at least 14 days; exclusions and disapplication in ss 565, 567, 569-571", "CA 2006 ss 561-562, 567, 569-571"],
+          ["Transfer formalities", "Proper instrument of transfer required; Stamp Duty 0.5% rounded up to nearest £5, exempt if consideration £1,000 or less; register or refuse with reasons within two months", "CA 2006 ss 770-771; Stamp Act 1891"],
+          ["Class rights variation", "Follow articles; if silent, 75% in nominal value written consent or special resolution at separate class meeting; dissenters holding 15% may apply to court within 21 days", "CA 2006 ss 630, 633"],
+          ["Dividend legality", "Only out of accumulated realised profits less accumulated realised losses, justified by relevant accounts; public company net assets test also applies; unlawful recipient who knew must repay", "CA 2006 ss 830-831, 836, 847"],
+          ["Share certificate deadlines", "Within two months after allotment and within two months after a valid transfer is lodged", "CA 2006 ss 769, 776"]
+        ],
+        "note": "Pre-emption applies to new issues, not transfers; always check the articles and any shareholders' agreement for transfer restrictions."
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-shares-and-shareholders-flowchart",
+      "topic": "shares-and-shareholders",
+      "type": "flowchart",
+      "title": "Share transfer and registration decision path",
+      "summary": "Step-by-step path through executing, stamping and lodging a share transfer, board refusal and updating the register of members.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006 ss 544, 770-771, 776, 113" },
+        { "type": "regulation", "cite": "Companies (Model Articles) Regulations 2008 (SI 2008/3229), Schedule 1, article 26" },
+        { "type": "guidance", "cite": "HMRC guidance: Tax when you buy shares" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Check transfer restrictions",
+            "detail": "Review the articles and any shareholders' agreement for pre-emption, consent, drag or tag rights. Model Article 26 lets the directors refuse to register a transfer, but that power must be exercised in good faith for the company's benefit (Re Smith & Fawcett Ltd [1942] Ch 304).",
+            "branches": ["Restriction breached: transfer may be blocked or the register rectified under section 125"]
+          },
+          {
+            "title": "Execute and stamp the instrument",
+            "detail": "The transferor signs a stock transfer form. Stamp Duty is 0.5% of consideration, rounded up to the nearest £5, and does not apply where consideration is £1,000 or less. Send the form to HMRC within 30 days if duty is due, or certify the exemption."
+          },
+          {
+            "title": "Lodge with the company",
+            "detail": "Deliver the transfer and certificate to the company. The company cannot register without a proper instrument (section 770) and must be satisfied it has the information required for the register of members about the transferee (section 771(1A)).",
+            "branches": ["Transferee refuses or omits required information: company may decline to register"]
+          },
+          {
+            "title": "Board decides whether to register",
+            "detail": "The board must either register the transfer or give the transferee notice of refusal with reasons as soon as practicable and within two months (section 771). The transferee may request further reasons, but not directors' minutes. The transferor remains the member until registration (Model Article 26(4)).",
+            "branches": ["Refusal: return the instrument with notice unless fraud is suspected; transferee may challenge the refusal"]
+          },
+          {
+            "title": "Update the register and issue certificate",
+            "detail": "Enter the transferee in the register of members and issue the new certificate within two months after the transfer is lodged (section 776). Update any PSC information at Companies House and reflect changes in the next confirmation statement."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-shares-and-shareholders-flashcards",
+      "topic": "shares-and-shareholders",
+      "type": "flashcards",
+      "title": "Shares and shareholders active recall",
+      "summary": "Six flashcards on allotment authority, pre-emption, transfer registration, class rights and dividend legality.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006 ss 549-551, 561-562, 630, 633, 770-771, 830, 836, 847" },
+        { "type": "regulation", "cite": "Companies (Model Articles) Regulations 2008 (SI 2008/3229), Schedule 1, articles 26 and 30" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What two separate hurdles must be satisfied before directors can allot new shares?",
+            "back": "Authority to allot (section 549; section 550 for a private company with one class unless the articles prohibit it, otherwise section 551) and compliance with pre-emption (section 561) or a valid exclusion or disapplication (sections 567 and 569 to 571)."
+          },
+          {
+            "front": "When do statutory pre-emption rights apply and what offer must be made?",
+            "back": "On allotment of equity securities for cash; the company must offer each ordinary shareholder a proportion nearly equal to nominal value held, on the same or more favourable terms, with the offer open at least 14 days (sections 561 to 562)."
+          },
+          {
+            "front": "Who is the legal owner of shares before registration of the transfer?",
+            "back": "The transferor remains the member until the transferee is entered in the register of members (Model Article 26(4)); equitable ownership may pass earlier under the contract."
+          },
+          {
+            "front": "What must a company do when a transfer is lodged and it refuses to register?",
+            "back": "Give the transferee notice of refusal with reasons as soon as practicable and within two months (section 771), and provide further reasons on reasonable request; failure is an offence."
+          },
+          {
+            "front": "How can class rights be varied and what can dissenters do?",
+            "back": "Follow the articles; if silent, obtain written consent of holders of at least 75% in nominal value of the class or a special resolution at a separate class meeting (section 630). Dissenters holding at least 15% may apply to court within 21 days (section 633)."
+          },
+          {
+            "front": "When is a dividend lawful and what happens if it is unlawful?",
+            "back": "Only out of accumulated realised profits less accumulated realised losses (section 830), justified by relevant accounts (section 836); public companies also need sufficient net assets (section 831). A recipient who knew or had reasonable grounds to believe it was unlawful must repay (section 847)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-finance-and-charges-guide",
+      "topic": "company-finance-and-charges",
+      "type": "guide",
+      "title": "Share capital, loan capital and registration of charges",
+      "summary": "How companies raise equity and debt, maintain capital, grant security and register fixed and floating charges within 21 days.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006 ss 580, 610, 641-644, 677-682, 738, 763" },
+        { "type": "statute", "cite": "Companies Act 2006 ss 859A-859I, 859M" },
+        { "type": "case", "cite": "Re Spectrum Plus Ltd [2005] UKHL 41" },
+        { "type": "case", "cite": "Agnew v Commissioner of Inland Revenue [2001] UKPC 28" },
+        { "type": "statute", "cite": "Insolvency Act 1986 ss 40, 175, 176A, 245" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Share capital and capital maintenance",
+            "body": "Shares must not be allotted at a discount (section 580). If shares are issued at a premium, the premium goes to the share premium account (section 610) and is treated like share capital except for permitted uses such as issue costs and bonus shares. A private company may reduce capital by special resolution supported by a directors' solvency statement (sections 641 to 643); the reduction takes effect only when the documents are registered (section 644). Any company may instead use the court route (sections 641 and 645). Public companies need at least £50,000 nominal allotted share capital (section 763) and are subject to the financial assistance prohibition in section 678; private companies are outside section 678, with exceptions in sections 681 to 682."
+          },
+          {
+            "heading": "Loan capital and debentures",
+            "body": "A debenture includes debenture stock, bonds and any other securities of a company, whether or not charged (section 738). Loan capital does not dilute shareholders' control, and interest is generally deductible for corporation tax. Lenders often take a fixed charge over specific assets and a floating charge over a class of changing assets such as stock, receivables or cash. A floating charge lets the company deal with the assets in the ordinary course until crystallisation. The label is not decisive: the court asks whether the company genuinely controls the charged assets and their proceeds (Agnew v Commissioner of Inland Revenue [2001] UKPC 28; Re Spectrum Plus Ltd [2005] UKHL 41)."
+          },
+          {
+            "heading": "Registering charges",
+            "body": "A company that creates a charge must deliver a section 859D statement of particulars and a certified copy of the instrument to Companies House within 21 days beginning with the day after creation (section 859A). The company or any person interested in the charge may file. If the deadline is missed, the charge is void against a liquidator, administrator and creditor, and the secured money immediately becomes payable, though the debt itself survives (section 859H). The court may extend time under section 859F where the failure was accidental, inadvertent or excusable, not prejudicial, or relief is just and equitable. Registration is not the priority point: priority generally follows the date of creation."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-finance-and-charges-chart",
+      "topic": "company-finance-and-charges",
+      "type": "chart",
+      "title": "Fixed and floating charges compared",
+      "summary": "Comparison of fixed and floating charges on control, attachment, priority, registration and avoidance risk.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "case", "cite": "Re Spectrum Plus Ltd [2005] UKHL 41" },
+        { "type": "statute", "cite": "Companies Act 2006 ss 859A, 859H" },
+        { "type": "statute", "cite": "Insolvency Act 1986 ss 40, 175, 176A, 245" }
+      ],
+      "content": {
+        "columns": ["Feature", "Fixed charge", "Floating charge"],
+        "rows": [
+          ["Assets charged", "Specific identified present or future assets", "Class of changing assets such as stock, book debts or cash"],
+          ["Company's freedom", "No dealing without the charge holder's consent", "Company may deal in the ordinary course until crystallisation"],
+          ["Attachment", "Attaches immediately to the charged assets", "Hovers until crystallisation, then attaches to assets in the class"],
+          ["Insolvency priority", "Paid from its security ahead of floating charge and preferential creditors, subject to costs", "Behind preferential creditors (section 175) and prescribed part (section 176A); fixed charge paid first"],
+          ["Registration", "Section 859A statement and instrument within 21 days; late charge void against liquidator, administrator or creditor (section 859H)", "Same registration deadline and consequence under sections 859A and 859H"],
+          ["Avoidance risk", "Not caught by section 245 Insolvency Act 1986", "Section 245 avoids charge at relevant time (12 months, or 2 years if connected) except for new value"]
+        ],
+        "note": "Re Spectrum Plus Ltd confirms that substance and control, not the label, decide whether a charge over book debts is fixed or floating."
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-finance-and-charges-flowchart",
+      "topic": "company-finance-and-charges",
+      "type": "flowchart",
+      "title": "Registering a company charge decision path",
+      "summary": "A practical path from identifying a charge and its creation date to filing at Companies House, late extension and priority checks.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006 ss 859A-859I, 859M" },
+        { "type": "regulation", "cite": "Companies (Registration of Charges) Regulations 2013 (SI 2013/2265)" },
+        { "type": "statute", "cite": "Insolvency Act 1986 s 245" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the charge and creation date",
+            "detail": "Classify the security as fixed or floating and find the date of creation. For a deed, creation is generally the date of delivery or delivery into escrow (section 859E). The 21-day period starts the day after creation, not the date of drawdown.",
+            "branches": ["Charge created by a third party or acquired property: section 859B applies with its own 21-day period"]
+          },
+          {
+            "title": "Prepare the filing",
+            "detail": "Complete the section 859D statement of particulars (form MR01) and attach a certified copy of the charge instrument. The company or any person interested in the charge may deliver the documents."
+          },
+          {
+            "title": "Deliver within 21 days",
+            "detail": "File at Companies House before the period expires. The registrar registers the charge and issues a certificate under section 859I, which is conclusive evidence that the documents were delivered in time (section 859I(6)).",
+            "branches": ["Deadline missed: charge void against liquidator, administrator and creditor; secured money immediately payable (section 859H)"]
+          },
+          {
+            "title": "Apply for extension if late",
+            "detail": "The court may extend time under section 859F if the failure was accidental, inadvertent or due to another sufficient cause, was not prejudicial to creditors or shareholders, or relief is just and equitable. A copy of the order must be filed with the statement of particulars.",
+            "branches": ["Errors in filed particulars: apply to court for rectification under section 859M"]
+          },
+          {
+            "title": "Check other registers and priority",
+            "detail": "Register land charges at HM Land Registry as well. Remember that priority generally follows creation date, not registration date. A floating charge may be challenged under section 245 Insolvency Act 1986, and on insolvency floating charge proceeds are subject to preferential creditors and the prescribed part."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-company-finance-and-charges-flashcards",
+      "topic": "company-finance-and-charges",
+      "type": "flashcards",
+      "title": "Company finance and charges active recall",
+      "summary": "Six flashcards on charge registration deadlines, consequences of late filing, fixed and floating charges and capital rules.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Companies Act 2006 ss 859A, 859F, 859H, 859I, 610, 678, 682" },
+        { "type": "case", "cite": "Re Spectrum Plus Ltd [2005] UKHL 41" },
+        { "type": "statute", "cite": "Insolvency Act 1986 s 245" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is the deadline to register a charge created by a company and from when does it run?",
+            "back": "21 days beginning with the day after the date of creation (section 859A(4)); the company or any person interested in the charge may deliver the section 859D statement of particulars and a certified copy of the instrument."
+          },
+          {
+            "front": "What happens if a charge is not registered in time?",
+            "back": "The charge is void against a liquidator, administrator and creditor (section 859H(3)); the debt survives and the secured money immediately becomes payable (section 859H(4)). The court may extend time under section 859F."
+          },
+          {
+            "front": "When will a court extend time for late registration of a charge?",
+            "back": "If the failure was accidental, due to inadvertence or another sufficient cause, was not of a nature to prejudice creditors or shareholders, or on other grounds it is just and equitable to grant relief (section 859F(2))."
+          },
+          {
+            "front": "How does a fixed charge differ from a floating charge?",
+            "back": "A fixed charge attaches to specific assets and restricts dealing; a floating charge covers a changing class of assets and the company may deal in the ordinary course until crystallisation. The label is not decisive; control over the assets and proceeds is key (Re Spectrum Plus Ltd)."
+          },
+          {
+            "front": "What is the effect of section 245 Insolvency Act 1986 on floating charges?",
+            "back": "A floating charge created at a relevant time (12 months before insolvency, or 2 years if connected) is invalid except to the extent of new value given; for an unconnected lender the company must also have been unable to pay its debts or become so as a result (section 245(3) to (4))."
+          },
+          {
+            "front": "Can a private company give financial assistance for the acquisition of its own shares?",
+            "back": "The section 678 prohibition targets public companies, and section 679 targets public subsidiaries of private companies. A private company giving assistance for the acquisition of its own shares is not caught by section 678, but the conditional exceptions in section 682 and general directors' duties still matter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-insolvency-and-restructuring-guide",
+      "topic": "insolvency-and-restructuring",
+      "type": "guide",
+      "title": "Insolvency, rescue procedures and directors' liability",
+      "summary": "Company insolvency tests, administration, CVA, moratorium, restructuring plans, winding up and personal liability of directors.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Insolvency Act 1986 ss 122-124, 127, 129, 89, 98, 123" },
+        { "type": "statute", "cite": "Insolvency Act 1986 Schedule B1 paras 3, 11, 14, 22, 43, 49, 76" },
+        { "type": "statute", "cite": "Insolvency Act 1986 Part A1 ss A1-A55; ss 213-214, 238-240, 245-246ZB" },
+        { "type": "statute", "cite": "Companies Act 2006 Part 26A ss 901A, 901C, 901F, 901G" },
+        { "type": "statute", "cite": "Company Directors Disqualification Act 1986 ss 6, 15A, 216" },
+        { "type": "case", "cite": "BTI 2014 LLC v Sequana SA [2022] UKSC 25" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Insolvency tests and winding up",
+            "body": "A company is unable to pay its debts if it fails the cash-flow test (cannot pay debts as they fall due) or the balance-sheet test (assets less than liabilities, including contingent and prospective liabilities) under section 123 Insolvency Act 1986. An unpaid statutory demand over £750 for three weeks is deemed inability to pay (section 123(1)(a)). Compulsory winding up is by court petition, usually on inability to pay, and commences on presentation of the petition (section 129(2)); dispositions after commencement are void unless validated (section 127). Voluntary winding up requires a special resolution; a members' voluntary winding up requires a directors' statutory declaration of solvency (section 89), while a creditors' voluntary winding up involves a creditors' meeting (section 98)."
+          },
+          {
+            "heading": "Rescue and restructuring procedures",
+            "body": "Administration has three objectives in order: rescue the company as a going concern, achieve a better result for creditors as a whole, or realise property for secured or preferential creditors (Schedule B1 para 3). The administrator can be appointed by the court, by a qualifying floating charge holder (para 14), or by the company or directors (para 22). A statutory moratorium prevents creditor action (para 43); proposals are due within eight weeks (para 49) and the initial appointment lasts one year (para 76). A CVA needs 75% by value of creditors voting and binds all creditors (sections 4A to 5). The Part A1 moratorium gives 20 business days of breathing space supervised by a monitor, and Part 26A restructuring plans allow cross-class cram down under section 901G."
+          },
+          {
+            "heading": "Directors' liability and disqualification",
+            "body": "Wrongful trading under section 214 (liquidation) and section 246ZB (administration) applies where a director knew or ought to have concluded that there was no reasonable prospect of avoiding insolvent liquidation or administration. The test is objective, raised by the director's own knowledge and skill (section 214(4)). The defence is taking every step to minimise the potential loss to creditors (section 214(3)). Fraudulent trading under sections 213 and 246ZA requires intent to defraud or a fraudulent purpose and can reach anyone knowingly party. Liquidators may also challenge transactions at an undervalue (section 238, two years), preferences (section 239, six months or two years if connected) and certain floating charges (section 245). Unfit directors face disqualification for 2 to 15 years under CDDA 1986 section 6, plus compensation orders under section 15A."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-insolvency-and-restructuring-chart",
+      "topic": "insolvency-and-restructuring",
+      "type": "chart",
+      "title": "Insolvency and rescue procedures compared",
+      "summary": "Comparison table of administration, CVA, Part A1 moratorium, Part 26A restructuring plan, CVL and MVL.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Insolvency Act 1986 Part I, Part A1, Schedule B1, ss 84, 89, 98" },
+        { "type": "statute", "cite": "Companies Act 2006 Part 26A ss 901A, 901C, 901F, 901G" }
+      ],
+      "content": {
+        "columns": ["Procedure", "Trigger or approval", "Main effect"],
+        "rows": [
+          ["Administration", "Court, qualifying floating charge holder, or company or directors; administrator must be qualified insolvency practitioner", "Moratorium on creditor action (Sch B1 para 43); administrator manages company; proposals within 8 weeks; initial term 1 year"],
+          ["Company voluntary arrangement", "Directors propose; creditors approve by 75% in value of those voting; members' vote also required", "Company stays under directors' control; binds all creditors; challenge within 28 days (s 6); no automatic moratorium"],
+          ["Part A1 moratorium", "Directors file at court with monitor's statement; eligible company not subject to winding-up petition", "Initial 20 business days, extendable; monitor supervises; no enforcement or insolvency action; payment holiday for most pre-moratorium debts (s A18)"],
+          ["Part 26A restructuring plan", "Company in financial difficulties; court-convened class meetings; 75% in value of each class voting", "Court sanction binds all classes; cross-class cram down under s 901G if no worse off than relevant alternative and one in-the-money class assents"],
+          ["Creditors' voluntary liquidation", "Members pass special resolution; no statutory declaration of solvency; creditors' meeting under s 98", "Liquidator realises assets and distributes; company ceases to trade; liquidation commences at resolution"],
+          ["Members' voluntary liquidation", "Directors make statutory declaration of solvency under s 89; members pass special resolution", "Solvent liquidation; liquidator pays creditors in full with interest; surplus distributed to members"]
+        ],
+        "note": "Compulsory winding up is by court petition, usually for inability to pay debts under s 123; it commences at presentation of the petition (s 129(2))."
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-insolvency-and-restructuring-flowchart",
+      "topic": "insolvency-and-restructuring",
+      "type": "flowchart",
+      "title": "Director's response to financial distress path",
+      "summary": "Decision path from spotting insolvency through choosing a rescue procedure, documenting decisions and managing personal liability.",
+      "difficulty": "advanced",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Insolvency Act 1986 ss 123, 213-214, 238-239, 245-246ZB" },
+        { "type": "case", "cite": "BTI 2014 LLC v Sequana SA [2022] UKSC 25" },
+        { "type": "statute", "cite": "Company Directors Disqualification Act 1986 s 6" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Test solvency",
+            "detail": "Review cash-flow forecasts against debts as they fall due and compare assets with liabilities including contingent and prospective liabilities (section 123 Insolvency Act 1986). Check for unpaid statutory demands, judgments and threatened creditor action.",
+            "branches": ["Solvent and ceasing trade: members' voluntary liquidation may be possible with a section 89 declaration of solvency"]
+          },
+          {
+            "title": "Take advice and map options",
+            "detail": "Consider informal negotiation, CVA, administration, Part A1 moratorium, Part 26A restructuring plan, or liquidation. Check eligibility, cash needs, secured creditor positions and whether a pre-pack to a connected person needs an evaluator report under the 2021 Regulations."
+          },
+          {
+            "title": "Document board decisions",
+            "detail": "Directors' duties shift to consider creditors' interests when the company is insolvent or likely to become insolvent (BTI 2014 LLC v Sequana SA [2022] UKSC 25). Identify the date the wrongful trading clock may have started (section 214(2)) and record every step taken to minimise creditor loss (section 214(3))."
+          },
+          {
+            "title": "Implement rescue or insolvency",
+            "detail": "Appoint the insolvency practitioner or file the required court documents. Stop incurring credit without a realistic prospect of payment. Consider which contracts continue and whether essential supplies are protected under sections 233 to 233B Insolvency Act 1986.",
+            "branches": ["Rescue fails or no reasonable prospect: move promptly to administration or liquidation rather than continuing to trade"]
+          },
+          {
+            "title": "Manage liabilities and reporting",
+            "detail": "Expect scrutiny of transactions at an undervalue (s 238), preferences (s 239) and floating charges (s 245). Cooperate with the office holder. Unfit conduct can lead to disqualification for 2 to 15 years (CDDA 1986 s 6) and compensation orders (s 15A)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-insolvency-and-restructuring-flashcards",
+      "topic": "insolvency-and-restructuring",
+      "type": "flashcards",
+      "title": "Insolvency and restructuring active recall",
+      "summary": "Six flashcards on insolvency tests, administration objectives, wrongful trading, moratorium, cram down and clawback.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Insolvency Act 1986 ss 123, 214, 239, 245, 246ZB, Schedule B1 para 3, Part A1" },
+        { "type": "statute", "cite": "Companies Act 2006 s 901G" },
+        { "type": "statute", "cite": "Company Directors Disqualification Act 1986 s 6" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What are the two tests of inability to pay debts for a company?",
+            "back": "Cash-flow test: unable to pay debts as they fall due (section 123(1)(e)). Balance-sheet test: assets less than liabilities including contingent and prospective liabilities (section 123(2)). An unpaid statutory demand over £750 for three weeks is deemed inability to pay (section 123(1)(a))."
+          },
+          {
+            "front": "What are the objectives of an administrator?",
+            "back": "In order: rescue the company as a going concern; achieve a better result for the company's creditors as a whole than immediate winding up; realise property to distribute to secured or preferential creditors (Schedule B1 para 3(1))."
+          },
+          {
+            "front": "What is the difference between wrongful trading and fraudulent trading?",
+            "back": "Wrongful trading (s 214 in liquidation, s 246ZB in administration) is civil: a director knew or ought to have concluded there was no reasonable prospect of avoiding insolvent liquidation or administration, with a defence of taking every step to minimise loss. Fraudulent trading (s 213, s 246ZA) requires intent to defraud or a fraudulent purpose; it is criminal and civil and reaches anyone knowingly party."
+          },
+          {
+            "front": "What is the Part A1 moratorium?",
+            "back": "A debtor-in-possession breathing space obtained by directors filing at court with a monitor's statement; it initially lasts 20 business days and can be extended. It restricts creditor and insolvency action and gives a payment holiday for most pre-moratorium debts (s A18 exceptions). The monitor must terminate it if rescue is no longer likely."
+          },
+          {
+            "front": "What are the cross-class cram down conditions for a Part 26A restructuring plan?",
+            "back": "Under section 901G the court must be satisfied that no member of the dissenting class would be worse off than in the relevant alternative, and the plan must be approved by 75% in value of at least one class with a genuine economic interest or that would receive a payment in the relevant alternative. The court retains discretion whether to sanction."
+          },
+          {
+            "front": "When can a liquidator challenge a preference or a floating charge?",
+            "back": "A preference under section 239 is challengeable if made within six months (two years if connected) and the company was influenced by a desire to prefer; connected persons are presumed to have that desire. A floating charge under section 245 is invalid at a relevant time (12 months, or two years if connected) except to the extent of new value."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-taxation-income-and-corporation-tax-guide",
+      "topic": "business-taxation-income-and-corporation-tax",
+      "type": "guide",
+      "title": "Income tax, corporation tax, losses and dividends",
+      "summary": "Current 2026/27 rules on taxing unincorporated business profits and companies, relieving losses and taxing dividends.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Income Tax Act 2007 ss 8, 64, 72, 83, 89" },
+        { "type": "statute", "cite": "Income Tax (Trading and Other Income) Act 2005 ss 7A, 24A, 25B, 25C" },
+        { "type": "statute", "cite": "Corporation Tax Act 2010 ss 18B, 18D, 18L, 37, 45, 45A, 455, 458" },
+        { "type": "statute", "cite": "Finance Act 2026 s 4" },
+        { "type": "guidance", "cite": "HMRC guidance: Rates and allowances, Income Tax and Corporation Tax; Making Tax Digital for Income Tax" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Income tax on unincorporated business",
+            "body": "Sole traders and partners are taxed on trading profits. From 2024/25 the cash basis is the default for sole traders and partnerships of individuals (ITTOIA 2005 section 24A), with no turnover limit; accruals may be elected under section 25C, and LLPs and partnerships with corporate partners are excluded. Profits are taxed on a tax-year basis from 2024/25 (sections 7A to 7D), so accounts not ending between 31 March and 5 April are apportioned; 2023/24 transition profits are spread over five years. For 2026/27 the personal allowance is £12,570 (tapered above £100,000) and the basic, higher and additional rates are 20%, 40% and 45%. Class 4 NIC is 6% between £12,570 and £50,270 and 2% above. Making Tax Digital for Income Tax applies from 6 April 2026 where qualifying income exceeded £50,000."
+          },
+          {
+            "heading": "Corporation tax rates and computation",
+            "body": "Companies pay corporation tax on taxable total profits for accounting periods. For the financial year beginning 1 April 2026 the small profits rate is 19% for augmented profits up to £50,000, the main rate is 25% above £250,000, and marginal relief applies between them using the standard fraction 3/200 (section 18B CTA 2010), giving an effective 26.5% marginal rate. The limits are divided by one plus the number of associated companies and reduced for short accounting periods (section 18D). Augmented profits include certain exempt dividends received (section 18L). Close investment-holding companies cannot use the small profits rate or marginal relief. Chargeable gains are included in taxable profits without an annual exempt amount, and indexation is frozen at December 2017. File form CT600 within 12 months and pay tax nine months and one day after the period end."
+          },
+          {
+            "heading": "Losses and dividends",
+            "body": "An unincorporated trader may set a trading loss against total income of the same or previous year (section 64 ITA 2007), or in the first four years against the previous three years (section 72), subject to the commercial trade rule and the £50,000 or 25% cap. Unused losses carry forward against the same trade (section 83); terminal loss relief covers the final 12 months (section 89). Companies carry forward losses against total profits (section 37 CTA 2010), subject to the £5 million deductions allowance and 50% restriction, and may claim group relief (section 45) or carry-forward group relief (sections 45A to 45B). Individuals pay dividend tax at 10.75%, 35.75% or 39.35% after the £500 allowance in 2026/27 (Finance Act 2026 section 4); dividends are not NICable. Close company loans to participators attract section 455 tax at 35.75% from 6 April 2026."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-taxation-income-and-corporation-tax-chart",
+      "topic": "business-taxation-income-and-corporation-tax",
+      "type": "chart",
+      "title": "2026/27 business tax rates and thresholds",
+      "summary": "Table of income tax, dividend, National Insurance, corporation tax and loan to participator figures for 2026/27.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "guidance", "cite": "HMRC guidance: Income Tax rates and allowances 2026 to 2027" },
+        { "type": "guidance", "cite": "HMRC guidance: Corporation Tax rates and allowances; Rates and thresholds for employers 2026 to 2027" },
+        { "type": "statute", "cite": "Corporation Tax Act 2010 ss 18B, 18D, 455" },
+        { "type": "statute", "cite": "Finance Act 2026 s 4" }
+      ],
+      "content": {
+        "columns": ["Tax or charge", "2026/27 rate or threshold", "Key rule"],
+        "rows": [
+          ["Income tax bands", "Personal allowance £12,570; 20% up to £37,700 taxable; 40% to £125,140; 45% above", "Personal allowance reduced by £1 for every £2 of income above £100,000"],
+          ["Dividend tax", "Allowance £500; 10.75% basic, 35.75% higher, 39.35% additional", "Dividends are not subject to National Insurance; rates increased by Finance Act 2026"],
+          ["Class 4 NIC", "6% on profits £12,570 to £50,270; 2% above £50,270", "Class 2 is not payable; profits of £7,105 or more are treated as paid; voluntary £3.65 a week below that"],
+          ["Corporation tax", "19% up to £50,000; marginal relief to £250,000 (fraction 3/200); 25% above", "Limits divided by one plus associated companies; augmented profits include certain exempt dividends"],
+          ["Loans to participators", "35.75% for loans made on or after 6 April 2026", "Close company charge due nine months and one day after accounting period end; relief on repayment (s 458)"],
+          ["VAT registration", "£90,000 registration threshold; £88,000 deregistration threshold", "Based on taxable turnover; zero-rated supplies count, exempt supplies do not"]
+        ],
+        "note": "All figures are for the tax year 2026/27 or financial year beginning 1 April 2026; always check the tax year stated in an exam question."
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-taxation-income-and-corporation-tax-flowchart",
+      "topic": "business-taxation-income-and-corporation-tax",
+      "type": "flowchart",
+      "title": "Business tax computation and profit extraction path",
+      "summary": "Step-by-step path for computing business profits, applying income tax or corporation tax, using losses and extracting profits.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Income Tax (Trading and Other Income) Act 2005 s 24A; Income Tax Act 2007 ss 64, 72, 83, 89" },
+        { "type": "statute", "cite": "Corporation Tax Act 2010 ss 18B, 18D, 37, 45, 455" },
+        { "type": "guidance", "cite": "HMRC guidance: Corporation Tax marginal relief; Making Tax Digital for Income Tax" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Identify the taxpayer and period",
+            "detail": "Sole trader or partnership: income tax on tax-year profits, with cash basis default from 2024/25. Company: corporation tax on accounting-period profits using financial-year rates. Check whether the business is VAT registered and whether Making Tax Digital applies."
+          },
+          {
+            "title": "Compute taxable trading profit",
+            "detail": "Deduct allowable revenue expenses and capital allowances (annual investment allowance £1 million, full expensing for qualifying plant and machinery). Add back disallowable items such as entertaining and depreciation. On the cash basis, count receipts when received and expenses when paid; elect accruals under ITTOIA 2005 s 25C if preferred.",
+            "branches": ["Accounting date not 31 March to 5 April: apportion profits to the tax year under the tax-year basis"]
+          },
+          {
+            "title": "Apply the relevant rates",
+            "detail": "For income tax, deduct the personal allowance, apply 20%, 40% or 45% and add Class 4 NIC (6% and 2%). For a company, apply 19% up to £50,000, marginal relief to £250,000 (fraction 3/200) and 25% above, dividing limits for associated companies and using augmented profits.",
+            "branches": ["Company has associated companies or receives non-group dividends: adjust the lower and upper limits before calculating marginal relief"]
+          },
+          {
+            "title": "Relieve losses",
+            "detail": "Unincorporated: consider section 64 current or previous year, section 72 early trade losses, section 83 carry forward, or section 89 terminal loss relief; watch the £50,000 or 25% cap and claim deadlines. Company: section 37 carry forward against total profits, section 45 group relief, or carry-forward group relief under sections 45A to 45B; apply the £5 million deductions allowance and 50% restriction.",
+            "branches": ["Loss exceeds available relief: carry forward unused loss and track the trade and ownership conditions"]
+          },
+          {
+            "title": "Extract profits and file",
+            "detail": "Salary is deductible for corporation tax but attracts PAYE and NIC; dividends require distributable profits and are taxed at 10.75%, 35.75% or 39.35% after the £500 allowance, with no NIC. Director's loans may trigger section 455 tax at 35.75%. File Self Assessment by 31 January or CT600 within 12 months, and pay tax on time."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-taxation-income-and-corporation-tax-flashcards",
+      "topic": "business-taxation-income-and-corporation-tax",
+      "type": "flashcards",
+      "title": "Income and corporation tax active recall",
+      "summary": "Six flashcards on 2026/27 rates, dividend tax, cash basis, tax-year basis, loss relief and section 455.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "guidance", "cite": "HMRC guidance: Income Tax rates and allowances 2026 to 2027" },
+        { "type": "statute", "cite": "Corporation Tax Act 2010 ss 18B, 18D, 37, 45, 455" },
+        { "type": "statute", "cite": "Income Tax Act 2007 ss 64, 72, 83, 89" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What is the corporation tax rate structure for the financial year beginning 1 April 2026?",
+            "back": "19% small profits rate for augmented profits up to £50,000; 25% main rate above £250,000; marginal relief between them using the standard fraction 3/200 (effective 26.5% marginal rate). Limits are divided by one plus the number of associated companies."
+          },
+          {
+            "front": "What are the dividend tax rates and allowance for 2026/27?",
+            "back": "Dividend allowance £500; rates 10.75% basic, 35.75% higher and 39.35% additional (Finance Act 2026 section 4). Dividends are not subject to National Insurance."
+          },
+          {
+            "front": "How does the cash basis apply from 2024/25?",
+            "back": "It is the default for sole traders and partnerships of individuals (ITTOIA 2005 section 24A) with no turnover limits. Accruals basis applies only if elected under section 25C. LLPs and partnerships with corporate partners are excluded."
+          },
+          {
+            "front": "What is the tax-year basis for unincorporated business profits?",
+            "back": "From 2024/25 profits are taxed by reference to the tax year 6 April to 5 April (ITTOIA 2005 sections 7A to 7D). Accounts not ending between 31 March and 5 April are apportioned; 2023/24 transition profits are spread over five years."
+          },
+          {
+            "front": "What relief can a sole trader claim for a trading loss?",
+            "back": "Against total income of the same or previous year (section 64 ITA 2007); early trade losses in the first four years against the previous three years (section 72); carry forward against the same trade (section 83); terminal loss relief for the final 12 months against the final year and previous three years (section 89)."
+          },
+          {
+            "front": "What is the section 455 charge on loans to participators?",
+            "back": "A close company loan to a participator or associate that remains outstanding nine months after the accounting period end triggers a charge at the dividend upper rate (35.75% for loans made on or after 6 April 2026). The tax is due nine months and one day after the period end and can be reclaimed when the loan is repaid or released (section 458)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-taxation-cgt-vat-and-paye-guide",
+      "topic": "business-taxation-cgt-vat-and-paye",
+      "type": "guide",
+      "title": "Capital gains tax, VAT, PAYE and stamp taxes",
+      "summary": "Current 2026/27 rules on CGT rates and share matching, VAT registration and returns, payroll obligations and stamp taxes.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Taxation of Chargeable Gains Act 1992 ss 1, 3, 58, 104, 106A, 169H-169S" },
+        { "type": "statute", "cite": "Value Added Tax Act 1994 ss 2, 4, 7A, 8, 30, Schedules 8 and 9" },
+        { "type": "statute", "cite": "Finance Act 2003 Part 4; Stamp Act 1891; Finance Act 1986 Part 4" },
+        { "type": "guidance", "cite": "HMRC guidance: Capital Gains Tax rates and allowances; VAT rates; Rates and thresholds for employers 2026 to 2027" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Capital gains tax",
+            "body": "CGT is charged on chargeable gains after the annual exempt amount, which is £3,000 for individuals in 2026/27. Individuals pay 18% on gains within the basic rate band and 24% above it; trustees and personal representatives pay 24%. Gains qualifying for Business Asset Disposal Relief or Investors' Relief are taxed at 18% from 6 April 2026, with a £1 million lifetime limit for BADR. BADR requires two years of ownership and, for shares, a trading company, an officer or employee role, and a personal company holding at least 5% of shares and votes plus 5% of profits and assets or sale proceeds. Share disposals are matched with same-day acquisitions, then acquisitions within 30 days, then the section 104 pool (section 106A TCGA 1992)."
+          },
+          {
+            "heading": "Value added tax",
+            "body": "VAT is charged at 20%, with reduced 5% and zero 0% rates for specified supplies (VATA 1994 sections 2 and 30; Schedules 7A, 8 and 9). Register if taxable turnover exceeds £90,000 in a rolling 12-month period or is expected to exceed £90,000 in the next 30 days; deregistration applies below £88,000. Exempt supplies are outside VAT and do not count toward the threshold; zero-rated supplies are taxable and do count. Place of supply generally follows the recipient for business-to-business services and the supplier for business-to-consumer services (section 7A), with a reverse charge on imported services (section 8). Returns and payment are due one month and seven days after the quarter end. Qualifying domestic electricity supplies in Great Britain have a temporary zero rate from 1 October 2026 to 30 June 2027."
+          },
+          {
+            "heading": "PAYE, National Insurance and stamp taxes",
+            "body": "Employers operate PAYE through Real Time Information, sending a Full Payment Submission on or before payday and an Employer Payment Summary by the 19th if needed. For 2026/27, employees pay Class 1 NIC at 8% between £12,570 and £50,270 and 2% above; employers pay 15% above the £5,000 secondary threshold, with a £10,500 employment allowance. Class 1A NIC on benefits is 15%; P11D is due 6 July and P60s by 31 May. Residential SDLT is charged at 0%, 2%, 5%, 10% and 12% on slices, with a 5% additional dwellings surcharge and 2% non-resident surcharge; first-time buyer relief applies up to £500,000. Returns and payment are due within 14 days. Non-residential SDLT is 0% to £150,000, 2% to £250,000 and 5% above. Stamp Duty on shares is 0.5% rounded up to £5, exempt up to £1,000; SDRT is 0.5%."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-taxation-cgt-vat-and-paye-chart",
+      "topic": "business-taxation-cgt-vat-and-paye",
+      "type": "chart",
+      "title": "CGT, VAT and stamp tax rates 2026/27",
+      "summary": "Comparison table of capital gains tax, VAT, SDLT and stamp duty rates and thresholds for 2026/27.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "guidance", "cite": "HMRC guidance: Capital Gains Tax rates and allowances; VAT rates" },
+        { "type": "guidance", "cite": "HMRC guidance: Stamp Duty Land Tax rates; Tax when you buy shares" },
+        { "type": "statute", "cite": "Taxation of Chargeable Gains Act 1992 ss 1, 106A, 169H-169S" }
+      ],
+      "content": {
+        "columns": ["Tax", "2026/27 rate or threshold", "Key rule"],
+        "rows": [
+          ["Capital gains tax", "Individuals 18% within basic band and 24% above; annual exempt amount £3,000", "BADR and Investors' Relief 18% from 6 April 2026; BADR lifetime limit £1 million"],
+          ["CGT on shares", "Same rates; BADR requires 2 years and 5% share and voting interest", "Match same-day acquisitions, then 30-day acquisitions, then section 104 pool"],
+          ["VAT", "Standard 20%, reduced 5%, zero 0%; registration £90,000; deregistration £88,000", "Exempt supplies excluded from threshold; zero-rated supplies included; quarterly return one month and seven days after quarter end"],
+          ["SDLT residential", "0% to £125,000; 2% to £250,000; 5% to £925,000; 10% to £1.5 million; 12% above", "Plus 5% additional dwellings surcharge and 2% non-resident surcharge; first-time buyer relief up to £500,000; return and payment within 14 days"],
+          ["SDLT non-residential", "0% to £150,000; 2% to £250,000; 5% above", "Mixed property uses non-residential rates; lease rent NPV charged at 1% and 2%"],
+          ["Stamp taxes on shares", "Stamp Duty 0.5% rounded up to £5; SDRT 0.5%", "Paper transfer exempt if consideration £1,000 or less; 1.5% in certain depositary receipt and clearance service transfers"]
+        ],
+        "note": "SDLT applies in England and Northern Ireland; Wales uses Land Transaction Tax and Scotland uses Land and Buildings Transaction Tax."
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-taxation-cgt-vat-and-paye-flowchart",
+      "topic": "business-taxation-cgt-vat-and-paye",
+      "type": "flowchart",
+      "title": "PAYE, VAT and year-end compliance path",
+      "summary": "A practical path for registering, running payroll, submitting RTI and VAT returns and completing year-end filings.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "statute", "cite": "Value Added Tax Act 1994 s 2 and Schedules 1 and 2" },
+        { "type": "regulation", "cite": "Income Tax (Pay As You Earn) Regulations 2003 (SI 2003/2682)" },
+        { "type": "guidance", "cite": "HMRC guidance: Rates and thresholds for employers 2026 to 2027" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Register at the right time",
+            "detail": "Register for VAT if taxable turnover exceeds £90,000 in a rolling 12-month period or is expected to exceed £90,000 in the next 30 days. Register as an employer before the first payday. Register for Self Assessment or Corporation Tax as appropriate."
+          },
+          {
+            "title": "Set up payroll and RTI",
+            "detail": "Collect starter declarations, assign tax codes and use HMRC-recognised software. Send a Full Payment Submission on or before each payday, and an Employer Payment Summary by the 19th of the following month if there is no payment or an adjustment. Assess auto-enrolment duties.",
+            "branches": ["No employees paid in a tax month: send an EPS by the 19th instead of an FPS"]
+          },
+          {
+            "title": "Deduct and pay payroll taxes",
+            "detail": "Deduct PAYE income tax and employee Class 1 NIC (8% from £12,570 to £50,270, then 2%). Pay employer NIC at 15% above the £5,000 secondary threshold, claiming the £10,500 employment allowance if eligible. Pay HMRC by the 22nd of the following month (electronic) or 19th (post); small employers may pay quarterly."
+          },
+          {
+            "title": "Run VAT accounting",
+            "detail": "Keep digital records and submit VAT returns under Making Tax Digital for VAT. Account for output tax, recover input tax on valid evidence, apply the reverse charge on relevant imported services and check partial exemption. Submit the return and pay VAT one month and seven days after the quarter end.",
+            "branches": ["Only exempt supplies: cannot register or recover input tax; zero-rated supplies are taxable and allow recovery"]
+          },
+          {
+            "title": "Complete year-end filings",
+            "detail": "Send final RTI information by 5 April. Provide P60s to employees by 31 May. Submit P11D and P11D(b) by 6 July and pay Class 1A NIC at 15% by 22 July. Report and pay CGT on share disposals by 31 January following the tax year, or within 60 days for UK residential property."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-taxation-cgt-vat-and-paye-flashcards",
+      "topic": "business-taxation-cgt-vat-and-paye",
+      "type": "flashcards",
+      "title": "CGT, VAT, PAYE and stamp taxes active recall",
+      "summary": "Six flashcards on CGT rates, share matching, VAT registration, NIC rates, RTI deadlines and stamp taxes.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "guidance", "cite": "HMRC guidance: Capital Gains Tax rates and allowances; VAT rates; Rates and thresholds for employers 2026 to 2027" },
+        { "type": "statute", "cite": "Taxation of Chargeable Gains Act 1992 s 106A; Value Added Tax Act 1994 s 2; Finance Act 2003 Part 4" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What are the CGT rates and annual exempt amount for 2026/27?",
+            "back": "Individuals pay 18% on gains within the basic rate band and 24% above it; trustees and personal representatives pay 24%. The annual exempt amount is £3,000. BADR and Investors' Relief gains are taxed at 18% for qualifying disposals from 6 April 2026."
+          },
+          {
+            "front": "How are shares identified for capital gains tax?",
+            "back": "Same-day acquisitions first, then acquisitions in the following 30 days, then the section 104 pool (TCGA 1992 section 106A). This prevents bed-and-breakfasting losses by selling and buying back shares around the year end."
+          },
+          {
+            "front": "When must a business register for VAT and what are the thresholds?",
+            "back": "Register if taxable turnover exceeds £90,000 in any rolling 12-month period (within 30 days of the end of the month) or if expected to exceed £90,000 in the next 30 days. The deregistration threshold is £88,000. Exempt supplies are excluded; zero-rated supplies count."
+          },
+          {
+            "front": "What are the 2026/27 Class 1 NIC rates and thresholds?",
+            "back": "Employee NIC is 8% on earnings between £12,570 and £50,270 and 2% above. Employer NIC is 15% above the £5,000 secondary threshold. Class 1A on benefits is 15%, and the employment allowance is £10,500."
+          },
+          {
+            "front": "When must RTI, P60 and P11D submissions be made?",
+            "back": "Full Payment Submission on or before payday; Employer Payment Summary by the 19th of the following month when needed; P60 by 31 May; P11D and P11D(b) by 6 July; Class 1A NIC paid by 22 July (electronic)."
+          },
+          {
+            "front": "What are the main stamp taxes on property and shares?",
+            "back": "Residential SDLT is 0% to £125,000, 2% to £250,000, 5% to £925,000, 10% to £1.5 million and 12% above, with a 5% additional dwellings surcharge and 2% non-resident surcharge; first-time buyer relief up to £500,000; return and payment within 14 days. Stamp Duty on share transfers is 0.5% rounded up to £5, exempt if consideration is £1,000 or less; SDRT is 0.5% on electronic transfers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-ethics-and-aml-guide",
+      "topic": "business-ethics-and-aml",
+      "type": "guide",
+      "title": "SRA ethics, client care and anti-money laundering",
+      "summary": "Current SRA Principles and Code numbering, conflicts and confidentiality, complaints and the MLR 2017 and POCA reporting regime.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Principles (current version in effect from 11 April 2025)" },
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025) paragraphs 1.1-1.5, 3.1-3.4, 6.1-6.5, 7.7, 7.11, 8.1-8.11" },
+        { "type": "regulation", "cite": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (SI 2017/692) regs 18, 19, 27, 28, 33, 35, 37, 40" },
+        { "type": "statute", "cite": "Proceeds of Crime Act 2002 ss 327-330, 333A, 335, 338" },
+        { "type": "guidance", "cite": "LSAG Anti-Money Laundering Guidance for the Legal Sector 2026 (in effect 9 December 2026)" }
+      ],
+      "content": {
+        "sections": [
+          {
+            "heading": "Current SRA Principles and Code numbering",
+            "body": "The SRA Principles in effect from 11 April 2025 require you to act: 1.1 to uphold the rule of law and proper administration of justice; 1.2 to uphold public trust and confidence; 1.3 with independence; 1.4 with honesty; 1.5 with integrity; 1.6 to encourage equality, diversity and inclusion; and 1.7 in the best interests of each client. The current Code of Conduct for Solicitors, RELs, RFLs and RSLs is renumbered: chapter 1 maintaining trust (1.1 to 1.5), chapter 2 dispute resolution (2.1 to 2.7), chapter 3 service and competence (3.1 to 3.6), chapter 4 client money and assets (4.1 to 4.3), chapter 5 business requirements (5.1 to 5.6), chapter 6 conflict, confidentiality and disclosure (6.1 to 6.5), chapter 7 cooperation (7.1 to 7.12), and chapter 8 services to the public (8.1 to 8.11)."
+          },
+          {
+            "heading": "Client care, conflicts and confidentiality",
+            "body": "Paragraph 3.1 requires instructions from the client or an authorised person; paragraph 3.2 requires competent and timely service; paragraph 3.4 requires you to consider the client's attributes, needs and circumstances. Give costs information (8.7) and complaints information at engagement (8.3). If a complaint is not resolved within eight weeks, inform the client in writing of the right to complain to the Legal Ombudsman and ADR (8.4); handle complaints promptly, fairly and free of charge (8.5). The Transparency Rules require published prices for listed services, complaints information and the SRA badge. Keep current and former clients' affairs confidential (6.3), disclose material information to the client subject to exceptions (6.4), and do not act in an own interest conflict (6.1) or a client conflict unless the conditions in 6.2 or 6.5 are met."
+          },
+          {
+            "heading": "Anti-money laundering and financial crime",
+            "body": "The Money Laundering Regulations 2017 require relevant persons to assess risk (reg 18), maintain policies, controls and procedures (reg 19) and apply customer due diligence (CDD) on establishing a business relationship, on an occasional transaction of £12,000 or more, on a transfer of funds over £800, on suspicion of money laundering or terrorist financing, or where previous identification is doubted (reg 27). Identify and verify the customer and beneficial owners, obtain the purpose of the relationship, and monitor ongoing business (reg 28). Enhanced due diligence applies to high-risk cases and FATF call for action countries (reg 33); PEPs require senior management approval and source of wealth and funds checks (reg 35). Keep records for five years (reg 40). Under POCA 2002, principal offences are sections 327 to 329, failure to disclose is section 330, tipping off is section 333A, and authorised disclosures are in section 338; section 335 consent can provide a defence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-ethics-and-aml-chart",
+      "topic": "business-ethics-and-aml",
+      "type": "chart",
+      "title": "SRA Code of Conduct chapter map (from 11 April 2025)",
+      "summary": "Map of the current SRA Code chapters and key paragraph numbers, showing the post-April 2025 numbering.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025)" },
+        { "type": "regulation", "cite": "SRA Code of Conduct for Firms (current version in effect from 11 April 2025)" },
+        { "type": "regulation", "cite": "SRA Transparency Rules (current version in effect from 11 April 2025)" }
+      ],
+      "content": {
+        "columns": ["Chapter", "Subject", "Key paragraphs"],
+        "rows": [
+          ["Chapter 1", "Maintaining trust and acting fairly", "1.1 discrimination; 1.2 abuse of position; 1.3 undertakings; 1.4 misleading; 1.5 colleagues"],
+          ["Chapters 2 and 3", "Dispute resolution and proceedings; service and competence", "2.1 to 2.7 evidence, witnesses and court duties; 3.1 instructions; 3.2 competent and timely service; 3.4 client attributes"],
+          ["Chapters 4 and 5", "Client money and assets; business requirements", "4.1 account for financial benefit; 4.2 safeguard money and assets; 5.1 to 5.3 referrals and introductions; 5.4 to 5.6 other requirements"],
+          ["Chapter 6", "Conflict, confidentiality and disclosure", "6.1 own interest conflict; 6.2 client conflict exceptions; 6.3 confidentiality; 6.4 disclosure to client; 6.5 current or former client conflict"],
+          ["Chapter 7", "Cooperation and accountability", "7.1 follow law and regulation; 7.7 report serious breaches; 7.11 honest and open if things go wrong"],
+          ["Chapter 8", "Providing services to the public", "8.1 identify client; 8.2 to 8.5 complaints; 8.6 to 8.11 client information, costs and publicity"]
+        ],
+        "note": "The current Code took effect on 11 April 2025 and renumbered chapters; the old chapter 2 (client's best interests) is now reflected in Principle 1.7 and the old chapter 5 (disputes) is now chapter 2."
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-ethics-and-aml-flowchart",
+      "topic": "business-ethics-and-aml",
+      "type": "flowchart",
+      "title": "AML client onboarding and SAR decision path",
+      "summary": "Step-by-step path from scope and risk assessment through CDD, enhanced due diligence, monitoring and suspicious activity reporting.",
+      "difficulty": "standard",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (SI 2017/692) regs 18, 19, 27, 28, 33, 35, 37, 40" },
+        { "type": "statute", "cite": "Proceeds of Crime Act 2002 ss 327-330, 333A, 335, 338" },
+        { "type": "guidance", "cite": "LSAG Anti-Money Laundering Guidance for the Legal Sector 2026" }
+      ],
+      "content": {
+        "steps": [
+          {
+            "title": "Confirm scope and assess risk",
+            "detail": "Check whether the work is within the regulated sector and the firm's MLR obligations. Carry out or review the firm-wide risk assessment under regulation 18 and assess the client and matter risk, taking account of customer, geography, services, transactions and delivery channels."
+          },
+          {
+            "title": "Identify CDD triggers",
+            "detail": "CDD is required when establishing a business relationship, on an occasional transaction of £12,000 or more, on a transfer of funds over £800, on suspicion of money laundering or terrorist financing, or where there are doubts about previous identification (regulation 27).",
+            "branches": ["Low risk only: simplified CDD may be possible under regulation 37, but identity must still be identified and verified"]
+          },
+          {
+            "title": "Identify, verify and understand",
+            "detail": "Identify and verify the customer and beneficial owners, and obtain information on the purpose and intended nature of the relationship (regulation 28). Verify before the relationship or transaction, or during establishment only where necessary and low risk (regulation 30).",
+            "branches": ["High risk, PEP or FATF call for action country: apply EDD under regulations 33 and 35, including senior management approval and source of wealth and funds checks", "Cannot complete CDD: do not proceed and consider whether a SAR is needed"]
+          },
+          {
+            "title": "Monitor and keep records",
+            "detail": "Conduct ongoing monitoring, keep CDD and transaction records for five years after the relationship ends or the transaction is complete (regulation 40), and update risk assessments if circumstances change. Use the LSAG 2026 guidance as the sector benchmark."
+          },
+          {
+            "title": "Handle suspicion and report",
+            "detail": "Report internally to the MLRO or nominated officer as soon as practicable under section 330 POCA. The MLRO decides whether to submit a SAR to the NCA. If the firm needs to carry out a prohibited act, seek a defence or appropriate consent under section 335 before proceeding. Do not tip off the client under section 333A.",
+            "branches": ["Suspicion but no report yet: stop or pause the transaction and document the decision", "SAR made and consent refused: do not proceed with the prohibited act"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-flk1-business-law-and-practice-business-ethics-and-aml-flashcards",
+      "topic": "business-ethics-and-aml",
+      "type": "flashcards",
+      "title": "Ethics and AML active recall",
+      "summary": "Six flashcards on SRA Principles, conflicts, confidentiality, client care, CDD triggers and POCA reporting.",
+      "difficulty": "foundation",
+      "lawAsOf": "2026-12-14",
+      "authorities": [
+        { "type": "regulation", "cite": "SRA Principles and SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025)" },
+        { "type": "regulation", "cite": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (SI 2017/692) regs 27, 28, 33, 35, 40" },
+        { "type": "statute", "cite": "Proceeds of Crime Act 2002 ss 327-330, 333A, 335, 338" }
+      ],
+      "content": {
+        "cards": [
+          {
+            "front": "What are the current SRA Principles in effect from 11 April 2025?",
+            "back": "1.1 rule of law and proper administration of justice; 1.2 public trust and confidence; 1.3 independence; 1.4 honesty; 1.5 integrity; 1.6 equality, diversity and inclusion; 1.7 best interests of each client."
+          },
+          {
+            "front": "When is an own interest conflict and a client conflict permissible?",
+            "back": "An own interest conflict is never permissible; you do not act (Code 6.1). A client conflict is permissible only if the clients have a substantially common interest or are competing for the same objective, all clients give informed consent in writing, effective safeguards protect confidential information, and you are satisfied it is reasonable to act for all (6.2)."
+          },
+          {
+            "front": "What are the confidentiality and disclosure duties?",
+            "back": "Keep the affairs of current and former clients confidential unless disclosure is required or permitted by law or the client consents (6.3). Make the client aware of all material information except the limited exceptions (6.4). Do not act against a current or former client where you hold material confidential information unless there is no real risk of disclosure or informed written consent is given (6.5)."
+          },
+          {
+            "front": "What are the client care and complaints requirements?",
+            "back": "Give clients information about costs (8.7) and complaints at engagement (8.3). If a complaint is not resolved within eight weeks, inform the client in writing of the right to complain to the Legal Ombudsman and ADR (8.4). Handle complaints promptly, fairly and free of charge (8.5). The Transparency Rules require published prices for listed services, complaints information and the SRA badge."
+          },
+          {
+            "front": "When is CDD required under MLR 2017 and what are the thresholds?",
+            "back": "On establishing a business relationship; an occasional transaction of £12,000 or more; a transfer of funds over £800; suspicion of money laundering or terrorist financing; or doubts about previous identification (reg 27). Identify and verify the customer and beneficial owners and obtain the purpose and nature of the relationship (reg 28). EDD is required for high-risk cases and PEPs, including senior management approval and source of wealth and funds checks (regs 33 and 35)."
+          },
+          {
+            "front": "What are the POCA reporting and tipping off rules?",
+            "back": "Principal money laundering offences are sections 327 to 329. Failure to disclose under section 330 applies in the regulated sector where a person knows or suspects, or has reasonable grounds to know or suspect, money laundering and fails to report to a nominated officer or the NCA as soon as practicable. Tipping off is an offence under section 333A. Authorised disclosure under section 338 and appropriate consent under section 335 can provide a defence. Keep records for five years under MLR regulation 40."
+          }
+        ]
+      }
+    }
+  ]
+}
