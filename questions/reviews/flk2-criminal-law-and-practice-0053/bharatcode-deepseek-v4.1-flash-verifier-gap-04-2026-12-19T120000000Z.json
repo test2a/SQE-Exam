@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0053",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently answered E before reading the marked answer. Verified s 50 Children and Young Persons Act 1933 on legislation.gov.uk: it is conclusively presumed that no child under the age of ten can be guilty of any offence. Verified s 34 Crime and Disorder Act 1998: the rebuttable presumption that a child aged 10 or over is incapable of committing an offence (doli incapax) is abolished. A 10-year-old is therefore within the criminal law and can be charged and prosecuted in the youth court; there is no Crown Court-only rule and no care order as a criminal alternative to conviction. A wrongly states the age as 12; B revives abolished doli incapax; C wrongly confines the case to the Crown Court; D wrongly asserts he cannot be prosecuted and confuses criminal prosecution with family care proceedings. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/23-24/12/section/50",
+    "https://www.legislation.gov.uk/ukpga/1998/37/section/34"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

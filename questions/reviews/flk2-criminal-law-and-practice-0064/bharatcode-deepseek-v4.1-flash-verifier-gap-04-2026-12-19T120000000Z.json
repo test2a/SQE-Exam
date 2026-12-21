@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0064",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently answered D before reading the marked answer. Fetched Sentencing Act 2020 s 73 and the Sentencing Council definitive guideline (first hearing on or after 1 June 2017). Section 73(2) requires the court to take into account the stage at which the offender indicated an intention to plead guilty and the circumstances. Guideline D1: a plea indicated at the first stage, normally the first hearing at which a plea or indication is sought and recorded, attracts one-third; D2: after the first stage the maximum is one-quarter, sliding to a maximum of one-tenth on the first day of trial. Recomputed reductions: 1/3 = 33.3% at first stage; 1/2 = 50% exceeds the one-third maximum, so A is wrong; 1/10 = 10% is the first-day-of-trial ceiling, not a first-hearing plea, so E is wrong. The PTPH is the first Crown Court hearing for an indictable-only robbery and the plea was indicated at the earliest opportunity, so one-third is correct. Robbery carries no bar to credit, so B is wrong; s 73 and the guideline structure the discretion, so C is wrong. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2020/17/section/73",
+    "https://sentencingcouncil.org.uk/guidelines/reduction-in-sentence-for-a-guilty-plea-first-hearing-on-or-after-1-june-2017/"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

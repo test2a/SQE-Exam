@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0099",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Identified s 36 Criminal Justice Act 1988 and checked the plain text on legislation.gov.uk: the Attorney General may, with leave of the Court of Appeal, refer an unduly lenient Crown Court sentence, and the Court may quash the sentence and substitute such sentence as it thinks appropriate and as the Crown Court had power to pass. Verified the 28-day period in Schedule 3 para 1 CJA 1988 (notice of application for leave within 28 days from the day the sentence was passed, subject to limited extensions). A wrong (victim has no power to refer), B wrong (Crown Court cannot reopen at any time to increase sentence), D wrong (prosecution can act through the Attorney General), E wrong (Sentencing Council issues guidelines, does not increase sentences). Reasoning sound; law current at 2026-12-14; FLK2 appeals in scope. C is the single best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1988/33/section/36",
+    "https://www.legislation.gov.uk/ukpga/1988/33/schedule/3"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

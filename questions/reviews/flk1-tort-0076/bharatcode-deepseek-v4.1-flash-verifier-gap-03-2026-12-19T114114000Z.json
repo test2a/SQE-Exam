@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0076",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose C before reading the key: trespass to land is an unjustified direct interference with land in the possession of another and is actionable per se without proof of damage; Entick v Carrington (1765) 19 St Tr 1029 and Hickman v Maisey [1900] 1 QB 752 support the requirement of direct interference with possession (Hickman concerned unauthorised use of a highway verge for watching races). A fails because damage is not required; B fails because bodily security describes trespass to the person, not land; D fails because trespass is not a negligence tort and does not require proof of negligence; E fails because there is no 30-day minimum duration requirement. Reasoning correctly covers direct interference, possession, actionability per se and defences, and distinguishes indirect interference (nuisance). English law current at 2026-12-14; topic in FLK1 Tort. Only C is correct.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWHC/KB/1900/J47.html"
+  ],
+  "checkedAt": "2026-12-19T11:41:14.000Z"
+}

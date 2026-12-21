@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0114",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Homicide Act 1957 s 4 on legislation.gov.uk: s 4(1) makes it manslaughter and not murder for a person acting in pursuance of a suicide pact to kill the other or be party to the other being killed; s 4(2) places the burden on the defence to prove the person was acting in pursuance of the pact (a legal burden discharged on the balance of probabilities, consistent with the Homicide Act standard discussed in R v Dunbar [1958] 1 QB 1); s 4(3) defines a suicide pact as a common agreement with the object of the death of all and requires that the act be done while the person has the settled intention of dying in pursuance of the pact. Distractors: A wrong (murder is not automatic), B wrong (manslaughter is not automatic; the pact and settled intention must be proved), D wrong (consent alone is not a defence to murder), E wrong (no written note is required). Reasoning sound; law current at 2026-12-14; FLK2 voluntary manslaughter in scope. C is the single best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/11/section/4"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

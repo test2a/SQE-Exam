@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0054",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently answered D before reading the marked answer. Fetched CPIA 1996 s 3 from legislation.gov.uk (up to date to December 2026): s 3(1)(a) requires the prosecutor to disclose prosecution material not previously disclosed which might reasonably be considered capable of undermining the prosecution case or assisting the defence, or give a s 3(1)(b) written statement if none exists. The wording was substituted by CJA 2003 s 32. The duty is automatic and is not conditional on a defence statement (s 7A further disclosure arises later) or on a defence request, and is subject to PII under s 3(6). On an identity issue, body-worn video of a light versus dark jacket and the barman's statement plainly meet the statutory test. A denies the automatic duty; B overstates it to all unused material; C wrongly postpones it to a defence statement; E substitutes the prosecutor's view of credibility for the statutory test. Law current.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1996/25/section/3"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0073",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose C before reading the key: it reproduces the classic Blackburn J formulation affirmed in Rylands v Fletcher (1868) LR 3 HL 330 — bringing onto land for one's own purposes anything likely to do mischief if it escapes, keeping it at one's peril, with liability for damage caused by escape, subject to defences, and requiring a non-natural use. A fails because liability is strict, not dependent on negligence; B fails because the rule concerns escape from the defendant's land, not direct entry onto the claimant's land; D fails because the rule is not limited to wild animals; E fails because liability is not automatic in every circumstance and defences (act of God, act of a stranger, consent, statutory authority, default of claimant) apply. Reasoning correctly states the elements and defences and the case citation is accurate. English law current at 2026-12-14; topic in FLK1 Tort. Only C is correct.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1868/1.html"
+  ],
+  "checkedAt": "2026-12-19T11:41:14.000Z"
+}

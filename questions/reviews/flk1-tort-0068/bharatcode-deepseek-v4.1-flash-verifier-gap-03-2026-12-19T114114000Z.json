@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0068",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose B before checking the key: on the stated facts the patient would have died even with proper examination and treatment, so the 'but for' test of factual causation is not satisfied. This tracks Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428, where a negligently unexamined arsenic-poisoning patient would have died regardless and the claim failed for want of causation. A fails because breach alone is insufficient without causation; C fails because risk increase is not the applicable test on these facts (and material contribution applies to cumulative causes, not this case); D fails because liability is not imposed for consequences that would occur anyway; E fails because a doctor owes a duty of care to a patient. Reasoning accurately states duty, breach, causation and damage and correctly applies the case. English law current at 2026-12-14; topic is in FLK1 Tort. Only B is correct.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWCA/Civ/1968/1.html"
+  ],
+  "checkedAt": "2026-12-19T11:41:14.000Z"
+}

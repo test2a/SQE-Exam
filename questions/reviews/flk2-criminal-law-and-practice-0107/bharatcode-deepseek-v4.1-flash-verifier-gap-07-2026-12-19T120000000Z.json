@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0107",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read stem before options; unlawful act manslaughter requires an intentional positive criminal act, not an omission. Checked R v Lowe [1973] QB 702: the father's manslaughter conviction was quashed where the child died after his failure to call a doctor, because an omission cannot constitute the unlawful act. Gross negligence manslaughter may still be available where a duty of care, breach, causation and a serious risk of death amounting to gross negligence are proved, and a carer can owe such a duty. Distractors: A wrong (omission is not an unlawful act), C wrong (carer may be liable for gross negligence manslaughter by omission), D wrong (a duty does not convert an omission into an unlawful act; the duty here is not statutory), E wrong (liability is not limited to doctors). Reasoning sound; law current at 2026-12-14; FLK2 involuntary manslaughter in scope. B is the single best answer.",
+  "citations": [
+    "R v Lowe [1973] QB 702"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

@@ -1,7 +1,7 @@
 {
-  "bankVersion": "cbb8e3e3d834",
-  "generatedAt": "2026-12-17T11:17:08.443Z",
-  "lastVerifiedAt": "2026-12-17T11:17:08.444Z",
+  "bankVersion": "c7c3e1e4d5c3",
+  "generatedAt": "2026-12-21T05:25:12.132Z",
+  "lastVerifiedAt": "2026-12-21T05:25:12.128Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -12114,6 +12114,582 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-tort-0065",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "trespass"
+      ],
+      "stem": "A neighbour repeatedly walks across a landowner's garden without permission. The landowner suffers no damage. Can the landowner bring a claim in trespass to land?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, because the landowner has suffered no damage."
+        },
+        {
+          "key": "B",
+          "text": "Yes, because trespass to land is actionable per se and does not require proof of damage."
+        },
+        {
+          "key": "C",
+          "text": "No, because the neighbour did not intend to cause harm."
+        },
+        {
+          "key": "D",
+          "text": "Yes, but only if the landowner has previously obtained an injunction."
+        },
+        {
+          "key": "E",
+          "text": "No, because walking is not a trespass."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Trespass to land consists of an unjustified interference with land in the possession of another, such as entering without permission. It is actionable per se, meaning that the claimant need not prove any actual damage: the interference itself gives rise to a cause of action. Here the neighbour walked across the garden without permission, and the absence of damage does not prevent the landowner from claiming. Option A is wrong because trespass does not require proof of damage; option C is wrong because intention to cause harm is not required, only intentional entry; option D is wrong because an injunction is a remedy, not a precondition to a claim; and option E is wrong because unauthorised walking over land is a form of entry and can be a trespass.",
+      "whyWrong": {
+        "A": "Trespass to land is actionable per se, so proof of damage is not required.",
+        "C": "Intention to cause harm is not required; intentional entry is sufficient.",
+        "D": "An injunction is a remedy, not a precondition to bringing a claim in trespass.",
+        "E": "Unauthorised walking over land is an entry and can amount to trespass."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Entick v Carrington (1765) 19 St Tr 1030"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — trespass to land: actionable per se",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T05:10:30.940Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T11:41:14.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0068",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "negligence-breach-and-causation"
+      ],
+      "stem": "A patient attends hospital complaining of severe vomiting after drinking contaminated water. A doctor negligently fails to examine him, and the patient later dies. It is established that the patient would have died even with proper examination and treatment. What is the effect on the claim in negligence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The doctor is liable because the failure to examine was a breach of duty."
+        },
+        {
+          "key": "B",
+          "text": "The claim fails on causation because the 'but for' test is not satisfied: the patient would have died anyway."
+        },
+        {
+          "key": "C",
+          "text": "The claim succeeds because the doctor's negligence increased the risk of harm."
+        },
+        {
+          "key": "D",
+          "text": "The claim succeeds because the doctor is liable for all consequences of a breach of duty."
+        },
+        {
+          "key": "E",
+          "text": "The claim fails because a doctor owes no duty of care to a patient."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "To establish liability in negligence the claimant must prove a duty of care, breach of that duty, causation and damage. Causation is generally determined by the 'but for' test: the claimant must show that, but for the defendant's breach, the harm would not have occurred. In Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428 a doctor negligently failed to examine a patient who had been poisoned with arsenic, and the patient later died. The court held that even if the doctor had examined and treated the patient, he would have died anyway, so the negligence was not the cause of the death and the claim failed. Here the patient would have died regardless, so the claim fails on causation. Option A is wrong because breach of duty alone is not sufficient; option C is wrong because increasing the risk does not establish causation on these facts; option D is wrong because a defendant is not liable for consequences that would have occurred anyway; and option E is wrong because a doctor does owe a duty of care to a patient.",
+      "whyWrong": {
+        "A": "Breach of duty alone is not sufficient; the claimant must also establish causation and damage.",
+        "C": "The claim fails because the 'but for' test is not satisfied; the patient would have died anyway.",
+        "D": "A defendant is not liable for consequences that would have occurred irrespective of the breach.",
+        "E": "A doctor does owe a duty of care to a patient."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Barnett v Chelsea and Kensington Hospital Management Committee [1969] 1 QB 428"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — negligence: breach and causation ('but for' test)",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:30.987Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T11:41:14.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0073",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "rylands-v-fletcher"
+      ],
+      "stem": "Which statement correctly states the rule in Rylands v Fletcher?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A person is liable for any escape of a dangerous thing from his land only if he was negligent."
+        },
+        {
+          "key": "B",
+          "text": "A person is liable only for escapes caused by his own direct act on the claimant's land."
+        },
+        {
+          "key": "C",
+          "text": "A person who for his own purposes brings onto his land and collects and keeps there anything likely to do mischief if it escapes must keep it at his peril and is liable for damage caused by its escape, subject to defences."
+        },
+        {
+          "key": "D",
+          "text": "A person is liable only where the thing that escapes is a wild animal."
+        },
+        {
+          "key": "E",
+          "text": "A person is strictly liable for all escapes of water from his land in every circumstance."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "In Rylands v Fletcher (1868) LR 3 HL 330 the House of Lords held that a person who for his own purposes brings onto his land and collects and keeps there anything likely to do mischief if it escapes must keep it at his peril, and is prima facie answerable for all the damage which is the natural consequence of its escape. Liability is strict, so negligence need not be proved, but the claimant must show a non-natural use of land, the escape of the dangerous thing, and damage caused by the escape. Defences include act of God, act of a stranger, consent of the claimant, statutory authority and default of the claimant. Here the rule imposes strict liability for escape of dangerous things brought onto land for the defendant's purposes. Option A is wrong because liability is strict, not dependent on negligence; option B is wrong because the rule concerns escape from the defendant's land, not direct entry onto the claimant's land; option D is wrong because the rule is not limited to wild animals; and option E is wrong because liability is not automatic in every circumstance and defences may apply.",
+      "whyWrong": {
+        "A": "Liability under Rylands v Fletcher is strict and does not depend on proof of negligence.",
+        "B": "The rule concerns the escape of a dangerous thing from the defendant's land, not direct entry onto the claimant's land.",
+        "D": "The rule is not limited to wild animals; it applies to anything likely to do mischief if it escapes.",
+        "E": "Liability is not automatic in every circumstance; defences such as act of God or act of a stranger may apply."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Rylands v Fletcher (1868) LR 3 HL 330"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — Rylands v Fletcher: strict liability for escape of dangerous things",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.013Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T11:41:14.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0075",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "tort-remedies"
+      ],
+      "stem": "Which principle governs the assessment of damages for negligence in tort?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claimant should be put in the position he would have been in but for the tort, so far as money can do, and he is under a duty to mitigate his loss."
+        },
+        {
+          "key": "B",
+          "text": "The claimant should be put in the position he would have been in if the contract had been performed."
+        },
+        {
+          "key": "C",
+          "text": "Damages are always punitive and designed to punish the defendant."
+        },
+        {
+          "key": "D",
+          "text": "Damages are limited to the claimant's out-of-pocket expenses."
+        },
+        {
+          "key": "E",
+          "text": "Damages are awarded only where the defendant acted intentionally."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The fundamental principle of compensation in tort is that the claimant should be restored, so far as money can do, to the position he would have been in if the tort had not been committed. Damages are therefore compensatory rather than punitive, and they may include special damages for financial losses incurred before trial and general damages for future losses, pain and suffering and loss of amenity. The claimant is under a duty to take reasonable steps to mitigate his loss, and damages may be reduced if he fails to do so. In contract the aim is different: to put the claimant in the position he would have been in if the contract had been performed. Here the tortious measure seeks to restore the claimant to his pre-tort position and mitigation applies. Option B is wrong because that is the contractual measure; option C is wrong because damages in tort are generally compensatory, not punitive; option D is wrong because damages cover more than out-of-pocket expenses; and option E is wrong because intention is not required for negligence.",
+      "whyWrong": {
+        "B": "Putting the claimant in the position as if the contract had been performed is the contractual measure, not the tortious measure.",
+        "C": "Damages in tort are generally compensatory, not punitive.",
+        "D": "Damages may cover future losses, pain and suffering and loss of amenity, not only out-of-pocket expenses.",
+        "E": "Damages in negligence do not require the defendant to have acted intentionally."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Livingstone v Rawyards Coal Co (1880) 5 App Cas 25; British Westinghouse Electric Co Ltd v Underground Electric Railways Co of London Ltd [1912] AC 673"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — remedies: compensatory damages and mitigation",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.036Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T11:41:14.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0076",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "trespass"
+      ],
+      "stem": "Which statement best describes the tort of trespass to land?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It requires proof of actual financial loss before a claim can be brought."
+        },
+        {
+          "key": "B",
+          "text": "It applies only to interference with a person's bodily security."
+        },
+        {
+          "key": "C",
+          "text": "It is an unjustified direct interference with land in the possession of another, and it is actionable per se without proof of damage."
+        },
+        {
+          "key": "D",
+          "text": "It requires proof that the defendant was negligent."
+        },
+        {
+          "key": "E",
+          "text": "It applies only where the defendant remains on the land for more than 30 days."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Trespass to land is an unjustified direct interference with land in the possession of another, such as entering onto the land without permission, remaining on the land after permission has been withdrawn, or placing objects on the land. It is actionable per se, which means the claimant does not need to prove actual damage in order to establish liability, although damage is relevant to the quantum of damages. The claimant must have possession of the land at the time of the trespass, and the defendant's interference must be direct rather than indirect. Defences include licence, lawful authority and necessity. Here trespass to land is a direct interference actionable without proof of damage. Option A is wrong because proof of damage is not required; option B is wrong because that describes trespass to the person; option D is wrong because trespass is not a tort of negligence; and option E is wrong because no minimum duration of 30 days is required.",
+      "whyWrong": {
+        "A": "Trespass to land is actionable per se, so proof of actual damage is not required.",
+        "B": "Trespass to the person concerns bodily security; trespass to land concerns land in possession of another.",
+        "D": "Trespass is a separate tort from negligence and does not require proof of negligence.",
+        "E": "There is no requirement that the defendant remain on the land for more than 30 days."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Entick v Carrington (1765) 19 St Tr 1029; Hickman v Maisey [1900] 1 QB 752"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — trespass: trespass to land",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.066Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T11:41:14.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0079",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "negligence-breach-and-causation"
+      ],
+      "stem": "A foundry worker develops a lung disease after inhaling dust at work. Some dust came from a non-negligent source and some from the employer's breach of duty. The medical evidence shows that the disease was caused cumulatively by the dust, but it cannot be shown which source caused it. What test applies to establish causation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The 'but for' test, and the claim fails unless the defendant's dust was the sole cause."
+        },
+        {
+          "key": "B",
+          "text": "The criminal standard of proof beyond reasonable doubt."
+        },
+        {
+          "key": "C",
+          "text": "The claimant must prove that the defendant's dust was the only possible cause of the disease."
+        },
+        {
+          "key": "D",
+          "text": "The material contribution test, because where the disease is caused cumulatively, it is enough that the defendant's breach materially contributed to the harm."
+        },
+        {
+          "key": "E",
+          "text": "Res ipsa loquitur automatically applies, so the employer must disprove negligence."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "In Bonnington Castings Ltd v Wardlaw [1956] AC 613 the House of Lords considered causation where a worker developed pneumoconiosis after inhaling dust from two sources, only one of which involved the employer's breach of duty. The medical evidence could not establish that the negligent dust alone caused the disease, but it showed that the dust from both sources contributed cumulatively. The House of Lords held that the claimant did not have to prove that the defendant's dust was the sole cause. It was enough to show that the defendant's breach materially contributed to the disease. The 'but for' test is used in many cases, but it is not the only approach where the harm is cumulative and the defendant's contribution cannot be isolated. The material contribution test is particularly important in industrial disease cases. Here the claimant can succeed by showing that the employer's breach materially contributed to the lung disease. Option A is wrong because the 'but for' test is not applied rigidly to cumulative causes; option B is wrong because the civil standard is the balance of probabilities; option C is wrong because sole causation is not required; and option E is wrong because res ipsa loquitur is not automatic and does not apply in this way.",
+      "whyWrong": {
+        "A": "The 'but for' test is not applied rigidly where the harm is caused cumulatively; material contribution may suffice.",
+        "B": "Causation in a civil claim is proved on the balance of probabilities, not beyond reasonable doubt.",
+        "C": "The claimant need not prove that the defendant's dust was the only possible cause; material contribution is enough.",
+        "E": "Res ipsa loquitur is not automatic and is not the applicable test for cumulative causation here."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Bonnington Castings Ltd v Wardlaw [1956] AC 613"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — negligence: breach and causation, material contribution",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.106Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T11:41:14.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0084",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "rylands-v-fletcher"
+      ],
+      "stem": "A water tank supplying an ordinary private house bursts, and water escapes into the neighbour's house, causing damage. The householder was not negligent. Is the householder liable under the rule in Rylands v Fletcher?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, because water is likely to do mischief if it escapes."
+        },
+        {
+          "key": "B",
+          "text": "Yes, because the householder brought water onto the land for his own purposes."
+        },
+        {
+          "key": "C",
+          "text": "No, because the rule in Rylands v Fletcher applies only to industrial factories."
+        },
+        {
+          "key": "D",
+          "text": "No, because a domestic water supply in a private house is an ordinary use of land and is not a non-natural use for the purposes of the rule."
+        },
+        {
+          "key": "E",
+          "text": "No, because the water escaped without the householder's negligence."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "The rule in Rylands v Fletcher (1868) LR 3 HL 330 imposes strict liability where a person, for his own purposes, brings onto his land and collects and keeps there something likely to do mischief if it escapes, if the thing escapes and causes damage. The rule is subject to important limits. The use of land must be a 'non-natural use', meaning an unusual or extraordinary use that increases the risk to neighbours. In Rickards v Lothian [1913] AC 263 the Privy Council held that an ordinary domestic water supply in a house is not a non-natural use of land, so the householder was not liable under the rule when water escaped. Negligence is not required for the rule to apply, but the absence of negligence does not assist the defendant if the other elements are satisfied. Here the domestic water tank is an ordinary household use, so the rule does not apply. Option A is wrong because water alone does not make the use non-natural; option B is wrong because bringing water onto land for one's own purposes is not sufficient without a non-natural use; option C is wrong because the rule is not limited to factories; and option E is wrong because negligence is not an element of the rule.",
+      "whyWrong": {
+        "A": "The fact that water may do mischief if it escapes is not enough; the use must also be non-natural.",
+        "B": "Bringing water onto land for one's own purposes is not sufficient unless the use is non-natural.",
+        "C": "The rule is not confined to industrial factories; it can apply to other non-natural uses of land.",
+        "E": "Negligence is not required for liability under the rule, so its absence is not the reason the claim fails."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Rylands v Fletcher (1868) LR 3 HL 330; Rickards v Lothian [1913] AC 263"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — Rylands v Fletcher: non-natural use and domestic water supply",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.141Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T11:41:14.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0086",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "tort-remedies"
+      ],
+      "stem": "A claimant's car is damaged in a collision caused by the defendant's negligence. The car can be reasonably repaired for £2,000. Without obtaining any other quote, the claimant spends £5,000 on repairs at a specialist garage. What is the effect on damages?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The claimant can recover the full £5,000 because she chose the repairs."
+        },
+        {
+          "key": "B",
+          "text": "The claimant can recover only the reasonable cost of repair; the extra £3,000 is not recoverable because she failed to mitigate her loss."
+        },
+        {
+          "key": "C",
+          "text": "The claimant can recover nothing because she used a specialist garage."
+        },
+        {
+          "key": "D",
+          "text": "The defendant must pay the full £5,000 because the collision caused the need for repairs."
+        },
+        {
+          "key": "E",
+          "text": "The claim is limited to £1,000 by statute."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "A claimant in tort has a duty to take reasonable steps to mitigate the loss caused by the defendant's wrongdoing. The claimant cannot recover for loss that could reasonably have been avoided. In Darbishire v Warran [1963] 1 WLR 1067 the Court of Appeal held that a claimant who had his damaged car repaired at a cost greater than the reasonable alternative failed to mitigate his loss, and damages were limited to the reasonable cost. The defendant is liable only for the loss that is reasonably incurred. Here the reasonable cost of repair was £2,000, but the claimant spent £5,000 without seeking other quotes. The extra £3,000 was reasonably avoidable and is not recoverable. The claimant may still recover the £2,000 reasonable cost. Option A is wrong because the claimant's choice does not entitle her to recover an unreasonable sum; option C is wrong because using a specialist garage does not forfeit the whole claim; option D is wrong because the defendant is not liable for avoidable expenditure; and option E is wrong because no such statutory cap applies.",
+      "whyWrong": {
+        "A": "The claimant's choice of repairer does not make an unreasonable cost recoverable.",
+        "C": "Using a specialist garage does not eliminate the claim; the claimant can still recover the reasonable cost of repair.",
+        "D": "The defendant is liable only for loss that is reasonable and not avoidable; the full £5,000 is not recoverable.",
+        "E": "There is no statutory cap of £1,000 on damages for damage to a car."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Darbishire v Warran [1963] 1 WLR 1067"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — remedies: mitigation of loss",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.177Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T11:41:14.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-tort-0087",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "tort",
+      "topics": [
+        "trespass"
+      ],
+      "stem": "A store detective reasonably suspects a customer of theft, detains her in a back room for 30 minutes and tells her she cannot leave until the police arrive. No force is used and the customer does not attempt to leave. The police later find no evidence of theft. Is the customer falsely imprisoned?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, because no physical force was used."
+        },
+        {
+          "key": "B",
+          "text": "No, because she did not attempt to leave."
+        },
+        {
+          "key": "C",
+          "text": "No, because the store detective suspected her of theft."
+        },
+        {
+          "key": "D",
+          "text": "Yes, if the detention was a complete deprivation of liberty without lawful justification; physical force and an attempt to escape are not required."
+        },
+        {
+          "key": "E",
+          "text": "Yes, because any detention by a private person is automatically false imprisonment."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "False imprisonment is the complete deprivation of liberty of a person without lawful justification. It is actionable per se, so the claimant need not prove damage. In Bird v Jones (1845) 7 QB 742 the court distinguished a partial obstruction from a complete deprivation of liberty. In Walker v Commissioner of Police of the Metropolis [2014] EWCA Civ 1141 the Court of Appeal held that even a brief detention in a doorway could amount to false imprisonment where the claimant was not free to leave. Physical force is not required; it is enough that the claimant is confined or constrained and reasonably believes she cannot leave. An attempt to escape is not necessary, and suspicion of theft does not provide lawful justification unless the detention is authorised by law, for example a lawful arrest or statutory power. Here, if the customer was told she could not leave and was confined in the back room, she was falsely imprisoned unless the detective had lawful authority. Option A is wrong because force is not required; option B is wrong because an attempt to escape is not required; option C is wrong because suspicion alone is not lawful justification; and option E is wrong because a private person may have lawful authority to detain under section 24A of PACE 1984.",
+      "whyWrong": {
+        "A": "Physical force is not required for false imprisonment; confinement or a constraint on freedom of movement is enough.",
+        "B": "The claimant does not have to attempt to escape; it is enough that she was not free to leave.",
+        "C": "A suspicion of theft does not by itself provide lawful justification for detention.",
+        "E": "A private person may have lawful authority to detain, for example under section 24A of PACE 1984, so not every private detention is false imprisonment."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Bird v Jones (1845) 7 QB 742; Walker v Commissioner of Police of the Metropolis [2014] EWCA Civ 1141"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Tort — trespass: false imprisonment",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.212Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T11:41:14.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-criminal-law-and-practice-0001",
       "revision": 2,
       "flk": "FLK2",
@@ -12808,6 +13384,1078 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-15T04:49:36.902Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0051",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "actus-reus-and-mens-rea"
+      ],
+      "stem": "A man throws a stone at a glass bus shelter to impress his friends. As he releases the stone he realises that it may well smash the glass, but he decides to throw it anyway. The glass shatters and the shelter is damaged. He is charged with criminal damage. He says that he did not want to break the glass and had hoped that the stone would miss the shelter. Which statement best describes his liability?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is not guilty, because he did not intend to damage the glass."
+        },
+        {
+          "key": "B",
+          "text": "He is guilty only if a reasonable person in his position would have foreseen that the glass might break."
+        },
+        {
+          "key": "C",
+          "text": "He is guilty, because he foresaw that the glass might break and chose to throw the stone anyway."
+        },
+        {
+          "key": "D",
+          "text": "He is not guilty, because he hoped that the stone would miss the shelter."
+        },
+        {
+          "key": "E",
+          "text": "He is guilty only if he was virtually certain that the glass would break."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Under section 1(1) of the Criminal Damage Act 1971, a person commits criminal damage if, without lawful excuse, he destroys or damages property belonging to another intending to do so or being reckless as to whether it would be damaged. Recklessness here is subjective: the defendant must personally foresee a risk that the property would be damaged and nevertheless take that risk (R v G [2003] UKHL 50, which rejected the objective Caldwell test). On the facts, the man realised as he released the stone that it might well smash the glass, yet he chose to throw it. That is foresight of a risk and an unjustified taking of it, so the mens rea of recklessness is established even though he did not desire the damage and hoped the stone would miss. His hope goes to motive or wish, not to whether he foresaw the risk. The act of throwing the stone is a voluntary act causing the damage. He is therefore guilty of criminal damage. Options A, B, D and E are wrong: intention is not required for section 1(1), the test is not objective, his hope does not negate foresight of the risk, and virtual certainty is not the test for recklessness.",
+      "whyWrong": {
+        "A": "Intention is not the only form of mens rea for criminal damage; section 1(1) is satisfied by recklessness, which he plainly had.",
+        "B": "This is the objective Caldwell test, which the House of Lords rejected in R v G [2003] UKHL 50; the question is what he himself foresaw.",
+        "D": "Hoping the stone would miss does not negate recklessness where he foresaw the risk that it might hit and threw it regardless.",
+        "E": "Virtual certainty is the test for oblique intent in murder (R v Woollin), not the subjective foresight of risk required for recklessness."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Criminal Damage Act 1971, s 1(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/1971/48/section/1"
+        },
+        {
+          "type": "case",
+          "cite": "R v G [2003] UKHL 50",
+          "url": "https://www.bailii.org/uk/cases/UKHL/2003/50.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law and Practice — actus reus and mens rea",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T05:10:31.250Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0053",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "appeals-and-youth-justice"
+      ],
+      "stem": "Two boys, aged 10 and 12, are caught after breaking into a locked garden shed at night and taking tools and a bicycle. A police officer tells the younger boy's mother that, because he is only 10, he cannot be prosecuted for the offence and will be dealt with informally. The mother asks a solicitor whether that is correct. Which statement best describes the position at law?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The officer is right, because the age of criminal responsibility in England and Wales is 12."
+        },
+        {
+          "key": "B",
+          "text": "The officer is right, because a child under 14 is presumed incapable of committing an offence unless the prosecution proves that he knew the act was seriously wrong."
+        },
+        {
+          "key": "C",
+          "text": "The younger boy can be prosecuted, but only in the Crown Court, because the youth court cannot deal with a child under 12."
+        },
+        {
+          "key": "D",
+          "text": "The younger boy cannot be prosecuted, but a care order can be made against him in the criminal proceedings as an alternative to conviction."
+        },
+        {
+          "key": "E",
+          "text": "The younger boy can be prosecuted, because a child aged 10 or over is conclusively presumed capable of committing an offence, the old presumption of doli incapax having been abolished."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Section 50 of the Children and Young Persons Act 1933 provides that it is conclusively presumed that no child under the age of ten can be guilty of any offence. A child who has reached ten is therefore within the criminal law, and section 34 of the Crime and Disorder Act 1998 abolished the former rebuttable presumption that a child aged ten or over was doli incapax, that is, incapable of committing an offence. There is no longer any need for the prosecution to prove that a child knew the act was seriously wrong. The younger boy is ten, so he can be charged and prosecuted; the youth court has jurisdiction over children and young persons, and his age may be relevant to how he is dealt with, but it is not a bar to proceedings. The officer's statement is therefore wrong. Options A, B, C and D are wrong: A states the age of responsibility as twelve, B revives the abolished doli incapax presumption, C wrongly confines the case to the Crown Court, and D confuses criminal prosecution with care proceedings.",
+      "whyWrong": {
+        "A": "Section 50 of the Children and Young Persons Act 1933 sets the age of criminal responsibility at ten, not twelve.",
+        "B": "Section 34 of the Crime and Disorder Act 1998 abolished the doli incapax presumption for children aged ten or over.",
+        "C": "The youth court deals with children and young persons; a ten-year-old is not excluded from it and is not tried only in the Crown Court.",
+        "D": "A care order is made in family proceedings, not as an alternative to a criminal prosecution that the law permits."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Children and Young Persons Act 1933, s 50",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/23-24/12/section/50"
+        },
+        {
+          "type": "statute",
+          "cite": "Crime and Disorder Act 1998, s 34",
+          "url": "https://www.legislation.gov.uk/ukpga/1998/37/section/34"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal law and practice — criminal appeals and youth justice",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T05:10:31.287Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0054",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "bail-charging-and-disclosure"
+      ],
+      "stem": "Your firm represents a man charged with assaulting a stranger outside a public house. Identity is the only issue. The prosecution has served a schedule of unused material which includes body-worn video showing that the attacker wore a light-coloured jacket while your client was wearing a dark one, and a statement from the barman saying the attacker ran in the opposite direction. The CPS has not relied on either item and says it need not disclose them because the defence has served no defence statement and has not asked for them. What is the best advice on the prosecution's disclosure obligation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "There is no duty to disclose, because the prosecution does not intend to rely on the material and the defence has not requested it."
+        },
+        {
+          "key": "B",
+          "text": "The prosecution must disclose the whole of its unused material, subject only to public interest immunity, because the defence is entitled to see everything the police hold."
+        },
+        {
+          "key": "C",
+          "text": "The duty to disclose arises only after the defence has served a defence statement identifying the issues in the case."
+        },
+        {
+          "key": "D",
+          "text": "The prosecution must disclose any material that might reasonably be considered capable of undermining its case or assisting the defence, whether or not it relies on the material and whether or not the defence has requested it."
+        },
+        {
+          "key": "E",
+          "text": "The prosecution may withhold the material because its own assessment is that the barman's account is not credible and the video is of poor quality."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Under section 3(1)(a) of the Criminal Procedure and Investigations Act 1996, as amended by the Criminal Justice Act 2003, the prosecutor must disclose to the accused any prosecution material not previously disclosed which might reasonably be considered capable of undermining the case for the prosecution or of assisting the case for the accused. The test is applied to the material itself and is not defeated by the prosecutor's view that an item is unreliable, still less by the absence of a request. The duty is continuing and is separate from the further disclosure triggered by a defence statement under section 7A. Here the body-worn video and the barman's statement plainly have the capacity to undermine the identification evidence and to assist the defence, so they fall within section 3 and must be disclosed, subject only to any public interest immunity ruling by the court. Options A, B, C and E are wrong: A denies the automatic duty, B overstates it as a duty to disclose everything, C postpones it until a defence statement, and E substitutes the prosecutor's assessment of credibility for the statutory test.",
+      "whyWrong": {
+        "A": "Section 3 applies to material the prosecution does not intend to use, and the duty is not conditional on a request from the defence.",
+        "B": "The duty is limited to material capable of undermining the prosecution case or assisting the defence, not to all unused material.",
+        "C": "Initial disclosure under section 3 must be made irrespective of a defence statement; section 7A adds a further duty later.",
+        "E": "The statutory test is whether the material might reasonably be considered capable of undermining the prosecution case or assisting the defence; the prosecutor's view of credibility does not remove the duty."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Criminal Procedure and Investigations Act 1996, s 3",
+          "url": "https://www.legislation.gov.uk/ukpga/1996/25/section/3"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law and Practice - bail, charging and disclosure",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T05:10:31.336Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0059",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "involuntary-manslaughter"
+      ],
+      "stem": "Malik is a self-employed gas engineer contracted to service the boiler in a rented flat. While cleaning the flue he reconnects the flue pipe incorrectly, does not carry out the required flue-flow test and leaves without checking for carbon monoxide. The following week the tenant is found dead in the flat. Expert evidence is that the incorrect connection allowed carbon monoxide to escape into the room, that this created a serious and obvious risk of death, and that any competent engineer would have detected and prevented it. Malik accepts he was careless but says he believed the job had been done properly and never intended any harm. Which statement best describes his liability for the tenant's death?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is guilty of unlawful act manslaughter, because carrying out gas work without the required test is itself an unlawful act."
+        },
+        {
+          "key": "B",
+          "text": "He is not guilty of manslaughter, because involuntary manslaughter requires proof that he intended or foresaw the death."
+        },
+        {
+          "key": "C",
+          "text": "He is guilty of gross negligence manslaughter, because he owed the tenant a duty of care, his breach caused the death and the negligence was so serious as to be criminal."
+        },
+        {
+          "key": "D",
+          "text": "He is guilty of murder, because a reasonable person would have foreseen that the tenant might die."
+        },
+        {
+          "key": "E",
+          "text": "He is not guilty of manslaughter, because the duty to keep the flat safe rests on the landlord and not on the engineer."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Involuntary manslaughter by gross negligence is proved where the defendant owed the deceased a duty of care, breached that duty, the breach caused death, and the breach was so gross as to amount to a crime: R v Adomako [1995] 1 AC 171. The jury asks whether the conduct departed from the proper standard of care, involving a risk of death, to such an extent that it should be judged criminal. Malik, as the engineer servicing the appliance, owed a duty to the occupier to work competently and to test the flue. His misconnection and failure to test were a plain breach, and the expert evidence establishes that the breach caused the death and that it created a serious and obvious risk of death. A reasonable jury could readily find that departure gross enough to be criminal, so he is liable. Options A, B, D and E are wrong: there was no separate criminal act, intention or foresight is not required, murder requires intent, and the engineer's own duty is not displaced by the landlord's.",
+      "whyWrong": {
+        "A": "Unlawful act manslaughter requires an unlawful criminal act; a negligent failure to test during otherwise lawful work is an omission, not a criminal act, and the case is one of gross negligence.",
+        "B": "Gross negligence manslaughter is involuntary; it does not require intention or foresight of death, only a grossly negligent breach that causes death.",
+        "D": "Murder requires an intention to kill or cause really serious harm (malice aforethought); a foreseeable risk of death is not enough, so this is not murder.",
+        "E": "The servicing engineer owes an independent duty of care to the occupier; the landlord's duty does not remove the engineer's liability."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "R v Adomako [1995] 1 AC 171",
+          "url": "https://www.bailii.org/uk/cases/UKHL/1994/6.html"
+        },
+        {
+          "type": "guidance",
+          "cite": "Crown Prosecution Service, Gross Negligence Manslaughter",
+          "url": "https://www.cps.gov.uk/prosecution-guidance/gross-negligence-manslaughter"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law - involuntary manslaughter",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T05:10:31.388Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0061",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "parties-to-offences"
+      ],
+      "stem": "Dean and Kieran agree to burgle a warehouse at night, with Kieran acting as lookout while Dean enters. Kieran knows that Dean is carrying a knife and they have agreed that Dean will use it if anyone challenges them. As they approach the warehouse Kieran loses his nerve, turns round and walks home without saying anything to Dean. Dean goes on, is confronted by a security guard and stabs him, causing grievous bodily harm. Kieran is charged as a secondary party to the section 18 offence. Which statement best describes whether Kieran has effectively withdrawn from the joint enterprise?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He has withdrawn, because he physically left the scene before the stabbing took place."
+        },
+        {
+          "key": "B",
+          "text": "He has not withdrawn, because a mere change of mind and leaving the scene, without unequivocal communication to Dean, is not an effective withdrawal."
+        },
+        {
+          "key": "C",
+          "text": "He has withdrawn, because he genuinely changed his mind before the offence was committed."
+        },
+        {
+          "key": "D",
+          "text": "He cannot be a secondary party, because he was not present when Dean stabbed the guard."
+        },
+        {
+          "key": "E",
+          "text": "He is liable only for the burglary, because the stabbing fell outside the plan the two men had agreed."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "A secondary party is liable where he aids, abets, counsels or procures the offence with the intention of assisting or encouraging it, and the Accessories and Abettors Act 1861, section 8 treats him as a principal. A party who has joined the enterprise may withdraw, but withdrawal is not established by a mere change of mind or by quietly leaving. As R v Rook [1993] 1 WLR 1005 and R v Becerra (1976) 62 Cr App R 212 show, there must, where practicable, be unequivocal communication of the withdrawal to the others in good time, so that they know they proceed without him; if assistance has already been given he may also have to take reasonable steps to neutralise it. Kieran said nothing at all to Dean. His private change of heart and departure therefore did not withdraw him, and because he knew of and had agreed to the use of the knife the stabbing was within the common design. Options A, C, D and E are wrong: leaving the scene, a genuine change of mind and absence at the moment of the stabbing are insufficient, and the agreed use of the knife keeps the stabbing within the plan.",
+      "whyWrong": {
+        "A": "Physically leaving is not enough; R v Rook requires unequivocal communication of withdrawal where practicable, and Kieran told Dean nothing.",
+        "C": "A genuine change of mind is insufficient; R v Rook and R v Becerra require timely, unequivocal communication, not mere repentance.",
+        "D": "Presence at the moment of the offence is not required for secondary liability; a party who has encouraged or assisted can be liable though absent.",
+        "E": "The use of the knife was within the agreed plan and Kieran knew of it, so the stabbing was not outside the common design."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "R v Rook [1993] 1 WLR 1005",
+          "url": "https://www.bailii.org/ew/cases/EWCA/Crim/1993/3.html"
+        },
+        {
+          "type": "statute",
+          "cite": "Accessories and Abettors Act 1861, s 8",
+          "url": "https://www.legislation.gov.uk/ukpga/1861/94/section/8"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law - parties to offences",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T05:10:31.432Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0063",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "sexual-offences"
+      ],
+      "stem": "A 29-year-old man teaches history at a sixth-form college. Priya, a 17-year-old student in his A-level class, develops a crush on him. Over several weeks he kisses her and touches her sexually on several occasions, knowing she is 17 and in his class. Priya says she consented and wanted the contact. He is charged with sexual activity with a child in a position of trust, contrary to section 16 of the Sexual Offences Act 2003. Which statement best describes his liability?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is guilty, because as her teacher he was in a position of trust and she was under 18, and her consent is irrelevant to the offence."
+        },
+        {
+          "key": "B",
+          "text": "He is not guilty, because Priya was over 16 and consented to the contact."
+        },
+        {
+          "key": "C",
+          "text": "He is not guilty, because section 16 applies only to children under 16."
+        },
+        {
+          "key": "D",
+          "text": "He is guilty of rape, because a teacher can never lawfully have sexual contact with a student."
+        },
+        {
+          "key": "E",
+          "text": "He is guilty only under section 9, because sexual activity with a 17-year-old is an offence against a child."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 16 of the Sexual Offences Act 2003 makes it an offence for a person in a position of trust to touch a child sexually where the child is under 18. A teacher at an educational institution who looks after pupils receiving education there is in a position of trust under section 21(5), and section 22 confirms that regularly caring for, training, supervising or having sole charge of persons under 18 amounts to looking after them. The offence requires only that the touching was sexual, that the defendant was in a position of trust and that the child was under 18; it does not require absence of consent, so Priya's willing participation is no defence. The defendant knew she was 17 and in his class, so he knew of the circumstances creating the position of trust. Options B, C, D and E are wrong: consent is irrelevant, section 16 covers children under 18 and not only those under 16, rape requires absence of consent and the defendant's belief in consent, and section 9 is confined to children under 16.",
+      "whyWrong": {
+        "B": "Consent is irrelevant to a section 16 offence; it protects children under 18 from sexual activity within a position of trust regardless of agreement.",
+        "C": "Section 16 applies to a child under 18, not only to a child under 16; the under-16 offences are sections 9 to 13.",
+        "D": "Rape requires a lack of consent and absence of a reasonable belief in consent; Priya consented, so the conduct is not rape.",
+        "E": "Section 9 applies to a child under 16; for a 17-year-old the applicable offence is the position-of-trust offence in section 16."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sexual Offences Act 2003, s 16",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/42/section/16"
+        },
+        {
+          "type": "statute",
+          "cite": "Sexual Offences Act 2003, s 21",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/42/section/21"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law - sexual offences",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T05:10:31.472Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0064",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "trial-procedure-and-sentencing"
+      ],
+      "stem": "A man is charged with robbery and sent to the Crown Court. At the plea and trial preparation hearing, which is his first appearance in that court, he pleads guilty. The prosecution accepts that he indicated his intention to plead guilty at the earliest opportunity and that there are no other circumstances affecting the plea. The judge is considering what reduction of sentence to allow for the plea. Which statement best describes how the court should approach the reduction?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A reduction of one half, because he admitted the offence before any trial had begun."
+        },
+        {
+          "key": "B",
+          "text": "No reduction, because robbery is too serious an offence for a guilty plea to reduce the sentence."
+        },
+        {
+          "key": "C",
+          "text": "The reduction is entirely a matter for the judge's unfettered discretion, so no fixed approach applies."
+        },
+        {
+          "key": "D",
+          "text": "The court must take into account the stage at which he indicated the plea and the circumstances in which it was given, and a plea at the first hearing will ordinarily attract a reduction of about one third."
+        },
+        {
+          "key": "E",
+          "text": "A reduction of about one tenth, because the plea was entered after the case had been sent to the Crown Court."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 73 of the Sentencing Act 2020 provides that, when determining sentence, the court must take into account the stage in the proceedings at which the offender indicated an intention to plead guilty and the circumstances in which that indication was given. The Sentencing Council's definitive guideline issued under section 120 of the Coroners and Justice Act 2009 gives effect to that duty: where a guilty plea is indicated at the first stage of proceedings a reduction of one third should be made, falling to a maximum of one quarter after that stage and to no more than one tenth by the first day of trial. Here the plea was entered at the plea and trial preparation hearing, the first Crown Court hearing at which a plea is sought, and the prosecution accepts it was indicated at the earliest opportunity. The court should therefore treat this as a first-stage plea attracting a reduction of about one third, considered separately from any personal mitigation. Options A, B, C and E are wrong: the figure is not one half, robbery carries no bar to credit, the discretion is structured by statute and guideline, and one tenth is the level for a plea on the day of trial.",
+      "whyWrong": {
+        "A": "One half exceeds the maximum reduction of one third available even for a plea indicated at the first stage of proceedings.",
+        "B": "Robbery does not exclude a guilty plea reduction, and it carries no mandatory minimum sentence that would bar credit under section 73.",
+        "C": "Section 73 and the definitive guideline structure the court's discretion; the judge must have regard to the stage and circumstances, so the discretion is not unfettered.",
+        "E": "One tenth is the level indicated for a plea entered on the first day of trial, not a plea at the first hearing."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sentencing Act 2020, s 73",
+          "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/73"
+        },
+        {
+          "type": "guidance",
+          "cite": "Sentencing Council, Reduction in Sentence for a Guilty Plea (Definitive Guideline, first hearing on or after 1 June 2017)",
+          "url": "https://sentencingcouncil.org.uk/guidelines/reduction-in-sentence-for-a-guilty-plea-first-hearing-on-or-after-1-june-2017/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law - trial procedure and sentencing",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T05:10:31.511Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0065",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "voluntary-manslaughter"
+      ],
+      "stem": "A man suffers from a recognised depressive illness. On the night of the killing he drank heavily. Two psychiatrists agree that at the time he had an abnormality of mental functioning arising from the depressive illness, that it substantially impaired his ability to form a rational judgment, and that it was a significant contributory factor in causing him to kill his wife. They also agree that he would probably not have killed had he been sober. He is charged with murder and relies on diminished responsibility. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defence must fail, because he had voluntarily consumed alcohol and self-induced intoxication cannot support diminished responsibility."
+        },
+        {
+          "key": "B",
+          "text": "The defence may succeed, because the medical evidence establishes an abnormality of mental functioning that substantially impaired his ability and was a significant contributory factor, and his voluntary drinking does not defeat the defence unless the abnormality played no part in the killing."
+        },
+        {
+          "key": "C",
+          "text": "The defence must fail, because diminished responsibility requires a total loss of the ability to control his actions."
+        },
+        {
+          "key": "D",
+          "text": "He is guilty of murder, because a person who chooses to drink must take the consequences of what he does while drunk."
+        },
+        {
+          "key": "E",
+          "text": "The defence may succeed only if the abnormality of mental functioning was the sole cause of the killing, with no other contributing factor."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 2 of the Homicide Act 1957, as substituted by section 52 of the Coroners and Justice Act 2009, provides that a person is not guilty of murder if he was suffering from an abnormality of mental functioning which arose from a recognised medical condition, substantially impaired his ability to understand his conduct, form a rational judgment or exercise self-control, and provides an explanation for his conduct. By section 2(1B) the abnormality provides an explanation if it causes, or is a significant contributory factor in causing, the killing. The psychiatrists' agreed evidence satisfies each element. Voluntary intoxication does not automatically negate the defence: in R v Dietschmann the House of Lords held that where an abnormality and drink both contribute, the jury must ask whether the abnormality substantially impaired the defendant's responsibility, and the defence fails only if the abnormality played no part in the killing. Here it plainly did. Options A, C, D and E are wrong: drink is not an automatic bar, total loss of control is not required, the intoxication rules do not displace section 2, and the abnormality need not be the sole cause.",
+      "whyWrong": {
+        "A": "Voluntary intoxication is not an automatic bar to diminished responsibility; the jury must assess the effect of the underlying abnormality even where drink also contributed (R v Dietschmann).",
+        "C": "Diminished responsibility requires substantial impairment of one of the abilities listed in section 2(1A), not a total loss of control.",
+        "D": "The 'must take the consequences' reasoning belongs to the intoxication defence to specific intent; it does not displace the statutory defence where the section 2 elements are proved.",
+        "E": "Section 2(1B) requires only that the abnormality be a cause or a significant contributory factor, not the sole cause, of the killing."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Homicide Act 1957, s 2",
+          "url": "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/11/section/2"
+        },
+        {
+          "type": "case",
+          "cite": "R v Dietschmann [2003] UKHL 10",
+          "url": "https://www.bailii.org/uk/cases/UKHL/2003/10.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law - voluntary manslaughter",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T05:10:31.559Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0098",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "actus-reus-and-mens-rea"
+      ],
+      "stem": "A driver accidentally reverses his car onto a police officer's foot. When the officer asks him to move, the driver realises the car is on the officer's foot but refuses to move for several minutes. Is the driver guilty of assault?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, because the actus reus was complete when the car first touched the officer's foot, before the driver had mens rea."
+        },
+        {
+          "key": "B",
+          "text": "No, because the mens rea must exist at the exact moment the actus reus begins."
+        },
+        {
+          "key": "C",
+          "text": "No, because the initial contact was accidental and a later failure to move cannot constitute an assault."
+        },
+        {
+          "key": "D",
+          "text": "Yes, because the actus reus was a continuing act and the driver's mens rea could coincide with it while the car remained on the officer's foot."
+        },
+        {
+          "key": "E",
+          "text": "Yes, but only if the officer suffered actual injury."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "A defendant may be guilty of an offence only if the actus reus and mens rea coincide. In Fagan v Metropolitan Police Commissioner [1969] 1 QB 439 the defendant accidentally drove his car onto a police officer's foot. When the officer asked him to move, the defendant refused and delayed. The court held that the actus reus of assault was a continuing act: the car remained on the officer's foot, and the defendant's mens rea was formed when he refused to move. Because the actus reus was still continuing at that point, the mens rea coincided with it and the defendant was guilty. The same principle applies where an act is a continuing one, such as remaining in a building after being asked to leave. It is not necessary that the defendant had mens rea at the moment the actus reus began. Here the driver's refusal to move while knowing the car was on the officer's foot can establish assault. Option A is wrong because the actus reus was continuing; option B is wrong because the mens rea need not exist at the outset; option C is wrong because the initial accident does not prevent liability for the later refusal; and option E is wrong because assault does not require proof of injury.",
+      "whyWrong": {
+        "A": "The actus reus was continuing while the car remained on the officer's foot, so it was not complete at the first contact.",
+        "B": "The mens rea need not exist at the exact moment the actus reus begins if the actus reus continues.",
+        "C": "The initial contact was accidental, but the later refusal to move can itself supply the actus reus and mens rea.",
+        "E": "Assault does not require actual injury; the unlawful application of force or threat is sufficient."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Fagan v Metropolitan Police Commissioner [1969] 1 QB 439"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — actus reus and mens rea: coincidence and continuing acts",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.594Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0099",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "appeals-and-youth-justice"
+      ],
+      "stem": "The Attorney General considers that a sentence passed in the Crown Court is unduly lenient. What procedure is available to challenge the sentence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The victim may refer the sentence to the Court of Appeal within 28 days."
+        },
+        {
+          "key": "B",
+          "text": "The Crown Court may reopen the case and increase the sentence itself at any time."
+        },
+        {
+          "key": "C",
+          "text": "The Attorney General may, with leave of the Court of Appeal, refer the sentence within 28 days under section 36 of the Criminal Justice Act 1988, and the Court of Appeal may quash it and substitute a greater sentence."
+        },
+        {
+          "key": "D",
+          "text": "Only the defendant may appeal against the sentence, and the prosecution has no role."
+        },
+        {
+          "key": "E",
+          "text": "The sentence can be increased only by the Sentencing Council."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 36 of the Criminal Justice Act 1988 allows the Attorney General to refer a sentence imposed in the Crown Court to the Court of Appeal where the Attorney General considers the sentence unduly lenient. The reference requires the leave of the Court of Appeal and must normally be made within 28 days of the sentence. If the Court of Appeal grants leave and agrees that the sentence was unduly lenient, it may quash the original sentence and substitute such sentence as it considers appropriate, provided that the new sentence is one that the Crown Court could lawfully have passed. The power is not limited to cases where the judge made an error of law; it can apply where the sentence is outside the appropriate range. The procedure protects the public interest in proportionate sentencing and is separate from the defendant's right of appeal. Here the Attorney General may refer the sentence, with leave, within 28 days. Option A is wrong because the victim cannot refer the sentence; option B is wrong because the Crown Court cannot reopen the case to increase sentence after it has been imposed; option D is wrong because the prosecution can challenge an unduly lenient sentence through the Attorney General; and option E is wrong because the Sentencing Council does not increase individual sentences.",
+      "whyWrong": {
+        "A": "The victim does not have the power to refer an unduly lenient sentence to the Court of Appeal; that power belongs to the Attorney General.",
+        "B": "The Crown Court cannot reopen a case after sentencing simply to increase the sentence.",
+        "D": "The prosecution can challenge an unduly lenient sentence through the Attorney General's reference under section 36.",
+        "E": "The Sentencing Council issues sentencing guidelines; it does not increase individual sentences."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Criminal Justice Act 1988, s 36",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/33/section/36"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — appeals and youth justice: Attorney General's reference of unduly lenient sentence",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.622Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0100",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "bail-charging-and-disclosure"
+      ],
+      "stem": "A suspect is released on bail with a condition that he must not contact the complainant. A police officer has reasonable grounds to believe that he has contacted her. What may the officer do under the Bail Act 1976?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nothing, because bail conditions can only be enforced by the court on application."
+        },
+        {
+          "key": "B",
+          "text": "Arrest the suspect without warrant if there are reasonable grounds to believe he is likely to break, or reasonable grounds to suspect he has broken, a bail condition, and bring him before the court as soon as practicable and in any event within 24 hours."
+        },
+        {
+          "key": "C",
+          "text": "Arrest the suspect only if the complainant makes a written complaint."
+        },
+        {
+          "key": "D",
+          "text": "Vary the bail conditions personally without reference to the court."
+        },
+        {
+          "key": "E",
+          "text": "Detain the suspect for questioning for up to 36 hours without charge."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 7 of the Bail Act 1976 provides that a constable may arrest a person without a warrant if the constable has reasonable grounds for believing that the person is likely to break any condition of bail, or has reasonable grounds for suspecting that the person has broken any such condition. Under section 7(4)(a), the person must be brought before a justice of the peace as soon as practicable and in any event within 24 hours after the arrest (subject to the limited exception where the arrest occurs within 24 hours before the appointed surrender time). The court may then remand the person in custody or on bail, vary the conditions, or impose new conditions. Breach of a bail condition is not itself a separate criminal offence, unlike failure to surrender to custody without reasonable cause, which is an offence under section 6 of the Act. The arrest power is therefore protective and preventive rather than a punishment for a substantive offence. Here the officer may arrest the suspect without warrant on reasonable grounds and bring him before the court within 24 hours. Option A is wrong because the police have a power of arrest; option C is wrong because a written complaint is not required; option D is wrong because the police cannot unilaterally vary bail conditions; and option E is wrong because the arrest is for breach of bail, not a 36-hour detention for questioning.",
+      "whyWrong": {
+        "A": "The police have a statutory power to arrest without warrant for breach or likely breach of bail conditions.",
+        "C": "A written complaint from the complainant is not a precondition to arrest for breach of bail conditions.",
+        "D": "The police cannot vary bail conditions themselves; the court decides whether to vary or impose conditions.",
+        "E": "The arrest is for breach of bail conditions, and the suspect must be brought before the court within 24 hours, not detained for 36 hours for questioning."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Bail Act 1976, ss 6 and 7",
+          "url": "https://www.legislation.gov.uk/ukpga/1976/63/section/7"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — bail, charging and disclosure: breach of bail conditions",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:25:12.128Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07b",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0107",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "involuntary-manslaughter"
+      ],
+      "stem": "A man is the sole carer for his elderly mother. He fails to provide her with food and water, and she dies. He is charged with unlawful act manslaughter. Can he be convicted of that offence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, because any failure to act that causes death is an unlawful act."
+        },
+        {
+          "key": "B",
+          "text": "No, because unlawful act manslaughter requires a positive criminal act, not an omission; a conviction for gross negligence manslaughter may be possible if the elements are proved."
+        },
+        {
+          "key": "C",
+          "text": "No, because a carer can never be liable for manslaughter by omission."
+        },
+        {
+          "key": "D",
+          "text": "Yes, because the duty to care for a parent is a statutory duty."
+        },
+        {
+          "key": "E",
+          "text": "No, because only a doctor can be liable for manslaughter by omission."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Unlawful act manslaughter requires the prosecution to prove that the defendant committed an intentional criminal act, that the act was dangerous on an objective test, and that the act caused the victim's death. The unlawful act must be a positive act, not an omission. In R v Lowe [1973] QB 702 the defendant's child died after he failed to call a doctor; his conviction for unlawful act manslaughter was quashed because the offence requires an act, and an omission cannot constitute the unlawful act. A defendant may instead be liable for gross negligence manslaughter where there is a duty of care, a breach, causation, and a risk of death so serious as to amount to gross negligence. A parent or carer may owe such a duty to a dependent person. Here the man cannot be convicted of unlawful act manslaughter based on his failure to feed his mother, although gross negligence manslaughter may be considered if the elements are proved. Option A is wrong because an omission is not an unlawful act for this offence; option C is wrong because a carer may be liable for gross negligence manslaughter; option D is wrong because a duty does not convert an omission into an unlawful act; and option E is wrong because liability is not limited to doctors.",
+      "whyWrong": {
+        "A": "A failure to act is not a positive criminal act and cannot itself be the unlawful act for unlawful act manslaughter.",
+        "C": "A carer may be liable for gross negligence manslaughter by omission where a duty of care and the other elements are proved.",
+        "D": "The existence of a duty to care does not turn an omission into an unlawful act for unlawful act manslaughter.",
+        "E": "Liability for gross negligence manslaughter by omission is not limited to doctors; carers and others with a duty may be liable."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "R v Lowe [1973] QB 702"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — involuntary manslaughter: omission and unlawful act manslaughter",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.653Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0109",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "parties-to-offences"
+      ],
+      "stem": "A man encourages his friend to have sex with the man's wife. The man knows his wife does not consent, but tells his friend that she does. The friend has sex with her and is later acquitted of rape because he reasonably believed she consented. Can the man be convicted as a secondary party to rape?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, because the principal offender was acquitted."
+        },
+        {
+          "key": "B",
+          "text": "No, because a person cannot be convicted of rape as a secondary party."
+        },
+        {
+          "key": "C",
+          "text": "No, because the friend's belief in consent is imputed to the man."
+        },
+        {
+          "key": "D",
+          "text": "Yes, but only if the man used force against his wife."
+        },
+        {
+          "key": "E",
+          "text": "Yes, if the man intentionally encouraged the friend to have sex with his wife knowing she did not consent; the friend's acquittal based on his own lack of mens rea does not automatically bar the man's conviction."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Under section 8 of the Accessories and Abettors Act 1861, a person who aids, abets, counsels or procures the commission of an indictable offence is liable to be tried and punished as a principal offender. In R v Cogan and Leak [1976] QB 217 the defendant encouraged another man to have sex with his wife, knowing that she did not consent. The other man was acquitted of rape because he reasonably believed she consented, but the defendant's conviction as a secondary party was upheld. The secondary party's liability depends on his own intention to assist or encourage the offence and on the principal's commission of the actus reus, not on the principal's mens rea. A principal's acquittal based on lack of mens rea does not automatically prevent the conviction of a secondary party who had the necessary mens rea and encouraged the offence. Here the man knew his wife did not consent and intentionally encouraged the friend to have sex with her. Option A is wrong because the principal's acquittal does not automatically bar conviction; option B is wrong because a person can be convicted of rape as a secondary party; option C is wrong because the friend's belief is not imputed to the man; and option D is wrong because the man need not have used force himself.",
+      "whyWrong": {
+        "A": "A principal's acquittal based on lack of mens rea does not automatically bar the conviction of a secondary party who had the necessary mens rea.",
+        "B": "A person can be convicted of rape as a secondary party under section 8 of the Accessories and Abettors Act 1861.",
+        "C": "The friend's belief in consent is not imputed to the man; the man's own knowledge and intention are what matter.",
+        "D": "The man need not have used force himself; intentionally encouraging the offence can make him a secondary party."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "R v Cogan and Leak [1976] QB 217; Accessories and Abettors Act 1861, s 8"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — parties to offences: secondary liability and principal's acquittal",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.696Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0111",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "sexual-offences"
+      ],
+      "stem": "A man has sex with a woman without her consent. He says he genuinely believed she was consenting, but the jury finds that his belief was not reasonable in the circumstances. Is he guilty of rape?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, because a genuine belief in consent is always a defence."
+        },
+        {
+          "key": "B",
+          "text": "No, because rape requires proof that he intended to use force."
+        },
+        {
+          "key": "C",
+          "text": "No, because the victim did not physically resist."
+        },
+        {
+          "key": "D",
+          "text": "Yes, if the jury is sure she did not consent and he did not reasonably believe she consented; a genuine but unreasonable belief is not enough."
+        },
+        {
+          "key": "E",
+          "text": "Yes, because any belief in consent is irrelevant."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 1 of the Sexual Offences Act 2003 defines rape as intentional penetration of the vagina, anus or mouth of another person with the penis, where the complainant does not consent and the defendant does not reasonably believe that the complainant consents. Section 1(2) provides that whether a belief in consent is reasonable is to be determined having regard to all the circumstances, including any steps the defendant has taken to ascertain whether the complainant consents. The defendant's belief must be both genuine and reasonable. A genuine but unreasonable belief does not provide a defence, although the jury must consider all the circumstances in deciding whether the belief was reasonable. The offence does not require proof that the defendant intended to use force, and the absence of physical resistance by the complainant is not determinative of consent. Here, if the jury is sure the woman did not consent and the man did not reasonably believe she consented, he is guilty of rape. Option A is wrong because a genuine belief must also be reasonable; option B is wrong because force is not an element of rape; option C is wrong because physical resistance is not required; and option E is wrong because a reasonable belief in consent is a defence.",
+      "whyWrong": {
+        "A": "A genuine belief in consent is not enough if it was not reasonable in the circumstances.",
+        "B": "Rape does not require proof of an intention to use force; the absence of reasonable belief in consent is the relevant mens rea.",
+        "C": "The complainant is not required to have physically resisted; consent is assessed by reference to her freedom and capacity to choose.",
+        "E": "A reasonable belief in consent is relevant and can be a defence; it is not irrelevant."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sexual Offences Act 2003, s 1",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/42/section/1"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — sexual offences: reasonable belief in consent",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.724Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0113",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "trial-procedure-and-sentencing"
+      ],
+      "stem": "A defendant is convicted of two separate burglaries committed on different occasions. The judge imposes consecutive sentences totalling five years. What principle governs the imposition of consecutive sentences?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Consecutive sentences are never permitted for separate offences."
+        },
+        {
+          "key": "B",
+          "text": "Consecutive sentences are mandatory whenever a defendant is convicted of more than one offence."
+        },
+        {
+          "key": "C",
+          "text": "The court must impose concurrent sentences if the offences are of the same type."
+        },
+        {
+          "key": "D",
+          "text": "The court may impose consecutive sentences for separate offences, but the aggregate sentence must be just and proportionate and reflect the totality of the offending."
+        },
+        {
+          "key": "E",
+          "text": "Consecutive sentences can only be imposed by the Court of Appeal."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Where a defendant is convicted of more than one offence, the court may impose consecutive sentences for offences that are separate and distinct, or concurrent sentences where the offences arise out of the same incident or are closely connected. The overriding principle is totality: the court must consider the aggregate sentence and ensure that it is just and proportionate to the overall criminality. The Sentencing Council's General guideline: overarching principles (Step 7: totality) requires the court to adjust the total sentence so that it is not excessive, while ensuring that the overall sentence reflects the seriousness of all the offending. Consecutive sentences should not be imposed where they would result in a sentence that is disproportionately long. The court may also consider the statutory maximum for each offence and the totality of the offending. Here the judge may impose consecutive sentences for two separate burglaries, but the total of five years must be just and proportionate. Option A is wrong because consecutive sentences are permitted for separate offences; option B is wrong because they are not mandatory; option C is wrong because concurrent sentences are not required merely because offences are of the same type; and option E is wrong because the Crown Court can impose consecutive sentences.",
+      "whyWrong": {
+        "A": "Consecutive sentences are permitted for separate offences; they are not prohibited.",
+        "B": "Consecutive sentences are not mandatory; the court has a discretion and must apply the totality principle.",
+        "C": "There is no rule requiring concurrent sentences merely because offences are of the same type; the court considers whether the offences are separate and distinct.",
+        "E": "The Crown Court can impose consecutive sentences; this is not a power reserved to the Court of Appeal."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "Sentencing Council, General guideline: overarching principles (totality)",
+          "url": "https://www.sentencingcouncil.org.uk/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — trial procedure and sentencing: consecutive sentences and totality",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.753Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0114",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "voluntary-manslaughter"
+      ],
+      "stem": "Two people agree to kill themselves together. One survives after the other dies. The survivor is charged with murder. What is the position under section 4 of the Homicide Act 1957?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The survivor is automatically guilty of murder because the other person is dead."
+        },
+        {
+          "key": "B",
+          "text": "The survivor is automatically guilty of manslaughter regardless of the terms of the agreement."
+        },
+        {
+          "key": "C",
+          "text": "The survivor may be convicted of manslaughter rather than murder if the killing was pursuant to a suicide pact and the survivor had a settled intention of dying in pursuance of the pact; the defendant bears the burden of proving the pact on the balance of probabilities."
+        },
+        {
+          "key": "D",
+          "text": "The survivor is not guilty of any offence because the deceased consented."
+        },
+        {
+          "key": "E",
+          "text": "The survivor is guilty of murder unless the deceased left a written note."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 4 of the Homicide Act 1957 provides that a person who kills another, or is a party to another being killed, in pursuance of a suicide pact is guilty of manslaughter rather than murder. A suicide pact is a common agreement between two or more persons having for its object the death of all of them, whether or not each is to take his own life, but it does not include an agreement entered into by a person who has no settled intention of dying. The defendant bears the burden of proving the existence of the suicide pact on the balance of probabilities. If the defence is established, the offence is reduced from murder to voluntary manslaughter, and the court has a discretion as to sentence. The consent of the deceased is not by itself a defence to murder, but the statutory suicide pact defence applies where the required agreement and intention are proved. Here the survivor may be convicted of manslaughter if the pact and settled intention are established. Option A is wrong because the statutory defence may reduce the offence; option B is wrong because the defendant must prove the pact; option D is wrong because consent alone is not a defence; and option E is wrong because no written note is required.",
+      "whyWrong": {
+        "A": "The statutory defence under section 4 of the Homicide Act 1957 may reduce murder to manslaughter; murder is not automatic.",
+        "B": "Manslaughter is not automatic; the defendant must prove the existence of a suicide pact and a settled intention of dying.",
+        "D": "The deceased's consent alone is not a defence to murder; the statutory suicide pact defence must be established.",
+        "E": "There is no requirement for a written note; the existence of the pact may be proved by other evidence."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Homicide Act 1957, s 4",
+          "url": "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/11/section/4"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law — voluntary manslaughter: suicide pact",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:10:31.792Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-19T12:00:00.000Z",
         "disputesResolved": 0
       }
     },

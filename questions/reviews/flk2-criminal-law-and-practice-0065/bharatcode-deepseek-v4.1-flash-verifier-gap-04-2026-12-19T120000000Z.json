@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0065",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently answered B before reading the marked answer. Verified Homicide Act 1957 s 2 as substituted by Coroners and Justice Act 2009 s 52: an abnormality of mental functioning arising from a recognised medical condition that substantially impairs the ability to understand conduct, form a rational judgment or exercise self-control, and provides an explanation (causes or is a significant contributory factor in causing) the killing. Checked R v Dietschmann [2003] UKHL 10: voluntary intoxication does not automatically defeat diminished responsibility where an underlying abnormality substantially impaired responsibility; the defence fails if the abnormality played no part in the killing. The psychiatrists' agreed evidence satisfies every element (depressive illness, substantial impairment of rational judgment, significant contributory factor, and he would probably not have killed if sober). A is wrong because drink is not an automatic bar; C is wrong because no total loss of control is required; D is wrong because intoxication rules do not displace s 2; E is wrong because the abnormality need not be the sole cause. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/11/section/2",
+    "https://www.bailii.org/uk/cases/UKHL/2003/10.html"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

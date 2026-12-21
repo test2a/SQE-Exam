@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0061",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently answered B before reading the marked answer. Checked Accessories and Abettors Act 1861 s 8 (secondary party tried, indicted and punished as a principal) and the withdrawal authorities R v Rook [1993] 1 WLR 1005 and R v Becerra (1976) 62 Cr App R 212: withdrawal requires timely and unequivocal communication to the other participants where practicable, and may require reasonable steps to neutralise earlier assistance. Kieran said nothing to Dean and simply walked home, so his private change of mind was ineffective. Presence at the moment of stabbing is not required (D wrong); leaving the scene alone is insufficient (A wrong); genuine repentance alone is insufficient (C wrong); and the agreed use of the knife if challenged keeps the stabbing within the common plan with the intent to assist the s 18 offence (E wrong), consistent with the intentional assistance/encouragement approach in Jogee [2016] UKSC 8. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWCA/Crim/1993/3.html",
+    "https://www.legislation.gov.uk/ukpga/1861/94/section/8"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

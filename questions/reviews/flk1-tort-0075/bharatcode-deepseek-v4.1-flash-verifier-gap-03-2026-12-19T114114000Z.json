@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0075",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose A before reading the key: the compensatory principle in tort restores the claimant so far as money can to the position had the tort not occurred (Livingstone v Rawyards Coal Co (1880) 5 App Cas 25), and the claimant must take reasonable steps to mitigate loss (British Westinghouse Electric Co Ltd v Underground Electric Railways Co of London Ltd [1912] AC 673). B fails because it states the contractual measure (expectation interest), not the tortious measure; C fails because tort damages are generally compensatory, not punitive (exemplary damages are exceptional); D fails because damages extend to future losses, pain and suffering and loss of amenity, not merely out-of-pocket expenses; E fails because intention is not required in negligence. Reasoning is accurate and citations are correctly attributed. English law current at 2026-12-14; topic in FLK1 Tort. Only A is correct.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1912/2.html"
+  ],
+  "checkedAt": "2026-12-19T11:41:14.000Z"
+}

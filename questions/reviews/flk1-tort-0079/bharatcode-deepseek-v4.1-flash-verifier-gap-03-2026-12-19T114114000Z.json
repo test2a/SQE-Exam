@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0079",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose D before reading the key: where a disease is caused cumulatively by dust from a negligent and a non-negligent source and it is impossible to attribute the harm to one source, Bonnington Castings Ltd v Wardlaw [1956] AC 613 holds that it suffices that the defendant's breach materially contributed to the harm; the 'but for' test is not applied rigidly. A fails because sole causation is not required and 'but for' is not applied rigidly to cumulative causes; B fails because the civil standard is the balance of probabilities, not beyond reasonable doubt; C fails because the defendant's dust need not be the only possible cause; E fails because res ipsa loquitur is not automatic and is not the applicable test here (the mechanism is known). Reasoning accurately explains Bonnington and the material contribution test and correctly distinguishes it from 'but for'. English law current at 2026-12-14; topic in FLK1 Tort. Only D is correct.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1956/1.html"
+  ],
+  "checkedAt": "2026-12-19T11:41:14.000Z"
+}

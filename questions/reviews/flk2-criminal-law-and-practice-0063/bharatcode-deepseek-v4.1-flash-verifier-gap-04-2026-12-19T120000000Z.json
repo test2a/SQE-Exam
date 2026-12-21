@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0063",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently answered A before reading the marked answer. Fetched Sexual Offences Act 2003 ss 16, 21 and 22 from legislation.gov.uk. Section 16(1) requires A aged 18 or over, intentional sexual touching, A in a position of trust, knowledge of the trust circumstances where s 16(2) applies, and B under 18 with A not reasonably believing B is 18 or over; consent is not an element. Section 21(5) applies where A looks after under-18s receiving education at an educational institution, and s 22(2) defines looking after as regularly caring for, training, supervising or being in sole charge. Priya is 17 in his A-level class and he knows it, so s 16(1)(e)(i) is satisfied; the reasoning's shorthand 'requires only' omits that element but it is expressly met on the facts. B (consent) and C (under 16 only) are wrong; D rape requires lack of consent; E s 9 applies to children under 16. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/42/section/16",
+    "https://www.legislation.gov.uk/ukpga/2003/42/section/21",
+    "https://www.legislation.gov.uk/ukpga/2003/42/section/22"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0113",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked the Sentencing Council General guideline: overarching principles (effective 1 October 2019, updated) Step 7 - Totality principle, and the Totality guideline: the total sentence must be just and proportionate to the overall offending, there is no inflexible rule on concurrent versus consecutive sentences, and consecutive sentences are ordinarily appropriate for offences arising from unrelated facts or incidents, though notional single sentences should not simply be added without adjustment. Distractors: A wrong (consecutive sentences are permitted), B wrong (not mandatory), C wrong (no rule requiring concurrent merely because offences are the same type; separate burglaries on different occasions may attract consecutive sentences), E wrong (the Crown Court can impose consecutive sentences). Reasoning sound; law current at 2026-12-14; FLK2 trial procedure and sentencing in scope. D is the single best answer.",
+  "citations": [
+    "https://sentencingcouncil.org.uk/guidelines/general-guideline-overarching-principles",
+    "https://sentencingcouncil.org.uk/guidelines/totality"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

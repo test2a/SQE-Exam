@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0086",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose B before reading the key. Arithmetic recomputed: reasonable repair cost is £2,000; claimant spent £5,000; unrecoverable excess = £5,000 - £2,000 = £3,000, recoverable = £2,000. A claimant must mitigate loss, and Darbishire v Warran [1963] 1 WLR 1067 confirms that damages for vehicle damage are limited to the reasonable cost of repair where the claimant incurs a greater cost than reasonably necessary. A fails because the claimant's choice does not make an unreasonable cost recoverable; C fails because use of a specialist garage does not forfeit the entire claim; D fails because avoidable expenditure is not recoverable in full; E fails because there is no statutory £1,000 cap. Reasoning correctly states mitigation and the case, and the figures match the working. English law current at 2026-12-14; topic in FLK1 Tort. Only B is correct.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWCA/Civ/1963/1.html"
+  ],
+  "checkedAt": "2026-12-19T11:41:14.000Z"
+}

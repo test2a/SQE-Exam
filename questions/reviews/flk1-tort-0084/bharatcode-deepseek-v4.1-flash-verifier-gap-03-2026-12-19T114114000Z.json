@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0084",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose D before reading the key: Rylands v Fletcher (1868) LR 3 HL 330 requires a non-natural use of land, and Rickards v Lothian [1913] AC 263 held that an ordinary domestic water supply in a private house is not a non-natural use, so there is no liability under the rule when a domestic tank leaks. A fails because water being likely to do mischief is insufficient without non-natural use; B fails because bringing water onto land for one's own purposes is likewise insufficient without non-natural use; C fails because the rule is not confined to industrial factories (it can apply to any non-natural use); E fails because negligence is not an element of the rule, so absence of negligence is not the reason the claim fails. Reasoning correctly identifies the non-natural use requirement and applies Rickards. English law current at 2026-12-14; topic in FLK1 Tort. Only D is correct.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKPC/1913/9.html"
+  ],
+  "checkedAt": "2026-12-19T11:41:14.000Z"
+}

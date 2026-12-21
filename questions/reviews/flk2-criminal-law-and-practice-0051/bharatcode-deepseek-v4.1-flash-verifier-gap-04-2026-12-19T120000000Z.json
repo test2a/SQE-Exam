@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0051",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently answered C before reading the marked answer. Checked Criminal Damage Act 1971 s 1(1) on legislation.gov.uk: damaging property belonging to another without lawful excuse with intent or recklessness. Recklessness is subjective per R v G [2003] UKHL 50, which overruled the objective Caldwell test; the defendant must personally foresee a risk that the property would be damaged and nevertheless take it. The stem says he realised as he released the stone that it might well smash the glass and threw it anyway, so foresight and unjustified risk-taking are established; hoping the stone would miss goes to motive, not foresight. A is wrong because s 1(1) does not require intention; B states the rejected objective test; D confuses hope with absence of foresight; E confuses Woollin virtual-certainty oblique intent with recklessness. The throwing is a voluntary act causing the damage. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1971/48/section/1",
+    "https://www.bailii.org/uk/cases/UKHL/2003/50.html"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

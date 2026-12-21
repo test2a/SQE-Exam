@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0098",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read stem before options; identified Fagan v Metropolitan Police Commissioner [1969] 1 QB 439 continuing-act principle. Rechecked all five options: A and B misstate coincidence (actus reus continues while the car remains on the officer's foot, so later mens rea can coincide); C wrongly says later failure to move cannot constitute assault, ignoring that the refusal forms part of the continuing act; E wrongly requires actual injury, which assault/battery does not. Reasoning accurately states the coincidence rule and applies it to the facts. Law current at 2026-12-14; within FLK2 actus reus and mens rea. D is the single best answer.",
+  "citations": [
+    "Fagan v Metropolitan Police Commissioner [1969] 1 QB 439"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0087",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose D before reading the key: false imprisonment is the complete deprivation of liberty without lawful justification and is actionable per se; physical force and an attempted escape are not required (Bird v Jones (1845) 7 QB 742 distinguishes partial obstruction from complete deprivation; Walker v Commissioner of Police of the Metropolis [2014] EWCA Civ 1141 confirms even a brief detention in a doorway is false imprisonment). D's conditional wording ('if the detention was a complete deprivation of liberty without lawful justification') correctly leaves open lawful authority. A fails because force is not required; B fails because no attempt to escape is required; C fails because suspicion alone is not lawful justification; E fails because a private person may have lawful authority to detain, for example arrest under section 24A PACE 1984 (verified against legislation.gov.uk: reasonable grounds to suspect an indictable offence, necessity to arrest, and impracticability of a constable). Reasoning is accurate and notes the s24A exception. English law current at 2026-12-14; topic in FLK1 Tort. Only D is correct.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/60/section/24A",
+    "https://www.bailii.org/ew/cases/EWCA/Civ/2014/1141.html"
+  ],
+  "checkedAt": "2026-12-19T11:41:14.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0059",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-04",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently answered C before reading the marked answer. Checked gross negligence manslaughter in R v Adomako [1995] 1 AC 171: duty of care, breach, causation, and negligence so gross as to be criminal; the serious and obvious risk of death at the time of breach is confirmed in R v Rose [2017] EWCA Crim 1168. The stem supplies the engineer's duty to the occupier, breach by misconnecting the flue and failing to test/check for carbon monoxide, expert causation, and a serious and obvious risk of death. Intention or foresight of death is not required, so B is wrong; murder requires malice aforethought, so D is wrong; the landlord's duty does not displace the engineer's independent duty, so E is wrong; A wrongly treats a negligent omission during otherwise lawful work as an unlawful criminal act founding unlawful act manslaughter, which requires a criminal act rather than an omission. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.bailii.org/uk/cases/UKHL/1994/6.html",
+    "https://www.cps.gov.uk/prosecution-guidance/gross-negligence-manslaughter"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

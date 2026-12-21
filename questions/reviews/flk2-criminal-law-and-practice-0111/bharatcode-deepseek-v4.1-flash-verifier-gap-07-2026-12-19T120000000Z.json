@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0111",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Sexual Offences Act 2003 s 1 on legislation.gov.uk: rape requires intentional penile penetration of the vagina, anus or mouth, absence of consent, and absence of reasonable belief in consent; s 1(2) provides that reasonableness is assessed having regard to all the circumstances, including any steps taken to ascertain consent. A genuine but unreasonable belief is therefore not a defence. Distractors: A wrong (belief must also be reasonable), B wrong (force is not an element of rape), C wrong (physical resistance is not required; consent turns on freedom and capacity to choose), E wrong (a reasonable belief in consent is a defence). Reasoning accurate; law current at 2026-12-14; FLK2 sexual offences in scope. D is the single best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/42/section/1"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

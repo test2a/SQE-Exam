@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0109",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Identified R v Cogan and Leak [1976] QB 217 and s 8 Accessories and Abettors Act 1861. The principal's acquittal for lack of mens rea (reasonable belief in consent) does not bar conviction of a secondary party who knew the complainant did not consent and intentionally encouraged the act; s 8 makes an aider/abettor liable to be tried and punished as a principal offender. Distractors: A ignores Cogan and Leak; B wrong because rape can be committed as a secondary party; C wrong because the principal's belief is not imputed to the accessory, whose own knowledge and intention govern; D wrong because the accessory need not personally use force. Reasoning sound; law current at 2026-12-14 (SOA 2003 and Jogee do not disturb this point); FLK2 parties to offences in scope. E is the single best answer.",
+  "citations": [
+    "R v Cogan and Leak [1976] QB 217",
+    "https://www.legislation.gov.uk/ukpga/Vict/24-25/94/section/8"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}

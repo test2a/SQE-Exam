@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0100",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07b",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Fresh review of revision 2; decided B before reading the key. Checked Bail Act 1976 s 7 on legislation.gov.uk: s 7(3)(b) permits arrest without warrant where a constable has reasonable grounds for believing the person is likely to break any bail condition, or reasonable grounds for suspecting the person has broken any such condition. Option B now tracks that language accurately, and the stem's 'reasonable grounds to believe he has contacted her' satisfies the s 7(3)(b) suspicion threshold for a past breach. Section 7(4)(a) requires the person to be brought before a justice of the peace as soon as practicable and in any event within 24 hours after arrest (with the limited exception for arrest within 24 hours of the appointed surrender time); option B and the reasoning now state this correctly, and the earlier 'or as soon as practicable thereafter' defect is removed. Distractors: A wrong (s 7 confers a police power of arrest); C wrong (no written complaint precondition); D wrong (police cannot vary bail; court decides); E wrong (no 36-hour detention for questioning; 24-hour court deadline). Reasoning also correctly notes breach of bail conditions is not itself a criminal offence, unlike failure to surrender under s 6. Law current at 2026-12-14; FLK2 bail, charging and disclosure in scope; B is the single best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1976/63/section/7",
+    "https://www.legislation.gov.uk/ukpga/1976/63/section/6"
+  ],
+  "checkedAt": "2026-12-21T12:00:00.000Z"
+}

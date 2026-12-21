@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-tort-0065",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-03",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose B before reading the marked answer: trespass to land is an unjustified direct interference with land in another's possession and is actionable per se, so absence of damage does not bar the claim (Entick v Carrington (1765) 19 St Tr 1030 is the classic authority for protection of possession and the actionability of unauthorised entry). A fails because damage need not be proved; C fails because intention to cause harm is not required (intentional entry suffices); D fails because an injunction is a remedy, not a precondition; E fails because unauthorised walking over land is an entry amounting to trespass. English law, current at 2026-12-14, taxonomy topic 'trespass' is in FLK1 Tort. Reasoning is sound and only B is correct.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWHC/KB/1765/J98.html"
+  ],
+  "checkedAt": "2026-12-19T11:41:14.000Z"
+}

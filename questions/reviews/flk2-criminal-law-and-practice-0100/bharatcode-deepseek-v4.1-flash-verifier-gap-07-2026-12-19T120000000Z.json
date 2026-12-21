@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0100",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-07",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Bail Act 1976 s 7 on legislation.gov.uk. Correct answer B: s 7(3)(b) permits arrest without warrant where a constable has reasonable grounds for believing the person is likely to break a bail condition or reasonable grounds for suspecting the person has broken a condition; s 7(4)(a) requires the person to be brought before a justice of the peace as soon as practicable and in any event within 24 hours after arrest (with a limited exception where arrested within 24 hours of the appointed surrender time). Defect: the reasoning says the person must be brought before the court 'before the end of the period of 24 hours beginning with the arrest, or as soon as practicable thereafter', which misstates s 7(4)(a) and wrongly suggests the 24-hour limit may be exceeded where impracticable. Also option B says 'reasonable grounds to believe he has broken' whereas past breach requires reasonable grounds to suspect (the stem's belief satisfies that threshold, so B remains correct). Minimal fix: replace the quoted phrase in the reasoning with 'as soon as practicable and in any event within 24 hours after arrest'; optionally align option B to 'reasonable grounds to suspect he has broken, or to believe he is likely to break, a condition'. Distractors A, C, D and E are wrong for distinct reasons (no police power; no written complaint requirement; police cannot vary bail; no 36-hour detention). Law current and FLK2 bail topic in scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1976/63/section/7",
+    "https://www.legislation.gov.uk/ukpga/1976/63/section/6"
+  ],
+  "checkedAt": "2026-12-19T12:00:00.000Z"
+}
