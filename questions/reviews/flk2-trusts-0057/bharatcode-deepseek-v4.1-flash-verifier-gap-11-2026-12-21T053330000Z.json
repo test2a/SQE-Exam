@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0057",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Foskett v McKeown [2001] 1 AC 102 (HL): where trust money is used to pay premiums on a life policy, the beneficiaries may trace the trust money into the policy proceeds and elect either a proportionate share of the proceeds or a lien for the amount contributed; in Foskett 2 of 5 premiums (40%) were paid from trust funds and the beneficiaries recovered 40% of the £1m proceeds (£400,000). B correctly states the proportionate proprietary claim; the arithmetic is not fixed by the stem because total premiums are not given, so no calculation is required beyond the proportionality principle. A is wrong because tracing reaches the traceable product, not just the original £50,000; C is wrong because the policy being on the trustee's own life does not bar tracing; D is wrong because the claim is proportionate, not the whole £1m; E is wrong because the claim is not limited to surrender value at breach. Reasoning sound; law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/29/contents"
+  ],
+  "checkedAt": "2026-12-21T05:33:30.000Z"
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "flk2-property-practice-0025",
-  "revision": 1,
+  "revision": 2,
   "flk": "FLK2",
   "subject": "property-practice",
   "topics": [
@@ -31,18 +31,23 @@
     }
   ],
   "answer": "A",
-  "reasoning": "For 2026/27 the residential SDLT bands in England (Finance Act 2003, s 55 and Sch 4ZA) are 0 per cent on the first GBP 125,000, 2 per cent to GBP 250,000, 5 per cent to GBP 925,000, 10 per cent to GBP 1.5 million and 12 per cent above. First-time buyer relief under Sch 4ZA raises the nil band to GBP 300,000 and charges 5 per cent up to GBP 500,000, but it is withdrawn entirely if the price exceeds GBP 500,000. Because this buyer pays GBP 640,000 the relief is unavailable and standard bands apply. Tax is 0 per cent on GBP 125,000 = GBP 0; 2 per cent on the next GBP 125,000 = GBP 2,500; and 5 per cent on the slice from GBP 250,000 to GBP 640,000 (GBP 390,000) = GBP 19,500. The total is GBP 0 + GBP 2,500 + GBP 19,500 = GBP 22,000. Option C wrongly assumes first-time buyer relief survives above the GBP 500,000 cap, and option E wrongly adds the additional-property surcharge.",
+  "reasoning": "For 2026/27 the residential SDLT bands in England (Finance Act 2003, s 55) are 0 per cent on the first GBP 125,000, 2 per cent to GBP 250,000, 5 per cent to GBP 925,000, 10 per cent to GBP 1.5 million and 12 per cent above. First-time buyer relief under Sch 6ZA raises the nil band to GBP 300,000 and charges 5 per cent up to GBP 500,000, but it is withdrawn entirely if the price exceeds GBP 500,000. Because this buyer pays GBP 640,000 the relief is unavailable and standard bands apply. Tax is 0 per cent on GBP 125,000 = GBP 0; 2 per cent on the next GBP 125,000 = GBP 2,500; and 5 per cent on the slice from GBP 250,000 to GBP 640,000 (GBP 390,000) = GBP 19,500. The total is GBP 0 + GBP 2,500 + GBP 19,500 = GBP 22,000. Option B and option C are arithmetic errors; option D wrongly extends first-time buyer relief above the GBP 500,000 cap; and option E is the 5 per cent additional-property surcharge alone.",
   "whyWrong": {
-    "B": "GBP 7,000 omits the 2 per cent band and miscalculates the 5 per cent slice.",
-    "C": "GBP 12,000 wrongly applies first-time buyer relief to a price above the GBP 500,000 cap.",
-    "D": "GBP 17,000 ignores the second band and understates the 5 per cent slice.",
-    "E": "GBP 32,000 wrongly adds the 5 per cent additional-property surcharge the buyer does not owe."
+    "B": "GBP 7,000 miscalculates the 5 per cent slice as GBP 90,000 instead of GBP 390,000 (GBP 2,500 + GBP 4,500 = GBP 7,000).",
+    "C": "GBP 12,000 is an arithmetic error: it charges 5 per cent on only GBP 240,000 instead of GBP 390,000 and omits the 2 per cent band.",
+    "D": "GBP 17,000 wrongly extends first-time buyer relief above the GBP 500,000 cap: 5 per cent on GBP 340,000 is GBP 17,000.",
+    "E": "GBP 32,000 is the 5 per cent additional-property surcharge on GBP 640,000 alone, which the buyer does not owe because she is not buying an additional property."
   },
   "authorities": [
     {
       "type": "statute",
-      "cite": "Finance Act 2003, s 55 and Sch 4ZA",
+      "cite": "Finance Act 2003, s 55",
       "url": "https://www.legislation.gov.uk/ukpga/2003/14/section/55"
+    },
+    {
+      "type": "statute",
+      "cite": "Finance Act 2003, Sch 6ZA (first-time buyer relief)",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/14/schedule/6ZA"
     },
     {
       "type": "guidance",

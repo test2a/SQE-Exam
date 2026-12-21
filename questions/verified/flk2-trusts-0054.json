@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "flk2-trusts-0054",
+  "revision": 2,
+  "flk": "FLK2",
+  "subject": "trusts",
+  "topics": [
+    "investment-and-delegation"
+  ],
+  "stem": "Trustees wish to delegate the management of the trust's investment portfolio to an investment manager under section 11 of the Trustee Act 2000. What must the trustees do to comply with their duties when delegating?",
+  "options": [
+    {
+      "key": "A",
+      "text": "Nothing beyond appointing a reputable manager, because delegation transfers all responsibility to the agent."
+    },
+    {
+      "key": "B",
+      "text": "Prepare a written statement of the policy the agent is to follow, and review the agent's performance and the arrangements periodically."
+    },
+    {
+      "key": "C",
+      "text": "Obtain the consent of every beneficiary before delegating."
+    },
+    {
+      "key": "D",
+      "text": "Apply to the court for an order authorising the delegation."
+    },
+    {
+      "key": "E",
+      "text": "Delegate only to a fellow trustee."
+    }
+  ],
+  "answer": "B",
+  "reasoning": "Section 11 of the Trustee Act 2000 allows trustees to authorise an agent to exercise their investment functions, and sections 15 and 22 impose duties on the trustees when delegating. Under section 15(2), the trustees must not authorise an agent to exercise asset management functions unless they have prepared a policy statement giving guidance as to how the functions should be exercised, and the agency agreement includes a term requiring the agent to secure compliance with it; section 15(1) requires the agency agreement to be in or evidenced in writing and section 15(4) requires the policy statement to be in or evidenced in writing. Section 22(1) requires the trustees to keep the arrangements under review, and section 22(2) requires them to consider whether the policy statement needs to be revised or replaced and to assess whether it is being complied with. The trustees must also exercise care when selecting the agent and must not delegate functions that are not delegable. If the trustees comply with these duties, section 23 provides that they are not liable for any act or default of the agent, although they remain liable if they fail to comply with their duties. Here the trustees must prepare a written policy statement and review the agent's performance. Option A is wrong because delegation does not transfer all responsibility; option C is wrong because beneficiary consent is not required; option D is wrong because court authorisation is not required; and option E is wrong because delegation is to an agent, not to a fellow trustee as such.",
+  "whyWrong": {
+    "A": "Delegation does not transfer all responsibility; the trustees must comply with their statutory duties when delegating.",
+    "C": "Beneficiary consent is not required for delegation of investment management under section 11.",
+    "D": "Court authorisation is not required for delegation under section 11 of the Trustee Act 2000.",
+    "E": "Delegation under section 11 is to an agent, and a fellow trustee is not the statutory agent contemplated by the delegation provisions."
+  },
+  "authorities": [
+    {
+      "type": "statute",
+      "cite": "Trustee Act 2000, ss 11, 15, 22 and 23",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/15"
+    }
+  ],
+  "lawAsOf": "2026-12-14",
+  "specRef": "FLK2 Trusts — investment and delegation: duties on delegating investment management",
+  "difficulty": "standard",
+  "status": "verified",
+  "createdBy": "agent:import/verified-700:author",
+  "createdAt": "2026-12-18T05:37:47.509Z",
+  "verifiedAt": "2026-12-21T05:49:12.442Z",
+  "verification": {
+    "approvals": 2,
+    "reviewers": [
+      "agent:bharatcode/glm-5.3-flash:verifier-import",
+      "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11"
+    ],
+    "lawCheckedAt": "2026-12-21T05:33:30.000Z",
+    "disputesResolved": 0
+  }
+}

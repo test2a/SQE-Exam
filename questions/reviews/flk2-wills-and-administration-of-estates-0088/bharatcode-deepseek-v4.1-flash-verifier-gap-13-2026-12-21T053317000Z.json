@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0088",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked IHTA 1984 s 142(1): the variation must be made within the period of two years after death to be treated for IHT as effected by the deceased. A variation three years after death falls outside s 142; it remains a disposition by the beneficiaries of their own interests and there is no general court power to extend the two-year period. D is correct; A (written agreement suffices), B (executor consent), C (no time limit) and E (court approval in every case) are wrong for distinct reasons. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/142"
+  ],
+  "checkedAt": "2026-12-21T05:33:17.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0032",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Trustee Act 2000 s 4 on legislation.gov.uk: s 4(1) requires a trustee exercising any power of investment to have regard to the standard investment criteria; s 4(3)(a) is the suitability to the trust of investments of the same kind as the particular investment and of that investment, and s 4(3)(b) is the need for diversification of investments of the trust so far as appropriate to the circumstances. A paraphrases these two limbs accurately. B (maximise capital growth every year), C (gilts/cash only), D (each beneficiary's prior written consent) and E (exclusively the settlor's family business) are each wrong for a distinct reason: s 3 gives a general power to make any kind of investment an absolute owner could make, s 4 imposes no consent requirement, and concentration in one business fails both suitability and diversification. Reasoning's references to ss 1, 3 and 4 are accurate; law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/4",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/3"
+  ],
+  "checkedAt": "2026-12-21T05:33:30.000Z"
+}

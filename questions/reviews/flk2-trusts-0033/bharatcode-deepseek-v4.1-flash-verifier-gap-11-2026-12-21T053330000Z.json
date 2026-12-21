@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0033",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked the unincorporated association analysis: an unincorporated association has no separate legal personality; per Conservative and Unionist Central Office v Burrell [1982] 1 WLR 522 (Lawton LJ) it is two or more persons bound together for common purposes by rules governing control of its assets. A gift to such a body is generally construed as a gift to the members at the date of the gift/death subject to the rules (Re Recher's Will Trusts), so A is correct. B is wrong because property can be held for the members or by holding trustees; C is wrong because bona vacantia does not arise merely from lack of separate personality; D is wrong because charitable registration is irrelevant to validity; E is wrong because a resulting trust arises only where the gift cannot take effect as a gift to the members (e.g. non-charitable purposes with no beneficial membership). Burrell citation verified. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/4"
+  ],
+  "checkedAt": "2026-12-21T05:33:30.000Z"
+}

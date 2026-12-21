@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0086",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked IHTA 1984 s 21(1): a transfer is exempt if shown to be part of the transferor's normal expenditure, made out of income (taking one year with another), and leaving the transferor sufficient income to maintain their usual standard of living. There is no requirement of legal obligation and no fixed cap; regular school fees paid from surplus pension income on the facts satisfy the conditions. B is correct; A (all lifetime gifts PETs), C (school fees never exempt), D (charitable payment) and E (legal obligation required) are wrong for distinct reasons. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/21"
+  ],
+  "checkedAt": "2026-12-21T05:33:17.000Z"
+}

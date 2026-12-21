@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0043",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked beneficiary principle authorities: Morice v Bishop of Durham (1804) 9 Ves 399 (Grant MR: there must be a cestui que trust able to enforce the trust) and Re Astor's Settlement Trusts [1952] Ch 534 (Roxburgh J: non-charitable purpose trusts void for want of ascertained beneficiaries; also perpetuity issue). C correctly states the two orthodox objections: no ascertainable beneficiary to enforce, and potential infringement of the rule against perpetuities (with limited anomalous exceptions for graves/animals and charitable trusts enforced by the Charity Commission/AG). A is wrong because a trust may have multiple purposes; B is wrong because a trust need not benefit the settlor's family; D is wrong because the Crown is not the only creator of purpose trusts; E is wrong because non-charitable purpose trusts are not registrable with the Charity Commission. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2011/25/contents"
+  ],
+  "checkedAt": "2026-12-21T05:33:30.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0071",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked AEA 1925 s 1 (estate devolves on personal representatives) and Senior Courts Act 1981 s 105 (applications for grants of probate or administration to the Principal Registry or a district probate registry). Where a will appoints executors, those executors obtain a grant of probate and administer the estate; next of kin (A), local authority (B), beneficiaries acting without a grant (C) and the Crown (D) are each wrong for distinct reasons. E is the single best answer. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/1",
+    "https://www.legislation.gov.uk/ukpga/1981/54/section/105"
+  ],
+  "checkedAt": "2026-12-21T05:33:17.000Z"
+}

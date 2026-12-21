@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0024",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked the current SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (made 16 December 2024, published November 2025), paragraphs 6.1-6.2. Paragraph 6.2 prohibits acting where there is a conflict of interest or a significant risk of one unless the clients have a substantially common interest or are competing for the same objective, and the informed-consent, safeguards and reasonableness conditions are met. A direct sale and purchase between buyer and seller is adverse on price and allocation of risk; the parties do not have a substantially common interest and are not competing for the same objective, so consent alone cannot cure the conflict. A is therefore the best advice. B is wrong because written consent alone does not engage the 6.2 exceptions; C is wrong because equal fees are irrelevant; D and E are wrong because a single file or separate files do not remove the substantive conflict. In scope for FLK2 property ethics. No figures to recompute.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-21T05:47:47.000Z"
+}

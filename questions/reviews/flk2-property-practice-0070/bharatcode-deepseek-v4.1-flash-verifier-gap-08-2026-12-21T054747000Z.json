@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0070",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified Companies Act 2006 s 44: s 44(1) permits execution by common seal or signature in accordance with s 44(2); s 44(2) requires signature by two authorised signatories or by a director in the presence of an attesting witness; s 44(3) makes every director an authorised signatory; s 44(5) deems a document duly executed in favour of a purchaser only if it purports to be signed in accordance with s 44(2). Verified LPA 1925 s 52: a conveyance of a legal estate must be by deed. A transfer signed by one director alone with no witness satisfies neither route in s 44(2), and because it does not purport to be signed in accordance with s 44(2), s 44(5) does not cure it. D correctly advises that the transfer is not validly executed and must be re-executed by two authorised signatories or a director with an attesting witness before completion. A is wrong because one authorised signatory is insufficient; B misstates the s 44(5) condition; C is wrong because an invalid transfer does not automatically entitle rescission and the seller can be required to execute properly; E is wrong because registration does not cure an invalid deed. In scope for FLK2 pre-completion/requisitions.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2006/46/section/44",
+    "https://www.legislation.gov.uk/ukpga/1925/20/section/52"
+  ],
+  "checkedAt": "2026-12-21T05:47:47.000Z"
+}

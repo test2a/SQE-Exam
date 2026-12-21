@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0055",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Re Denley's Trust Deed [1969] 1 Ch 373 (Goff J): land held on trust for use as a sports ground for employees of a company and their families was upheld because the employees were ascertainable beneficiaries who could enforce the trust, so the trust was not a pure purpose trust caught by the beneficiary principle (and was limited to the perpetuity period). The stem's facts mirror Re Denley (named company's employees and families, identifiable, direct benefit), so C is the best answer; 'may be valid' is appropriately hedged given it depends on the trust terms. A is wrong because Re Denley recognises an exception; B is wrong because employees can be beneficiaries; D is wrong because a private employees' sports ground lacks public benefit and sport is not per se charitable (Re Nottage); E is wrong because a private trust of land can be valid. Reasoning sound; law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/29/contents"
+  ],
+  "checkedAt": "2026-12-21T05:33:30.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0027",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified POCA 2002 s 330: an offence is committed where a person in the regulated sector knows or suspects, or has reasonable grounds for knowing or suspecting, that another is engaged in money laundering and fails to disclose to a nominated officer or authorised NCA person as soon as practicable. Verified MLR 2017 regs 27-28 (CDD triggers and measures, including ongoing scrutiny of source of funds where necessary under reg 28(11)) and reg 33 (enhanced CDD, including source of funds, for high-risk cases such as an offshore company and an unusually large cash transaction). Conveyancing is a regulated activity for solicitors, client-account funds are not exempt from CDD, an oral assurance is not adequate verification, and the POCA reporting duty is independent of any lender. On the facts the unverifiable offshore source and evasiveness give reasonable grounds for suspicion, so C is the best statement. A, B, D and E are each wrong for distinct reasons. Minor note: the authority cite to regs 27-28 could also mention reg 33, but the existing citations are accurate as far as they go. In scope for FLK2 property ethics/AML.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/29/section/330",
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/27",
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/28",
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/33"
+  ],
+  "checkedAt": "2026-12-21T05:47:47.000Z"
+}

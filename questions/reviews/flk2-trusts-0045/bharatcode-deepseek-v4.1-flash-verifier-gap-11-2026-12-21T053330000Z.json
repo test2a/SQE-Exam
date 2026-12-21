@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0045",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked the following/tracing distinction against Foskett v McKeown [2001] 1 AC 102 (tracing is a process of identifying value in substituted assets, not a remedy or cause of action; available at common law and in equity) and Re Diplock [1948] Ch 465 (equitable tracing through mixed funds). D correctly distinguishes following (tracking the same asset through successive hands) from tracing (identifying the claimant's value in a substitute, e.g. sale proceeds). A is wrong because both apply to assets generally, not land/money exclusively; B is wrong because neither is a remedy/cause of action in itself; C is wrong because tracing exists at common law as well as equity; E is wrong because they are distinct processes. Reasoning is sound; law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/29/contents"
+  ],
+  "checkedAt": "2026-12-21T05:33:30.000Z"
+}

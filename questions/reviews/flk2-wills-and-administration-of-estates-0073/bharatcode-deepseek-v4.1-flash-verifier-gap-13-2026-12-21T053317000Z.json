@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0073",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked AEA 1925 s 34(3) and Sch 1 (on a solvent estate, funeral, testamentary and administration expenses, debts and liabilities are discharged in the statutory order, subject to the terms of the will) and IHTA 1984 s 211 (IHT payable on death is treated as a general testamentary and administration expense). Option A correctly states that liabilities and expenses are discharged before the net residuary estate is distributed; B, C, D and E each contradict the statutory scheme for distinct reasons. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/34",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/211"
+  ],
+  "checkedAt": "2026-12-21T05:33:17.000Z"
+}

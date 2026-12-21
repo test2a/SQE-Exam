@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0075",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked IHTA 1984 ss 103-114 as amended by Finance Act 2026 (c 11) s 65 and Sch 12 (inserting s 104(1A)-(1B) and s 124D): for transfers on or after 6 April 2026, 100% BPR on property within s 105(1)(a), (b) or (bb) is capped at a £2.5 million combined AR/BR allowance, with 50% relief on the excess and on other qualifying relevant business property. Confirmed the £2.5m figure against HMRC IHTM25510/IHTM25520 and GOV.UK guidance. D is correct; A (cash), B (APR), C (intestacy) and E (seven-year rule) are wrong. Minor missing space in 'death.Here' in reasoning is non-substantive. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/103",
+    "https://www.legislation.gov.uk/ukpga/2026/11/section/65",
+    "https://www.legislation.gov.uk/ukpga/2026/11/schedule/12",
+    "https://www.gov.uk/government/publications/changes-to-agricultural-property-relief-and-business-property-relief"
+  ],
+  "checkedAt": "2026-12-21T05:33:17.000Z"
+}

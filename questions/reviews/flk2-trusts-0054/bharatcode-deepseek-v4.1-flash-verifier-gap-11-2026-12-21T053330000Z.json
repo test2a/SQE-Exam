@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0054",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Trustee Act 2000 ss 11, 15, 22 and 23 on legislation.gov.uk. s 11(1) permits trustees to authorise any person to exercise delegable functions as agent. s 15(1) requires the agency agreement for asset management functions to be in or evidenced in writing; s 15(2) prohibits authorisation unless (a) the trustees have prepared a policy statement giving guidance and (b) the agreement includes a term requiring the agent to secure compliance with it; s 15(4) requires the policy statement to be in or evidenced in writing. s 22(1) requires trustees to keep the arrangements under review and s 22(2) requires consideration of revision/replacement of the policy statement and assessment of compliance. s 23(1) exempts trustees from liability for the agent's acts unless they failed the Sch 1 para 3 duty of care when entering the arrangements or carrying out s 22 duties. B matches these duties. A is wrong (delegation does not transfer all responsibility), C is wrong (no beneficiary consent required), D is wrong (no court order required), E is wrong (s 11 contemplates an agent, not delegation to a co-trustee). Reasoning's subsection citations verified; law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/11",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/15",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/22",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/23"
+  ],
+  "checkedAt": "2026-12-21T05:33:30.000Z"
+}

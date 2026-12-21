@@ -1,7 +1,7 @@
 {
-  "bankVersion": "c7c3e1e4d5c3",
-  "generatedAt": "2026-12-21T05:25:12.132Z",
-  "lastVerifiedAt": "2026-12-21T05:25:12.128Z",
+  "bankVersion": "fd853fb64260",
+  "generatedAt": "2026-12-21T05:57:23.230Z",
+  "lastVerifiedAt": "2026-12-21T05:57:23.230Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -16438,6 +16438,351 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-property-practice-0024",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "property-ethics-and-aml"
+      ],
+      "stem": "A solicitor is instructed by both a buyer and a seller to act on the sale and purchase of the same house directly between them. The parties are unrepresented otherwise, and their interests on price and on the apportionment of risk are potentially adverse. What is the best advice to the solicitor about acting for both parties?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The solicitor must not act for both parties, because a solicitor may not act where there is a conflict of interest or a significant risk of one, and consent cannot cure this."
+        },
+        {
+          "key": "B",
+          "text": "The solicitor may act for both parties provided each consents in writing."
+        },
+        {
+          "key": "C",
+          "text": "The solicitor may act for both so long as the same fee is charged to each."
+        },
+        {
+          "key": "D",
+          "text": "The solicitor may act for both because a conveyancing transaction is a single matter on one file."
+        },
+        {
+          "key": "E",
+          "text": "The solicitor may act for both if a separate file is opened for each party."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Chapter 6 of the SRA Code of Conduct for Solicitors, RELs and RFLs requires a solicitor not to act for a client where there is a conflict of interest or a significant risk of one. Conveyancing between a buyer and seller directly is a classic conflict: the seller wants the highest price and the buyer the lowest, and risk allocation also divides them. Unlike some commercial matters, informed consent of the clients does not displace the prohibition on acting where the conflict is not merely theoretical; the solicitor should decline to act for one party or refer both. Options B and C are wrong because consent and equal fees do not cure the conflict; options D and E wrongly suggest a single file or separate files alter the position.",
+      "whyWrong": {
+        "B": "Written consent does not remove the prohibition on acting in a conflict of interest.",
+        "C": "Charging equal fees has no bearing on whether there is a conflict of interest.",
+        "D": "Treating the transaction as a single matter is exactly what creates the conflict; it does not permit it.",
+        "E": "Separate files do not cure the substantive conflict of interest between the parties."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, Chapter 6 (conflicts of interest)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice — ethics, undertakings and AML",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T05:57:22.959Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:47:47.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0026",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "stamp-duty-land-tax"
+      ],
+      "stem": "In October 2026 a buyer who already owns two buy-to-let flats completes the purchase of a further residential property for GBP 450,000, which she will also let out. She is UK resident and is not replacing her main home. The transaction is not linked to any other purchase. What is the stamp duty land tax payable for the 2026/27 tax year, applying the higher rates for additional dwellings?",
+      "options": [
+        {
+          "key": "A",
+          "text": "GBP 12,500"
+        },
+        {
+          "key": "B",
+          "text": "GBP 22,500"
+        },
+        {
+          "key": "C",
+          "text": "GBP 27,000"
+        },
+        {
+          "key": "D",
+          "text": "GBP 35,000"
+        },
+        {
+          "key": "E",
+          "text": "GBP 45,000"
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Where a buyer already owns another dwelling, the higher rates in Finance Act 2003, Sch 4ZA paras 1 to 3 add a supplemental 5 per cent on the whole chargeable consideration (for 2026/27, with relief where the price is GBP 40,000 or less). Standard tax first: 0 per cent on GBP 125,000 = GBP 0; 2 per cent on the next GBP 125,000 = GBP 2,500; and 5 per cent on the slice from GBP 250,000 to GBP 450,000 (GBP 200,000) = GBP 10,000, giving GBP 12,500. The 5 per cent surcharge is 5 per cent of GBP 450,000 = GBP 22,500, added in full because the price far exceeds the GBP 40,000 threshold. Total = GBP 12,500 + GBP 22,500 = GBP 35,000. Option A forgets the surcharge; option B treats the figure as the surcharge alone; option C understates the total; option E doubles the surcharge.",
+      "whyWrong": {
+        "A": "GBP 12,500 is the standard-rate tax alone and omits the 5 per cent additional-dwelling surcharge entirely.",
+        "B": "GBP 22,500 treats the figure as the surcharge alone but ignores the underlying standard-rate bands.",
+        "C": "GBP 27,000 understates the total by miscalculating the standard-rate or surcharge portion.",
+        "E": "GBP 45,000 applies the 5 per cent surcharge twice to the price."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Finance Act 2003, Sch 4ZA paras 1-3 (higher rates for additional dwellings)",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/14/schedule/4ZA"
+        },
+        {
+          "type": "guidance",
+          "cite": "HMRC, SDLT higher rates for additional properties (2026/27)",
+          "url": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice — stamp duty land tax",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T05:57:23.121Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:47:47.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0027",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "property-ethics-and-aml"
+      ],
+      "stem": "A solicitor acts for a client on the cash purchase of a London flat. The client asks the solicitor to hold GBP 300,000 of the purchase price in the firm's client account pending completion, explaining that the funds come from an offshore company. The solicitor is unable to verify the source of the funds, and the client becomes evasive when asked for documentation. The solicitor nonetheless accepts the money and completes the purchase without making any report. Which statement best describes the solicitor's position under the money laundering regime?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The solicitor may proceed because client account funds are not subject to source-of-funds checks."
+        },
+        {
+          "key": "B",
+          "text": "The solicitor has no obligation because a conveyancing transaction is not a regulated activity under the money laundering regulations."
+        },
+        {
+          "key": "C",
+          "text": "The solicitor has committed a criminal offence by failing to make a suspicious activity report where the knowledge or suspicion thresholds under POCA 2002 are met."
+        },
+        {
+          "key": "D",
+          "text": "The solicitor may rely entirely on the client's oral assurance that the money is legitimate."
+        },
+        {
+          "key": "E",
+          "text": "The solicitor's only duty is to inform the lender, and no reporting obligation arises."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "A solicitor acting in a property transaction is a relevant person under the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 and must carry out customer due diligence, including verifying source of funds. Where the solicitor knows or suspects, or has reasonable grounds to suspect, that funds are proceeds of crime, Proceeds of Crime Act 2002, s 330 imposes a duty to disclose to a nominated officer, and s 328 prohibits entering into an arrangement facilitating the acquisition of criminal property. On these facts the unverifiable offshore source and evasive conduct give reasonable grounds for suspicion, so accepting the money without a suspicious activity report breaches both the 2017 Regulations and POCA. Option A ignores the enhanced due diligence required for high-risk or overseas sources; option B is wrong because conveyancing is a regulated activity; option D is insufficient because oral assurance does not satisfy verification; option E wrongly confines the duty to informing the lender.",
+      "whyWrong": {
+        "A": "Client account funds are precisely where source-of-funds checks are required; the 2017 Regulations do not exempt them.",
+        "B": "Conveyancing is a regulated activity under the 2017 Regulations, so the obligations apply.",
+        "D": "An oral assurance is not adequate verification of source of funds under the 2017 Regulations.",
+        "E": "The duty to report a suspicion under POCA 2002, s 330 arises independently of any lender."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Proceeds of Crime Act 2002, ss 328 and 330",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/330"
+        },
+        {
+          "type": "regulation",
+          "cite": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regs 27-28",
+          "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/27"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice — ethics, undertakings and AML",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T05:57:23.153Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:47:47.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0058",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "pre-completion"
+      ],
+      "stem": "Your firm acts for the buyer of a registered freehold house in England. On 1 September 2026 the buyer's solicitor obtained an official search of the registered title with priority on Form OS1. Completion was delayed and took place 40 working days later, and the buyer's application to register the transfer was lodged the following day. A third party's notice had been entered against the title on the twentieth working day after the search. The buyer asks whether the official search protects the purchase against that notice. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The search protects the buyer indefinitely, because a priority period continues until the buyer is registered as proprietor."
+        },
+        {
+          "key": "B",
+          "text": "The search protects the buyer because contracts had been exchanged before the notice was entered."
+        },
+        {
+          "key": "C",
+          "text": "The search does not protect the buyer, because the priority period expired before the application to register was made and the notice therefore ranks ahead."
+        },
+        {
+          "key": "D",
+          "text": "The search protects the buyer because the notice was entered during the 30-working-day priority period."
+        },
+        {
+          "key": "E",
+          "text": "The search protects only against registered charges, so a notice is unaffected one way or the other."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "An official search with priority is governed by section 72 of the Land Registration Act 2002 and Part 13 of the Land Registration Rules 2003. Section 72(1) protects an application for an entry in the register only if a priority period relates to it and it is made before that period ends; by section 72(2), entries made during the priority period are then postponed to the protected application. Rule 131 defines the priority period as beginning when the search is entered on the day list and ending at midnight on the thirtieth working day afterwards. Here the search was entered on 1 September 2026, so the priority period expired at midnight on the thirtieth working day thereafter. Completion occurred 40 working days later and the application to register was lodged the next day, long after the period had ended. The third party's notice was therefore not postponed and ranks ahead of the buyer's transfer; the solicitor should have renewed the official search before completing. Options A, B, D and E are wrong because the period is not indefinite, exchange alone does not protect, the buyer's late application defeats the section 72 protection, and the protection is not confined to charges.",
+      "whyWrong": {
+        "A": "A priority period is finite; under rule 131 of the Land Registration Rules 2003 it ends at midnight on the thirtieth working day after the search is entered on the day list, not on registration.",
+        "B": "Exchange of contracts creates only a contract interest; it does not postpone a later registered entry. Protection against registered dispositions comes from the priority period under section 72 of the Land Registration Act 2002.",
+        "D": "Section 72 protects the buyer's application only if it is made before the end of the priority period; because the application was lodged later, an entry made even during the period is not postponed.",
+        "E": "An official search with priority protects a registrable disposition against all entries made during the priority period, not only registered charges."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Land Registration Act 2002, s 72",
+          "url": "https://www.legislation.gov.uk/ukpga/2002/9/section/72"
+        },
+        {
+          "type": "regulation",
+          "cite": "Land Registration Rules 2003, rr 131 and 147",
+          "url": "https://www.legislation.gov.uk/uksi/2003/1417/article/131"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice - pre-completion steps and requisitions",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T05:57:23.193Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:47:47.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0070",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "pre-completion"
+      ],
+      "stem": "Your firm acts for the buyer of a registered freehold shop in England. Completion is due tomorrow, and the seller is a private limited company with two directors. The transfer deed sent by the seller's solicitor has been signed on behalf of the company by one director alone, with no witness and no second signature. The seller's solicitor says the company always executes documents in that way and that the other director is abroad. What should the buyer's solicitor advise?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The transfer is validly executed because a director is an authorised signatory and can sign alone for the company."
+        },
+        {
+          "key": "B",
+          "text": "The transfer is validly executed because section 44(5) of the Companies Act 2006 deems a document purporting to be executed by a company to be duly executed in favour of a purchaser."
+        },
+        {
+          "key": "C",
+          "text": "The transfer is not validly executed, so the buyer is entitled to rescind the contract and recover the deposit."
+        },
+        {
+          "key": "D",
+          "text": "The transfer is not validly executed; the company must execute it by two authorised signatories or by a director in the presence of an attesting witness before completion."
+        },
+        {
+          "key": "E",
+          "text": "The buyer may complete because any defect in the company's execution is cured automatically when the buyer is registered as proprietor."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 44(2) of the Companies Act 2006 provides that a document is validly executed by a company if it is signed on behalf of the company by two authorised signatories or by a director in the presence of a witness who attests the signature. Directors are authorised signatories under section 44(3), but one director signing alone does not satisfy either route. The transfer of a legal estate must be by deed (Law of Property Act 1925, s 52), and the company's deed must be executed in accordance with section 44. Section 44(5) deems a document duly executed in favour of a purchaser only where it purports to be signed in accordance with section 44(2); a deed signed by one director without a witness does not so purport. The buyer's solicitor should therefore refuse to complete on this transfer and require the seller company to re-execute it properly, either by two directors or by one director with an attesting witness. Options A, B, C and E are wrong: A treats a single authorised signatory as sufficient; B misreads the deeming protection in section 44(5); C wrongly treats the defect as a right to rescind, when the contract can still be completed with a valid deed; and E wrongly treats registration as curing an invalid deed.",
+      "whyWrong": {
+        "A": "A director is an authorised signatory under section 44(3), but section 44(2) requires two authorised signatories or a director with an attesting witness; one director alone is insufficient.",
+        "B": "The section 44(5) deeming rule applies only to a document that purports to be signed in accordance with section 44(2); this deed has no second signature or witness.",
+        "C": "An invalid transfer does not automatically entitle the buyer to rescind; the contract remains binding and the seller can be required to execute a valid transfer.",
+        "E": "Registration of the buyer does not cure an invalid deed; a legal estate passes only by a validly executed deed."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Companies Act 2006, s 44",
+          "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/44"
+        },
+        {
+          "type": "statute",
+          "cite": "Law of Property Act 1925, s 52",
+          "url": "https://www.legislation.gov.uk/ukpga/1925/20/section/52"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property practice — pre-completion steps and requisitions",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:57:23.230Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:47:47.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-solicitors-accounts-0001",
       "revision": 3,
       "flk": "FLK2",
@@ -18052,6 +18397,521 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-trusts-0032",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "investment-and-delegation"
+      ],
+      "stem": "Under section 4 of the Trustee Act 2000, which of the following are the standard investment criteria a trustee must consider when exercising a power of investment?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The suitability of the kind of investment to the trust and the need for diversification of investments."
+        },
+        {
+          "key": "B",
+          "text": "The maximisation of capital growth in every accounting year."
+        },
+        {
+          "key": "C",
+          "text": "Investment only in government gilts and cash deposits."
+        },
+        {
+          "key": "D",
+          "text": "Obtaining each beneficiary's prior written consent to every investment."
+        },
+        {
+          "key": "E",
+          "text": "Investing exclusively in the settlor's family business."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 4(1) of the Trustee Act 2000 provides that when exercising any power of investment a trustee must have regard to the standard investment criteria. Section 4(3) defines the standard investment criteria as the suitability of the kind of investment to the trust and the need for diversification of investments, in so far as it is appropriate to the trust. Section 3 gives a trustee a general power to make any kind of investment that an absolute owner of the trust property could make, and section 1 imposes a statutory duty of care requiring the trustee to exercise such care and skill as is reasonable in the circumstances. Here the trustee must consider suitability and diversification. Option B is wrong because the duty is not to maximise capital growth every year; option C is wrong because the Act does not restrict trustees to gilts and cash; option D is wrong because a trustee does not need every beneficiary's prior written consent to each investment; and option E is wrong because investing exclusively in the settlor's family business would not satisfy the standard investment criteria.",
+      "whyWrong": {
+        "B": "The duty is not to maximise capital growth in every accounting year; the trustee must have regard to suitability and diversification.",
+        "C": "The Act does not restrict trustees to government gilts and cash deposits.",
+        "D": "A trustee does not need every beneficiary's prior written consent to each investment.",
+        "E": "Investing exclusively in the settlor's family business would not satisfy the standard investment criteria."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Trustee Act 2000, ss 1, 3 and 4",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/4"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — investment and delegation: standard investment criteria",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.229Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:30.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0033",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "purpose-trusts-and-unincorporated-associations"
+      ],
+      "stem": "A testator leaves £10,000 to a local members' sports club, an unincorporated association, for its general purposes. What is the general legal position concerning the gift?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The gift is generally treated as a gift to the members of the association at the date of death, subject to the association's rules, because an unincorporated association has no separate legal personality."
+        },
+        {
+          "key": "B",
+          "text": "The gift is void because an unincorporated association cannot receive property."
+        },
+        {
+          "key": "C",
+          "text": "The gift passes to the Crown as bona vacantia because the club is not a legal person."
+        },
+        {
+          "key": "D",
+          "text": "The gift is valid only if the club is a registered charity."
+        },
+        {
+          "key": "E",
+          "text": "The gift is held on resulting trust for the testator's residuary beneficiaries in every case."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "An unincorporated association is not a separate legal entity. In Conservative and Unionist Central Office v Burrell [1982] 1 WLR 522 an unincorporated association was described as two or more persons bound together for one or more common purposes, not being a partnership, by rules which determine control of its assets. A gift to such an association is generally construed as a gift to its members at the date of the gift, subject to the association's constitution, unless the gift is for purposes that are not charitable and the members cannot take beneficially. Here the gift is generally treated as a gift to the members at the date of death, subject to the club's rules. Option B is wrong because an unincorporated association can receive property through its members or trustees; option C is wrong because the gift does not pass to the Crown as bona vacantia; option D is wrong because charitable registration is not required for the gift to be valid; and option E is wrong because a resulting trust does not arise in every case.",
+      "whyWrong": {
+        "B": "An unincorporated association can receive property through its members or holding trustees; the gift is not void.",
+        "C": "The gift does not pass to the Crown as bona vacantia merely because the club is unincorporated.",
+        "D": "Charitable registration is not required for the gift to be valid.",
+        "E": "A resulting trust does not arise in every case; the gift is generally treated as a gift to the members subject to the rules."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Conservative and Unionist Central Office v Burrell [1982] 1 WLR 522"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — purpose trusts and unincorporated associations: gifts to associations",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.361Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:30.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0042",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "investment-and-delegation"
+      ],
+      "stem": "Under section 4 of the Trustee Act 2000, what standard investment criteria must trustees consider when exercising their investment powers?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The suitability of the investment to the trust and the need for diversification of investments, so far as appropriate to the circumstances of the trust."
+        },
+        {
+          "key": "B",
+          "text": "Only the rate of return offered by the investment."
+        },
+        {
+          "key": "C",
+          "text": "Only the wishes of the settlor, regardless of the interests of the beneficiaries."
+        },
+        {
+          "key": "D",
+          "text": "Only the tax position of the trustees."
+        },
+        {
+          "key": "E",
+          "text": "Only the advice of the beneficiaries."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 4 of the Trustee Act 2000 sets out the standard investment criteria that trustees must consider when exercising their general power of investment and any other power of investment. The criteria are the suitability of the investment to the trust and the need for diversification of investments of the trust, in so far as is appropriate to the circumstances of the trust. Section 4(2) requires trustees to review the investments of the trust from time to time and consider whether they should be varied, and section 4(1) requires them to have regard to the standard investment criteria (defined in section 4(3)). Section 5 requires trustees to obtain and consider proper advice about the way in which the power should be exercised unless they reasonably conclude that it is unnecessary or inappropriate to do so. Here the standard investment criteria are suitability and diversification. Option B is wrong because the rate of return alone is not the test; option C is wrong because trustees must act in the best interests of the beneficiaries and consider the standard investment criteria; option D is wrong because the trustees' own tax position is not the test; and option E is wrong because the beneficiaries' advice alone is not the standard.",
+      "whyWrong": {
+        "B": "The rate of return alone is not the standard investment criteria under section 4.",
+        "C": "The settlor's wishes alone do not displace the trustees' duty to consider the standard investment criteria and the beneficiaries' interests.",
+        "D": "The trustees' own tax position is not the standard investment criteria.",
+        "E": "The advice of the beneficiaries alone is not the standard investment criteria."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Trustee Act 2000, s 4",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/4"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — investment and delegation: standard investment criteria",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.383Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:30.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0043",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "purpose-trusts-and-unincorporated-associations"
+      ],
+      "stem": "Why are non-charitable purpose trusts generally void in English law?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because a settlor cannot create a trust for more than one purpose."
+        },
+        {
+          "key": "B",
+          "text": "Because a trust must always be for the benefit of the settlor's family."
+        },
+        {
+          "key": "C",
+          "text": "Because they offend the beneficiary principle, as there is no ascertainable beneficiary to enforce the trust, and they may also infringe the rule against perpetuities."
+        },
+        {
+          "key": "D",
+          "text": "Because only the Crown may create a trust for a purpose."
+        },
+        {
+          "key": "E",
+          "text": "Because a purpose trust must always be registered with the Charity Commission."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "A trust must generally have beneficiaries who can enforce it, because the court needs someone before it to enforce the trustee's duties. This is known as the beneficiary principle, explained by Grant MR in Morice v Bishop of Durham (1804) 9 Ves 399 and applied in Re Astor's Settlement Trusts [1952] Ch 534. A trust for a purpose rather than for ascertainable beneficiaries therefore generally fails, because there is no person with standing to enforce it, and it may also offend the rule against perpetuities where it is not limited to the perpetuity period. There are limited anomalous exceptions for certain purposes such as the maintenance of graves and animals, and charitable purpose trusts are enforceable by the Charity Commission and are not subject to the same objections. Here non-charitable purpose trusts are generally void because of the beneficiary principle and the perpetuity rule. Option A is wrong because a trust may have multiple purposes; option B is wrong because a trust need not benefit the settlor's family; option D is wrong because the Crown is not the only creator of purpose trusts; and option E is wrong because non-charitable purpose trusts are not registrable with the Charity Commission.",
+      "whyWrong": {
+        "A": "A trust may be for more than one purpose; the objection is not the number of purposes.",
+        "B": "A trust need not be for the benefit of the settlor's family.",
+        "D": "The Crown is not the only person who may create a trust for a purpose.",
+        "E": "Non-charitable purpose trusts are not registrable with the Charity Commission; charitable trusts are."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Morice v Bishop of Durham (1804) 9 Ves 399; Re Astor's Settlement Trusts [1952] Ch 534"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — purpose trusts and unincorporated associations: beneficiary principle",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.402Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:30.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0045",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "tracing-and-following"
+      ],
+      "stem": "What is the distinction between following and tracing in the law of trusts?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Following applies only to land, while tracing applies only to money."
+        },
+        {
+          "key": "B",
+          "text": "Following is a remedy, while tracing is a cause of action."
+        },
+        {
+          "key": "C",
+          "text": "Following is available only in equity, while tracing is available only at common law."
+        },
+        {
+          "key": "D",
+          "text": "Following is the process of tracking the same asset through successive hands, while tracing is the process of identifying the value of the claimant's property in substituted assets, such as proceeds of sale."
+        },
+        {
+          "key": "E",
+          "text": "Following and tracing are identical and the terms are interchangeable."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Following and tracing are distinct processes used to identify and recover trust property. Following is the process of tracking the same asset through successive hands, for example where a trustee transfers a painting to a third party and the beneficiary follows the painting into the third party's hands. Tracing is the process of identifying the value of the claimant's property in substituted assets, for example where the trustee sells the painting and the beneficiary traces the proceeds of sale into a bank account or into another asset purchased with those proceeds. Tracing is not a remedy in itself but a process of identification; it is available at common law and in equity, although the equitable rules are more flexible and may permit tracing through mixed funds. The beneficiary must still establish a proprietary or personal claim once the asset or its traceable substitute is identified. Here following tracks the same asset, while tracing identifies value in substitutes. Option A is wrong because both processes apply to different forms of property; option B is wrong because tracing is a process, not a cause of action; option C is wrong because tracing is available at common law and in equity; and option E is wrong because the terms describe different processes.",
+      "whyWrong": {
+        "A": "Both following and tracing can apply to different forms of property, not only land or money respectively.",
+        "B": "Tracing is a process of identification, not a cause of action; following is also a process.",
+        "C": "Tracing is available at common law as well as in equity.",
+        "E": "Following and tracing are distinct processes, not interchangeable terms."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Foskett v McKeown [2001] 1 AC 102; Re Diplock [1948] Ch 465"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — tracing and following: distinction between following and tracing",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.420Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:30.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0054",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "investment-and-delegation"
+      ],
+      "stem": "Trustees wish to delegate the management of the trust's investment portfolio to an investment manager under section 11 of the Trustee Act 2000. What must the trustees do to comply with their duties when delegating?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nothing beyond appointing a reputable manager, because delegation transfers all responsibility to the agent."
+        },
+        {
+          "key": "B",
+          "text": "Prepare a written statement of the policy the agent is to follow, and review the agent's performance and the arrangements periodically."
+        },
+        {
+          "key": "C",
+          "text": "Obtain the consent of every beneficiary before delegating."
+        },
+        {
+          "key": "D",
+          "text": "Apply to the court for an order authorising the delegation."
+        },
+        {
+          "key": "E",
+          "text": "Delegate only to a fellow trustee."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 11 of the Trustee Act 2000 allows trustees to authorise an agent to exercise their investment functions, and sections 15 and 22 impose duties on the trustees when delegating. Under section 15(2), the trustees must not authorise an agent to exercise asset management functions unless they have prepared a policy statement giving guidance as to how the functions should be exercised, and the agency agreement includes a term requiring the agent to secure compliance with it; section 15(1) requires the agency agreement to be in or evidenced in writing and section 15(4) requires the policy statement to be in or evidenced in writing. Section 22(1) requires the trustees to keep the arrangements under review, and section 22(2) requires them to consider whether the policy statement needs to be revised or replaced and to assess whether it is being complied with. The trustees must also exercise care when selecting the agent and must not delegate functions that are not delegable. If the trustees comply with these duties, section 23 provides that they are not liable for any act or default of the agent, although they remain liable if they fail to comply with their duties. Here the trustees must prepare a written policy statement and review the agent's performance. Option A is wrong because delegation does not transfer all responsibility; option C is wrong because beneficiary consent is not required; option D is wrong because court authorisation is not required; and option E is wrong because delegation is to an agent, not to a fellow trustee as such.",
+      "whyWrong": {
+        "A": "Delegation does not transfer all responsibility; the trustees must comply with their statutory duties when delegating.",
+        "C": "Beneficiary consent is not required for delegation of investment management under section 11.",
+        "D": "Court authorisation is not required for delegation under section 11 of the Trustee Act 2000.",
+        "E": "Delegation under section 11 is to an agent, and a fellow trustee is not the statutory agent contemplated by the delegation provisions."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Trustee Act 2000, ss 11, 15, 22 and 23",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/15"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — investment and delegation: duties on delegating investment management",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.442Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:30.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0055",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "purpose-trusts-and-unincorporated-associations"
+      ],
+      "stem": "A testator leaves land on trust to be used as a sports ground for the employees of a named company and their families. The employees are identifiable and the trust gives them a direct benefit. Is the trust valid?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, because all non-charitable purpose trusts are void for uncertainty of objects."
+        },
+        {
+          "key": "B",
+          "text": "No, because employees cannot be beneficiaries of a trust."
+        },
+        {
+          "key": "C",
+          "text": "Yes, because the trust may be valid under the principle in Re Denley's Trust Deed, as it confers a direct benefit on ascertainable beneficiaries and is not a pure purpose trust."
+        },
+        {
+          "key": "D",
+          "text": "Yes, because it is a charitable trust for the promotion of sport."
+        },
+        {
+          "key": "E",
+          "text": "No, because a trust of land must be for a charitable purpose."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Non-charitable purpose trusts are generally void because they lack ascertainable beneficiaries who can enforce the trust and because they may infringe the rule against perpetuities. However, in Re Denley's Trust Deed [1969] 1 Ch 373 Goff J recognised an exception where a trust, although expressed as a purpose, confers a direct and tangible benefit on ascertainable individuals and is not merely a pure purpose trust. In that case land was held for the use of employees of a company as a sports ground, and the trust was held valid because the employees were ascertainable beneficiaries who could enforce it. Whether a trust falls within the Re Denley principle depends on the terms of the trust and whether the benefit is sufficiently direct and personal to identifiable individuals. Here the sports ground is for the employees of a named company and their families, who are ascertainable, and the trust gives them a direct benefit, so it may be valid. Option A is wrong because Re Denley recognises an exception; option B is wrong because employees can be beneficiaries; option D is wrong because the trust is for a private group of employees, not a charitable purpose for the public; and option E is wrong because a trust of land need not be charitable to be valid.",
+      "whyWrong": {
+        "A": "Not all non-charitable purpose trusts are void; Re Denley recognises an exception where ascertainable individuals receive a direct benefit.",
+        "B": "Employees can be beneficiaries of a trust where they are ascertainable and the trust confers a benefit on them.",
+        "D": "The trust benefits a private group of employees and their families rather than the public, so it is not charitable.",
+        "E": "A trust of land does not have to be charitable; it may be a valid private trust if the requirements are met."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Re Denley's Trust Deed [1969] 1 Ch 373"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — purpose trusts and unincorporated associations: Re Denley exception",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.464Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:30.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0057",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "tracing-and-following"
+      ],
+      "stem": "A trustee wrongfully uses £50,000 of trust money to pay premiums on a life insurance policy on his own life. The policy matures on his death and pays £1,000,000 to his estate. The beneficiaries wish to claim a share of the proceeds. What is their position in equity?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They may recover only the original £50,000, because tracing is limited to the original sum."
+        },
+        {
+          "key": "B",
+          "text": "They may elect to take a proportionate share of the £1,000,000 traceable proceeds, because the trust money contributed to the acquisition of the policy proceeds."
+        },
+        {
+          "key": "C",
+          "text": "They have no claim, because the policy was on the trustee's own life."
+        },
+        {
+          "key": "D",
+          "text": "They may claim the whole £1,000,000 regardless of the proportion of premiums paid with trust money."
+        },
+        {
+          "key": "E",
+          "text": "They may recover only the surrender value of the policy at the date of the breach."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "In Foskett v McKeown [2001] 1 AC 102 the House of Lords held that where trust money is used to pay premiums on a life insurance policy, the beneficiaries can trace the trust money into the policy proceeds and elect either to take a proportionate share of the proceeds or to assert a lien for the amount of the trust money. The beneficiaries are not limited to recovering the original sum or a lien; they may claim the traceable product of their money. The proportionate share depends on the proportion of the premiums paid with trust money compared with the total premiums paid. The right to trace is an equitable proprietary claim and does not depend on the trustee's intention or on the beneficiary's consent. Here £50,000 of trust money was used to pay premiums, and the beneficiaries may trace that money into the £1,000,000 policy proceeds and claim the proportionate share attributable to the trust money. Option A is wrong because the beneficiaries are not limited to the original sum; option C is wrong because the policy being on the trustee's life does not prevent tracing; option D is wrong because the claim is proportionate to the trust money's contribution, not the whole proceeds; and option E is wrong because the claim is not limited to the surrender value.",
+      "whyWrong": {
+        "A": "The beneficiaries are not limited to the original £50,000; they may claim the traceable proceeds of the trust money.",
+        "C": "The fact that the policy was on the trustee's own life does not prevent the beneficiaries from tracing trust money used to pay the premiums.",
+        "D": "The beneficiaries' proprietary claim is proportionate to the contribution of trust money, not the whole £1,000,000.",
+        "E": "The claim is not limited to the surrender value at the date of breach; the beneficiaries can trace into the eventual proceeds."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Foskett v McKeown [2001] 1 AC 102"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — tracing and following: tracing into insurance proceeds",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.488Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:30.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-wills-and-administration-of-estates-0001",
       "revision": 2,
       "flk": "FLK2",
@@ -18578,6 +19438,591 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-10T14:30:00.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0071",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "administration-of-estates"
+      ],
+      "stem": "A deceased person died leaving a valid will that appoints two people as executors. Who is entitled to administer the estate?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The deceased's next of kin, because they inherit the estate on intestacy."
+        },
+        {
+          "key": "B",
+          "text": "The local authority for the area where the deceased lived."
+        },
+        {
+          "key": "C",
+          "text": "The beneficiaries under the will, who may administer the estate without any grant."
+        },
+        {
+          "key": "D",
+          "text": "The Crown, because all estates are administered by the Crown until a grant is obtained."
+        },
+        {
+          "key": "E",
+          "text": "The executors named in the will, who obtain a grant of probate from the Probate Registry."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Where a person dies leaving a valid will, the will usually appoints one or more executors to administer the estate. The executors derive their authority from the will, but they must obtain a grant of probate from the Probate Registry before they can deal with the deceased's assets, such as selling land or closing bank accounts. Once probate is granted, the executors have authority to collect the deceased's assets, pay debts, inheritance tax and administration expenses, and distribute the estate in accordance with the will. If there are no executors or they renounce or predecease the deceased, the court may grant letters of administration to an administrator, often a beneficiary or next of kin. Here the executors named in the will are entitled to administer the estate by obtaining a grant of probate. Option A is wrong because next of kin administer on intestacy, not where there is a valid will appointing executors; option B is wrong because the local authority has no general role in administering estates; option C is wrong because beneficiaries cannot administer the estate without a grant; and option D is wrong because the Crown does not administer every estate.",
+      "whyWrong": {
+        "A": "Next of kin are relevant on intestacy, not where a valid will appoints executors.",
+        "B": "The local authority has no general role in administering a deceased person's estate.",
+        "C": "Beneficiaries cannot administer the estate without a grant of representation.",
+        "D": "The Crown does not administer every estate; executors appointed by the will obtain probate."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Administration of Estates Act 1925, s 1; Senior Courts Act 1981, s 105",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/1"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — administration of estates: executors and probate",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.515Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:17.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0073",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "estate-accounts-and-distribution"
+      ],
+      "stem": "A personal representative is administering a solvent estate. Which statement correctly describes the order of distribution?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Funeral, testamentary and administration expenses and the deceased's debts are discharged before the net residuary estate is distributed to the residuary beneficiaries, subject to the terms of the will."
+        },
+        {
+          "key": "B",
+          "text": "Residuary beneficiaries are paid first, and the deceased's debts are paid only if money remains."
+        },
+        {
+          "key": "C",
+          "text": "Specific beneficiaries receive their gifts before the deceased's funeral expenses are paid."
+        },
+        {
+          "key": "D",
+          "text": "The deceased's debts are paid from the beneficiaries' own assets if the estate is insufficient."
+        },
+        {
+          "key": "E",
+          "text": "Inheritance tax is never payable from the estate; it is always paid by the beneficiaries personally."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "When administering a solvent estate, the personal representatives must collect the deceased's assets, pay funeral and testamentary expenses, administration expenses and the deceased's debts and liabilities, including any inheritance tax payable by the estate, and then distribute the balance in accordance with the will or the intestacy rules. The order in which the burden of debts and expenses falls on different types of gift may be affected by the terms of the will and by statute, but the general principle is that the net estate is ascertained after liabilities are discharged before the residue is distributed. Beneficiaries do not receive their gifts before the estate's liabilities are paid, and they are not personally liable for the deceased's debts, although they may be liable to return property if the estate is administered incorrectly. Here expenses and debts are discharged before the net residuary estate is distributed. Option B is wrong because residuary beneficiaries are not paid before debts; option C is wrong because funeral expenses are paid before specific gifts; option D is wrong because beneficiaries are not generally liable for the deceased's debts from their own assets; and option E is wrong because inheritance tax may be payable from the estate.",
+      "whyWrong": {
+        "B": "The deceased's debts and expenses must be paid before the residuary estate is distributed.",
+        "C": "Funeral expenses are paid before specific gifts are distributed.",
+        "D": "Beneficiaries are not generally liable for the deceased's debts from their own assets.",
+        "E": "Inheritance tax may be payable from the estate; it is not always paid personally by beneficiaries."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Administration of Estates Act 1925, s 34 and Sch 1; Inheritance Tax Act 1984, s 211",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/34"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — estate accounts and distribution: order of payment",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.541Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:17.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0075",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "inheritance-tax-reliefs"
+      ],
+      "stem": "Which statement best describes business property relief for inheritance tax?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It applies only to cash held in a bank account."
+        },
+        {
+          "key": "B",
+          "text": "It relieves only agricultural land and buildings."
+        },
+        {
+          "key": "C",
+          "text": "It is available only where the transferor dies intestate."
+        },
+        {
+          "key": "D",
+          "text": "It can give 100 per cent relief on qualifying unquoted shares in a trading company and 50 per cent relief on certain other qualifying business assets, subject to the statutory conditions and the £2.5 million cap for combined business and agricultural property from 6 April 2026."
+        },
+        {
+          "key": "E",
+          "text": "It applies only to gifts made more than seven years before death."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Business property relief is a relief from inheritance tax available on the transfer of certain business assets, including unquoted shares in a trading company, an unquoted business or partnership interest, and certain quoted shares giving control of a company. Where the conditions are met, including the minimum period of ownership (generally two years), relief may be given at 100 per cent or 50 per cent depending on the type of property. For transfers on or after 6 April 2026, the Finance Act 2026 reforms provide that 100 per cent relief is available on the first £2.5 million of combined business and agricultural property, with 50 per cent relief on the excess. The relief is not limited to cash, agricultural land or intestacy, and can apply to lifetime transfers as well as death.Here business property relief can give 100 per cent relief on qualifying unquoted trading company shares and 50 per cent on certain other business assets, subject to the conditions and the cap. Option A is wrong because cash is not qualifying business property; option B is wrong because agricultural property relief is a separate relief; option C is wrong because business property relief is not limited to intestacy; and option E is wrong because business property relief can apply to lifetime transfers as well as on death.",
+      "whyWrong": {
+        "A": "Cash held in a bank account is not qualifying business property for business property relief.",
+        "B": "Agricultural property relief is a separate relief from business property relief.",
+        "C": "Business property relief is not limited to cases of intestacy.",
+        "E": "Business property relief can apply to lifetime transfers as well as to transfers on death."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, ss 103-114 (business property relief); Finance Act 2026, s 65 and Sch 12",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/103"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — inheritance tax reliefs: business property relief",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.570Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:17.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0077",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "post-death-variations"
+      ],
+      "stem": "Which statement correctly describes a deed of variation of a will for inheritance tax purposes?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It may be made at any time within ten years after the deceased's death."
+        },
+        {
+          "key": "B",
+          "text": "It must be made for valuable consideration to be effective."
+        },
+        {
+          "key": "C",
+          "text": "It must be made within two years after the deceased's death, in writing, signed by the persons who would otherwise benefit, and must satisfy the requirements of section 142 of the Inheritance Tax Act 1984 to be treated as made by the deceased for inheritance tax purposes."
+        },
+        {
+          "key": "D",
+          "text": "It can be made orally if all beneficiaries agree."
+        },
+        {
+          "key": "E",
+          "text": "It automatically disclaims the deceased's debts."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "A deed of variation, also known as an instrument of variation, allows beneficiaries under a will or intestacy to redirect their entitlement to another person. Section 142 of the Inheritance Tax Act 1984 provides that where a variation is made within two years after the deceased's death, the variation is treated for inheritance tax purposes as if it had been effected by the deceased, provided the requirements of the section are met. The variation must be in writing, must be signed by the persons who would otherwise be entitled to the property, and must not be made for consideration in money or money's worth. Similar provision is made for capital gains tax by section 62 of the Taxation of Chargeable Gains Act 1992. A deed of variation can therefore be used to redirect inheritance in a tax-efficient way within the two-year window. Here the statement in option C correctly describes the requirements. Option A is wrong because the period is two years, not ten; option B is wrong because a variation for consideration does not qualify; option D is wrong because the variation must be in writing; and option E is wrong because a variation does not disclaim the deceased's debts.",
+      "whyWrong": {
+        "A": "The variation must be made within two years of death, not ten years.",
+        "B": "A variation made for valuable consideration does not qualify for the tax treatment under section 142.",
+        "D": "The variation must be in writing; an oral variation is not sufficient.",
+        "E": "A deed of variation does not disclaim the deceased's debts."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, s 142; Taxation of Chargeable Gains Act 1992, s 62",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/142"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — post-death variations: deed of variation",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.597Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:17.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0082",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "administration-of-estates"
+      ],
+      "stem": "A man dies intestate in England and Wales. He has no spouse or civil partner and no children or other issue. Both of his parents are still alive. Who is entitled to his estate under the intestacy rules?",
+      "options": [
+        {
+          "key": "A",
+          "text": "His brothers and sisters, because they are next in line after a spouse and children."
+        },
+        {
+          "key": "B",
+          "text": "His parents, who take the whole estate equally, because they are the next entitled relatives where there is no spouse and no issue."
+        },
+        {
+          "key": "C",
+          "text": "The Crown, because there is no spouse or issue."
+        },
+        {
+          "key": "D",
+          "text": "His parents and brothers and sisters in equal shares."
+        },
+        {
+          "key": "E",
+          "text": "The local authority, which holds the estate on statutory trusts."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "The intestacy rules for England and Wales are set out in section 46 of the Administration of Estates Act 1925. Where the intestate leaves no spouse or civil partner and no issue, the estate is held on the statutory trusts for the intestate's parents. If both parents survive, they take the whole estate in equal shares. Brothers and sisters, or their issue, take only if there is no surviving parent, and more remote relatives take in a prescribed order after that. If no relatives within the statutory categories survive, the estate passes to the Crown as bona vacantia. The order of distribution is therefore spouse and issue first, then parents, then siblings and their issue, then grandparents, then uncles and aunts and their issue, and finally the Crown. Here the intestate's parents are both alive, so they take the whole estate equally and the siblings take nothing. Option A is wrong because siblings come after parents; option C is wrong because the Crown takes only if no entitled relatives survive; option D is wrong because parents exclude siblings; and option E is wrong because the local authority does not take on intestacy in this situation.",
+      "whyWrong": {
+        "A": "Brothers and sisters take only if there is no surviving parent; the parents are entitled first.",
+        "C": "The Crown takes as bona vacantia only if no relatives within the statutory categories survive.",
+        "D": "Parents exclude siblings under the statutory order of distribution, so the estate is not shared between them.",
+        "E": "The local authority does not take the estate on intestacy where surviving parents exist."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Administration of Estates Act 1925, s 46",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — administration of estates: intestacy where no spouse or issue",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.640Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:17.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0084",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "estate-accounts-and-distribution"
+      ],
+      "stem": "An executor has paid the debts and inheritance tax and wishes to transfer the deceased's house to a beneficiary in satisfaction of the beneficiary's entitlement under the will. What document should the executor use to vest the legal estate in the beneficiary?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A deed of gift executed by the executor."
+        },
+        {
+          "key": "B",
+          "text": "A new will made by the executor."
+        },
+        {
+          "key": "C",
+          "text": "A contract of sale between the executor and the beneficiary."
+        },
+        {
+          "key": "D",
+          "text": "A written assent by the personal representative, which vests the deceased's legal estate in the beneficiary."
+        },
+        {
+          "key": "E",
+          "text": "A court order of distribution."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 36 of the Administration of Estates Act 1925 provides that a personal representative may give an assent in writing to the vesting of any estate or interest in real estate in the person entitled to it under the will or intestacy. An assent is the appropriate document where the executor or administrator transfers land to a beneficiary in satisfaction of their entitlement, rather than selling it to a purchaser. The assent must be in writing, signed by the personal representative, and must identify the property and the beneficiary; it operates to vest the legal estate in the beneficiary without the need for a conveyance. A deed of gift is unnecessary because the beneficiary is already entitled under the will. Here the executor should use a written assent. Option A is wrong because a deed of gift is not the statutory mechanism; option B is wrong because the executor cannot make a new will for the deceased; option C is wrong because this is not a sale; and option E is wrong because a court order is not required for an assent.",
+      "whyWrong": {
+        "A": "A deed of gift is not the statutory instrument for transferring land to a beneficiary; a written assent under section 36 is appropriate.",
+        "B": "The executor cannot make a new will for the deceased; the beneficiary takes under the deceased's will.",
+        "C": "This is a distribution to a beneficiary in satisfaction of an entitlement, not a sale to a purchaser, so a contract of sale is not the right document.",
+        "E": "A court order is not required for a personal representative to give an assent."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Administration of Estates Act 1925, s 36",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/36"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — estate accounts and distribution: assent vesting land in beneficiary",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.683Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:17.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0086",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "inheritance-tax-reliefs"
+      ],
+      "stem": "A retired man regularly pays his grandchildren's school fees out of his surplus pension income. The payments are made habitually, do not reduce his usual standard of living, and are made without any legal obligation. Are these payments exempt from inheritance tax?",
+      "options": [
+        {
+          "key": "A",
+          "text": "No, because every lifetime gift is a potentially exempt transfer and becomes chargeable if made within seven years of death."
+        },
+        {
+          "key": "B",
+          "text": "Yes, because they are normal expenditure out of income, made habitually, and do not reduce the donor's standard of living, so the exemption in section 21 of the Inheritance Tax Act 1984 applies."
+        },
+        {
+          "key": "C",
+          "text": "No, because school fees are never exempt from inheritance tax."
+        },
+        {
+          "key": "D",
+          "text": "Yes, because payments for education are charitable payments."
+        },
+        {
+          "key": "E",
+          "text": "No, because only payments under a legal obligation are exempt."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 21 of the Inheritance Tax Act 1984 exempts transfers of value made by a transferor which are shown to be normal expenditure out of income. To qualify, the transfer must be part of the transferor's normal expenditure, made out of income, and the transferor must be left with sufficient income to maintain their usual standard of living. The exemption is not limited to a fixed amount and can cover regular payments such as school fees, insurance premiums or gifts to family members, provided the payments are habitual and funded from income rather than capital. There is no requirement that the payments be made under a legal obligation. In determining whether the payments are normal expenditure, the pattern of giving and the donor's income and expenditure are considered. Here the retired man regularly pays the fees from surplus pension income, habitually and without reducing his standard of living, so the payments fall within the exemption. Option A is wrong because the normal expenditure out of income exemption removes the payments from the charge; option C is wrong because school fees can qualify; option D is wrong because the payments are private gifts to grandchildren, not charitable payments; and option E is wrong because a legal obligation is not required.",
+      "whyWrong": {
+        "A": "The normal expenditure out of income exemption can take the payments outside the potentially exempt transfer rules.",
+        "C": "School fees are not excluded from the section 21 exemption where the conditions are satisfied.",
+        "D": "Payments of the grandchildren's school fees are private gifts, not charitable payments to a charity.",
+        "E": "A legal obligation is not required; the key requirements are that the payments are normal expenditure out of income and leave the donor with enough income to maintain their usual standard of living."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, s 21",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/21"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — inheritance tax reliefs: normal expenditure out of income",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.725Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:17.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0088",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "post-death-variations"
+      ],
+      "stem": "Three years after a woman's death, her adult beneficiaries agree in writing to redirect part of the estate to another family member. They want the redirection to be effective for inheritance tax purposes. What is the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The variation is effective for inheritance tax because the beneficiaries all agree in writing."
+        },
+        {
+          "key": "B",
+          "text": "The variation is effective for inheritance tax if the executors consent."
+        },
+        {
+          "key": "C",
+          "text": "The variation is effective for inheritance tax because there is no time limit for deeds of variation."
+        },
+        {
+          "key": "D",
+          "text": "The two-year time limit for a variation under section 142 of the Inheritance Tax Act 1984 has expired, so the redirection is not effective for inheritance tax and is treated as a disposition by the beneficiaries."
+        },
+        {
+          "key": "E",
+          "text": "The variation is effective for inheritance tax if the court approves it after the two-year period in every case."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Section 142 of the Inheritance Tax Act 1984 allows the beneficiaries of a deceased person's estate to vary the devolution of the estate for inheritance tax purposes by an instrument in writing made within two years after the death. If the variation is made within that period and the requirements are met, the estate is treated for inheritance tax purposes as if the variation had been made by the deceased's will or intestacy. Once the two-year period has expired, section 142 no longer applies, and a later redistribution is generally treated as a disposition by the beneficiaries of their own interests, which may have its own inheritance tax consequences. Here the variation was made three years after death, so it is outside section 142 and is not effective for inheritance tax. Option A is wrong because written agreement alone is insufficient after two years; option B is wrong because executor consent does not extend the time limit; option C is wrong because the two-year limit applies; and option E is wrong because the court cannot approve a late variation for section 142 purposes in every case.",
+      "whyWrong": {
+        "A": "Written agreement of the beneficiaries is not enough where the two-year time limit in section 142 has expired.",
+        "B": "Executor consent does not extend the statutory two-year period.",
+        "C": "Section 142 imposes a two-year time limit for a variation to be effective for inheritance tax.",
+        "E": "The court does not have a general power to extend the two-year period for section 142 purposes."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, s 142",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/142"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — post-death variations: two-year time limit",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.761Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:17.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0093",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "administration-of-estates"
+      ],
+      "stem": "An intestate dies leaving a spouse and two children. The net estate, excluding personal chattels, is £500,000. Which statement best describes the spouse's entitlement under the Administration of Estates Act 1925?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The spouse takes £250,000 and the children take £250,000."
+        },
+        {
+          "key": "B",
+          "text": "The spouse takes the personal chattels, a statutory legacy of £322,000 and half of the remaining £178,000 (£89,000), and the children share the other £89,000 on statutory trusts."
+        },
+        {
+          "key": "C",
+          "text": "The spouse takes the whole £500,000 and the children take nothing."
+        },
+        {
+          "key": "D",
+          "text": "The spouse takes only £322,000 and the children take £178,000."
+        },
+        {
+          "key": "E",
+          "text": "The spouse takes nothing because the deceased left children."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Under section 46(1) of the Administration of Estates Act 1925, where an intestate leaves a spouse and issue, the spouse takes the personal chattels absolutely, a statutory legacy (currently £322,000 for deaths on or after 26 July 2023) with interest, and one half of the residuary estate absolutely; the other half of the residue is held on statutory trusts for the children. Here the net estate excluding personal chattels is £500,000. After deducting the statutory legacy of £322,000, the residue is £500,000 minus £322,000, which is £178,000. The spouse takes half of that residue, £89,000, in addition to the £322,000, making £411,000 in total excluding personal chattels, and the children share the remaining £89,000. Option A is wrong because the estate is not divided equally between spouse and children; option C is wrong because the children are entitled to half the residue; option D is wrong because the spouse is also entitled to half the residue; and option E is wrong because the spouse takes a substantial entitlement.",
+      "whyWrong": {
+        "A": "The estate is not divided equally as £250,000 each between spouse and children; the statutory legacy and residue rules apply.",
+        "C": "The children are entitled to half of the residue, so the spouse does not take the whole estate.",
+        "D": "The spouse is also entitled to half of the residue after deducting the statutory legacy, not just the legacy.",
+        "E": "The spouse takes the personal chattels, the statutory legacy and half the residue even where there are children."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Administration of Estates Act 1925, s 46(1)",
+          "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — administration of estates: intestacy spouse and children",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T05:49:12.790Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T05:33:17.000Z",
         "disputesResolved": 0
       }
     }

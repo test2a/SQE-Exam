@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0058",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Verified LRA 2002 s 72(1): an application for an entry is protected only if it relates to a priority period and is made before the end of that period; s 72(2) postpones entries made during the priority period to a protected application. Verified LRR 2003 r 131: the priority period begins when the official search is entered on the day list and ends at midnight on the 30th working day thereafter; r 147 prescribes Form OS1/OS2 for an official search with priority by a purchaser. On the facts the search entered on 1 September 2026 gave a period ending at midnight on the 30th working day (14 October 2026, excluding weekends). The third party's notice entered on the 20th working day (29 September 2026) was during the period, but completion 40 working days later (28 October 2026) and the application lodged the next day (29 October 2026) were after the period expired. Because the application was not made before the end of the priority period, it is unprotected and the notice is not postponed; the buyer should have renewed the search before completion. C is correct. A (indefinite protection), B (exchange alone protects), D (notice during period suffices regardless of late application) and E (protection limited to charges) are each wrong for distinct reasons. In scope for FLK2 pre-completion.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/72",
+    "https://www.legislation.gov.uk/uksi/2003/1417/article/131",
+    "https://www.legislation.gov.uk/uksi/2003/1417/article/147"
+  ],
+  "checkedAt": "2026-12-21T05:47:47.000Z"
+}

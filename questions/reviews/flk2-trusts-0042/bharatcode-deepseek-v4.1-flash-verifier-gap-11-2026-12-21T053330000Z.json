@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0042",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-11",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Trustee Act 2000 s 4 on legislation.gov.uk: s 4(3)(a)-(b) defines the standard investment criteria as suitability to the trust of investments of the same kind as the particular investment and of that particular investment, and the need for diversification so far as appropriate to the circumstances of the trust; s 4(2) requires periodic review; s 5 requires proper advice unless unnecessary/inappropriate. A accurately states the two limbs (slight paraphrase of 'suitability to the trust' as 'suitability of the investment to the trust' is immaterial and does not create a second defensible answer). B (rate of return alone), C (settlor's wishes alone), D (trustees' tax position alone) and E (beneficiaries' advice alone) are each wrong for a distinct reason. Reasoning accurate; law current at 2026-12-14. Note: substantively overlaps with flk2-trusts-0032 but is independently sound.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/4",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/5"
+  ],
+  "checkedAt": "2026-12-21T05:33:30.000Z"
+}

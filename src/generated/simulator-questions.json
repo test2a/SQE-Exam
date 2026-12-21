@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:25:12.132Z",
+  "generatedAt": "2026-12-21T05:57:23.230Z",
   "questions": [
     {
       "id": "flk1-business-law-and-practice-0001",
@@ -23914,18 +23914,18 @@
         }
       ],
       "answer": "E",
-      "reasoning": "First-time buyer relief under Finance Act 2003, Sch 4ZA paras 4 to 6 applies where all purchasers are first-time buyers and the price does not exceed GBP 500,000. For 2026/27 the relief sets the nil-rate threshold at GBP 300,000 and charges 5 per cent on the portion from GBP 300,001 to GBP 500,000. Because the price is exactly GBP 500,000 the relief is still available (it is lost only if the price exceeds that figure). Both buyers are first-time buyers. The tax is 0 per cent on the first GBP 300,000 = GBP 0 and 5 per cent on the remaining GBP 200,000 = GBP 10,000, giving GBP 10,000. Option A wrongly assumes full exemption above GBP 300,000; option B applies 1 per cent; options C and D apply standard or surcharge rates.",
+      "reasoning": "First-time buyer relief under Finance Act 2003, Sch 6ZA paras 1 and 4 applies where all purchasers are first-time buyers and the price does not exceed GBP 500,000. For 2026/27 the relief sets the nil-rate threshold at GBP 300,000 and charges 5 per cent on the portion from GBP 300,001 to GBP 500,000. Because the price is exactly GBP 500,000 the relief is still available (it is lost only if the price exceeds that figure). Both buyers are first-time buyers. The tax is 0 per cent on the first GBP 300,000 = GBP 0 and 5 per cent on the remaining GBP 200,000 = GBP 10,000, giving GBP 10,000. Option A wrongly assumes full exemption above GBP 300,000; option B applies too low a rate to the taxable slice; option C applies the standard residential rates without first-time buyer relief; and option D charges 5 per cent on the wrong slice.",
       "whyWrong": {
         "A": "Relief does not exempt the portion above GBP 300,000; it is taxed at 5 per cent.",
-        "B": "GBP 5,000 applies 1 per cent rather than the correct 5 per cent to the taxable slice.",
-        "C": "GBP 15,000 overstates the taxable slice or uses the wrong rate.",
-        "D": "GBP 20,000 applies standard rates and ignores first-time buyer relief."
+        "B": "GBP 5,000 would result from charging 2.5 per cent on the GBP 200,000 slice above GBP 300,000 rather than 5 per cent.",
+        "C": "GBP 15,000 is the standard residential SDLT on GBP 500,000 (2 per cent on GBP 125,000 plus 5 per cent on GBP 250,000), ignoring first-time buyer relief.",
+        "D": "GBP 20,000 wrongly treats GBP 400,000 as taxable at 5 per cent rather than limiting the 5 per cent band to the GBP 200,000 above GBP 300,000."
       },
       "lawAsOf": "2026-12-14"
     },
     {
       "id": "flk2-property-practice-0024",
-      "verified": false,
+      "verified": true,
       "stem": "A solicitor is instructed by both a buyer and a seller to act on the sale and purchase of the same house directly between them. The parties are unrepresented otherwise, and their interests on price and on the apportionment of risk are potentially adverse. What is the best advice to the solicitor about acting for both parties?",
       "options": [
         {
@@ -23986,18 +23986,18 @@
         }
       ],
       "answer": "A",
-      "reasoning": "For 2026/27 the residential SDLT bands in England (Finance Act 2003, s 55 and Sch 4ZA) are 0 per cent on the first GBP 125,000, 2 per cent to GBP 250,000, 5 per cent to GBP 925,000, 10 per cent to GBP 1.5 million and 12 per cent above. First-time buyer relief under Sch 4ZA raises the nil band to GBP 300,000 and charges 5 per cent up to GBP 500,000, but it is withdrawn entirely if the price exceeds GBP 500,000. Because this buyer pays GBP 640,000 the relief is unavailable and standard bands apply. Tax is 0 per cent on GBP 125,000 = GBP 0; 2 per cent on the next GBP 125,000 = GBP 2,500; and 5 per cent on the slice from GBP 250,000 to GBP 640,000 (GBP 390,000) = GBP 19,500. The total is GBP 0 + GBP 2,500 + GBP 19,500 = GBP 22,000. Option C wrongly assumes first-time buyer relief survives above the GBP 500,000 cap, and option E wrongly adds the additional-property surcharge.",
+      "reasoning": "For 2026/27 the residential SDLT bands in England (Finance Act 2003, s 55) are 0 per cent on the first GBP 125,000, 2 per cent to GBP 250,000, 5 per cent to GBP 925,000, 10 per cent to GBP 1.5 million and 12 per cent above. First-time buyer relief under Sch 6ZA raises the nil band to GBP 300,000 and charges 5 per cent up to GBP 500,000, but it is withdrawn entirely if the price exceeds GBP 500,000. Because this buyer pays GBP 640,000 the relief is unavailable and standard bands apply. Tax is 0 per cent on GBP 125,000 = GBP 0; 2 per cent on the next GBP 125,000 = GBP 2,500; and 5 per cent on the slice from GBP 250,000 to GBP 640,000 (GBP 390,000) = GBP 19,500. The total is GBP 0 + GBP 2,500 + GBP 19,500 = GBP 22,000. Option B and option C are arithmetic errors; option D wrongly extends first-time buyer relief above the GBP 500,000 cap; and option E is the 5 per cent additional-property surcharge alone.",
       "whyWrong": {
-        "B": "GBP 7,000 omits the 2 per cent band and miscalculates the 5 per cent slice.",
-        "C": "GBP 12,000 wrongly applies first-time buyer relief to a price above the GBP 500,000 cap.",
-        "D": "GBP 17,000 ignores the second band and understates the 5 per cent slice.",
-        "E": "GBP 32,000 wrongly adds the 5 per cent additional-property surcharge the buyer does not owe."
+        "B": "GBP 7,000 miscalculates the 5 per cent slice as GBP 90,000 instead of GBP 390,000 (GBP 2,500 + GBP 4,500 = GBP 7,000).",
+        "C": "GBP 12,000 is an arithmetic error: it charges 5 per cent on only GBP 240,000 instead of GBP 390,000 and omits the 2 per cent band.",
+        "D": "GBP 17,000 wrongly extends first-time buyer relief above the GBP 500,000 cap: 5 per cent on GBP 340,000 is GBP 17,000.",
+        "E": "GBP 32,000 is the 5 per cent additional-property surcharge on GBP 640,000 alone, which the buyer does not owe because she is not buying an additional property."
       },
       "lawAsOf": "2026-12-14"
     },
     {
       "id": "flk2-property-practice-0026",
-      "verified": false,
+      "verified": true,
       "stem": "In October 2026 a buyer who already owns two buy-to-let flats completes the purchase of a further residential property for GBP 450,000, which she will also let out. She is UK resident and is not replacing her main home. The transaction is not linked to any other purchase. What is the stamp duty land tax payable for the 2026/27 tax year, applying the higher rates for additional dwellings?",
       "options": [
         {
@@ -24033,7 +24033,7 @@
     },
     {
       "id": "flk2-property-practice-0027",
-      "verified": false,
+      "verified": true,
       "stem": "A solicitor acts for a client on the cash purchase of a London flat. The client asks the solicitor to hold GBP 300,000 of the purchase price in the firm's client account pending completion, explaining that the funds come from an offshore company. The solicitor is unable to verify the source of the funds, and the client becomes evasive when asked for documentation. The solicitor nonetheless accepts the money and completes the purchase without making any report. Which statement best describes the solicitor's position under the money laundering regime?",
       "options": [
         {
@@ -24321,7 +24321,7 @@
     },
     {
       "id": "flk2-property-practice-0058",
-      "verified": false,
+      "verified": true,
       "stem": "Your firm acts for the buyer of a registered freehold house in England. On 1 September 2026 the buyer's solicitor obtained an official search of the registered title with priority on Form OS1. Completion was delayed and took place 40 working days later, and the buyer's application to register the transfer was lodged the following day. A third party's notice had been entered against the title on the twentieth working day after the search. The buyer asks whether the official search protects the purchase against that notice. Which statement best describes the position?",
       "options": [
         {
@@ -24753,7 +24753,7 @@
     },
     {
       "id": "flk2-property-practice-0070",
-      "verified": false,
+      "verified": true,
       "stem": "Your firm acts for the buyer of a registered freehold shop in England. Completion is due tomorrow, and the seller is a private limited company with two directors. The transfer deed sent by the seller's solicitor has been signed on behalf of the company by one director alone, with no witness and no second signature. The seller's solicitor says the company always executes documents in that way and that the other director is abroad. What should the buyer's solicitor advise?",
       "options": [
         {
@@ -28783,7 +28783,7 @@
     },
     {
       "id": "flk2-trusts-0032",
-      "verified": false,
+      "verified": true,
       "stem": "Under section 4 of the Trustee Act 2000, which of the following are the standard investment criteria a trustee must consider when exercising a power of investment?",
       "options": [
         {
@@ -28819,7 +28819,7 @@
     },
     {
       "id": "flk2-trusts-0033",
-      "verified": false,
+      "verified": true,
       "stem": "A testator leaves £10,000 to a local members' sports club, an unincorporated association, for its general purposes. What is the general legal position concerning the gift?",
       "options": [
         {
@@ -29143,7 +29143,7 @@
     },
     {
       "id": "flk2-trusts-0042",
-      "verified": false,
+      "verified": true,
       "stem": "Under section 4 of the Trustee Act 2000, what standard investment criteria must trustees consider when exercising their investment powers?",
       "options": [
         {
@@ -29179,7 +29179,7 @@
     },
     {
       "id": "flk2-trusts-0043",
-      "verified": false,
+      "verified": true,
       "stem": "Why are non-charitable purpose trusts generally void in English law?",
       "options": [
         {
@@ -29251,7 +29251,7 @@
     },
     {
       "id": "flk2-trusts-0045",
-      "verified": false,
+      "verified": true,
       "stem": "What is the distinction between following and tracing in the law of trusts?",
       "options": [
         {
@@ -29575,7 +29575,7 @@
     },
     {
       "id": "flk2-trusts-0054",
-      "verified": false,
+      "verified": true,
       "stem": "Trustees wish to delegate the management of the trust's investment portfolio to an investment manager under section 11 of the Trustee Act 2000. What must the trustees do to comply with their duties when delegating?",
       "options": [
         {
@@ -29611,7 +29611,7 @@
     },
     {
       "id": "flk2-trusts-0055",
-      "verified": false,
+      "verified": true,
       "stem": "A testator leaves land on trust to be used as a sports ground for the employees of a named company and their families. The employees are identifiable and the trust gives them a direct benefit. Is the trust valid?",
       "options": [
         {
@@ -29683,7 +29683,7 @@
     },
     {
       "id": "flk2-trusts-0057",
-      "verified": false,
+      "verified": true,
       "stem": "A trustee wrongfully uses £50,000 of trust money to pay premiums on a life insurance policy on his own life. The policy matures on his death and pays £1,000,000 to his estate. The beneficiaries wish to claim a share of the proceeds. What is their position in equity?",
       "options": [
         {
@@ -31086,7 +31086,7 @@
     },
     {
       "id": "flk2-wills-and-administration-of-estates-0071",
-      "verified": false,
+      "verified": true,
       "stem": "A deceased person died leaving a valid will that appoints two people as executors. Who is entitled to administer the estate?",
       "options": [
         {
@@ -31158,7 +31158,7 @@
     },
     {
       "id": "flk2-wills-and-administration-of-estates-0073",
-      "verified": false,
+      "verified": true,
       "stem": "A personal representative is administering a solvent estate. Which statement correctly describes the order of distribution?",
       "options": [
         {
@@ -31230,7 +31230,7 @@
     },
     {
       "id": "flk2-wills-and-administration-of-estates-0075",
-      "verified": false,
+      "verified": true,
       "stem": "Which statement best describes business property relief for inheritance tax?",
       "options": [
         {
@@ -31302,7 +31302,7 @@
     },
     {
       "id": "flk2-wills-and-administration-of-estates-0077",
-      "verified": false,
+      "verified": true,
       "stem": "Which statement correctly describes a deed of variation of a will for inheritance tax purposes?",
       "options": [
         {
@@ -31482,7 +31482,7 @@
     },
     {
       "id": "flk2-wills-and-administration-of-estates-0082",
-      "verified": false,
+      "verified": true,
       "stem": "A man dies intestate in England and Wales. He has no spouse or civil partner and no children or other issue. Both of his parents are still alive. Who is entitled to his estate under the intestacy rules?",
       "options": [
         {
@@ -31554,7 +31554,7 @@
     },
     {
       "id": "flk2-wills-and-administration-of-estates-0084",
-      "verified": false,
+      "verified": true,
       "stem": "An executor has paid the debts and inheritance tax and wishes to transfer the deceased's house to a beneficiary in satisfaction of the beneficiary's entitlement under the will. What document should the executor use to vest the legal estate in the beneficiary?",
       "options": [
         {
@@ -31626,7 +31626,7 @@
     },
     {
       "id": "flk2-wills-and-administration-of-estates-0086",
-      "verified": false,
+      "verified": true,
       "stem": "A retired man regularly pays his grandchildren's school fees out of his surplus pension income. The payments are made habitually, do not reduce his usual standard of living, and are made without any legal obligation. Are these payments exempt from inheritance tax?",
       "options": [
         {
@@ -31698,7 +31698,7 @@
     },
     {
       "id": "flk2-wills-and-administration-of-estates-0088",
-      "verified": false,
+      "verified": true,
       "stem": "Three years after a woman's death, her adult beneficiaries agree in writing to redirect part of the estate to another family member. They want the redirection to be effective for inheritance tax purposes. What is the position?",
       "options": [
         {
@@ -31878,7 +31878,7 @@
     },
     {
       "id": "flk2-wills-and-administration-of-estates-0093",
-      "verified": false,
+      "verified": true,
       "stem": "An intestate dies leaving a spouse and two children. The net estate, excluding personal chattels, is £500,000. Which statement best describes the spouse's entitlement under the Administration of Estates Act 1925?",
       "options": [
         {

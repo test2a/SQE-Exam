@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0082",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked AEA 1925 s 46(1)(iii): where the intestate leaves no spouse or civil partner and no issue but both parents, the residuary estate is held in trust for the father and mother in equal shares absolutely. Siblings take only under s 46(1)(v) if no parent survives, and the Crown takes as bona vacantia under s 46(1)(vi) only in default of statutory relatives. B is correct; A, C, D and E are each wrong for distinct reasons. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/Geo5/15-16/23/section/46"
+  ],
+  "checkedAt": "2026-12-21T05:33:17.000Z"
+}

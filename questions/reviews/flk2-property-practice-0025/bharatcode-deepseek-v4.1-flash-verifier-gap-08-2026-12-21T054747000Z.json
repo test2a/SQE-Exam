@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0025",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "fail",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Answer A (GBP 22,000) is correct: the GBP 640,000 price exceeds the GBP 500,000 first-time buyer cap (FA 2003 Sch 6ZA para 1(3)), so standard s 55 Table A rates apply: 0% x 125,000 = 0; 2% x 125,000 = GBP 2,500; 5% x (640,000 - 250,000 = 390,000) = GBP 19,500; total GBP 22,000 (verified against s 55 and gov.uk 2026/27 rates). However, the reasoning and authority wrongly cite Sch 4ZA for first-time buyer relief: Sch 4ZA governs higher rates for additional dwellings/companies, whereas relief for first-time buyers is Sch 6ZA (eligibility para 1; rate para 4). Minimal fix: replace 'Sch 4ZA' with 'Sch 6ZA para 4' in the reasoning and cite s 55 and Sch 6ZA in the authorities. The whyWrong explanations are also arithmetically mismatched: B (GBP 7,000) is said to omit the 2% band, but omitting 2% and charging 5% on GBP 515,000 gives GBP 25,750; GBP 7,000 is GBP 2,500 + 5% x 90,000. C (GBP 12,000) is said to apply FTB relief above the cap, but extending FTB relief to GBP 640,000 gives 5% x 340,000 = GBP 17,000 (which is option D), not GBP 12,000. D (GBP 17,000) is said to ignore the second band, when GBP 17,000 is exactly the extended-FTB figure. E (GBP 32,000) is said to add the 5% surcharge, but adding 5% of GBP 640,000 (GBP 32,000) to GBP 22,000 would give GBP 54,000; GBP 32,000 is the surcharge alone. Minimal fix: rewrite whyWrong so B and C are identified as arithmetic errors, D as wrongly extending FTB relief above the GBP 500,000 cap, and E as charging the 5% surcharge alone; alternatively replace C and D with options that match the stated misconceptions. Correct answer and option set may remain.",
+  "citations": [
+    "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/55",
+    "https://www.legislation.gov.uk/ukpga/2003/14/schedule/6ZA",
+    "https://www.legislation.gov.uk/ukpga/2003/14/schedule/4ZA"
+  ],
+  "checkedAt": "2026-12-21T05:47:47.000Z"
+}

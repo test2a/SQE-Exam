@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0077",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-13",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked IHTA 1984 s 142(1)-(3): a variation must be by instrument in writing made within two years after death by the persons who benefit or would benefit, with the statement required by s 142(2) from all relevant persons, and does not apply if made for consideration in money or money's worth (s 142(3)). Also checked TCGA 1992 s 62 for the parallel CGT rule. C is correct; A (ten-year period), B (consideration), D (oral variation) and E (disclaiming debts) are wrong for distinct reasons. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/142",
+    "https://www.legislation.gov.uk/ukpga/1992/12/section/62"
+  ],
+  "checkedAt": "2026-12-21T05:33:17.000Z"
+}
