@@ -1,7 +1,7 @@
 {
-  "bankVersion": "e061f36616f1",
-  "generatedAt": "2026-12-21T07:25:34.346Z",
-  "lastVerifiedAt": "2026-12-21T07:25:34.346Z",
+  "bankVersion": "b1c992ff1d4f",
+  "generatedAt": "2026-12-21T08:02:27.205Z",
+  "lastVerifiedAt": "2026-12-21T08:02:27.199Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -18632,6 +18632,81 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-property-practice-0088",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "stamp-duty-land-tax"
+      ],
+      "stem": "In the 2026/27 tax year, a first-time buyer purchases a residential freehold property in England for £350,000. What is the Stamp Duty Land Tax payable, using the first-time buyer rates in force for 2026/27?",
+      "options": [
+        {
+          "key": "A",
+          "text": "£0."
+        },
+        {
+          "key": "B",
+          "text": "£2,500."
+        },
+        {
+          "key": "C",
+          "text": "£7,500."
+        },
+        {
+          "key": "D",
+          "text": "£12,500."
+        },
+        {
+          "key": "E",
+          "text": "£17,500."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "For the 2026/27 tax year, the Stamp Duty Land Tax rates for a first-time buyer purchasing a residential property are 0 per cent on the portion up to £300,000 and 5 per cent on the portion between £300,000 and £500,000, with first-time buyer relief available for purchases up to £500,000. For a purchase price of £350,000, the tax is 0 per cent of £300,000 (£0) plus 5 per cent of the remaining £50,000 (£2,500), giving a total of £2,500. Without first-time buyer relief, the standard residential rates would produce 0 per cent on the first £125,000, 2 per cent on the next £125,000 (£2,500), and 5 per cent on the remaining £100,000 (£5,000), giving £7,500. Here first-time buyer relief applies, so the liability is £2,500. Option A is wrong because the price exceeds the £300,000 nil-rate threshold; option C is wrong because £7,500 is the standard-rate calculation, not the first-time buyer figure; option D is wrong because it applies 5 per cent to £250,000 (treating the nil-rate threshold as £100,000 rather than £300,000), giving £12,500; and option E is wrong because it charges 5 per cent on the whole £350,000 and ignores the £300,000 nil-rate band, giving £17,500.",
+      "whyWrong": {
+        "A": "The purchase price exceeds the £300,000 nil-rate threshold, so some SDLT is payable.",
+        "C": "£7,500 is the standard-rate calculation without first-time buyer relief, not the first-time buyer figure.",
+        "D": "£12,500 results from treating the nil-rate threshold as £100,000 and charging 5 per cent on £250,000 instead of on the £50,000 excess above £300,000.",
+        "E": "£17,500 charges 5 per cent on the whole £350,000 and ignores the £300,000 nil-rate band."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Finance Act 2003, s 55",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/14/section/55"
+        },
+        {
+          "type": "statute",
+          "cite": "Finance Act 2003, Sch 6ZA para 4 (first-time buyer relief)",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/14/schedule/6ZA"
+        },
+        {
+          "type": "guidance",
+          "cite": "HMRC, Stamp Duty Land Tax rates for first-time buyers (2026/27)",
+          "url": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice — stamp duty land tax: first-time buyer rates 2026/27",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T08:02:27.199Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09b",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:44:37.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-property-practice-0099",
       "revision": 1,
       "flk": "FLK2",
@@ -22162,6 +22237,76 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0016",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "inheritance-tax-reliefs"
+      ],
+      "stem": "A testator dies in July 2026 leaving an estate of GBP 650,000, which includes a gift of GBP 40,000 to a registered charity and GBP 10,000 to a qualifying political party. His will leaves the residue to his children. He made no lifetime gifts. Ignoring the residence nil rate band, what inheritance tax is payable on death for the 2026/27 tax year?",
+      "options": [
+        {
+          "key": "A",
+          "text": "GBP 110,000"
+        },
+        {
+          "key": "B",
+          "text": "GBP 99,000"
+        },
+        {
+          "key": "C",
+          "text": "GBP 130,000"
+        },
+        {
+          "key": "D",
+          "text": "GBP 260,000"
+        },
+        {
+          "key": "E",
+          "text": "GBP 0"
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Gifts to charities and to qualifying political parties are exempt from inheritance tax under Inheritance Tax Act 1984, s 23 (charity) and s 24 (political parties). A qualifying political party under section 24(2) is one with at least two Members of Parliament elected at the last general election, or one Member of Parliament and at least 150,000 votes. On these facts the GBP 40,000 charity gift and the GBP 10,000 qualifying political party gift are exempt, so the chargeable estate is GBP 650,000 minus GBP 40,000 minus GBP 10,000 = GBP 600,000. The nil rate band for 2026/27 is GBP 325,000, leaving GBP 275,000 chargeable at the standard 40 per cent rate: GBP 275,000 x 0.40 = GBP 110,000. The reduced 36 per cent rate under IHTA 1984 Sch 1A applies if the charitable donation is at least 10 per cent of the baseline amount. The baseline amount is the chargeable transfer (GBP 600,000) less the nil rate band (GBP 325,000), plus the charity exemption added back (GBP 40,000), which is GBP 315,000. Ten per cent of that is GBP 31,500, and the donation of GBP 40,000 exceeds it, so the charitable giving condition is met and the reduced rate of 36 per cent applies. Tax is GBP 275,000 x 0.36 = GBP 99,000. Option A (GBP 110,000) applies the standard 40 per cent rate to GBP 275,000 instead of the reduced 36 per cent rate; option C (GBP 130,000) ignores both exemptions; option D (GBP 260,000) applies 40 per cent to the whole estate with no nil rate band; option E wrongly assumes no tax.",
+      "whyWrong": {
+        "A": "GBP 110,000 applies the standard 40 per cent rate to GBP 275,000 (40 per cent of GBP 275,000 is GBP 110,000) instead of the reduced 36 per cent rate.",
+        "C": "GBP 130,000 applies 40 per cent to the estate less the nil rate band without deducting the charity and political party exemptions (GBP 650,000 - GBP 325,000 = GBP 325,000; 40 per cent = GBP 130,000).",
+        "D": "GBP 260,000 applies 40 per cent to the whole GBP 650,000 estate without any nil rate band or exemptions.",
+        "E": "The chargeable estate of GBP 600,000 exceeds the GBP 325,000 nil rate band, so tax is payable; the donation also qualifies for the reduced 36 per cent rate."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, ss 8, 23, 24 and Sch 1A",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/23"
+        },
+        {
+          "type": "guidance",
+          "cite": "HMRC, Inheritance Tax thresholds and rates (2026/27)",
+          "url": "https://www.gov.uk/inheritance-tax"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — inheritance tax reliefs",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T07:16:00.543Z",
+      "verifiedAt": "2026-12-21T07:51:37.271Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12b",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:34:20.604Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-wills-and-administration-of-estates-0052",
       "revision": 1,
       "flk": "FLK2",
@@ -22352,6 +22497,76 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-21T06:58:10.586Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0061",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "inheritance-tax-reliefs"
+      ],
+      "stem": "A farmer dies in June 2026 owning a working farm valued at GBP 2,000,000, together with unquoted shares worth GBP 500,000 in a trading company, which he had owned for 10 years. The farm has been farmed by him for 30 years and he owned it throughout. He leaves everything to his son. Ignoring his nil rate band and any other reliefs, what inheritance tax is payable on death for the 2026/27 tax year, after applying agricultural property relief and business relief?",
+      "options": [
+        {
+          "key": "A",
+          "text": "GBP 800,000"
+        },
+        {
+          "key": "B",
+          "text": "GBP 400,000"
+        },
+        {
+          "key": "C",
+          "text": "GBP 200,000"
+        },
+        {
+          "key": "D",
+          "text": "GBP 0"
+        },
+        {
+          "key": "E",
+          "text": "GBP 600,000"
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Agricultural property relief under the Inheritance Tax Act 1984, s 116, and business property relief under s 104, are available at 100 per cent, but for transfers on or after 6 April 2026 the 100 per cent relief is subject to a combined 100 per cent relief allowance of GBP 2.5 million (ss 104(1A), 116(1A) and 124D, inserted by the Finance Act 2026); value above the allowance is relieved at 50 per cent. The allowance is reduced by any amount treated as reduced under section 104(1A) or 116(1A) on chargeable transfers made in the preceding seven years (section 124D(2)(b)). The farm is agricultural property occupied by the transferor for the required period and satisfies the transferor's interest condition in s 116(2), so it qualifies for agricultural property relief. The unquoted shares in a trading company qualify for business property relief under s 105(1)(bb), and the two-year ownership requirement in s 106(1) is satisfied because he had owned them for 10 years. The combined value of the farm and shares is GBP 2,500,000, exactly the amount of the 100 per cent allowance, so the whole value is relieved and no inheritance tax is payable on these assets. Option D is correct. Options A, B, C and E apply 40 per cent to a chargeable amount that ignores the reliefs: A is 40 per cent of the GBP 2,000,000 farm, B is 40 per cent of GBP 1,000,000, C is 40 per cent of the GBP 500,000 shares, and E is 40 per cent of GBP 1,500,000.",
+      "whyWrong": {
+        "A": "GBP 800,000 is 40 per cent of the GBP 2,000,000 farm and ignores agricultural property relief.",
+        "B": "GBP 400,000 is 40 per cent of GBP 1,000,000 and treats half the value as chargeable, ignoring the 100 per cent relief allowance.",
+        "C": "GBP 200,000 is 40 per cent of the GBP 500,000 shares and wrongly denies business relief on unquoted trading-company shares.",
+        "E": "GBP 600,000 is 40 per cent of GBP 1,500,000 and does not reflect the 100 per cent reliefs available on these assets."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, ss 104, 105, 116 and 124D (business and agricultural property relief; 100% relief allowance)",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/124D"
+        },
+        {
+          "type": "guidance",
+          "cite": "HMRC, Inheritance Tax reliefs",
+          "url": "https://www.gov.uk/inheritance-tax/business-relief"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — inheritance tax reliefs",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T07:51:37.316Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12b",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:34:20.604Z",
         "disputesResolved": 0
       }
     },

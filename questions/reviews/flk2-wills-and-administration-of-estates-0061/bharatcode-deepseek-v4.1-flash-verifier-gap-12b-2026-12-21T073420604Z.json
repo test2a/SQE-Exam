@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0061",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12b",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Recomputed at revision 2. Verified current IHTA 1984 s 104(1)/(1A), s 105(1)(bb), s 106(1), s 116(1)/(1A) and s 124D on legislation.gov.uk: s 104(1A) and s 116(1A) give 100% relief up to the '100% relief allowance', s 124D(2)(a) sets that allowance at GBP 2.5 million, s 124D(2)(b) reduces it by amounts treated as reduced under s 104(1A)/116(1A) on chargeable transfers in the preceding seven years (allowance period defined in s 124D(3)), and s 104(1)/116(1) give 50% relief above the allowance. The stem now states the shares had been owned for 10 years, satisfying the two-year ownership condition in s 106(1); the farm's 30-year farming and ownership satisfies the agricultural occupancy/ownership requirements (s 116(2), s 117). The unquoted trading-company shares fall within s 105(1)(bb). Combined value = GBP 2,000,000 + GBP 500,000 = GBP 2,500,000, exactly the allowance, so 100% relief applies to the whole and tax is nil (D). Distractor arithmetic: A GBP 800,000 = 40% x GBP 2,000,000 (ignores APR); B GBP 400,000 = 40% x GBP 1,000,000 (treats GBP 1m as chargeable); C GBP 200,000 = 40% x GBP 500,000 (denies BPR); E GBP 600,000 = 40% x GBP 1,500,000 (ignores reliefs). All are wrong. The reasoning now correctly states s 124D(2)(b) and s 106(1). All gates pass; law current at 2026-12-14; in FLK2 inheritance tax reliefs scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/104",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/105",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/106",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/116",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/124D"
+  ],
+  "checkedAt": "2026-12-21T07:34:20.604Z"
+}

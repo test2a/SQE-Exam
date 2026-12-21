@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0016",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12b",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Recomputed at revision 2. The stem now states the GBP 10,000 gift is to a 'qualifying political party', satisfying IHTA 1984 s 24(1)-(2) (two MPs elected at the last general election, or one MP plus at least 150,000 votes). Checked s 23 (charity exemption) and s 24 (political parties) on legislation.gov.uk: the GBP 40,000 registered-charity gift and the GBP 10,000 qualifying political-party gift are exempt, so the chargeable transfer is GBP 650,000 - GBP 40,000 - GBP 10,000 = GBP 600,000. Less the 2026/27 nil rate band of GBP 325,000 leaves GBP 275,000. Under Sch 1A para 5, baseline = GBP 600,000 - GBP 325,000 + GBP 40,000 = GBP 315,000; 10% = GBP 31,500; the GBP 40,000 donation exceeds that, so the charitable giving condition is met and the 36% lower rate under Sch 1A para 2(6) applies: GBP 275,000 x 36% = GBP 99,000 (B). Distractors are now all wrong for distinct reasons and their arithmetic matches: A GBP 110,000 = 40% x GBP 275,000 (standard rate instead of reduced 36%); C GBP 130,000 = 40% x (GBP 650,000 - GBP 325,000) (ignores both exemptions); D GBP 260,000 = 40% x GBP 650,000 (ignores nil rate band and exemptions); E GBP 0 is wrong because GBP 275,000 is chargeable. Authorities now include Sch 1A. All gates pass; law current at 2026-12-14; in FLK2 inheritance tax reliefs scope.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/23",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/24",
+    "https://www.legislation.gov.uk/ukpga/1984/51/schedule/1A",
+    "https://www.legislation.gov.uk/ukpga/1984/51/schedule/1"
+  ],
+  "checkedAt": "2026-12-21T07:34:20.604Z"
+}

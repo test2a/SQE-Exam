@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0088",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09b",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose B before reading the marked answer at revision 2. Recomputed the 2026/27 SDLT for a first-time buyer at GBP 350,000 using FA 2003 Sch 6ZA para 4 (0% to GBP 300,000; 5% from GBP 300,001 to GBP 500,000; relief unavailable above GBP 500,000) and HMRC's current residential rates page: 0% x GBP 300,000 = GBP 0; 5% x (GBP 350,000 - GBP 300,000 = GBP 50,000) = GBP 2,500; total GBP 2,500, so B is correct. Standard rates (s 55 Table A) would be 0% x GBP 125,000 = GBP 0; 2% x GBP 125,000 = GBP 2,500; 5% x GBP 100,000 = GBP 5,000; total GBP 7,500, which is C. The revision fixes the earlier defect: whyWrong D and E and the reasoning now give distinct, arithmetically correct derivations for each wrong option: A is wrong because the price exceeds the GBP 300,000 nil-rate band; C is the standard-rate result ignoring first-time buyer relief; D is 5% x GBP 250,000 = GBP 12,500 (using a GBP 100,000 nil-rate threshold: GBP 350,000 - GBP 100,000 = GBP 250,000); E is 5% x GBP 350,000 = GBP 17,500 (charging 5% on the whole price and ignoring the GBP 300,000 nil-rate band). Authorities now cite FA 2003 s 55 and Sch 6ZA para 4 plus HMRC guidance, all verified. q:figures reports no figure-audit problems. Exactly one best answer; law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/55",
+    "https://www.legislation.gov.uk/ukpga/2003/14/schedule/6ZA",
+    "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+  ],
+  "checkedAt": "2026-12-21T07:44:37.000Z"
+}
