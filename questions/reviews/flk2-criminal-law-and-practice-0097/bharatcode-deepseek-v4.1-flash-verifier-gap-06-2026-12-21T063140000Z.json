@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0097",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read the stem and chose C before checking the marked answer. Fetched Coroners and Justice Act 2009 s 52 from legislation.gov.uk (latest revised), which substitutes Homicide Act 1957 s 2(1): D is not convicted of murder if suffering from an abnormality of mental functioning which (a) arose from a recognised medical condition, (b) substantially impaired D's ability to understand the nature of the conduct, form a rational judgment or exercise self-control, and (c) provides an explanation for D's acts and omissions in doing or being a party to the killing; s 2(1B) defines explanation as causing or being a significant contributory factor. C reproduces all elements accurately. The reasoning also correctly states that the burden is on the defence on the balance of probabilities (s 2(2) Homicide Act 1957) and that the outcome is manslaughter, not acquittal. A wrong: provocation was replaced by loss of control (s 54 Coroners and Justice Act 2009), a different partial defence. B wrong: self-defence is a separate complete defence. D wrong: intoxication alone is not a recognised medical condition. E wrong: a confession is not an element of the defence. Each distractor fails for a distinct reason. Law current at 2026-12-14: the Law Commission's June 2026 homicide consultation closed 30 September 2026 and no amending legislation is in force; s 2 as amended stands. Topic voluntary-manslaughter is in the FLK2 taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2009/25/section/52",
+    "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/11/section/2"
+  ],
+  "checkedAt": "2026-12-21T06:31:40.000Z"
+}

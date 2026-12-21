@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0084",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read the stem and chose E before checking the marked answer. Fetched the CPS Code for Crown Prosecutors and read the Full Code Test section: para 4.4 sets out the two stages, para 4.6 requires sufficient evidence for a realistic prospect of conviction against each suspect on each charge (evidential stage), and para 4.9 requires the prosecutor to consider whether a prosecution is required in the public interest once the evidential stage is met (public interest stage). E is correct and the reasoning's description of both stages matches the Code. A wrong: sentencing and appeal are post-conviction stages, not charging tests. B wrong: arrest and trial are procedural stages, not the two-stage test. C wrong: means and merits are the legal aid eligibility tests. D wrong: disclosure and committal are procedural steps, not the Full Code Test. Each distractor fails for a distinct reason. Law current at 2026-12-14 (Code in force; the Code is issued under s 10 Prosecution of Offences Act 1985). Topic bail-charging-and-disclosure is in the FLK2 taxonomy.",
+  "citations": [
+    "https://www.cps.gov.uk/publication/code-crown-prosecutors"
+  ],
+  "checkedAt": "2026-12-21T06:31:40.000Z"
+}

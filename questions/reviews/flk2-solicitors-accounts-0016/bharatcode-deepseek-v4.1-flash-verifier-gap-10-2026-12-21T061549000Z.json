@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0016",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "fail",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose C before reading the key. Verified SRA Accounts Rules 2019 r 12.1 (obtain an accountant's report for the accounting period within six months of its end; deliver it to the SRA within six months only if the report is qualified to show a failure to comply such that client or third-party money is, has been or is likely to be placed at risk) and r 12.2 (exemption only where all client money is from the Legal Aid Agency, or the statement/passbook balance does not exceed an average of £10,000 and a maximum of £250,000); glossary confirms accounting period is ordinarily 12 months. SRA guidance 'Accountant's report and the exemption to obtain one' confirms 'The report should only be delivered to us if it is qualified' and Q7 confirms no report is required where no client money is held. C is correct. Defects: (1) reasoning says the firm 'must deliver it to the SRA within six months of the end of that reporting period' as if delivery were always required; r 12.1(b) makes delivery conditional on a qualifying failure with risk. (2) reasoning says 'Rule 12.7 and following set out limited exemptions, for example ... very small amounts of client money for a short time or is a recognised body complying with certain conditions' - wrong: exemptions are in r 12.2 (LAA money; average <= £10,000 and maximum <= £250,000); r 12.7 concerns SRA-specified engagement terms, and there is no recognised-body or short-time exemption. (3) Option D is not demonstrably wrong on its own terms: under r 11.1(a) a firm using a third-party managed account for all client money does not receive or hold client money, so r 12.1 is not engaged (SRA guidance Q7); it is only inapplicable because the stem assumes the firm holds client money. Minimal fix: rewrite the reasoning to state r 12.1(a)-(b) and r 12.2 accurately, and reword D (e.g. '...for some client money while still holding client money in its client account') or explain in whyWrong that D is inapplicable to a firm that holds client money.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/guidance/accountant-report-exemption-obtain-one/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/glossary/"
+  ],
+  "checkedAt": "2026-12-21T06:15:49.000Z"
+}

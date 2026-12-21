@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0020",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose C before reading the key. Verified Trustee Act 2000: s 15(1) trustees may not authorise a person to exercise asset management functions except by an agreement in or evidenced in writing; s 15(2) they may not do so unless they have prepared a policy statement giving guidance as to how the functions should be exercised and the agreement includes a term requiring the agent to secure compliance with it; s 15(4) the policy statement must be in or evidenced in writing; s 22(1) the trustees must keep the arrangements under review, consider whether to exercise powers of intervention and do so if needed; s 11(1)-(3) investment is a delegable function (s 11(3)(b) expressly covers investment for charitable trusts). No settlor or court consent is required, and a trustee's connection with the investment firm is not an absolute bar (the conflict must be managed). C accurately states the s 15 formalities and the s 22 review duty. A (oral delegation), B (absolute bar), D (non-delegable/settlor or court consent) and E (board resolution only) are wrong for distinct reasons. Law current at lawAsOf 2026-12-14; topic investment-and-delegation is in the FLK2 taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/15",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/11",
+    "https://www.legislation.gov.uk/ukpga/2000/29/section/22"
+  ],
+  "checkedAt": "2026-12-21T06:15:49.000Z"
+}

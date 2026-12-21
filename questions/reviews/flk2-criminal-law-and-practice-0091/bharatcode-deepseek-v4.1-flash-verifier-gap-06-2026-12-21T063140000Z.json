@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0091",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read the stem and chose E before checking the marked answer. Checked the House of Lords judgment in DPP v Newbury and Jones [1977] AC 500 (BAILII [1976] UKHL 3): Lord Salmon, approving R v Larkin and R v Church, held that unlawful act manslaughter requires an intentional unlawful and dangerous act that inadvertently causes death, with dangerousness judged objectively by what all sober and reasonable people would recognise as a risk of some harm, and no need for the defendant to foresee the risk. E matches this exactly. A wrong: intention to kill is the mens rea of murder, not unlawful act manslaughter. B wrong: that is gross negligence manslaughter (Adomako), a separate form of involuntary manslaughter. C wrong: the act must be unlawful, not lawful. D wrong: the dangerousness test is objective, so the defendant need not be reckless as to the risk of death. Each distractor fails for a distinct reason. Law current at 2026-12-14: the Law Commission's June 2026 consultation on homicide offences closed 30 September 2026 and no legislation has changed unlawful act manslaughter. Topic involuntary-manslaughter is in the FLK2 taxonomy.",
+  "citations": [
+    "http://www.bailii.org/uk/cases/UKHL/1976/3.html",
+    "https://www.legislation.gov.uk/ukpga/1965/71/section/1"
+  ],
+  "checkedAt": "2026-12-21T06:31:40.000Z"
+}

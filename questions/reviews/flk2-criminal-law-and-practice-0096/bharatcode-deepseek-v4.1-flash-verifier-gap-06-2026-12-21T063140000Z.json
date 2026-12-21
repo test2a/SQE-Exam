@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0096",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read the stem and chose A before checking the marked answer. Verified Sentencing Act 2020 s 73 on legislation.gov.uk (latest revised): where an offender has pleaded guilty, the court must take into account the stage in the proceedings at which the offender indicated the intention to plead guilty (s 73(2)(a)) and the circumstances of the indication (s 73(2)(b)). Checked the Sentencing Council definitive guideline 'Reduction in sentence for a guilty plea - first hearing on or after 1 June 2017': D1 provides a reduction of one-third at the first stage (normally the first hearing at which a plea or indication is sought); D2 provides a maximum of one-quarter after the first stage, on a sliding scale to a maximum of one-tenth on the first day of trial, and to zero or less during trial. Arithmetic check of the guideline figures: one-third = 1/3 = 33.3%, one-quarter = 1/4 = 25%, one-tenth = 1/10 = 10%; for an illustrative sentence of 90 months the reductions would be 30 months (90 x 1/3), 22.5 months (90 x 1/4) and 9 months (90 x 1/10) respectively, confirming the ordering first stage > after first stage > trial day. A states 'up to one-third' at the first stage with less credit later, which matches the guideline. B wrong: the maximum sentence is not mandatory and s 73 requires the plea to be taken into account. C wrong: no rule requires a custodial sentence for every guilty plea. D wrong: s 73(2) makes the plea a mandatory sentencing consideration that reduces sentence. E wrong: a guilty plea reduces, never doubles, the sentence. Each distractor fails for a distinct reason. Law current at 2026-12-14: the 2017 guideline remains the current guideline and s 73 is in force. Topic trial-procedure-and-sentencing is in the FLK2 taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2020/17/section/73",
+    "https://sentencingcouncil.org.uk/guidelines/reduction-in-sentence-for-a-guilty-plea-first-hearing-on-or-after-1-june-2017"
+  ],
+  "checkedAt": "2026-12-21T06:31:40.000Z"
+}

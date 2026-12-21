@@ -1,7 +1,7 @@
 {
-  "bankVersion": "fd853fb64260",
-  "generatedAt": "2026-12-21T05:57:23.230Z",
-  "lastVerifiedAt": "2026-12-21T05:57:23.230Z",
+  "bankVersion": "d426ac01774d",
+  "generatedAt": "2026-12-21T06:38:44.989Z",
+  "lastVerifiedAt": "2026-12-21T06:38:44.989Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -13944,6 +13944,523 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0082",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "actus-reus-and-mens-rea"
+      ],
+      "stem": "A defendant intends to kill one person but, by mistake, kills a different person. Which doctrine applies to the defendant's liability for murder?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Transferred malice, so that the intention to kill one person is transferred to the victim who was actually killed."
+        },
+        {
+          "key": "B",
+          "text": "Diminished responsibility, which reduces the offence to manslaughter."
+        },
+        {
+          "key": "C",
+          "text": "Automatism, which provides a complete defence."
+        },
+        {
+          "key": "D",
+          "text": "No liability, because the defendant did not intend to kill the person who died."
+        },
+        {
+          "key": "E",
+          "text": "Self-defence, which provides a complete defence."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "The doctrine of transferred malice provides that where a defendant intends to commit a crime against one person but inadvertently causes the prohibited harm to another, the mens rea is transferred to the actual victim. In R v Latimer (1886) 17 QBD 359 the defendant struck at one person but wounded another, and the court held that the intent transferred. The doctrine is subject to limits: the actus reus and mens rea must be of the same offence, and transferred malice cannot be combined to create an offence where the defendant lacked the mens rea for the offence actually committed. Here the defendant intended to kill, and that intention transfers to the person actually killed, supporting liability for murder. Option B is wrong because diminished responsibility requires a recognised medical condition and is not suggested here; option C is wrong because automatism concerns involuntary acts; option D is wrong because transferred malice supplies the mens rea; and option E is wrong because self-defence is not engaged on these facts.",
+      "whyWrong": {
+        "B": "Diminished responsibility requires a recognised medical condition and is not suggested by the facts.",
+        "C": "Automatism concerns involuntary conduct, not a mistake as to the victim's identity.",
+        "D": "Transferred malice supplies the mens rea in respect of the person actually killed.",
+        "E": "Self-defence is not engaged where the defendant mistakenly kills an innocent person."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "R v Latimer (1886) 17 QBD 359"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law and Practice — actus reus and mens rea: transferred malice",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T06:38:44.576Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:31:40.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0083",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "appeals-and-youth-justice"
+      ],
+      "stem": "A defendant is convicted of an offence in the magistrates' court and wishes to appeal against the conviction. To which court does the appeal lie?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The High Court."
+        },
+        {
+          "key": "B",
+          "text": "The Crown Court."
+        },
+        {
+          "key": "C",
+          "text": "The Court of Appeal (Criminal Division)."
+        },
+        {
+          "key": "D",
+          "text": "The Supreme Court."
+        },
+        {
+          "key": "E",
+          "text": "The Court of Session."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 108 of the Magistrates' Courts Act 1980 provides that a person convicted by a magistrates' court may appeal to the Crown Court against the conviction, and section 108(1)(b) allows an appeal against sentence. An appeal to the Crown Court is by way of rehearing, and the Crown Court may confirm, reverse or vary the decision of the magistrates' court or remit the matter with its opinion. A party may also appeal to the High Court by way of case stated on a point of law, or seek judicial review of the magistrates' decision. Appeals from the Crown Court against conviction or sentence generally lie to the Court of Appeal (Criminal Division) with leave. Here an appeal against conviction from the magistrates' court lies to the Crown Court. Option A is wrong because the High Court hears case stated appeals on points of law, not the general appeal by rehearing; option C is wrong because the Court of Appeal hears appeals from the Crown Court; option D is wrong because the Supreme Court is the final appellate court; and option E is wrong because the Court of Session is the superior court in Scotland.",
+      "whyWrong": {
+        "A": "The High Court hears case stated appeals on a point of law, not the general appeal against conviction by rehearing.",
+        "C": "The Court of Appeal (Criminal Division) hears appeals from the Crown Court, not directly from the magistrates' court.",
+        "D": "The Supreme Court is the final appellate court and does not hear appeals directly from the magistrates' court.",
+        "E": "The Court of Session is the superior court in Scotland, not the appeal court for England and Wales."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Magistrates' Courts Act 1980, s 108",
+          "url": "https://www.legislation.gov.uk/ukpga/1980/43/section/108"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law and Practice — appeals and youth justice: appeal from magistrates' court",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T06:38:44.684Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:31:40.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0084",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "bail-charging-and-disclosure"
+      ],
+      "stem": "When deciding whether to charge a suspect, what two-stage test does the Crown Prosecution Service apply under the Full Code Test?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The sentencing stage and the appeal stage."
+        },
+        {
+          "key": "B",
+          "text": "The arrest stage and the trial stage."
+        },
+        {
+          "key": "C",
+          "text": "The means stage and the merits stage."
+        },
+        {
+          "key": "D",
+          "text": "The disclosure stage and the committal stage."
+        },
+        {
+          "key": "E",
+          "text": "The evidential stage and the public interest stage."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "The Crown Prosecution Service applies the Full Code Test set out in the Code for Crown Prosecutors. The first stage is the evidential stage: prosecutors must be satisfied that there is sufficient evidence to provide a realistic prospect of conviction against each suspect on each charge, considering what the defence case may be and how the evidence is likely to be treated by the court. If the evidential stage is satisfied, prosecutors must then consider the public interest stage, weighing factors for and against prosecution, including the seriousness of the offence, the suspect's culpability, the harm caused, the age and maturity of the suspect, and the interests of the victim and the public. A prosecution is not in the public interest if a caution or other alternative is more appropriate. Here the two stages are the evidential and public interest stages. Option A is wrong because sentencing and appeal are not charging tests; option B is wrong because arrest and trial are stages of the process, not the charging test; option C is wrong because means and merits relate to legal aid; and option D is wrong because disclosure and committal are procedural stages.",
+      "whyWrong": {
+        "A": "Sentencing and appeal are not the stages of the charging test.",
+        "B": "Arrest and trial are stages of the criminal process, not the two-stage charging test.",
+        "C": "Means and merits are tests used in legal aid, not the CPS charging test.",
+        "D": "Disclosure and committal are procedural stages, not the Full Code Test."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "Code for Crown Prosecutors (Full Code Test)",
+          "url": "https://www.cps.gov.uk/publication/code-crown-prosecutors"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law and Practice — bail, charging and disclosure: Full Code Test",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T06:38:44.736Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:31:40.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0091",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "involuntary-manslaughter"
+      ],
+      "stem": "Which statement correctly describes the elements of unlawful act manslaughter?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defendant must have intended to kill the victim."
+        },
+        {
+          "key": "B",
+          "text": "The defendant must have breached a duty of care in a grossly negligent way."
+        },
+        {
+          "key": "C",
+          "text": "The defendant must have committed a lawful act that accidentally caused death."
+        },
+        {
+          "key": "D",
+          "text": "The defendant must have been reckless as to the risk of death."
+        },
+        {
+          "key": "E",
+          "text": "The defendant must have committed an intentional criminal act that was objectively dangerous and caused the victim's death."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Unlawful act manslaughter, also called constructive manslaughter, requires the prosecution to prove that the defendant committed an intentional criminal act, that the act was dangerous on an objective test, and that the act caused the victim's death. In DPP v Newbury and Jones [1977] AC 500 the House of Lords held that the act must be one which a sober and reasonable person would recognise as carrying a risk of some harm to another, although the defendant need not have foreseen that risk. The act must be unlawful and must be the cause of death, and the defendant must have the mens rea for the underlying unlawful act. Gross negligence manslaughter is a separate form of involuntary manslaughter requiring a breach of duty of care causing death. Here unlawful act manslaughter requires an intentional criminal act that is objectively dangerous and causes death. Option A is wrong because intention to kill is not required; option B is wrong because that describes gross negligence manslaughter; option C is wrong because the act must be unlawful, not lawful; and option D is wrong because the defendant need not be reckless as to the risk of death.",
+      "whyWrong": {
+        "A": "Intention to kill is not required for unlawful act manslaughter.",
+        "B": "That describes gross negligence manslaughter, a separate form of involuntary manslaughter.",
+        "C": "The act must be unlawful, not lawful, for unlawful act manslaughter.",
+        "D": "The dangerousness test is objective; the defendant need not be reckless as to the risk of death."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "DPP v Newbury and Jones [1977] AC 500"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law and Practice — involuntary manslaughter: unlawful act manslaughter",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T06:38:44.775Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:31:40.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0093",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "parties-to-offences"
+      ],
+      "stem": "Following R v Jogee, which statement best describes the liability of a secondary party who encourages another person to commit an offence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The secondary party is liable whenever he foresaw that the principal might commit the offence, even without intending to assist or encourage it."
+        },
+        {
+          "key": "B",
+          "text": "The secondary party is liable if he intentionally encourages or assists the principal to commit the offence, and for murder he must intend to assist or encourage the killing with the intent necessary for murder."
+        },
+        {
+          "key": "C",
+          "text": "The secondary party is liable only if he physically participated in the offence."
+        },
+        {
+          "key": "D",
+          "text": "The secondary party is liable only if he was present at the scene of the offence."
+        },
+        {
+          "key": "E",
+          "text": "The secondary party is liable only if the principal is convicted of the offence."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "In R v Jogee [2016] UKSC 8 the Supreme Court restated the law on secondary liability. A person is guilty as an accessory if he intentionally assists or encourages the principal to commit the offence, and the principal then commits the offence. The mental element for the accessory is that he must intend to assist or encourage the conduct constituting the offence, and he must have the intent necessary for the offence itself. For murder, the secondary party must intend to kill or cause grievous bodily harm; mere foresight that the principal might kill or cause grievous bodily harm is not sufficient, although it may be evidence from which intent can be inferred. Here the secondary party must intentionally encourage or assist the offence and, for murder, have the intent necessary for murder. Option A is wrong because mere foresight is not sufficient after Jogee; option C is wrong because physical participation is not required; option D is wrong because presence at the scene is not required; and option E is wrong because an accessory may be convicted even if the principal is not convicted.",
+      "whyWrong": {
+        "A": "After R v Jogee, mere foresight that the principal might commit the offence is not sufficient; the secondary party must intend to assist or encourage it.",
+        "C": "Physical participation is not required; encouragement or assistance is sufficient.",
+        "D": "Presence at the scene is not required for secondary liability.",
+        "E": "An accessory may be convicted even if the principal is not convicted."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "R v Jogee [2016] UKSC 8"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law and Practice — parties to offences: secondary liability after Jogee",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T06:38:44.819Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:31:40.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0095",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "sexual-offences"
+      ],
+      "stem": "Under section 74 of the Sexual Offences Act 2003, when does a person consent to a sexual act?",
+      "options": [
+        {
+          "key": "A",
+          "text": "When the person submits without protest."
+        },
+        {
+          "key": "B",
+          "text": "When the person has previously consented to similar acts with the same person."
+        },
+        {
+          "key": "C",
+          "text": "When the person does not actively resist."
+        },
+        {
+          "key": "D",
+          "text": "When the person is over 18 years of age."
+        },
+        {
+          "key": "E",
+          "text": "When the person agrees by choice and has the freedom and capacity to make that choice."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Section 74 of the Sexual Offences Act 2003 defines consent for the purposes of the Act: a person consents if he or she agrees by choice and has the freedom and capacity to make that choice. The definition is positive and focuses on whether the complainant had the freedom and capacity to agree by choice, rather than on whether resistance was shown. Sections 75 and 76 provide rebuttable presumptions about consent and absence of reasonable belief in consent in certain circumstances, such as where the complainant was unconscious or subjected to violence or threats. Consent must be present at the time of the act, and previous consent to other acts does not automatically imply consent to the act in question. Here consent requires agreement by choice with freedom and capacity. Option A is wrong because submission without protest is not consent; option B is wrong because previous consent does not automatically apply to later acts; option C is wrong because absence of active resistance is not the test; and option D is wrong because age alone does not establish consent.",
+      "whyWrong": {
+        "A": "Submission without protest is not consent under section 74; the person must agree by choice.",
+        "B": "Previous consent to similar acts does not automatically constitute consent to a later act.",
+        "C": "The absence of active resistance is not the test; freedom and capacity to agree by choice are required.",
+        "D": "Being over 18 does not by itself establish consent."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sexual Offences Act 2003, s 74",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/42/section/74"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law and Practice — sexual offences: definition of consent",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T06:38:44.857Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:31:40.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0096",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "trial-procedure-and-sentencing"
+      ],
+      "stem": "A defendant pleads guilty at the first stage of the criminal proceedings, at the first opportunity. What is the general approach of the sentencing court to credit for the guilty plea?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court should generally reduce the sentence by up to one-third to reflect the guilty plea at the first stage, with less credit for a plea entered later."
+        },
+        {
+          "key": "B",
+          "text": "The court must impose the maximum sentence regardless of the plea."
+        },
+        {
+          "key": "C",
+          "text": "The court must impose a custodial sentence in every case where there is a guilty plea."
+        },
+        {
+          "key": "D",
+          "text": "The guilty plea has no effect on sentence because the offence has already been proved."
+        },
+        {
+          "key": "E",
+          "text": "The court must double the sentence because the defendant admitted the offence."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Section 73 of the Sentencing Act 2020 requires a court, when sentencing an offender who has pleaded guilty, to take into account the stage in the proceedings at which the offender indicated an intention to plead guilty. The Reduction in Sentence for a Guilty Plea guideline provides that where a guilty plea is indicated at the first stage of the proceedings, the court should ordinarily reduce the sentence by one-third; where the plea is indicated after the first stage but before trial, the reduction is ordinarily one-quarter; and where it is indicated on the first day of trial, the reduction is ordinarily one-tenth. The reduction applies to the sentence after taking account of aggravating and mitigating factors, and the court may depart from the guideline where it is in the interests of justice to do so. Here a guilty plea at the first opportunity generally attracts a reduction of up to one-third. Option B is wrong because the maximum sentence is not mandatory; option C is wrong because a custodial sentence is not mandatory in every case; option D is wrong because the plea is a relevant mitigating factor; and option E is wrong because the sentence is reduced, not doubled.",
+      "whyWrong": {
+        "B": "The maximum sentence is not mandatory; the court must take the guilty plea into account.",
+        "C": "A custodial sentence is not mandatory in every case with a guilty plea.",
+        "D": "The guilty plea is a relevant factor that reduces sentence; it does not have no effect.",
+        "E": "A guilty plea leads to a reduction, not a doubling of sentence."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Sentencing Act 2020, s 73; Sentencing Council, Reduction in Sentence for a Guilty Plea guideline",
+          "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/73"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law and Practice — trial procedure and sentencing: credit for guilty plea",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T06:38:44.898Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:31:40.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-criminal-law-and-practice-0097",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "criminal-law-and-practice",
+      "topics": [
+        "voluntary-manslaughter"
+      ],
+      "stem": "Which statement correctly describes the defence of diminished responsibility to a charge of murder?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The defendant must have been provoked by the victim's words or conduct."
+        },
+        {
+          "key": "B",
+          "text": "The defendant must have been acting in self-defence."
+        },
+        {
+          "key": "C",
+          "text": "The defendant must have been suffering from an abnormality of mental functioning arising from a recognised medical condition which substantially impaired the defendant's ability to understand the nature of the conduct, form a rational judgment, or exercise self-control, and which provides an explanation for the killing."
+        },
+        {
+          "key": "D",
+          "text": "The defendant must have been intoxicated at the time of the killing."
+        },
+        {
+          "key": "E",
+          "text": "The defendant must have made a full confession to the police."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Section 2 of the Homicide Act 1957, as amended by section 52 of the Coroners and Justice Act 2009, provides that a person who kills or is a party to the killing of another is not to be convicted of murder if he was suffering from an abnormality of mental functioning which arose from a recognised medical condition, substantially impaired his ability to understand the nature of his conduct, to form a rational judgment, or to exercise self-control, and provides an explanation for his acts and omissions in doing or being a party to the killing. Where the defence succeeds, the defendant is convicted of manslaughter rather than murder. The burden of proving diminished responsibility is on the defence on the balance of probabilities. Here diminished responsibility requires the statutory abnormality of mental functioning arising from a recognised medical condition, substantial impairment and an explanatory link to the killing. Option A is wrong because provocation is not the test under section 2; option B is wrong because self-defence is a separate defence; option D is wrong because intoxication alone is not a recognised medical condition; and option E is wrong because a confession is not required.",
+      "whyWrong": {
+        "A": "Provocation by the victim is not the test for diminished responsibility under section 2.",
+        "B": "Self-defence is a separate complete defence, not diminished responsibility.",
+        "D": "Intoxication alone is not a recognised medical condition for diminished responsibility.",
+        "E": "A confession is not an element of diminished responsibility."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Homicide Act 1957, s 2 (as amended by Coroners and Justice Act 2009, s 52)",
+          "url": "https://www.legislation.gov.uk/ukpga/2009/25/section/52"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Criminal Law and Practice — voluntary manslaughter: diminished responsibility",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T06:38:44.921Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:31:40.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-criminal-law-and-practice-0098",
       "revision": 1,
       "flk": "FLK2",
@@ -16438,6 +16955,76 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-property-practice-0023",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "stamp-duty-land-tax"
+      ],
+      "stem": "In November 2026 two joint buyers, neither of whom has ever owned a home, complete the purchase of their first property for GBP 500,000. They are UK resident and buy as joint tenants, and the purchase is not linked. What stamp duty land tax is payable for the 2026/27 tax year, applying first-time buyer relief?",
+      "options": [
+        {
+          "key": "A",
+          "text": "GBP 0"
+        },
+        {
+          "key": "B",
+          "text": "GBP 5,000"
+        },
+        {
+          "key": "C",
+          "text": "GBP 15,000"
+        },
+        {
+          "key": "D",
+          "text": "GBP 20,000"
+        },
+        {
+          "key": "E",
+          "text": "GBP 10,000"
+        }
+      ],
+      "answer": "E",
+      "reasoning": "First-time buyer relief under Finance Act 2003, Sch 6ZA paras 1 and 4 applies where all purchasers are first-time buyers and the price does not exceed GBP 500,000. For 2026/27 the relief sets the nil-rate threshold at GBP 300,000 and charges 5 per cent on the portion from GBP 300,001 to GBP 500,000. Because the price is exactly GBP 500,000 the relief is still available (it is lost only if the price exceeds that figure). Both buyers are first-time buyers. The tax is 0 per cent on the first GBP 300,000 = GBP 0 and 5 per cent on the remaining GBP 200,000 = GBP 10,000, giving GBP 10,000. Option A wrongly assumes full exemption above GBP 300,000; option B applies too low a rate to the taxable slice; option C applies the standard residential rates without first-time buyer relief; and option D charges 5 per cent on the wrong slice.",
+      "whyWrong": {
+        "A": "Relief does not exempt the portion above GBP 300,000; it is taxed at 5 per cent.",
+        "B": "GBP 5,000 would result from charging 2.5 per cent on the GBP 200,000 slice above GBP 300,000 rather than 5 per cent.",
+        "C": "GBP 15,000 is the standard residential SDLT on GBP 500,000 (2 per cent on GBP 125,000 plus 5 per cent on GBP 250,000), ignoring first-time buyer relief.",
+        "D": "GBP 20,000 wrongly treats GBP 400,000 as taxable at 5 per cent rather than limiting the 5 per cent band to the GBP 200,000 above GBP 300,000."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Finance Act 2003, s 55 and Sch 6ZA paras 1 and 4 (first-time buyer relief)",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/14/schedule/6ZA"
+        },
+        {
+          "type": "guidance",
+          "cite": "HMRC, SDLT first-time buyers (2026/27)",
+          "url": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice — stamp duty land tax",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T06:38:44.957Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08b",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:24:08.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-property-practice-0024",
       "revision": 1,
       "flk": "FLK2",
@@ -16498,6 +17085,81 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-21T05:47:47.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0025",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "stamp-duty-land-tax"
+      ],
+      "stem": "In September 2026 a buyer completes the purchase of a freehold house in Bristol for GBP 640,000. She is resident in the UK and has never owned any property before, and she is buying with no other purchaser. The purchase is not linked to any other transaction. What is the stamp duty land tax payable on the transaction for the 2026/27 tax year?",
+      "options": [
+        {
+          "key": "A",
+          "text": "GBP 22,000"
+        },
+        {
+          "key": "B",
+          "text": "GBP 7,000"
+        },
+        {
+          "key": "C",
+          "text": "GBP 12,000"
+        },
+        {
+          "key": "D",
+          "text": "GBP 17,000"
+        },
+        {
+          "key": "E",
+          "text": "GBP 32,000"
+        }
+      ],
+      "answer": "A",
+      "reasoning": "For 2026/27 the residential SDLT bands in England (Finance Act 2003, s 55) are 0 per cent on the first GBP 125,000, 2 per cent to GBP 250,000, 5 per cent to GBP 925,000, 10 per cent to GBP 1.5 million and 12 per cent above. First-time buyer relief under Sch 6ZA raises the nil band to GBP 300,000 and charges 5 per cent up to GBP 500,000, but it is withdrawn entirely if the price exceeds GBP 500,000. Because this buyer pays GBP 640,000 the relief is unavailable and standard bands apply. Tax is 0 per cent on GBP 125,000 = GBP 0; 2 per cent on the next GBP 125,000 = GBP 2,500; and 5 per cent on the slice from GBP 250,000 to GBP 640,000 (GBP 390,000) = GBP 19,500. The total is GBP 0 + GBP 2,500 + GBP 19,500 = GBP 22,000. Option B and option C are arithmetic errors; option D wrongly extends first-time buyer relief above the GBP 500,000 cap; and option E is the 5 per cent additional-property surcharge alone.",
+      "whyWrong": {
+        "B": "GBP 7,000 miscalculates the 5 per cent slice as GBP 90,000 instead of GBP 390,000 (GBP 2,500 + GBP 4,500 = GBP 7,000).",
+        "C": "GBP 12,000 is an arithmetic error: it charges 5 per cent on only GBP 240,000 instead of GBP 390,000 and omits the 2 per cent band.",
+        "D": "GBP 17,000 wrongly extends first-time buyer relief above the GBP 500,000 cap: 5 per cent on GBP 340,000 is GBP 17,000.",
+        "E": "GBP 32,000 is the 5 per cent additional-property surcharge on GBP 640,000 alone, which the buyer does not owe because she is not buying an additional property."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Finance Act 2003, s 55",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/14/section/55"
+        },
+        {
+          "type": "statute",
+          "cite": "Finance Act 2003, Sch 6ZA (first-time buyer relief)",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/14/schedule/6ZA"
+        },
+        {
+          "type": "guidance",
+          "cite": "HMRC, Stamp Duty Land Tax: residential property rates (2026/27)",
+          "url": "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice — stamp duty land tax",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T06:38:44.989Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08b",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:24:08.000Z",
         "disputesResolved": 0
       }
     },
@@ -17761,6 +18423,136 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0061",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "accountant-reports-and-compliance"
+      ],
+      "stem": "A solicitor's firm holds client money and is required to obtain an accountant's report. Within what period after the end of its accounting period must the firm obtain the report and, where it is qualified to show a failure to comply such that client or third-party money is at risk, deliver it to the Solicitors Regulation Authority?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Six months after the end of the accounting period."
+        },
+        {
+          "key": "B",
+          "text": "One month after the end of the accounting period."
+        },
+        {
+          "key": "C",
+          "text": "Twelve months after the end of the accounting period."
+        },
+        {
+          "key": "D",
+          "text": "Three years after the end of the accounting period."
+        },
+        {
+          "key": "E",
+          "text": "There is no deadline; the report may be delivered at any time."
+        }
+      ],
+      "answer": "A",
+      "reasoning": "Rule 12.1(a) of the SRA Accounts Rules 2019 requires a firm that has held or received client money to obtain an accountant's report for that accounting period within six months after the end of the period. Rule 12.1(b) requires the report to be delivered to the Solicitors Regulation Authority within six months after the end of the accounting period if the report is qualified to show a failure to comply with the Rules such that money belonging to clients or third parties is, or has been, or is likely to be placed, at risk. The report is prepared by a qualified accountant who meets the requirements set out in the Rules, and it must cover the matters specified, including whether the firm has complied with the Rules in all material respects. A firm may be exempt from the accountant's report requirement where its client money holdings are below the prescribed thresholds or come from the Legal Aid Agency. Here the deadline is six months after the end of the accounting period. Option B is wrong because one month is not the deadline; option C is wrong because twelve months is not the deadline; option D is wrong because three years is not the deadline; and option E is wrong because the Rules impose a deadline.",
+      "whyWrong": {
+        "B": "One month after the end of the accounting period is not the deadline.",
+        "C": "Twelve months after the end of the accounting period is not the deadline.",
+        "D": "Three years after the end of the accounting period is not the deadline.",
+        "E": "The SRA Accounts Rules impose a deadline for delivering the accountant's report."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "SRA Accounts Rules 2019, r 12.1",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Solicitors Accounts — accountant reports and compliance: deadline for accountant's report",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T06:31:01.558Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:15:49.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0069",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "accountant-reports-and-compliance"
+      ],
+      "stem": "A firm held client money throughout its accounting period. The statement balance of its client account averaged £8,000 during the period and never exceeded £200,000. None of the money came from the Legal Aid Agency. Is the firm required to obtain an accountant's report for that period?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, because every firm that holds client money must obtain an accountant's report."
+        },
+        {
+          "key": "B",
+          "text": "Yes, because the average balance exceeded £5,000."
+        },
+        {
+          "key": "C",
+          "text": "Yes, because the maximum balance exceeded £100,000."
+        },
+        {
+          "key": "D",
+          "text": "No, because the balance was below £1,000."
+        },
+        {
+          "key": "E",
+          "text": "No, because the average balance did not exceed £10,000 and the maximum balance did not exceed £250,000, so the exemption in rule 12.2 of the SRA Accounts Rules applies."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Rule 12.1 of the SRA Accounts Rules 2019 requires a firm that has held or received client money during an accounting period to obtain an accountant's report for that period within six months of the end of the period. However, rule 12.2 provides an exemption. A firm is not required to obtain an accountant's report if all the client money held or received during the accounting period came from the Legal Aid Agency, or if the statement or passbook balance of client money held or received did not exceed an average of £10,000 and a maximum of £250,000. The statement or passbook balance is the total balance of all client accounts, joint accounts and clients' own accounts operated by the firm. Here the average balance was £8,000, below the £10,000 average threshold, and the maximum was £200,000, below the £250,000 maximum threshold, and the money was not legal aid money. The firm therefore falls within the exemption and need not obtain a report for that period. Option A is wrong because the rules contain an exemption; option B is wrong because the average threshold is £10,000, not £5,000; option C is wrong because the maximum threshold is £250,000, not £100,000; and option D is wrong because the relevant thresholds are £10,000 and £250,000, not £1,000.",
+      "whyWrong": {
+        "A": "Rule 12.2 of the SRA Accounts Rules provides an exemption from obtaining an accountant's report where the client money balance falls within the specified thresholds.",
+        "B": "The average balance threshold for the exemption is £10,000, not £5,000.",
+        "C": "The maximum balance threshold for the exemption is £250,000, not £100,000.",
+        "D": "The exemption thresholds are an average of £10,000 and a maximum of £250,000, not £1,000."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "SRA Accounts Rules 2019, rr 12.1 and 12.2",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Solicitors Accounts — accountant reports and compliance: exemption thresholds",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T06:31:01.596Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:15:49.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-trusts-0001",
       "revision": 3,
       "flk": "FLK2",
@@ -18392,6 +19184,281 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-14T04:33:44.729Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0014",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "tracing-and-following"
+      ],
+      "stem": "A trustee misappropriates GBP 50,000 of trust money and pays it into her personal bank account, which already contained GBP 10,000 of her own money. She then buys a car for GBP 20,000 and jewellery for GBP 15,000, both of which she still owns. The beneficiaries wish to trace the trust money into these assets. Which statement best describes the beneficiaries' tracing claim?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The beneficiaries have no claim once the money is mixed in the trustee's personal account."
+        },
+        {
+          "key": "B",
+          "text": "The beneficiaries may trace only if the trustee is declared bankrupt."
+        },
+        {
+          "key": "C",
+          "text": "Tracing is available only against the original trustee, never against third parties."
+        },
+        {
+          "key": "D",
+          "text": "The beneficiaries must trace the whole GBP 50,000 into the car, regardless of its value."
+        },
+        {
+          "key": "E",
+          "text": "The beneficiaries may trace into both the car and the jewellery because, the account being a mixed fund, the trustee is presumed to have spent her own money first under the lowest intermediate balance rule."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Where a trustee mixes trust money with her own in a bank account, equity presumes, in the beneficiaries' favour, that she spent her own money first and preserved the trust money, applying the rule in Re Hallett's Estate. To the extent the trust money remains, the beneficiaries may trace it into assets purchased with the mixed fund, subject to the lowest intermediate balance rule, which caps the claim at the lowest balance the account reached. Applying that rule here, the account fell from GBP 60,000 to GBP 25,000 after the purchases (60,000 - 35,000), so trust money of at least GBP 25,000 is treated as remaining. The car and jewellery were bought from the mixed fund and still exist, so the beneficiaries may trace into them, and may elect to take a proportionate share or assert a charge. Option A is wrong because mixing does not destroy the claim; option B imposes a bankruptcy condition that does not exist; option C wrongly limits tracing to the original trustee; option D ignores the lowest intermediate balance cap.",
+      "whyWrong": {
+        "A": "Mixing money in a personal account does not extinguish the equitable tracing claim; Re Hallett's Estate applies.",
+        "B": "Tracing does not depend on the trustee's bankruptcy.",
+        "C": "Tracing may continue against third-party recipients who are not bona fide purchasers for value without notice.",
+        "D": "The claim is limited by the value of the asset and the lowest intermediate balance, not the full sum regardless."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Re Hallett's Estate (1880) 13 Ch D 696",
+          "url": "https://www.bailii.org/ew/cases/EWHC/Ch/1880/J81.html"
+        },
+        {
+          "type": "case",
+          "cite": "Boscawen v Bajwa [1995] EWCA Civ 15",
+          "url": "https://www.bailii.org/ew/cases/EWCA/Civ/1995/15.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — tracing and following",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T06:31:01.628Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:15:49.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0017",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "tracing-and-following"
+      ],
+      "stem": "A trustee misappropriates trust money and uses it to pay off part of a mortgage secured on his own house. The lender, a bank, did not know the source of the funds. The beneficiaries seek to trace the trust money into the house. Which statement best describes the beneficiaries' position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The beneficiaries cannot trace because the trust money reached the lender."
+        },
+        {
+          "key": "B",
+          "text": "The beneficiaries may trace only if they can show the trustee was solvent."
+        },
+        {
+          "key": "C",
+          "text": "Tracing into the house is impossible because the money paid off a debt rather than buying an asset."
+        },
+        {
+          "key": "D",
+          "text": "The beneficiaries may trace into the house and assert a charge to the extent the trust money reduced the mortgage debt, because the lender was not a purchaser of the trust money in good faith for value without notice."
+        },
+        {
+          "key": "E",
+          "text": "The beneficiaries must take the house entirely, free of the remaining mortgage."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Trust money may be traced into assets purchased with it and into the discharge of a debt secured on land. Where a trustee uses trust money to reduce a mortgage on his own property, the beneficiaries may assert an equitable charge over the property to the extent of the trust money used, following the principle in Foskett v McKeown and Re Tilley's Will Trusts. Paying off the mortgage is treated as an acquisition of an interest in the property, so the beneficiaries are not limited to a claim against the mortgagee. The bank here was not a bona fide purchaser of the trust money for value without notice, so it cannot defeat the tracing claim, and the beneficiaries' charge takes priority subject to the bank's prior registered charge. Option A confuses the routing of the money with the tracing right; option B introduces a solvency requirement that does not exist; options C and E misstate the remedy.",
+      "whyWrong": {
+        "A": "The fact that money reached the lender does not defeat tracing into the mortgage reduction.",
+        "B": "Tracing does not depend on the trustee's solvency.",
+        "C": "Paying off a secured debt is treated as acquiring an interest in the property for tracing purposes.",
+        "E": "The beneficiaries' charge is limited to the trust money used, not the whole unencumbered house."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Foskett v McKeown [2000] UKHL 29",
+          "url": "https://www.bailii.org/uk/cases/UKHL/2000/29.html"
+        },
+        {
+          "type": "case",
+          "cite": "Re Tilley's Will Trusts [1967] Ch 1179",
+          "url": "https://www.bailii.org/ew/cases/EWHC/Ch/1967/J15.html"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — tracing and following",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T06:31:01.660Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:15:49.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0020",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "investment-and-delegation"
+      ],
+      "stem": "A charitable trust holds a substantial investment portfolio. One of its trustees is a professional investment manager employed by a firm that manages the trust's assets. He is a trustee and also a beneficiary of a separate discretionary trust set up by the same principal donor. The trustees want to delegate their asset management functions to the investment manager's firm under the Trustee Act 2000. They intend to do so orally, without any written policy statement, relying on the manager's professional judgement. The other trustees ask whether this plan is lawful and what safeguards the Act requires for delegation of asset management. Which statement best describes the requirements?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The trustees may delegate asset management orally, because the Act imposes no formalities for delegation of investment functions."
+        },
+        {
+          "key": "B",
+          "text": "The trustees cannot delegate asset management at all if any trustee is connected with the investment firm."
+        },
+        {
+          "key": "C",
+          "text": "Delegation of asset management requires an agreement in or evidenced in writing and a written policy statement giving guidance to the agent, which the agreement must require the agent to follow; the trustees must also keep the arrangement under review."
+        },
+        {
+          "key": "D",
+          "text": "The trustees may delegate only if the settlor or the court consents, because investment is a non-delegable fiduciary function."
+        },
+        {
+          "key": "E",
+          "text": "The trustees may delegate asset management by a simple board resolution, provided the manager is authorised and regulated, and no written agreement is needed."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Part IV of the Trustee Act 2000 allows trustees to delegate their delegable functions to agents, but the delegation of asset management functions is subject to special restrictions. Section 15 provides that trustees may not authorise a person to exercise any of their asset management functions except by an agreement which is in or evidenced in writing, and only if they have prepared a written policy statement giving guidance as to how the functions should be exercised, the agreement requiring the agent to secure compliance with that statement. The trustees must also keep the arrangement under review and may intervene if appropriate. These formalities cannot be satisfied by an oral arrangement. The fact that the proposed agent is connected to a trustee does not create an absolute bar, though the conflict and the trustee's separate interest must be managed. The investment function is delegable under the Act, so no court or settlor consent is needed. Options A, B, D and E each misstate the statutory scheme.",
+      "whyWrong": {
+        "A": "Section 15 requires a written (or written-evidenced) agreement and a written policy statement; oral delegation of asset management is not permitted.",
+        "B": "A connection with the firm is not an absolute bar; conflicts must be managed, but the Act does not prohibit the delegation outright.",
+        "D": "Investment is a delegable function under s 11, and the special rules in s 15 apply; neither settlor nor court consent is required.",
+        "E": "A mere resolution is insufficient; the Act requires a written agreement and a written policy statement, not just regulation of the manager."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Trustee Act 2000, s 15",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/15"
+        },
+        {
+          "type": "statute",
+          "cite": "Trustee Act 2000, s 11",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/29/section/11"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — investment and delegation",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T06:31:01.704Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:15:49.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-trusts-0025",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "trusts",
+      "topics": [
+        "purpose-trusts-and-unincorporated-associations"
+      ],
+      "stem": "A local club, the Riverside Wildlife Group, was formed in 1998 as an unincorporated association with a written constitution and its own bank account. Its objects combined social meetings with political campaigning, and it was never a charity. Over the years members died or left, and by last year only two remained, Alan and his wife Barbara. Alan has just died, leaving Barbara as the only surviving member. The club has ceased all activity. Its account holds 48,000 pounds, raised from members' subscriptions and a legacy. Barbara claims the money. The Treasury Solicitor says it is bona vacantia belonging to the Crown. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The 48,000 pounds belongs to the Crown as bona vacantia, because the association has dissolved and has no members able to receive it."
+        },
+        {
+          "key": "B",
+          "text": "The 48,000 pounds is held on a charitable trust for wildlife purposes, so it must be applied cy-pres and cannot go to Barbara."
+        },
+        {
+          "key": "C",
+          "text": "The 48,000 pounds is shared equally between Barbara and the estate of Alan as the last two members at dissolution."
+        },
+        {
+          "key": "D",
+          "text": "Barbara, as the sole surviving member, is absolutely entitled to the association's assets, which are not bona vacantia."
+        },
+        {
+          "key": "E",
+          "text": "The 48,000 pounds is held on a resulting trust for all those who subscribed over the years, in proportion to their subscriptions."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "An unincorporated association has no legal personality; its property is owned by its members for the time being, subject to the contract between them contained in the constitution, the contract-holding theory. When the association dissolves because its membership ceases, its assets are distributed among the members; where membership has shrunk to one, that sole surviving member is absolutely entitled: Hanchett-Stamford v Attorney General [2008] EWHC 330 (Ch). The judge there rejected both the view that the assets were shared with the estate of the member whose death caused the dissolution and the view that they were bona vacantia. Because this club was never charitable, its funds are not subject to any charitable trust or cy-pres scheme. Barbara therefore takes the 48,000 pounds. Options A, B, C and E are wrong: A wrongly treats the funds as ownerless, B wrongly assumes a charitable trust, C wrongly shares the assets with Alan's estate, and E wrongly imposes a resulting trust for past subscribers.",
+      "whyWrong": {
+        "A": "The assets of a dissolved association are not ownerless: where one member survives, that member is absolutely entitled and the Crown takes nothing as bona vacantia.",
+        "B": "The club was never charitable, so no charitable trust or cy-pres scheme applies; its assets belong to its members, not to charity.",
+        "C": "Hanchett-Stamford rejected sharing the assets with the estate of the member whose death caused the dissolution; the sole survivor takes all.",
+        "E": "The contract-holding theory gives the assets to the members, not to past subscribers; a resulting trust for contributors was rejected."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Hanchett-Stamford v Attorney General [2008] EWHC 330 (Ch)",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2008/330"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Trusts — purpose trusts and unincorporated associations",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T06:31:01.741Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T06:15:49.000Z",
         "disputesResolved": 0
       }
     },

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0093",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read the stem and chose B before checking the marked answer. Checked the Supreme Court's decision in R v Jogee [2016] UKSC 8 through the CPS legal guidance on secondary liability, which summarises the holding: an accessory must intentionally assist or encourage the principal to commit the offence, foresight is only evidence from which intent may be inferred and is not itself sufficient, and for murder the accessory must intend to kill or cause grievous bodily harm. B states this correctly. A wrong: it states the pre-Jogee Chan Wing-Siu foresight doctrine that Jogee overruled. C wrong: physical participation is not required; encouragement or assistance suffices (Accessories and Abettors Act 1861 s 8). D wrong: presence at the scene is not required (e.g. a remote encourager). E wrong: an accessory can be convicted even if the principal is not (e.g. where the principal lacks capacity, as in R v Cogan and Leak). Each distractor fails for a distinct reason. Law current at 2026-12-14: Jogee remains good law; reform of joint enterprise remains at consultation/report stage only (Westminster Commission report, Dec 2026), no legislation enacted. Topic parties-to-offences is in the FLK2 taxonomy.",
+  "citations": [
+    "https://www.cps.gov.uk/legal-guidance/secondary-liability-charging-decisions-principals-and-accessories",
+    "https://www.legislation.gov.uk/ukpga/1861/94/section/8"
+  ],
+  "checkedAt": "2026-12-21T06:31:40.000Z"
+}

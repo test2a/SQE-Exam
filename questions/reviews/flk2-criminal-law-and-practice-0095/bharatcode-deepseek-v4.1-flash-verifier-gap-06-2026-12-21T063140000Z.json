@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0095",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read the stem and chose E before checking the marked answer. Fetched Sexual Offences Act 2003 s 74 from legislation.gov.uk (latest revised): 'For the purposes of this Part, a person consents if he agrees by choice, and has the freedom and capacity to make that choice.' E reproduces this verbatim. A wrong: submission without protest is not agreement by choice (cf. R v Olugboja on submission not being consent). B wrong: consent is act- and time-specific; previous consent does not carry forward (s 74 requires present agreement by choice). C wrong: absence of resistance is not the statutory test; freedom and capacity to choose are. D wrong: being over 18 says nothing about choice, freedom or capacity. Each distractor fails for a distinct reason. The reasoning correctly notes the s 75 and s 76 rebuttable presumptions. Law current at 2026-12-14: s 74 text unchanged on the latest revised version. Topic sexual-offences is in the FLK2 taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/42/section/74",
+    "https://www.legislation.gov.uk/ukpga/2003/42/section/75"
+  ],
+  "checkedAt": "2026-12-21T06:31:40.000Z"
+}

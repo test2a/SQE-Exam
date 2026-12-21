@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0014",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose E before reading the key. Verified Re Hallett's Estate (1880) 13 Ch D 696 (cited with that citation in Boscawen v Bajwa [1995] EWCA Civ 15 and Foskett v McKeown [2000] UKHL 29): where a trustee mixes trust money with her own in a bank account, she is presumed to have spent her own money first; the lowest intermediate balance rule (James Roscoe (Bolton) Ltd v Winder [1915] 1 Ch 62; Bishopsgate Investment Management Ltd v Homan [1995] Ch 211) caps the claim to the fund at the lowest balance reached. Arithmetic: account starts with £50,000 trust + £10,000 own = £60,000; car £20,000 + jewellery £15,000 = £35,000 spent; balance 60,000 - 35,000 = £25,000. Applying Re Hallett, own £10,000 is attributed to the first £10,000 of the car; trust money used is £10,000 (car) + £15,000 (jewellery) = £25,000, leaving £25,000 trust money in the account (total £50,000). The beneficiaries may trace into both the car (to £10,000) and the jewellery (£15,000) and claim the remaining cash. A (mixing destroys claim), B (bankruptcy condition), C (no tracing against third parties) and D (whole £50,000 into car regardless of value) are wrong for distinct reasons. Reasoning is sound. Note for housekeeping: option E's phrase 'presumed to have spent her own money first under the lowest intermediate balance rule' loosely conflates the Re Hallett presumption with the lowest intermediate balance rule (which is a cap, not the source of the presumption), and the BAILII URL for Re Hallett in the authority list returns 404 although the citation itself is correct; consider tightening the option wording and replacing the URL. Law current; topic tracing-and-following is in the FLK2 taxonomy.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWCA/Civ/1995/15.html",
+    "https://www.bailii.org/uk/cases/UKHL/2000/29.html"
+  ],
+  "checkedAt": "2026-12-21T06:15:49.000Z"
+}

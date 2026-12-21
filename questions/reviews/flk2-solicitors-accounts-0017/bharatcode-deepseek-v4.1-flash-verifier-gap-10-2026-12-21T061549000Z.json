@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0017",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose D before reading the key. Verified SRA Accounts Rules 2019 r 12.1(b): where the accountant's report is qualified to show a failure to comply with the Rules such that money belonging to clients or third parties is, has been or is likely to be placed at risk, the firm must deliver it to the SRA within six months of the end of the accounting period; SRA guidance confirms only qualified reports need be delivered (save where conditions on authorisation/practising certificate apply or the SRA requires a final report under r 12.4). The qualification here (inability to produce bank statements for a client account for two months, engaging r 8.2's five-week statement requirement and r 8 records) is a failure with verification/client-money risk, so D is correct: deliver the report including the qualification and address the matters raised (r 6 duty to correct breaches; r 8 records). A, B, C and E are wrong for distinct reasons. Defect: reasoning says rule 12 'requires the firm to deliver the accountant's report to the SRA within six months of the end of the reporting period, whether or not it is qualified' - false; delivery under r 12.1(b) is conditional on a qualification showing failure such that client/third-party money is or has been or is likely to be placed at risk. Reasoning also calls r 4 'client money must be kept safe'; r 4 is 'Client money must be kept separate' (the safeguard obligation is Code of Conduct para 4.2). Minimal fix: correct the delivery sentence to the r 12.1(b) condition, correct the r 4 description, and cite r 8.2 for the bank statements.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/guidance/planning-completing-accountants-report/",
+    "https://www.sra.org.uk/solicitors/guidance/accountant-report-exemption-obtain-one/"
+  ],
+  "checkedAt": "2026-12-21T06:15:49.000Z"
+}

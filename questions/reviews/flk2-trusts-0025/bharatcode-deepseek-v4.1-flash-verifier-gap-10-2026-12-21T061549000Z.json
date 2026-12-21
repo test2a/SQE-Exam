@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0025",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose D before reading the key. Verified Hanchett-Stamford v Attorney General [2008] EWHC 330 (Ch) (Lewison J) from the National Archives judgment: an unincorporated association has no separate legal personality and its assets belong beneficially to its members for the time being subject to the contract in the constitution; the association's objects included political campaigning to change the law, so it was never charitable (paras 18, 27 and 305 of the judgment); on dissolution with one surviving member, that member is absolutely entitled to the assets, and the judge rejected both a share for the estate of the deceased member and bona vacantia (para 49), with the survivor taking free of the association's contractual restrictions (para 433). D is correct. A (Crown/bona vacantia), B (charitable trust/cy-pres), C (equal share with Alan's estate) and E (resulting trust for all subscribers in proportion) are wrong for distinct reasons. Reasoning is accurate; law current at lawAsOf 2026-12-14; topic purpose-trusts-and-unincorporated-associations is in the FLK2 taxonomy.",
+  "citations": [
+    "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2008/330"
+  ],
+  "checkedAt": "2026-12-21T06:15:49.000Z"
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0082",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read the stem and chose A before looking at the marked answer. Checked the doctrine of transferred malice: the House of Lords in Attorney-General's Reference (No 3 of 1994) discussed R v Latimer (1886) 17 QBD 359 and set out the principle that an intent directed at one person transfers to another where the actus reus and mens rea are of the same offence, and noted the limit (Pembliton) that it cannot supply mens rea for a different offence. Here D intended to kill, so the mens rea of murder transfers to the person actually killed. A is correct. B wrong: diminished responsibility (s 2 Homicide Act 1957) needs an abnormality of mental functioning from a recognised medical condition, none suggested. C wrong: automatism is involuntary conduct, not mistaken identity. D wrong: transferred malice supplies mens rea so there is liability. E wrong: self-defence requires a justified response to a threat; none on the facts. Each distractor fails for a distinct reason. Reasoning correctly states the doctrine and its limits. Law current at 2026-12-14 (no change to transferred malice). Topic actus-reus-and-mens-rea is in the FLK2 taxonomy.",
+  "citations": [
+    "https://publications.parliament.uk/pa/ld199798/ldjudgmt/jd970724/gneral03.htm",
+    "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/11/section/2"
+  ],
+  "checkedAt": "2026-12-21T06:31:40.000Z"
+}

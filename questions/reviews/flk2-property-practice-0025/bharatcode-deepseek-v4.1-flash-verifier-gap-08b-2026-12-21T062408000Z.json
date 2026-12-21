@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0025",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08b",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Re-reviewed at revision 2. Rechecked FA 2003 s 55 Table A, Sch 6ZA para 1(3) and para 4, and gov.uk 2026/27 rates. The GBP 640,000 price exceeds the GBP 500,000 first-time buyer cap, so relief is unavailable and standard bands apply: 0% x GBP 125,000 = GBP 0; 2% x GBP 125,000 = GBP 2,500; 5% x GBP 390,000 = GBP 19,500; total GBP 22,000 = A. The earlier defects are fixed: reasoning and authorities now cite s 55 and Sch 6ZA correctly. whyWrong arithmetic is now accurate for every distractor: B GBP 7,000 = GBP 2,500 + 5% x GBP 90,000 (GBP 4,500), understating the 5% slice; C GBP 12,000 = 5% x GBP 240,000, omitting the 2% band; D GBP 17,000 = 5% x GBP 340,000, wrongly extending first-time buyer relief above the cap; E GBP 32,000 = 5% x GBP 640,000, the additional-property surcharge alone which this buyer does not owe. Each distractor is wrong for a distinct and accurately stated reason; reasoning is sound; law is current at 2026-12-14; in scope for SQE1 FLK2 property-practice SDLT; exactly one best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/55",
+    "https://www.legislation.gov.uk/ukpga/2003/14/schedule/6ZA",
+    "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+  ],
+  "checkedAt": "2026-12-21T06:24:08.000Z"
+}

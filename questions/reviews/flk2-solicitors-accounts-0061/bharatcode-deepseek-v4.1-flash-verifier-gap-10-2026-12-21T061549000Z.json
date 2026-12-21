@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0061",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose A before reading the key. Verified SRA Accounts Rules 2019 r 12.1(a): a firm that held or received client money during the accounting period must obtain an accountant's report for that period within six months of the end of the period; r 12.1(b): it must deliver the report to the SRA within six months of the end of the period if the report is qualified to show a failure to comply such that client or third-party money is, has been or is likely to be placed at risk. SRA guidance Q3 confirms that if the report is qualified it must be submitted by the same six-month deadline. The reasoning accurately states both limbs, the qualified-accountant requirement (r 12.5) and the r 12.2 exemptions (LAA money or balance thresholds). A is the only correct period; B (one month), C (twelve months), D (three years) and E (no deadline) are wrong. Law current at lawAsOf 2026-12-14; topic accountant-reports-and-compliance is in the FLK2 taxonomy. No arithmetic required.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/guidance/accountant-report-exemption-obtain-one/"
+  ],
+  "checkedAt": "2026-12-21T06:15:49.000Z"
+}

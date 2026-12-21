@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-criminal-law-and-practice-0083",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-06",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Read the stem and chose B before checking the marked answer. Verified the text of Magistrates' Courts Act 1980 s 108 on legislation.gov.uk (latest revised): s 108(1) gives a right of appeal to the Crown Court, (a) against sentence where the defendant pleaded guilty and (b) against conviction or sentence where he did not plead guilty. So an appeal against conviction from the magistrates' court lies to the Crown Court, which hears it by way of rehearing (s 79 MCA 1980; s 48 Senior Courts Act 1981). B correct. A wrong: the High Court is only reached by case stated on a point of law (s 111 MCA 1980) or judicial review, neither of which the stem raises. C wrong: the Court of Appeal (Criminal Division) hears appeals from the Crown Court. D wrong: the Supreme Court is the final appellate court and hears no direct appeal from magistrates. E wrong: the Court of Session is the Scottish superior court. Each distractor fails for a distinct reason. Minor non-material point for the author: the reasoning says s 108(1)(b) allows an appeal against sentence, which is true but incomplete because s 108(1)(a) is the guilty-plea sentence route; also the stem does not state the plea, though on these options Crown Court is the only defensible answer. Law current at 2026-12-14 (checked latest revised s 108). Topic appeals-and-youth-justice is in the FLK2 taxonomy.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1980/43/section/108",
+    "https://www.legislation.gov.uk/ukpga/1980/43/section/79",
+    "https://www.legislation.gov.uk/ukpga/1980/43/section/111"
+  ],
+  "checkedAt": "2026-12-21T06:31:40.000Z"
+}

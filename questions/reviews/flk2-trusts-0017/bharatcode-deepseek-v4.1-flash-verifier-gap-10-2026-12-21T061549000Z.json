@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-trusts-0017",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose D before reading the key. Verified Boscawen v Bajwa [1995] EWCA Civ 15 (Millett LJ): where the claimant's money has been used to discharge a mortgage on the defendant's land, the court may treat the land as subject to a charge by way of subrogation in favour of the claimant; Foskett v McKeown [2000] UKHL 29 confirms tracing and the beneficiary's option between beneficial ownership and an equitable lien/charge, and Re Tilley's Will Trusts [1967] Ch 1179 is a tracing/mixed-fund authority. D is correct: the beneficiaries may trace into the house and assert an equitable charge to the extent the trust money reduced the mortgage debt; the bank's remaining registered charge retains priority for the outstanding balance, and the beneficiaries do not take the whole house free of the mortgage (E wrong). A (money reached lender), B (trustee solvency condition) and C (paid debt not asset) are wrong for distinct reasons. Reasoning is sound and law is current at lawAsOf 2026-12-14; topic tracing-and-following is in the FLK2 taxonomy. Suggested improvement only: add Boscawen v Bajwa as the direct authority for the mortgage-discharge charge; the 'lender not a BFP' rationale is not the operative reason because the bank is a mortgagee whose prior charge ranks first, but D's substantive statement of the beneficiaries' position is correct and is the single best answer.",
+  "citations": [
+    "https://www.bailii.org/ew/cases/EWCA/Civ/1995/15.html",
+    "https://www.bailii.org/uk/cases/UKHL/2000/29.html"
+  ],
+  "checkedAt": "2026-12-21T06:15:49.000Z"
+}

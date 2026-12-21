@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0023",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-08b",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Re-reviewed at revision 2. Rechecked FA 2003 s 55 Table A, Sch 6ZA paras 1 and 4, and the gov.uk 2026/27 residential SDLT guidance. Answer E (GBP 10,000) is correct: both purchasers are first-time buyers, the price is exactly GBP 500,000 (not exceeding the cap in Sch 6ZA para 1(3)), and the relief under Sch 6ZA para 4 charges 0% on the first GBP 300,000 and 5% on the remaining GBP 200,000: 0 + 0.05 x 200,000 = GBP 10,000. The earlier defect is fixed: the reasoning and authorities now correctly cite Sch 6ZA paras 1 and 4 and s 55, with the Sch 6ZA URL. whyWrong arithmetic now checks out for every distractor: A GBP 0 wrongly assumes full exemption; B GBP 5,000 is 2.5% x GBP 200,000 = GBP 5,000, i.e. too low a rate on the taxable slice; C GBP 15,000 is the standard-rate tax (2% x 125,000 = GBP 2,500 plus 5% x 250,000 = GBP 12,500); D GBP 20,000 is 5% x GBP 400,000, charging 5% on the wrong slice. Each distractor is wrong for a distinct, accurately described reason; reasoning is sound; law is current at 2026-12-14; topic is in the SQE1 FLK2 property-practice SDLT specification; exactly one best answer.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/55",
+    "https://www.legislation.gov.uk/ukpga/2003/14/schedule/6ZA",
+    "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates"
+  ],
+  "checkedAt": "2026-12-21T06:24:08.000Z"
+}
