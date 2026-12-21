@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0028",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Constitutional Reform Act 2005 s 7 on legislation.gov.uk (up to date to 16 Dec 2026). s 7(1) provides that the Lord Chief Justice holds the office of President of the Courts of England and Wales and is Head of the Judiciary of England and Wales; s 7(2) sets out the representative and welfare/training responsibilities described in the reasoning. B is correct. A is wrong because the CRA 2005 reformed the Lord Chancellor's judicial role and made the LCJ head of the judiciary; C is wrong because the Attorney General is the government's chief legal adviser; D is wrong because the Master of the Rolls heads the civil division of the Court of Appeal; E is wrong because the President of the Supreme Court heads the UK Supreme Court, not the judiciary of England and Wales. No arithmetic required. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/7"
+  ],
+  "checkedAt": "2026-12-21T08:01:02.000Z"
+}

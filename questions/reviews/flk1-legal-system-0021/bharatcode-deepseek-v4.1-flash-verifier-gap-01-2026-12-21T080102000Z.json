@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0021",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Constitutional Reform Act 2005 s 3 on legislation.gov.uk (up to date to 18 Dec 2026). s 3(1) imposes the duty to uphold the continued independence of the judiciary on the Lord Chancellor, other Ministers of the Crown and all with responsibility for the judiciary or administration of justice; s 3(5) forbids the Lord Chancellor and other Ministers from seeking to influence particular judicial decisions through any special access to the judiciary. A private 'quiet word' with the judge about the very decision is exactly what s 3(5) prohibits, so B is correct. A is wrong because s 3(1) extends to other ministers; C invents a statutory power to require reconsideration; D is wrong because superior judges are removable only on an address of both Houses (Senior Courts Act 1981 s 11), not by a minister; E is wrong because fair public criticism is not automatically contempt. No arithmetic required. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/3"
+  ],
+  "checkedAt": "2026-12-21T08:01:02.000Z"
+}

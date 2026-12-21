@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0046",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked Sirros v Moore [1975] QB 118 (CA) (vLex case report; still cited as good law in later judgments, e.g. 2025). The Court of Appeal held that judges are immune from civil liability for acts done in the exercise of their judicial functions, even if mistaken in fact or law; for a High Court judge, immunity for judicial acts within jurisdiction is absolute (Buckley LJ), and the remedy for an error is appeal, not a negligence action. D is correct. A is wrong because no such duty of care is owed; B is wrong because success on appeal does not create liability; C is wrong because judges are subject to the law; E is wrong because immunity extends to senior court judges as well as magistrates and tribunal members acting judicially. The reasoning's 'within jurisdiction and in good faith' formulation is a true subset of the immunity. No arithmetic required. Law current at 2026-12-14.",
+  "citations": [
+    "https://vlex.co.uk/vid/sirros-v-moore-805020277"
+  ],
+  "checkedAt": "2026-12-21T08:01:02.000Z"
+}

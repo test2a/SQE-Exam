@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0023",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked LASPO 2012 Schedule 1 on legislation.gov.uk, in particular Part 1 para 33 (loss of home/housing matters, as amended by S.I. 2023/147) and Part 2 exclusions paras 7 (defamation or malicious falsehood) and 13 (company or partnership law). Housing matters concerning possession of an individual's home are within scope, subject to means and merits tests, so B is correct. A is wrong because civil legal aid is limited to the listed categories; C is wrong because defamation is expressly excluded by Part 2 para 7; D is wrong because company/partnership law is excluded by Part 2 para 13; E is wrong because boundary disputes are expressly excluded from 'housing matters' in para 33(9). No arithmetic required. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2012/10/schedule/1",
+    "https://www.legislation.gov.uk/ukpga/2012/10/schedule/1/paragraph/33"
+  ],
+  "checkedAt": "2026-12-21T08:01:02.000Z"
+}

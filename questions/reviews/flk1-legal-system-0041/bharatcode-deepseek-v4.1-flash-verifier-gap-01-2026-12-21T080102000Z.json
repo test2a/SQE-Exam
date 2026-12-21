@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0041",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked LASPO 2012 ss 1(2)(b), 14, 16, 17 and 21 on legislation.gov.uk. Section 17(1) requires the relevant authority to determine qualification for criminal representation in accordance with s 21 (financial resources/means) and the interests of justice; s 17(2) lists the statutory factors. D is correct. A is wrong because unemployment alone is not the test; B is wrong because a not guilty plea is not the test; C is wrong because a Crown Court hearing alone does not guarantee legal aid (the means test still applies; for cases sent to the Crown Court the interests of justice test is automatically satisfied under regulations, but the means test remains); E is wrong because a family request is irrelevant. The reasoning's paraphrase of the factors is acceptable and its conclusion is correct. No arithmetic required. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/17",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/16",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/14"
+  ],
+  "checkedAt": "2026-12-21T08:01:02.000Z"
+}

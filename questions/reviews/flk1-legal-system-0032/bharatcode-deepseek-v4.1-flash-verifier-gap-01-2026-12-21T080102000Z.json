@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0032",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "fail",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked LASPO 2012 ss 1, 9, 10, 11 and Schedule 1 on legislation.gov.uk. The marked answer A is overbroad: it says civil legal aid is available 'only' for cases within Part 1 of Schedule 1. Section 1(2)(a) defines civil legal aid to include services required under s 9 or s 10 or Sch 3 para 3, and s 10 permits exceptional case funding outside Part 1 of Schedule 1 where failure to fund would breach, or risk breaching, Convention rights (s 10(3)); the reasoning itself acknowledges exceptional case funding and then contradicts A's 'only'. Minimal fix: change option A to 'Civil legal aid is generally available only for cases falling within the categories specified in Part 1 of Schedule 1, subject to exceptional case funding under s 10, and is subject to means and merits tests', and align the final reasoning sentence. B-E remain clearly wrong (B ignores scope/means; C reverses eligibility to companies; D invents automatic £10,000 entitlement; E says abolished). No arithmetic required. A is still the only defensible option, so singleBestAnswer passes, but answerCorrect and reasoningSound fail.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/1",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/9",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/10",
+    "https://www.legislation.gov.uk/ukpga/2012/10/section/11",
+    "https://www.legislation.gov.uk/ukpga/2012/10/schedule/1"
+  ],
+  "checkedAt": "2026-12-21T08:01:02.000Z"
+}

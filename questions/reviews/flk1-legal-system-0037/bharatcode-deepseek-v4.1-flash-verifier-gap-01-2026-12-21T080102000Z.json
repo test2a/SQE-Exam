@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk1-legal-system-0037",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "fail",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Checked CRA 2005 ss 61, 63, 85 and the Judicial Appointments Regulations 2013 (S.I. 2013/2192) regs 29-33 on legislation.gov.uk. D is correct in outline: the JAC selects on merit under CRA s 63 and the monarch appoints on the Lord Chancellor's recommendation (CRA ss 67-70, 76-79, 85-88; S.I. 2013/2192). However, the reasoning's account of the Lord Chancellor's options is outdated and wrong: the pre-2013 CRA ss 71-75 were omitted by the Crime and Courts Act 2013 Sch 13, and S.I. 2013/2192 reg 32 (for puisne judges) / reg 8 (Lord Chief Justice) provide three stages: at stage 1 the Lord Chancellor may accept, reject or require reconsideration; at stage 2 rejection is available only after a stage-1 reconsideration and reconsideration only after a stage-1 rejection; at stage 3 the selection must be accepted. After a rejection the JAC may not select the rejected person; only after a requirement to reconsider may it select the same or a different person. The reasoning's 'reject it once with reasons, after which the JAC may reaffirm the selection' is therefore wrong/outdated. Minimal fix: replace that sentence with the three-stage process under S.I. 2013/2192 and add the Regulations/CRA appointment sections to the authorities. A, B, C and E are wrong for the stated distinct reasons. No arithmetic required. ReasoningSound fails; the answer and distractors are otherwise sound.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/61",
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/63",
+    "https://www.legislation.gov.uk/ukpga/2005/4/section/85",
+    "https://www.legislation.gov.uk/uksi/2013/2192/regulation/32",
+    "https://www.legislation.gov.uk/uksi/2013/2192/regulation/8"
+  ],
+  "checkedAt": "2026-12-21T08:01:02.000Z"
+}

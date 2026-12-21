@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-wills-and-administration-of-estates-0015",
+  "revision": 3,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12c",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Recomputed at revision 3. For 2026/27 the nil rate band is GBP 325,000 (IHTA 1984 Sch 1) and the residence nil rate band is GBP 175,000 (s 8D(5)(a)(iv); the gov.uk thresholds table confirms GBP 325,000 and GBP 175,000 for the period covering 2026/27). The husband died in 2015 using none of his bands: s 8A increases the survivor's nil rate band by the unused percentage (100% = GBP 325,000), and s 8G(4) treats a pre-6 April 2017 death as having GBP 100,000 available against a GBP 100,000 residential enhancement, so 100% is carried forward (GBP 175,000). Total threshold = GBP 325,000 + GBP 325,000 + GBP 175,000 + GBP 175,000 = GBP 1,000,000. The estate is GBP 900,000, below GBP 1,000,000 and below the GBP 2m taper threshold, so inheritance tax is nil (E correct). Distractor arithmetic verified: A GBP 90,000 = 40% x (GBP 900,000 - GBP 325,000 - GBP 175,000 - GBP 175,000 = GBP 225,000), i.e. one NRB and both RNRBs, ignoring the transferable NRB; B GBP 360,000 = 40% x GBP 900,000, ignoring all bands; C GBP 220,000 = 40% x (GBP 900,000 - GBP 175,000 - GBP 175,000 = GBP 550,000), deducting both RNRBs but no NRB; D GBP 160,000 = 40% x (GBP 900,000 - GBP 325,000 - GBP 175,000 = GBP 400,000), applying one NRB and one RNRB and ignoring both transferable bands. The revision 3 wording of reasoning and whyWrong A now matches the calculation and each distractor is wrong for a distinct, accurately stated reason. Authorities (ss 8A and 8G; HMRC thresholds) are real and current at lawAsOf 2026-12-14; the question is within FLK2 Wills and Administration of Estates (inheritance tax reliefs). All six gates pass.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/8A",
+    "https://www.legislation.gov.uk/ukpga/1984/51/section/8G",
+    "https://www.legislation.gov.uk/ukpga/1984/51/schedule/1",
+    "https://www.gov.uk/government/publications/rates-and-allowances-inheritance-tax-thresholds-and-interest-rates/inheritance-tax-thresholds-and-interest-rates"
+  ],
+  "checkedAt": "2026-12-21T07:45:00.000Z"
+}

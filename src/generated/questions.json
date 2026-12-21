@@ -1,7 +1,7 @@
 {
-  "bankVersion": "b1c992ff1d4f",
-  "generatedAt": "2026-12-21T08:02:27.205Z",
-  "lastVerifiedAt": "2026-12-21T08:02:27.199Z",
+  "bankVersion": "4daa8fbfd2e4",
+  "generatedAt": "2026-12-21T08:12:31.743Z",
+  "lastVerifiedAt": "2026-12-21T08:12:31.743Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -11626,6 +11626,395 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk1-legal-system-0018",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-system",
+      "topics": [
+        "access-to-justice"
+      ],
+      "stem": "A woman wishes to challenge a public authority's withdrawal of support for her disabled child. The kind of proceedings involved falls outside the matters listed in Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012, and she cannot afford to pay for representation. Her solicitor considers that, without representation at the hearing, there is a real risk that her right to respect for private and family life under Article 8 of the European Convention on Human Rights would be breached. She asks whether civil legal aid can nonetheless be granted for the case. Which statement best describes the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Legal aid can never be granted for a matter outside Schedule 1, so her only option is to find pro bono representation."
+        },
+        {
+          "key": "B",
+          "text": "Legal aid will be granted automatically because any claim concerning a child falls within the scope of civil legal aid."
+        },
+        {
+          "key": "C",
+          "text": "The court, not the Director, decides whether to grant legal aid for an out-of-scope case, by making a funding order."
+        },
+        {
+          "key": "D",
+          "text": "She may obtain legal aid only if she first persuades the Legal Ombudsman that her solicitor's fees would otherwise be unaffordable."
+        },
+        {
+          "key": "E",
+          "text": "The Director may make an exceptional case determination where failure to fund would breach, or risk breaching, her Convention rights, and funding may then be granted if she also qualifies."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Civil legal aid is generally confined to the matters listed in Schedule 1 to the Legal Aid, Sentencing and Punishment of Offenders Act 2012. Section 10, however, allows civil legal services outside that Schedule to be funded where the Director of Legal Aid Casework makes an exceptional case determination. Under section 10(3) such a determination is made where funding is necessary because failure to provide it would breach the individual's Convention rights (paragraph (a)), or is appropriate having regard to any risk of such a breach (paragraph (b)); the individual must also qualify under Part 1 (section 10(2)(b)). Here the case type is out of scope, but the solicitor considers there is a real risk that, without representation, the client's Article 8 rights would be breached. That engages the exceptional-case route, the decision resting with the Director, and funding is not automatic. The best answer is therefore E. Options A, B, C and D are wrong: A treats Schedule 1 as an absolute bar, B invents automatic scope for any child case, C wrongly assigns the funding decision to the court, and D invents a role for the Legal Ombudsman.",
+      "whyWrong": {
+        "A": "Section 10 LASPO allows funding outside Schedule 1 through an exceptional case determination, so Schedule 1 is not an absolute bar.",
+        "B": "There is no automatic scope for child cases; eligibility requires an exceptional case determination and satisfaction of the means and merits tests.",
+        "C": "The funding decision is for the Director of Legal Aid Casework, not the court, which cannot make a legal aid funding order.",
+        "D": "The Legal Ombudsman has no role in granting legal aid; the exceptional case determination is made by the Director."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Legal Aid, Sentencing and Punishment of Offenders Act 2012, section 10",
+          "url": "https://www.legislation.gov.uk/ukpga/2012/10/section/10"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Legal system — access to justice",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T08:12:31.489Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T08:01:02.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-system-0021",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-system",
+      "topics": [
+        "judiciary-and-legal-profession"
+      ],
+      "stem": "A solicitor acts for a claimant whose application for judicial review of a local authority's decision was dismissed by a High Court judge. The following week a government minister, speaking in a radio interview, called the judgment 'absurd' and said that he intended to 'have a quiet word' with the judge about it. The solicitor's client asks whether the minister is entitled to behave in that way. Which statement best describes the constitutional position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The minister may speak to the judge as he wishes, because the duty to uphold judicial independence binds only the Lord Chancellor and not other ministers."
+        },
+        {
+          "key": "B",
+          "text": "The minister must uphold the continued independence of the judiciary and must not seek to influence a particular judicial decision through special access to the judge."
+        },
+        {
+          "key": "C",
+          "text": "The minister may speak to the judge, because a minister who disagrees with a judgment has a statutory right to require the judge to reconsider it."
+        },
+        {
+          "key": "D",
+          "text": "The minister may warn the judge, because a judge who brings the judiciary into disrepute can be removed from office by the minister."
+        },
+        {
+          "key": "E",
+          "text": "The minister's criticism is a contempt of court, because any public criticism of a judgment by a minister is punishable by imprisonment."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "The Constitutional Reform Act 2005, section 3(1), requires the Lord Chancellor and other Ministers of the Crown to uphold the continued independence of the judiciary, and section 3(5) forbids them from seeking to influence particular judicial decisions through any special access to the judiciary. Those duties exist precisely to keep the decision of an individual case out of the hands of the executive. Here the minister is not merely commenting in public on a point of policy; he proposes to speak privately to the judge who decided the client's case about that very decision. That is the conduct section 3(5) prohibits, and the duty in section 3(1) applies to every minister, not only to the Lord Chancellor. The client should therefore be advised that the proposed approach is unlawful and that the decision can be challenged only through the courts, by appeal or judicial review. Options A, C, D and E are wrong: A limits the duty to the Lord Chancellor, C invents a power to order reconsideration, D confuses criticism with removal, and E treats ministerial comment as contempt.",
+      "whyWrong": {
+        "A": "Section 3(1) of the Constitutional Reform Act 2005 binds the Lord Chancellor and other Ministers of the Crown, so the duty is not confined to the Lord Chancellor.",
+        "C": "No statute gives a minister power to require a judge to reconsider a decision; section 3(5) forbids ministers from seeking to influence particular decisions through special access.",
+        "D": "Superior judges may be removed only on an address of both Houses, not by a minister, and section 3(5) forbids the private approach described.",
+        "E": "Fair public criticism of a judgment is not automatically contempt; the question concerns the statutory duty of judicial independence, not contempt liability."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Constitutional Reform Act 2005, s 3",
+          "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/3"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Legal system — the judiciary and the legal professions",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100-b:author",
+      "createdAt": "2026-12-16T09:55:26.842Z",
+      "verifiedAt": "2026-12-21T08:12:31.583Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T08:01:02.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-system-0023",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-system",
+      "topics": [
+        "access-to-justice"
+      ],
+      "stem": "Under the Legal Aid, Sentencing and Punishment of Offenders Act 2012, which of the following is generally within the scope of civil legal aid?",
+      "options": [
+        {
+          "key": "A",
+          "text": "All civil claims regardless of type."
+        },
+        {
+          "key": "B",
+          "text": "Housing matters, such as possession proceedings."
+        },
+        {
+          "key": "C",
+          "text": "Defamation claims."
+        },
+        {
+          "key": "D",
+          "text": "Company law disputes."
+        },
+        {
+          "key": "E",
+          "text": "Boundary disputes between neighbours."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "The Legal Aid, Sentencing and Punishment of Offenders Act 2012 defines the scope of civil legal aid in Schedule 1. Housing matters, including possession proceedings and homelessness, are within scope, subject to the means test and merits criteria. Many other areas, such as defamation, company law and boundary disputes, are excluded from scope. Here housing matters are generally within the scope of civil legal aid. Option A is wrong because civil legal aid is limited to specified categories; option C is wrong because defamation is excluded; option D is wrong because company law disputes are excluded; and option E is wrong because boundary disputes between neighbours are excluded.",
+      "whyWrong": {
+        "A": "Civil legal aid is limited to the categories specified in LASPO 2012; not all civil claims are covered.",
+        "C": "Defamation is excluded from the scope of civil legal aid.",
+        "D": "Company law disputes are excluded from the scope of civil legal aid.",
+        "E": "Boundary disputes between neighbours are excluded from the scope of civil legal aid."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Legal Aid, Sentencing and Punishment of Offenders Act 2012, Schedule 1",
+          "url": "https://www.legislation.gov.uk/ukpga/2012/10/schedule/1"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Legal System — access to justice: scope of civil legal aid",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T08:12:31.607Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T08:01:02.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-system-0028",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-system",
+      "topics": [
+        "judiciary-and-legal-profession"
+      ],
+      "stem": "Under the Constitutional Reform Act 2005, who is the head of the judiciary in England and Wales?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Lord Chancellor."
+        },
+        {
+          "key": "B",
+          "text": "The Lord Chief Justice."
+        },
+        {
+          "key": "C",
+          "text": "The Attorney General."
+        },
+        {
+          "key": "D",
+          "text": "The Master of the Rolls."
+        },
+        {
+          "key": "E",
+          "text": "The President of the Supreme Court."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Section 7 of the Constitutional Reform Act 2005 provides that the Lord Chief Justice is the head of the judiciary in England and Wales, responsible for representing the views of the judiciary to Parliament and the ministers and for the maintenance of appropriate arrangements for the welfare, training and guidance of the judiciary. The Act transferred the judicial functions of the Lord Chancellor to the Lord Chief Justice and reformed the office of Lord Chancellor. Here the head of the judiciary in England and Wales is the Lord Chief Justice. Option A is wrong because the Lord Chancellor's judicial role was reformed by the Act; option C is wrong because the Attorney General is the government's chief legal adviser; option D is wrong because the Master of the Rolls is head of the civil division of the Court of Appeal, not the head of the judiciary; and option E is wrong because the President of the Supreme Court heads the Supreme Court, not the judiciary of England and Wales.",
+      "whyWrong": {
+        "A": "The judicial role of the Lord Chancellor was reformed by the Constitutional Reform Act 2005.",
+        "C": "The Attorney General is the government's chief legal adviser, not the head of the judiciary.",
+        "D": "The Master of the Rolls heads the civil division of the Court of Appeal, not the judiciary of England and Wales.",
+        "E": "The President of the Supreme Court heads the Supreme Court, not the judiciary of England and Wales."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Constitutional Reform Act 2005, s 7",
+          "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/7"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Legal System — judiciary: the Lord Chief Justice",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-300:author",
+      "createdAt": "2026-12-17T07:23:25.414Z",
+      "verifiedAt": "2026-12-21T08:12:31.634Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T08:01:02.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-system-0041",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-system",
+      "topics": [
+        "access-to-justice"
+      ],
+      "stem": "A defendant is charged with an indictable offence and applies for legal aid. What must be satisfied under the Legal Aid, Sentencing and Punishment of Offenders Act 2012?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only that the defendant is unemployed."
+        },
+        {
+          "key": "B",
+          "text": "Only that the defendant pleads not guilty."
+        },
+        {
+          "key": "C",
+          "text": "Only that the case is heard in the Crown Court."
+        },
+        {
+          "key": "D",
+          "text": "Both the interests of justice test and the means test, subject to the statutory criteria."
+        },
+        {
+          "key": "E",
+          "text": "Only that the defendant's family requests legal aid."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Criminal legal aid for representation is governed by Part 1 of the Legal Aid, Sentencing and Punishment of Offenders Act 2012. A defendant who applies for legal aid must satisfy the interests of justice test and the means test. The interests of justice test considers factors such as the seriousness of the charge, the likely sentence, the complexity of the case, the defendant's ability to understand the proceedings and the need to cross-examine witnesses. The means test considers the defendant's income, capital and financial circumstances, and legal aid may be subject to a contribution. Being unemployed or pleading not guilty is not by itself sufficient, and the fact that a case is heard in the Crown Court does not automatically guarantee legal aid. Here both the interests of justice test and the means test must be satisfied. Option A is wrong because unemployment alone is not enough; option B is wrong because a not guilty plea does not automatically qualify; option C is wrong because Crown Court trial does not guarantee legal aid; and option E is wrong because a family request is irrelevant to eligibility.",
+      "whyWrong": {
+        "A": "Unemployment alone does not establish eligibility; both the interests of justice and means tests apply.",
+        "B": "A not guilty plea is not itself the test for criminal legal aid.",
+        "C": "Crown Court trial does not automatically guarantee legal aid; the statutory tests still apply.",
+        "E": "A request by the defendant's family is not the basis for legal aid eligibility."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Legal Aid, Sentencing and Punishment of Offenders Act 2012, Part 1",
+          "url": "https://www.legislation.gov.uk/ukpga/2012/10/contents"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Legal System — access to justice: criminal legal aid tests",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T08:12:31.659Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T08:01:02.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk1-legal-system-0046",
+      "revision": 1,
+      "flk": "FLK1",
+      "subject": "legal-system",
+      "topics": [
+        "judiciary-and-legal-profession"
+      ],
+      "stem": "A High Court judge makes an error of law in a ruling that causes a party to lose a case. The losing party asks whether he can sue the judge in negligence for the loss. What is the position?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, because a judge owes a duty of care to every litigant to apply the law correctly."
+        },
+        {
+          "key": "B",
+          "text": "Yes, but only if the judge's error is later overturned on appeal."
+        },
+        {
+          "key": "C",
+          "text": "No, because judges are not subject to the law and cannot be criticised."
+        },
+        {
+          "key": "D",
+          "text": "No, because judges enjoy immunity from civil liability for acts done in the exercise of judicial functions, and the proper remedy is an appeal."
+        },
+        {
+          "key": "E",
+          "text": "Yes, because judicial immunity applies only to magistrates and tribunal members."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Judges enjoy immunity from civil liability for acts done in the exercise of their judicial functions. In Sirros v Moore [1975] QB 118 the Court of Appeal explained that a judge is not liable in damages for a judicial act performed within jurisdiction and in good faith, even if the judge makes a mistake of fact or law. The immunity exists to protect judicial independence and to ensure that judges can decide cases without fear of personal liability. It applies to judges of the senior courts, magistrates and tribunal members when acting judicially. A party who believes that a judge has erred should appeal or seek permission to appeal, rather than bring a negligence claim against the judge. The immunity does not mean that judges are above the law or immune from criticism; it is a procedural protection for judicial decision-making. Here the losing party cannot sue the judge in negligence, and the appropriate remedy is appeal. Option A is wrong because no such duty of care is owed in negligence; option B is wrong because a successful appeal does not create liability; option C is wrong because judges are subject to the law; and option E is wrong because immunity is not limited to magistrates and tribunal members.",
+      "whyWrong": {
+        "A": "A judge does not owe a litigant a duty of care in negligence in respect of judicial decisions.",
+        "B": "The fact that an error is overturned on appeal does not entitle the losing party to sue the judge.",
+        "C": "Judges are subject to the law; judicial immunity is a specific protection for judicial acts, not a general exemption.",
+        "E": "Judicial immunity extends to senior court judges as well as magistrates and tribunal members."
+      },
+      "authorities": [
+        {
+          "type": "case",
+          "cite": "Sirros v Moore [1975] QB 118"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK1 Legal System — judiciary and legal profession: judicial immunity",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T08:12:31.694Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-01",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T08:01:02.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk1-tort-0001",
       "revision": 1,
       "flk": "FLK1",
@@ -22232,6 +22621,76 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-21T06:58:10.586Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-wills-and-administration-of-estates-0015",
+      "revision": 3,
+      "flk": "FLK2",
+      "subject": "wills-and-administration-of-estates",
+      "topics": [
+        "inheritance-tax-reliefs"
+      ],
+      "stem": "A widow dies in May 2026 leaving an estate worth GBP 900,000. Her will leaves her entire estate to her two children equally. Her husband died in 2015 and left all of his estate to her, so none of his nil rate band or residence nil rate band was used. She owned and lived in her home, worth GBP 600,000, until her death. Ignoring any other reliefs, what inheritance tax is payable on death for the 2026/27 tax year?",
+      "options": [
+        {
+          "key": "A",
+          "text": "GBP 90,000"
+        },
+        {
+          "key": "B",
+          "text": "GBP 360,000"
+        },
+        {
+          "key": "C",
+          "text": "GBP 220,000"
+        },
+        {
+          "key": "D",
+          "text": "GBP 160,000"
+        },
+        {
+          "key": "E",
+          "text": "Nil"
+        }
+      ],
+      "answer": "E",
+      "reasoning": "For 2026/27 the inheritance tax nil rate band is GBP 325,000 and the residence nil rate band is GBP 175,000 (both frozen at current levels for 2026/27 by successive Finance Acts). Where a spouse dies not using their nil rate band, the survivor's available band is increased by the unused percentage under Inheritance Tax Act 1984, s 8A. Here the husband used none of his bands, so the widow may claim 100 per cent of his nil rate band (an extra GBP 325,000) and 100 per cent of his residence nil rate band (an extra GBP 175,000). Her total threshold is GBP 325,000 + GBP 325,000 + GBP 175,000 + GBP 175,000 = GBP 1,000,000. Because the estate of GBP 900,000 is below that threshold, no tax is payable. Option A applies one nil rate band and both residence nil rate bands, ignoring only the transferable nil rate band; option B ignores all the bands; option C deducts both residence nil rate bands but no nil rate band; and option D applies one nil rate band and one residence nil rate band, ignoring both transferable bands.",
+      "whyWrong": {
+        "A": "GBP 90,000 wrongly applies one nil rate band and both residence nil rate bands, ignoring only the transferable nil rate band: GBP 900,000 - GBP 325,000 - GBP 175,000 - GBP 175,000 = GBP 225,000, and 40 per cent is GBP 90,000.",
+        "B": "GBP 360,000 ignores all the nil rate bands and residence nil rate bands: 40 per cent of GBP 900,000 is GBP 360,000.",
+        "C": "GBP 220,000 deducts both residence nil rate bands but no nil rate band: GBP 900,000 - GBP 175,000 - GBP 175,000 = GBP 550,000, and 40 per cent is GBP 220,000.",
+        "D": "GBP 160,000 applies one nil rate band and one residence nil rate band only, ignoring the transferable bands: GBP 900,000 - GBP 325,000 - GBP 175,000 = GBP 400,000, and 40 per cent is GBP 160,000."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Inheritance Tax Act 1984, ss 8A and 8G (transferable nil rate band and residence nil rate band)",
+          "url": "https://www.legislation.gov.uk/ukpga/1984/51/section/8G"
+        },
+        {
+          "type": "guidance",
+          "cite": "HMRC, Inheritance Tax thresholds and rates (2026/27)",
+          "url": "https://www.gov.uk/government/publications/rates-and-allowances-inheritance-tax-thresholds-and-interest-rates"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Wills and Administration of Estates — inheritance tax reliefs",
+      "difficulty": "advanced",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T08:12:31.743Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/glm-5.3-flash:verifier-import",
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-12c"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:51:02.544Z",
         "disputesResolved": 0
       }
     },
