@@ -1,7 +1,7 @@
 {
-  "bankVersion": "288ab2e9171a",
-  "generatedAt": "2026-12-21T07:08:15.296Z",
-  "lastVerifiedAt": "2026-12-21T07:08:15.297Z",
+  "bankVersion": "e061f36616f1",
+  "generatedAt": "2026-12-21T07:25:34.346Z",
+  "lastVerifiedAt": "2026-12-21T07:25:34.346Z",
   "questions": [
     {
       "schemaVersion": 1,
@@ -18437,6 +18437,396 @@
     },
     {
       "schemaVersion": 1,
+      "id": "flk2-property-practice-0072",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "property-ethics-and-aml"
+      ],
+      "stem": "Your firm acts for a buyer on the purchase of a residential house in England. The buyer was introduced to the firm by a local estate agent under an oral arrangement that the firm pays the agent 10 per cent of its legal fee for each completed purchase. The buyer has not been told about the arrangement. The buyer later asks the firm whether it had any financial arrangement with the agent. Which statement best describes the firm's position under the SRA Code of Conduct for Solicitors?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The firm did not need to tell the buyer because the payment is made by the firm to the agent, not by the buyer to the firm."
+        },
+        {
+          "key": "B",
+          "text": "The firm only had to disclose the arrangement if the buyer asked about it before instructing the firm."
+        },
+        {
+          "key": "C",
+          "text": "The firm was entitled to keep the arrangement confidential because it concerns the firm's own business affairs."
+        },
+        {
+          "key": "D",
+          "text": "The firm must cease acting for the buyer because the payment creates an own interest conflict that cannot be cured."
+        },
+        {
+          "key": "E",
+          "text": "The firm should have informed the buyer of the agent's financial interest in the introduction and of the fee-sharing arrangement, and the agreement should have been in writing; the failure is a breach of the SRA Code."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Paragraph 5.1 of the SRA Code of Conduct for Solicitors applies where a third party introduces business to a firm. It requires the firm to ensure that clients are informed of any financial or other interest which the firm or the introducer has in the referral, and of any fee-sharing arrangement relevant to the client's matter; the fee-sharing agreement must also be in writing. Here the estate agent introduced the buyer and the firm agreed to pay the agent 10 per cent of its legal fee for each completed purchase. That is a financial interest in the introduction and a fee-sharing arrangement of which the buyer should have been told. That the payment runs from the firm to the agent does not remove the duty, and the client's later question does not cure the earlier failure. The firm should disclose the arrangement now. This is not an own interest conflict requiring it to cease acting, and it is not confidential business information that can be withheld. Options A, B, C and D are wrong: A confuses the direction of payment with the duty to disclose; B makes disclosure depend on the client asking; C wrongly treats the arrangement as confidential; and D wrongly treats it as an uncurable own interest conflict.",
+      "whyWrong": {
+        "A": "The duty is to inform the client of the introducer's financial interest and the fee-sharing arrangement; it is irrelevant that the payment is made by the firm rather than by the client.",
+        "B": "Paragraph 5.1 requires disclosure of the introducer's interest and fee-sharing arrangement; the duty is not limited to answering a question the client happens to ask.",
+        "C": "The fee-sharing arrangement is relevant to the client's matter and must be disclosed; it cannot be withheld as the firm's confidential business information.",
+        "D": "The arrangement does not create an own interest conflict requiring the firm to cease acting; the firm should disclose it and may continue to act."
+      },
+      "authorities": [
+        {
+          "type": "guidance",
+          "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs, para 5.1",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property practice — ethics, undertakings and anti-money laundering",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T07:25:34.076Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:17:29.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0084",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "pre-completion"
+      ],
+      "stem": "What is the main purpose of a pre-completion search of the registered title (OS1) in a residential purchase?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To obtain the local authority's planning history for the property."
+        },
+        {
+          "key": "B",
+          "text": "To check for new entries on the register and to obtain a priority period of 30 business days for registering the purchase."
+        },
+        {
+          "key": "C",
+          "text": "To discharge the seller's existing mortgage automatically."
+        },
+        {
+          "key": "D",
+          "text": "To obtain a survey of the property's structural condition."
+        },
+        {
+          "key": "E",
+          "text": "To register the buyer's ownership immediately on completion."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "A pre-completion search of the registered title, often made on Form OS1, is carried out shortly before completion to check whether any new entries have been made on the register since the pre-contract search and to obtain a priority period. Under the Land Registration Act 2002 and the Land Registration Rules 2003, a search of the register gives the searcher a priority period of 30 business days from the date of the search. If the buyer's application to register the transfer is lodged within the priority period, the buyer's rights take priority over interests entered on the register during that period, subject to the rules on overriding interests. The search does not replace other pre-completion checks, such as a bankruptcy search against the buyer or a search of the seller's title. Here the OS1 search checks for new entries and secures a 30-business-day priority period. Option A is wrong because local authority planning history is obtained through a local search, not the OS1; option C is wrong because the OS1 does not discharge the seller's mortgage; option D is wrong because a survey is a separate matter; and option E is wrong because registration occurs after completion, not through the OS1 search.",
+      "whyWrong": {
+        "A": "Local authority planning history is obtained through a local search, not the OS1 title search.",
+        "C": "The OS1 search does not discharge the seller's existing mortgage.",
+        "D": "A structural survey is separate from the OS1 title search.",
+        "E": "Registration of the buyer's ownership takes place after completion; the OS1 search only gives priority for the application."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "Land Registration Rules 2003, r 148; Land Registration Act 2002, s 72",
+          "url": "https://www.legislation.gov.uk/uksi/2003/1417/rule/148"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice — pre-completion: OS1 search and priority period",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T07:25:34.118Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:17:29.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0086",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "property-ethics-and-aml"
+      ],
+      "stem": "A buyer in a residential property purchase proposes to pay part of the purchase price from funds provided by an unexplained third party. What should the solicitor do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Accept the funds without question because the buyer is the client."
+        },
+        {
+          "key": "B",
+          "text": "Complete the purchase immediately and investigate the source of funds afterwards."
+        },
+        {
+          "key": "C",
+          "text": "Ask the third party to provide a verbal assurance that the funds are legitimate."
+        },
+        {
+          "key": "D",
+          "text": "Make enquiries about the source of funds, apply enhanced due diligence where necessary, and if suspicion of money laundering arises make a suspicious activity report to the National Crime Agency without tipping off the client."
+        },
+        {
+          "key": "E",
+          "text": "Refuse to act and report the buyer to the SRA without making any enquiries."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Solicitors are subject to the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 and the Proceeds of Crime Act 2002. During a property transaction, the solicitor must carry out customer due diligence, identify the source of funds and, where appropriate, the source of wealth, and apply enhanced due diligence where the risk is higher, for example where funds come from an unexplained third party or a politically exposed person. If the solicitor knows or suspects, or has reasonable grounds for knowing or suspecting, that funds are the proceeds of crime, the solicitor must make a suspicious activity report to the National Crime Agency as soon as practicable and must not tip off the client. The solicitor should not complete the transaction while the source of funds remains unexplained. Here the solicitor should make enquiries, apply enhanced due diligence and, if suspicion arises, report to the National Crime Agency without tipping off. Option A is wrong because solicitors must verify source of funds; option B is wrong because completion should not proceed before checks are complete; option C is wrong because a verbal assurance is not adequate due diligence; and option E is wrong because the solicitor should report to the National Crime Agency if suspicion arises, rather than to the SRA.",
+      "whyWrong": {
+        "A": "The solicitor must verify the source of funds and cannot accept unexplained third-party funds without question.",
+        "B": "The solicitor should not complete the purchase before due diligence and source of funds checks are complete.",
+        "C": "A verbal assurance is not adequate evidence of the source of funds.",
+        "E": "The solicitor should make enquiries and, if suspicion arises, report to the National Crime Agency rather than the SRA."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regs 27-28 and 35; Proceeds of Crime Act 2002, s 330",
+          "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/28"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice — property ethics and AML: source of funds and suspicious activity reports",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T07:25:34.147Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:17:29.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0099",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "pre-completion"
+      ],
+      "stem": "A buyer is purchasing a house with the aid of a mortgage. Completion is due in three days. The buyer's solicitor receives the mortgage offer, which contains conditions requiring the solicitor to report to the lender. What should the buyer's solicitor do before completion?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ignore the lender's conditions because the solicitor acts only for the buyer."
+        },
+        {
+          "key": "B",
+          "text": "Ask the seller's solicitor to satisfy the lender's conditions."
+        },
+        {
+          "key": "C",
+          "text": "Send the mortgage advance directly to the buyer without checking the conditions."
+        },
+        {
+          "key": "D",
+          "text": "Check that the mortgage conditions are satisfied, report to the lender as required by the offer, and ensure the mortgage advance will be available in time for completion."
+        },
+        {
+          "key": "E",
+          "text": "Complete first and report to the lender afterwards if there is time."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Where a firm acts for both the buyer and the lender, or acts for the lender on the mortgage, the lender's instructions and the mortgage offer conditions must be complied with. The mortgage offer commonly requires the solicitor to check title, carry out searches, ensure the property meets the lender's requirements, and report on specified matters before completion. The lender's instructions prevail over the borrower's wishes on matters concerning the mortgage and the lender's security. The solicitor must also ensure that the mortgage advance is requested and received in time for completion, and that any retention or conditions are dealt with. If the solicitor cannot satisfy the lender's conditions, the lender should be informed and completion should not proceed without the lender's agreement. Here the buyer's solicitor must check the conditions and report to the lender before completion and ensure funds are available. Option A is wrong because the solicitor acting for the lender owes duties to the lender; option B is wrong because the buyer's solicitor cannot delegate compliance to the seller's solicitor; option C is wrong because releasing funds without satisfying conditions would breach the lender's instructions; and option E is wrong because reporting after completion may be too late.",
+      "whyWrong": {
+        "A": "The solicitor instructed by the lender owes duties to the lender and must comply with the mortgage offer conditions.",
+        "B": "The seller's solicitor has no responsibility for the buyer's mortgage conditions.",
+        "C": "Sending the advance to the buyer without checking the conditions would breach the lender's instructions and risk the lender's security.",
+        "E": "Reporting after completion may be too late; the conditions must be satisfied and reported on before completion."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "SRA Code of Conduct for Solicitors, RELs and RFLs, para 3.2; Law Society Conveyancing Protocol",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice — pre-completion: complying with mortgage offer conditions",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T07:25:34.179Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:17:29.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0101",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "property-ethics-and-aml"
+      ],
+      "stem": "A new client instructs a firm to act on the purchase of a residential property. Despite repeated requests, the client refuses to provide satisfactory evidence of identity and source of funds. What should the firm do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Proceed with the purchase and obtain the documents at completion."
+        },
+        {
+          "key": "B",
+          "text": "Not proceed with the transaction, consider whether a suspicious activity report should be made, and avoid tipping off the client."
+        },
+        {
+          "key": "C",
+          "text": "Ask the estate agent to verify the client's identity instead and proceed on that basis."
+        },
+        {
+          "key": "D",
+          "text": "Proceed but hold the purchase monies in the firm's client account without recording the source."
+        },
+        {
+          "key": "E",
+          "text": "Report the client to the buyer's lender and proceed once the lender agrees."
+        }
+      ],
+      "answer": "B",
+      "reasoning": "Solicitors are supervised persons under the Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 and must carry out customer due diligence before establishing a business relationship or carrying out an occasional transaction. Customer due diligence includes identifying the client and, where relevant, verifying the source of funds and source of wealth. If the firm cannot complete the required checks, it must not establish the business relationship or carry out the transaction, and should consider whether to make a suspicious activity report to the National Crime Agency through its money laundering reporting officer. The firm must not disclose to the client that a report has been made or is being considered, because of the tipping-off offence. A solicitor cannot rely on an estate agent or lender to discharge the firm's own customer due diligence obligations. Here the firm should decline to proceed, consider a report, and avoid tipping off. Option A is wrong because due diligence must be completed before the transaction; option C is wrong because the firm remains responsible for its own checks; option D is wrong because holding unexplained funds would breach the regulations; and option E is wrong because the firm's obligations are not satisfied by lender agreement.",
+      "whyWrong": {
+        "A": "Customer due diligence must be completed before the transaction proceeds, not deferred until completion.",
+        "C": "The firm cannot rely on an estate agent to satisfy its own customer due diligence obligations.",
+        "D": "Holding purchase monies without establishing the source of funds would breach the money laundering regulations.",
+        "E": "The buyer's lender's agreement does not discharge the firm's own customer due diligence and reporting obligations."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017, regs 27 and 28",
+          "url": "https://www.legislation.gov.uk/uksi/2017/692/regulation/27"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice — property ethics and AML: customer due diligence and failure to verify identity",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T07:25:34.207Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:17:29.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-property-practice-0103",
+      "revision": 1,
+      "flk": "FLK2",
+      "subject": "property-practice",
+      "topics": [
+        "stamp-duty-land-tax"
+      ],
+      "stem": "A father transfers his house to his daughter as a gift. No money changes hands and the daughter does not take on any mortgage or other liability. Is Stamp Duty Land Tax payable on the transfer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, because SDLT is charged on every transfer of residential property."
+        },
+        {
+          "key": "B",
+          "text": "Yes, because the market value of the house is used as the chargeable consideration for every gift."
+        },
+        {
+          "key": "C",
+          "text": "No, because gifts between family members are exempt from SDLT in all circumstances."
+        },
+        {
+          "key": "D",
+          "text": "Yes, because the daughter acquires a beneficial interest in the house."
+        },
+        {
+          "key": "E",
+          "text": "No, because SDLT is charged on chargeable consideration, and a gift with no consideration and no assumption of debt gives rise to no chargeable consideration."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Stamp Duty Land Tax is charged on land transactions under Part 4 of the Finance Act 2003. The amount of tax depends on the chargeable consideration given for the acquisition. Where a property is transferred by way of gift and the transferee gives no consideration and does not assume any debt, the chargeable consideration is nil, so no SDLT arises. However, if the transferee takes subject to a mortgage or other debt, the assumption of that debt may count as chargeable consideration and SDLT may be payable on that amount. Special rules can substitute market value in limited circumstances, such as certain transfers involving companies. A gift between individuals is not automatically exempt, but it produces no SDLT where there is no chargeable consideration. Here the daughter pays nothing and assumes no liability, so no SDLT is payable. Option A is wrong because SDLT is not charged on every transfer; option B is wrong because market value is not generally substituted for consideration on a gift between individuals; option C is wrong because a gift is not exempt as such, rather no consideration arises; and option D is wrong because acquiring a beneficial interest does not itself create a charge.",
+      "whyWrong": {
+        "A": "SDLT is not charged on every transfer of residential property; it depends on chargeable consideration and the applicable rules.",
+        "B": "Market value is not generally substituted for the consideration on a gift between individuals, although special rules can apply in limited cases.",
+        "C": "A gift between family members is not automatically exempt; rather, no SDLT arises here because the chargeable consideration is nil.",
+        "D": "Acquisition of a beneficial interest does not itself create an SDLT charge where there is no chargeable consideration."
+      },
+      "authorities": [
+        {
+          "type": "statute",
+          "cite": "Finance Act 2003, ss 42, 43 and 49",
+          "url": "https://www.legislation.gov.uk/ukpga/2003/14/section/43"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Property Practice — stamp duty land tax: gifts and chargeable consideration",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-700:author",
+      "createdAt": "2026-12-18T05:37:47.509Z",
+      "verifiedAt": "2026-12-21T07:25:34.234Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:17:29.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "flk2-solicitors-accounts-0001",
       "revision": 3,
       "flk": "FLK2",
@@ -19410,6 +19800,206 @@
         ],
         "crossModelApprovals": true,
         "lawCheckedAt": "2026-12-15T04:49:57.548Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0016",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "accountant-reports-and-compliance"
+      ],
+      "stem": "A firm of solicitors holds client money. A partner is reviewing the firm's accountant's reporting obligations under the SRA Accounts Rules. Which statement best describes when a firm that holds client money must obtain an accountant's report?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A report is required every six months in all cases."
+        },
+        {
+          "key": "B",
+          "text": "A report is required only when the firm's annual turnover exceeds GBP 1 million."
+        },
+        {
+          "key": "C",
+          "text": "A report is required annually if the firm holds client money, unless an exemption applies, and the accounting period is ordinarily a 12-month accounting period."
+        },
+        {
+          "key": "D",
+          "text": "A report is never required if the firm uses a third-party managed account for some client money while still holding client money in its client account."
+        },
+        {
+          "key": "E",
+          "text": "A report is required only when the SRA specifically asks for one."
+        }
+      ],
+      "answer": "C",
+      "reasoning": "Under rule 12.1 of the SRA Accounts Rules 2019 a firm that has at any time during an accounting period held or received client money must obtain an accountant's report for that accounting period within six months of the end of the period, and must deliver it to the SRA within six months of the end of the period only if the report is qualified to show a failure to comply with the Rules such that money belonging to clients or third parties is, has been or is likely to be placed at risk. An accounting period is ordinarily 12 months. Rule 12.2 sets out limited exemptions: where all client money held or received during the period is from the Legal Aid Agency, or where the statement or passbook balance of client money does not exceed an average of £10,000 and a maximum of £250,000. A firm that holds client money must therefore obtain a report unless an exemption applies; it cannot wait to be asked. Option A is wrong because six-monthly reports are not required generally; option B invents a turnover threshold; option D is wrong because a firm that still holds client money in its client account is not exempt merely because it also uses a third-party managed account for some money; and option E is wrong because the duty is a positive one.",
+      "whyWrong": {
+        "A": "Reports are not generally required every six months under the Accounts Rules 2019.",
+        "B": "There is no GBP 1 million turnover condition for the reporting duty.",
+        "D": "A firm that still holds client money in its client account is not exempt merely because it also uses a third-party managed account for some money; the rule 12.1 duty remains.",
+        "E": "The duty to obtain a report is a positive obligation and does not depend on the SRA asking."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rr 12.1 and 12.2 (accountant's reports)",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Solicitors Accounts — accountant's reports and compliance",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T07:16:00.543Z",
+      "verifiedAt": "2026-12-21T07:25:34.262Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10b",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:10:21.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0017",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "accountant-reports-and-compliance"
+      ],
+      "stem": "A firm's reporting accountant prepares the annual accountant's report under the SRA Accounts Rules. The accountant qualifies the report because the firm was unable to produce bank statements for one client account for a two-month period. The firm's compliance officer for finance and administration asks what the firm must do with a qualified report. Which statement best describes the firm's obligation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It may withhold the qualified report from the SRA if it fixes the underlying records."
+        },
+        {
+          "key": "B",
+          "text": "It need only keep the report on file; delivery to the SRA is optional."
+        },
+        {
+          "key": "C",
+          "text": "It may substitute a self-written statement in place of the accountant's report."
+        },
+        {
+          "key": "D",
+          "text": "It must deliver the report, including any qualification, to the SRA and address the matters raised in it."
+        },
+        {
+          "key": "E",
+          "text": "A qualified report automatically means the firm must close its client account."
+        }
+      ],
+      "answer": "D",
+      "reasoning": "Rule 12.1(b) of the SRA Accounts Rules 2019 requires the firm to deliver the accountant's report to the SRA within six months of the end of the accounting period if the report is qualified to show a failure to comply with the Rules such that money belonging to clients or third parties is, has been or is likely to be placed at risk. A qualification indicates that the accountant could not satisfy themselves that the firm complied with the Accounts Rules in a particular respect, here the missing bank statements, and the firm must investigate and remedy the underlying record-keeping failure, which also engages rule 8.2 (obtaining bank statements at least every five weeks), rule 8 (records) and rule 4 (client money must be kept separate). Withholding the report or substituting the firm's own statement would breach rule 12 and the duty of candour to the regulator. Options A and B wrongly make delivery optional; option C is not permitted; option E overstates the consequence, since a qualification does not automatically trigger closure of the client account.",
+      "whyWrong": {
+        "A": "The report must be delivered even if the firm later fixes the records; withholding it breaches rule 12.",
+        "B": "Delivery to the SRA is mandatory, not optional, within the six-month period.",
+        "C": "The firm cannot substitute its own statement for the accountant's report.",
+        "E": "A qualification does not automatically require closure of the client account."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rr 4, 8, 8.2 and 12",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Solicitors Accounts — accountant's reports and compliance",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T07:25:34.307Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10b",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:10:21.000Z",
+        "disputesResolved": 0
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "flk2-solicitors-accounts-0018",
+      "revision": 2,
+      "flk": "FLK2",
+      "subject": "solicitors-accounts",
+      "topics": [
+        "accountant-reports-and-compliance"
+      ],
+      "stem": "A newly qualified solicitor becomes aware that her firm has, for several months, been withdrawing money from client account to pay its own office rent, using clients' funds as a temporary loan. She raises it with the senior partner, who tells her to keep quiet because the shortfall will be repaid. Which statement best describes her obligations?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She should follow the senior partner's instruction because she is junior to him."
+        },
+        {
+          "key": "B",
+          "text": "She has no obligation because she did not make the withdrawals herself."
+        },
+        {
+          "key": "C",
+          "text": "She should report the matter only to the firm's bank."
+        },
+        {
+          "key": "D",
+          "text": "She should wait until the annual accountant's report is produced."
+        },
+        {
+          "key": "E",
+          "text": "She should report the matter internally and, if not resolved, to the SRA, because withdrawing client money for the firm's own use is a serious breach of the Accounts Rules."
+        }
+      ],
+      "answer": "E",
+      "reasoning": "Using client money to fund the firm's own expenditure is a fundamental breach of the SRA Accounts Rules 2019 and may amount to dishonest appropriation of client money. Rule 5.1 permits withdrawals only for the purpose for which the money is held or on the client's instructions, and rule 4.1 requires client money to be kept separate from the firm's own money. A solicitor who becomes aware of a serious breach must act with integrity and report it; under the SRA Code of Conduct for Solicitors, paragraph 7.7 requires her to report promptly to the SRA or another approved regulator any facts or matters that she reasonably believes are capable of amounting to a serious breach of the regulatory arrangements by any person regulated by them (including herself), paragraph 7.8 requires her to inform the SRA promptly of matters that should be brought to the SRA's attention, and paragraph 7.12 provides that reporting to the firm's COLP or COFA satisfies the obligation to notify the SRA. Where internal reporting to the senior partner is ineffective because he is implicated, she should escalate to the COLP or compliance officer and, if necessary, report to the SRA. Option A is wrong because she must not follow an instruction to conceal misconduct; option B is wrong because ignorance of who made the withdrawals does not remove her duty; option C wrongly diverts the report to the bank; option D wrongly defers her duty.",
+      "whyWrong": {
+        "A": "A solicitor must not follow an instruction to conceal a serious breach, even from a senior partner.",
+        "B": "Ignorance of who made the withdrawals does not remove an obligation to report serious misconduct she knows of.",
+        "C": "Reporting to the bank does not discharge her regulatory reporting obligations.",
+        "D": "Waiting for the accountant's report allows ongoing misuse of client money and is not sufficient."
+      },
+      "authorities": [
+        {
+          "type": "regulation",
+          "cite": "SRA Accounts Rules 2019, rr 4.1 and 5.1",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/"
+        },
+        {
+          "type": "regulation",
+          "cite": "SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs 2019 (current edition), paras 1.4, 7.7, 7.8 and 7.12",
+          "url": "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+        }
+      ],
+      "lawAsOf": "2026-12-14",
+      "specRef": "FLK2 Solicitors Accounts — accountant's reports and compliance",
+      "difficulty": "standard",
+      "status": "verified",
+      "createdBy": "agent:import/verified-100:author",
+      "createdAt": "2026-12-16T06:01:19.958Z",
+      "verifiedAt": "2026-12-21T07:25:34.346Z",
+      "verification": {
+        "approvals": 2,
+        "reviewers": [
+          "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10b",
+          "agent:bharatcode/glm-5.3-flash:verifier-import"
+        ],
+        "crossModelApprovals": true,
+        "lawCheckedAt": "2026-12-21T07:10:21.000Z",
         "disputesResolved": 0
       }
     },

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0103",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose E before reading the marked answer. Checked FA 2003 ss 42 (SDLT charged on land transactions), 43 (land transaction means acquisition of a chargeable interest), 49 (chargeable transaction unless exempt; Sch 3 provides exemptions), 50 and Sch 4 para 1(1) (chargeable consideration is any consideration in money or money's worth), and s 53 (market value substituted only where the purchaser is a connected company etc., which does not apply to an individual daughter). On the facts the father makes a gift with no money changing hands and the daughter assumes no mortgage or other liability, so chargeable consideration is nil and no SDLT is payable (the transaction is exempt under Sch 3 para 1 for lack of chargeable consideration). E is the single best answer. A is wrong because SDLT is not charged on every transfer; B is wrong because market value is not generally substituted on a gift between individuals (s 53 is limited to connected companies); C is wrong because there is no blanket family-gift exemption (if debt were assumed, chargeable consideration would arise); D is wrong because acquiring a beneficial interest does not itself create a charge absent chargeable consideration. Authorities cite ss 42, 43 and 49; s 50/Sch 4 para 1 and Sch 3 para 1 are the precise consideration/exemption provisions and could be added, but the cited sections are real and the reasoning is accurate. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/42",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/43",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/49",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/50",
+    "https://www.legislation.gov.uk/ukpga/2003/14/schedule/4/paragraph/1",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/53"
+  ],
+  "checkedAt": "2026-12-21T07:17:29.000Z"
+}

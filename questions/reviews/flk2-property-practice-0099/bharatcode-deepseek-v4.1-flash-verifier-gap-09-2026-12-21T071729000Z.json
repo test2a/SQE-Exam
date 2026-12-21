@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0099",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose D before reading the marked answer. Checked the SRA Code of Conduct for Solicitors paras 3.2 (competent and timely service) and 6.1-6.2 (conflicts; acting for lender and borrower is permitted on a standard mortgage where there is a substantially common interest and the conditions are met), and the Law Society Conveyancing Protocol 2019, which assumes the solicitor acts for the lender as well as the client and requires the buyer's solicitor to check the mortgage offer conditions and report to the lender as required. The lender's mortgage offer conditions and instructions must be satisfied and reported on before completion, and the solicitor must ensure the advance is requested and received in time. D is the single best answer. A is wrong because the solicitor acting for the lender owes duties under the lender's instructions; B is wrong because the seller's solicitor cannot satisfy the buyer's lender's conditions; C is wrong because paying the advance to the buyer without checking the conditions breaches the lender's instructions; E is wrong because reporting after completion may be too late. The authority cites SRA Code para 3.2 (general competence) and the Protocol (more specific); the law stated is correct and current at 2026-12-14.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.lawsociety.org.uk/topics/property/conveyancing-protocol"
+  ],
+  "checkedAt": "2026-12-21T07:17:29.000Z"
+}

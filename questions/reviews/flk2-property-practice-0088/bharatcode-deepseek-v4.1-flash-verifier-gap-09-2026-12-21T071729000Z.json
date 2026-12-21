@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0088",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "changes-requested",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "fail",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose B before reading the marked answer and recomputed the 2026/27 SDLT. First-time buyer relief (FA 2003 Sch 6ZA para 4; HMRC current residential rates page): 0% x GBP 300,000 = GBP 0; 5% x (GBP 350,000 - GBP 300,000 = GBP 50,000) = GBP 2,500; total GBP 2,500, so B is correct. Standard rates (s 55 Table A) would be 0% x GBP 125,000 = GBP 0; 2% x GBP 125,000 = GBP 2,500; 5% x GBP 100,000 = GBP 5,000; total GBP 7,500, which is option C. Defect: whyWrong D (GBP 12,500) and E (GBP 17,500) both give the identical generic reason ('does not reflect the first-time buyer rates for 2026/27'), and the final sentence of the reasoning likewise dismisses both with the same words; neither figure is derived, so the gate requiring each distractor to be wrong for a distinct reason fails. Minimal fix: rewrite whyWrong D and E (and the last sentence of the reasoning) with distinct derivations: D = 5% x GBP 250,000 = GBP 12,500 (using a GBP 100,000 nil-rate threshold: GBP 350,000 - GBP 100,000 = GBP 250,000, then 5%); E = 5% x GBP 350,000 = GBP 17,500 (charging 5% on the whole price and ignoring the GBP 300,000 nil-rate band). Alternatively replace D/E with coherent distractors. Also recommended: add FA 2003 s 55 and Sch 6ZA para 4 to the authorities, as currently only HMRC guidance is cited. Answer B, the options and the law are otherwise sound; law current at 2026-12-14.",
+  "citations": [
+    "https://www.gov.uk/stamp-duty-land-tax/residential-property-rates",
+    "https://www.legislation.gov.uk/ukpga/2003/14/section/55",
+    "https://www.legislation.gov.uk/ukpga/2003/14/schedule/6ZA"
+  ],
+  "checkedAt": "2026-12-21T07:17:29.000Z"
+}

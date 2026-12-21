@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0018",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10b",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose E before reading the key. Verified SRA Accounts Rules 2019 r 5.1 (withdraw client money only for the purpose for which it is held, on client or third-party instructions, or on the SRA's prior written authorisation or in prescribed circumstances), r 4.1 (keep client money separate from the firm's own money) and r 6 (correct breaches promptly on discovery). Verified the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs (current version in effect from 11 April 2025): para 1.4 (do not mislead or attempt to mislead), para 7.7 (report promptly to the SRA or another approved regulator any facts or matters you reasonably believe are capable of amounting to a serious breach of their regulatory arrangements by any person regulated by them, including you), para 7.8 (inform the SRA promptly of matters that should be brought to its attention) and para 7.12 (reporting to the firm's COLP or COFA satisfies the obligation to notify the SRA); SRA 'Reporting and notification obligations' guidance Schedule 2 confirms para 7.7 (Code for Individuals) and para 3.9 (Code for Firms). The corrected reasoning accurately cites paras 7.7, 7.8 and 7.12 and correctly concludes that, because the senior partner is implicated, she should escalate to the COLP or compliance officer and, if necessary, report to the SRA. E is correct; A, B, C and D are wrong for distinct reasons. Authorities are correct and current at lawAsOf 2026-12-14; topic accountant-reports-and-compliance is in the FLK2 taxonomy. Minor non-blocking note: the reasoning's summary of r 5.1 omits the r 5.1(c) limb (SRA prior written authorisation or prescribed circumstances), which does not affect the answer on these facts. All six gates pass.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/",
+    "https://www.sra.org.uk/solicitors/guidance/reporting-notification-obligations/"
+  ],
+  "checkedAt": "2026-12-21T07:10:21.000Z"
+}

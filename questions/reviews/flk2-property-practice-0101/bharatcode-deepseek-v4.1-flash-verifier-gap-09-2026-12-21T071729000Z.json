@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0101",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose B before reading the marked answer. Checked MLR 2017 regs 27 and 28 (CDD must be applied and the customer's identity verified before establishing the business relationship or carrying out the transaction), reg 31(1) (where a relevant person is unable to apply CDD under reg 28, it must not establish the relationship or carry out the transaction and must consider whether a disclosure is required under POCA 2002 Part 7), and POCA 2002 ss 330 and 333A (failure to disclose in the regulated sector; tipping off). The client's refusal to provide satisfactory identity and source-of-funds evidence means CDD cannot be completed, so the firm must not proceed, should consider a SAR to the NCA and must not tip off the client. B is the single best answer. A is wrong because CDD cannot be deferred until completion; C is wrong because the firm cannot rely on the estate agent to discharge its own CDD obligations; D is wrong because holding unexplained monies does not cure the CDD failure; E is wrong because lender agreement does not discharge the firm's own CDD and reporting obligations. Authority cites regs 27-28; adding reg 31 and POCA ss 330/333A would be more complete, but the law stated is correct and current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/27",
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/28",
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/31",
+    "https://www.legislation.gov.uk/ukpga/2002/29/section/330",
+    "https://www.legislation.gov.uk/ukpga/2002/29/section/333A"
+  ],
+  "checkedAt": "2026-12-21T07:17:29.000Z"
+}

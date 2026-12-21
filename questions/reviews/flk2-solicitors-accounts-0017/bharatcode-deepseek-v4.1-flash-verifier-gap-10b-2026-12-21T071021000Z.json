@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-solicitors-accounts-0017",
+  "revision": 2,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-10b",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Chose D before reading the key. Verified SRA Accounts Rules 2019 r 12.1(b): where the accountant's report is qualified to show a failure to comply with the Rules such that money belonging to clients or third parties is, has been or is likely to be placed at risk, the firm must deliver it to the SRA within six months of the end of the accounting period. SRA guidance confirms only qualified reports need be delivered (save where conditions on authorisation or practising certificate apply, or the SRA requires a final report under r 12.4). The corrected reasoning is accurate: the missing bank statements for one client account over a two-month period engage r 8.2 (obtain bank/building society statements at least every five weeks), r 8 (client accounting systems and controls/records) and r 4.1 (keep client money separate from the firm's own money); the firm must also investigate and remedy the underlying failure (r 6 duty to correct breaches on discovery). D is correct: deliver the report including the qualification and address the matters raised. A, B and C wrongly make delivery optional or permit substituting the firm's own statement; E overstates the consequence because a qualification does not automatically require closure of the client account. Authorities (rr 4, 8, 8.2 and 12) are correct and current at lawAsOf 2026-12-14; topic accountant-reports-and-compliance is in the FLK2 taxonomy. All six gates pass.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/accounts-rules/",
+    "https://www.sra.org.uk/solicitors/guidance/planning-completing-accountants-report/",
+    "https://www.sra.org.uk/solicitors/guidance/accountant-report-exemption-obtain-one/"
+  ],
+  "checkedAt": "2026-12-21T07:10:21.000Z"
+}

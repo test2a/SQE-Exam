@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0084",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose B before reading the marked answer. Checked LRA 2002 s 72 (priority protection: an entry made during the priority period is postponed to the protected application) and LRR 2003 rr 131, 147 and 148 on legislation.gov.uk, plus HMLR Practice Guide 12. Form OS1 is an application for an official search with priority of the individual register of a registered title (r 147(3)); r 148(3) confers the priority period; r 131 defines the priority period as beginning when the search is entered on the day list and ending at midnight at the end of the thirtieth working day thereafter (Practice Guide 12 confirms this and notes rr 131 and 217). Option B correctly states the main purpose: to check for new entries since the earlier search and obtain the priority period. A is wrong because planning history comes from a local search; C is wrong because OS1 does not discharge the seller's mortgage; D is wrong because a survey is separate; E is wrong because registration occurs after completion via application, not through the search. Note: the authority cites r 148, which confers the period; r 131 is the provision defining its 30-working-day length and could usefully be added, and r 131 uses 'working day' rather than 'business day'. The legal substance and answer are correct. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2003/1417/rule/131",
+    "https://www.legislation.gov.uk/uksi/2003/1417/rule/148",
+    "https://www.legislation.gov.uk/ukpga/2002/9/section/72",
+    "https://www.gov.uk/government/publications/official-searches-and-outline-applications/practice-guide-12-official-searches-and-outline-applications"
+  ],
+  "checkedAt": "2026-12-21T07:17:29.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0086",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose D before reading the marked answer. Checked MLR 2017 regs 27 (CDD triggers), 28 (CDD measures, including reg 28(11)(a) ongoing monitoring of source of funds), 31 (where CDD cannot be applied, must not carry out the transaction and must consider a POCA disclosure), 33 (enhanced CDD for high-risk cases, including reg 33(6)(b)(iv) payments from unknown or unassociated third parties) and 35 (PEP EDD), and POCA 2002 s 330 (failure to disclose in the regulated sector) and s 333A (tipping off). An unexplained third-party contribution requires enquiries and EDD where risk is higher; the transaction should not proceed while source of funds remains unexplained; if suspicion arises a SAR must be made to the NCA without tipping off. D is the single best answer. A is wrong because solicitors must verify source of funds; B is wrong because completion should not precede checks; C is wrong because a verbal assurance is not adequate verification; E is wrong because the solicitor should enquire first and report to the NCA rather than the SRA. Note: the authority cites regs 27-28 and 35; reg 33 is the general EDD provision and POCA s 333A the tipping-off offence, so adding them would be more complete, but the law stated is correct and current at 2026-12-14.",
+  "citations": [
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/27",
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/28",
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/31",
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/33",
+    "https://www.legislation.gov.uk/uksi/2017/692/regulation/35",
+    "https://www.legislation.gov.uk/ukpga/2002/29/section/330"
+  ],
+  "checkedAt": "2026-12-21T07:17:29.000Z"
+}

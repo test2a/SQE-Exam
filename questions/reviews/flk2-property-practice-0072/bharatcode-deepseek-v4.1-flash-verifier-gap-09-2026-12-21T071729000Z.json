@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "questionId": "flk2-property-practice-0072",
+  "revision": 1,
+  "reviewer": "agent:bharatcode/deepseek-v4.1-flash:verifier-gap-09",
+  "model": "bharatcode/deepseek-v4.1-flash",
+  "role": "verifier",
+  "verdict": "approve",
+  "gates": {
+    "answerCorrect": "pass",
+    "distractorsWrong": "pass",
+    "reasoningSound": "pass",
+    "lawCurrent": "pass",
+    "specInScope": "pass",
+    "singleBestAnswer": "pass"
+  },
+  "notes": "Independently chose E before reading the marked answer. Checked the SRA Code of Conduct for Solicitors, RELs, RFLs and RSLs para 5.1 on the SRA website: para 5.1(a) requires clients to be informed of any financial or other interest an introducer has in referring the client to the firm; para 5.1(b) requires clients to be informed of any fee-sharing arrangement relevant to their matter; and para 5.1(c) requires the fee-sharing agreement to be in writing. The estate agent introduced the buyer and the firm agreed to pay the agent 10% of its legal fee per completed purchase, so all three duties were engaged and the oral, undisclosed arrangement breached para 5.1. A is wrong because the direction of the payment does not remove the duty; B is wrong because disclosure is not conditional on the client asking; C is wrong because the arrangement is material to the client's matter and cannot be withheld as confidential business information; D is wrong because this is not an own-interest conflict and disclosure, not cessation, is required. E is the single best answer. Law current at 2026-12-14.",
+  "citations": [
+    "https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/"
+  ],
+  "checkedAt": "2026-12-21T07:17:29.000Z"
+}
