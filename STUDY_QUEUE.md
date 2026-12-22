@@ -1,6 +1,6 @@
 # Study tools queue (paused)
 
-Status: 240 tools across 60/161 topics; 60/161 topics have all four types.
+Status: 268 tools across 67/161 topics; 67/161 topics have all four types. Last updated: 2026-12-22.
 
 ## Completed subject parts
 
@@ -8,15 +8,16 @@ Status: 240 tools across 60/161 topics; 60/161 topics have all four types.
 - `data/study-tools/flk1-business-law-and-practice-b.json` — 6 topics, 24 tools
 - `data/study-tools/flk1-contract-a.json` — 8 topics, 32 tools
 - `data/study-tools/flk1-contract-b.json` — 7 topics, 28 tools
+- `data/study-tools/flk1-dispute-resolution-b.json` — 7 topics, 28 tools
 - `data/study-tools/flk1-legal-services-a.json` — 7 topics, 28 tools
 - `data/study-tools/flk1-tort-a.json` — 6 topics, 24 tools
 - `data/study-tools/flk1-tort-b.json` — 5 topics, 20 tools
 - `data/study-tools/flk2-criminal-a.json` — 6 topics, 24 tools
 - `data/study-tools/flk2-property-a.json` — 8 topics, 32 tools
 
-## Remaining topics (101)
+## Remaining topics (94)
 
-### FLK1 dispute-resolution (14 topics remaining)
+### FLK1 dispute-resolution (7 topics remaining)
 
 - pre-action-protocols-and-limitation
 - commencing-proceedings
@@ -25,13 +26,6 @@ Status: 240 tools across 60/161 topics; 60/161 topics have all four types.
 - case-management-and-tracks
 - disclosure-and-evidence
 - interim-applications
-- summary-judgment-and-strike-out
-- settlement-and-part-36
-- costs-and-enforcement
-- appeals
-- adr-and-mediation
-- arbitration
-- litigation-ethics
 
 ### FLK1 legal-system (9 topics remaining)
 
@@ -149,4 +143,4 @@ Status: 240 tools across 60/161 topics; 60/161 topics have all four types.
 
 ## Resume
 
-Regenerate per-batch authoring briefs from the topic list above, keep concurrency at 2-3 subagents to avoid model proxy queue limits, and validate each part with `node scripts/study-validate.mjs --strict` before building.
+Regenerate per-batch authoring briefs from the completed parts and remaining topic lists above. Use at most 2-3 concurrent authoring subagents to avoid model proxy queue limits. Each part must pass `node scripts/study-validate.mjs` (errors) and then `node scripts/study-validate.mjs --strict` once all 161 topics are covered. See `STUDY_PROGRESS.md` for batch-level author notes and caveats.
